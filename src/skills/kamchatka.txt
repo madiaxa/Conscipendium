@@ -1,0 +1,27 @@
+# magnitude|Magnitude and seismic moment|magnitude|Rebuild the rupture from its parts again|Follow the energy from the fault to the sea floor > kamchatka#seafloor
+Why was the first magnitude of|2|explain|3=Early magnitudes are believed to be lowered on purpose.
+An estimate rises from magnitude 7.8|3|calculate|1=The ratio of the two magnitudes is taken for the ratio of the moments.|One unit of magnitude multiplies the moment by about 32.
+Two earthquakes have the same moment|3|calculate|1=The moment and the magnitude are believed to change separately.
+A rupture is 400 km long|2|calculate|Kilometers are not turned into meters.
+The moment magnitude is (2/3)(log₁₀ M₀|2|calculate|The factor of two thirds is forgotten.
+A great earthquake has the same|2|judge|1=Fewer losses are believed to show a weaker event.
+# budget|Locked faults and missing motion|budget|Add up seventy-three years of motion again|Keep a slip budget with some creep > plates#rupture
+Two plates close at 6 cm|3|judge|2=A mismatch is taken for proof of a wrong measurement.
+Could this be worked out before|2|judge|The date of an earthquake is believed to follow from its possibility.
+Two plates close at 8 cm|2|calculate|The missing motion is believed to be the same along the whole boundary.
+A shock of magnitude 7.4 strikes|3|judge|Scientists are believed to be able to recognize a foreshock when it happens.
+The line shows how the locked|2|calculate|The stored motion is read at the wrong time, without subtracting what the earthquake released.
+# waves|Tsunami waves and travel time|crossing|Follow the wave across the ocean again|Explain why two harbors measure different heights > flows#waves
+A warning center knows where an|2|judge|1=The height is believed to be as predictable as the arrival time.
+One report gives 1.7 m and|2|interpret|2=The two reports are believed to contradict each other.
+Why does a wave lose height|2|explain|1=The change of height is explained by the salt and not by the depth.
+A tsunami moves at 200 m/s|1|calculate|The seconds are not turned into hours.
+Follow the chain from the fault|1|recall|The waves are believed to be highest in the open ocean.
+The height of a long wave|3|calculate|The height is believed to grow in proportion to the ratio of the depths.
+How does this wave behave?|2|apply|A tsunami is believed to be a very high wind wave.
+# decision|Warnings and decisions|decision|Take the desk for Hawaii again and decide with what is known|Compare a warning with hours and one with minutes > tornado2025#minute
+Waves of up to 1 m|3|judge|1=A decision is judged by its outcome.
+Why did Severo-Kurilsk lose no one|1|recall|2=The town is believed to have been saved by a wall.
+A tsunami warning came at 14:43|1|calculate|The hours and minutes are subtracted as if they were decimal numbers.
+You are on a beach near|1|apply|The first wave is believed to be the largest and the last.
+Why is it hard to tell|3|judge|1=The gauges are blamed, although the problem lies in the many possible causes.

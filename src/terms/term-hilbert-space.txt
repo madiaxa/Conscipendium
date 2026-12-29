@@ -1,0 +1,13 @@
+# idea|Geometry with endlessly many directions
+In a room, three numbers fix a point. The length of an arrow comes from Pythagoras: square the numbers, add them and take the root. The <a href="glossary-dot-product.html" class="termLink">dot product</a> tells you whether two arrows stand at a right angle.
+Now let the list of numbers go on forever. Can you still speak of length? Yes, if the sum of the squares is finite. The lists that pass this test can be added and stretched, and they have lengths and angles like ordinary arrows. This is an example of a <strong>Hilbert space</strong>, named after David Hilbert.
+Why would anybody want such a space? A sound can be described by the strengths of its endless <a href="glossary-harmonic.html" class="termLink">harmonics</a>. That is a list of numbers, so a sound becomes a point, and two sounds can be close together or at right angles. Quantum physics describes the state of an atom in the same way.
+One more demand is needed: no gaps. If a sequence of points settles down, the place where it settles must belong to the space. This is called <em>completeness</em>.
+# example|A worked example
+Ordinary three-dimensional space is one. So is the set of endless lists of numbers whose squares have a finite sum. The list 1, 1/2, 1/4, … belongs to it, because 1 + 1/4 + 1/16 + … = 4/3. Its length is √(4/3) ≈ 1.15.
+# try|Does the length settle?
+Each list goes on forever. Predict which of them has a finite length.
+LAB
+# check|A distinction to remember
+The list 1, 1, 1, … does not belong, since its squares add up without limit. Having a dot product is not enough. Continuous functions on an interval have one, but a sequence of them can approach a function with a jump, which is no longer in the collection.
+? Is the ordinary plane, with arrows that have two entries, a Hilbert space?|Yes. It has a dot product and no gaps. The word is most useful for spaces with infinitely many directions, but it does not require them.

@@ -1,0 +1,71 @@
+<p class="lead">Flour, water, salt and yeast. Mix them at noon and you have a gray, sticky lump. In the evening there is a loaf with a crackling crust, more than twice as large. Nobody pumped anything into it. Something in the bowl was alive and did the work, and your task is mostly to keep it comfortable and to wait.</p>
+In this tutorial you will bake one plain white loaf. You need an oven and a kitchen scale, and no experience. Weigh the water too. A cup of flour can hold very different amounts, so this page gives everything in grams.
+! Do not taste the dough. Flour is a raw food and can carry germs that make you ill, and the Food and Drug Administration advises you never to eat raw dough.[^fda] Wash your hands, the bowl and the table with warm water and soap afterward.
+# plan|Four ingredients and their jobs|Before you mix
++ weigh-parts|Weigh the ingredients
+<div class="tableView" tabindex="0" role="region" aria-label="Ingredients for one loaf"><table><thead><tr><th>Ingredient</th><th>Weight</th><th>Its job</th></tr></thead><tbody><tr><th>Bread flour</th><td>500 g</td><td>Its proteins form the net that holds the gas.</td></tr><tr><th>Water</th><td>325 g</td><td>It wakes the yeast and lets the net form.</td></tr><tr><th>Salt</th><td>10 g</td><td>It gives flavor and slows the yeast a little.</td></tr><tr><th>Instant dry yeast</th><td>5 g</td><td>It eats sugar from the flour and gives off gas.</td></tr></tbody></table></div>
+<strong>Yeast</strong> is a living fungus of single cells. In the packet it sleeps. With water and warmth it feeds on sugars in the flour and gives off carbon dioxide, the gas in fizzy water. Two proteins in the flour join in the water to a stretchy net called <strong>gluten</strong>, which catches the bubbles.[^exploratorium]
+Bakers write each ingredient as a share of the flour. The water here is 325 ÷ 500, or 65%. The salt is 2% and the yeast 1%. These are called <strong>baker’s percentages</strong>. They add up to more than 100%, because the flour alone counts as 100%.[^percentage]
+What changes if you want two loaves? Everything doubles, but the percentages stay. Try a wetter dough as well, and predict how much more water 75% means.
+<div class="lab pad"><h3>Scale the recipe</h3><p class="guide">Leave the flour alone and move the water from 65% to 75%. Then change the number of loaves.</p><div id="breadScale"></div><div class="valueBox" id="breadScaleRead" role="status"></div><p class="note">A dough loses water in the oven. The weight of the baked loaf assumes a loss of 12%, which is a rough guess and varies with size and time.</p></div>
+> Four bowls stand in front of you. The salt and the yeast do not touch each other yet.
++ warm-water|Choose the temperature of the water
+The dough should be about 27 °C when you finish mixing. The University of Kentucky gives 80 to 85 °F, about 27 to 29 °C, as the best temperature for rising.[^kentucky] You cannot change the temperature of the flour, but you can choose that of the water.
+Flour from a cool cupboard needs warmer water. How much slower does the dough rise in a kitchen of 18 °C than at 28 °C? Guess before you move the slider.
+<div class="lab pad"><h3>Water, dough and time</h3><p class="guide">Change the temperature of the dough first. Leave the flour at 20 °C.</p><div id="breadWarmVars"></div><svg class="plot xp" id="breadWarm" viewBox="0 0 620 340" role="img" aria-label="Time for the first rise against the temperature of the dough"></svg><div class="valueBox" id="breadWarmRead" role="status"></div><p class="note">Calculated from two facts. The first rise takes about 75 minutes at 28 °C, and yeast in an experiment made gas 2.37 times as fast at 35 °C as at 25 °C. The bowl and the air are left out. Watch the dough and not the clock.</p></div>
+At 18 °C the rise takes well over twice as long. Yeast is that sensitive to warmth. In a student experiment, baker’s yeast in a liquid made gas about 2.4 times as fast at 35 °C as at 25 °C.[^expedition] That is no mistake, only a longer afternoon. Heat is the greater danger, because yeast dies at about 120 °F, or 49 °C.[^washington]
+! Test the water with a thermometer or the inside of your wrist. It should feel barely warm. If it feels hot, let it cool.
+> With flour at 20 °C the water has about 32 °C.
+# dough|From a lump to a dough|Make the dough
++ mix-dough|Mix until no dry flour is left
+Stir the yeast into the flour, then the salt. Pour in the water and stir with a spoon or your hand until you see no dry flour. It looks rough and torn. Cover the bowl and leave it alone for 15 minutes. The flour drinks the water, and the net begins to form without you.
+> The lump has become smoother, although you did nothing.
++ knead-dough|Knead it for ten to fifteen minutes
+Put the dough on a clean table with very little flour. Push it away from you with the heel of your hand, fold it back over itself, turn it by a quarter and push again. Do this for 10 to 15 minutes.[^utah] At first it sticks. Resist the wish to add flour, because each spoonful makes the bread drier.
+Kneading spreads the gluten through the dough and makes it stretchy. To test it, pull a small piece slowly apart between your fingers. If it becomes so thin that light shines through before it tears, you are done.
+> The dough is smooth and springy. It no longer sticks to the table, and the thin piece does not tear at once.
++ first-rise|Let it double
+Put the dough into a bowl with a little oil and cover it with a damp cloth or a lid. Mark its height on the outside with tape. Leave it in a place without a draft.
+At 27 °C it needs about 80 minutes. Look at the size and not at the clock. When it seems ready, press a finger into it, about 1 cm deep. If the dent stays, the dough is ready.[^kentucky] If it springs back at once, give it another 15 minutes.
+> The dough is about twice as high as your mark, and the dent stays.
+# loaf|The shape and the second rise|Shape it
++ shape-loaf|Shape a tight loaf
+Oil a loaf tin of about 23 by 13 cm. Tip the dough onto the table and press out the large bubbles. Pat it into a rectangle as wide as the tin is long. Roll it up tightly toward you and pinch the seam shut. Lay it in the tin with the seam down.
+The tight skin on the outside matters. It makes the loaf grow upward instead of outward.
+> The loaf fills the tin by about half to two thirds, and the top is smooth.
++ second-rise|Let it rise again and heat the oven
+Cover the tin and leave it for 35 to 45 minutes, about half as long as the first time.[^kentucky] After 20 minutes, set the oven to 230 °C, or 450 °F, with a rack in the lower middle.
+Now you have to judge. Dough that has risen too little bursts in the oven. Dough that has risen too much has used up its strength and sinks. What would you do in each case?
+<div class="lab pad"><h3>Read the dough</h3><p class="guide">Choose what you would do, then compare.</p><p id="breadCaseAsk"></p><div class="bank" id="breadCasePick" role="group" aria-label="Answers"></div><div class="valueBox" id="breadCaseRead" role="status"></div><button type="button" class="secondary" id="breadCaseNext">Next</button></div>
+> The dough stands just above the edge of the tin. A gentle dent in its side comes back slowly and not completely.
+# oven|In the oven|Bake it
++ bake-loaf|Bake it until it is done inside
+! The oven, the tin and the steam from the door can burn you. Wear dry oven gloves and keep your face back when you open the door.
+Cut the top lengthwise with a sharp knife, about 1 cm deep, so that the loaf can open where you want it to. Bake it for 20 minutes at 230 °C. Then turn the oven down to 205 °C, or 400 °F, and bake for another 15 to 25 minutes.
+In the first minutes the loaf jumps up. The heat turns some of the water into steam, and the yeast gives a last burst of gas before it dies.[^washington] Bakers call this <strong>oven spring</strong>. It ends when the crust has become too stiff to stretch.
+Color tells you about the crust, not about the middle. Push a thermometer into the center. King Arthur Baking finds that most loaves are done at 190 °F, about 88 °C.[^thermometer] Without a thermometer, tip the loaf out with gloves and knock on its bottom. It should sound hollow.[^utah][^kentucky]
+> The center has at least 88 °C, or the loaf sounds hollow, and the crust is deep golden brown.
++ cool-loaf|Let it cool before you cut it
+Take the loaf out of the tin at once and put it on a rack. In the tin, steam would collect and make the bottom soggy.[^kentucky] Wait at least an hour. The inside is still setting, and a hot loaf turns to paste under the knife.
+> The bottom feels no warmer than your hand. The slice holds together, and the crumb springs back when you press it.
+# keep|Keeping it, and the next loaf|Afterward
+Keep the cold loaf in a closed box or bag at room temperature for a few days. For longer, slice it and freeze it, and toast the slices from the freezer.
+Write on a card how warm the kitchen was, how long each rise took and how the crumb looked. For the next loaf, change one thing only. More water gives larger holes and a stickier dough. Half the yeast and a longer rise give more flavor. If you replace a third of the flour with whole wheat, add a little more water, because bran is thirsty.
+# faults|Find a fault
+? The dough does not rise at all.|The water was too hot, or the yeast too old. Stir a little yeast into warm water with a pinch of sugar. If there is no foam after ten minutes, buy new yeast. If there is foam, the dough was only cold, so give it time.
+? The loaf is dense and has a gummy line at the bottom.|It rose too little, or you took it out too early. Use the dent and the thermometer, and let it cool completely before you cut.
+? The top sank in the oven.|The second rise was too long. Next time put the loaf in while the dent still comes back slowly.
+? The side burst open.|The second rise was too short, or the cut was too shallow. The loaf was still growing when its crust had set.
+? The dough sticks to everything.|Wet your hands instead of adding flour, and wait ten minutes. Weigh the water next time, because a measuring cup is easy to misread.
+# next|What to read next
+<a href="the-cell.html">The Cell</a> shows how a yeast cell gets its energy from sugar. <a href="heat-work-and-entropy.html">Heat, Work and Entropy</a> explains why the middle of a loaf warms so slowly. For the grain in your flour, turn to <a href="agriculture-and-crop-rotation.html">Agriculture and Crop Rotation</a>.
+# sources|Sources and what was tested
+The recipe uses common proportions, and its steps follow the two university guides below. <strong>Nobody has baked this loaf from this page yet.</strong> The temperature of the water comes from a balance of heat, with 4.18 joules for a gram of water and an assumed 1.8 joules for a gram of flour for each degree.
+~ fda|US Food and Drug Administration, <a href="https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know">Handling Flour Safely: What You Need to Know</a>. Raw flour, raw dough and washing up.
+~ exploratorium|Exploratorium, <a href="https://annex.exploratorium.edu/cooking/bread/bread_science.html">Bread Science</a>. Yeast, the two proteins and gluten.
+~ percentage|King Arthur Baking, a flour company, <a href="https://www.kingarthurbaking.com/pro/bakers-percentage">Baker’s Percentage</a>. Each ingredient as a share of the flour.
+~ kentucky|Sandra Bastin, <a href="https://fcs.mgcafe.uky.edu/sites/fcs.mgcafe.uky.edu/files/2ssc_abb_pub.pdf">The Art of Baking Bread</a>, University of Kentucky, 2010. Temperatures and times for rising, the dent, the hollow sound and cooling on a rack.
+~ expedition|Siddharth Singh, Jag Tang and Kenny Ye, <a href="https://ojs.library.ubc.ca/index.php/expedition/article/view/201338/193680">The effect of type of yeast and temperature on CO₂ production</a>, The Expedition, University of British Columbia. A student experiment with a liquid and not a dough.
+~ washington|Washington State University, Ask Dr. Universe, <a href="https://askdruniverse.wsu.edu/2026/04/30/bread-expand-oven/">Why does bread expand in the oven?</a>, 2026. Oven spring and the temperature at which yeast dies.
+~ utah|Utah State University Extension, <a href="https://extension.usu.edu/boxelder/files/fn283.pdf">Yeast Breads, Both Plain and Fancy</a>, FN 283. Kneading, the heat of the oven and the signs of a finished loaf.
+~ thermometer|PJ Hamel, <a href="https://www.kingarthurbaking.com/blog/2017/04/07/using-a-thermometer-with-yeast-bread">Using a thermometer with yeast bread</a>, King Arthur Baking, 2017. The temperature inside a finished loaf.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="A sailboat crosses the sunlit sea between a lighthouse and coastal evaporation ponds">
+<defs>
+ <linearGradient id="wsSky" x2="0" y2="1"><stop stop-color="#789ebc"/><stop offset=".46" stop-color="#ffd3ac"/><stop offset="1" stop-color="#fff1c7"/></linearGradient>
+ <linearGradient id="wsSea" x2=".15" y2="1"><stop stop-color="#5dabb1"/><stop offset="1" stop-color="#144962"/></linearGradient>
+ <linearGradient id="wsGlow" x2="0" y2="1"><stop stop-color="#ffe3a7"/><stop offset="1" stop-color="#fff5d8" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#wsSky)" d="M0 0H720V400H0Z"/>
+<circle cx="450" cy="124" r="91" fill="#ffe1a9" opacity=".25"/><circle cx="450" cy="124" r="65" fill="#fff2c6"/>
+<g fill="#ffeed2" opacity=".64"><path d="M0 84H294L201 79Q171 50 143 64Q105 28 68 55L0 46ZM491 102H720V78L643 84Q599 55 565 92Z"/><path d="M300 59H384L356 55Q339 45 326 56Z"/></g>
+<path fill="#a39097" d="M0 153L84 112L141 149L231 115L277 141L312 132L379 164L418 159L463 177L525 143L560 150L671 107L720 86V204H0Z"/>
+<path fill="#657d90" d="M0 131L80 161L149 138L215 146L269 167L306 164L413 193H0ZM500 190L560 166L607 164L654 139L681 149L720 120V192Z"/>
+<path fill="url(#wsSea)" d="M0 188H720V400H0Z"/>
+<path class="wsGlint" fill="url(#wsGlow)" d="M420 188H493L475 193L511 197L460 201L490 207L452 211L506 215L477 222L526 227L481 233L515 242L471 246L549 253L482 257L539 267L493 279L560 290L484 301L557 317L372 320L414 304L342 298L400 283L373 279L417 270L349 263L415 254L382 246L428 237L370 231L413 225L390 218L432 212L396 205L433 199L407 194Z"/>
+<path d="M0 168L101 150L165 189L244 201L270 220L0 234ZM720 144L661 172L646 194L552 207L527 218L720 224Z" fill="#365364"/>
+<g transform="translate(118 0)"><path d="M-25 181L-13 91H14L26 181Z" fill="#fff5de"/><path d="M-13 93H0V175H-25Z" fill="#c7b7ab"/><path d="M-17 116H17L19 137H-20Z" fill="#cb503d"/><path fill="#21394c" d="M-20 93H20V85H14V65H20L0 50L-20 65H-14V85H-20ZM-6 178V154H6V178Z"/><path fill="#ffeeb0" d="M-10 68H-2V83H-10ZM2 68H10V83H2Z"/><path stroke="#21394c" stroke-width="3" d="M0 60V36"/></g>
+<path fill="#223747" d="M0 139L51 155L64 173L151 170L187 204L203 209L210 231L247 247L0 266Z"/><path fill="#45666a" d="M0 129L68 154L138 160L173 178L196 205L123 186L87 195L44 180L0 182Z"/>
+<g stroke="#f5e5c4" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M197 230h74m-55 7h93m-19-25h45m190 24h83m-58 13h122m-455 29h64m75-7h50m127 30h53M56 287h117m130 42h145m-240-26h133m-38 48h146M40 362h101"/></g>
+<g class="wsSail"><path d="M366 157V264" stroke="#223747" stroke-width="3"/><path fill="#fff1cf" d="M361 167Q330 205 301 251L361 248ZM372 183L406 248H373Z"/><path fill="#dd6040" d="M366 157V170L338 161Z"/><path d="M297 256H416L393 272H311Z" fill="#223747"/><path d="M295 277H402L366 282L390 286H326L354 281Z" fill="#265268" opacity=".72"/></g>
+<g fill="none" stroke="#273f51" stroke-width="3" stroke-linecap="round"><path d="M251 69Q264 67 273 77Q280 64 295 63M297 95Q306 93 313 100Q318 91 327 91M221 91Q226 89 233 96Q236 89 244 87"/></g>
+<path d="M720 250L539 287L492 337L263 400H720Z" fill="#203d50"/>
+<g stroke="#f1be8c" stroke-width="7" stroke-linejoin="round"><path fill="#82ccc1" d="M720 261L533 300L684 324L749 301Z"/><path fill="#e68d76" d="M533 300L452 354L579 373L684 324Z"/><path fill="#bc6472" d="M452 354L278 406L507 413L579 373Z"/><path fill="#ffd097" d="M684 324L507 413L748 412V301Z"/></g>
+<path fill="#18364a" d="M0 288L70 302L123 346L201 366L245 400H0Z"/><path fill="#345d5f" d="M0 278L95 307L140 344L66 320L0 329Z"/>
+</svg>

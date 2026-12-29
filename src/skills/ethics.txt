@@ -1,0 +1,94 @@
+# reasoning|Claims and moral arguments|argument|Split an argument into fact, standard and conclusion again|Find the form of a complex argument > logic#syntax
+Which statement is normative and not|1|recall|3=Any sentence that contains the word “fair” is believed to be normative.
+What follows from the fact that|1|explain|1=The law is believed to decide what is right.
+What is David Hume’s point about|2|recall|1=The gap between facts and duties is read as a rejection of facts.
+“This custom is very old, so|2|interpret|1=A further fact is chosen, although the argument lacks a standard.
+Two people accept the same moral|2|interpret|2=Every moral disagreement is believed to be a disagreement about whether morality exists.
+An argument is valid. What does|1|recall|1=A valid argument is believed to have a true conclusion.
+Someone defends an act by saying|1|judge|3=Brevity is believed to be the fault.
+Sort the statements into descriptive and|1|recall|A sentence about slavery is believed to be normative because slavery is wrong.
+Put the parts of this argument|1|apply|The moral premise is believed to be the conclusion.
+The claim that no “ought” follows|1|recall|The claim is credited to Kant.
+One sentence of this argument states|1|interpret|The conclusion is taken for the premise, because both contain a judgment.
+Which arguments are valid as they|2|judge|An argument is believed to be valid when one agrees with its conclusion.
+“Tigers are natural hunters, so keeping|2|interpret|A further fact about tigers is offered as the missing premise.
+# cases|Testing principles on cases|cases|Change one detail of a case and judge it again|Compare rival explanations in the same way > knowing#rivals
+What does a counterexample to a|1|recall|1=A counterexample is confused with an unpopular result.
+What does John Rawls call reflective|2|recall|1=Agreement between people is confused with agreement between principles and cases.
+Why are moral intuitions treated as|2|explain|1=What can be mistaken is believed to be always mistaken.
+Why is it useful to state|2|explain|1=Giving a reason is believed to guarantee agreement.
+A principle gives a verdict that|2|judge|A principle is believed to be finished after one hard case.
+John Rawls’s name for a state|1|recall|The balance is confused with a compromise between people.
+Take the principle “Always follow the|3|design|The case is rejected as unlikely, although a principle claims to hold in every case.
+Put the steps for a hard|1|apply|A theory is chosen first and the facts are collected to fit it.
+# consequences|Judging by results|consequences|Add up the well-being for each option again|Work out expected values > probability#random
+According to classical utilitarianism, which act|1|recall|1=Utilitarianism is confused with selfishness.
+How does rule utilitarianism differ from|2|recall|1=A theory with rules is believed to ignore results.
+Which objection is raised by the|2|interpret|1=The objection is believed to concern counting.
+Match each theory with what it|1|recall|Kantian ethics and rule utilitarianism are exchanged, because both speak of rules for everyone.
+Which are recognized strengths of utilitarianism?|2|judge|Utilitarianism is believed to forbid every lie, because lies often do harm.
+A hospital can pay for one|1|calculate|The number of patients is believed to be the only possible measure of good results.
+The numbers show how much each|2|calculate|The option without a loser is believed to be the utilitarian choice.
+# duties|Duties and respect|duties|Ask again what happens if everyone acts on the same principle|Compare moral and legal rights > rights#bundle
+Kant asks whether you could will|2|interpret|1=Kant’s test is believed to be about profit.
+What does Kant’s formula of humanity|2|recall|1=The word “merely” is overlooked.
+What distinguishes deontological theories from consequentialist|1|recall|1=A theory with duties before results is believed to have no rules.
+The word for ethical theories based|1|recall|The word for duty is confused with that for goals, teleology.
+Kant’s name for a moral command|1|recall|The categorical imperative is confused with the hypothetical one.
+Sort each act by whether it|1|apply|Every use of another person’s work is believed to be a use merely as a means.
+Which plans defeat themselves if everybody|3|judge|A plan that merely becomes useless when all follow it is believed to be wrong for that reason.
+# character|Character and care|character|Describe the two faults around a virtue again|Look at how a habit forms > mind#plasticity
+What is the central question of|1|recall|1=The question about character is confused with the one about results.
+How does Aristotle describe courage?|1|recall|1=Courage is believed to be the absence of fear.
+Two people keep a promise, one|2|apply|1=The same result is believed to require the same judgment in every theory.
+What do defenders of an ethics|1|recall|1=Care is confused with an equal concern for all.
+Why is favoring a relative often|2|explain|2=Partiality is believed to be wrong in every role.
+Which criticism is often made of|2|recall|1=Equal counting is believed to neglect strangers.
+Match each virtue of Aristotle with|1|recall|The fault of too little and the fault of too much are taken from different virtues.
+Aristotle’s word for the practical wisdom|1|recall|Practical wisdom is confused with theoretical knowledge, sophia.
+Which authors are closely associated with|1|recall|Bentham and Kant are connected with care because both wrote about ethics.
+Does the role allow a person|1|judge|Partiality is believed to be always good or always bad.
+A friend shows you a novel|2|design|The middle is believed to be a mixture of truth and lie.
+# contract|Fair terms|contract|Compare the average with the lowest income again|Compare a sure gain with a risky one > decisions#risk
+What does Rawls’s veil of ignorance|2|recall|1=The veil is believed to hide all knowledge.
+Under Rawls’s difference principle, when are|2|recall|1=A higher average is believed to be enough.
+John Harsanyi also imagined choosing a|3|recall|1=Harsanyi’s conclusion is exchanged with that of Rawls.
+Five equal groups in a society|1|calculate|The middle income is given in place of the average.
+Three societies each consist of three|2|apply|The society with the highest average is believed to be the best one for the poorest.
+The imagined choice of principles without|1|recall|The veil is confused with the original position, the situation behind it.
+In each pair, the left bar|1|interpret|The society with the tallest bar is chosen.
+Two societies consist of three groups|1|calculate|The average and the lowest income are believed to rank societies in the same order.
+Rawls and Harsanyi both imagine that|3|explain|The difference is believed to lie in how selfish the choosers are.
+# conflict|Conflicts between duties|conflict|Ask again whether the harm is a means or a side effect|Weigh several goals at once > decisions#weights
+What is a prima facie duty|2|recall|1=The Latin phrase is believed to mean that the duty is an illusion.
+You break an appointment to help|2|apply|1=An outweighed duty is believed to disappear.
+Which condition belongs to the doctrine|3|recall|1=The doctrine is believed to cover only harm that nobody foresaw.
+Ross distinguishes several basic duties. Sort|1|apply|Reparation is confused with gratitude.
+Which conditions belong to the usual|2|recall|Foreseen harm is believed to be forbidden by the doctrine.
+Is the harm a means to|2|interpret|Every harm that was foreseen is believed to be a means.
+You promised a colleague not to|2|judge|One of the two duties is believed to have been no duty at all.
+# scope|Who counts|scope|Test each criterion on a hard case again|Ask what a mind can be aware of > mind#awareness
+Which feature did Jeremy Bentham take|1|recall|1=Reason is believed to be the test for all philosophers.
+What does Peter Singer use the|2|interpret|1=The example is read as advice about rescues.
+Someone says that only beings able|2|apply|2=The hardest case is believed to be a machine and not a human being.
+Match each criterion for moral standing|2|judge|One hard case is believed to be enough to show that a criterion is useless.
+Should animals be used to test|3|judge|The question is believed to be a question of facts alone or of feeling alone.
+# risk|Decisions under uncertainty|risk|Judge the decision and its result separately again|Follow the sums with random outcomes > probability#random
+A careful driver hits a child|2|judge|1=The better result is believed to prove the better decision.
+One plan saves 400 people for|1|calculate|3=The number for the good outcome is used without its probability.
+A rescue plan saves 50 people|1|calculate|The 50 people are counted as if the plan were certain.
+When people are blamed more because|1|recall|The term is believed to be moral risk.
+A defect appears in one heater|1|calculate|The two numbers are multiplied or divided the wrong way round.
+One plan saves 300 of 500|1|calculate|The plans are believed to be equal at a probability of one half.
+Is the driver blamed for the|1|judge|A decision without bad results is believed to have been good.
+# relativism|Moral disagreement|relativism|Separate the fact of disagreement from the conclusion again|See how customs change on contact > culture#contact
+Societies disagree about morality. Does it|2|judge|1=Disagreement is believed to show that there is no answer.
+Why is it hard for a|3|interpret|1=A demand for tolerance is taken for a description.
+Sort the claims into the descriptive|1|recall|The variety of customs is believed to be a moral rule.
+Do the two groups disagree about|2|interpret|Every dispute about a rule is believed to be a dispute about values.
+A visitor says: “Morality is only|3|judge|Pointing out the contradiction is believed to prove that one’s own morality is right.
+# practice|Ethics at work|transfer|List the facts, the people and the options again|See how one office limits another > checks#roles
+An engineer finds a rare safety|2|interpret|1=The legal limit is believed to settle the moral question.
+A safer part costs $2 for|1|calculate|The low price of one part is believed to be the cost of the whole decision.
+An engineer is told to leave|2|judge|The choice is believed to be only between silence and publicity.
+Your company wants to use cameras|3|design|Legality or efficiency is treated as the whole question.

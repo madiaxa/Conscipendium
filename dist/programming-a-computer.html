@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programming a Computer · Conscipendium</title>
+<meta name="description" content="Write machine code by hand, build two compilers and find out how loops, calls, arrays and memory really work.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/compiler.js"></script><meta name="dateCreated" content="2026-12-17"><meta name="dateModified" content="2026-12-26T07:06:08Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="compiler">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><span>Programs and compilers</span></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save lesson" title="Save lesson"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Programming a Computer</h1><div class="timing" data-minutes="115" data-words="14320">1 hr 55 min read · 14,320 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke-width="2.5" stroke="var(--ink)"><path d="M130 37L76 105M130 37L184 105M184 105L142 177M184 105L226 177" stroke="var(--neg)"/><circle cx="130" cy="37" r="21" fill="var(--red)" stroke="none"/><text x="130" y="44" font-family="Georgia" font-size="23" text-anchor="middle" fill="var(--paper)" stroke="none">+</text><circle cx="76" cy="105" r="21" fill="var(--ink)" stroke="none"/><text x="76" y="112" font-family="Georgia" font-size="23" text-anchor="middle" fill="var(--paper)" stroke="none">7</text><circle cx="184" cy="105" r="21" fill="var(--red)" stroke="none"/><text x="184" y="112" font-family="Georgia" font-size="23" text-anchor="middle" fill="var(--paper)" stroke="none">×</text><circle cx="142" cy="177" r="21" fill="var(--ink)" stroke="none"/><text x="142" y="184" font-family="Georgia" font-size="23" text-anchor="middle" fill="var(--paper)" stroke="none">x</text><circle cx="226" cy="177" r="21" fill="var(--ink)" stroke="none"/><text x="226" y="184" font-family="Georgia" font-size="23" text-anchor="middle" fill="var(--paper)" stroke="none">5</text><path d="M232 105H275L264 94M275 105L264 116" stroke="var(--red)"/><rect x="293" y="45" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="45" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="321" y="45" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="335" y="45" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="293" y="65" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="65" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="321" y="65" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="335" y="65" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="293" y="85" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="85" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="321" y="85" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="335" y="85" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="293" y="105" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="105" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="321" y="105" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="335" y="105" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="293" y="125" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="125" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="321" y="125" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="335" y="125" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="293" y="145" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="307" y="145" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="321" y="145" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="335" y="145" width="9" height="13" stroke="none" fill="var(--line)"/><rect x="293" y="165" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="307" y="165" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="321" y="165" width="9" height="13" stroke="none" fill="var(--neg)"/><rect x="335" y="165" width="9" height="13" stroke="none" fill="var(--neg)"/></g>
+</svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#computers-and-code">Computers and Code</a> / From text to program · Page 1 of 4</span><a href="paths.html#compiler">Show on its path</a><span class="pathStudy">Study time with the experiments: about 2 hr 50 min</span><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav><details class="pathPrep"><summary>Background and review</summary><p><strong>Review a section</strong> · <a href="processing-unit.html#instructions">Running a program</a></p></details>
+<p class="lead">You type <code>return x * 5 + 7;</code>. A processor receives a sequence of numbers. Who decided where to keep x, which operation comes first and what those numbers mean?</p>
+<p class="note">You need whole-number arithmetic and some patience with small steps. No programming experience is assumed. <a href="processing-unit.html#instructions">The Processing Unit</a> shows how a circuit carries out instructions. This lesson starts where that one ends and explains again what it uses. The processor, its instruction codes and both small languages are invented for teaching.</p>
+<p>At the end you will be able to follow a line of a program down to the machine words that carry it out, write such words by hand, and explain what a <a class="termLink" title="Glossary · Compiler" href="glossary-compiler.html">compiler</a> must keep and what it may change. On the way you will read two complete compilers in JavaScript, run them on this page and spoil one of them on purpose to see how such faults are found.</p>
+</section>
+<article>
+<section id="program" data-name="Programs as changes of state" data-group="Programs and machines"><h2>Programs as changes of state</h2>
+<p>Two glasses stand on a table, one with milk and one with juice. You want to exchange the drinks. Pouring one into the other does not help. You need a third glass. A program that exchanges two numbers has the same problem, and it shows most of what a program is.</p>
+<p>Give the two numbers names. A name that stands for a place where a value is kept is a <strong>variable</strong>. Suppose a holds 3 and b holds 8. The values that all variables have at one moment are the <strong>state</strong> of the program. A <strong>statement</strong> such as <code>a = b</code> changes the state. It copies the value of b into a, and the old value of a is gone. The sign = is an order here, not a claim. In algebra <code>a = a + 1</code> can never be true. In a program it means “take the value of a, add 1 and put the result back into a.”</p>
+<p>The machine carries out one statement after another and looks only at the present state. It does not know what you intend. So read a program as the machine does: write down the state, apply one statement, write down the new state.</p>
+<div class="lab pad" id="experiment-exchange-two-values"><h3>Exchange two values</h3><p class="guide">Which of the three programs exchange a and b? Decide before you step through them.</p><div class="bank" id="cySwapPick"></div><svg class="plot xp" id="cySwap" viewBox="0 0 620 220" role="img" aria-label="The statements of a short program beside the values of its variables"></svg><div class="run"><button class="primary" id="cySwapStep">Carry out the next statement</button><button class="secondary" id="cySwapBack">Start again</button></div><div class="valueBox" id="cySwapRead" role="status"></div></div>
+<p>The first program looks like a sentence that describes the goal: a becomes b, and b becomes a. It fails because the second statement does not see the state from the beginning. By then both variables hold 8. The third name saves the value that would be lost. The version with arithmetic needs no third name, because the sum still contains both numbers. It is harder to read and gains nothing on most machines.</p>
+<p>Three kinds of building blocks are enough for every program in this lesson. A <em>sequence</em> does one thing after another. A <em>choice</em> does one of two things, depending on the state. A <em>loop</em> repeats something as long as a condition holds. The next sections build all three from numbers in a memory.</p>
+<details><summary><span>The state is a = 5 and b = 2. What is it after a = a + b, then b = a, then a = a + b?</span></summary><p>First a becomes 7. Then b becomes 7. Then a becomes 14. The final state is a = 14 and b = 7.</p></details>
+</section>
+<section id="memory" data-name="One byte with several meanings"><h2>One byte with several meanings</h2>
+<p>A variable needs a place. The memory of a computer is a long row of numbered cells. In our machine there are 256 cells, and the number of a cell is its <strong>address</strong>. Each cell holds one <strong>byte</strong>, eight binary digits. Each digit is 0 or 1, so a byte has 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256 possible patterns.</p>
+<p>Nothing in a cell says what its pattern stands for. Take the pattern 01001000. Read it as a whole number and it is 64 + 8 = 72. Under the character code <a href="https://www.rfc-editor.org/rfc/rfc0020">ASCII, published as RFC 20 in 1969</a>, it stands in column 4 and row 8, which is the letter H. As the first half of an instruction for our machine, it begins an addition.</p>
+<p>Writing long rows of binary digits invites mistakes. <strong>Hexadecimal</strong> notation uses sixteen digits, 0 to 9 and then A to F for ten to fifteen. One such digit stands for exactly four binary digits. The pattern 0100 1000 becomes 48, because 0100 is 4 and 1000 is 8. The value is 4 × 16 + 8 = 72, as before.</p>
+<div class="lab pad" id="experiment-two-bytes-four-readings"><h3>Two bytes, four readings</h3><p class="guide">The two bytes hold 72 and 105. Which reading will change most if you add 1 to the first byte? Decide, then move the slider.</p><div class="grid2" id="cyByteVars"></div><svg class="plot xp" id="cyBytes" viewBox="0 0 620 96" role="img" aria-label="Sixteen binary digits in two groups of eight"></svg><div class="valueBox" id="cyByteRead" role="status"></div><p class="note">The first reading puts the first byte in the higher place. Many processors store the lower byte first.</p></div>
+<p>One step of the first byte changes the single number by 256, because that byte stands in the place of the 256s. The same step changes a letter into the next one, and it can change one instruction into another. The pattern does not decide which reading is right. The program does, by the instructions that it uses on the cell.</p>
+<p>This is why programming languages attach a <a href="#types">type</a> to a value. It is also why instructions can be produced by a program at all. An instruction is a number in memory, and a program can calculate a number.</p>
+<details><summary><span>A byte holds 11111111. Is it 255 or −1?</span></summary><p>It can be either. As a whole number without a sign it is 255. In the usual code for signed numbers the first digit counts −128, so the pattern means −128 + 127 = −1. Adding 1 gives 00000000 in both readings, which is why one adding circuit serves both.</p></details>
+</section>
+<section id="loop" data-name="A loop in machine code"><h2>A loop in machine code</h2>
+<p>How do you add the numbers from 1 to 100 with a machine that can only add two numbers at a time? You could write a hundred additions. But if the 100 becomes 200, you have to write another program. A loop writes the addition once and lets the machine come back to it.</p>
+<p>Our machine has four <strong>registers</strong>, R0 to R3. A register is a cell inside the processor that instructions can use directly. The memory has 256 cells, written with brackets, so [32] means the content of cell 32. The program lies in a memory of its own, as a list of <strong>words</strong> numbered from 0. The <strong>program counter</strong> holds the number of the next word. After each instruction it has grown by one, unless the instruction was a jump.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Instructions of the teaching machine"><table><tr><th>Code</th><th>Instruction</th><th>Effect</th></tr><tr><td>1</td><td>LDI d, k</td><td>Put the number k into register d</td></tr><tr><td>2</td><td>MOV d, s</td><td>Copy register s into d</td></tr><tr><td>3</td><td>SHL d, k</td><td>Shift d left by k binary places, which multiplies it by 2 each time</td></tr><tr><td>4</td><td>ADD d, s</td><td>Add register s to d</td></tr><tr><td>5</td><td>ADDI d, k</td><td>Add the number k to d</td></tr><tr><td>6</td><td>ST s, [k]</td><td>Store register s in cell k</td></tr><tr><td>7</td><td>LD d, [k]</td><td>Load cell k into d</td></tr><tr><td>8</td><td>MUL d, s</td><td>Multiply d by register s</td></tr><tr><td>9</td><td>SUB d, s</td><td>Subtract register s from d</td></tr><tr><td>A</td><td>JMP k</td><td>Continue at word k</td></tr><tr><td>B</td><td>JNZ d, k</td><td>Continue at word k if d is not zero</td></tr><tr><td>C</td><td>LT d, s</td><td>Put 1 into d if d was less than register s, and 0 if not</td></tr><tr><td>F</td><td>HALT</td><td>Stop</td></tr></table></div>
+<p>All results are kept to one byte. 255 + 1 gives 0, as the last digit of a counter does when it turns over. This has a useful side: adding 255 is the same as subtracting 1, because it goes once around the dial of 256 positions and stops one short.</p>
+<h3>Pack a word</h3>
+<p>Each instruction becomes one word of 16 binary digits. From left to right it uses four digits for the action, two for the register d, two for the register s and eight for the number k. An unused field is zero. To encode ADD R1, R0, write <code>0100 01 00 00000000</code>. Regroup in fours to obtain <code>0100 0100 0000 0000</code>, which is 4400 in hexadecimal. Equivalently, multiply the action by 4,096, d by 1,024 and s by 256, then add k.</p>
+<h3>Count down and add</h3>
+<p>A test operator puts the number n into cell 0 before the run and looks for the answer in cell 32. Start with the sum 0. Add n, then n − 1, and so on until n is zero.</p>
+<pre class="labTrace">0  7000   LD   R0, [0]      R0 is n&#10;1  1400   LDI  R1, 0        R1 is the sum&#10;2  A005   JMP  5           test before the first addition&#10;3  4400   ADD  R1, R0      the body of the loop&#10;4  50FF   ADDI R0, 255     subtract 1&#10;5  B003   JNZ  R0, 3       back to the body unless n is 0&#10;6  6120   ST   R1, [32]&#10;7  F000   HALT</pre>
+<p>Follow it for n = 3. Each row shows the registers when the machine arrives at word 5.</p>
+<table><tr><th>Arrival at word 5</th><th>R0</th><th>R1</th><th>What JNZ does</th></tr><tr><td>First</td><td>3</td><td>0</td><td>goes to 3</td></tr><tr><td>Second</td><td>2</td><td>3</td><td>goes to 3</td></tr><tr><td>Third</td><td>1</td><td>5</td><td>goes to 3</td></tr><tr><td>Fourth</td><td>0</td><td>6</td><td>continues with 6</td></tr></table>
+<p>The answer is 6 = 3 + 2 + 1. The program has 8 words, and this run carries out 15 instructions: three before the loop, three rounds of three, one last test and the two at the end. A short program can describe a long run. That is the point of a loop, and also the reason why nobody can see how long a program runs from its length.</p>
+<p>Why does the program jump to the test first? If n is 0 there is nothing to add. Without the jump, the loop would subtract 1 from 0, arrive at 255 and add another 255 numbers. Mistakes like this one hide at the edges: zero, one, the largest value. Try those first.</p>
+<div class="lab pad" id="experiment-write-a-machine-program"><h3>Write a machine program</h3><p class="guide">For which input does the first program give a wrong sum for the first time? Remember that one byte ends at 255. Then try the two tasks.</p><div class="bank" id="cyAsmPick"></div><p id="cyAsmGoal"></p><label for="cyAsmText">Program, one instruction on each line</label><textarea id="cyAsmText" class="lessonSource" rows="11" maxlength="3000" spellcheck="false" autocapitalize="none"></textarea><p class="note" id="cyAsmLabels" role="status"></p><div id="cyAsmInput"></div><div class="run"><button class="primary" id="cyAsmStep">Step</button><button class="secondary" id="cyAsmRun">Run to halt</button><button class="secondary" id="cyAsmReset">Restart</button><button class="secondary" id="cyAsmTest">Test all 256 inputs</button></div><pre class="labTrace" id="cyAsmList" tabindex="0" aria-label="Words of the program with the next one marked"></pre><div class="valueBox" id="cyAsmRead" role="status"></div><p class="note">Text after # is a remark for the reader. A word before a colon names the place where it stands, as <a href="#assembler">the section on assemblers</a> explains. A run stops after 20,000 instructions.</p></div>
+<p>The sum for n = 22 is 253. For n = 23 it is 276, which does not fit, and the machine keeps 276 − 256 = 20. The program does exactly what it says, and the answer is still not the sum. Whether that counts as a fault depends on what was promised. The word <em><a class="termLink" title="Glossary · Modular arithmetic" href="glossary-modular.html">modulo</a></em> in a promise such as “the sum modulo 256” makes the same program correct.</p>
+<details><summary>One solution for each task</summary><p>For the smaller of n and 50, put these lines in place of the blank one: <code>MOV R1, R0</code>, <code>LT R1, R2</code>, <code>JNZ R1, done</code>, <code>MOV R0, R2</code>. Then write <code>done:</code> in front of the ST. The copy matters, because LT replaces the number that it compares.</p><p>For n × n, keep n in R0, a counter in R1 and the sum in R2. Write <code>MOV R1, R0</code>, <code>LDI R2, 0</code>, <code>JMP test</code>, then <code>again: ADD R2, R0</code>, <code>ADDI R1, 255</code>, <code>test: JNZ R1, again</code> and <code>ST R2, [32]</code>.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/machine">Practice · Programs, memory and loops</a><a href="topics.html#maze-search">Try · Search a maze</a></nav></section>
+<section id="invariant" data-name="A reason that a loop is right"><h2>A reason that a loop is right</h2>
+<p>The sum program gave 6 for n = 3. Does it work for every n? Trying all 256 inputs is possible here. With two inputs of 64 binary digits each, it would not be possible in the lifetime of the universe. We need a reason that covers all rounds at once.</p>
+<p>Look again at the table of arrivals. The registers change in every round, but something stays the same. The numbers already added, plus the numbers still to come, make the whole sum. Write S(k) for 1 + 2 + … + k. Then at each arrival</p>
+<div class="eq">R1 + S(R0) = S(n)</div>
+<p>Check it for n = 3: 0 + 6, then 3 + 3, then 5 + 1, then 6 + 0. A statement that is true at every arrival at the same point of a loop is a <strong><a class="termLink" title="Glossary · Loop invariant" href="glossary-loop-invariant.html">loop invariant</a></strong>. It gives a proof in three steps.</p>
+<ol><li><strong>It holds at the start.</strong> R1 is 0 and R0 is n, so the left side is S(n).</li><li><strong>One round keeps it.</strong> The round moves the number R0 from the part still to come into R1. Since S(R0) = R0 + S(R0 − 1), the total does not change.</li><li><strong>At the end it gives the answer.</strong> The loop ends when R0 is 0. S(0) is 0, so R1 = S(n).</li></ol>
+<p>Tony Hoare turned this kind of argument into a rule in <a href="https://personal.utdallas.edu/~hamlen/cs6371sp20/hoare.pdf">“An Axiomatic Basis for Computer Programming” (1969)</a>. If the body of a loop keeps an assertion true, then after the loop the assertion still holds and the condition of the loop is false. He also pointed out what the rule does not show: that the loop ever ends.</p>
+<p>For that you need a second argument. Find a whole number that gets smaller in every round and cannot pass zero. Here it is R0. It starts at n and loses 1 each time, so it reaches 0 after n rounds. Now suppose the loop subtracted 2 instead. From 3 it would go to 1, then past zero to 255, then 253 and on through all odd numbers. It never meets 0. The invariant would be of no use, because the end never comes.</p>
+<details><summary><span>A program multiplies a by b with repeated addition: p = 0, c = b, and while c is not 0, p = p + a and c = c − 1. Find an invariant.</span></summary><p>p + a × c = a × b. At the start p is 0 and c is b. Each round moves one a from the second part to the first. When c is 0, p = a × b. The counter c falls by 1 each time, so the loop ends.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/invariants">Practice · Loop invariants</a></nav></section>
+<section id="assembler" data-name="An assembler in two passes"><h2>An assembler in two passes</h2>
+<p>Insert one instruction at the top of the sum program and every later word moves down by one. JMP 5 should now read JMP 6, and JNZ R0, 3 should read JNZ R0, 4. Miss one of them and the program jumps into the wrong place. In a program of thousands of words, a small change becomes an afternoon of counting.</p>
+<p>Let a program do the counting. Write a short name for each action, and put a name of your own, called a <strong>label</strong>, in front of a line that others jump to. A program that turns such text into machine words is an <strong><a class="termLink" title="Glossary · Assembler" href="glossary-assembler.html">assembler</a></strong>.</p>
+<pre class="labTrace">        LD   R0, [0]&#10;        LDI  R1, 0&#10;        JMP  test&#10;again:  ADD  R1, R0&#10;        ADDI R0, 255&#10;test:   JNZ  R0, again&#10;        ST   R1, [32]&#10;        HALT</pre>
+<p>There is a difficulty. The assembler reads <code>JMP test</code> in the third line, and the label test comes three lines later. It cannot know the address yet. The usual answer is to read the text twice.</p>
+<ol><li><strong>Pass 1 counts.</strong> Every instruction takes one word, so the assembler counts words and writes down where each label stands: again = 3, test = 5.</li><li><strong>Pass 2 translates.</strong> Now every name has a number. JMP test becomes A005 and JNZ R0, again becomes B003.</li></ol>
+<p>The list of names with their addresses is a <strong>symbol table</strong>. You will meet it again in <a href="#meaning">the compiler</a> and in <a href="#linking">the linker</a>. The experiment above contains this assembler, and its complete text stands at the start of <a href="#larger">the second listing</a>.</p>
+<p>An assembler saves labor, but it does not think for you. You still decide which register holds what, and each line is still one instruction of one particular machine. A program for another processor has to be written again from the beginning.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/assembly">Practice · Assembly and jumps</a><a href="topics.html#pocket-processor">Try · A pocket processor</a></nav></section>
+<section id="history" data-name="From machine code to compilers"><h2>From machine code to compilers</h2>
+<p>An assembler takes over the counting. Could a program also take over the thinking, and choose the instructions itself? In the early 1950s many people who knew computers well doubted it.</p>
+<p>In 1952 Grace Hopper completed a system called A-0. As she described it in <a href="https://fermatslibrary.com/s/the-education-of-a-computer">“The Education of a Computer” (1952)</a>, it looked up finished routines in a library, copied them into one program and adjusted their addresses. Today we would call much of that <a href="#linking">linking</a>.</p>
+<p>In 1957 a team at IBM led by John Backus presented FORTRAN, whose name stands for <em>formula translation</em>. <a href="https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf">Their report</a> tells of a job written in 47 FORTRAN statements, from which the compiler produced about 1,000 instructions. The programmer judged that writing them by hand might have taken three days and would not have made the program noticeably faster. That last point mattered. Machine time was expensive, and a convenient language with slow results would have found few users. So the first FORTRAN compiler already contained a serious optimizer. The report counts 18 years of work by one person, spread over a team and two and a half years.</p>
+<p>Soon afterward Backus and Peter Naur described the grammar of the language ALGOL with written rules. Our own grammar uses a relative of that notation. A description that is exact enough for a person can also be read by a program. <strong>Parser generators</strong> such as Yacc, from the 1970s, turn a list of grammar rules into a parser.</p>
+<h3>A compiler written in its own language</h3>
+<p>Many compilers are written in the language that they translate. How can the first one start? Write a small compiler for a small part of the language, using another tool. Then write a better compiler in that small part and translate it with the first. The better one can now translate its own source. This is <strong>bootstrapping</strong>.</p>
+<p>In <a href="https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf">a lecture printed in 1984</a>, Ken Thompson pointed out a disturbing consequence. A compiler could be altered so that it inserts a secret entrance into one program, and also inserts the same trick whenever it compiles a compiler. The trick could then disappear from every source file and survive in the translated one. Reading the source is therefore not a complete proof of what a program does. One defense is to build the compiler through two independent routes and compare the results byte by byte, as <a href="https://arxiv.org/abs/1004.5534">David A. Wheeler (2009)</a> worked out in detail.</p>
+</section>
+<section id="contract" data-name="Specify a language you can test" data-group="From text to meaning"><h2>Specify a language you can test</h2>
+<p>Imagine a sensor sending one number from 0 through 255. An eight-bit group, or byte, can hold exactly those 256 possibilities. Our program must leave one byte in memory location 32 for the display. As in <a href="#loop">the machine programs</a>, the input is placed in location 0 just before each run. This lets one translation work on many readings.</p>
+<pre>let x = input;&#10;return x * 5 + 7;</pre>
+<p>Read the first line as “give the current input the name x.” An equals sign here introduces a name once. The second line specifies the output. A semicolon ends each statement. Use zero or more definitions and exactly one final return. Names consist of lowercase English letters. The words <code>let</code> and <code>return</code> have special jobs and <code>input</code> already has a value. There is only one region of visible names, called a scope.</p>
+<p>The only kind of value, or type, is an unsigned byte. A written number must fit. Results wrap around like a dial with 256 positions. Thus <code>255 + 2</code> gives 1, while writing <code>257</code> is an error. If input is 13 we expect 72. If it is 50 we expect 1. Writing down these decisions first gives us a way to detect a bad translation.</p>
+</section>
+<section id="scanner" data-name="The scanner"><h2>The scanner</h2>
+<p>Reading 13 as two instructions would spoil the answer. A scanner, also called a lexer, starts at the next unread character and consumes a whole run of digits or letters. It skips spaces and line breaks, takes punctuation one symbol at a time and stops on anything else. A recognized unit is a <strong>token</strong>. Keep its spelling and starting position together so a later error can point back to the source.</p>
+<p>Follow <code>let rate=13;</code>. The five tokens are <code>let</code>, <code>rate</code>, <code>=</code>, <code>13</code> and <code>;</code>. The r starts at position 5, counting from 1. Classify reserved words only after scanning the entire run. Otherwise <code>letter</code> might become <code>let</code> and <code>ter</code>. Add a special END token that no lowercase name can impersonate.</p>
+<p>In the listing, <code>^</code> anchors each matching pattern at the current position, square brackets describe a set of possible characters and <code>+</code> after a set means one or more. Every successful pass advances. Skipping an unknown character could silently turn a malformed program into another calculation.</p>
+</section>
+<section id="automaton" data-name="The state machine inside a scanner"><h2>The state machine inside a scanner</h2>
+<p>A scanner needs very little memory. While it reads <code>rate</code>, it must know that it is inside a word. It does not have to remember the letters in order to decide what comes next. A machine with a fixed number of situations, called <strong>states</strong>, is enough. Each character selects the next state.</p>
+<table><tr><th>State</th><th>Letter</th><th>Digit</th><th>Space</th><th>Punctuation</th></tr><tr><td>START</td><td>go to WORD</td><td>go to NUMBER</td><td>stay</td><td>finish a symbol</td></tr><tr><td>WORD</td><td>stay</td><td>finish the word, go to NUMBER</td><td>finish the word</td><td>finish the word, then the symbol</td></tr><tr><td>NUMBER</td><td>finish the number, go to WORD</td><td>stay</td><td>finish the number</td><td>finish the number, then the symbol</td></tr></table>
+<p>The machine always takes the longest piece that it can. This rule is called <strong>maximal munch</strong>. It makes <code>letter</code> one name and <code>130</code> one number.</p>
+<p>Look at the row for NUMBER. In this language, <code>5x</code> is two tokens, a number and a name. The scanner accepts them and the parser then complains, because it expects an operator between them. Many languages reject such a spelling already in the scanner, which gives a clearer message.</p>
+<div class="lab pad" id="experiment-states-of-a-scanner"><h3>States of a scanner</h3><p>Predict how many tokens the text gives. Then change it. Try a word next to a number, and a character that the language does not know.</p><label class="field" for="cxScanText">Text to scan <input id="cxScanText" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" value="let rate=13;"></label><pre class="labTrace" id="cxScanLog" data-xp="1" tabindex="0" aria-label="State after each character"></pre><div class="valueBox" id="cxScanRead" role="status"></div></div>
+<p>Such a machine has a limit. It cannot check whether parentheses match, because the depth can grow without end and the number of states cannot. This is why a scanner is followed by a parser. <a href="linguistics-i.html#automata">Mathematical and Computational Linguistics I</a> proves the limit.</p>
+</section>
+<section id="grammar" data-name="Recover the calculation"><h2>Recover the calculation</h2>
+<p>Should <code>2 + 3 * 4</code> produce 20 or 14? The scanner preserves order but cannot decide grouping. Write down rules, a <strong>grammar</strong>. Read each arrow as “can consist of,” a vertical line as “or” and braces as “repeat zero or more times.” Quoted punctuation must occur in the source.</p>
+<pre>program → { "let" name "=" sum ";" } "return" sum ";" END&#10;sum     → product { "+" product }&#10;product → atom { "*" atom }&#10;atom    → number | name | "(" sum ")"</pre>
+<p>A parser follows these rules. Give each rule a function. Keep a shared finger on the next token. Looking leaves the finger still. Taking a matching token advances it, and a mismatch reports what should have been there. This way of matching one rule by calling functions for its children is <a class="termLink" title="Glossary · Recursion" href="glossary-recursion.html">recursive</a> descent.</p>
+<p>Follow the finger. The first product takes 2 and stops at +. The sum takes + and requests a whole second product. That function consumes 3, *, 4 before it returns. Now + has two children, 2 and the product. Multiplication binds more tightly because it is completed inside a request for a product. Parentheses start a fresh sum and require a matching closing mark.</p>
+<p>The resulting <strong>abstract syntax tree</strong> keeps the operations and their children. We can discard the parentheses because the shape now carries their meaning. In <code>(2 + 3) * 4</code> the top operation changes to multiplication. For repeated plus signs the loop grows the left child first. That choice matters when extending the language to subtraction.</p>
+<div class="lab pad" id="experiment-draw-the-tree-of-an-expression"><h3>Draw the tree of an expression</h3><p class="guide">Which operation will stand at the top of 2 + 3 * (4 + 5)? Decide, then type it. The small numbers show the order in which the values become known.</p><label class="field" for="cyTreeText">Expression <input id="cyTreeText" maxlength="60" autocomplete="off" autocapitalize="none" spellcheck="false" value="2 + 3 * 4"></label><svg class="plot xp" id="cyTree" viewBox="0 0 620 200" role="img" aria-label="Syntax tree of the expression"></svg><div class="valueBox" id="cyTreeRead" role="status"></div><p class="note">The scanner and the parser of the listing below do the work. The drawing writes “in” for input.</p></div>
+<details><summary><span>Why insist on END after the final semicolon?</span></summary><p>Without it a parser could accept the first return and silently ignore a second one. A successful parse should account for the whole input.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/syntax">Practice · Scanning and parsing</a></nav></section>
+<section id="postfix" data-name="Postfix code and a stack machine"><h2>Postfix code and a stack machine</h2>
+<p>There is another way to write a calculation without parentheses. Put each operator after its two values. Then <code>2 + 3 * 4</code> becomes <code>2 3 4 * +</code>, and <code>(2 + 3) * 4</code> becomes <code>2 3 + 4 *</code>. This is <strong>postfix</strong> notation.</p>
+<p>You can obtain it from the tree. For each operation, first write the left side, then the right side, then the operator. This order of visiting is called <em>postorder</em>. It is the order in which our compiler produces instructions.</p>
+<p>A <strong>stack machine</strong> runs the result directly. A stack is a pile on which you add and remove only at the top. A number is put on the pile. An operator takes two values from the top and puts back the answer. When the text ends, one value remains.</p>
+<div class="lab pad" id="experiment-a-stack-at-work"><h3>A stack at work</h3><p>Before each step, say what will lie on top.</p><div class="bank" id="cxStackPick"></div><svg class="plot xp" id="cxStack" viewBox="0 0 620 260" role="img" aria-label="Postfix code with a marker and the pile of values"></svg><div class="run"><button class="primary" id="cxStackStep">Next symbol</button><button class="secondary" id="cxStackBack">Start again</button></div><div class="valueBox" id="cxStackRead" role="status"></div></div>
+<p>The pile grows as deep as the calculation needs. For <code>1 + (2 + (3 + 4))</code> it reaches four values. For <code>((1 + 2) + 3) + 4</code> two are enough. Our register machine has the same need. It uses temporary memory cells where the stack machine uses its pile.</p>
+<p>Stack code is easy to produce and does not depend on the number of registers. <a href="https://docs.oracle.com/javase/specs/jvms/se24/html/jvms-2.html">The Java virtual machine</a> and <a href="https://w3.org/TR/wasm-core-2">WebAssembly</a> both use it. A second translator then turns it into code for the actual processor.</p>
+<h3>Two trees for one sentence</h3>
+<p>Suppose we had written the grammar as <code>sum → sum "+" sum</code>. It accepts the same programs. For <code>9 - 3 - 2</code>, with minus in place of plus, it allows two trees. One gives (9 − 3) − 2 = 4. The other gives 9 − (3 − 2) = 8. A grammar that allows two trees for one text is <strong>ambiguous</strong>. Natural languages live with ambiguity. A programming language must remove it, either by a careful grammar, as ours, or by an extra rule.</p>
+<p>A famous case is the <em>dangling else</em>. In <code>if a if b x else y</code>, does the else belong to the first if or the second? Most languages attach it to the nearest one. A reader who is misled by the indentation will see a different program from the one the machine runs.</p>
+<details><summary><span>What is the postfix form of (1 + 2) * (3 + 4), and how deep does the pile get?</span></summary><p>1 2 + 3 4 + *. The pile holds 1 and 2, then 3, then 3, 3 and 4, then 3 and 7, and finally 21. Its greatest depth is three.</p></details>
+<p class="caseHere"><a href="setun-computer.html"><b>Case study · The Setun and the Setun-70</b> <span>Why a computer was built around two stacks</span></a></p><nav class="studyLinks" aria-label="Practice and explore"><a href="introduction-to-rust.html">Apply · Introduction to Rust</a><a href="setun-computer.html">Case · The Setun and the Setun-70</a></nav></section>
+<section id="meaning" data-name="Find the value behind each name"><h2>Find the value behind each name</h2>
+<p>A tree for <code>return missing + 1;</code> is perfectly well formed. Which memory cell should supply missing? The next pass checks meaning. Keep a table that associates each declared name with a location. Begin with input at 0. Resolve the right side of a definition before inserting its name. This rejects <code>let n = n + 1;</code> when no n exists. Reject a second definition too.</p>
+<p>Give x the first free persistent location, 33. Replace every use with a read from that location. Our two lines now say “copy [0] into [33]” and “store (([33] × 5) + 7) in [32].” Brackets mean the contents of a location. This intermediate representation, or IR, separates the rules for names from the details of the processor.</p>
+<p>In a larger language, entering a block can push a fresh table and leaving it can remove that table. Look from the innermost table outward. Check argument counts and types at calls. If text and numbers are distinct, decide whether adding them is an error or an explicit conversion. Generating code before making that decision leaves the machine guessing.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/checking">Practice · Names and types</a></nav></section>
+<section id="types" data-name="Types and early error detection"><h2>Types and early error detection</h2>
+<p>Our language has one type, so every operation fits every value. Add a second type, text, and new questions arise. What should <code>"2" + 3</code> mean? JavaScript converts the number and gives the text “23.” Python stops with an error while the program runs. Java converts to text as JavaScript does, and it refuses <code>"2" * 3</code> before the program starts.</p>
+<p>A <strong>type</strong> is a set of values together with the operations that make sense for them. A type checker walks through the tree from the leaves upward. Each leaf has a known type. Each operation has a rule that says which types it accepts and which it gives.</p>
+<table><tr><th>Expression</th><th>Rule</th><th>Result</th></tr><tr><td>number + number</td><td>both sides must be numbers</td><td>number</td></tr><tr><td>number &lt; number</td><td>both sides must be numbers</td><td>truth value</td></tr><tr><td>if c then a else b</td><td>c must be a truth value, a and b must agree</td><td>the type of a</td></tr></table>
+<p>Work through <code>if 3 &lt; 5 then 1 else "no"</code>. The comparison gives a truth value, so the condition is fine. The branches have the types number and text. They disagree, and the checker rejects the program. The error is reported although this program would always take the first branch.</p>
+<p>That is the bargain of <strong>static checking</strong>. It finds errors before any run and for all inputs. In return it rejects some programs that would have worked. A language with <strong>dynamic checking</strong> tests the types of the actual values during the run. It accepts more programs and finds an error only on the path that is taken.</p>
+<p>Many languages do not ask the programmer to write every type. In <code>let x = 5</code> the checker concludes that x is a number. This is <strong>type inference</strong>.</p>
+</section>
+<section id="messages" data-name="Useful error messages"><h2>Useful error messages</h2>
+<p>Most people meet a compiler through its complaints. Compare two reports for the program <code>return (x + 5;</code>.</p>
+<table><tr><th>Report</th><th>What the reader learns</th></tr><tr><td>Syntax error</td><td>Something is wrong somewhere.</td></tr><tr><td>Expected ) at 14, found ;. The parenthesis at 8 is still open.</td><td>The place, the missing symbol and the likely cause.</td></tr></table>
+<p>The second report needs information that was collected much earlier. That is why each token carries its position, and why a tree should keep it. A good message names the place, says what was expected and what was found, and suggests a repair only when it is likely to be right.</p>
+<p>A compiler that stops at the first error is simple, as ours is. To report several, it must recover. A common method skips tokens until the next semicolon and continues there. The later reports may be consequences of the first error. Repair the first, then compile again.</p>
+</section>
+<section id="target" data-name="Turn a tree into instructions" data-group="From meaning to instructions"><h2>Turn a tree into instructions</h2>
+<p>A register is a small storage cell inside the processor. Our machine has four registers, and a tree may need more than four values at once. Reserve R0 for each expression’s answer and R1 for a saved operand. A compiler’s back end must select instructions and decide which live values, those still needed later, get scarce registers. Here is the contract for every recursive call. It leaves its result in R0 and preserves memory below its assigned temporary location.</p>
+<p>For a number, load it directly. For a name, load its byte from memory. For a pair, compute the left child, save R0 in a temporary location, and compute the right child using the next free location. Reload the left value into R1. Add or multiply R0 by R1. Reuse that temporary once the pair is complete. Saving a register value in memory to make room is called spilling.</p>
+<p>For <code>input + (2 * input)</code> the outer sum saves its left value at 33 when there are no definitions. The product needs 34 to save 2. Reusing 33 too early would give 2 + 26 instead of 13 + 26. Both supported operations allow operands to trade places. Subtraction would need the saved left operand first.</p>
+<h3>Write the words</h3>
+<p>The generator writes the same words that you packed by hand in <a href="#loop">the loop section</a>: four binary digits for the action, two for the destination d, two for the source s and eight for a number k. It uses LDI, LD, ST, ADD, MUL and HALT, and with shorter code also MOV, SHL and ADDI. It needs no jumps yet.</p>
+<p>ADD R0, R1 is <code>0100 00 01 00000000</code>, or <code>4100</code> in hexadecimal. The listing shifts fields left with <code>&lt;&lt;</code> and combines their nonoverlapping bits with <code>|</code>. Decoding shifts right with <code>&gt;&gt;&gt;</code> and keeps selected bits with <code>&amp;</code>. A mask of 3 keeps two low bits.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/generation">Practice · Generating code</a></nav></section>
+<section id="optimization" data-name="Remove work without changing answers"><h2>Remove work without changing answers</h2>
+<p>The machine can add 7 directly. It can also multiply a byte by five by saving a copy, shifting left twice to multiply by four, and adding the copy. With 13, R1 keeps 13 while R0 becomes 52, then 65, then 72. Even when a high bit falls away, both calculations leave the same remainder after division by 256. This argument relies on our wrap rule.</p>
+<p>An optimizer may also compute <code>2 * 3</code> at translation time. This is constant folding. A live sensor is unknown then. Do not replace it with today’s reading. The lab’s “Shorten code” setting folds literal pairs and uses the two instruction patterns above. Fewer words need not mean fewer clock cycles on a different machine.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/optimize">Practice · Optimization</a></nav></section>
+<section id="passes" data-name="Common optimizations"><h2>Common optimizations</h2>
+<p>Modern compilers run dozens of small rewriting steps, called <strong>passes</strong>. Each keeps the meaning and prepares the ground for others. Follow one example.</p>
+<pre>let a = input * 1;&#10;let b = 2 * 3;&#10;let c = a * b;&#10;let d = a * b;&#10;let e = c + 100;&#10;return c + d;</pre>
+<ol><li><strong>Algebraic simplification.</strong> Multiplying by 1 changes nothing, so a is the input.</li><li><strong>Constant folding</strong> gives b = 6. <strong>Constant propagation</strong> then replaces b by 6 wherever it is used.</li><li><strong>Common subexpression elimination.</strong> c and d are the same calculation. Do it once and use c twice.</li><li><strong>Dead code elimination.</strong> Nobody uses e, so it can go. After the earlier steps, a, b and d are not needed either.</li></ol>
+<p>What remains is <code>let c = input * 6; return c + c;</code>. A last step can see that this equals input × 12.</p>
+<p>The order matters. Before step 1 and 2 the compiler could not have known that so much was dead. Each pass creates chances for others, so some are run several times.</p>
+<table><tr><th>Technique</th><th>Idea</th><th>What can go wrong</th></tr><tr><td>Inlining</td><td>Copy a short function to the place of the call.</td><td>The program grows and may no longer fit the fast memory.</td></tr><tr><td>Loop-invariant motion</td><td>Move a calculation out of the loop if it gives the same value each time.</td><td>If the loop never runs, the calculation was not needed and may even fail.</td></tr><tr><td>Strength reduction</td><td>Replace a multiplication by cheaper shifts and additions.</td><td>On some processors the multiplication is no slower.</td></tr><tr><td>Vectorization</td><td>Handle several list elements with one instruction.</td><td>The elements must not depend on one another.</td></tr></table>
+<h3>The limits of a legal rewrite</h3>
+<p>An optimizer may change only what nobody can observe. With real numbers (a + b) + c equals a + (b + c). With the rounded numbers of a computer, it may not. In JavaScript, <code>(0.1 + 0.2) + 0.3</code> gives 0.6000000000000001 and <code>0.1 + (0.2 + 0.3)</code> gives 0.6. <a href="https://pages.stat.wisc.edu/~bwu62/771/goldberg1991.pdf">David Goldberg (1991)</a> warns that moving the parentheses can give a totally different answer. A compiler must not regroup them unless the programmer has allowed it.</p>
+<p>In our byte language, regrouping sums is always legal, because arithmetic with remainders has no rounding. The rules of the language decide what the optimizer may do.</p>
+</section>
+<section id="registers" data-name="Register allocation"><h2>Register allocation</h2>
+<p>A processor has few registers, often 16 or 32, and a program may use hundreds of values. Values that are needed at the same time must lie in different places. A value is <strong>live</strong> from the moment it is made until its last use.</p>
+<p>Draw a bar for each value over the time in which it is live. Two bars that overlap cannot share a register. Two that do not overlap can. The greatest number of bars at one moment tells you how many registers are needed.</p>
+<div class="lab pad" id="experiment-six-values-and-a-few-registers"><h3>Six values and a few registers</h3><p>Predict the smallest number of registers with which nothing goes to memory.</p><div id="cxRegVars"></div><svg class="plot xp" id="cxReg" viewBox="0 0 620 290" role="img" aria-label="Lifetimes of six values as bars, labeled with a register or with memory"></svg><div class="valueBox" id="cxRegRead" role="status"></div></div>
+<p>The lab uses a method called <strong>linear scan</strong>. It goes through the values in the order in which they begin. When a register becomes free, it is used again. When none is free, the value that is needed for the longest time is sent to memory. <a href="https://www.cse.iitm.ac.in/~krishna/cs3300/linearscan.pdf">Massimiliano Poletto and Vivek Sarkar (1999)</a> found that code made in this way was within 12% of the speed of the best method they compared, in all but two of their test programs.</p>
+<p>Another view draws a point for each value and joins two points if the values overlap. Now give each point a color so that joined points differ. Colors are registers. Finding the smallest number of colors for an arbitrary drawing is a hard problem in general, so compilers use good approximations.</p>
+<p>The second view helps with copies. If a statement only copies a into b, and the two are otherwise never alive together, merge their points into one. They then get the same register and the copy disappears. Too much merging makes the drawing harder to color, so compilers weigh the two against each other.</p>
+<details><summary><span>Three values all overlap one another, and a fourth overlaps only the first of them. How many registers are needed?</span></summary><p>Three. The three that overlap one another need three different registers. The fourth can share with the second or the third.</p></details>
+</section>
+<section id="execute" data-name="Step from source to silicon"><h2>Step from source to silicon</h2>
+<p>The scanner, parser and name checks together form the front end. The middle end rewrites a valid representation while preserving its meaning. The back end picks and encodes target instructions. So far only the compiler has run. The next actions happen on the target machine.</p>
+<p>The program counter points to the next word. Fetch reads that word and advances the counter. Decode selects register wires and the operation. Execute sends those values through arithmetic circuits or memory. At completion the destination holds the new value. A store changes memory instead. Real processors can overlap stages while preserving the required visible effects.</p>
+<p>Predict the first word that will write 72. Step until the store to address 32, then finish. Switch off shortening and compare the address of that store and the answer. Editing recompiles automatically. Changing the input alone restarts the same words. The arrow marks the next instruction in a moving window. Locations and register values are decimal, instruction codes hexadecimal.</p>
+<div class="lab pad" id="experiment-compile-a-sensor-program"><h3>Compile a sensor program</h3><label for="ccSource">Source program · up to 500 characters</label><textarea id="ccSource" class="lessonSource" rows="4" maxlength="500" spellcheck="false"></textarea><div class="run"><label><input type="checkbox" id="ccOpt" checked> Shorten code</label><button id="ccBuild" class="secondary">Compile again</button></div><div id="ccInput"></div><pre id="ccStages" class="labTrace"></pre><pre id="ccWords" class="labTrace"></pre><div class="run"><button class="primary" id="ccStep">Step</button><button class="secondary" id="ccRun">Run to halt</button><button class="secondary" id="ccReset">Restart</button></div><div id="ccRead" class="valueBox" role="status"></div><div id="ccQuiz"></div></div>
+<h3>A trace you can verify without the controls</h3>
+<p>Read one row at a time. The hex digits on the left are the actual words produced with shortening on. When a value moves from one register to another the old register retains its copy.</p>
+<pre class="labTrace">7000   R0 ← input at [0] = 13&#10;6021   [33] ← R0 = 13&#10;7021   R0 ← [33] = 13&#10;2400   R1 ← R0 = 13&#10;3002   R0 ← 13 × 4 = 52&#10;4100   R0 ← 52 + 13 = 65&#10;5007   R0 ← 65 + 7 = 72&#10;6020   [32] ← R0 = 72&#10;F000   Halt</pre>
+<p>The first store and reload are redundant here. Could you remove them? For this specific program no later instruction needs x in memory, and R0 already contains the right value. For a later use of x after R0 changes, simply throwing away the store could lose the only saved copy. This is why optimizers track uses as well as definitions.</p>
+<p>Try a missing closing parenthesis, an unknown name and a literal of 256. Identify which pass reports each fault. The machine runs only the little language above. It never treats your text as JavaScript.</p>
+</section>
+<section id="listing" data-name="Build the compiler from scratch"><h2>Build the compiler from scratch</h2>
+<p>Create a plain text file called <code>byte.js</code>. Write scan first and inspect the token positions. Add parse and compare the trees for the two groupings of 2 + 3 * 4. Next add lower and inspect addresses. Implement emit last, comparing each number with the instruction table. The expandable reference is the exact code used by the lab.</p>
+<p>In JavaScript a Map holds name and location pairs. The expression <code>{op, left, right}</code> groups named fields in one object. An array stores items in order, starting at index zero. A Uint8Array keeps each entry to eight bits, so assigning 257 stores 1. A thrown error stops translation. The listing’s END check and 500-character limit keep malformed or very deep examples manageable.</p>
+<details><summary>Complete compiler and processor in JavaScript</summary><pre class="labTrace"><code id="ccCore">// The scanner always consumes a character or reports its position.
+function scan(source) {
+  if (source.length &gt; 500) throw Error('Use at most 500 characters.')
+  const tokens = []
+  for (let i = 0; i &lt; source.length;) {
+    const match = /^\s+|^[a-z]+|^[0-9]+|^[=;()+*]/.exec(source.slice(i))
+    if (!match) throw Error('Unknown character at ' + (i+1))
+    const word = match[0]
+    if (!/^\s/.test(word)) tokens.push({word, at:i+1})
+    i += word.length
+  }
+  tokens.push({word:'END', at:source.length+1})
+  return tokens
+}
+function parse(tokens) {
+  let i = 0
+  const peek = () =&gt; tokens[i].word
+  const fail = what =&gt; { throw Error('Expected '+what+' at '+tokens[i].at+', found '+peek()) }
+  function take(word) {
+    if (peek() !== word) fail(word)
+    return tokens[i++]
+  }
+  function name() {
+    if (!/^[a-z]+$/.test(peek()) || ['let','return'].includes(peek())) fail('a name')
+    return tokens[i++]
+  }
+  function atom() {
+    if (peek() === '(') {
+      take('(')
+      const tree = sum()
+      take(')')
+      return tree
+    }
+    if (/^[0-9]/.test(peek())) {
+      const t = tokens[i++]
+      if (+t.word &gt; 255) throw Error('Number exceeds 255 at '+t.at)
+      return {op:'number', value:+t.word}
+    }
+    return {op:'read', token:name()}
+  }
+  function product() {
+    let left = atom()
+    while (peek() === '*') {
+      take('*')
+      left = {op:'*', left, right:atom()}
+    }
+    return left
+  }
+  function sum() {
+    let left = product()
+    while (peek() === '+') {
+      take('+')
+      left = {op:'+', left, right:product()}
+    }
+    return left
+  }
+  const lines = []
+  while (peek() === 'let') {
+    take('let')
+    const target = name()
+    take('=')
+    lines.push({target, tree:sum()})
+    take(';')
+  }
+  take('return')
+  lines.push({tree:sum()})
+  take(';')
+  take('END')
+  return lines
+}
+// Resolve each use to a byte address and optionally fold literal subtrees.
+function lower(lines, optimize) {
+  const names = new Map([['input',0]])
+  let next = 33
+  function visit(t) {
+    if (t.op === 'read') {
+      const {word,at} = t.token
+      if (!names.has(word)) throw Error('Unknown name '+word+' at '+at)
+      return {op:'load', addr:names.get(word)}
+    }
+    if (t.op === 'number') return t
+    const left = visit(t.left), right = visit(t.right)
+    if (optimize &amp;&amp; left.op === 'number' &amp;&amp; right.op === 'number') {
+      const a = left.value, b = right.value
+      return {op:'number', value:(t.op === '+' ? a+b : a*b) % 256}
+    }
+    return {op:t.op, left, right}
+  }
+  const ir = lines.map(({target,tree}) =&gt; {
+    const expr = visit(tree)
+    if (!target) return {addr:32, expr}
+    if (names.has(target.word)) throw Error('Duplicate name at '+target.at)
+    names.set(target.word,next)
+    return {addr:next++, expr}
+  })
+  return {ir, next}
+}
+function emit({ir,next}, optimize) {
+  const words = []
+  function put(op,d=0,s=0,k=0) {
+    if (k &gt; 255) throw Error('Out of data memory')
+    words.push((op&lt;&lt;12) | (d&lt;&lt;10) | (s&lt;&lt;8) | k)
+  }
+  // Leave the result in R0. Memory below slot must survive.
+  function gen(t,slot) {
+    if (t.op === 'load') return put(7,0,0,t.addr)
+    if (t.op === 'number') return put(1,0,0,t.value)
+    gen(t.left,slot)
+    if (optimize &amp;&amp; t.op === '+' &amp;&amp; t.right.op === 'number')
+      return put(5,0,0,t.right.value)
+    if (optimize &amp;&amp; t.op === '*' &amp;&amp; t.right.value === 5) {
+      put(2,1,0)
+      put(3,0,0,2)
+      return put(4,0,1)
+    }
+    put(6,0,0,slot)
+    gen(t.right,slot+1)
+    put(7,1,0,slot)
+    put(t.op === '+' ? 4 : 8,0,1)
+  }
+  for (const {addr,expr} of ir) {
+    gen(expr,next)
+    put(6,0,0,addr)
+  }
+  put(15)
+  return words
+}
+function compile(source,optimize=true) {
+  const tokens = scan(source)
+  const lines = parse(tokens)
+  const plan = lower(lines,optimize)
+  const words = emit(plan,optimize)
+  return {tokens,lines,plan,words}
+}
+function machine(words,input) {
+  const r = new Uint8Array(4), mem = new Uint8Array(256)
+  mem[0] = input
+  const cpu = {r,mem,pc:0,halt:false}
+  cpu.step = function() {
+    if (cpu.halt) return
+    const w = words[cpu.pc++]
+    const op = w&gt;&gt;&gt;12, d = (w&gt;&gt;&gt;10)&amp;3, s = (w&gt;&gt;&gt;8)&amp;3, k = w&amp;255
+    switch (op) {
+      case 1: r[d] = k; break
+      case 2: r[d] = r[s]; break
+      case 3: r[d] &lt;&lt;= k; break
+      case 4: r[d] += r[s]; break
+      case 5: r[d] += k; break
+      case 6: mem[k] = r[s]; break
+      case 7: r[d] = mem[k]; break
+      case 8: r[d] *= r[s]; break
+      case 15: cpu.halt = true; break
+      default: throw Error('Unknown opcode')
+    }
+  }
+  return cpu
+}</code></pre></details>
+<p><a id="ccDownload" download="byte.js">Save byte.js with the compiler, processor and test</a></p>
+<p>If you wrote your own file, append the following test to the same file. With Node.js installed, run <code>node byte.js</code> from its directory. A normal run prints 512 checks passed. Each mismatch reports the input. This exhausts the inputs of one program, leaving other syntax trees to test separately.</p>
+<pre class="labTrace" id="ccExample">const src = 'let x = input; return x * 5 + 7;'&#10;for (const mode of [false, true]) {&#10;  const {words} = compile(src, mode)&#10;  for (let x = 0; x &lt; 256; x++) {&#10;    const c = machine(words, x)&#10;    while (!c.halt) c.step()&#10;    if (c.mem[32] !== (x*5+7)%256) throw Error('Input '+x)&#10;  }&#10;}&#10;console.log('512 checks passed')</pre>
+</section>
+<section id="beyond" data-name="Branches and basic blocks" data-group="Larger programs"><h2>Branches and basic blocks</h2>
+<p>Our compiler can calculate, but it cannot decide or repeat. Everything in <a href="#loop">the loop section</a> was written by hand. To let a compiler produce loops, look at a program in larger pieces than single instructions.</p>
+<p>Take a stretch of instructions that is always entered at its first instruction and left at its last. Inside it, nothing can happen but the next instruction. Such a stretch is a <strong>basic block</strong>. A jump ends a block, and a place that others jump to begins one. Draw each block as a box and each possible way from one to the next as an arrow. The drawing is the <strong>control flow graph</strong>.</p>
+<figure class="termFig"><svg viewBox="0 0 620 340" role="img" aria-label="Two control flow graphs. In the first, a test leads to one of two blocks, and both lead to a common block. In the second, a test leads to a body, and the body leads back to the test"><text x="150" y="26" text-anchor="middle" font-size="18" fill="var(--muted)">if … else …</text><rect x="90" y="42" width="120" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="150" y="70" text-anchor="middle" font-size="18" fill="var(--ink)">test</text><rect x="20" y="142" width="110" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="75" y="170" text-anchor="middle" font-size="18" fill="var(--ink)">x = 9</text><rect x="170" y="142" width="110" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="225" y="170" text-anchor="middle" font-size="18" fill="var(--ink)">x = 4</text><rect x="90" y="252" width="120" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="150" y="280" text-anchor="middle" font-size="18" fill="var(--ink)">return x</text><path d="M130 86L88 134M170 86L212 134M88 186L128 244M212 186L172 244" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M82 141L84 127L95 134ZM218 141L205 134L216 127ZM133 251L120 244L131 236ZM167 251L169 236L180 244Z" fill="var(--red)"/><text x="66" y="114" text-anchor="middle" font-size="18" fill="var(--muted)">yes</text><text x="234" y="114" text-anchor="middle" font-size="18" fill="var(--muted)">no</text><path d="M310 30L310 310" stroke="var(--line)" stroke-width="2"/><text x="440" y="26" text-anchor="middle" font-size="18" fill="var(--muted)">while …</text><rect x="380" y="42" width="120" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="440" y="70" text-anchor="middle" font-size="18" fill="var(--ink)">test</text><rect x="380" y="142" width="120" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="440" y="170" text-anchor="middle" font-size="18" fill="var(--ink)">body</text><rect x="380" y="252" width="120" height="44" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="440" y="280" text-anchor="middle" font-size="18" fill="var(--ink)">after it</text><path d="M440 86L440 132M380 164H345V64H370M500 64H560V274H510" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M440 141L433 128L447 128ZM379 64L366 57L366 71ZM501 274L514 267L514 281Z" fill="var(--red)"/><text x="460" y="118" text-anchor="start" font-size="18" fill="var(--muted)">yes</text><text x="530" y="56" text-anchor="middle" font-size="18" fill="var(--muted)">no</text></svg><figcaption>A choice splits the way and joins it again. A loop has an arrow that leads back.</figcaption></figure>
+<h3>Lay the boxes in a row</h3>
+<p>Memory has no two dimensions, so the boxes must stand one after another, with jumps where the order does not fit. For “if input is not 0 then x = 9, else x = 4” our machine needs this order.</p>
+<pre class="labTrace">        the test, result in R0&#10;        JNZ  R0, yes&#10;        the else part&#10;        JMP  end&#10;yes:    the then part&#10;end:    what follows</pre>
+<p>The jump before <code>yes</code> is easy to forget. Without it the machine would do the else part and then walk on into the then part. For a loop, the order that you used by hand is a good one: jump to the test, body, test, JNZ back to the body. It carries out one jump in each round instead of two.</p>
+<h3>Jump to a place that does not exist yet</h3>
+<p>When the compiler writes <code>JNZ R0, yes</code>, it has not produced the else part, so it does not know where <code>yes</code> will be. It could make two passes as the assembler does. A common alternative leaves the address blank, remembers which word needs it and fills it in when the place is reached. This repair is <strong>backpatching</strong>.</p>
+<p>Our jumps hold a whole address. Many processors store a distance instead, counted from the following word, so that the code works wherever it is loaded. A jump in word 1 to word 5 then holds 5 − (1 + 1) = 3. The distance has to fit its field. If it does not, the compiler must choose a longer form of the jump, and that moves everything behind it.</p>
+<h3>Where two ways meet</h3>
+<p>After the choice in the drawing, x is 9 or 4. An optimizer that wants to know “which calculation made this x?” gets two answers. Many compilers therefore rewrite the program so that every name is given a value in exactly one place. The two values become x₁ and x₂, and the block where the ways meet begins with</p>
+<div class="eq">x₃ = φ(x₁, x₂)</div>
+<p>Read φ as “phi.” It means: take x₁ if we came from the first block and x₂ if we came from the second. This form is called <strong>static single assignment</strong>, or SSA. <a href="https://c9x.me/compile/bib/ssa.pdf">Cytron and his coauthors (1991)</a> showed how to find the few places where a φ is needed. No processor has a φ instruction. Before the code is written, the compiler replaces it by copies at the ends of the two blocks. The benefit lies in between: with one origin for each name, passes such as <a href="#passes">constant propagation</a> need no search through the paths.</p>
+<details><summary><span>A loop has the counter n, which starts at the input and falls by 1 in each round. Which φ stands at the start of the test block?</span></summary><p>n₂ = φ(n₁, n₃). Here n₁ comes from the code before the loop and n₃ = n₂ − 1 from the end of the body. The definition refers to itself through the loop, as it should.</p></details>
+</section>
+<section id="liveness" data-name="Live values in a loop"><h2>Live values in a loop</h2>
+<p><a href="#registers">Register allocation</a> needs to know when a value is used for the last time. In straight code you can look down the page. In a loop the next use may stand above.</p>
+<p>Here is the sum program with one simple statement on each line. After line 5, is s still needed? The line below only jumps, and nothing below uses s except the return.</p>
+<p>Work backward. A value is needed before a statement if the statement uses it, or if it is needed afterward and the statement does not give it a new value. A line that can be followed by two others needs what either of them needs.</p>
+<div class="eq">before(line) = uses(line) ∪ (after(line) − makes(line))</div>
+<p>The sign ∪ joins two sets, and the minus sign takes elements out of a set. The set after(line) joins the sets before all lines that can come next. For line 3 these are 4 and 7.</p>
+<div class="lab pad" id="experiment-follow-the-need-backward"><h3>Follow the need backward</h3><p class="guide">One pass goes from line 7 up to line 1. Will one pass be enough? Predict what the list says about s after line 5, then press the button.</p><div class="tableView" tabindex="0" role="region" aria-label="Needed values before and after each line"><table id="cyLiveTable"></table></div><div class="run"><button class="primary" id="cyLiveStep">Make one pass from line 7 to line 1</button><button class="secondary" id="cyLiveBack">Start again</button></div><div class="valueBox" id="cyLiveRead" role="status"></div></div>
+<p>After the first pass the list is wrong at line 5. Line 6 leads to line 3, and when the pass looked at line 6 it had not reached line 3. A compiler that stopped here would think that s is dead and give its register to something else. The program would then return nonsense, but only when the loop runs more than once.</p>
+<p>The second pass repairs this, and the third changes nothing. Must this always come to rest? Yes. A pass only adds names to a set, and there are finitely many names. This method, called <strong>dataflow analysis</strong>, serves many questions about programs. Which values are constant? Which calculation has been done already? Each has its own sets and its own rule, and the same repetition until nothing changes.</p>
+</section>
+<section id="calls" data-name="The contract of a call"><h2>The contract of a call</h2>
+<p>A calculation that is needed in several places should be written once. A <strong>function</strong> is a named piece of program that receives values, does its work and gives back a result. The place that uses it <em>calls</em> it. In machine terms a call is a jump, with one addition. The function is used from many places, so it must be told where to go back.</p>
+<p>Our machine gets four more instructions for this. Register R3 has a fixed task from now on. It holds the address of the top of a stack that starts at the end of the memory and grows toward lower addresses.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Instructions for calls and addresses"><table><tr><th>Code</th><th>Instruction</th><th>Effect</th></tr><tr><td>A, with d = 1</td><td>CALL k</td><td>Lower R3 by 1, store the number of the next word in [R3], then continue at k</td></tr><tr><td>A, with d = 2</td><td>RET</td><td>Continue at the word whose number is in [R3], then raise R3 by 1</td></tr><tr><td>D</td><td>LDX d, [s + k]</td><td>Load the cell with the address “register s plus k” into d</td></tr><tr><td>E</td><td>STX s, [d + k]</td><td>Store register s in the cell with the address “register d plus k”</td></tr></table></div>
+<p>The hardware saves the return address. Everything else is an agreement between the code that calls and the code that is called. Where are the values that the function needs? Where will the result be? Which registers may the function destroy? The answers form a <strong>calling convention</strong>. If two compilers follow the same one, their functions can call each other.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Two calling conventions"><table><tr><th>Question</th><th>Our machine</th><th>RISC-V, a real processor family</th></tr><tr><td>Where are the arguments?</td><td>On the stack, the last one on top</td><td>The first eight whole numbers in registers a0 to a7</td></tr><tr><td>Where is the result?</td><td>R0</td><td>a0, and a1 if one register is not enough</td></tr><tr><td>What must the function leave as it was?</td><td>R3, and all cells above its own frame</td><td>The stack pointer and the registers s0 to s11</td></tr><tr><td>Which way does the stack grow?</td><td>Toward lower addresses</td><td>Toward lower addresses</td></tr></table></div>
+<p>The right column comes from <a href="https://docs.riscv.org/reference/abi/v1.0/riscv-cc-procedure-calling-convention.html">the RISC-V calling convention</a>. Registers are faster than memory, so a real convention uses them for the first arguments. Registers that a function may destroy suit short-lived values. Registers that it must restore suit values that live across a call. Having some of each means that neither side saves everything.</p>
+<p>The idea is as old as stored programs. David Wheeler, who worked on the EDSAC computer in Cambridge, <a href="https://history.computer.org/pioneers/wheeler.html">invented the jump that marks its place and returns</a>, once known as the Wheeler jump.</p>
+<details><summary><span>A function on our machine changes R1 and gives back its result in R0. The caller kept a value in R1. Whose fault is the wrong answer?</span></summary><p>The caller’s. The convention lets a function use R0 and R1 freely, so a caller must save what it still needs before the call. If the function had changed R3 without restoring it, the fault would lie with the function.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/functions">Practice · Calls, frames and arrays</a></nav></section>
+<section id="frames" data-name="Stack frames and recursion"><h2>Stack frames and recursion</h2>
+<p>A function can call itself. The factorial of 4 is 4 × 3 × 2 × 1 = 24. Written as a function, it reads as follows.</p>
+<pre>function f(n) {&#10;  if (n &lt;= 1) return 1&#10;  return n * f(n - 1)&#10;}</pre>
+<p>A function that calls itself in this way is <strong>recursive</strong>. When f(4) calls f(3), the value n = 4 is still needed for the multiplication. If all calls kept n in one fixed cell, the inner call would overwrite it. So each call receives its own <strong><a class="termLink" title="Glossary · Call stack" href="glossary-call-stack.html">stack frame</a></strong>, a piece of memory with its arguments, its private values and the place to which it returns. The frames form a pile. A call adds one, a return removes one.</p>
+<div class="lab pad" id="experiment-frames-of-a-recursive-call"><h3>Frames of a recursive call</h3><div class="grid2" id="cxFrameVars"></div><svg class="plot xp" id="cxFrame" viewBox="0 0 620 290" role="img" aria-label="Pile of stack frames, one for each unfinished call"></svg><div class="valueBox" id="cxFrameRead" role="status"></div></div>
+<p>Forget the first line of the function and the pile grows until its memory is used up. The error is called a <strong>stack overflow</strong>.</p>
+<p>The return address lies in memory beside the private values. <a href="#arrays">The section on arrays</a> shows what can go wrong because of that.</p>
+<p>Look at one frame of our machine, from high addresses to low. The caller puts the arguments on the stack. CALL adds the return address. The function lowers R3 once more to make room for its variables. While a sum or a product is being calculated, saved operands come on top. To return, the function takes R3 back up past its variables, RET removes the return address and the caller removes the arguments. Each side cleans up what it has put there, so R3 ends where it began.</p>
+<details><summary><span>Why does the function f(n) = f(n − 1) with a final answer already complete need no new frame?</span></summary><p>After the inner call nothing remains to be done, so the caller’s frame is no longer needed. The compiler can reuse it and jump back to the start. This is called tail-call elimination. In our factorial a multiplication remains, so it does not apply directly.</p></details>
+</section>
+<section id="larger" data-name="A compiler with loops, functions and arrays"><h2>A compiler with loops, functions and arrays</h2>
+<p>Now extend the language. A variable can receive a new value with <code>x = x + 1;</code>. There are <code>if</code>, <code>else</code> and <code>while</code>, comparisons, functions and arrays. The type is still the byte. A comparison gives 1 for yes and 0 for no, and a condition counts as yes when it is not 0.</p>
+<pre>program   → { function } { statement }&#10;function  → "fn" name "(" [ name { "," name } ] ")" block&#10;block     → "{" { statement } "}"&#10;statement → "let" name "=" expr ";"  |  "let" name "[" number "]" ";"&#10;          | name [ "[" expr "]" ] "=" expr ";"&#10;          | "if" expr block [ "else" block ]  |  "while" expr block&#10;          | "return" expr ";"&#10;expr      → sum { ( "&lt;" | "==" ) sum }&#10;sum       → product { ( "+" | "-" ) product }&#10;product   → atom { "*" atom }&#10;atom      → number | name | name "[" expr "]"&#10;          | name "(" [ expr { "," expr } ] ")" | "(" expr ")"</pre>
+<p>Square brackets without quotation marks mean “once or not at all.” The rules have more levels than before, but each new level repeats the old pattern. That is why one short function in the listing serves all three of them.</p>
+<p>Most of the compiler stays the same. These four things are new.</p>
+<ol><li><strong>Variables live in a frame.</strong> The first compiler gave each name a fixed cell, such as 33. A function that calls itself needs a fresh set each time, so a variable now has a distance from R3. The compiler reads the body once to find out how many cells the frame needs.</li><li><strong>The distance changes during a calculation.</strong> To calculate <code>a * f(b)</code>, the code saves a on the stack, and R3 moves down by one. Every variable is now one cell farther from R3. The compiler counts the saved values in <code>depth</code> and adds that number.</li><li><strong>Scopes can be nested.</strong> A block in braces has its own table of names. A name is looked up in the innermost table first, then outward. When the block ends, its cells can be used again.</li><li><strong>Calls are repaired at the end.</strong> A function may call another that stands below it. The compiler notes each call and patches the address when all functions have been placed.</li></ol>
+<div class="lab pad" id="experiment-compile-loops-and-functions"><h3>Compile loops and functions</h3><p class="guide">In the factorial of 4, how many cells will the stack use at its deepest point? Step through a few calls and watch it grow. Then write a program of your own.</p><div class="bank" id="cyBigPick"></div><label for="cyBigText">Source program · up to 2,000 characters</label><textarea id="cyBigText" class="lessonSource" rows="11" maxlength="2000" spellcheck="false" autocapitalize="none"></textarea><div id="cyBigInput"></div><div class="run"><button class="primary" id="cyBigStep">Step</button><button class="secondary" id="cyBigRun">Run to halt</button><button class="secondary" id="cyBigReset">Restart</button><button class="secondary" id="cyBigCompare">Compare with an interpreter</button></div><pre class="labTrace" id="cyBigList" tabindex="0" aria-label="Words of the compiled program with the next one marked"></pre><pre class="labTrace" id="cyBigStack" tabindex="0" aria-label="Contents of the stack"></pre><div class="valueBox" id="cyBigRead" role="status"></div><p class="note">The machine stops when the stack comes near the output cell, or after 200,000 instructions. The last button runs all 256 inputs in two ways, as <a href="#kinds">a later section</a> explains.</p></div>
+<p>Compare the compiled sum with the one you wrote by hand. The compiler needs 31 words where you needed 8, and for n = 255 it carries out 4,856 instructions where yours takes 771. It moves every value to the stack and back, because its rule for a pair of operands must work for all pairs. It has no idea that s and n could stay in registers. The methods in <a href="#passes">Common optimizations</a>, <a href="#registers">Register allocation</a> and <a href="#liveness">Live values in a loop</a> exist to close this gap.</p>
+<p>The factorial also shows a limit. From input 73 on, the comparison fails, because each unfinished call takes three cells and the stack runs out of room. The interpreter has more memory and carries on. The translation is right, but a real machine is finite. A loop would need the same few cells for every input.</p>
+<details><summary>Complete assembler, machine, compiler and interpreter in JavaScript</summary><pre class="labTrace"><code id="cyCore">// Names for operations. The number is the first hexadecimal digit of a word.
+const CODES = {LDI:1, MOV:2, SHL:3, ADD:4, ADDI:5, ST:6, LD:7, MUL:8,
+  SUB:9, JMP:10, CALL:10, RET:10, JNZ:11, LT:12, LDX:13, STX:14, HALT:15}
+const pack = (name, d=0, s=0, k=0) =&gt; {
+  const kind = name === 'CALL' ? 1 : name === 'RET' ? 2 : d
+  return CODES[name]&lt;&lt;12 | kind&lt;&lt;10 | s&lt;&lt;8 | k&amp;255
+}
+// Pass 1 gives every label an address. Pass 2 replaces labels and packs words.
+function assemble(text) {
+  const lines = [], labels = new Map()
+  text.split('\n').forEach((raw,i) =&gt; {
+    let code = raw.split('#')[0].trim()
+    const label = /^([a-z]\w*):/.exec(code)
+    if (label) {
+      if (labels.has(label[1])) throw Error('Line '+(i+1)+': '+label[1]+' appears twice')
+      labels.set(label[1], lines.length)
+      code = code.slice(label[0].length).trim()
+    }
+    if (code) lines.push({code, row:i+1})
+  })
+  if (lines.length &gt; 256) throw Error('More than 256 words')
+  const words = lines.map(({code,row}) =&gt; {
+    const [name,...args] = code.replace(/[,[\]+]/g,' ').trim().split(/\s+/)
+    const fail = what =&gt; { throw Error('Line '+row+': '+what) }
+    const reg = a =&gt; /^R[0-3]$/.test(a) ? +a[1] : fail('expected R0 to R3, found '+(a || 'nothing'))
+    const num = a =&gt; {
+      const n = labels.has(a) ? labels.get(a) : /^\d+$/.test(a) ? +a : fail('unknown label or number '+(a || ''))
+      return n &lt; 256 ? n : fail(a+' does not fit in a byte')
+    }
+    const forms = {
+      LDI:'dk', ADDI:'dk', SHL:'dk', LD:'dk', JNZ:'dk',
+      MOV:'ds', ADD:'ds', SUB:'ds', MUL:'ds', LT:'ds',
+      ST:'sk', JMP:'k', CALL:'k', RET:'', HALT:'', LDX:'dsk', STX:'sdk'}
+    if (!(name in forms)) fail('unknown instruction '+name)
+    if (args.length !== forms[name].length) fail(name+' needs '+forms[name].length+' operands')
+    const f = {}
+    ;[...forms[name]].forEach((slot,i) =&gt; { f[slot] = slot === 'k' ? num(args[i]) : reg(args[i]) })
+    return pack(name, f.d, f.s, f.k)
+  })
+  return {words, labels, rows:lines.map(l =&gt; l.row)}
+}
+function machine(words, input) {
+  const r = new Uint8Array(4), mem = new Uint8Array(256)
+  mem[0] = input
+  const cpu = {r, mem, pc:0, halt:false, steps:0}
+  cpu.step = function() {
+    if (cpu.halt) return
+    if (cpu.pc &gt;= words.length) throw Error('No instruction at word '+cpu.pc)
+    const w = words[cpu.pc++]
+    const op = w&gt;&gt;&gt;12, d = w&gt;&gt;&gt;10&amp;3, s = w&gt;&gt;&gt;8&amp;3, k = w&amp;255
+    cpu.steps++
+    switch (op) {
+      case 1: r[d] = k; break
+      case 2: r[d] = r[s]; break
+      case 3: r[d] &lt;&lt;= k; break
+      case 4: r[d] += r[s]; break
+      case 5: r[d] += k; break
+      case 6: mem[k] = r[s]; break
+      case 7: r[d] = mem[k]; break
+      case 8: r[d] *= r[s]; break
+      case 9: r[d] -= r[s]; break
+      case 10:
+        if (d === 1) { r[3]--; mem[r[3]] = cpu.pc }
+        if (d === 2) { cpu.pc = mem[r[3]]; r[3]++ }
+        else cpu.pc = k
+        break
+      case 11: if (r[d]) cpu.pc = k; break
+      case 12: r[d] = r[d] &lt; r[s] ? 1 : 0; break
+      case 13: r[d] = mem[r[s]+k &amp; 255]; break
+      case 14: mem[r[d]+k &amp; 255] = r[s]; break
+      case 15: cpu.halt = true; break
+      default: throw Error('Word '+(cpu.pc-1)+' is not an instruction')
+    }
+  }
+  return cpu
+}
+function scan(source) {
+  if (source.length &gt; 2000) throw Error('Use at most 2,000 characters.')
+  const tokens = [], rule = /\s+|[a-z]+|[0-9]+|==|[-=;,()+*&lt;{}[\]]/y
+  while (rule.lastIndex &lt; source.length) {
+    const at = rule.lastIndex, match = rule.exec(source)
+    if (!match) throw Error('Unknown character at '+(at+1))
+    if (match[0].trim()) tokens.push({word:match[0], at:at+1})
+  }
+  tokens.push({word:'END', at:source.length+1})
+  return tokens
+}
+const RESERVED = ['let','return','if','else','while','fn']
+function parse(tokens) {
+  let i = 0
+  const peek = () =&gt; tokens[i].word
+  const fail = what =&gt; { throw Error('Expected '+what+' at '+tokens[i].at+', found '+peek()) }
+  const take = word =&gt; peek() === word ? tokens[i++] : fail(word)
+  const isName = () =&gt; /^[a-z]+$/.test(peek()) &amp;&amp; !RESERVED.includes(peek())
+  const name = () =&gt; isName() ? tokens[i++] : fail('a name')
+  function number() {
+    if (!/^[0-9]/.test(peek())) fail('a number')
+    const t = tokens[i++]
+    if (+t.word &gt; 255) throw Error('Number exceeds 255 at '+t.at)
+    return +t.word
+  }
+  function list(item, close) {
+    const all = []
+    while (peek() !== close) {
+      if (all.length) take(',')
+      all.push(item())
+    }
+    take(close)
+    return all
+  }
+  function atom() {
+    if (peek() === '(') { take('('); const tree = expr(); take(')'); return tree }
+    if (!isName()) return {op:'number', value:number()}
+    const token = name()
+    if (peek() === '(') { take('('); return {op:'call', token, args:list(expr, ')')} }
+    if (peek() === '[') { take('['); const index = expr(); take(']'); return {op:'item', token, index} }
+    return {op:'read', token}
+  }
+  // One loop serves every level: the next level binds more tightly.
+  const level = (signs, next) =&gt; () =&gt; {
+    let left = next()
+    while (signs.includes(peek())) {
+      const op = tokens[i++].word
+      left = {op, left, right:next()}
+    }
+    return left
+  }
+  const product = level(['*'], atom)
+  const sum = level(['+','-'], product)
+  const expr = level(['&lt;','=='], sum)
+  function block() {
+    const body = []
+    take('{')
+    while (peek() !== '}') body.push(statement())
+    take('}')
+    return body
+  }
+  function statement() {
+    const word = peek()
+    if (word === 'if') {
+      take('if')
+      const test = expr(), yes = block()
+      let no = []
+      if (peek() === 'else') { take('else'); no = block() }
+      return {op:'if', test, yes, no}
+    }
+    if (word === 'while') { take('while'); return {op:'while', test:expr(), body:block()} }
+    let made
+    if (word === 'return') { take('return'); made = {op:'return', value:expr()} }
+    else if (word === 'let') {
+      take('let')
+      const token = name()
+      if (peek() === '[') {
+        take('[')
+        made = {op:'array', token, size:number()}
+        take(']')
+      } else { take('='); made = {op:'let', token, value:expr()} }
+    } else {
+      const token = name()
+      let index = null
+      if (peek() === '[') { take('['); index = expr(); take(']') }
+      take('=')
+      made = {op:'set', token, index, value:expr()}
+    }
+    take(';')
+    return made
+  }
+  const functions = [], body = []
+  while (peek() === 'fn') {
+    take('fn')
+    const token = name()
+    take('(')
+    functions.push({token, params:list(name, ')'), body:block()})
+  }
+  while (peek() !== 'END') body.push(statement())
+  return {functions, body}
+}
+// The most values that a list of statements keeps at one moment.
+function room(list) {
+  let used = 0, most = 0
+  for (const t of list) {
+    if (t.op === 'let') used++
+    if (t.op === 'array') used += t.size
+    most = Math.max(most, used, ...[t.yes, t.no, t.body].map(inner =&gt; inner ? used+room(inner) : 0))
+  }
+  return most
+}
+function generate({functions, body}) {
+  const words = [], repairs = [], starts = new Map()
+  const put = (...fields) =&gt; words.push(pack(...fields)) - 1
+  const patch = (at, k) =&gt; { words[at] = words[at] &amp; 0xFF00 | k &amp; 255 }
+  function routine(params, body, main) {
+    const size = room(body), scopes = [new Map()]
+    let used = 0, depth = 0
+    const push = () =&gt; { put('ADDI',3,0,255); put('STX',3,0,0); depth++ }
+    const pop = () =&gt; { put('LDX',1,3,0); put('ADDI',3,0,1); depth-- }
+    function find(token, array) {
+      for (const scope of [...scopes].reverse()) {
+        const v = scope.get(token.word)
+        if (!v) continue
+        if (v.array !== array) throw Error(token.word+' at '+token.at+(v.array ? ' needs an index' : ' is not an array'))
+        return v
+      }
+      throw Error('Unknown name '+token.word+' at '+token.at)
+    }
+    function declare(token, count, array) {
+      const scope = scopes.at(-1)
+      if (scope.has(token.word) || token.word === 'input') throw Error('Duplicate name at '+token.at)
+      const v = {array, slot:used}
+      used += count
+      scope.set(token.word, v)
+      return v
+    }
+    // A slot counts from the bottom of the frame. Saved values lie below it.
+    // Leave the value of a tree in R0.
+    function gen(t) {
+      if (t.op === 'number') return put('LDI',0,0,t.value)
+      if (t.op === 'read') {
+        if (t.token.word === 'input') return put('LD',0,0,0)
+        return put('LDX',0,3,find(t.token,false).slot+depth)
+      }
+      if (t.op === 'item') {
+        const v = find(t.token,true)
+        gen(t.index)
+        put('ADD',0,3)
+        return put('LDX',0,0,v.slot+depth)
+      }
+      if (t.op === 'call') {
+        for (const a of t.args) { gen(a); push() }
+        repairs.push({at:put('CALL'), token:t.token, count:t.args.length})
+        if (t.args.length) put('ADDI',3,0,t.args.length)
+        depth -= t.args.length
+        return
+      }
+      gen(t.left)
+      push()
+      gen(t.right)
+      pop()                                 // left in R1, right in R0
+      if (t.op === '+') return put('ADD',0,1)
+      if (t.op === '*') return put('MUL',0,1)
+      if (t.op === '&lt;') { put('LT',1,0); return put('MOV',0,1) }
+      put('SUB',1,0)
+      put('MOV',0,1)
+      if (t.op === '==') { put('LDI',1,0,1); put('LT',0,1) }
+    }
+    function inside(list) {
+      const before = used
+      scopes.push(new Map())
+      list.forEach(state)
+      scopes.pop()
+      used = before
+    }
+    function state(t) {
+      if (t.op === 'array') return declare(t.token, t.size, true)
+      if (t.op === 'let') {
+        gen(t.value)
+        return put('STX',3,0,declare(t.token,1,false).slot)
+      }
+      if (t.op === 'set' &amp;&amp; !t.index) {
+        const v = find(t.token,false)
+        gen(t.value)
+        return put('STX',3,0,v.slot)
+      }
+      if (t.op === 'set') {
+        const v = find(t.token,true)
+        gen(t.index)
+        push()
+        gen(t.value)
+        pop()
+        put('ADD',1,3)
+        return put('STX',1,0,v.slot)
+      }
+      if (t.op === 'return') {
+        gen(t.value)
+        if (main) { put('ST',0,0,32); return put('HALT') }
+        put('ADDI',3,0,size)
+        return put('RET')
+      }
+      if (t.op === 'if') {
+        gen(t.test)
+        const toYes = put('JNZ')
+        inside(t.no)
+        const toEnd = put('JMP')
+        patch(toYes, words.length)
+        inside(t.yes)
+        return patch(toEnd, words.length)
+      }
+      const toTest = put('JMP')             // a loop tests at its end
+      const top = words.length
+      inside(t.body)
+      patch(toTest, words.length)
+      gen(t.test)
+      put('JNZ',0,0,top)
+    }
+    put('ADDI',3,0,-size)
+    // The caller left the parameters above the frame and the return address.
+    params.forEach((token,i) =&gt; {
+      if (scopes[0].has(token.word)) throw Error('Duplicate name at '+token.at)
+      scopes[0].set(token.word, {array:false, slot:size+params.length-i})
+    })
+    scopes.push(new Map())
+    body.forEach(state)
+    state({op:'return', value:{op:'number', value:0}})
+  }
+  routine([], body, true)
+  for (const f of functions) {
+    if (starts.has(f.token.word)) throw Error('Duplicate function at '+f.token.at)
+    starts.set(f.token.word, {at:words.length, count:f.params.length})
+    routine(f.params, f.body, false)
+  }
+  for (const {at,token,count} of repairs) {
+    const f = starts.get(token.word)
+    if (!f) throw Error('Unknown function '+token.word+' at '+token.at)
+    if (f.count !== count) throw Error(token.word+' at '+token.at+' needs '+f.count+' values')
+    patch(at, f.at)
+  }
+  if (words.length &gt; 256) throw Error('The program needs '+words.length+' words. The machine has room for 256.')
+  return {words, starts}
+}
+const compile = source =&gt; generate(parse(scan(source)))
+// A second way to run the same tree, without any instructions.
+function interpret({functions, body}, input, budget=100000) {
+  const table = new Map(functions.map(f =&gt; [f.token.word, f]))
+  const RETURN = Symbol('return')
+  function run(list, outer) {
+    const scope = new Map([['outer!', outer]])
+    const find = word =&gt; {
+      let place = scope
+      while (place &amp;&amp; !place.has(word)) place = place.get('outer!')
+      if (!place) throw Error('Unknown name '+word)
+      return place
+    }
+    const cell = (t, index) =&gt; {
+      const list = find(t.token.word).get(t.token.word)
+      if (!(index &lt; list.length)) throw Error('Index '+index+' is outside '+t.token.word)
+      return list
+    }
+    const value = t =&gt; {
+      if (--budget &lt; 0) throw Error('Stopped after too many steps')
+      switch (t.op) {
+        case 'number': return t.value
+        case 'read': return t.token.word === 'input' ? input : find(t.token.word).get(t.token.word)
+        case 'item': { const i = value(t.index); return cell(t,i)[i] }
+        case 'call': {
+          const f = table.get(t.token.word)
+          const given = new Map(f.params.map((p,i) =&gt; [p.word, value(t.args[i])]))
+          return run(f.body, given)[RETURN] ?? 0
+        }
+      }
+      const a = value(t.left), b = value(t.right)
+      return {'+':a+b, '-':a-b, '*':a*b, '&lt;':+(a&lt;b), '==':+(a===b)}[t.op] &amp; 255
+    }
+    for (const t of list) {
+      let done = {}
+      if (t.op === 'array') scope.set(t.token.word, new Uint8Array(t.size))
+      if (t.op === 'let') scope.set(t.token.word, value(t.value))
+      if (t.op === 'set' &amp;&amp; !t.index) find(t.token.word).set(t.token.word, value(t.value))
+      if (t.op === 'set' &amp;&amp; t.index) { const i = value(t.index), v = value(t.value); cell(t,i)[i] = v }
+      if (t.op === 'return') return {[RETURN]:value(t.value)}
+      if (t.op === 'if') done = run(value(t.test) ? t.yes : t.no, scope)
+      while (t.op === 'while' &amp;&amp; !(RETURN in done) &amp;&amp; value(t.test)) done = run(t.body, scope)
+      if (RETURN in done) return done
+    }
+    return {}
+  }
+  return run(body, null)[RETURN] ?? 0
+}</code></pre></details>
+<p><a id="cyBigSave" download="larger.js">Save larger.js with the compiler and a test</a></p>
+<p>The test compares the machine with the interpreter, for a program that uses a loop, a function and an array. With Node.js installed, run <code>node larger.js</code>. It prints 256 inputs agree.</p>
+<pre class="labTrace" id="cyExample">const text = `fn square(n) { return n * n; }&#10;let a[4]; let i = 0;&#10;while i &lt; 4 { a[i] = square(input + i); i = i + 1; }&#10;return a[0] + a[3];`&#10;const tree = parse(scan(text)), {words} = generate(tree)&#10;for (let x = 0; x &lt; 256; x++) {&#10;  const c = machine(words, x)&#10;  while (!c.halt) c.step()&#10;  if (c.mem[32] !== interpret(tree, x)) throw Error('Input '+x)&#10;}&#10;console.log('256 inputs agree')</pre>
+</section>
+<section id="arrays" data-name="Arrays, addresses and bounds"><h2>Arrays, addresses and bounds</h2>
+<p>Suppose a program must keep the temperatures of 24 hours. Twenty-four names would be a burden, and a loop could not use them, because a loop cannot say “the name for hour i.” An <strong>array</strong> puts the values side by side under one name and picks one of them with a number, the <strong>index</strong>.</p>
+<p>Since the cells stand side by side, the machine can calculate where an element is. If the first element is at address b and each one takes w cells, element i is at</p>
+<div class="eq">address = b + i × w</div>
+<p>In our language w is 1. This explains why many languages count from 0. The index is a distance from the start, and the first element has the distance 0. It also explains why the last element is as quick to reach as the first. The machine adds and goes there. It does not walk past the others.</p>
+<p>A value that is itself an address is a <strong><a class="termLink" title="Glossary · Pointer" href="glossary-pointer.html">pointer</a></strong>. LDX follows one: it takes an address from a register and loads the cell that lies there. If two variables hold the same address, a change through one can be seen through the other. That is useful when a function should fill an array for its caller, and it is confusing when nobody expected it.</p>
+<h3>One step too far</h3>
+<p>An array with four elements has the indexes 0 to 3. What does the machine do with <code>a[4] = 7</code>? It calculates the address and stores 7 there. The formula knows nothing about the length. So the question is what happens to lie behind the array.</p>
+<pre>fn store(v, i) { let a[4]; a[i] = v; return 1; }&#10;fn secret() { return 99; }&#10;return store(7, input);</pre>
+<p>The four cells of a lie at the bottom of the frame of store. Above them is the return address, and above that the parameters.</p>
+<div class="lab pad" id="experiment-write-past-the-end"><h3>Write past the end</h3><p class="guide">Predict what the machine does for i = 4. Then let the program write the address of secret, a function that nobody calls.</p><div id="cyOverVars"></div><div class="bank" id="cyOverValue"></div><label><input type="checkbox" id="cyOverCheck"> Check the index before writing</label><svg class="plot xp" id="cyOver" viewBox="0 0 620 316" role="img" aria-label="Cells 249 to 255: four array elements, the return address and two parameters, with an arrow at the cell that is written"></svg><div class="valueBox" id="cyOverRead" role="status"></div><p class="note">The compiled program runs on the teaching machine. The experiment stops when the machine reaches secret, or after 3,000 instructions.</p></div>
+<p>With i = 4 the program has written over its own way back. This fault is a <strong><a class="termLink" title="Glossary · Buffer overflow" href="glossary-buffer-overflow.html">buffer overflow</a></strong>. If the value comes from outside, from a file or a network, then a stranger decides where the program continues. With i = 5 or 6 nothing seems to go wrong. That can be worse, because the fault stays in the program until a later change brings it to light.</p>
+<p>Three defenses are in use. A language can check every index, which costs a comparison each time, and optimizers remove many of the checks that they can prove unnecessary. A compiler can place a value in front of the return address and test it before returning. <a href="https://www.cs.purdue.edu/homes/xyzhang/fall07/Papers/stackguard.pdf">StackGuard (1998)</a> introduced such a “canary,” named after the birds that warned miners of gas. A write that runs along the stack changes the canary first. The third defense is a language in which a pointer cannot leave its array, or in which the compiler proves where it points. <a href="introduction-to-rust.html">Introduction to Rust</a> shows one that combines the first and the third.</p>
+<details><summary><span>An array of 10 numbers starts at address 1,000, and each number takes 4 cells. Where is element 7, and which address is the first one past the end?</span></summary><p>Element 7 is at 1,000 + 7 × 4 = 1,028. The array ends before 1,000 + 10 × 4 = 1,040.</p></details>
+</section>
+<section id="heap" data-name="Memory that outlives a call"><h2>Memory that outlives a call</h2>
+<p>A frame disappears when its function returns. That suits private values. But suppose a function reads a message of unknown length and hands it to its caller. The message cannot stay in the frame, and nobody knew its size when the program was compiled.</p>
+<p>Such values live in another region of memory, the <strong>heap</strong>. A program asks for a number of cells and receives a pointer to them. When it no longer needs them, they must be given back. The part that keeps the books is the <strong>allocator</strong>. A simple one has a list of free pieces. For a request it takes the first piece that is large enough and returns the rest to the list.</p>
+<p>Follow it with 100 free cells. Reserve 30, 20 and 40 cells, so 10 remain. Give back the 30 and the 20. If the allocator joins neighbors, there is now one piece of 50. If it does not, there are pieces of 30, 20 and 10, and a request for 35 fails although 60 cells are free. Free memory in pieces too small to use is called <strong>fragmentation</strong>.</p>
+<p>Who gives the memory back? If the program does it by hand, three mistakes become possible.</p>
+<ul><li><strong>Too late or never.</strong> The program grows until nothing is left. This is a <em>memory leak</em>.</li><li><strong>Too early.</strong> A pointer still leads to cells that now belong to something else. Reading through it gives a stranger’s data.</li><li><strong>Twice.</strong> The same cells stand on the free list two times and are handed to two owners.</li></ul>
+<h3>Let the machine find out</h3>
+<p>A program can use an object only if it can get to it, from a variable or through a chain of pointers from one. Everything else is lost to the program, whatever it contains. So follow all pointers, mark what you reach, then free the rest. John McCarthy described this for Lisp in <a href="https://www-formal.stanford.edu/jmc/recursive/node4.html">his paper of 1960</a>, where the program marked cells by changing a sign and one such collection took several seconds. The method is a form of <strong><a class="termLink" title="Glossary · Garbage collection" href="glossary-garbage-collection.html">garbage collection</a></strong> and is called <em>mark and sweep</em>.</p>
+<div class="lab pad" id="experiment-find-what-can-still-be-reached"><h3>Find what can still be reached</h3><p class="guide">Remove the pointer from D to E. E and F still point at each other. Will they be kept? Decide, then mark and sweep.</p><div class="bank" id="cyHeapPick"></div><svg class="plot xp" id="cyHeap" viewBox="0 0 620 316" role="img" aria-label="Eight objects joined by arrows. One variable points at A"></svg><div class="run"><button class="primary" id="cyHeapStep">Mark the next object</button><button class="secondary" id="cyHeapBack">Start again</button></div><div class="valueBox" id="cyHeapRead" role="status"></div></div>
+<p>Another method counts, for each object, how many pointers lead to it and frees it when the count reaches zero. It works at once and spreads the effort evenly. But E and F each keep the other’s count at one, although nobody can reach them. A system that only counts never frees such a ring.</p>
+<p>Automatic collection costs time and usually some spare memory. It also cannot know your intentions. An object that you will never use again but can still reach stays. A list that only ever grows is a leak in every language.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/memory">Practice · Heap memory</a></nav></section>
+<section id="linking" data-name="Separate files and linking"><h2>Separate files and linking</h2>
+<p>Translating a program of a million lines after each change would take too long, and nobody wants to translate the functions that came with the system. So a program is divided into files, and each is compiled by itself. But then one file calls a function in another, and the compiler has never seen where that function will be.</p>
+<p>You know the answer already. Leave the address blank and write down where the repair is needed. This time the note is stored in the compiler’s output, an <strong>object file</strong>, and another program does the repair. Take two files for our machine. The first is a main program that calls <code>area</code> and stores the result. The second contains <code>area</code>, which begins at its word 0 and calls <code>double</code>, which begins at its word 6.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Two object files before linking"><table><tr><th>File</th><th>Words</th><th>Names it defines</th><th>Repairs it asks for</th></tr><tr><td>main</td><td>10</td><td>start = 0</td><td>word 4 needs area</td></tr><tr><td>shapes</td><td>9</td><td>area = 0, double = 6</td><td>word 3 needs double</td></tr></table></div>
+<p>A <strong>linker</strong> joins them in two steps, as the assembler did.</p>
+<ol><li><strong>Place the files and collect the names.</strong> main takes words 0 to 9 and shapes takes 10 to 18. So area is at 10 + 0 = 10, and double is at 10 + 6 = 16.</li><li><strong>Repair the words.</strong> Word 4 receives 10. Word 3 of shapes now stands at 10 + 3 = 13, and it receives 16.</li></ol>
+<p>A note that asks for such a repair is a <strong>relocation</strong>. In the widely used file format ELF, <a href="https://www.scs.stanford.edu/21wi-cs140/pintos/specs/sysv-abi-update.html/ch4.reloc.html">a relocation entry</a> names the place to change, the symbol whose address is wanted, the kind of calculation and sometimes a number to add.</p>
+<p>Two messages now make sense. An <em>undefined symbol</em> means that some file asks for a name that no file defines. Each file was fine by itself, so the compiler could not complain. A <em>duplicate symbol</em> means that two files define the same name, and the linker does not guess which one you want.</p>
+<p>Code that many programs share, such as the functions for text and files, is often left out of the finished program. The program then holds only a note, and the system makes the connection when the program starts. One copy serves all programs, and a repair to it reaches every one of them. In return, a program can fail to start because the library on this computer is missing or too old. Finally a <strong>loader</strong>, part of <a href="the-operating-system.html">the operating system</a>, puts the words into memory and jumps to the first. <a href="processing-unit.html#linker">The Processing Unit</a> has commands for looking at these stages with a real C compiler.</p>
+<details><summary><span>The linker places a third file of 5 words between main and shapes. Which words must change?</span></summary><p>Word 4 of main, because area moves from 10 to 15, and the call to double, which now stands at 18 and receives 21. The code inside the files does not have to be compiled again.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/linking">Practice · Linking</a></nav></section>
+<section id="cost" data-name="The cost of a method"><h2>The cost of a method</h2>
+<p>A better compiler makes a program a few times faster. A better method can do far more. The Fibonacci numbers begin 0, 1, 1, 2, 3, 5, 8, and each is the sum of the two before it. This definition can be typed almost word for word.</p>
+<pre>fn fib(n) {&#10;  if n &lt; 2 { return n; }&#10;  return fib(n - 1) + fib(n - 2);&#10;}&#10;return fib(input);</pre>
+<p>The other program keeps the last two numbers and moves along the row.</p>
+<pre>let a = 0; let b = 1; let n = input;&#10;while n { let c = a + b; a = b; b = c; n = n - 1; }&#10;return a;</pre>
+<div class="lab pad" id="experiment-count-the-instructions"><h3>Count the instructions</h3><p class="guide">The first program needs 406 instructions for n = 5 and the second 128. How many will each need for n = 13? Write down two numbers, then move the slider.</p><div id="cyCostVars"></div><svg class="plot xp" id="cyCost" viewBox="0 0 620 340" role="img" aria-label="Instructions carried out by the two programs against the position n"></svg><div class="valueBox" id="cyCostRead" role="status"></div><p class="note">Both programs were translated by the compiler above. The counts come from runs of the machine. The last value that fits in a byte is fib(13) = 233.</p></div>
+<p>The loop needs 23 more instructions for each step of n. The version with two calls multiplies its work by about 1.6 each time. The reason is in the tree of calls. To find fib(5) it works out fib(3) twice, fib(2) three times and fib(1) five times, and it forgets each answer at once. At n = 13 it carries out 20,701 instructions against 312.</p>
+<p>Continue in the same proportion and the first program would need hundreds of millions of instructions for n = 34, while the loop would need fewer than 800. No optimization of single instructions makes up for that. This is why programmers describe a method by how its work <em>grows</em>. Work that grows by a fixed amount for each step is called <strong>linear</strong>. Work that is multiplied for each step is called <strong>exponential</strong>. <a href="p-vs-np.html">The P vs. NP Problem</a> asks for which tasks a method without such growth exists at all.</p>
+<p>Recursion is not to blame. The function works again on questions that it has already answered. Store each answer the first time and look it up afterward, and the version with calls becomes linear as well. This is called <strong>memoization</strong>.</p>
+<details><summary><span>A program compares every pair among n names to find duplicates. For 1,000 names it takes one second. How long for 10,000?</span></summary><p>There are n(n − 1)/2 pairs, so ten times as many names give about a hundred times as many pairs. Expect about 100 seconds. If you sort the names first, equal ones stand side by side, and the work grows only a little faster than n.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/cost">Practice · Cost and testing</a></nav></section>
+<section id="kinds" data-name="Interpreters and just-in-time compilers"><h2>Interpreters and just-in-time compilers</h2>
+<p>A compiler translates a program and leaves. An <strong>interpreter</strong> stays and carries out each step itself. It starts at once and pays again for every step. Think of a recipe in a foreign language. You can have it translated once, or have a friend beside you who reads each line aloud in your language every time you cook.</p>
+<p>Many systems combine the two. Java and Python first translate to <strong>bytecode</strong>, instructions for a machine that exists only as a program, a <strong><a class="termLink" title="Glossary · Virtual machine" href="glossary-virtual-machine.html">virtual machine</a></strong>. The same bytecode runs wherever that program exists. (Python’s documentation <a href="https://docs.python.org/el/3.16/library/dis.html">calls its bytecode an implementation detail</a> that can change with each version.) A <strong>just-in-time compiler</strong> watches the run, finds the parts that repeat often and translates those to machine code. The JavaScript in this page is treated in that way.</p>
+<p>When does translation pay? Suppose it costs C once, a pass through the interpreter costs a and a pass of the translated code costs b. After n passes the costs are n × a and C + n × b. They are equal at</p>
+<div class="eq">n = C / (a − b)</div>
+<p>With C = 20 ms, a = 100 ns and b = 10 ns, that is 20,000,000 / 90 ≈ 222,000 passes. A function that runs ten times should never be translated. The inner loop of a simulation should be, at once.</p>
+<div class="lab pad" id="experiment-the-moment-translation-pays"><h3>The moment translation pays</h3><div class="grid2" id="cxJitVars"></div><svg class="plot xp" id="cxJit" viewBox="0 0 620 340" role="img" aria-label="Total time of interpreted and translated code against the number of passes"></svg><div class="valueBox" id="cxJitRead" role="status"></div><p class="note">The numbers are examples. Real systems use several levels of translation and also collect information about types while they interpret.</p></div>
+<p>A just-in-time compiler can bet. If a value has been a whole number 10,000 times, it produces code for whole numbers with a quick check in front. If the bet fails, it returns to the interpreter. A compiler that works before the run does not have this information.</p>
+<h3>An interpreter for our language</h3>
+<p>The scanner and the parser do not care what happens to the tree afterward. In place of a generator that writes instructions, attach a function that calculates. For a number it returns the number. For a sum it asks for the value of the left side, then the right side, and adds. For <code>while</code> it uses a loop of its own language. The interpreter in <a href="#larger">the second listing</a> takes about 50 lines, and the generator more than twice as many.</p>
+<p>The two do not agree in everything. The interpreter keeps its arrays as real arrays, so it can compare the index with the length and stop. The machine sees only addresses. When a program follows the rules of the language, both must give the same answer. When it does not, as with <code>a[4]</code> in an array of four, the machine may do anything. The rules of C call this <em>undefined behavior</em>.</p>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/compiler/kinds">Practice · Compilers and interpreters</a></nav></section>
+<section id="debugging" data-name="Finding a fault" data-group="Programs you can rely on"><h2>Finding a fault</h2>
+<p>The program is written and the answer is wrong. A beginner often starts to change lines and hopes. Each change adds a second question to the first. It is quicker to treat the fault as something to be measured.</p>
+<ol><li><strong>Make it happen again.</strong> Find an input that fails every time. Write it down with the answer you expect and the answer you get.</li><li><strong>Make it small.</strong> Remove parts of the input as long as the failure stays.</li><li><strong>Find the first wrong state.</strong> A program runs correctly up to some step and is wrong afterward. Look for that step, not for the place where the damage shows.</li><li><strong>Explain it before you repair it.</strong> If you cannot say why the old line gave exactly this wrong answer, you may have changed something else.</li><li><strong>Keep the failing input as a test.</strong> Then nobody can bring the fault back unnoticed.</li></ol>
+<p>The third step needs a method. A run has many thousands of steps, and looking at each is hopeless. But you do not have to. Suppose the state is right at the start and wrong at the end. Look in the middle. If it is right there, the fault comes later. If it is wrong, it came earlier. Either way half of the run is ruled out.</p>
+<div class="lab pad" id="experiment-the-reading-that-spoiled-the-sum"><h3>The reading that spoiled the sum</h3><p class="guide">A program adds 64 readings and gets one of them wrong. How many looks do you need if you choose well? Decide, then inspect.</p><div id="cyBugVars"></div><svg class="plot xp" id="cyBug" viewBox="0 0 620 130" role="img" aria-label="A line from 0 to 64 with the part that can still contain the fault marked"></svg><div class="run"><button class="primary" id="cyBugLook">Inspect the total after this reading</button><button class="secondary" id="cyBugNew">Hide a new fault</button></div><div class="valueBox" id="cyBugRead" role="status"></div><p class="note">The readings and the fault are random. The fault adds between 1 and 5 to one reading.</p></div>
+<p>Six looks are enough, because 64 halved six times is 1. For a million steps, twenty are enough. The method is <strong>bisection</strong>. It works on the lines of an input and on the history of a project as well: test the version from the middle of last month, then halve again.</p>
+<p>It relies on one condition. Once the state is wrong, it must stay wrong. If a fault can hide again, as a wrong value that is later overwritten, a look in the middle may mislead you. A check inside the program helps here. An <strong>assertion</strong> states what must be true at a certain point, such as an <a href="#invariant">invariant</a>, and stops the program at once if it is not. The first wrong state then reports itself.</p>
+<p>Making a failing input small can be left to a program too. Andreas Zeller and Ralf Hildebrandt called their method <em>delta debugging</em>. In <a href="https://www.st.cs.uni-saarland.de/papers/tse2002/tse2002.pdf">their example (2002)</a>, 896 lines of a web page that crashed the Mozilla browser shrank to the single line that caused it, after 57 test runs.</p>
+<details><summary><span>A program is right for lists of up to 255 elements and wrong for 256. What do you look at first?</span></summary><p>Any counter or index that is kept in one byte. It can hold 0 to 255, so the number 256 becomes 0. A limit that is a power of two points to the size of a number, not to the logic of the program.</p></details>
+</section>
+<section id="trust" data-name="Correct compilers"><h2>Correct compilers</h2>
+<p><a href="#debugging">Bisection</a> finds a fault once you have a program that fails. A mistake in a compiler can put a fault into every program that it translates, although each source is correct. How do people look for such mistakes?</p>
+<ul><li><strong>Fixed tests.</strong> Thousands of small programs with known results. Each repaired bug adds one.</li><li><strong>Comparison.</strong> Produce random valid programs and translate them with several compilers. If the results differ, at least one is wrong. <a href="https://www-old.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf">Yang and others (2011)</a> reported more than 325 bugs in widely used C compilers, found in this way.</li><li><strong>Proof.</strong> <a href="https://xavierleroy.org/publi/compcert-CACM.pdf">CompCert, described by Xavier Leroy (2009)</a>, translates a large part of C and comes with a proof checked by a computer that the machine code behaves as the source prescribes. On his tests the code was about 12% slower than that of GCC at its second level of optimization. Some parts, such as the parser of that version, had no proof, and Yang’s group found faults only outside the proved part.</li></ul>
+<p>Our test of all 256 inputs compares the machine with a direct calculation, for one program. To go further, let a program build random trees with +, *, input and numbers. Compute each tree directly in JavaScript, with a remainder after every step. Compile it, run it with shortening on and off, and compare all three answers.</p>
+<h3>Let chance write the programs</h3>
+<p>The two ways of running a program in the larger language, by the machine and by the interpreter, share only the scanner and the parser. A fault in the generator will therefore show as a disagreement. The next experiment writes random programs, runs them both ways and stops at the first difference. Then it leaves out pieces of the failing program as long as it still fails.</p>
+<div class="lab pad" id="experiment-spoil-the-compiler-then-catch-it"><h3>Spoil the compiler, then catch it</h3><p class="guide">Which fault do you expect to be found first, and what is the shortest program that shows it? Decide, then run the test.</p><div class="bank" id="cyFuzzPick"></div><div class="run"><button class="primary" id="cyFuzzRun">Test up to 400 random programs</button></div><div class="valueBox" id="cyFuzzRead" role="status"></div><p class="note">The page changes one line in the text of the compiler above and runs the changed copy. The random programs contain no functions and no arrays.</p></div>
+<p>The short program at the end is worth more than the long one at the start. It usually names the faulty construction by itself. Notice what this method cannot see. If the scanner or the parser is wrong, both ways are wrong together and agree. Independent routes only help where they are independent.</p>
+</section>
+<section id="drill" data-name="Work with the numbers" data-group="Practice"><h2>Work with the numbers</h2>
+<div class="lab pad" id="experiment-eleven-calculations"><h3>Eleven calculations</h3><div id="cxPractice"></div></div>
+</section>
+<section id="words" data-name="The terms in one place"><h2>The terms in one place</h2>
+<div class="tableView" tabindex="0" role="region" aria-label="Terms about compilers"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Token</td><td>The smallest unit that the parser sees, such as a name or a symbol</td></tr><tr><td>Grammar</td><td>Rules that say which sequences of tokens are allowed</td></tr><tr><td>Abstract syntax tree</td><td>The operations and their parts, without punctuation</td></tr><tr><td>Scope</td><td>The region in which a name is visible</td></tr><tr><td>Intermediate representation</td><td>A form between source and machine code on which passes work</td></tr><tr><td>Live value</td><td>A value that a later instruction still needs</td></tr><tr><td>Spilling</td><td>Moving a value to memory because no register is free</td></tr><tr><td>Basic block</td><td>A straight run of instructions with one entrance and one exit</td></tr><tr><td>Stack frame</td><td>The memory that belongs to one call of a function</td></tr><tr><td>Bytecode</td><td>Instructions for a virtual machine</td></tr><tr><td>State</td><td>The values of all variables at one moment of a run</td></tr><tr><td>Loop invariant</td><td>A statement that is true each time a loop arrives at the same point</td></tr><tr><td>Assembler</td><td>A program that turns named instructions and labels into machine words</td></tr><tr><td>Control flow graph</td><td>The basic blocks of a program and the ways between them</td></tr><tr><td>Calling convention</td><td>The agreement on where arguments, results and saved values are kept in a call</td></tr><tr><td>Pointer</td><td>A value that is the address of another value</td></tr><tr><td>Heap</td><td>Memory whose pieces are requested and given back while the program runs</td></tr><tr><td>Garbage collection</td><td>Automatic return of memory that the program can no longer reach</td></tr><tr><td>Relocation</td><td>A note that says where an address must be filled in</td></tr><tr><td>Linker</td><td>The program that joins object files and fills in addresses</td></tr><tr><td>Bootstrapping</td><td>Building a compiler with an earlier version of itself</td></tr></table></div>
+</section>
+<section id="challenge" data-name="A compiler bug you can isolate"><h2>A compiler bug you can isolate</h2>
+<p>Without running it, predict <code>let y = input + 1; return y * (input + 2);</code> for inputs 3 and 255. Draw the tree, allocate two temporary cells and devise a program that would catch an implementation using just one.</p>
+<details><summary><span>Compare your trace</span></summary><p>The first definition writes 4 at 33 for input 3. Save that 4 at 34 while computing 3 + 2, using 35 with shortening off. The product is 20. At 255 the definition wraps to 0 and the answer is 0. With shortening off, a broken generator that overwrites 34 with 3 produces 15 on the first case. Keep that case as a test after repairs.</p></details>
+<p>For a first independent extension add a minus token and give it the same grouping rule as plus. Decide which register supplies the left operand. Require <code>9 - 3 - 2</code> to give 4 and <code>0 - 1</code> to give 255. Test with and without folding.</p>
+</section>
+<section id="transfer" data-name="A loop without a counter of its own"><h2>A loop without a counter of its own</h2>
+<p>A colleague wants a new statement in the larger language: <code>repeat n { … }</code>. It carries out the block n times, where n may be any expression. There is no variable that the programmer can see. Design the translation. State what has to be stored and where, in which order the blocks stand, and which words need backpatching. Then test your design on this program with input 2.</p>
+<pre>fn rest() { return 0; }&#10;let s = 0;&#10;repeat input + 1 {&#10;  repeat 2 { s = s + 1; }&#10;  let z = rest();&#10;}&#10;return s;</pre>
+<p>The function rest does nothing useful, but like every function it may change R0 and R1. Decide first whether the counter can stay in a register.</p>
+<details><summary><span>Compare your design</span></summary><p><b>Where the counter lives.</b> Not in a register. The inner loop and the called function both use R0 and R1, and either would destroy it. Not in a fixed cell, because a function that contains a repeat may call itself. It needs a cell in the frame, as a variable does, but with no name, so that the program cannot touch it. Two nested loops are alive at the same time, so they need two cells. Two loops one after the other can share one.<br><br><b>The blocks.</b> Calculate n once, before the loop, and store it. If n were calculated again in each round, a body that changes its variables would change the number of rounds. Then: JMP to the test. Body. Load the counter, subtract 1, store it. Test: load the counter, JNZ back to the body. If the test comes first, a count of 0 does nothing.<br><br><b>Look closer.</b> The step “subtract 1” belongs to the body, not to the test, or the first arrival would already lose a round.<br><br><b>Backpatching.</b> Only the first JMP goes forward, so only that word must be repaired. The JNZ goes back to an address that is already known.<br><br><b>The run.</b> With input 2 the outer loop runs 3 times and the inner one twice in each round, so s is 6.</p></details>
+</section>
+<section id="transfer-review" data-name="One last question"><h2>One last question</h2>
+<details><summary><span>Can two different source expressions produce identical instructions?</span></summary><p>Yes. Optimization can reduce both to the same calculation if their observable behavior agrees.</p></details>
+</section>
+<section id="reading" data-name="Sources and further reading" data-group="Sources"><h2>Sources and further reading</h2>
+<p>The teaching machine, both languages, both compilers and all counts of instructions were made for this lesson. The larger compiler was compared with its interpreter on more than 50,000 runs of random programs before publication, and the two agreed each time. No specialist has reviewed the lesson.</p>
+<ul><li>J. W. Backus and others, <a href="https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf">The FORTRAN Automatic Coding System (1957)</a>, for the aims of the first FORTRAN compiler, the example with 47 statements and the effort.</li><li>G. M. Hopper, <a href="https://fermatslibrary.com/s/the-education-of-a-computer">The Education of a Computer (1952)</a>, for the way in which A-0 copied routines and adjusted their addresses.</li><li>C. A. R. Hoare, <a href="https://personal.utdallas.edu/~hamlen/cs6371sp20/hoare.pdf">An Axiomatic Basis for Computer Programming (1969)</a>, for the rule about loops and the remark on termination.</li><li>J. McCarthy, <a href="https://www-formal.stanford.edu/jmc/recursive/node4.html">Recursive Functions of Symbolic Expressions (1960)</a>, section 4, for the reclaiming of memory.</li><li>R. Cytron and others, <a href="https://c9x.me/compile/bib/ssa.pdf">Efficiently Computing Static Single Assignment Form (1991)</a>, for SSA and φ.</li><li>M. Poletto and V. Sarkar, <a href="https://www.cse.iitm.ac.in/~krishna/cs3300/linearscan.pdf">Linear Scan Register Allocation (1999)</a>, for the method in the register experiment and its comparison with coloring.</li><li>C. Cowan and others, <a href="https://www.cs.purdue.edu/homes/xyzhang/fall07/Papers/stackguard.pdf">StackGuard (1998)</a>, for overwritten return addresses and the canary.</li><li>D. Goldberg, <a href="https://pages.stat.wisc.edu/~bwu62/771/goldberg1991.pdf">What Every Computer Scientist Should Know About Floating-Point Arithmetic (1991)</a>, section on optimizers, for the order of additions.</li><li>K. Thompson, <a href="https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf">Reflections on Trusting Trust (1984)</a>, and D. A. Wheeler, <a href="https://arxiv.org/abs/1004.5534">Fully Countering Trusting Trust through Diverse Double-Compiling (2009)</a>.</li><li>X. Yang and others, <a href="https://www-old.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf">Finding and Understanding Bugs in C Compilers (2011)</a>, for the comparison of compilers on random programs.</li><li>X. Leroy, <a href="https://xavierleroy.org/publi/compcert-CACM.pdf">Formal Verification of a Realistic Compiler (2009)</a>, for the theorem about CompCert, its speed and the parts without a proof.</li><li>A. Zeller and R. Hildebrandt, <a href="https://www.st.cs.uni-saarland.de/papers/tse2002/tse2002.pdf">Simplifying and Isolating Failure-Inducing Input (2002)</a>.</li><li>Specifications: <a href="https://docs.riscv.org/reference/abi/v1.0/riscv-cc-procedure-calling-convention.html">the RISC-V calling convention</a>, <a href="https://www.scs.stanford.edu/21wi-cs140/pintos/specs/sysv-abi-update.html/ch4.reloc.html">relocation in the System V interface</a>, <a href="https://docs.oracle.com/javase/specs/jvms/se24/html/jvms-2.html">chapter 2 of the Java Virtual Machine Specification</a>, <a href="https://w3.org/TR/wasm-core-2">WebAssembly</a> and <a href="https://www.rfc-editor.org/rfc/rfc0020">RFC 20 on ASCII</a>.</li></ul>
+<p>To build a larger language, continue with the freely readable book <a href="https://craftinginterpreters.com/">Crafting Interpreters</a> or the <a href="https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html">LLVM language tutorial</a>. <a href="the-rust-compiler.html">The Rust Compiler</a> follows a modern one through its stages. Revisit <a href="processing-unit.html#performance">processor timing and memory</a> before you measure speed.</p>
+</section>
+</article><nav class="caseLinks" aria-label="Case studies"><h2>See it at work</h2><ul><li><a href="setun-computer.html"><small>Case study · 1956 to 1970</small><strong>The Setun and the Setun-70</strong><span>What did a third digit give the designers of a computer, and what did it cost them?</span></a></li></ul></nav><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="playNext" aria-label="Simulations"><b>Try it yourself</b> <a href="topics.html#pocket-processor">A pocket processor</a> <a href="topics.html#maze-search">Search a maze</a></nav><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="next"><a href="introduction-to-rust.html" data-stop="rust"><small>Next on this branch</small><strong>Introduction to Rust</strong><em>2 hr 15 min</em></a></li></ul><p><a href="processing-unit.html">← Back to The Processing Unit</a><a href="paths.html#computers-and-code">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/how-computers-work">How Computers Work</a><a href="paths.html#path/learn-to-program">Learn to Program</a><a href="paths.html#path/compilers">Compilers</a></div></nav><a class="testLink" href="tests.html#compiler">Test your understanding · Electrical Engineering →</a><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-compiler.html">Compiler</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Compiler" aria-label="Compiler on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-modular.html">Modular arithmetic</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Modular_arithmetic" aria-label="Modular arithmetic on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-loop-invariant.html">Loop invariant</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Loop_invariant" aria-label="Loop invariant on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-assembler.html">Assembler</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Assembly_language" aria-label="Assembler on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-recursion.html">Recursion</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Recursion" aria-label="Recursion on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-call-stack.html">Call stack</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Call_stack" aria-label="Call stack on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-pointer.html">Pointer</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Pointer_(computer_programming)" aria-label="Pointer on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-buffer-overflow.html">Buffer overflow</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Buffer_overflow" aria-label="Buffer overflow on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-garbage-collection.html">Garbage collection</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)" aria-label="Garbage collection on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-virtual-machine.html">Virtual machine</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Virtual_machine" aria-label="Virtual machine on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="the-rust-compiler.html">The Rust Compiler</a><a href="making-a-dynamic-website.html">Making a Dynamic Website</a><a href="advanced-rust.html">Advanced Rust</a><a href="introduction-to-rust.html">Introduction to Rust</a><a href="databases-and-the-cloud.html">Databases and the Cloud</a><a href="creating-a-video-game.html">Creating a Video Game</a><a href="the-operating-system.html">The Operating System</a><a href="pseudo-random-number-generation.html">Pseudo-Random Number Generation</a><a href="the-design-document.html">The Design Document</a><a href="how-the-internet-works.html">How the Internet Works</a><a href="cryptography.html">Cryptography</a><a href="logical-frameworks.html">Logical Frameworks</a><a href="processing-unit.html">The Processing Unit</a><a href="install-gentoo-linux.html">Install Gentoo Linux</a><a href="create-a-video-game-in-bevy.html">Create a Video Game in Bevy</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a><a href="lessons.html#engineering">Engineering</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save lesson</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T07:06:08Z">26 December 2026 at 07:06:08 UTC</time>.<br>Created on <time datetime="2026-12-17">17 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

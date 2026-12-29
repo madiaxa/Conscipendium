@@ -1,0 +1,12 @@
+# idea|The person at the door
+A busy restaurant has six cooks. If the guests chose their cook, one would drown in orders while another stood idle. So somebody at the door takes each order and hands it to a cook. The guests see only this person.
+A large website works like that. Its name leads to one machine, the <strong>load balancer</strong>. Behind it stand several servers that can all do the same work. The balancer passes each request to one of them, for instance in turns or to the one with the fewest open requests. It also asks regularly whether every server is alive. One that stays silent gets no more work until it answers again.
+In this way a site can grow by adding servers, and one broken machine does not take it down.
+# example|A worked example
+Three servers take turns with 900 requests a second, 300 each. When one stops answering, the other two receive 450 each.
+# try|Take servers away
+Each server can handle 400 requests a second. Predict what happens when one of three fails at 900.
+LAB
+# check|A distinction to remember
+It helps only if each server can answer any request. Sessions and files must therefore be kept somewhere that all servers can reach.
+? The balancer itself breaks. What now?|The site is gone, although every server is well. Therefore a second balancer stands by and takes over the address when the first one falls silent.

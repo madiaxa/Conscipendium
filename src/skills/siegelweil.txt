@@ -1,0 +1,24 @@
+# averages|Averages over a genus|average|Average the counts of three lattices again|Predict the average number of vectors for a new prime
+What does the Siegel–Weil formula, in its simplest|1|recall|1=The average is confused with each single series.
+Two lattices of one genus have different|2|explain|1=Any combination of theta series is believed to be an Eisenstein series.
+Which information about a genus enters|2|recall|1=Data of single classes are believed to enter.
+A genus has two classes with 2 and 6 symmetries|2|calculate|The plain average 6 is taken.
+The theta series of the lattice E₈|2|calculate|σ₃(2) is taken to be 8, without the divisor 1.
+The class group of ℚ(√−23) has|2|calculate|Only prime divisors are counted.
+A local density compares the number|2|calculate|Only (0, 1) and (1, 0) are counted.
+Explain why the average of the|3|explain|Equal local data are believed to give equal counts.
+# unimodular|Even unimodular lattices|niemeier|Solve for the multiple of Δ again|Show that two lattices of rank 16 have the same theta series
+How many roots, vectors of norm 2|3|calculate|2=The number for a single known lattice is given.
+The average number of norm 2 vectors|2|explain|1=The size of the average is examined and not whether it is whole.
+Match each even unimodular lattice|2|recall|The Leech lattice is believed to have the most short vectors of every length.
+The theta series of an even|1|calculate|The term 24N is added and not subtracted.
+The modular forms of weight 8|2|apply|The weight is taken for the rank.
+The mass of the genus of|2|apply|A small mass is believed to mean many classes.
+# lengths|Lengths of theta lifts|doubling|Follow the doubling method step by step again|Find a form whose lift vanishes because an L-value is zero
+To compute the length of a theta lift|2|recall|3=A theorem about elliptic curves is chosen because an L-value appears at the end.
+Which quantity appears in Rallis|1|recall|1=The length is believed to be a multiple of the class number.
+The L-value in the inner product formula|2|apply|1=A zero is believed to say something only about cusps.
+Put the steps of the doubling method|3|explain|The Siegel–Weil formula is applied before the two kernels are joined.
+Which statements about the length of a theta|3|judge|The lift is believed to keep the length of the form.
+The class number formula for ℚ(√−23)|1|calculate|The factor 2 in the numerator is dropped.
+A theta lift θ(φ) satisfies ⟨θ(φ),|2|explain|A lift of zero is believed to show that the original form is zero.

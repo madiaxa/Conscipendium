@@ -1,0 +1,38 @@
+# routes|Shortest paths and trees|shortest|Let the water run again and predict each final vertex|Plan a cable network and the best routes from one town, and compare them > graphproblems#spanning
+On which networks can Dijkstra|2|judge|1=Any cycle is thought to disturb the method.
+A connected graph has weights on|2|judge|1=The sizes of the weights are thought to matter, and not only their order.
+For which set of terminals|1|recall|1=The case of a shortest path is taken for the case of a spanning tree.
+Find the distances from S|1|calculate|The direct street is taken to be the shortest path.
+Explain why the choice of the nearest|3|explain|The use of lengths that are not negative is left out.
+A graph has the edges PQ|1|calculate|An edge that closes a cycle is taken because it is light.
+Put the steps of the proof|2|explain|The tree is changed before the cycle is found.
+# rounds|Round trips|postman|Compare again what the letter carrier and the sales agent must do|Prove a bound for a round trip in your own town > graphproblems#hamilton
+A connected street map has exactly|2|apply|1=All streets at the odd crossings are doubled.
+Which fact shows at once that|2|judge|1=The condition for an Euler walk is applied to a cycle through all vertices.
+The distances in a traveling salesman|2|interpret|1=The bound for a method is taken for the optimum.
+A connected map has four crossings|2|calculate|The first pairing is used without comparing all three.
+Which of these problems have a known|2|judge|Similar wording is taken for similar difficulty.
+Prove that a chessboard with 7|2|explain|A failed search is offered as a proof.
+# flows|Flows and matchings|flows|Find the smallest cut in the pipe network again|Turn an assignment of rooms into a flow > graphproblems#transfer
+A flow of value 30 is|1|interpret|1=Only one of the two is thought to be proved optimal.
+All capacities in a network are|2|judge|1=One largest flow is confused with all of them.
+Why does the method for bipartite|2|explain|1=The number of edges is thought to be the obstacle.
+A network has the pipes|1|calculate|The capacities at the source are added, although the pipes at the end are narrower.
+Three wires of 1 ohm|2|calculate|The way over the third joint is forgotten.
+Four people and four tasks|3|design|The arrows from the source or to the sink have no limit.
+# covers|Covers and independent sets|covering|Select vertices again and look at the ones you left out|Prove a bound for a smallest cover with a matching > graphproblems#covering
+A graph with 15 vertices has|1|apply|1=The cover itself is taken to be independent.
+A city chooses as few clinics|1|apply|1=Covering vertices is confused with covering edges.
+Match each task with the problem|2|apply|Set cover and hitting set are exchanged.
+A cycle with 7 vertices is|2|explain|Kőnig’s theorem is used for a graph that is not bipartite.
+# structure|Containment, decomposition and sameness|containment|Read the table of the four kinds of containment again|Decompose a complete graph with ten vertices into matchings > graphproblems#decomposition
+Which property of graphs is hereditary|2|judge|1=A property that a deleted vertex can destroy is taken for hereditary.
+The edges of the complete graph with 8|2|calculate|1=The number of vertices is given, and not the number of matchings.
+A graph has a bridge|1|judge|1=The bridge is thought to lie on some cycle.
+Color refinement ends with the same|2|judge|1=A test that can only separate is taken for a proof of sameness.
+What is the result of unifying|2|recall|1=The common part is given, and not the union of the information.
+Which of these statements about containment|2|judge|A minor is taken to be a subgraph.
+The least number of forests|2|calculate|The quotient is rounded down.
+Two graphs both have 8 vertices|2|explain|The start and the first round are not compared.
+Unify the two descriptions|1|apply|Two values of one feature are kept side by side.
+Which questions concern a whole class|1|judge|A question about one graph is taken for one about all graphs of its kind.

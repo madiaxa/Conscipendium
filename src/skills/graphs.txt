@@ -1,0 +1,30 @@
+# models|Choosing a graph model|kinds|Go through the table of situations again|Model a power grid and name a question it cannot answer > graphs#uses
+A simple undirected graph has 12 vertices|1|calculate|1=Each pair is counted twice, once from each end.
+Which structure describes a road map|1|apply|1=Two-way streets and lengths are forgotten.
+An oriented graph is a digraph|2|recall|1=Orientation is confused with the absence of directed cycles.
+Match each situation with the kind|2|apply|Repeated edges are taken to be the same as a weight.
+A biologist wants to store which|3|design|A reaction with two inputs is split into two independent arrows.
+# sameness|Isomorphism and drawings|sameness|Move club A onto club B again and follow one edge|Show that the Petersen graph is not a prism > graphs#families
+A certain drawing of a graph has|2|interpret|1=A property of one drawing is taken for a property of the graph.
+Two graphs have the same number|2|judge|1=Equal degrees are believed to force equal structure.
+There are|1|calculate|Structures are counted in place of labeled graphs.
+Which of these are invariants|2|judge|A number read from one drawing or one numbering is believed to belong to the graph.
+A graph G is a cycle with|2|explain|Failing to find an isomorphism is offered as a proof that none exists.
+# parts|Parts and transformations of graphs|inside|List the operations again and try each on a small cycle|Find a minor that is not contained as a subdivision > graphs#inside
+Which graph contains a cycle through four|2|judge|1=The diagonals that an induced subgraph must keep are overlooked.
+The line graph of a star|2|apply|1=The new vertices are thought to keep the shape of the star.
+A forest has 20 vertices|1|calculate|1=The forest is treated as a single tree.
+What do you get from a cycle|2|apply|Contraction and subdivision are exchanged.
+The hypercube graph whose vertices are|2|calculate|Every edge is counted at both ends.
+Explain why no graph is regular|2|explain|A drawing that fails is offered in place of an argument about parity.
+# connection|Connectivity|connection|Break the network again with as few cuts as possible|Orient the streets of a town without bridges > graphs#connection
+A graph has minimum degree 4|2|judge|1=The order of vertex and edge connectivity is reversed.
+A connected town wants to make|2|explain|1=The condition for a round trip over every street is used.
+Put the steps in order to list|2|apply|The search begins at a vertex that still depends on others.
+A digraph has the arrows 1|2|interpret|An arrow in one direction is taken to join two components.
+Give the distance from vertex 1|1|calculate|The length of some path is given and not that of the shortest.
+# storage|Matrices and lists|storage|Edit the matrix again and read off the walks|Store a graph with a million vertices > graphs#storage
+A sparse graph has 1,000,000 vertices|2|judge|1=The advantage of the matrix is credited to the list.
+For an undirected graph with degree|1|explain|1=Only the diagonal of the matrix is added.
+Write the Laplacian matrix L|2|calculate|The sign of the adjacency matrix is not reversed.
+The adjacency matrix A of a digraph|2|calculate|The entries of the matrix are squared one by one.

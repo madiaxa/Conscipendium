@@ -1,0 +1,11 @@
+# idea|Space that looks even
+Set the word AVATAR with the same gap between all the letters. It falls apart, because the slanted sides of A and V open wide holes. The eye does not measure the distance between the outermost points. It sees the <em>area</em> between two letters. So a typesetter moves certain pairs closer together, A and V, T and o, and leaves others alone. This adjustment for single pairs is <strong>kerning</strong>.
+In the days of metal type, a part of a letter was made to hang over the edge of its block, and this overhanging part was called the <em>kern</em>. Today a font file carries a list with hundreds or thousands of pairs and the shift for each. Large headlines often need a further touch by hand, because the eye notices holes more easily in large letters.
+# example|A worked example
+In “AV” the slanted sides leave a wide gap, so the letters are moved closer together until the space looks like that in “HI.”
+# try|Close the holes
+Move the pairs until the word looks even. Predict which pairs need it and which do not.
+LAB
+# check|A distinction to remember
+The goal is space that looks equal and not space that measures equal. Changing the space between all letters by the same amount is called tracking.
+? A designer adds 20 units of space between all the letters of a title in capitals. Is this kerning?|No, it is tracking, because every gap changes equally. The uneven pairs are still uneven afterward and may need kerning as well.

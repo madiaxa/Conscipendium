@@ -1,0 +1,12 @@
+# idea|What does a new customer cost?
+A stand at a fair, an advertisement, a free sample and the salary of a salesperson all have one purpose: to win people who have not bought before. Add up all this spending over some period and divide it by the number of customers it won. The result is the <strong>customer acquisition cost</strong>.
+The number has a meaning only beside another one, the <a href="glossary-lifetime-value.html" class="termLink">customer lifetime value</a>, which is the profit that a customer brings over time. A company that pays 15 to win somebody worth 20 can grow. One that pays 25 for the same person loses more with every success.
+# example|A worked example
+A campaign costs $1,200 and brings 80 new customers. Each cost $15. If a customer is worth $20 over time, $5 remains.
+# try|Spend more on advertising
+The first dollars reach people who are already interested. Later ones reach people who are not. Each customer is worth $20. Predict where the <em>next</em> customer stops being worth the money.
+LAB
+The curve is invented. Its shape is typical: each further customer is harder to win.
+# check|A distinction to remember
+Count only customers who would not have come anyway. Otherwise the cost looks too low. The next customer usually costs more than the average, because the easy ones came first.
+? A restaurant pays nothing for advertising. Is its acquisition cost zero?|Only if nothing else was spent to attract new guests. A discount for first visits or the higher rent of a busy corner serves the same purpose and belongs in the sum.

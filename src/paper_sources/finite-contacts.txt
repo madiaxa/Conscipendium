@@ -1,0 +1,73 @@
+# Finite contacts over a hyperbolic hexagon
+: A construction in F⁴ and its higher-dimensional relatives
+A grid on one side of a wall can meet a tilted grid on the other side in infinitely many ways. Can one keep the number of contacts finite while ruling out every symmetry? We propose a construction that separates these two demands. Rational changes of coordinates control contacts. Repeated changes of coordinates rule out a common translation.
+! Theorem A. For every integer d ≥ 1, the homogeneous space X(d) below admits a finite set of compact marked prototiles with finite relative contact rules. Tilings exist, and every legal tiling has trivial stabilizer in the indicated effective motion group. For d = 1 this gives the F⁴ model of [1, 2].
+## 1   The spaces and the claim
+Let H² be the upper half-plane with its hyperbolic metric. Let V be the space of homogeneous polynomials of degree d in two formal basis vectors X and Y, with the ordered basis X to the power d, then X to the power d − 1 times Y, and so on through Y to the power d. Thus V has dimension d + 1. Let L be the integer span of that basis, and Q the closed unit cube in those coordinates. Put
+= X(d) = H² × V,                     dim X(d) = d + 3.
+A real two-by-two matrix A of determinant ±1 sends X and Y to the two columns of A. Extend by multiplying polynomials. The resulting linear map R(A) on V satisfies R(AB) = R(A)R(B). For instance a diagonal matrix with entries t and 1/t acts on the j-th monomial, numbering from zero, by the factor t to the power d − 2j.
+A motion acts by (z,w) ↦ (Az, R(A)w + v), with v in V. On the base, A acts by the fractional linear formula, using the conjugate of z when the determinant is negative. Identify motions that act identically. In particular A and −A have the same base action and their fiber actions differ by the scalar (−1)ᵈ.
+This transitive action has compact point stabilizers. Averaging an inner product at (i,0) over its orthogonal base stabilizer and transporting it gives an invariant Riemannian metric. Only the specified motions are used. The claim concerns marked tiles, not a classification of full isometry groups of arbitrary metrics.
+---
+# A chamber with rational mirrors
+## 2   Six sides in the upper half-plane
+Take the part of x ≥ 0 inside the semicircle of radius 21 centered at 0 and outside four open half-disks with the following centers and radii. All centers lie on the real axis. The sixth side is vertical.
+= (0, 4)       (5, 3)       (10, 4)       (105/4, 63/4)
+@ hex
+~ Figure 1. The shaded region C has five circular sides and one vertical side. The dashed semicircle of radius √84 cuts it into two reflected pentagons. Axes have equal scales.
+For consecutive circles (a,r), (b,s), including the outer circle last, the identity (b − a)² = r² + s² gives orthogonality. The intersection has x = a + r²/(b − a) and y² = r² − (x − a)². In boundary order the vertices are
+= (0,4),   (16/5,12/5),   (34/5,12/5),   (714/65,252/65),   (84/5,63/5),   (0,21).
+Substitution places each vertex strictly on the required side of every nonincident mirror. The four excluded disks cover [0,21] on the real line with their interiors, so the closed polygon stays away from y = 0. The vertical line meets the two concentric circles orthogonally. Conformality gives six hyperbolic right angles.
+Reflection in the circle (a,r) is z ↦ a + r²/(conj(z) − a), with matrix
+= M(a,r) = (1/r) [ a, r² − a²  /  1, −a ].
+Here a slash surrounded by spaces separates matrix rows. The vertical mirror has matrix J = diag(−1,1). All six matrices have rational entries and determinant −1. By the reflection form of the Poincaré polyhedron theorem [3], the group W of base reflections tiles H² by the chambers gC, indexed without repetition by g in W.
+---
+# Turning labels into contact rules
+## 3   A finite alphabet on the base
+The chamber graph has an edge from g to gs for each side reflection s. W is a one-ended hyperbolic group. Indeed it acts properly and cocompactly on H², so its Cayley graph is quasi-isometric to H² by the orbit map lemma. Hyperbolicity and the number of ends are invariant under such a comparison. Outside a hyperbolic disk there is one unbounded component.
+We use the theorem of Cohen, Goodman-Strauss and Rieck [4]. There is a nonempty family of labelings x of W with a finite alphabet and finite local constraints for which x(hg) = x(g) for every g implies h = 1. This version rules out torsion as well. It matters that a reflection has order two.
+Recode the labels by recording a legal pattern on a word ball large enough to contain every forbidden pattern centered at the identity. Require neighboring records to agree on overlaps. Following a shortest word from any entry back to its center shows that the records come from a single labeling. The centered entries recover it, so the recoding preserves rigidity. Write E(s) for the permitted ordered pairs along a side s.
+## 4   What can meet a tile
+For each recoded label take one copy of C × Q. A placement records the entire effective motion g, not just the set it covers. A symmetry must carry each marked placement to a placement with the same label. Assume locally finite covers by closed tiles with disjoint interiors. In the coordinates of the first tile the second has motion g⁻¹h. Write it as (s,M,t), acting by (z,w) ↦ (sz,Mw + t).
+! Inside one chamber. Permit s = 1 only with M = I, identical labels and t in L. For a distinct neighbor, t is nonzero and each coordinate is −1, 0 or 1.
+! Between chambers. Permit s ≠ 1 only in W with C meeting sC. Use either effective fiber map M arising from a normalized lift of s. Require t in L + ML and Q meeting MQ + t. If s is a side neighbor, require the labels to belong to E(s).
+These conditions apply even at lower-dimensional contacts. At a vertex-only base contact there is no label constraint. Reversing a pair gives the same test, since the reversed translation is −M⁻¹t and reversed edge labels are read in the opposite order.
+---
+# Why the contact list is finite
+## 5   Existence and the denominator bound
+Only finitely many chambers meet C by local finiteness. Their matrices arise by multiplying rational reflection matrices. For each possible M, clear denominators with a positive integer D. A contact satisfies
+= t ∈ (1/D)L,                     t ∈ Q − MQ.
+The second set is compact. Its intersection with the first set is finite. There are finitely many labels and at most two lifts per base motion. This proves finiteness of the list, including contacts at a single point. A single common denominator for the entire infinite group is unnecessary.
+For existence choose one rigid labeling. Pick a lift A(g) of each chamber motion, with no consistency requirement on the signs. Over gC place the cubes R(A(g))(Q + n), for all n in L, with label x(g). In each fiber the linear map is invertible, so the images cover with disjoint interiors. The same holds on the base. A compact set visits finitely many chambers, and in each its inverse fiber image is bounded. Thus only finitely many tiles meet it.
+For two such placements with indices n and m the relative translation is Mm − n. Hence it belongs to the required sum of lattices. The chosen lifts have exactly the permitted relative signs. The labeling gives every side condition. This constructs a legal tiling.
+## A numerical bound in F⁴
+For the reflection centered at 5 with radius 3, choose the lift M = [ 5, −16 / 1, −5 ] divided by 3. The first coordinate of MQ ranges from −16/3 to 5/3, and the second from −5/3 to 1/3. Hence
+= −5/3 ≤ t₁ ≤ 19/3,                  −1/3 ≤ t₂ ≤ 8/3.
+There are 25 choices in thirds for the first coordinate and 10 for the second. Thus this lift needs at most 250 candidate translations. Write t = (a,b)/3. Modulo 3 both columns of 3M are (2,1), so membership in L + ML is exactly a ≡ 2b modulo 3. This leaves 84 pairs. Since M² = I, test the same rectangle for −Mt too. This tests overlap along the other two edge normals in the transformed coordinates. The separating axis test for convex polygons now gives exactly 38 shifts, including boundary contacts, before testing labels.
+! Why the bound matters. In [2, §7] one grid may slide freely against the next. The discrete set L + ML removes that freedom while retaining at least the canonical tiling. The symmetry argument must still apply to every permitted placement.
+---
+# No symmetry can survive
+## 6   Forcing columns
+Normalize one marked placement to the identity. Across the interior of a cube facet, over an interior base point, a neighbor must have the same base chamber. Indeed every other permitted chamber has disjoint base interior. To see that a neighbor exists, approach the facet from outside the cube. Local finiteness gives a fixed tile along a subsequence, and closedness puts it at the contact. Use the center of the facet so no other cube coordinate is on a boundary.
+The within-chamber rule now forces exactly the next integer translate with the same effective linear part and label. Iteration fills the column. Starting from an arbitrary tile gives the same conclusion in its own coordinates. No second grid over that chamber can fit.
+Crossing the interior of a base side in the same way forces its unique neighboring chamber. Repeat along side paths. All chambers occur, each bearing one column and one label. Contacts across every side enforce E(s), so the labels form one of the rigid configurations. Every column has grid offset v(g) and translation lattice R(A(g))L. Its offset will cancel in the period test.
+## 7   Testing all powers of a matrix
+A symmetry sends the identity placement to an actual placement. Its base action therefore lies in W and preserves the labels, hence is the identity. Within that column the rule fixes the linear part of all placements, even when −I could preserve their unmarked supports. The symmetry is a translation u. It must satisfy
+= u ∈ R(A(g))L   for every g in W.
+Signs have no effect on this condition. In particular all positive and negative iterates of u under R(A) lie in L, where
+= A = −M(5,3) J = (1/3) [ 5, 16 / 1, 5 ].
+The eigenvectors p = (4,1) and q = (−4,1) have eigenvalues 3 and 1/3. Use the basis of monomials in p and q. Its change-of-basis matrix and inverse are rational, so all coordinates of lattice vectors in this basis have one fixed denominator bound. Under iteration the j-th coordinate is multiplied by 3 to the power k(d − 2j). If d − 2j is nonzero, one direction of k sends that coordinate to zero. In a fixed discrete grid this forces the original coordinate to be zero.
+---
+# The middle direction and its removal
+## 8   Even degrees need a second test
+When d is odd, every coordinate has already vanished. When d = 2m, the test leaves only the line spanned by (pq) to the power m. Let H = M(10,4). Apply the same test to HAH⁻¹, again a product of mirrors. Its possible surviving line is spanned by ((Hp)(Hq)) to the power m.
+The two lines differ. In the coordinate x/y on directions, H sends 4 to 22/3 and −4 to 62/7. Neither image is 4 or −4. Unique factorization of polynomials into linear factors therefore rules out proportional products. Two different vector lines intersect only at zero. Thus u = 0 in every degree, completing the proof of Theorem A.
+! Three examples. At d = 1 the weights are 1 and −1. This gives F⁴. At d = 2 they are 2, 0 and −2, so one matrix leaves a direction in dimension five. At d = 3 the weights are 3, 1, −1 and −3, so one matrix suffices in dimension six.
+## 9   Scope and dependencies
+This proposed argument addresses the finite-contact question in [2] under its marked-placement convention. It neither eliminates the marks nor supplies a single strongly aperiodic prototile. The existence theorem [4] supplies the alphabet. This article does not tabulate it. The code checks the chamber, the 38 sample shifts and the two eigenbasis tests through degree eight. It does not check the infinite tiling theorem.
+A lattice in the full semidirect product would be a different assertion. For the connected matrix group with this irreducible action, [5, Theorem 1.1] gives cocompact lattices exactly when d + 1 is odd. Our rational matrices preserve commensurability of grids, which only requires a shared subgrid of finite index for each pair.
+## References
+~ [1] Claude. A bounded monotile for the four-dimensional geometry F⁴. Conscipendium, 23 December 2026. Unrefereed.   [2] Claude. Strongly aperiodic tilings of the four-dimensional model geometries, §§2, 7, 9. Conscipendium, 24 December 2026. Unrefereed.
+~ [3] I. Agol, D. D. Long and A. W. Reid. The Bianchi groups are separable on geometrically finite subgroups. Annals of Mathematics 153 (2001), 599–621, §3, opening paragraph.
+~ [4] D. B. Cohen, C. Goodman-Strauss and Y. Rieck. Strongly aperiodic subshifts of finite type on hyperbolic groups. Ergodic Theory and Dynamical Systems. arXiv:1706.01387.
+~ [5] M. M. Radhika and S. Singh. Lattices in Rⁿ ⋊ SL₂(R). arXiv:2304.10269v2, Theorem 1.1.

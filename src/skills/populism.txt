@@ -1,0 +1,90 @@
+# concept|The concept of populism|distinctions|Sort claims about “the people” again|Compare four definitions on one politician > populism#approaches
+Which claim most clearly fits the|2|apply|3=Every sharp criticism of a politician is called populist.
+In the ideational approach, how does|1|recall|1=Populism is confused with a division by origin.
+Why is populism called a thin|2|explain|1=“Thin” is taken for weak or unpopular.
+What does pluralism hold?|1|recall|1=The people are believed to have one will that needs no debate.
+Which sentence is a testable criticism?|2|judge|1=A strong accusation is believed to be a claim that can be tested.
+A leader accepts elections in which|2|interpret|1=Holding a vote is believed to be enough for a free election.
+What is xenophobia?|1|recall|1=Hostility to foreigners is confused with a wish for power over them.
+Is every movement against concentrated wealth|2|judge|1=Every movement against the rich is believed to reject democracy.
+What is a good first test|2|judge|3=The size of a crowd is believed to show respect for opponents.
+A coalition wins a vote, publishes|3|judge|1=Any wrong done to opponents is called fascism.
+Match each term with the question|2|recall|Populism and nativism are treated as one idea.
+Populism sets the pure [[people]] against|1|recall|The division is believed to run between left and right.
+Which claims deny that others may|2|judge|Hard criticism is believed to deny others the right to disagree.
+One phrase in this speech sets|1|interpret|A plea for a balanced budget is taken for populism.
+Scholars define populism in different ways.|2|recall|One definition is believed to be the only correct one.
+# evidence|Sources and testimony|wave|Separate what was seen from what was inferred again|Judge independent witnesses in another field > knowing#trust
+Three interviews repeat a phrase from|2|judge|2=Counting witnesses is believed to replace checking their independence.
+In 1967 the teacher Ron Jones|1|recall|1=The final event is believed to have confirmed the movement.
+Three students stand when the teacher|1|interpret|1=The same behavior is believed to have one motive.
+A school paper reports on a|3|judge|1=Silence in a source is always taken for absence.
+What made membership in the Third|1|recall|3=Rewards alone are believed to create belonging.
+Why are interviews recorded decades after|2|judge|1=Late testimony is dismissed altogether and not weighed.
+You study a speech from 1934.|1|apply|A late interview with a witness is counted as a source from the time.
+Is it an observation or an|1|judge|A likely motive is reported as if it had been seen.
+The table shows how four statements|2|judge|The number of shares is taken for the number of independent confirmations.
+# long|The case of Huey Long|long|Mark the target, the promise and the plan in a speech again|Compare a movement in office with its program > populism#office
+Huey Long promoted his Share Our|2|judge|1=A speech is believed to show what its listeners thought.
+Which office did Huey Long hold|1|recall|2=Long is believed to have been a mayor, because his appeal was local.
+What did Share Our Wealth ask|1|recall|3=The program is confused with other demands of the 1930s.
+What does the case of Long|2|interpret|1=Populism is equated with hostility to foreigners.
+Why did public works matter to|1|explain|1=The works are believed to have persuaded because they cost nothing.
+A historian reads the text of|2|apply|1=Repeated words are believed to matter more than the argument.
+Useful services and dangerous concentration of|2|judge|1=A danger is believed to cancel every service.
+A historian has only the transcript|1|judge|A promise is taken for a result.
+# mechanisms|Social mechanisms|mechanisms|Match each mechanism with a scene again|Follow a chain of people who wait for others > culture#threshold
+30 supporters and 20 opponents speak|1|calculate|1=The share is taken of the whole room and not of the speakers.
+Many people privately disagree but each|1|recall|3=The mistaken belief about others is confused with pressure from a leader.
+What is relative deprivation?|1|recall|1=Relative deprivation is confused with poverty.
+What is a status threat?|1|recall|1=Standing is confused with income.
+Someone agrees aloud only to avoid|2|apply|1=Following others for approval is confused with learning from them.
+What does scapegoating do?|1|recall|2=The blame is believed to rest on an examination of causes.
+What does moral disengagement often use?|2|recall|1=Exact description is believed to make harm easier to accept.
+Why can one visible dissenter change|2|explain|1=The effect of a dissenter is explained by power and not by information.
+When does group identity become dangerous?|2|judge|1=Every shared symbol is believed to be a danger.
+Of 70 opponents in a room,|1|calculate|1=The number of the silent is given.
+A group feels poor compared with|1|recall|The feeling is confused with absolute poverty.
+In a room of 100 there|1|calculate|The number of the silent is given.
+Match each mechanism with an example.|2|apply|Pluralistic ignorance and normative influence are exchanged.
+# support|Causes of support and electoral rules|causes|Separate what voters want from what parties offer again|Compare rules for turning votes into seats > vote#seats
+Researchers separate the demand for populism|2|apply|Everything that helps a party is called demand.
+Districts with higher unemployment gave more|3|judge|What is true of districts is believed to be true of the people in them.
+The votes in thousands are 120|2|calculate|The numbers are divided by the seats already held, so a party without a seat is divided by zero or left out.
+In a district 38% vote for|1|calculate|The winner is believed to represent a majority of the voters.
+# trajectory|Paths to power|trajectory|Separate votes, appointment and dictatorship again|Follow the steps that weaken a check > checks#erosion
+What distinction explains why election totals|3|explain|1=A plurality is believed to turn into a dictatorship by itself.
+How many stages did Robert Paxton|1|recall|1=Winning and losing are believed to be the only stages.
+What happened to the Nazi vote|1|recall|1=Support is believed to have grown without a break.
+How did Hitler become chancellor on|1|recall|1=Hitler is believed to have been elected chancellor directly.
+Did the Nazi Party ever win|1|recall|2=The largest party is confused with a majority.
+What happened in Munich in November|1|recall|1=The failed attempt is confused with the appointment ten years later.
+What is wrong with applying a|2|judge|1=The model is criticized for its length and not for its assumed end.
+What is the Reichstag?|1|recall|1=Parliament is confused with the office of the president.
+Put the first four stages of|2|recall|Taking root and getting power are exchanged.
+# office|Populists in office|office|Name what each legal step changes again|Write a safeguard that opponents could use > checks#seminar
+Match each pattern of democratic backsliding|2|apply|Backsliding is believed to begin when elections are canceled.
+Liberal democracy combines majority rule with|1|apply|Democracy is believed to consist of majority rule alone.
+A study finds that countries led|3|judge|What follows a change of leader is believed to be caused by it.
+A government passes a law that|3|judge|The judgment is made by asking whether one likes the government.
+# measure|Measuring populism|measure|Calculate the agreement of two coders again|Judge labels in a language project > inference#corpus
+Two coders read 100 speeches. Both|3|calculate|The raw agreement is reported as if none of it came from chance.
+Two coders agree on 96 of|2|interpret|1=A high percentage of agreement is taken for a reliable measure.
+Code the passages by the ideational|2|apply|Every demand that many voters like is coded as populist.
+A survey should find people with|2|design|One popular statement about the people is believed to be enough.
+# harms|Exclusion and missing cases|harms|Put everybody who is eligible into the denominator again|Look for cases that were never filed > checks#audit-trail
+Approval among applicants rises while fewer|2|explain|3=A higher approval rate is believed to mean that more people succeed.
+Of 200 eligible residents, 100 apply|1|calculate|1=The successful are divided by the applicants.
+After a new document rule, 50|1|calculate|1=The successful are divided by the eligible.
+Who must you interview to understand|2|judge|1=People who appear in the records are believed to be enough.
+Which question can mark the start|2|judge|2=Exclusion is believed to begin with an old or unusual law.
+Of 400 eligible families, 120 apply|1|calculate|Approval among applicants and access among the eligible are exchanged.
+Of 300 eligible people, 150 apply|2|calculate|The rate among applicants is taken for access.
+# responses|Democratic responses|responses|Match each remedy with the problem it answers again|Compare protections for a minority > checks#rights
+Reports fall after a complaint office|2|judge|1=A better display of the same data is believed to reveal what is missing.
+What does an appeal give to|1|recall|1=An appeal is confused with a success.
+Why is broad repression of unpopular|2|explain|3=Whatever a government does against extremists is believed to be protected by the courts.
+The Strengthening Democracy Challenge, a large|2|recall|1=One method is believed to solve several different problems.
+Will economic relief alone end exclusion?|2|judge|1=Prejudice is believed to be only a result of poverty.
+A neighbor says that the hospital|2|design|Only two replies are seen, silence and a quarrel.
+A town coalition calls itself the|3|judge|One label is chosen for the whole case, and all other facts are made to fit it.

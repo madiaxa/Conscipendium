@@ -1,0 +1,13 @@
+# idea|Why bells appear everywhere
+Roll one die, and every number from 1 to 6 is equally likely. Roll two and add them. A total of 7 can happen in six ways, and a total of 12 in only one, so middle totals are common and extreme ones are rare. With each further die, the extremes need more luck. All dice must agree to give the largest total, while countless mixtures give a middle one.
+The <strong>central limit theorem</strong> says that this always happens. Add or average many independent values, and the results pile up in the shape of a bell, whatever the shape of the single values. The bell also gets narrower as the average includes more values. Its width shrinks with the square root of their number, so four times as many values make it half as wide.
+This is why the <a href="glossary-normal-distribution.html" class="termLink">normal distribution</a> describes so many measurements. A height or an error is often the sum of many small, separate influences.
+# example|A worked example
+One roll of a die gives each number equally often. The average of two dice is already most often 3.5. With thirty dice, the averages form a narrow bell around 3.5.
+In numbers, one die has a standard deviation of about 1.71. The average of 30 dice has 1.71 / √30 ≈ 0.31. About 95% of such averages fall between 2.9 and 4.1.
+# try|Average more dice
+Each bar shows the exact chance of an average. Predict at how many dice you would first call the shape a bell.
+LAB
+# check|A distinction to remember
+The theorem describes averages and sums, not the single values, which keep their own shape. It needs values that do not depend strongly on each other and that have a limited spread. If one value can outweigh all the others, the bell may never appear.
+? The wealth of single households is very unevenly spread. Does the average wealth in samples of 1,000 households follow a bell?|Roughly, if no single household is large enough to dominate a sample. With one billionaire in some samples, the averages can remain lopsided even at that size.

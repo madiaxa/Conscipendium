@@ -1,0 +1,45 @@
+# open-sets|Open sets and constructions|nearness|List the open sets of a small topology again|Construct a space that is not Hausdorff and find its limits > topology#separation
+Which family of subsets of {1, 2, 3}|2|apply|1=The union of {1} and {2} is not checked.|Test unions of two sets first.
+Why does the definition of a topology allow only finite|2|explain|1=An infinite intersection is believed to be always empty.
+The two ends of [0, 1] are glued|2|interpret|1=Only one end of the interval is seen near the glued point.
+A line has its origin replaced|2|judge|2=A space that looks like a line near every point is believed to be Hausdorff.
+A topology on the points a, b, c|2|design|Sets are added that no union or intersection forces.
+A set has two points. There|2|calculate|Only the smallest and the largest topology are counted.|Decide for each single point whether it is open.
+The set {1, 2, 3} has|2|calculate|A single point is believed to be closed in every topology.|List the closed sets first.
+Prove that a sequence in a|2|explain|The proof uses distances, which a Hausdorff space need not have.
+# continuity|Continuity and homeomorphisms|continuity|Compare preimages and images of open sets again|Decide which quotient maps are open
+Which statement defines continuity|1|recall|1=Continuous maps are confused with open maps.
+The interval [0, 2π) is wrapped once|2|explain|2=The map is believed to be two-to-one at the seam.
+A continuous one-to-one map goes from a compact|3|explain|1=Compact is confused with finite.
+The set {0, 1} has the|3|apply|A function with two values is believed to be discontinuous in every topology.|Find the set on which f is 1.
+Explain why no homeomorphism exists between|2|explain|One failed attempt at a map is taken for a proof that no map exists.
+# global|Compactness and connectedness|compactness|Look for a cover without a finite subcover again|Prove that a product of two compact spaces is compact
+Which subset of the plane is compact|2|judge|3=A sequence is called closed although its limit is missing.|Test closed and bounded separately.
+Which argument shows that the line and the plane|2|explain|1=The plane is believed to have more points than the line.
+Sort these subsets of the line|2|apply|A set with infinitely many separate points is never believed to be compact.
+The drawing shows a figure made of thin lines|2|interpret|A point on a closed loop is believed to cut the loop into two pieces.
+Remove one point from each figure,|2|calculate|Four lines meet in the middle of the figure eight, so four pieces are expected.
+Prove that the image of a|2|explain|The proof starts with a cover of the first space and not of the image.
+# loops|The fundamental group|loops|Follow the loops around a post again|Calculate the group of a knot complement
+Which of these spaces is contractible|1|interpret|2=The sphere is called contractible because all its loops shrink.
+What is the fundamental group of the plane with two|2|apply|1=Loops around two holes are believed to commute.
+What is the fundamental group of the torus|1|recall|1=The group of the torus is confused with that of the figure eight.
+A loop runs around the origin|1|calculate|The winding number is squared and not doubled.
+What is the fundamental group of the space from a disk|2|apply|1=The glued disk is believed to change nothing.
+Match each space with its fundamental group|2|recall|The groups of the torus and the figure eight are exchanged.
+A circle has the generator a.|2|calculate|The smaller of the two exponents is taken for the order.|Combine the two rules into a rule with a smaller exponent.
+A connected graph has 5 corners|2|calculate|Every edge is counted as a loop.|How many edges does a spanning tree use?
+The Klein bottle has the fundamental|3|calculate|The rule is believed to say that b is trivial.
+# coverings|Covering spaces|coverings|Lift a loop from the circle to the line again|List the coverings of a figure eight with three sheets
+Which subgroup of the fundamental group belongs|2|recall|1=The largest cover is matched with the largest subgroup.
+A connected covering of the figure|2|calculate|The group of a cover is believed to have fewer generators because it is a subgroup.
+The free group on two generators|3|calculate|The map that sends both generators to 0 is counted as well.|Count the maps onto a group with two elements.
+The map z ↦ z³ covers|2|apply|Every loop is believed to lift to a loop.
+Put the steps of the proof|2|explain|The deformation is attempted in the circle, where straight lines do not exist.
+# applications|Applications of loops|polynomial|Count the turns of a polynomial on a large circle again|Show that two opposite places on Earth share temperature and pressure
+On a very large circle around 0|2|calculate|1=The exponent of the second term is taken.
+Put the steps of a topological proof|2|explain|The contradiction is claimed before the winding number is shown to be constant.
+Which of these spaces has a continuous map|2|apply|1=The rim of the disk is believed to allow a map without fixed points.
+Let p(z) = z⁴ + z|2|calculate|The winding number is believed to be the degree on every circle.|Which term is the largest on each circle?
+Which spaces have the property that|2|judge|Brouwer’s theorem is applied to spaces that are not compact or have a hole.
+Assume that no continuous map from|3|explain|The ray is drawn from x through f(x), and then points of the rim need not stay fixed.

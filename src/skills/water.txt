@@ -1,0 +1,58 @@
+# sources|Water sources and contaminants|intake|Trace the sources behind the pipes again|Plan a supply for an island > water#transfer-review
+Two wells have the same depth.|2|apply|1=The equipment is suspected, although pumping changes the groundwater.
+Turbidity falls after settling but conductivity|2|interpret|1=Dissolved salt is believed to settle like mud.
+Which problem can persist even when|2|judge|1=Two barriers are believed to weaken each other.
+What removes it from water most|1|apply|Clear water is believed to be safe water.
+Seawater slowly enters the wells of|3|design|Deeper wells are believed to reach fresher water at the coast.
+# clarify|Coagulation, settling and filtration|settling|Race the particles to the outlet again|Judge a filter by its headloss and its outflow > water#filterbeds
+Why might vigorously stirring newly formed|2|explain|2=Faster stirring is believed always to give larger flocs.
+A basin handles 180 cubic meters|1|calculate|1=The area is divided by the flow.
+How do stacked inclined plates help|2|explain|2=The plates are believed to work as heaters.
+Why release pressure in a dissolved|2|explain|2=Bubbles are believed to act by chemistry and not by lifting.
+A mature slow sand bed has|2|apply|2=The bed is believed to work as a sieve only.
+Where should an operator look for|1|apply|2=Caught material is believed to leave with the clean water.
+Arrange the stages for removing fine|1|recall|Filtration is believed to come before settling.
+A basin has an overflow rate|2|calculate|Particles slower than the overflow rate are believed to escape completely.
+A small particle settles with a|2|calculate|The speed is believed to grow in proportion to the diameter.
+A basin must treat 240 m³|1|calculate|The flow is multiplied by the rate.
+A rapid sand filter needs cleaning.|2|recall|A filter is believed to work best directly after cleaning.
+The basin is 3 m deep,|2|design|The basin is made smaller, although a slow particle needs more time.
+# dissolved|Softening, exchange and adsorption|conditioning|Follow the hardness out of the water again|Say what a softener leaves behind > water#surfaces
+What explains a pH increase across|2|explain|3=Air is believed to bring acid into the water.
+What does soda ash supply to|2|recall|3=Soda ash is believed to add calcium.
+An odor returns gradually at the|2|interpret|1=The bed is believed to hold less because of its weight.
+How can a working softener leave|2|interpret|1=Softened water is believed to be free of salt.
+Hardness is often given as calcium|2|calculate|The mass of calcium is reported without conversion.
+An ion exchange resin holds 2.0|2|calculate|Milliequivalents are used as if they were equivalents.
+Which process removes the substance?|2|apply|Activated carbon is believed to remove everything that is dissolved.
+# desalination|Membranes and desalination|osmosis|Reverse the flow again|Balance the salt of a whole plant > water#saltbudget
+A plant needs to keep proteins|1|apply|2=Evaporation is chosen, although it would hold the salt back.
+A membrane has an osmotic difference|2|interpret|1=Any pressure on the salty side is believed to push water to the fresh side.
+Desalination recovery rises at fixed feed|2|interpret|2=The salt is believed to disappear.
+What makes neighboring channels in electrodialysis|2|recall|2=Temperature is believed to drive the ions.
+What extra component helps electrodeionization polish|3|recall|1=The channels are believed to need living helpers.
+How does a second effect reuse|2|explain|3=Steam and seawater are believed to be mixed.
+What could let saline liquid contaminate|2|explain|1=The normal vapor is taken for the leak.
+Why separate hydrate crystals from brine|2|explain|1=Warming is believed to create salt.
+A 200 L feed at 40%|1|calculate|Recovery is taken for the share that becomes brine.
+Match the desalination method to its|2|recall|Flash evaporation is believed to need a rise in temperature at the moment of boiling.
+Seawater contains about 0.55 mol/L of|3|calculate|The two ions are counted as one particle.
+A membrane passes 1.2 L per|1|calculate|The osmotic pressure is not subtracted.
+A plant takes in 1,000 L|2|calculate|The brine is believed to keep the concentration of the feed.|Balance the volume first and the salt second.
+A membrane lets 0.35 g/L of|1|calculate|The share that passes is given.
+An island has much sunshine, expensive|3|design|Free sunlight is believed to make the still the cheapest choice at any size.
+# disinfection|Disinfection and its byproducts|disinfection|Open the leaking valve again|Weigh a byproduct against protection > water#oxidants
+A distribution network uses chloramine. Why|3|explain|1=Nitrite is believed to be added on purpose.
+Why can suspended solids reduce UV|2|explain|2=Particles are believed to turn the light into a lasting protection.
+An ideal two-log and then three-log|2|calculate|The two log values are multiplied and not added.
+Pair each treatment with a concern|2|recall|Every oxidant is believed to give the same byproduct.
+Of the water of a plant,|2|calculate|The small leak is believed to lower the result by only 1%.
+The CT value is the concentration|1|calculate|The two values are multiplied.
+Does it leave protection in the|1|recall|The strongest disinfectant is believed to protect longest.
+Ultraviolet light gives an intensity of|1|calculate|The dose is multiplied by the intensity.
+# tap|Groundwater cleanup and tap water|tapwater|Follow the water from the plant to the tap again|Decide what a claim of a clean aquifer must show > water#cleanup
+A treated aquifer has less dissolved|3|judge|1=A lower concentration is believed to mean that the metal is gone.
+A sample from a tap contains|2|interpret|1=The plant is suspected, although its water contains hardly any lead.
+Which steps lower the amount of|2|apply|Boiling is believed to remove every danger.
+Groundwater moves at 0.2 m per|2|calculate|The pollutant is believed to travel as fast as the water.
+Tests find bacteria in the water|2|judge|The cause is believed to be needed before anyone is warned.

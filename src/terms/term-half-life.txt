@@ -1,0 +1,12 @@
+# idea|Always half, never all
+Throw 100 coins and remove every coin that shows heads. About 50 remain. Throw these again and about 25 remain, then 12, then 6. Each round takes half of what is left, not half of the beginning. Nobody can say which coin will go next, but the size of the pile is easy to predict.
+Many things disappear in this way: radioactive atoms, a medicine in the blood, the foam on a beer. The time for one round is the <strong>half-life</strong>. It can be a fraction of a second or billions of years, and for a given kind of atom it is always the same. Heat, pressure and age do not change it in any ordinary situation.
+After n half-lives, the share that remains is ½ multiplied by itself n times.
+# example|A worked example
+Carbon-14 has a half-life of about 5,700 years. A piece of old wood that holds one quarter of the original amount has lived through two of them, so it is about 11,400 years old.
+# try|Read the age of old wood
+Move the time and predict how much is left after five half-lives. Many people say “nothing.”
+LAB
+# check|A distinction to remember
+After two half-lives a quarter is left, and not nothing. The rule describes large numbers. Nobody can say when one particular atom will decay, and an old atom is no more likely to decay in the next minute than a new one.
+? A medicine has a half-life of 6 hours. You take 200 mg at noon. How much is left at midnight, and is it gone the next noon?|At midnight 50 mg, after two half-lives. The next noon 12.5 mg remain. This is why some medicines have to be stopped days before an operation.

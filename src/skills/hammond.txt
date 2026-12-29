@@ -1,0 +1,17 @@
+# wheels|Tonewheels and gears|tonewheels|Multiply bumps by turns again|Tune twelve notes with pairs of gears > hammond#gears
+A tonewheel has 32 bumps|1|calculate|1=The two numbers are added.
+A tonewheel with 64 bumps|1|calculate|The frequency is multiplied by the number of bumps.
+Why can no pair of gears|2|explain|1=A mathematical limit is mistaken for a mechanical fault.
+All tones of an instrument|2|explain|2=Intervals are believed to depend on the absolute frequency.
+A shaft turns 20 times|2|calculate|The gear ratio is turned upside down, which gives 107 Hz.
+A gear with 18 teeth|3|calculate|The ratio is read as a share of the octave.|Take the logarithm to base 2 of 18/17.
+Sort the ratios by whether|2|apply|A decimal such as 1.25 is believed not to be a fraction.
+The driving gear has 60|2|design|The larger gear is believed to turn faster.
+# tone|Harmonics and drawbars|drawbars|Build a tone from its harmonics again|Test whether listeners can hear the difference > hammond#hearing
+An organ takes the fifth harmonic|2|calculate|1=The borrowed note is believed to be too low.
+A sliding control lowers|2|calculate|1=Each step is believed to take away a quarter.
+A tone at 100 Hz|2|interpret|Higher harmonics are believed to be always farther off, or all to be exact.
+Drawbars are named after|2|recall|A longer pipe is believed to sound higher.
+Each step of a control|2|calculate|Equal steps in decibels are believed to take away equal amounts of power.
+Fifteen people compare|3|judge|1=An average result is believed to describe every person.
+Design a fair listening|3|design|The listeners know which instrument they hear.

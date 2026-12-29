@@ -1,0 +1,85 @@
+# divisibility|Divisibility and primes|divide|Work through the Euclidean algorithm by hand again|Find a common divisor of polynomials > rings#ideals
+What is the greatest common divisor|1|calculate|2=A common divisor is taken for the greatest one, or a factor 2 is counted twice.
+For which whole numbers c does|2|explain|3=Negative values for x and y are not allowed for.
+Compute gcd(100, 36) with the Euclidean|1|apply|The divisor is divided again by the old number and not by the remainder.
+Euclid multiplies all primes on a|2|explain|1=The number N itself is believed to be prime. For 2 × 3 × 5 × 7 × 11 × 13 + 1 it is not.
+Which statement is the key step|2|recall|2=The infinitude of the primes is confused with uniqueness.
+Whole numbers with 17x + 5y|1|calculate|The sign of the first product is lost, so y seems to be −7.
+The exponent of 5 in the|2|calculate|Only the multiples of 5 are counted, and the second factor in multiples of 25 is missed.
+Prove that there are infinitely many|2|explain|N is claimed to be prime, although only one of its prime divisors has to be new.
+# congruences|Congruences and squares modulo a prime|clocks|Find powers on a clock again|Solve a congruence that hides a square root > gaussian#classify
+What is the remainder of 7|1|calculate|1=The base is given as the result, as if every power returned to it.|Fermat’s little theorem gives 7¹⁰ ≡ 1 (mod 11).
+Which number has a multiplicative inverse|1|apply|1=Common factors with 15 are overlooked.
+A number leaves remainder 1 when|1|calculate|1=Only the condition for 5 is checked.
+What is Euler’s totient φ(20)?|1|calculate|2=20 is treated as a prime, which would give 19.
+3 × [[#5]] ≡ 1 (mod|1|calculate|The inverse is looked for among fractions.
+Find the exponent k above 0|1|apply|The exponent 6 from Fermat’s theorem is taken, although a smaller one works.
+p and q are different odd|3|recall|1=The case of primes of the form 4k + 1 is used.
+The last two digits of 3|2|calculate|The exponent is reduced modulo 100 and not modulo a period of the powers.
+The smallest positive number that leaves|2|calculate|A number that meets two of the three conditions is accepted.|Two conditions together say that the number leaves remainder 2 when divided by 21.
+Fill in the squares modulo 7.|1|calculate|The squares are expected to be different for different x.
+Legendre’s symbol is 1 for a|3|calculate|The change of sign for two primes of the form 4k + 3 is left out.
+For which primes p is −1|2|apply|The primes of the form 4k + 1 and 4k + 3 change places.
+Set a so that it is|1|calculate|A number is called a nonsquare because it is not an ordinary square, as with 3 or 5.
+Turn on exactly the remainders that|1|apply|Even remainders or multiples of 3 are believed to have an inverse.
+# functions|Arithmetic functions|characters|Add up a function over the divisors of a number again|Find the coefficients of a product of two Dirichlet series > zeta#lfunctions
+What does the von Mangoldt function|2|recall|1=The sum is confused with that of the constant function 1.
+Match each arithmetic function with its|1|calculate|φ and d are exchanged, because both seem to count divisors.
+Complete the values of the Möbius|1|calculate|The number of primes is counted for 50 although a square divides it.
+If f(n) is the sum of|2|calculate|The term for d = 6 is given a minus sign.|μ(6) = 1.
+# diophantine|Whole-number equations and curves|diophantine|Rule out solutions with remainders again|Find new rational points on a cubic > ellipticcurves#chords
+Why does x² + y² =|2|explain|1=The parity alone is believed to decide.
+What does the rank of an|2|recall|1=The rank is taken for the number of points.
+For coprime a + b =|3|recall|1=Finitely many exceptions are confused with none.
+About how likely is a randomly|2|calculate|1=The common logarithm, 6, is used in place of the natural one.
+The smallest solution of x² −|2|calculate|The two parts are squared separately, which gives 9 and 4.
+Which equations can be shown to|2|apply|An equation is called unsolvable because no solution is seen at once.
+Prove that a² + b² =|3|explain|The remainder argument is stopped too early, at a and b, where nothing contradicts yet.
+By the prime number theorem, the|2|calculate|The common logarithm 8 is taken for the average gap.
+# fractions|Continued fractions and approximation|fractions|Compute the convergents of a number again|Compare gears or keyboards by their convergents > xen#edo
+Which number has the continued fraction|2|calculate|2=The pattern with 1 repeated is remembered in place of the one with 2.
+The continued fraction of π begins|2|explain|1=Prime denominators are believed to matter for accuracy.
+p/q is a convergent of an|2|recall|1=The next denominator is used twice.
+The convergents of [0; 4, 7,|2|calculate|The numerators are added without multiplying by the new partial quotient.
+For α = 3.14159265… the table|2|interpret|The error of the fraction itself is compared and not the distance to a whole number.
+How does the pigeonhole principle prove|2|explain|3=The multiples are believed to be evenly spaced.
+Why does the golden ratio show|3|explain|1=Being a root of a quadratic equation is believed to be the special property.
+Compute the convergents of [2; 3,|2|calculate|The new partial quotient is added and not multiplied.|The rule is new = quotient × last + the one before.
+The continued fraction of 43/30 is|1|calculate|The remainders are written down in place of the quotients.
+Explain why the large partial quotient|2|explain|The accuracy is attributed to the fraction itself and not to the size of the next denominator.
+Two real numbers are to be|3|calculate|The exponent 2 for a single number is kept.
+The line has the slope √2,|2|interpret|The fraction 4/3 is chosen because it looks close, although it is not a convergent.
+# diophantineapprox|Approximation and transcendence|roth|Compare Liouville’s number with an algebraic one again|Find out how thin the set of very well approximable numbers is > fractal
+What does Roth’s theorem say about|2|recall|3=Finitely many and infinitely many are exchanged.
+Why is a number with 1|2|explain|1=An expansion that does not repeat only proves that a number is irrational.
+Is the number algebraic or transcendental?|1|recall|Every irrational number is believed to be transcendental.
+Which numbers are badly approximable, meaning|3|apply|e is counted because it is a familiar irrational number, although its partial quotients grow.
+For a decreasing function ψ, Khinchin’s|3|recall|1=A bound at every q is looked at and not the sum.
+For which step α do the|2|recall|1=Transcendental is demanded where irrational is enough.
+By Khinchin’s theorem, for how many|3|apply|The sum of 1/(q ln q) is believed to converge because its terms are below 1/q.
+Liouville’s theorem says that an algebraic|2|recall|Roth’s exponent is believed to depend on the degree.
+Minkowski’s theorem: a convex region in|2|recall|The area of one cell, 1, is believed to be enough.
+Put the steps of the proof|3|explain|The pieces are cut before the region is halved, and the difference then lies outside.
+Weyl’s test: the sequence α, 2α,|3|recall|The averages are believed to tend to 1, the length of each arrow.
+# fields|Number fields, ideals and p-adic numbers|numberfields|Sort primes in a quadratic field again|Study class groups in full > numberfields#classgroup
+In the integers of ℚ(√−5), 6|1|recall|1=Changing signs is believed to be enough to repair the factorization.
+An odd prime p does not|2|apply|1=A nonsquare and a square lead to the opposite conclusions.
+How does the prime behave in|1|apply|The prime 2 is placed with the split primes.
+What is the 3-adic absolute value|1|calculate|1=The power of 3 is given without turning it over.
+What does the product formula say|2|recall|1=The absolute values are added and not multiplied.
+Order these numbers from the smallest|2|interpret|The ordinary order is used, although many factors of 2 make a number small.
+What is the class number of|2|recall|1=Unique factorization is assumed.
+The reduced forms of discriminant −23|2|calculate|The two forms that differ only by a sign are counted as one class.
+What does the class number formula|2|recall|1=The value ζ(2) is remembered in its place.
+In ℚ(√−d), what is the Frobenius|2|recall|1=The answer for a split prime is given.
+The distance between 3 and 128|2|calculate|The ordinary distance 125 is given.
+In the 3-adic numbers the series|3|calculate|The series is called divergent, because its terms grow in the ordinary sense.|Use the formula for a geometric series.
+In ℚ(√−5), whose discriminant is −20,|2|calculate|A negative number is believed never to be a square modulo a prime.
+# modular|Complex multiplication and modular forms|cm|Count points on a curve with complex multiplication again|Compute the trace of Frobenius of an unfamiliar curve > ellipticcurves#reduction
+Deuring proved that a curve with|2|recall|1=Split and inert primes change places.
+The lemniscatic curve y² = x³|2|apply|The primes that split in ℤ[i] are chosen.
+How many elliptic curves with complex|2|recall|1=The case of class number 1 is taken for the general one.
+Why is e^(π√163) extremely close to|3|explain|2=The exponent itself is believed to be nearly whole.
+What does Siegel’s theorem say about|3|recall|1=The average is confused with each single series.
+For an elliptic curve, what is|1|recall|1=The trace is confused with the number of points.
+The curve y² = x³ −|1|calculate|The difference is taken the other way round, which gives 2.

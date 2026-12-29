@@ -1,0 +1,11 @@
+# idea|A row of dominoes
+Dominoes stand in an endless row. You cannot watch them all fall. Still, you can be sure that every one of them falls if you know two facts: somebody tips the first, and each is close enough to knock over the next.
+<strong>Mathematical induction</strong> proves a claim about all whole numbers in the same way. First show that it is true for 1. Then show that <em>if</em> it is true for some number n, it must also be true for n + 1. The second step does not say that the claim is true for n. It only builds a bridge from each number to the next. Together they carry you to 2, to 3 and to any number you like.
+# example|A worked example
+Claim that 1 + 2 + … + n equals n(n + 1)/2. For n = 1 both sides are 1. If it holds for n, adding n + 1 gives n(n + 1)/2 + (n + 1) = (n + 1)(n + 2)/2, which is the claim for the next number.
+# try|See the bridge
+A staircase of 1 + 2 + … + n squares and its copy fill a rectangle. Predict what is added when n grows by one.
+LAB
+# check|A distinction to remember
+Checking a thousand cases is not induction, however convincing it feels. Both steps are needed. The claim that n = n + 1 passes the second step perfectly and has no first case. Despite the name, the method gives certainty, unlike reasoning from past experience.
+? “All horses have the same color.” One horse has one color. If any n horses have the same color, take n + 1: the first n agree, the last n agree, so all agree. Where is the mistake?|In the step from 1 to 2. The first horse and the last horse form two groups that share no horse, so nothing links their colors. One missing bridge is enough to stop the dominoes.

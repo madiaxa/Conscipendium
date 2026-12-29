@@ -1,0 +1,11 @@
+# idea|Shelter in a crowd
+A fire jumps from tree to tree. If most trees are too wet to burn, the fire dies out, and even a dry tree in the middle may escape. An infection travels from person to person in the same way. Each immune person is a wet tree. If enough people are immune, a sick person usually infects fewer than one other, and the chain breaks. Then newborn babies and people who cannot be vaccinated are protected too. This is <strong>herd immunity</strong>.
+How many is enough depends on how contagious the disease is. The number of people whom one sick person would infect if nobody were immune is written R₀, read <em>R naught</em>. If each infects 4, three of the four must be immune. In general the needed share is 1 − 1/R₀.
+# example|A worked example
+Suppose each ill person would infect 4 others if nobody were immune. If 3 of those 4 are immune, only 1 is infected and the outbreak no longer grows. The threshold is 1 − 1/4 = 75%.
+# try|How many must be immune?
+Predict the threshold for a disease in which each person infects 15 others, as with measles.
+LAB
+# check|A distinction to remember
+The simple formula assumes that everyone meets everyone equally and that immunity is complete and lasting. If the people without immunity live close together, an outbreak can grow among them although the average is above the threshold.
+? A vaccine protects 90% of those who receive it. The threshold is 75%. How many people must be vaccinated?|About 83%, because 0.9 × 83% ≈ 75%. A threshold above 90% could not be reached with this vaccine alone.

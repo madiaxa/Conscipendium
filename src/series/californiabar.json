@@ -1,0 +1,1968 @@
+{
+ "id": "californiabar",
+ "name": "Pass the Bar Exam",
+ "opening": "californiabar",
+ "map": {
+  "id": "bar-exam",
+  "name": "Law and the Bar Exam",
+  "about": "Learn to read, argue and practice law, and prepare for the bar exam in California or in a Uniform Bar state."
+ },
+ "checked": "2026-12-29",
+ "exams": [
+  {
+   "id": "gbx",
+   "name": "General Bar Examination",
+   "first": "",
+   "last": "2028-02",
+   "note": "Five one-hour essays, one 90-minute performance test and 200 multiple-choice questions over two days."
+  },
+  {
+   "id": "uniform",
+   "name": "Uniform Bar Examination",
+   "first": "",
+   "last": "2028-02",
+   "note": "The present exam of many other states: 200 multiple-choice questions, six 30-minute essays and two 90-minute performance tests."
+  },
+  {
+   "id": "nextgen",
+   "name": "NextGen Uniform Bar Examination",
+   "first": "2028-07",
+   "last": "",
+   "note": "Three sections of three hours over a day and a half, with multiple choice, integrated question sets and performance tasks."
+  },
+  {
+   "id": "component",
+   "name": "California component",
+   "first": "2029-07",
+   "last": "",
+   "note": "A paper on seven areas of California law. The court decides on its form after proposals due by 26 February 2027."
+  }
+ ],
+ "tests": {
+  "mbe": "multiple choice (MBE)",
+  "essay": "California essay",
+  "pt": "performance test",
+  "mpre": "ethics exam (MPRE)",
+  "fylsx": "First-Year Law Students’ Exam",
+  "skill": "a skill used throughout"
+ },
+ "nextgen": {
+  "full": "tested",
+  "skills": "supports it, or appears with materials supplied",
+  "none": "not listed"
+ },
+ "component": {
+  "named": "a named subject",
+  "possible": "possible",
+  "likely": "likely as a skill",
+  "none": "not named"
+ },
+ "groups": [
+  {
+   "id": "foundations",
+   "name": "Work like a lawyer",
+   "why": "Begin here to read what courts and legislatures write, and to answer a question of law in an hour.",
+   "test": "Bar exam: reading and writing"
+  },
+  {
+   "id": "obligations",
+   "name": "Promises and injuries",
+   "why": "Decide when a promise binds and when an injury must be paid for.",
+   "test": "Bar exam: contracts and torts"
+  },
+  {
+   "id": "crime",
+   "name": "Crime and the accused",
+   "why": "Prove each element of a crime, then test how the police found the proof.",
+   "test": "Bar exam: criminal law and procedure"
+  },
+  {
+   "id": "government",
+   "name": "Government and its limits",
+   "why": "Ask what each branch and each state may do, and which rights stand in the way.",
+   "test": "Bar exam: constitutional law"
+  },
+  {
+   "id": "courts",
+   "name": "Courts and evidence",
+   "why": "Take a dispute from the first filing to the judgment, and decide what the jury may hear.",
+   "test": "Bar exam: civil procedure and evidence"
+  },
+  {
+   "id": "property",
+   "name": "Property and family",
+   "why": "Follow land, a marriage and an estate as they change hands.",
+   "test": "Bar exam: property, estates and family"
+  },
+  {
+   "id": "business",
+   "name": "Business, work and remedies",
+   "why": "Find out who answers for a company, and what a court can order when somebody is wronged.",
+   "test": "Bar exam: business, work and remedies"
+  },
+  {
+   "id": "practice",
+   "name": "Practice and the exam",
+   "why": "Take a client’s problem from the first meeting to a finished document, then rehearse the whole exam.",
+   "test": "Bar exam: practice and professional duty"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "readlaw",
+   "name": "Reading Cases and Statutes",
+   "group": "foundations",
+   "requires": [],
+   "tests": [
+    "skill"
+   ],
+   "nextgen": "skills",
+   "component": "none",
+   "outcome": "Take an unfamiliar opinion and a statute, state the rule each supplies and say which court must follow it.",
+   "transfer": "Two courts disagree and a new statute arrives. Decide which rule governs a dispute that began before the statute took effect.",
+   "experiment": "Mark the facts, issue, holding, reasoning and dictum in one short opinion. Change one fact and decide whether the case still controls.",
+   "california": "Which California courts bind which, and how published and unpublished opinions differ.",
+   "sources": [
+    "California Rules of Court on citing opinions",
+    "California Constitution, article VI",
+    "One published opinion, read in full"
+   ],
+   "topics": [
+    {
+     "id": "hierarchy",
+     "title": "Courts that bind other courts",
+     "cover": "Federal and California court systems, binding and persuasive authority, precedent."
+    },
+    {
+     "id": "opinion",
+     "title": "Inside a judicial opinion",
+     "cover": "Facts, procedural history, issue, holding, reasoning, concurrence and dissent."
+    },
+    {
+     "id": "holding",
+     "title": "Holding and dictum",
+     "cover": "Stating a holding narrowly and broadly, and telling it from a remark the decision did not need."
+    },
+    {
+     "id": "statute",
+     "title": "Reading a statute",
+     "cover": "Elements, definitions, exceptions, and the words and, or, may and shall."
+    },
+    {
+     "id": "interpretation",
+     "title": "Statutes with more than one meaning",
+     "cover": "Text, context, purpose, legislative history and the common canons."
+    },
+    {
+     "id": "current",
+     "title": "Checking that a rule is still law",
+     "cover": "Amendment, repeal, overruling, effective dates and a dated record of the check."
+    }
+   ],
+   "url": "reading-cases-and-statutes.html",
+   "questions": 30,
+   "uniform": "a skill used throughout",
+   "general": "Use the federal courts and an unnamed state with a trial court, a court of appeals and a supreme court. Then show the California courts."
+  },
+  {
+   "id": "baressay",
+   "name": "The Bar Exam Essay",
+   "group": "foundations",
+   "requires": [
+    "readlaw"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "skills",
+   "component": "likely",
+   "outcome": "Find the issues in a page of facts and write a reasoned answer to each in one hour.",
+   "transfer": "A new fact pattern gives both sides a good argument. Write the answer, then grade it against the issues and not against its length.",
+   "experiment": "Sort the sentences of a fact pattern by the issue they raise. Remove one sentence and see which issue disappears.",
+   "california": "The State Bar grades each essay from 40 to 100 in steps of five. Compare your answer with its published selected answers.",
+   "sources": [
+    "State Bar grading policy",
+    "State Bar past essay questions and selected answers"
+   ],
+   "topics": [
+    {
+     "id": "call",
+     "title": "The question at the end",
+     "cover": "Reading the call first and answering only what it asks."
+    },
+    {
+     "id": "spotting",
+     "title": "Facts that raise issues",
+     "cover": "Linking each fact to a rule, and noticing the facts that help the other side."
+    },
+    {
+     "id": "rules",
+     "title": "Stating a rule from memory",
+     "cover": "Elements first, then exceptions, in words that can be applied."
+    },
+    {
+     "id": "application",
+     "title": "Applying a rule to facts",
+     "cover": "Using because to join each element to a fact. This is where most of the work belongs."
+    },
+    {
+     "id": "bothsides",
+     "title": "Arguments on both sides",
+     "cover": "Giving the stronger and weaker argument and choosing between them."
+    },
+    {
+     "id": "hour",
+     "title": "From reading to conclusion on the clock",
+     "cover": "Reading, outlining and writing in 30 minutes and in 60, and what to leave out."
+    },
+    {
+     "id": "grading",
+     "title": "Grading your own answer",
+     "cover": "An issue checklist, published answers and a rewrite of the weakest paragraph."
+    }
+   ],
+   "url": "the-bar-exam-essay.html",
+   "questions": 30,
+   "uniform": "essays (MEE), 30 minutes each",
+   "general": "Teach one structure that works in 30 minutes and in 60."
+  },
+  {
+   "id": "formcontract",
+   "name": "Contracts I: Formation",
+   "group": "obligations",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "fylsx"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Decide whether an exchange of words created an enforceable contract, and under which body of law.",
+   "transfer": "A buyer answers an offer with a form that changes one term, and the goods are shipped. Is there a contract, and on whose terms?",
+   "experiment": "Move the dates on which an offer, a revocation and an acceptance are sent and received, and see when a contract exists.",
+   "california": "California’s Commercial Code adopts Articles 1 and 2 of the Uniform Commercial Code with state numbering.",
+   "sources": [
+    "Uniform Commercial Code, articles 1 and 2",
+    "Restatement (Second) of Contracts",
+    "NCBE outline, Contracts I and II"
+   ],
+   "topics": [
+    {
+     "id": "source",
+     "title": "Common law or the Commercial Code",
+     "cover": "Goods, services, mixed contracts and merchants."
+    },
+    {
+     "id": "offer",
+     "title": "Offers and how they end",
+     "cover": "Intent, definite terms, revocation, rejection, lapse, option contracts and firm offers."
+    },
+    {
+     "id": "acceptance",
+     "title": "Acceptance",
+     "cover": "Promise or performance, the mailbox rule and additional terms between merchants."
+    },
+    {
+     "id": "consideration",
+     "title": "Consideration",
+     "cover": "Bargained-for exchange, past acts, existing duties and modification."
+    },
+    {
+     "id": "reliance",
+     "title": "Promises without a bargain",
+     "cover": "Promissory estoppel, restitution and moral obligation."
+    },
+    {
+     "id": "defenses",
+     "title": "Defenses to formation",
+     "cover": "Incapacity, duress, undue influence, mistake, misrepresentation, illegality and unconscionability."
+    },
+    {
+     "id": "writing",
+     "title": "Contracts that need a writing",
+     "cover": "The statute of frauds, what satisfies it and the exceptions."
+    }
+   ],
+   "url": "contracts-i-formation.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the common law and Uniform Commercial Code article 2."
+  },
+  {
+   "id": "enforcecontract",
+   "name": "Contracts II: Performance and Breach",
+   "group": "obligations",
+   "requires": [
+    "formcontract"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "fylsx"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Work out what a contract requires, whether it was broken and how much the injured party may recover.",
+   "transfer": "A builder finishes a house with the wrong pipe. Decide whether the owner must pay and how to measure the loss.",
+   "experiment": "Change how much of the work is done, the cost to repair and the loss in value. Compare the measures of damages.",
+   "california": "California permits evidence of an ambiguity that is not visible on the face of a document in some cases. Verify the current rule before writing.",
+   "sources": [
+    "Uniform Commercial Code, article 2",
+    "Restatement (Second) of Contracts",
+    "NCBE outline, Contracts III to VI"
+   ],
+   "topics": [
+    {
+     "id": "terms",
+     "title": "Finding the terms",
+     "cover": "The parol evidence rule, interpretation, course of dealing and gap fillers."
+    },
+    {
+     "id": "warranties",
+     "title": "Warranties",
+     "cover": "Express and implied warranties and how they are disclaimed."
+    },
+    {
+     "id": "conditions",
+     "title": "Conditions",
+     "cover": "Express and constructive conditions, waiver and excuse."
+    },
+    {
+     "id": "performance",
+     "title": "Performance and breach",
+     "cover": "Substantial performance, perfect tender, cure, material breach and anticipatory repudiation."
+    },
+    {
+     "id": "discharge",
+     "title": "Performance excused",
+     "cover": "Impossibility, impracticability, frustration, accord and novation."
+    },
+    {
+     "id": "damages",
+     "title": "Money damages for breach",
+     "cover": "Expectation, reliance, foreseeability, certainty, mitigation and liquidated damages."
+    },
+    {
+     "id": "thirdparties",
+     "title": "Rights of third parties",
+     "cover": "Beneficiaries, assignment and delegation."
+    }
+   ],
+   "url": "contracts-ii-performance-and-breach.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the common law and Uniform Commercial Code article 2."
+  },
+  {
+   "id": "negligence",
+   "name": "Torts I: Negligence",
+   "group": "obligations",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "fylsx"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Argue duty, breach, causation and damage from a set of facts, then apply the defenses.",
+   "transfer": "Three careless people contribute to one injury, and so does the person injured. Work out who owes what.",
+   "experiment": "Set the share of fault of each person and compare contributory, modified and pure comparative negligence.",
+   "california": "California uses pure comparative negligence. The multistate exam states which rule applies when it matters.",
+   "sources": [
+    "Li v. Yellow Cab Co. (California, 1975)",
+    "California Civil Code section 1714",
+    "NCBE outline, Torts II"
+   ],
+   "topics": [
+    {
+     "id": "duty",
+     "title": "Duty",
+     "cover": "Foreseeable plaintiffs, failure to act, landowners and limits on duty for emotional or economic harm."
+    },
+    {
+     "id": "breach",
+     "title": "Breach and the standard of care",
+     "cover": "The reasonable person, children, professionals, custom, statutes and res ipsa loquitur."
+    },
+    {
+     "id": "cause",
+     "title": "Cause in fact",
+     "cover": "But-for cause, substantial factor and several causes at once."
+    },
+    {
+     "id": "proximate",
+     "title": "Limits on responsibility",
+     "cover": "Foreseeability, intervening and superseding causes."
+    },
+    {
+     "id": "harm",
+     "title": "Damage and shared liability",
+     "cover": "Actual harm, joint and several liability and apportionment."
+    },
+    {
+     "id": "others",
+     "title": "Liability for other people",
+     "cover": "Employers, independent contractors and nondelegable duties."
+    },
+    {
+     "id": "defenses",
+     "title": "Defenses to negligence",
+     "cover": "Contributory and comparative fault and assumption of risk."
+    }
+   ],
+   "url": "torts-i-negligence.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "othertorts",
+   "name": "Torts II: Intent, Products and Reputation",
+   "group": "obligations",
+   "requires": [
+    "negligence"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "fylsx"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Choose the torts that fit an injury caused on purpose, by a product, by words or without fault.",
+   "transfer": "A false online review names a shop that sells a dangerous heater. Find every claim and its best defense.",
+   "experiment": "Change what a speaker knew and who the subject is. See which defamation standard applies.",
+   "california": "California protects the use of a person’s name and likeness by statute as well as at common law.",
+   "sources": [
+    "Restatement (Second) and (Third) of Torts",
+    "New York Times Co. v. Sullivan (1964)",
+    "NCBE outline, Torts I, III and IV"
+   ],
+   "topics": [
+    {
+     "id": "intentional",
+     "title": "Intentional harm to people",
+     "cover": "Battery, assault, false imprisonment and intentional infliction of emotional distress."
+    },
+    {
+     "id": "propertyharm",
+     "title": "Intentional harm to property",
+     "cover": "Trespass to land, trespass to chattels and conversion."
+    },
+    {
+     "id": "privilege",
+     "title": "Consent and other defenses",
+     "cover": "Consent, self-defense, defense of others and of property, and necessity."
+    },
+    {
+     "id": "strict",
+     "title": "Liability without fault",
+     "cover": "Animals and abnormally dangerous activities."
+    },
+    {
+     "id": "products",
+     "title": "Defective products",
+     "cover": "Manufacturing, design and warning defects under each theory, with defenses."
+    },
+    {
+     "id": "nuisance",
+     "title": "Nuisance",
+     "cover": "Private and public nuisance."
+    },
+    {
+     "id": "reputation",
+     "title": "Reputation and privacy",
+     "cover": "Defamation, its constitutional limits and the four privacy torts."
+    },
+    {
+     "id": "economic",
+     "title": "Lies and interference in business",
+     "cover": "Misrepresentation and interference with contracts and business relations."
+    }
+   ],
+   "url": "torts-ii-intent-products-and-reputation.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "provecrime",
+   "name": "Criminal Law",
+   "group": "crime",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "fylsx"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Match facts to the elements of a crime, including the state of mind, and test each defense.",
+   "transfer": "A getaway driver waits outside during a robbery that ends in a death. Decide what the driver can be convicted of.",
+   "experiment": "Change what a person intended and what happened. Watch the possible homicide charge change.",
+   "california": "California’s Penal Code differs from the common law on burglary, felony murder and theft. Teach both and say which one a question asks for.",
+   "sources": [
+    "California Penal Code",
+    "Model Penal Code",
+    "NCBE outline, Criminal Law I to IV"
+   ],
+   "topics": [
+    {
+     "id": "elements",
+     "title": "Act, mind and cause",
+     "cover": "Voluntary acts, omissions, specific and general intent, malice, strict liability and causation."
+    },
+    {
+     "id": "homicide",
+     "title": "Homicide",
+     "cover": "Murder, its degrees, felony murder and voluntary and involuntary manslaughter."
+    },
+    {
+     "id": "people",
+     "title": "Other crimes against people",
+     "cover": "Assault, battery, kidnapping and sexual offenses."
+    },
+    {
+     "id": "theft",
+     "title": "Crimes against property",
+     "cover": "Larceny, embezzlement, false pretenses, robbery, burglary, arson and receiving stolen goods."
+    },
+    {
+     "id": "unfinished",
+     "title": "Unfinished crimes",
+     "cover": "Attempt, solicitation, conspiracy, withdrawal and merger."
+    },
+    {
+     "id": "parties",
+     "title": "People who help",
+     "cover": "Accomplices, accessories and the reach of a conspiracy."
+    },
+    {
+     "id": "defenses",
+     "title": "Defenses to a charge",
+     "cover": "Self-defense, insanity, intoxication, mistake, duress and entrapment."
+    }
+   ],
+   "url": "criminal-law.html",
+   "questions": 30,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "accused",
+   "name": "Criminal Procedure",
+   "group": "crime",
+   "requires": [
+    "provecrime"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Trace how the police found evidence and decide whether a court must exclude it.",
+   "transfer": "Officers stop a car, see a bag, ask a question and get a confession. Rule on each piece of evidence.",
+   "experiment": "Change the reason for a stop, the place searched and the words spoken. See which exception, if any, saves the evidence.",
+   "california": "Under the state constitution, relevant evidence in a California criminal case is excluded mainly when the federal constitution requires it.",
+   "sources": [
+    "United States Constitution, amendments 4, 5, 6, 8 and 14",
+    "Miranda v. Arizona (1966)",
+    "NCBE outline, Criminal Procedure V"
+   ],
+   "topics": [
+    {
+     "id": "search",
+     "title": "Searches and seizures",
+     "cover": "State action, reasonable expectation of privacy, standing, stops, arrests and warrants."
+    },
+    {
+     "id": "exceptions",
+     "title": "Searches without a warrant",
+     "cover": "Arrest, vehicles, plain view, consent, stop and frisk, emergencies and special needs."
+    },
+    {
+     "id": "confessions",
+     "title": "Confessions",
+     "cover": "Voluntariness, custody, interrogation, warnings, waiver and invocation."
+    },
+    {
+     "id": "counsel",
+     "title": "The right to a lawyer",
+     "cover": "When the Sixth Amendment right begins and what effective help means."
+    },
+    {
+     "id": "identification",
+     "title": "Lineups and identification",
+     "cover": "Counsel at a lineup and suggestive procedures."
+    },
+    {
+     "id": "exclusion",
+     "title": "The exclusionary rule",
+     "cover": "Fruit of the poisonous tree, independent source, attenuation, good faith and harmless error."
+    },
+    {
+     "id": "trial",
+     "title": "Pleas, trial and punishment",
+     "cover": "Guilty pleas, jury trial, confrontation, burden of proof, double jeopardy and cruel punishment."
+    }
+   ],
+   "url": "criminal-procedure.html",
+   "questions": 30,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "powers",
+   "name": "Constitutional Law I: Government Power",
+   "group": "government",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Decide whether a court may hear a constitutional claim and whether the government had power to act.",
+   "transfer": "A state taxes goods from its neighbors more heavily, and Congress says nothing. Who can sue, and who wins?",
+   "experiment": "Change who is injured, who acts and what Congress has said. Follow the claim through each gate.",
+   "california": "State law questions about California’s own constitution belong here only as a comparison.",
+   "sources": [
+    "United States Constitution, articles I to IV and amendments 10, 11 and 14",
+    "NCBE outline, Constitutional Law I to III"
+   ],
+   "topics": [
+    {
+     "id": "hearing",
+     "title": "Cases a federal court may hear",
+     "cover": "Standing, ripeness, mootness, political questions, state immunity and independent state grounds."
+    },
+    {
+     "id": "congress",
+     "title": "Powers of Congress",
+     "cover": "Commerce, taxing, spending, enforcement of the Fourteenth Amendment and delegation."
+    },
+    {
+     "id": "president",
+     "title": "Powers of the president",
+     "cover": "Execution of the laws, foreign affairs, appointment, removal, veto and immunity."
+    },
+    {
+     "id": "states",
+     "title": "Federal law and the states",
+     "cover": "Supremacy, preemption, intergovernmental immunity and the Tenth Amendment."
+    },
+    {
+     "id": "commerce",
+     "title": "State laws that burden trade",
+     "cover": "The dormant commerce clause, its exceptions and privileges and immunities."
+    }
+   ],
+   "url": "constitutional-law-i-government-power.html",
+   "questions": 30,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "civilrights",
+   "name": "Constitutional Law II: Individual Rights",
+   "group": "government",
+   "requires": [
+    "powers"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Identify the right at stake, choose the level of scrutiny and argue the result for both sides.",
+   "transfer": "A city closes one park to one kind of protest. Decide which facts would make the rule valid.",
+   "experiment": "Change the speaker, the place and the reason for a rule. See which test a court would use.",
+   "california": "California’s constitution protects some rights more broadly than the federal one. Mark each comparison clearly.",
+   "sources": [
+    "United States Constitution, amendments 1, 5, 13, 14 and 15",
+    "NCBE outline, Constitutional Law IV"
+   ],
+   "topics": [
+    {
+     "id": "action",
+     "title": "State action",
+     "cover": "When private conduct is treated as the government’s."
+    },
+    {
+     "id": "process",
+     "title": "Fair procedure",
+     "cover": "Life, liberty and property interests, notice and a hearing."
+    },
+    {
+     "id": "liberty",
+     "title": "Fundamental rights",
+     "cover": "Substantive due process, voting, travel and the level of scrutiny."
+    },
+    {
+     "id": "equality",
+     "title": "Equal protection",
+     "cover": "Classifications, intent, strict and intermediate scrutiny and rational basis."
+    },
+    {
+     "id": "speech",
+     "title": "Freedom of expression",
+     "cover": "Content rules, forums, unprotected speech, conduct, prior restraint, vagueness and association."
+    },
+    {
+     "id": "religion",
+     "title": "Freedom of religion",
+     "cover": "Free exercise and establishment."
+    },
+    {
+     "id": "taking",
+     "title": "Property and other protections",
+     "cover": "Takings, contracts, ex post facto laws and bills of attainder."
+    }
+   ],
+   "url": "constitutional-law-ii-individual-rights.html",
+   "questions": 30,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "startlawsuit",
+   "name": "Civil Procedure I: Jurisdiction and Pleading",
+   "group": "courts",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "named",
+   "outcome": "Choose a court that can hear a case, bring the right parties before it and draft pleadings that survive.",
+   "transfer": "A tourist injured in Nevada by a product from Oregon wants to sue in California. Which courts may hear the case?",
+   "experiment": "Change where people live, the amount claimed and the law involved. See which courts remain open.",
+   "california": "California courts require a statement of facts, use the demurrer and serve process under their own code. Essays may ask for a comparison.",
+   "sources": [
+    "Federal Rules of Civil Procedure",
+    "28 U.S.C. sections 1331, 1332, 1367, 1391 and 1441",
+    "California Code of Civil Procedure",
+    "NCBE outline, Civil Procedure I to III"
+   ],
+   "topics": [
+    {
+     "id": "subject",
+     "title": "Power over the subject",
+     "cover": "Federal question, diversity, supplemental jurisdiction and removal."
+    },
+    {
+     "id": "person",
+     "title": "Power over the person",
+     "cover": "General and specific jurisdiction, consent, long-arm statutes and notice."
+    },
+    {
+     "id": "venue",
+     "title": "The right district",
+     "cover": "Venue, transfer and forum non conveniens."
+    },
+    {
+     "id": "erie",
+     "title": "State law in federal court",
+     "cover": "The Erie doctrine, conflicts between a rule and state law, and the choice between the laws of two states."
+    },
+    {
+     "id": "pleading",
+     "title": "Complaint and answer",
+     "cover": "Pleading standards, defenses that are waived, amendment and Rule 11."
+    },
+    {
+     "id": "joinder",
+     "title": "More parties and claims",
+     "cover": "Counterclaims, crossclaims, joinder, impleader, intervention, interpleader and class actions."
+    },
+    {
+     "id": "california",
+     "title": "California pleading and jurisdiction",
+     "cover": "Limited and unlimited cases, fact pleading, demurrers, cross-complaints and Doe defendants."
+    }
+   ],
+   "url": "civil-procedure-i-jurisdiction-and-pleading.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the Federal Rules. Add which state’s law a federal court chooses to the topic on state law."
+  },
+  {
+   "id": "winlawsuit",
+   "name": "Civil Procedure II: Discovery to Judgment",
+   "group": "courts",
+   "requires": [
+    "startlawsuit"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "named",
+   "outcome": "Carry a case through discovery, motions, trial and appeal, and say what the judgment settles.",
+   "transfer": "A plaintiff loses, finds new evidence and sues again on a second theory. Work out what is barred.",
+   "experiment": "Move an event along the timeline of a case and see which motion is still available.",
+   "california": "California applies the primary rights theory to claim preclusion and has its own discovery and summary judgment rules.",
+   "sources": [
+    "Federal Rules of Civil Procedure 26 to 65",
+    "28 U.S.C. sections 1291 and 1292",
+    "California Code of Civil Procedure",
+    "NCBE outline, Civil Procedure III to VII"
+   ],
+   "topics": [
+    {
+     "id": "discovery",
+     "title": "Discovery",
+     "cover": "Disclosures, scope, tools, work product, electronic records and sanctions."
+    },
+    {
+     "id": "early",
+     "title": "Orders before trial",
+     "cover": "Temporary restraining orders, preliminary injunctions, default and dismissal."
+    },
+    {
+     "id": "summary",
+     "title": "Summary judgment",
+     "cover": "Burdens, evidence and genuine disputes of material fact."
+    },
+    {
+     "id": "jury",
+     "title": "Jury trial",
+     "cover": "The right, the demand, selection, instructions and verdicts."
+    },
+    {
+     "id": "motions",
+     "title": "Motions during and after trial",
+     "cover": "Judgment as a matter of law, new trial and relief from judgment."
+    },
+    {
+     "id": "preclusion",
+     "title": "What a judgment settles",
+     "cover": "Claim and issue preclusion."
+    },
+    {
+     "id": "appeal",
+     "title": "Appeal",
+     "cover": "Final judgments, interlocutory review and standards of review."
+    },
+    {
+     "id": "california",
+     "title": "California practice after pleading",
+     "cover": "Discovery limits, summary judgment, judgment notwithstanding the verdict and primary rights."
+    }
+   ],
+   "url": "civil-procedure-ii-discovery-to-judgment.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the Federal Rules."
+  },
+  {
+   "id": "admitevidence",
+   "name": "Evidence I: Relevance and Witnesses",
+   "group": "courts",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "named",
+   "outcome": "Take one item of evidence, state the purpose for which it is offered and argue whether the jury may consider it.",
+   "transfer": "A text message, an old conviction and an expert’s opinion are offered in one trial. Rule on each.",
+   "experiment": "Keep the same evidence and change its purpose. See when it becomes admissible.",
+   "california": "The California Evidence Code differs on impeachment and expert opinion. In criminal cases, the state constitution’s truth-in-evidence provision comes first.",
+   "sources": [
+    "Federal Rules of Evidence, articles I, IV, VI, VII, IX and X",
+    "California Evidence Code",
+    "NCBE outline, Evidence I, II and IV"
+   ],
+   "topics": [
+    {
+     "id": "relevance",
+     "title": "Relevance and unfair prejudice",
+     "cover": "Logical relevance, discretionary exclusion and evidence for a limited purpose."
+    },
+    {
+     "id": "character",
+     "title": "Character and habit",
+     "cover": "Civil and criminal cases, victims, other acts and habit."
+    },
+    {
+     "id": "policy",
+     "title": "Evidence excluded for policy reasons",
+     "cover": "Repairs, settlement, medical payments, pleas and insurance."
+    },
+    {
+     "id": "witnesses",
+     "title": "Questioning a witness",
+     "cover": "Competence, personal knowledge, leading questions and refreshing memory."
+    },
+    {
+     "id": "impeachment",
+     "title": "Attacking and supporting credibility",
+     "cover": "Bias, prior statements, convictions, dishonest acts and rehabilitation."
+    },
+    {
+     "id": "experts",
+     "title": "Lay and expert opinion",
+     "cover": "Qualifications, reliable methods and the basis of an opinion."
+    },
+    {
+     "id": "documents",
+     "title": "Documents and objects",
+     "cover": "Authentication, the best evidence rule, summaries and judicial notice."
+    },
+    {
+     "id": "california",
+     "title": "California evidence compared",
+     "cover": "Truth-in-evidence, its exceptions and the main differences in relevance, impeachment and opinion."
+    }
+   ],
+   "url": "evidence-i-relevance-and-witnesses.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the Federal Rules of Evidence."
+  },
+  {
+   "id": "hearsay",
+   "name": "Evidence II: Hearsay and Privilege",
+   "group": "courts",
+   "requires": [
+    "admitevidence"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "named",
+   "outcome": "Decide whether a statement is hearsay, find an exception and check confrontation and privilege.",
+   "transfer": "A dying neighbor tells a nurse who did it, and the nurse writes it down. Follow both layers.",
+   "experiment": "Change who spoke, when and why the statement is offered. Sort it into hearsay, not hearsay or an exception.",
+   "california": "The Evidence Code treats party admissions as a hearsay exception and has privileges that federal rules do not list.",
+   "sources": [
+    "Federal Rules of Evidence, articles V and VIII",
+    "Crawford v. Washington (2004)",
+    "California Evidence Code",
+    "NCBE outline, Evidence III and V"
+   ],
+   "topics": [
+    {
+     "id": "definition",
+     "title": "A statement offered for its truth",
+     "cover": "Statements, declarants and uses that do not depend on truth."
+    },
+    {
+     "id": "nothearsay",
+     "title": "Statements the rules set apart",
+     "cover": "Opposing parties and certain prior statements of witnesses."
+    },
+    {
+     "id": "reliable",
+     "title": "Exceptions for any declarant",
+     "cover": "Present impressions, excitement, state of mind, medical statements and records."
+    },
+    {
+     "id": "unavailable",
+     "title": "Exceptions for an absent declarant",
+     "cover": "Former testimony, dying declarations, statements against interest and forfeiture."
+    },
+    {
+     "id": "layers",
+     "title": "Hearsay within hearsay",
+     "cover": "An exception for each layer."
+    },
+    {
+     "id": "confrontation",
+     "title": "The right to confront witnesses",
+     "cover": "Testimonial statements in criminal cases."
+    },
+    {
+     "id": "privileges",
+     "title": "Privileged communication",
+     "cover": "Lawyers, spouses, doctors, therapists and work product."
+    },
+    {
+     "id": "california",
+     "title": "California hearsay and privilege",
+     "cover": "Numbering, unavailable witnesses, spontaneous statements and state privileges."
+    }
+   ],
+   "url": "evidence-ii-hearsay-and-privilege.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the Federal Rules of Evidence."
+  },
+  {
+   "id": "ownland",
+   "name": "Real Property I: Ownership",
+   "group": "property",
+   "requires": [
+    "baressay"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Name each interest in a piece of land, say when it ends and settle a dispute between the holders.",
+   "transfer": "A will leaves a farm “to Ana for life, then to her children.” Two cousins and a tenant claim it. Who holds what?",
+   "experiment": "Change the words of a grant and watch the present and future interests change.",
+   "california": "California law governs residential leases closely and has modified the rule against perpetuities.",
+   "sources": [
+    "Restatement of Property",
+    "California Civil Code",
+    "NCBE outline, Real Property I and II"
+   ],
+   "topics": [
+    {
+     "id": "estates",
+     "title": "Present estates",
+     "cover": "Fee simple, defeasible fees and life estates."
+    },
+    {
+     "id": "future",
+     "title": "Future interests",
+     "cover": "Reversions, remainders, executory interests and waste."
+    },
+    {
+     "id": "perpetuities",
+     "title": "Limits on distant control",
+     "cover": "The rule against perpetuities, class gifts and restraints on alienation."
+    },
+    {
+     "id": "cotenants",
+     "title": "Owning together",
+     "cover": "Joint tenancy, tenancy in common, severance, partition and shared costs."
+    },
+    {
+     "id": "leases",
+     "title": "Landlord and tenant",
+     "cover": "Types of tenancy, duties, habitability, assignment and eviction."
+    },
+    {
+     "id": "easements",
+     "title": "Easements, profits and licenses",
+     "cover": "Creation, scope, transfer and end."
+    },
+    {
+     "id": "covenants",
+     "title": "Promises that run with land",
+     "cover": "Covenants, equitable servitudes, common schemes, fixtures and zoning."
+    }
+   ],
+   "url": "real-property-i-ownership.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "sellland",
+   "name": "Real Property II: Sales and Mortgages",
+   "group": "property",
+   "requires": [
+    "ownland",
+    "formcontract"
+   ],
+   "tests": [
+    "mbe",
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Follow a sale from the contract to the recorded deed, and rank everyone who claims the land.",
+   "transfer": "One owner sells the same lot twice and mortgages it once. Put the claims in order under each type of recording act.",
+   "experiment": "Move the dates of deeds, notice and recording. See who owns the lot under race, notice and race-notice acts.",
+   "california": "California has a race-notice act and limits on personal liability after foreclosure.",
+   "sources": [
+    "California Civil Code on recording",
+    "California Code of Civil Procedure on foreclosure",
+    "NCBE outline, Real Property III to V"
+   ],
+   "topics": [
+    {
+     "id": "contract",
+     "title": "The contract of sale",
+     "cover": "Writing, marketable title, risk of loss and remedies."
+    },
+    {
+     "id": "deeds",
+     "title": "Deeds",
+     "cover": "Delivery, description and the covenants in each type of deed."
+    },
+    {
+     "id": "recording",
+     "title": "Recording and notice",
+     "cover": "Types of act, chain of title and purchasers without notice."
+    },
+    {
+     "id": "possession",
+     "title": "Adverse possession",
+     "cover": "Elements, tacking and disabilities."
+    },
+    {
+     "id": "mortgages",
+     "title": "Mortgages and deeds of trust",
+     "cover": "Theories, transfer, assumption and defenses."
+    },
+    {
+     "id": "foreclosure",
+     "title": "Foreclosure",
+     "cover": "Priority, redemption and deficiency."
+    }
+   ],
+   "url": "real-property-ii-sales-and-mortgages.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE) and essays (MEE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "communityproperty",
+   "name": "Community Property",
+   "group": "property",
+   "requires": [
+    "ownland"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "none",
+   "component": "named",
+   "outcome": "Classify what a couple owns and owes, trace changes over time and divide it at divorce or death.",
+   "transfer": "A baker owned the shop before the wedding, and both spouses built it up. Divide its value and its debts.",
+   "experiment": "Change the date, the source of money and the name on the title. See how the classification changes.",
+   "california": "This subject is state law from beginning to end. Give the date on which each Family Code section was checked.",
+   "sources": [
+    "California Family Code",
+    "California Probate Code",
+    "Pereira v. Pereira (1909)",
+    "Van Camp v. Van Camp (1921)"
+   ],
+   "topics": [
+    {
+     "id": "systems",
+     "title": "Two systems of marital property",
+     "cover": "Equitable distribution in most states, community property in nine, and what follows a couple that moves."
+    },
+    {
+     "id": "presumptions",
+     "title": "Community and separate property",
+     "cover": "When the community begins and ends and what the law presumes."
+    },
+    {
+     "id": "tracing",
+     "title": "Mixed money",
+     "cover": "Tracing separate money through a joint account."
+    },
+    {
+     "id": "title",
+     "title": "Title and changes by agreement",
+     "cover": "Joint title, transmutation, premarital agreements and gifts."
+    },
+    {
+     "id": "businesses",
+     "title": "A business that grows during marriage",
+     "cover": "The Pereira and Van Camp methods."
+    },
+    {
+     "id": "special",
+     "title": "Pensions, injuries, degrees and homes",
+     "cover": "Assets that need a rule of their own."
+    },
+    {
+     "id": "debts",
+     "title": "Debts and management",
+     "cover": "Which property a creditor can reach and the duties between spouses."
+    },
+    {
+     "id": "ending",
+     "title": "Division at divorce and at death",
+     "cover": "Equal division, reimbursement, wills and quasi-community property."
+    }
+   ],
+   "url": "community-property.html",
+   "questions": 20,
+   "uniform": "not tested",
+   "general": "Begin with the two systems of marital property in the United States, equitable distribution and community property. Teach the shared ideas of classification, tracing and title before the California rules."
+  },
+  {
+   "id": "makewill",
+   "name": "Wills and Succession",
+   "group": "property",
+   "requires": [
+    "communityproperty"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "skills",
+   "component": "named",
+   "outcome": "Decide whether a will is valid, what it gives and who inherits if it fails.",
+   "transfer": "A handwritten page revokes a typed will, one gift no longer exists and one heir has died. Distribute the estate.",
+   "experiment": "Change how a document was signed and witnessed. See whether it can still be a will.",
+   "california": "The Probate Code recognizes handwritten wills and can excuse some faults in witnessing on strong proof.",
+   "sources": [
+    "California Probate Code",
+    "State Bar past essay questions"
+   ],
+   "topics": [
+    {
+     "id": "capacity",
+     "title": "Capacity and intent",
+     "cover": "Age, soundness of mind, undue influence, fraud and mistake."
+    },
+    {
+     "id": "formalities",
+     "title": "Formal and handwritten wills",
+     "cover": "Signature, witnesses, interested witnesses and holographic wills."
+    },
+    {
+     "id": "contents",
+     "title": "What counts as part of the will",
+     "cover": "Incorporation, independent significance and codicils."
+    },
+    {
+     "id": "revocation",
+     "title": "Revocation and revival",
+     "cover": "Later writings, physical acts, dependent revocation and divorce."
+    },
+    {
+     "id": "gifts",
+     "title": "Gifts that change before death",
+     "cover": "Ademption, lapse, abatement and advancements."
+    },
+    {
+     "id": "omitted",
+     "title": "People left out",
+     "cover": "Omitted spouses and children, and killers of the deceased."
+    },
+    {
+     "id": "intestacy",
+     "title": "Property without a will",
+     "cover": "Shares of the spouse, children and other relatives."
+    }
+   ],
+   "url": "wills-and-succession.html",
+   "questions": 20,
+   "uniform": "performance tests, with the law supplied",
+   "general": "Teach the common rules and the Uniform Probate Code first."
+  },
+  {
+   "id": "trusts",
+   "name": "Trusts",
+   "group": "property",
+   "requires": [
+    "makewill"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "skills",
+   "component": "none",
+   "outcome": "Decide whether a trust exists, what its trustee owes and what a beneficiary or creditor can obtain.",
+   "transfer": "A trustee buys a building from the trust at a fair price. Decide whether the beneficiaries can undo the sale.",
+   "experiment": "Give a trustee a series of choices. See which duty each choice engages.",
+   "california": "California’s Uniform Prudent Investor Act and the Probate Code set the duties of a trustee.",
+   "sources": [
+    "California Probate Code, division 9",
+    "Restatement (Third) of Trusts"
+   ],
+   "topics": [
+    {
+     "id": "creation",
+     "title": "Creating a private trust",
+     "cover": "Settlor, intent, property, beneficiary, purpose and formalities."
+    },
+    {
+     "id": "charity",
+     "title": "Charitable trusts",
+     "cover": "Purpose, indefinite beneficiaries and cy pres."
+    },
+    {
+     "id": "interests",
+     "title": "Rights of beneficiaries and creditors",
+     "cover": "Discretionary, support and spendthrift trusts."
+    },
+    {
+     "id": "trustees",
+     "title": "Duties of a trustee",
+     "cover": "Loyalty, care, investment, impartiality and accounts."
+    },
+    {
+     "id": "change",
+     "title": "Changing or ending a trust",
+     "cover": "Revocation, modification and termination."
+    },
+    {
+     "id": "implied",
+     "title": "Resulting and constructive trusts",
+     "cover": "Trusts that a court finds or imposes."
+    }
+   ],
+   "url": "trusts.html",
+   "questions": 20,
+   "uniform": "performance tests, with the law supplied",
+   "general": "Teach the Uniform Trust Code first."
+  },
+  {
+   "id": "familylaw",
+   "name": "Family Law",
+   "group": "property",
+   "requires": [
+    "communityproperty"
+   ],
+   "tests": [],
+   "nextgen": "full",
+   "component": "named",
+   "outcome": "Advise a family on marriage, separation, support and the care of children, using the law the exam names.",
+   "transfer": "Parents live in two states and want to change an order about their child. Which court decides, and by what standard?",
+   "experiment": "Change the parents’ facts one at a time and explain what a court may consider.",
+   "california": "The national exam tests general law. The planned California component may test California family law. Keep the two apart.",
+   "sources": [
+    "NCBE outline for family law, July 2028",
+    "California Family Code"
+   ],
+   "topics": [
+    {
+     "id": "marriage",
+     "title": "Marriage and other partnerships",
+     "cover": "Creation, validity, annulment and rights of partners."
+    },
+    {
+     "id": "separation",
+     "title": "Ending a marriage",
+     "cover": "Grounds, jurisdiction and recognition of judgments."
+    },
+    {
+     "id": "support",
+     "title": "Support",
+     "cover": "Spousal and child support, change and enforcement."
+    },
+    {
+     "id": "custody",
+     "title": "Custody and visits",
+     "cover": "The best interests of the child, jurisdiction and relocation."
+    },
+    {
+     "id": "parentage",
+     "title": "Becoming a parent in law",
+     "cover": "Parentage, adoption and loss of parental rights."
+    },
+    {
+     "id": "agreements",
+     "title": "Agreements within a family",
+     "cover": "Premarital, marital and separation agreements."
+    }
+   ],
+   "url": "family-law.html",
+   "questions": 20,
+   "uniform": "performance tests, with the law supplied",
+   "general": "Teach the national rules of the NCBE outline first."
+  },
+  {
+   "id": "runbusiness",
+   "name": "Business Associations",
+   "group": "business",
+   "requires": [
+    "formcontract",
+    "othertorts"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Decide who is bound by a business deal, who is personally liable and who breached a duty.",
+   "transfer": "A director learns of a chance the company would want and takes it. Decide what the shareholders can do.",
+   "experiment": "Change the legal form and the person who signs. See whose money is at risk.",
+   "california": "Essays have used both California and general corporate law. State which one an answer applies.",
+   "sources": [
+    "California Corporations Code",
+    "Model Business Corporation Act",
+    "NCBE outline, Business Associations"
+   ],
+   "topics": [
+    {
+     "id": "agency",
+     "title": "Acting for somebody else",
+     "cover": "Actual and apparent authority, ratification and liability for torts."
+    },
+    {
+     "id": "partnerships",
+     "title": "Partnerships",
+     "cover": "Formation, liability, management, duties and end."
+    },
+    {
+     "id": "companies",
+     "title": "Limited liability companies",
+     "cover": "Formation, management, duties and the limits of protection."
+    },
+    {
+     "id": "corporations",
+     "title": "Forming a corporation",
+     "cover": "Promoters, filing, piercing the veil and issuing shares."
+    },
+    {
+     "id": "directors",
+     "title": "Directors and officers",
+     "cover": "Care, loyalty, the business judgment rule and corporate opportunities."
+    },
+    {
+     "id": "shareholders",
+     "title": "Shareholders",
+     "cover": "Votes, inspection, controlling shareholders and derivative suits."
+    },
+    {
+     "id": "securities",
+     "title": "Trading and fundamental change",
+     "cover": "Insider trading, short-swing profits, mergers and dissolution."
+    }
+   ],
+   "url": "business-associations.html",
+   "questions": 20,
+   "uniform": "essays (MEE)",
+   "general": "Teach the Revised Uniform Partnership Act, the uniform LLC act and the Model Business Corporation Act first."
+  },
+  {
+   "id": "remedies",
+   "name": "Remedies",
+   "group": "business",
+   "requires": [
+    "enforcecontract",
+    "othertorts",
+    "sellland"
+   ],
+   "tests": [
+    "essay"
+   ],
+   "nextgen": "skills",
+   "component": "none",
+   "outcome": "List the remedies open to a client, compare them and predict which one a court would grant.",
+   "transfer": "A seller refuses to hand over a painting and has started to repaint it. What should the buyer ask for today, and what at trial?",
+   "experiment": "Change the value of the property, the delay and the harm. See when money is no longer enough.",
+   "california": "Remedies has been a separate California essay subject and often joins contracts, torts or property.",
+   "sources": [
+    "State Bar past essay questions",
+    "Restatement (Third) of Restitution and Unjust Enrichment",
+    "California Civil Code on relief"
+   ],
+   "topics": [
+    {
+     "id": "money",
+     "title": "Legal remedies",
+     "cover": "Compensatory, nominal, punitive and liquidated damages, replevin and ejectment."
+    },
+    {
+     "id": "restitution",
+     "title": "Taking back a gain",
+     "cover": "Restitution, constructive trusts, equitable liens and tracing."
+    },
+    {
+     "id": "urgent",
+     "title": "Orders before trial",
+     "cover": "Temporary restraining orders and preliminary injunctions."
+    },
+    {
+     "id": "injunctions",
+     "title": "Permanent injunctions",
+     "cover": "Inadequate remedy, feasibility, hardship and contempt."
+    },
+    {
+     "id": "specific",
+     "title": "Specific performance and correction of contracts",
+     "cover": "Definite terms, conditions, feasibility, rescission and reformation."
+    },
+    {
+     "id": "defenses",
+     "title": "Defenses in equity",
+     "cover": "Laches, unclean hands, impossibility and purchasers without notice."
+    }
+   ],
+   "url": "remedies.html",
+   "questions": 20,
+   "uniform": "inside contracts, torts and property",
+   "general": "Teach the remedies as they arise in every state and in the Uniform Bar subjects."
+  },
+  {
+   "id": "employlaw",
+   "name": "Employment Law",
+   "group": "business",
+   "requires": [
+    "runbusiness"
+   ],
+   "tests": [],
+   "nextgen": "none",
+   "component": "named",
+   "outcome": "Classify a worker, find the federal and state duties that follow and evaluate a claim after a dismissal.",
+   "transfer": "A delivery rider is paid by the trip, reports a danger and loses access to the app. Find each claim.",
+   "experiment": "Change who controls the work and who owns the tools. Test the worker’s status under California’s rules.",
+   "california": "The approved scope of the California paper is not known. Teach the full subject now and compare it with the scope when that appears.",
+   "sources": [
+    "California Labor Code",
+    "California Government Code, Fair Employment and Housing Act",
+    "Orders of the Supreme Court on the California component"
+   ],
+   "topics": [
+    {
+     "id": "status",
+     "title": "Employee or contractor",
+     "cover": "The tests, who carries the burden and the exceptions."
+    },
+    {
+     "id": "pay",
+     "title": "Wages and hours",
+     "cover": "Minimum wage, overtime, breaks and final pay."
+    },
+    {
+     "id": "bias",
+     "title": "Discrimination and harassment",
+     "cover": "Protected groups, proof, accommodation and employer liability."
+    },
+    {
+     "id": "leave",
+     "title": "Leave and return",
+     "cover": "Family, medical and pregnancy leave."
+    },
+    {
+     "id": "ending",
+     "title": "Dismissal",
+     "cover": "At-will work, public policy, retaliation and contract claims."
+    },
+    {
+     "id": "agreements",
+     "title": "Agreements at work",
+     "cover": "Noncompetition, confidentiality and arbitration."
+    }
+   ],
+   "url": "employment-law.html",
+   "questions": 20,
+   "uniform": "not tested",
+   "general": "Teach federal law first: the Fair Labor Standards Act, Title VII, the Americans with Disabilities Act, the Age Discrimination in Employment Act and the Family and Medical Leave Act."
+  },
+  {
+   "id": "lawyerethics",
+   "name": "Professional Responsibility",
+   "group": "practice",
+   "requires": [
+    "readlaw"
+   ],
+   "tests": [
+    "mpre",
+    "essay"
+   ],
+   "nextgen": "skills",
+   "component": "named",
+   "outcome": "Recognize a professional duty in an ordinary day at work and say what the lawyer must do next.",
+   "transfer": "A client’s check has not cleared, a former client calls and a judge has been misled. Put the duties in order.",
+   "experiment": "Meet one client problem at a time and choose an action. Compare the national model rules with California’s.",
+   "california": "California has its own Rules of Professional Conduct and State Bar Act. The ethics exam uses national model rules, so teach both side by side.",
+   "sources": [
+    "California Rules of Professional Conduct",
+    "California State Bar Act",
+    "ABA Model Rules of Professional Conduct",
+    "NCBE outline for the MPRE"
+   ],
+   "topics": [
+    {
+     "id": "relationship",
+     "title": "Client and lawyer",
+     "cover": "Beginning, scope, decisions, competence, diligence, communication and withdrawal."
+    },
+    {
+     "id": "confidentiality",
+     "title": "Confidentiality",
+     "cover": "The duty, the privilege and the exceptions, compared."
+    },
+    {
+     "id": "conflicts",
+     "title": "Conflicts of interest",
+     "cover": "Current and former clients, imputation, personal interests and informed written consent."
+    },
+    {
+     "id": "money",
+     "title": "Fees and client money",
+     "cover": "Reasonable and contingent fees, written agreements and trust accounts."
+    },
+    {
+     "id": "court",
+     "title": "Candor and fairness",
+     "cover": "Duties to a court, opponents, witnesses and people without a lawyer."
+    },
+    {
+     "id": "public",
+     "title": "Advertising and access to law",
+     "cover": "Solicitation, referrals and unauthorized practice."
+    },
+    {
+     "id": "profession",
+     "title": "Supervision and misconduct",
+     "cover": "Law firms, reporting, discipline and duties of judges."
+    },
+    {
+     "id": "compare",
+     "title": "California and the model rules",
+     "cover": "A table of the differences that change an answer."
+    }
+   ],
+   "url": "professional-responsibility.html",
+   "questions": 20,
+   "uniform": "the separate ethics exam (MPRE)",
+   "general": "Teach the ABA Model Rules first, because the ethics exam uses them in nearly every state."
+  },
+  {
+   "id": "performancetest",
+   "name": "The Performance Test",
+   "group": "practice",
+   "requires": [
+    "readlaw",
+    "baressay"
+   ],
+   "tests": [
+    "pt"
+   ],
+   "nextgen": "full",
+   "component": "likely",
+   "outcome": "Turn an unfamiliar file and library into the document a supervisor asked for in 90 minutes.",
+   "transfer": "The task asks for a letter to a client, but the file reads like a court case. Choose the form and tone and write it.",
+   "experiment": "Drag facts and authorities into an outline while the clock runs. See which ones the task never needed.",
+   "california": "The current exam has one 90-minute test. The national exam from July 2028 has three performance tasks of about an hour.",
+   "sources": [
+    "State Bar past performance tests and selected answers",
+    "NCBE guide to the NextGen exam"
+   ],
+   "topics": [
+    {
+     "id": "task",
+     "title": "The task memo",
+     "cover": "Audience, form, purpose and limits."
+    },
+    {
+     "id": "library",
+     "title": "Reading the library",
+     "cover": "Building rules from cases and statutes you have never seen."
+    },
+    {
+     "id": "file",
+     "title": "Reading the file",
+     "cover": "Relevant, missing, conflicting and unreliable facts."
+    },
+    {
+     "id": "outline",
+     "title": "An outline that saves time",
+     "cover": "Connecting each rule to facts before writing."
+    },
+    {
+     "id": "forms",
+     "title": "Memos, briefs, letters and other forms",
+     "cover": "What each reader needs and how the tone changes."
+    },
+    {
+     "id": "clock",
+     "title": "Ninety minutes, and sixty",
+     "cover": "Dividing 90 minutes, and 60 for the national exam from July 2028."
+    }
+   ],
+   "url": "the-performance-test.html",
+   "questions": 20,
+   "uniform": "two tasks of 90 minutes (MPT)",
+   "general": "Cover both the California test and the Multistate Performance Test. Both last 90 minutes."
+  },
+  {
+   "id": "barchoice",
+   "name": "The Multiple-Choice Bar Exam",
+   "group": "practice",
+   "requires": [
+    "readlaw"
+   ],
+   "tests": [
+    "mbe"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Answer a fact pattern for the right reason in under two minutes, and learn from the ones you miss.",
+   "transfer": "Two answers reach the right result for different reasons. Prove which reason the facts support.",
+   "experiment": "Reveal the call, the facts and the choices in a different order. Compare how often each order misleads you.",
+   "california": "The current exam has 200 questions with four choices. The national exam from July 2028 also asks for two answers in some questions. Verify the types before writing.",
+   "sources": [
+    "NCBE sample questions",
+    "NCBE guide to the NextGen exam"
+   ],
+   "topics": [
+    {
+     "id": "call",
+     "title": "The call of the question",
+     "cover": "Who is asking, for what and under which law."
+    },
+    {
+     "id": "facts",
+     "title": "Facts that decide",
+     "cover": "Triggers, dates, ages and states of mind."
+    },
+    {
+     "id": "judging",
+     "title": "Judging the choices",
+     "cover": "Right result with a wrong reason, missing elements and answers that are too broad."
+    },
+    {
+     "id": "pace",
+     "title": "Time for each question",
+     "cover": "108 seconds on average for 100 questions in three hours, and when to move on."
+    },
+    {
+     "id": "errors",
+     "title": "A record of mistakes",
+     "cover": "Rule, reading or reasoning, and what to do for each."
+    }
+   ],
+   "url": "the-multiple-choice-bar-exam.html",
+   "questions": 20,
+   "uniform": "multiple choice (MBE)",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "legalresearch",
+   "name": "Legal Research",
+   "group": "practice",
+   "requires": [
+    "readlaw"
+   ],
+   "tests": [
+    "skill"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Turn a client’s question into a search, judge what it finds and say how certain the answer is.",
+   "transfer": "A computer tool gives a case that fits perfectly. Find out whether it exists and still stands.",
+   "experiment": "Choose the next source at each step and watch the cost in time and the gain in certainty.",
+   "california": "Free official sources exist for California statutes, rules and opinions. Teach those first.",
+   "sources": [
+    "California Legislative Information",
+    "California Courts, opinions",
+    "NCBE NextGen content scope"
+   ],
+   "topics": [
+    {
+     "id": "question",
+     "title": "A question that can be searched",
+     "cover": "Facts, terms, jurisdiction and date."
+    },
+    {
+     "id": "secondary",
+     "title": "Beginning with an overview",
+     "cover": "Treatises, encyclopedias and practice guides."
+    },
+    {
+     "id": "primary",
+     "title": "Finding the law",
+     "cover": "Statutes, regulations, rules and cases."
+    },
+    {
+     "id": "checking",
+     "title": "Checking each authority",
+     "cover": "Existence, history, weight and quotations, including those a machine supplied."
+    },
+    {
+     "id": "stopping",
+     "title": "When to stop",
+     "cover": "Converging results, gaps and a record of the search."
+    }
+   ],
+   "url": "legal-research.html",
+   "questions": 20,
+   "uniform": "a skill used throughout",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "counselclient",
+   "name": "Client Counseling and Negotiation",
+   "group": "practice",
+   "requires": [
+    "lawyerethics",
+    "baressay"
+   ],
+   "tests": [
+    "skill"
+   ],
+   "nextgen": "full",
+   "component": "none",
+   "outcome": "Interview a client, explain the choices in plain words and prepare a negotiation.",
+   "transfer": "A client wants to win and also wants to keep a neighbor. Prepare advice that respects both goals.",
+   "experiment": "Choose the next question in an interview. See which facts stay hidden after a closed question.",
+   "california": "Settlement offers belong to the client. Connect each step to a professional duty.",
+   "sources": [
+    "NCBE NextGen content scope",
+    "California Rules of Professional Conduct"
+   ],
+   "topics": [
+    {
+     "id": "interview",
+     "title": "The first interview",
+     "cover": "Open and closed questions, goals and missing facts."
+    },
+    {
+     "id": "options",
+     "title": "Explaining the choices",
+     "cover": "Risk, cost, time and plain words."
+    },
+    {
+     "id": "decisions",
+     "title": "Decisions that belong to the client",
+     "cover": "Objectives, means and consent."
+    },
+    {
+     "id": "bargaining",
+     "title": "Preparing to negotiate",
+     "cover": "Interests, alternatives and limits."
+    },
+    {
+     "id": "agreement",
+     "title": "From a deal to a document",
+     "cover": "Terms, authority and what remains open."
+    }
+   ],
+   "url": "client-counseling-and-negotiation.html",
+   "questions": 20,
+   "uniform": "a skill used in performance tests",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "barplan",
+   "name": "Preparing for the Bar Exam",
+   "group": "practice",
+   "requires": [
+    "californiabar"
+   ],
+   "tests": [
+    "skill"
+   ],
+   "nextgen": "skills",
+   "component": "none",
+   "outcome": "Build a study calendar from the time you have, your first results and the rules of memory.",
+   "transfer": "You lose two weeks to an illness. Repair the plan without dropping a subject.",
+   "experiment": "Enter the weeks, hours and weak subjects. See how spacing changes the number of returns to each subject.",
+   "california": "Use the subjects and deadlines of the sitting you chose. Those change in July 2028.",
+   "sources": [
+    "State Bar dates and deadlines",
+    "Research on retrieval practice and spaced study"
+   ],
+   "topics": [
+    {
+     "id": "baseline",
+     "title": "Where you stand",
+     "cover": "A first diagnostic for every subject and skill."
+    },
+    {
+     "id": "calendar",
+     "title": "Weeks and hours",
+     "cover": "An honest budget with room for trouble."
+    },
+    {
+     "id": "memory",
+     "title": "Remembering hundreds of rules",
+     "cover": "Recall, spacing and mixed practice."
+    },
+    {
+     "id": "writing",
+     "title": "Practice in writing",
+     "cover": "Essays and performance tests with feedback every week."
+    },
+    {
+     "id": "repair",
+     "title": "Changing the plan",
+     "cover": "What to do after a poor result or a lost week."
+    },
+    {
+     "id": "needs",
+     "title": "Accommodations, health and money",
+     "cover": "Early requests, rest and costs."
+    }
+   ],
+   "url": "preparing-for-the-bar-exam.html",
+   "questions": 20,
+   "uniform": "a skill used throughout",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  },
+  {
+   "id": "mockbar",
+   "name": "The Full Practice Exam",
+   "group": "practice",
+   "requires": [
+    "barplan",
+    "performancetest",
+    "barchoice",
+    "trusts",
+    "remedies",
+    "lawyerethics",
+    "accused",
+    "civilrights",
+    "winlawsuit",
+    "hearsay",
+    "enforcecontract"
+   ],
+   "tests": [
+    "mbe",
+    "essay",
+    "pt"
+   ],
+   "nextgen": "skills",
+   "component": "none",
+   "outcome": "Sit two timed days of practice, grade them honestly and decide what to repair.",
+   "transfer": "Your score is just below the line. Choose the three repairs that would raise it most.",
+   "experiment": "Work through both days with the real breaks. Compare your accuracy early and late in each session.",
+   "california": "Follow the State Bar’s schedule for the present exam, and prepare a second version for July 2028.",
+   "sources": [
+    "State Bar page for the current sitting",
+    "State Bar grading policy"
+   ],
+   "topics": [
+    {
+     "id": "conditions",
+     "title": "Conditions of the real day",
+     "cover": "Times, permitted items, software and identification."
+    },
+    {
+     "id": "dayone",
+     "title": "The written day",
+     "cover": "Five essays and a performance test."
+    },
+    {
+     "id": "daytwo",
+     "title": "The multiple-choice day",
+     "cover": "Two sessions of 100 questions."
+    },
+    {
+     "id": "marking",
+     "title": "Marking your work",
+     "cover": "Published answers, a second reader and an honest range."
+    },
+    {
+     "id": "decide",
+     "title": "What the result tells you",
+     "cover": "Repairs, a postponed sitting or readiness."
+    }
+   ],
+   "url": "the-full-practice-exam.html",
+   "questions": 20,
+   "uniform": "all parts",
+   "general": "Teach the majority rule and the common law that the multistate exam assumes, with an important minority rule where the outcome changes."
+  }
+ ]
+}

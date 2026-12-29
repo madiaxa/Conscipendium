@@ -1,0 +1,101 @@
+# tolerance|Building tolerance|tolerance|Set the entrance examination of the thymus again|Explain how a medicine can release a brake > immune2#tumors
+A young T cell cannot bind|2|explain|1=A cell that binds nothing is believed to be useful because it is harmless.
+What does the gene AIRE make|2|recall|2=The gene is believed to make T cells multiply.
+A young B cell binds strongly|2|recall|1=B cells are believed to be tested in the thymus.
+Why not make the upper limit|3|explain|1=The cost is looked for in the thymus and not in the lost receptors.
+How does CTLA-4 limit the start|2|recall|1=A brake is believed to destroy the receptor.
+Which signal makes many tissue cells|2|recall|1=The brake is believed to respond to a lack of oxygen and not to the attack.
+A child inherits a faulty FOXP3|2|recall|2=The gene is confused with a gene of the complement system.
+Is this check part of central|1|apply|Regulatory T cells are believed to work only in the thymus.
+Each bar shows how many young|2|design|Cells with weak binding are removed instead of the strong ones.
+Of 1,000 young T cells, 900|1|calculate|60% is taken from all 1,000 cells.
+Compare two brakes on T cells.|2|recall|The two brakes are believed to do the same job at the same place.
+# regulation|Timing, body and repair|timing|Find the response with the least damage again|Weigh a claim about sleep or food > immune2#claims
+Suppose the total harm of an|3|interpret|1=A longer response is believed to call for a stronger one.
+Dexamethasone lowered deaths from COVID-19 among|3|interpret|1=The medicine is believed to act on the virus.
+How can a superantigen activate up|2|explain|1=The large effect is explained by many different peptides.
+What is sepsis?|1|recall|1=Every infection with fever is called sepsis.
+What does cortisol do to the|1|recall|1=Cortisol is believed to strengthen the defense in stress.
+A runner’s lymphocyte count drops for|2|interpret|1=Cells that are missing in the blood are believed to be destroyed.
+Axolotls without macrophages do not regrow|2|interpret|1=A necessary condition is taken for a sufficient one.
+The curve shows the total damage|2|interpret|The lowest point of the curve is taken for the place of the largest harm.
+Put the stages of healing in|1|recall|Inflammation is believed to be a disturbance of healing and not one of its stages.
+A survey finds that people who|3|design|A link in a survey is believed to show a cause.
+# age|Protection over a lifetime|aging|Follow protection from birth to old age again|Work out how borrowed antibodies fade > immune#memory
+Why is an RhD-negative mother given|2|explain|1=The antibodies are believed to be meant for the child.
+Why do new infections become harder|2|explain|1=The antibodies themselves are believed to break down with age.
+Whose defense does the description fit|2|interpret|The defenses of infants and old people are believed to be weak for the same reason.
+The thymus is replaced by fat,|2|calculate|The output is believed to fall by the same number of cells each year.
+A wound is 12 mm wide|1|calculate|Only one edge is counted.
+# allergy|Allergy and hypersensitivity|types|Name the type of each reaction again|Find the dose at which clumps become largest > immune2#types
+What happens at the first contact|2|recall|1=The first contact is believed to cause the symptoms.
+A person’s throat swells and the|1|apply|1=An antihistamine is believed to act fast and broadly enough.
+In a trial with infants at|2|recall|1=Avoiding a food is believed to prevent the allergy in every case.
+A small amount of antigen meets|3|explain|1=More antibody is believed always to give larger clumps.
+Why is a tuberculin skin test|2|explain|2=The delay is explained by a slow antibody.
+In Graves’ disease, what do the|2|interpret|1=Harmful antibodies are believed always to destroy their target.
+Match each type of hypersensitivity with|1|apply|Every fast reaction to a foreign substance is called an allergy of type I.
+Put the events of an allergy|1|recall|Histamine is believed to be released at the first contact.
+Name the type of hypersensitivity, from|2|apply|Every reaction of the skin is believed to belong to type 1.
+A friend with a known peanut|3|apply|It is believed to be best to wait and see whether a tablet helps.
+In a trial, 36 of 260|2|calculate|The numbers of cases are compared without the size of the groups.
+# autoimmune|Autoimmunity and rejection|autoimmune|Match each disease with its target again|Calculate a match within a family > immune2#transplant
+If one identical twin has type|2|interpret|3=Shared disease is believed to mean contagion.
+What is molecular mimicry?|2|recall|1=Mimicry is confused with a virus that copies a cell.
+A patient has two siblings with|3|calculate|1=The chance for one sibling is given.|Work out the chance that neither sibling matches.
+What attacks what in graft-versus-host disease?|1|recall|1=Graft-versus-host disease is confused with ordinary rejection.
+Match each autoimmune disease with its|1|recall|One disease is believed to attack all tissues.
+A patient has one brother with|2|calculate|Each sibling is believed to match by half in every case.
+The patient has HLA blocks A|3|apply|Only a full match is counted.
+The risk of a disease is|1|calculate|The two risks are subtracted.
+When does this rejection appear, and|2|apply|All rejection is believed to be driven by the same mechanism.
+The chance that a sibling is|2|calculate|The three chances are added to 75%.
+# deficiency|Immune deficiency, HIV and evasion|deficiency|Work back from the infections to the missing part again|Choose when treatment of HIV should begin > immune2#hiv
+A child has repeated lung and|2|interpret|1=Any repeated infection is believed to point to T cells.
+What do newborn tests for severe|3|explain|3=The test is believed to look for the consequences and not for a trace of T cells.
+What is an opportunistic infection?|1|recall|1=The word is believed to describe an infection from a hospital.
+Why is HIV treated with several|2|explain|1=The medicines are believed to be divided among the organs.
+Treatment stops HIV from multiplying. Why|2|explain|3=The returning virus is blamed on the patient’s antibodies.
+All parasites of a Trypanosoma brucei|3|interpret|1=Any parasite is believed to escape without changing its coat.
+What is a biofilm?|1|recall|1=A biofilm is confused with a layer made by the body.
+Match the missing part with the|2|apply|Every missing part is believed to lead to the same infections.
+A helper T cell count of|1|calculate|700 is divided by 50 without the limit of 200.
+Put the course of an untreated|2|recall|The quiet phase is believed to come first.
+Match each method of escape with|2|recall|Hiding and changing the coat are believed to be the same.
+A child has severe infections with|3|interpret|A lack of antibodies alone is believed to explain viral infections and yeasts.
+A resistant virus against one medicine|2|calculate|The three rates are added.
+A parasite changes its coat about|3|design|A stronger response to the first coat is believed to be enough.
+Is this deficiency inherited or acquired?|1|apply|Every immune deficiency is believed to be present from birth.
+# medicines|Medicines that act on the defense|dampen|Go through the ways to calm the system again|Give the right T cells a free path to a tumor > immune2#tumors
+Why are patients tested for tuberculosis|3|explain|2=The risk is believed to concern the test and not the patient.
+Why must glucocorticoid tablets not be|2|explain|1=The tablets are believed to become poisonous.
+What did Köhler and Milstein fuse|1|recall|1=The method is confused with the infection of a T cell.
+An antibody medicine worked for a|3|interpret|1=The failure is explained by the disease, although the level in the blood is low.
+A tumor has very few mutations,|3|interpret|1=Releasing the brake is believed to work without a target.
+Why can CAR T cells attack|2|explain|1=CAR T cells are believed to need MHC, as other T cells do.
+Which of these help a tumor|2|judge|Many mutations are believed to protect a tumor.
+An antibody medicine has a half-life|1|calculate|One third is believed to disappear in each half-life.
+Match each medicine with its point|2|recall|All of these medicines are believed to switch off the whole defense.
+Which treatment is described?|2|apply|All immune treatments of cancer are believed to be vaccines.
+# trials|Trials and measurements|trials|Judge the vaccine trial again|Read a claim as critically as a trial > immune2#claims
+People who take vitamin tablets have|2|design|1=A survey is believed to be enough for advice.
+A vaccine has an efficacy of|2|interpret|1=Efficacy is read as the share of vaccinated people who stay healthy.
+Two trials find the same efficacy,|2|interpret|2=Equal efficacy is believed to mean equal certainty.
+A serum still works when diluted|1|interpret|1=The first dilution that fails is given.
+“Our extract doubled a cytokine in|2|judge|1=The size of the dish is criticized and not the measured quantity.
+In a trial 20 of 10,000|2|calculate|The numbers of cases are subtracted without the size of the groups.
+Put the steps to a new|1|recall|The first tests in people are believed to measure protection.
+A first sample has a titer|1|calculate|The titers are subtracted.
+The first sample has a titer|2|apply|Any rise is believed to prove a recent infection.
+A trial compares two groups of|2|calculate|The difference of the two risks is given as the efficacy.
+A trial has 10,000 people in|2|calculate|The number of cases that were prevented is set.
+A test finds 90% of infected|3|calculate|90% is given as the chance that a person with a positive test is infected.|Count people and not percentages.
+What does each result allow you|2|judge|A measured change in the immune system is believed to equal protection.
+A test finds antibodies in a|2|recall|The antibodies are believed to be colored themselves.
+# living|Defenses across life and history|evolution|Give the bacterium its memory again|Explain how a bacterial defense became a tool > cell#tools
+How does a bacterium with CRISPR|2|recall|1=Bacteria are believed to make antibodies.
+In 1908 Metchnikoff and Ehrlich shared|2|explain|2=The prize is believed to honor vaccines.
+Which kind of living thing has|1|recall|Only animals are believed to have an immune system.
+Put these discoveries in order.|2|recall|Monoclonal antibodies are believed to be older than the theory of clonal selection.
+Put the steps of the CRISPR|2|explain|The bacterium is believed to learn only after it has died.
+Match each observation with the idea|2|interpret|The history is believed to have proved one side of the quarrel wrong.

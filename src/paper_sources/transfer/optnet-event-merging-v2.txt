@@ -1,0 +1,16 @@
+# Which boundaries actually changed?
+## Check the intervention before interpreting it
+The program stores a further variant called surprise_capped. Its initial split adds boundaries so a segment has at most twice the target length. It must then return to the same number of entries. It deletes the least surprising boundaries until it reaches the budget. Can both constraints survive?
+The original internal boundaries are already the highest-scoring k − 1 positions. Every added position has a score no higher than the lowest selected score. With distinct scores, pruning by surprise removes every new position. Ties can change which positions survive. Neither case guarantees a maximum segment length.
+## What survived in the files
+Compare the stored loss arrays one window at a time. At each compression ratio all five seeds have zero differences between capped and ordinary surprise. That is 4,500 matching pairs, with no independent evidence about enforcing a cap. Equal losses alone would not establish identical partitions.
+|Characters per entry      Surprise − random       Fixed − random
+|4                         +0.00189 ± 0.00322    +0.00821 ± 0.00418
+|8                         +0.00222 ± 0.00139    +0.00520 ± 0.00409
+|16                        +0.00263 ± 0.00231    −0.00032 ± 0.00343
+## Unit of comparison
+Values are nats per predicted character. Lower is better. First average the paired differences within each trained model, then report the mean and sample SD across five models. The models share a validation text, and adjacent 512-character contexts overlap. Pooling the windows as independent replications would exaggerate the evidence. At 16, random cutting loses even its small average advantage over fixed blocks.
+## A test for the cap
+For a prefix ending at j with h segments, try every previous boundary i within 2r positions. Add its boundary score to the best feasible total for i and h − 1. Start at length zero with zero segments, disallow impossible states and backtrack from length 384 with exactly 384/r segments. Assert both constraints on each saved partition. Compare against random feasible partitions with the same lengths shuffled.
+Did not hold up for surprise over random in these archived runs. A length-matched comparison could still isolate a benefit from placing specific boundaries.
+~Run python3 -B optnet_review.py. See cap changed and minus random in the archive output. The proposed constrained search has not been run.

@@ -1,0 +1,12 @@
+# idea|One cook, many pots
+A cook with one hand free looks after five pots. They stir one for a moment, then the next and the next. Each pot gets attention often enough, and it seems as if all were being stirred at once. A processor core is in the same position. It can run only one program at a time, but dozens want to run. The part of the operating system that decides whose turn it is, and for how long, is the <strong>scheduler</strong>.
+The simplest rule gives everyone an equal turn in a circle, <em>round robin</em>. A clock interrupts the running program when its turn is over. Real schedulers add judgment. A program that waited for a key press should react at once, while a long calculation can wait a little.
+Each change of program costs time, because the state of one must be stored and that of the other loaded.
+# example|A worked example
+Three programs each receive turns of 10 milliseconds. Each waits at most 20 milliseconds before its next turn, so all three seem to run at once.
+# try|How long should a turn be?
+Four programs share one core. Predict what very short and very long turns do.
+LAB
+# check|A distinction to remember
+Short turns make a computer respond quickly but spend more time on switching. Long turns do the opposite. No single rule is best for a game, a backup and a music player.
+? A small program that waits for the keyboard always has to queue behind three long calculations. What would you change?|Let programs that wait often and need little time go first. They delay the calculations hardly at all, and the computer feels quick.

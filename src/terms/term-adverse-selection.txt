@@ -1,0 +1,13 @@
+# idea|A price that drives away the wrong people
+Suppose you sell a promise, such as insurance, for one price to everybody. Your customers know something that you do not: how likely each of them is to need the money. People who expect to need it find the price attractive. People who do not expect to need it find it too high and stay away.
+The offer has now chosen its own customers, and it has chosen the costly ones. That is why this is called <strong>adverse selection</strong>. A seller who answers by raising the price makes matters worse, because the next most careful group leaves too. In the extreme case the market shrinks until almost nobody is left.
+The same thing can happen to buyers. If you cannot tell a sound used car from a poor one, you will pay only an average price. Owners of sound cars then refuse to sell, and the cars on offer become worse than average.
+# example|A worked example
+An insurer cannot tell careful drivers from careless ones and charges everyone the average cost. Careful drivers find this expensive and leave. The average cost of those who stay goes up, so the price goes up, and more of the careful ones leave.
+Put numbers on it. Four drivers expect yearly damage of 100, 200, 300 and 400 euros. The average is 250. If each driver is willing to pay up to 1.2 times the damage they expect, the first two will pay at most 120 and 240, so both leave. The average of the remaining two is 350, and the insurer has to raise the price again.
+# try|Watch the careful drivers leave
+Ten drivers expect yearly damage from 100 to 1,000 euros. Each will pay a little more than that to be safe. The insurer keeps setting the price to the average cost of the drivers who are still there. Predict how many remain, then change what safety is worth to them.
+LAB
+# check|A distinction to remember
+The cause is hidden information and not dishonesty. Requiring everyone to join, inspecting before signing or offering several contracts can help. If the risk changes because of the contract, the problem is moral hazard.
+? A gym sells a yearly pass and a price for each visit. Who buys the pass?|Mostly the people who expect to come often. They know their habits and the gym does not, so the pass attracts the members who cost the most to serve.

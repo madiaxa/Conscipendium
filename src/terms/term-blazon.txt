@@ -1,0 +1,13 @@
+# idea|A picture in words
+Before printing and photographs, how could a herald in one town tell a painter in another which arms to put on a shield? A sketch could fade or be copied badly. Heralds agreed on a small language in which every word has one meaning and the order never changes. A description in this language is a <strong>blazon</strong>, and to draw from it is to <em>emblazon</em>.
+The order goes from back to front. First comes the color of the field. Next comes the main figure on it, with its color. Then follow smaller figures and what lies on top. The color words are mostly from Old French: <em>gules</em> is red, <em>azure</em> blue, <em>vert</em> green, <em>sable</em> black, <em>purpure</em> purple, <em>or</em> gold and <em>argent</em> silver.
+# example|A worked example
+“Azure, a cross Argent” means a white or silver cross on a blue field.
+“Gules, a bend Or between two mullets Argent” builds up in the same way. Paint the shield red, lay a gold band across it from the upper left to the lower right, and put a silver star on each side of the band.
+# try|Write a blazon
+Choose a field and a charge, as the main figure is called. Say the blazon aloud before you read the answer.
+LAB
+# check|A distinction to remember
+A blazon fixes the design and not every detail. The exact shade and the style of the drawing are left to the artist, so two correct drawings can look different.
+<em>Left</em> and <em>right</em> are a second trap. A blazon speaks from the view of the person who holds the shield. <em>Dexter</em>, the right side, is on the left of the picture.
+? A blazon says “Or, a lion Gules.” Two artists draw different lions, one thin and one stout. Has one of them made a mistake?|No. Both show a red lion on gold, which is all the blazon fixes. The style is free, unless the text names a particular posture.

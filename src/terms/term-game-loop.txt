@@ -1,0 +1,11 @@
+# idea|The heartbeat of a game
+A film shows pictures that were made long ago. A game must invent each picture an instant before you see it, because it depends on what you just pressed. So the program goes in a circle. Look at the keys. Work out what has happened in the world since last time. Draw the result. Begin again. This circle is the <strong>game loop</strong>, and each round makes one picture, called a <em>frame</em>.
+Sixty rounds a second look smooth, and that leaves less than 17 thousandths of a second for everything in one round. If the work takes longer, pictures come late and the movement stutters. Much of the craft of game programming is fitting the work into this small span.
+# example|A worked example
+At 60 rounds a second, the three steps together have 1,000 / 60 ≈ 16.7 milliseconds. If the update takes 12, only about 4.7 are left for drawing.
+# try|Fit the work into one frame
+At 60 frames a second there are 16.7 ms. Predict what happens to the frame rate if the work takes 17 ms and the screen can only show a new picture 60 times a second.
+LAB
+# check|A distinction to remember
+The loop keeps running when the player does nothing. That is the difference from a program such as a text editor, which mostly sleeps until a key is pressed.
+? Why does a game drain the battery of a phone even when you stand still in it?|The loop goes on. The phone still reads, updates and draws up to 60 or 120 times a second, although each picture looks like the last.

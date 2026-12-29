@@ -1,0 +1,11 @@
+# idea|Waves that turn the corner
+Watch waves arrive at the narrow mouth of a harbor. Behind the opening they do not go on as a straight strip. They fan out in half circles and reach boats that lie beside the entrance. Every wave does this at an edge or an opening. The spreading is called <strong>diffraction</strong>.
+How far they spread depends on a comparison. If the opening is much wider than the wavelength, the wave goes nearly straight on, and the edges cast sharp shadows. If the opening is about as wide as the wavelength, the wave spreads in all directions. Light has waves of about half a thousandth of a millimeter, so for a door or a window its spreading is far too small to see. For a slit as thin as a hair it is easy to see.
+# example|A worked example
+You can hear someone around a corner but not see them. The wavelength of a voice is about a meter, similar to a doorway, so the sound spreads widely. Light waves are about two million times shorter and hardly spread there.
+# try|Squeeze the opening
+Predict whether a narrower opening gives a narrower or a wider beam.
+LAB
+# check|A distinction to remember
+A narrower opening gives more spreading and not less. This sets a limit for every lens. However perfect the glass, a point of light becomes a small blurred disk, and a wider lens makes that disk smaller.
+? Why can a radio telescope not see details as fine as an optical telescope of the same size?|Its waves are far longer, so they spread much more at the edge of the dish. To see the same detail, the dish must be larger in the same proportion. Astronomers combine many dishes for this reason.

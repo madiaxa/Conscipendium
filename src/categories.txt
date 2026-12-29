@@ -1,0 +1,116 @@
+<p class="lead">When you add 7 and 5 you write 2 and carry 1. The carry is a nuisance, and it is there only because we chose the digits 0 to 9. Suppose that you may choose ten other digits, one for each last figure. You could use −3 instead of 7, or 12 instead of 2. Is there a choice of ten digits for which you never have to carry? If not, what stops you, whatever you try? The obstacle turns out to be an object that you can calculate with, and the same object decides questions about symmetry, shapes and equations.</p>
+<p class="note">You need groups and quotients from <a href="group-theory.html">Group Theory</a> and modules from <a href="rings-and-modules.html#modules">Rings and Modules</a>. Many examples come from <a href="commutative-algebra.html">Commutative Algebra</a> and <a href="homology-and-cohomology.html">Homology and Cohomology</a>, but only their first sections are assumed.</p>
+After this lesson you will be able to describe objects by their maps, to compute Ext, Tor and the cohomology of a cyclic group, and to read the exact sequences of arithmetic.
+# categories|Objects and arrows|The language of maps
+In every part of mathematics there are objects and maps between them: sets and functions, groups and homomorphisms, spaces and continuous maps. A <strong>category</strong> keeps only what they share. It has objects. For any two objects A and B it has a set Hom(A, B) of arrows from A to B. Arrows can be composed, composition is associative, and every object has an identity arrow.
+The arrows need not be functions. Here are two small examples.
+<ul><li>Take the positive whole numbers as objects, with one arrow from a to b if a divides b, and none otherwise. Composition works because a | b and b | c give a | c.</li><li>A group G is a category with one object, whose arrows are the elements of G.</li></ul>
+An arrow f: A → B is an <strong>isomorphism</strong> if some arrow g satisfies gf = 1 and fg = 1. In the first example only identities are isomorphisms. In the second, all arrows are.
+Reversing all arrows of a category gives another one, the <strong>opposite category</strong>. So every definition and every theorem has a mirror image.
+? Is a continuous bijection an isomorphism of topological spaces?|Not always. Its inverse must be continuous too. The map from [0, 1) onto the circle is a continuous bijection, and its inverse is not continuous.
+# functors|Functors and natural maps
+A <strong>functor</strong> F from one category to another sends objects to objects and arrows to arrows, with F(gf) = F(g)F(f) and F(1) = 1. A functor that reverses the direction of arrows is <strong>contravariant</strong>.
+You know many. The fundamental group is a functor from spaces with a base point to groups. Homology is another. The dual V* is a contravariant functor on vector spaces. A representation of a group G is a functor from the category G to vector spaces.
+Functors carry isomorphisms to isomorphisms. That is their first use. If F(A) and F(B) are not isomorphic, A and B are not either.
+Two functors can be compared as well. A <strong>natural transformation</strong> from F to G is an arrow F(A) → G(A) for every A, such that for every f: A → B the two ways from F(A) to G(B) agree.
+Here is what the word natural excludes. A finite-dimensional space V is isomorphic to its dual V*, but only after you choose a basis. It is isomorphic to its double dual without any choice, by sending v to the rule “evaluate at v”. The second isomorphism is natural and the first is not.
+? The determinant is a map from GL<sub>n</sub>(A) to the units of A, for every commutative ring A. In what sense is it natural?|Both sides are functors of A. For a ring map A → B, applying it to the entries and then taking the determinant gives the same as taking the determinant first.
+# universal|Universal properties
+How do you define a product of two objects without elements? A <strong>product</strong> of A and B is an object P with arrows to A and to B, such that every object X with arrows to A and to B has exactly one arrow to P that is compatible with them. For sets this is the set of pairs. For groups it is the direct product.
+Such a description is a <strong>universal property</strong>. It determines P up to a unique isomorphism. If P and P′ both have it, each has exactly one compatible arrow to the other, and the compositions must be identities.
+Try this in the category of divisibility. A product of a and b must divide both, and everything that divides both must divide it. What is it? And what do you get when you reverse the arrows?
+<div class="lab pad"><h3>Find a product without elements</h3><p class="guide">Choose a, b and a candidate P. Move P until it passes both tests.</p><div id="cgDiv"></div><svg id="cgDivPlot" class="plot xp" viewBox="0 0 620 340" role="img" aria-label="Divisors of a and b and their arrows"></svg><div id="cgDivRead" class="valueBox" role="status"></div></div>
+With reversed arrows the notion is called a <strong>coproduct</strong>. For sets it is the disjoint union, for commutative groups the direct sum, for commutative rings the tensor product over ℤ, and for divisibility the least common multiple. Kernels, quotients, intersections, gluings and the p-adic integers can all be described in this way. They are <strong>limits</strong> and <strong>colimits</strong>.
+? Which universal property has the quotient G/N of a group by a normal subgroup?|Every homomorphism from G that sends N to 1 factors through G → G/N in exactly one way.
+# yoneda|The Yoneda lemma
+Fix an object A. For every X there is the set Hom(X, A), and an arrow X → Y gives a map from Hom(Y, A) to Hom(X, A). So A defines a contravariant functor h<sub>A</sub>. What does it know about A?
+<strong>Yoneda lemma.</strong> For any contravariant functor F to sets, the natural transformations from h<sub>A</sub> to F correspond to the elements of F(A).
+Proof. Send a transformation t to the element t(1<sub>A</sub>) of F(A). Any f in Hom(X, A) is what you get from 1<sub>A</sub> by composing with f. So t(f) must be F(f) applied to t(1<sub>A</sub>). Thus the element determines t, and every element gives a t by this formula.
+Take F = h<sub>B</sub>. Then transformations from h<sub>A</sub> to h<sub>B</sub> are the same as arrows from A to B. In particular, <strong>if h<sub>A</sub> and h<sub>B</sub> are isomorphic, then A and B are isomorphic.</strong> An object is determined by the arrows into it.
+This is more than a philosophy. In algebraic geometry a space X is replaced by the functor of its R-points. To define a map between spaces, it is enough to define it on points over every ring, in a natural way.
+? In the category with one object given by a group G, what does the Yoneda lemma say?|It is Cayley’s theorem. The set Hom is G itself, on which G acts by multiplication, and G is isomorphic to a group of permutations of this set.
+# adjoint|Adjoint functors
+Let S be a set, and let ℤ[S] be the free commutative group with basis S. A homomorphism from ℤ[S] to a group M is the same as a function from S to M, since you may choose the images of the basis freely.
+= Hom<sub>groups</sub>(ℤ[S], M) = Hom<sub>sets</sub>(S, M without its addition)
+Two functors F and G with natural bijections Hom(FA, B) = Hom(A, GB) are <strong>adjoint</strong>. F is the left adjoint and G the right one. Many constructions come in such pairs.
+<ul><li>Hom(M ⊗ N, P) = Hom(M, Hom(N, P)) for modules.</li><li>For a subgroup H of a finite group G, induction is a left adjoint of restriction. This is <a href="representations-of-finite-groups.html#induced">Frobenius reciprocity</a>.</li><li>Adding the inverses of the elements of S to a ring is a left adjoint.</li></ul>
+The use lies in one fact. <strong>Left adjoints preserve colimits, and right adjoints preserve limits.</strong> So M ⊗ N respects direct sums and cokernels, without any calculation. The proof is a line with the Yoneda lemma.
+? Does forgetting the group structure preserve products?|Yes. It is a right adjoint, and products are limits. The set of a product of groups is the product of the sets.
+# exact|Exact sequences|Measuring failure
+From now on the objects are commutative groups, or modules over a ring. A sequence of maps is <strong>exact</strong> at a place if the image of the map that arrives equals the kernel of the map that leaves. A <strong>short exact sequence</strong>
+= 0 → A → B → C → 0
+says that A is a subgroup of B with quotient C. A category where kernels, cokernels and sums exist and behave as for modules is called an <strong>abelian category</strong>. Sheaves form one.
+Now apply a functor. Take 0 → ℤ → ℤ → ℤ/2 → 0, where the first map is multiplication by 2. The functor Hom(ℤ/2, –) turns the three groups into 0, 0 and ℤ/2. The last map is not surjective any more. The identity of ℤ/2 does not lift to a map ℤ/2 → ℤ. In general Hom(X, –) keeps the start of the sequence exact and loses the end. We call it <strong>left exact</strong>. The tensor product is right exact.
+What fills the gap? The <strong>snake lemma</strong> shows the shape of the answer. Take two short exact sequences, one above the other, with maps a, b, c between them that make the squares commute. Then there is an exact sequence
+= 0 → ker a → ker b → ker c → coker a → coker b → coker c → 0
+The remarkable arrow is the one in the middle. Take an element of ker c, lift it to B, push it down, and notice that it comes from the lower A.
+? In a short exact sequence of finite groups 0 → A → B → C → 0, how are the orders related?|The order of B is the product of the orders of A and C.
+# complexes|Complexes and homology
+A <strong>complex</strong> is a sequence of maps d in which two in a row give 0.
+= … → C₂ → C₁ → C₀ → 0 with d∘d = 0
+So each image lies in the next kernel, but it may be smaller. The quotient Hₙ = ker/im is the nth <strong>homology</strong>. It measures how far the complex is from exact. In <a href="homology-and-cohomology.html">topology</a> the complex comes from the cells of a space. If the arrows raise the index, one writes Hⁿ and says <strong>cohomology</strong>.
+A short exact sequence of complexes gives, by the snake lemma, a <strong>long exact sequence</strong>
+= … → Hₙ(A) → Hₙ(B) → Hₙ(C) → Hₙ₋₁(A) → …
+Two maps f and g of complexes give the same map on homology if they are <strong>homotopic</strong>, which means that f − g = ds + sd for some maps s that raise the degree by 1. Indeed, on a kernel element x we have f(x) − g(x) = d(s(x)), which is an image.
+? The complex 0 → ℤ → ℤ → 0 has the map 6 in the middle. What is its homology?|The kernel is 0 and the image is 6ℤ. So H₁ = 0 and H₀ = ℤ/6.
+# resolutions|Resolutions
+A module P is <strong>projective</strong> if every map from P to a quotient B/A lifts to B. Free modules are projective, since you can lift the images of a basis. For projective P, the functor Hom(P, –) is exact.
+Any module M is a quotient of a free one. The kernel is again a quotient of a free one, and so on. This gives a <strong>projective resolution</strong>, an exact sequence
+= … → P₂ → P₁ → P₀ → M → 0
+For example, 0 → ℤ → ℤ → ℤ/m → 0 with multiplication by m resolves ℤ/m. Over ℤ, two steps always suffice, because a subgroup of a free commutative group is free. Over k[x]/(x²), the module k needs infinitely many: … → k[x]/(x²) → k[x]/(x²) → k → 0, where every map is multiplication by x.
+Resolutions are not unique. But any two resolutions of M are connected by maps, and these are unique up to homotopy. So whatever homology we compute from a resolution does not depend on it.
+There is a mirror image. An <strong>injective</strong> module is one to which maps from a submodule always extend, such as ℚ over ℤ. Every module embeds in an injective one.
+? Is ℤ/2 projective over ℤ?|No. The identity of ℤ/2 does not lift along ℤ → ℤ/2, because ℤ has no element of order 2.
+# derived|Derived functors
+Now repair the functors that are not exact. Take a resolution P of M, leave out M itself, apply the functor, and take homology.
+= Torₙ(M, N) = Hₙ(P ⊗ N) and Extⁿ(M, N) = Hⁿ(Hom(P, N))
+In degree 0 we get M ⊗ N and Hom(M, N) back. A short exact sequence in either variable gives a long exact sequence. For instance, 0 → A → B → C → 0 gives
+= 0 → Hom(M, A) → Hom(M, B) → Hom(M, C) → Ext¹(M, A) → Ext¹(M, B) → …
+So the lost end of the sequence continues, and <strong>Ext¹(M, A) is exactly the obstruction to lifting maps.</strong> These are <strong>derived functors</strong>. Ext¹(M, –) is 0 if M is projective, and Tor₁(M, –) is 0 if M is flat.
+For M = ℤ/m the resolution has two terms. All four groups come from the map “multiply by m” on N.
+<div class="lab pad"><h3>Compute with cyclic groups</h3><p class="guide">Let N = ℤ/n. The arrows show multiplication by m. Predict how many elements go to 0, and how many are not reached.</p><div id="cgExt"></div><svg id="cgExtPlot" class="plot xp" viewBox="0 0 620 340" role="img" aria-label="Multiplication by m on the residues modulo n"></svg><div id="cgExtRead" class="valueBox" role="status"></div></div>
+The kernel and the cokernel have the same number of elements, because N is finite. For N = ℤ they differ. There Hom(ℤ/m, ℤ) = 0 and Ext¹(ℤ/m, ℤ) = ℤ/m.
+The same recipe with injective resolutions works for functors on sheaves. The global sections of a sheaf are left exact, and the derived functors are the <a href="algebraic-geometry.html#sheaves">sheaf cohomology</a> groups Hⁿ(X, ℱ).
+? What is Tor₁(ℤ/4, ℚ)?|0. Multiplication by 4 on ℚ is injective. So Tor₁ finds only elements of finite order, and the name comes from the word torsion.
+# extensions|Extensions and the carry|Groups inside groups
+Why is Ext called Ext? An <strong>extension</strong> of C by A is a short exact sequence 0 → A → B → C → 0. Two of them are equivalent if an isomorphism of the middle groups respects A and C. The classes form a group, and it is Ext¹(C, A). The zero element is the direct sum. For example, Ext¹(ℤ/2, ℤ/2) has two elements, and there are two groups in the middle, ℤ/2 × ℤ/2 and ℤ/4.
+Describe an extension by numbers. Choose for each c in C an element s(c) of B above it. In general s is not a homomorphism, and the error
+= f(a, b) = s(a) + s(b) − s(a + b)
+lies in A. For B = ℤ, A = 10ℤ and C = ℤ/10, the values s(c) are the digits and <strong>f(a, b)/10 is the carry.</strong> Associativity of addition gives a rule for f, which every column addition obeys.
+= f(b, c) − f(a + b, c) + f(a, b + c) − f(a, b) = 0
+A function with this rule is a <strong>2-cocycle</strong>. Another choice of digits s′(c) = s(c) + 10h(c) changes the carry by h(a) + h(b) − h(a + b), which is called a <strong>coboundary</strong>. So the class of the carry modulo coboundaries does not depend on the digits.
+<div class="lab pad"><h3>Try to abolish the carry</h3><p class="guide">In base 5, replace a digit d by d − 5 or d + 5. How few carries can you reach? Watch the sum of the row that belongs to the digit for 1.</p><div id="cgCarry"></div><div class="tableView" tabindex="0" role="region" aria-label="Table of carries"><table><thead id="cgCarryHead"></thead><tbody id="cgCarryRows"></tbody></table></div><div id="cgCarryRead" class="valueBox" role="status"></div></div>
+There is a reason why you cannot reach 0. Add the carries f(1, b)/m over all b, in base m. The terms s(b) and s(1 + b) run over the same digits and cancel. What remains is s(1), a number that leaves the remainder 1 modulo m. <strong>So the row of the digit 1 can never be all 0.</strong> The answer to the opening question is no, for every base. In other words, ℤ → ℤ/m does not split, and its class is not 0.
+? How many carry entries differ from 0 in base 3 with the digits −1, 0 and 1?|Two of nine, for 1 + 1 and for −1 − 1. With 0, 1 and 2 there are three.
+# groupcohomology|Cohomology of groups
+Let a group G act on a commutative group M. The elements that G does not move form M<sup>G</sup>. This functor is left exact. For a surjection M → M″, an invariant element of M″ need not come from an invariant one of M. Its derived functors are the <strong>cohomology groups</strong> Hⁿ(G, M). They equal Extⁿ(ℤ, M) over the group ring ℤ[G].
+In low degrees there are formulas.
+<ul><li>H⁰(G, M) = M<sup>G</sup>.</li><li>H¹(G, M) consists of <strong>crossed homomorphisms</strong>, maps f with f(gh) = f(g) + g f(h), modulo those of the form f(g) = gm − m. If G acts trivially, this is Hom(G, M).</li><li>H²(G, M) classifies the extensions of G by M in which G acts on M in the given way. The group in the middle may fail to be commutative.</li></ul>
+H¹ counts the ways to embed G into the group M ⋊ G as a complement of M, up to conjugation by M.
+For a finite cyclic group with generator σ and order n, there is a resolution that repeats with period 2. Its maps are σ − 1 and the <strong>norm</strong> N = 1 + σ + … + σⁿ⁻¹. So for k ≥ 1,
+= H<sup>2k−1</sup>(G, M) = ker N/(σ − 1)M and H<sup>2k</sup>(G, M) = M<sup>G</sup>/N M
+With trivial action on ℤ, this gives H²(ℤ/10, ℤ) = ℤ/10. The carry is a generator.
+If G has n elements, n times every class in Hᵏ(G, M) is 0 for k ≥ 1. So if M is finite and its order is coprime to n, all these groups are 0. Then every extension of G by M splits. For complex vector spaces the same reasoning is <a href="representations-of-finite-groups.html#averaging">averaging over the group</a>.
+? What is H¹(ℤ/2, ℤ) for the trivial action?|Hom(ℤ/2, ℤ) = 0. The formula agrees. The norm is multiplication by 2, and its kernel is 0.
+# galoiscohomology|Cohomology of Galois groups
+Let L be a finite Galois extension of K with group G. Then G acts on L and on its nonzero elements L*. The first theorem is called <strong>Hilbert’s Theorem 90</strong>.
+= H¹(G, L*) = 0
+Proof. Let f be a crossed homomorphism, written with multiplication, so f(gh) = f(g)·g(f(h)). The automorphisms of L are linearly independent. So there is a c in L for which b = ∑ f(h)h(c) is not 0. Then g(b) = ∑ g(f(h))·gh(c) = f(g)⁻¹b. So f(g) = b/g(b), which is of the trivial form.
+For a cyclic group with generator σ this says: <strong>an element of norm 1 is of the form y/σ(y).</strong> Take ℚ(i) over ℚ. An element a/c + (b/c)i of norm 1 is a Pythagorean triple. With y = n + mi the theorem gives (n + mi)/(n − mi) = (n² − m² + 2mni)/(n² + m²). That is the <a href="algebraic-geometry.html#maps">parametrization of the circle</a>.
+Now let K̄ be an algebraic closure of a field K of characteristic 0, and let G<sub>K</sub> be its Galois group. In the definitions we use only cocycles that depend on a finite extension. Raising to the power n gives an exact sequence
+= 1 → μₙ → K̄* → K̄* → 1
+where μₙ contains the nth roots of 1. The long exact sequence and Theorem 90 give <strong>Kummer theory</strong>.
+= K*/(K*)ⁿ ≅ H¹(G<sub>K</sub>, μₙ)
+Do the same for the points of an elliptic curve E, with multiplication by n.
+= 0 → E(K)/nE(K) → H¹(G<sub>K</sub>, E[n]) → H¹(G<sub>K</sub>, E)[n] → 0
+The group in the middle is made from the finite group E[n] and the Galois group. The conditions at all primes cut out the finite <a href="elliptic-curves.html#rank">Selmer group</a> in it. In this way homological algebra turns a question about infinitely many points into a finite computation.
+<div class="lab pad"><h3>Practice with homological algebra</h3><div id="cgPractice"></div></div>
+# transfer|Transfer problem · Two kinds of mirrors
+A strip of wallpaper has the symmetries of the whole numbers on a line, all shifts x ↦ x + t and all mirrors x ↦ c − x, with whole t and c. Some mirrors stand on a whole number and others halfway between two. No shift in the group turns one kind into the other. How many kinds are there, and could you have predicted the number without a drawing?
+? Work it out before you open this.|The shifts form ℤ, and the quotient is ℤ/2, which acts on ℤ by sign, because a mirror reverses shifts. Each mirror gives a copy of ℤ/2 that complements the shifts. So the kinds, up to conjugation by shifts, are counted by H¹(ℤ/2, ℤ with sign). The group is cyclic, so H¹ = ker N/(σ − 1)M. Here N = 1 + σ is 0, and its kernel is all of ℤ. And σ − 1 is multiplication by −2. So H¹ = ℤ/2, and there are two kinds, with c even and with c odd. The first step to see is that a mirror is a splitting of an extension.
+# next|What comes next
+<a href="elliptic-curves.html">Elliptic Curves</a> uses the Selmer group to bound the number of independent points. <a href="algebraic-geometry.html#sheaves">Algebraic Geometry</a> uses the cohomology of sheaves. <a href="homology-and-cohomology.html">Homology and Cohomology</a> computes these groups for spaces.
+# sources|Sources and further reading
+The tables of carries are computed by your browser. A search over all choices of the five digits d, d − 5 and d + 5 found that 6 carries out of 25 is the smallest number possible among them.
+<ul><li>Tom Leinster, <a href="https://arxiv.org/pdf/1612.09375v2">Basic Category Theory</a>, Cambridge University Press, 2014. Definition 2.1.1 for adjoint functors, section 4.2 for the Yoneda lemma and section 6.3 for adjoints and limits.</li><li>Charles Weibel, <a href="https://sites.math.rutgers.edu/%7Eweibel/HA-history.pdf">History of homological algebra</a>, for the origin of Ext, Tor and the cohomology of groups.</li><li>Samuel Eilenberg and Saunders Mac Lane, <a href="https://www.ams.org/tran/1945-058-00/S0002-9947-1945-0013131-6/">General theory of natural equivalences</a>, <em>Transactions of the American Mathematical Society</em> 58, 1945, pages 231 to 294. This paper introduced categories. The record was read.</li><li>The Stacks project, <a href="https://stacks.math.columbia.edu/tag/00LO">Ext groups, tag 00LO</a>, and <a href="https://stacks.math.columbia.edu/tag/00LY">Tor groups and flatness, tag 00LY</a>.</li><li>Joseph Swenberg, <a href="https://www.math.ucla.edu/~jaswenberg/CarryingCocycle.pdf">The carrying cocycle</a>, notes, for the carry as a class in H².</li><li>MIT OpenCourseWare, 18.786 Number Theory II, <a href="https://ocw.mit.edu/courses/18-786-number-theory-ii-class-field-theory-spring-2016/3036790aa03d378162e3c899e548ae7d_MIT18_786S16_lec9.pdf">lecture 9</a>, 2016, for Hilbert’s Theorem 90.</li><li>Andrew Sutherland, <a href="https://math.mit.edu/classes/18.786/2018/LectureNotes29.pdf">18.786, lecture 29</a>, MIT, 2018, for the cohomology of cyclic groups.</li><li>J. S. Milne, <a href="https://jmilne.org/math/Books/EC2.pdf">Elliptic Curves</a>, chapter IV, for Selmer groups. The contents and the first sections were read.</li></ul>
+Read on 25 December 2026.

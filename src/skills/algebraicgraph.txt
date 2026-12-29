@@ -1,0 +1,31 @@
+# spectra|Eigenvalues of graphs|spectrum|Press the six graphs again and read their eigenvalues|Find the spectrum of a graph from its characters > algebraicgraph#cayley
+The eigenvector for the algebraic connectivity|2|interpret|The sign is expected to change along every edge, as for the smallest adjacency eigenvalue.
+A graph has the adjacency eigenvalues 2, 2, −1, −1, −1, −1.|2|calculate|1=The sum of the squares is not halved.
+A connected graph has exactly three different adjacency|2|apply|1=The bound is read as an equation without the shift by one.
+A graph with 10 vertices of degree 3 satisfies A² + A − 2I|2|calculate|The equation for the sum of all eigenvalues leaves out the eigenvalue 3.
+Which facts about a connected graph can be read from the|1|recall|The spectrum is believed to determine the graph.
+The Laplacian eigenvalues of a graph with 4 vertices are 0,|2|calculate|The division by the number of vertices is forgotten.
+The eigenvalue 0 of a Laplacian matrix occurs three times.|2|interpret|1=Parts are believed to consist of single vertices.
+Show that a Laplacian matrix L has no negative eigenvalue,|2|explain|The argument looks at the entries of L, some of which are negative.
+Two networks of the same oscillators have the largest and|2|judge|2=A larger ratio is taken for a stronger link.
+# symmetries|Symmetry of graphs|transitive|Move the names on the prism and on K₂,₃ again|Find a graph for a given group > algebraicgraph#cayley
+What did Roberto Frucht prove about graphs and finite|1|recall|3=The choice of generators is overlooked.
+A cycle with 9 vertices has [[#18]] symmetries. A complete|2|calculate|The reflections of the cycle are forgotten.
+Match each graph with its behavior.|2|judge|Equal degrees are believed to make all vertices alike.
+Explain why an edge-transitive graph with equal positive|3|explain|It is claimed that u and v have different degrees.
+A strongly regular graph has the parameters (9, 4, 1, 2).|2|calculate|The sign of λ − μ is exchanged.
+What does the Shrikhande graph show about regular|2|recall|3=Four parameters are believed to describe the whole graph.
+A graph has diameter 2, degree 5, no triangles and no|3|judge|2=The count of vertices is taken for a sufficient condition.
+# cayleygraphs|Graphs of groups|cayley|Set the steps around a circle again|Use characters of groups that are not abelian > reptheory#characters
+Points on a circle are joined|1|calculate|The number of pieces is taken to be a itself or 12/a.|Follow the steps from one point until you return.
+Why is every Cayley graph vertex-transitive?|1|explain|1=Equal degrees are taken for enough.
+The numbers modulo 8 are joined if they differ by 1 or by|2|calculate|The step 4 is counted twice, although 4 and −4 are the same modulo 8.
+In the infinite Cayley graph of pairs of whole numbers,|2|calculate|1=The full square with side 7 is counted, though its corners are 6 steps away.
+Let χ be a character of an abelian group and S the set of|3|explain|The eigenvalue is given as a value that still depends on g.
+# polynomials|Polynomials of graphs and knots|tutte|Move the point through the grid for K₄ again|Follow the reasons why these values are hard to compute > coloringalg#hardness
+The Tutte polynomial of a triangle is x² + x + y. Evaluate|2|calculate|The variables x and y are exchanged.
+For a connected graph, what does the value of the Tutte|2|interpret|1=The value at x = 0, y = 0 is meant, which belongs to one color.
+A connected graph contains at least one cycle. Put these|3|judge|Sets without a cycle are believed to be the same as spanning trees.
+How does a drawing of a knot become a plane graph?|2|explain|1=The drawing itself is taken for the graph, with crossings of degree 4.
+For an alternating knot the Jones polynomial is T(−t, −1/t)|3|calculate|The square of −1 is taken to be −1.
+Sort the statements about graphs and knots by what is known.|2|judge|A long search without a result is taken for a proof.

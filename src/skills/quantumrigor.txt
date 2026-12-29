@@ -1,0 +1,30 @@
+# domains|States and domains|domains|Follow an operator to the edge of its domain again|Compare Banach and Hilbert spaces > functional
+Two unit vectors ψ and e^(iα)ψ,|1|explain|1=A factor of size 1 is believed to carry energy.
+Why must an unbounded self-adjoint|3|explain|1=The size of the domain is believed to have to do with real eigenvalues.
+The table lists wavefunctions|2|apply|A function that vanishes at both ends is taken for the periodic case.
+Show that no matrices of finite|2|explain|It is believed that larger matrices could solve the equation exactly.
+The function x^(−a) on the|1|calculate|The function itself is integrated and not its square, which gives the limit 1.
+A particle in a box from 0|3|calculate|H is applied twice as a formula, which gives 0 for the average of H².|Calculate Hψ first. Then take its inner product with ψ and with itself.
+# extensions|Self-adjoint operators and their extensions|extensions|Turn the boundary angle on the interval again|Study the operators behind the theory > functional
+An operator is symmetric, but|2|recall|1=Symmetric and self-adjoint are taken for the same thing.
+The operator −iħ d/dx on functions|2|recall|1=A formula is believed to define one observable.
+On the half line x > 0, the operator −iħ|3|apply|1=A boundary condition is believed to repair every symmetric operator.
+On an interval of length L,|2|calculate|The value n = 0 without the shift by the angle is used.
+A physicist wants to turn a|2|recall|Probabilities are calculated before the operator is known to be self-adjoint.
+The dots are the allowed momenta|2|interpret|The angle 0 is chosen, which contains the momentum 0.
+The operator −iħ d/dx acts|3|apply|The hard walls of a box are believed to make the momentum an observable.
+On the half line x > 0, the operator −d²/dx²|2|calculate|−d²/dx² is believed to have no negative eigenvalues whatever the boundary condition.
+# spectral|The spectral theorem and probabilities|spectral|Read a probability from the spectral measure again|Generalize measurements beyond projections > entanglement#measurements
+A Hamiltonian H is unbounded.|3|explain|1=The power series is believed to make sense for every vector.
+What does it mean that p lies|3|explain|1=A plane wave is taken for a vector of the space.
+Which of these belong to the|1|apply|A bounded function is believed to be square integrable.
+Gleason’s theorem starts from|2|recall|1=The theorem is confused with a statement about hidden values.
+A particle has the wave function|1|calculate|The amplitude is integrated and not its square.
+A density operator is diagonal|2|calculate|The entries of all three vectors are added, because all three appear.
+# dynamics|Hamiltonians, uncertainty and uniqueness|hamiltonians|Test the fall into the center again|Leave the safe case of finitely many particles > quantumfields
+A particle on a ring is in|3|explain|1=The formula −iħ d/dφ is believed to fail to be symmetric.
+What does the theorem of Kato|2|recall|2=The infinite depth of the potential at each nucleus is believed to spoil the operator.
+For which systems does the|2|recall|1=The theorem is believed to cover fields too.
+In three dimensions every state|2|calculate|The factor 2m is counted only once, which gives the limit 1/8 or 1/2.
+On a ring with the angle φ|2|calculate|The bound ħ/2 is used for every state on the ring.
+A shift in place by a and a|2|calculate|h and ħ are exchanged, which moves the result by a factor 2π.

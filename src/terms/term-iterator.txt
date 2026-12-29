@@ -1,0 +1,11 @@
+# idea|One at a time, please
+A waiter could carry the whole menu to your table at once, or bring one course whenever you are ready. The second way needs less room, and if you are full after two courses, the third is never cooked.
+An <strong>iterator</strong> serves the items of a collection like this. It answers one kind of request: <em>next</em>. Each time it hands over one item and moves on. At the end it says that there is nothing left. The code that asks does not know where the items come from. They may be stored in a list, read from a file line by line or calculated on the spot. An iterator can even describe a series that never ends, because only the requested items are ever made.
+# example|A worked example
+An iterator over the list 25, 90, 40 answers three requests with 25, 90 and 40, and the fourth with the message that it is finished. The code that asks does not need to know whether the items come from a list, a file or a calculation.
+# try|Press next
+Predict what happens at the fourth request, and what a second iterator over the same list returns first.
+LAB
+# check|A distinction to remember
+An iterator is not the collection. It remembers a position, and once it has reached the end you need a new one to begin again.
+? A log file has ten million lines, and you want the first line with the word “error.” Why is an iterator better than a list of all lines?|It reads one line at a time and can stop at the first match. The list would have to load all ten million lines into memory before the search could begin.

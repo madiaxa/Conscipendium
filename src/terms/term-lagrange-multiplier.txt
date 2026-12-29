@@ -1,0 +1,11 @@
+# idea|Walking along a fence
+You want to climb as high as possible on a hill, but you must stay on a path. You walk along it, and it goes up. At some point the path turns down again. What is special about this highest place? There, the path neither climbs nor falls. It runs exactly level, side by side with the <em>contour line</em> of the hill. If it crossed the contour, you could go one way or the other and get higher.
+The condition “path and contour touch” can be written with slopes. The direction in which the hill rises fastest must be the direction in which one leaves the path most directly. The two arrows lie on one line, so one is a multiple of the other. The number in between is the <strong>Lagrange multiplier</strong>, usually written λ. The method turns a search with a restriction into a set of ordinary equations.
+# example|A worked example
+Fence a rectangle with sides x and y using x + y = 10. The area is xy. Its slopes are (y, x) and those of the condition are (1, 1). They line up when x = y = 5, with area 25 and multiplier 5.
+# try|Slide along the condition
+A fence allows x + y = 10. The curves join rectangles of equal area. Predict where the line only touches a curve.
+LAB
+# check|A distinction to remember
+The multiplier has a meaning. If the allowed sum grows from 10 to 10.1, the best area grows by about 5 × 0.1 = 0.5. The method finds candidates only. Check whether each is a highest point, a lowest point or neither.
+? A factory maximizes its output with a budget of 1,000, and the multiplier is 0.3. Would you borrow one more unit of money at a cost of 0.4 units of output?|No. One more unit of budget raises the best output by only about 0.3. Economists call the multiplier a <em>shadow price</em>.

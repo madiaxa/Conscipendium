@@ -1,0 +1,16 @@
+# ternary|Balanced ternary|digits|Set the plus, zero and minus digits again|Add two numbers in balanced ternary > setun#digits
+What is + 0 − + in balanced ternary,|1|calculate|1=The minus sign is read as a plus.
+How do you turn a balanced ternary|2|explain|2=The rule for two’s complement is carried over to base three.
+Why does cutting off the last trits|3|explain|2=Rounding is believed to need an extra step.
+Write 8 in balanced ternary with|1|calculate|The middle place is left out and not written as zero.
+In balanced ternary the places|2|calculate|Each digit is changed by one and not its sign.|Write 11 as 9 + 3 − 1.
+Add 5 and 2 in balanced ternary.|3|calculate|Two plus signs are added to a digit 2, which does not exist in this system.
+With 3 trits, balanced ternary|2|calculate|The largest number is taken to be 3ⁿ − 1, as in ordinary base three.
+Set the three trits so that the|1|calculate|The places are given the values of binary digits.
+# hardware|Hardware and history|parts|Compare the parts of a trit and a bit again|Weigh one-sided evidence about a project > setun#unsettled
+The Setun, a Soviet computer of|2|explain|2=The slow drum is confused with the number of parts.
+Engineers of the ternary computer|2|judge|2=The reasons are believed to be disproved by the price.
+Sort each statement by what it|3|judge|A property of the machine is taken for a property of base three.
+On a computer that keeps return|2|apply|The address stored first is believed to be taken first.
+Two magnetic rings with two states|3|calculate|The number of states is compared without counting the parts that hold them.|Work out the number of patterns for the same number of rings.
+Somebody says: “Base three needs|3|judge|One advantage of a number system is taken as proof that machines should use it.

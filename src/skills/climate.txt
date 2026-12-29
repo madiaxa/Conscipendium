@@ -1,0 +1,40 @@
+# energy|Energy balance and forcing|balance|Darken the surface again and follow the reflected sunlight|Compare two pushes on the climate > climate#forcing
+Why divide incident sunlight by four|2|explain|1=The factor is explained by the length of the night.
+Why can extra carbon dioxide matter|3|explain|1=An opaque band is believed to be saturated, so that extra gas changes nothing.
+What produces roughly equal changes in|2|interpret|1=Equal amounts of gas are believed to add equal forcing.
+Match each observation to the relevant|1|recall|An anomaly is confused with the temperature itself.
+A planet receives 340 W/m² on|2|calculate|A change of one hundredth is believed to be too small to matter.
+The forcing of carbon dioxide is|2|calculate|The forcing is believed to grow in proportion to the added gas.|Take the natural logarithm of the ratio.
+Someone says, “Carbon dioxide already absorbs|3|explain|Absorption near the ground alone is believed to decide the balance.
+# response|Feedbacks and the slow ocean|feedbacks|Hold the doubling fixed and change the restoring response again|Follow the warming that is still to come > climate#lag
+In a linear energy balance model,|2|calculate|1=A stronger restoring response is believed to amplify the warming.
+A climate model has a surface|2|explain|1=The deep ocean is believed to stay at one temperature.
+If forcing is 5 W/m² and|1|calculate|The heat uptake is believed to equal the full forcing.
+A forcing of 3.7 W/m² acts|1|calculate|The two numbers are multiplied.
+Does this feedback amplify a warming|2|apply|Every feedback is believed to make the warming worse.
+The forcing is held constant from|2|explain|1=A constant forcing is confused with a constant temperature.
+# ocean|Oceans, currents and El Niño|enso|Follow the thermocline in both phases again|Explain what fresh water does to deep mixing > climate#currents
+What tends to happen to the|2|recall|1=El Niño is confused with La Niña, in which cold water rises.
+A full unit fall in pH|1|calculate|One unit of pH is believed to be a change of one tenth.
+Put the steps by which melting|3|explain|Melting ice is believed to act only by cooling the sea.
+Which changes make sea water denser?|1|apply|Fresh, cold meltwater is believed to sink because it is cold.
+To which phase does the sign|2|interpret|El Niño is believed to be any warm year.
+The pH of the ocean surface|3|calculate|A step of 0.1 is believed to mean a change of about 1%.
+# carbon|The carbon budget|carbon|Balance the annual carbon budget again|Say what net zero does and does not stop > climate#adaptation
+Annual human releases fall to 9|1|calculate|1=Lower releases are believed to lower the amount in the air.
+About 2.12 GtC of carbon raise|2|calculate|The full release is converted, without the uptake.
+One tonne of carbon forms 44/12|2|calculate|Tonnes of carbon and of carbon dioxide are treated as equal.
+Net emissions of carbon dioxide reach|3|judge|1=Zero emissions are believed to undo the warming.
+# evidence|Records, causes and models|evidence|Test each proposed cause against the measurements again|Separate a trend from the noise of single years > climate#models
+Two places have different normal temperatures.|1|apply|1=Heights are corrected although only the change matters.
+Why can gas trapped in ice|2|explain|1=Ice and the air inside it are believed to have the same age.
+How can you isolate one source|2|design|1=Everything is changed at the same time.
+An extreme occurs in 12% of|1|calculate|The difference of the probabilities is given instead of the ratio.
+The bars show how the temperature|3|interpret|A brighter Sun is believed to leave the same pattern as greenhouse gases.
+Match each archive with what it|1|recall|One archive is believed to be enough for all of the past.
+From 1971 to 2018, the ocean|1|calculate|Most of the heat is believed to stay in the air.
+# sealevel|Sea level and decisions|coast|Draw the waterline for 2080 again|Plan a defense that can be changed later > climate#adaptation
+An ocean rises 3 mm per|1|calculate|1=The rise of the land is added and not subtracted.
+At a sinking rate of 3|1|calculate|Millimeters are given as centimeters.
+By 2080 the ocean at a|1|calculate|The movement of the land is taken to be too small to matter.
+A town must protect a coastal|3|design|A decision is believed to be impossible until the exact number is known.

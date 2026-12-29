@@ -1,0 +1,12 @@
+# idea|Seventeen ways to repeat
+Look at a patterned wallpaper. Push it to the side by one repeat, and it looks unchanged. Perhaps you can also turn it by half a turn, or hold a mirror to it, and it still looks the same. List <em>all</em> motions that leave the endless pattern unchanged. This list is its <strong>wallpaper group</strong>.
+You might expect that designers can invent more and more kinds. They cannot. Flowers, stars or fish, it makes no difference: as far as the motions are concerned, there are exactly 17 kinds. Evgraf Fedorov proved it in 1891. Craftspeople of the Alhambra in Granada used many of them centuries before.
+One reason is that only certain rotations fit a repeating pattern: half turns, thirds, quarters and sixths. A pattern with fifths of a turn can never repeat in two directions.
+# example|A worked example
+Plain square tiles have quarter turns, half-turns and mirrors. Bricks laid in rows have half-turns and mirrors but no quarter turns.
+# try|Find the motions
+Turn or mirror the pattern. Predict which motions bring it onto itself.
+LAB
+# check|A distinction to remember
+Look for the highest order of rotation first. Only 1, 2, 3, 4 and 6 can occur.
+? You color every second motif of a pattern red. Can its group change?|Yes. A push by one repeat now turns red into blue and no longer fits. The new group contains fewer motions. Colors count as part of the pattern unless you decide to ignore them.

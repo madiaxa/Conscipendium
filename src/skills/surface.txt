@@ -1,0 +1,41 @@
+# space|Planes, curves and curvature|geometry|Turn the triangle in space again|Follow a frame along a curve > geometry
+Edges (−1,2,0) and (−1,0,3) span|2|calculate|1=The whole parallelogram is given and not half of it.
+The helix (a cos t,|2|interpret|1=Large circles are believed to be curved more strongly.
+The plane through (1, 0,|2|calculate|The cross product is confused with the dot product.|A normal to the plane is the cross product of two edges.
+The point (3, 1, 2)|2|calculate|The distance is not divided by the length of the normal.|Put the point into the equation, then divide by the length of (2, −1, 2).
+# limits|Limits in several variables|limits|Approach the point along other paths again|Prove a limit with an estimate > realanalysis
+Two approaches to the same|1|explain|2=Agreement along straight lines is believed to be enough.
+For f(x, y) = 2xy/(x²|2|calculate|The value on the axes is believed to hold on every line.|Put y = x into the fraction.
+The function x²y/(x⁴ + y²)|3|calculate|Equal limits on all straight lines are taken for a limit.|Put y = x² into the fraction.
+Which of these functions have|3|judge|A denominator that becomes zero is believed to rule out a limit.
+# tangent|Tangent planes and implicit functions|tangent|Find where the surface turns vertical again|Turn local solutions into charts > manifolds
+At (3,0,0) on x² +|3|interpret|1=One vanishing partial derivative is taken for a vanishing gradient.
+The gradient of f =|1|calculate|The value of the function is given in place of its derivatives.
+The tangent plane of the|2|calculate|The gradient is used as a direction in the plane.|The gradient of x² + y² + z² at the point is normal to the plane.
+The equation xz + y²|3|calculate|The minus sign of implicit differentiation is lost.|Use −F_x/F_z.
+# constrained|Constrained extremes|constrained|Walk along the oval to its highest point again|Meet many constraints at once > motion
+What are the largest and|2|calculate|1=The constraint is not used with its factor 4.
+Find the extremes of f|2|apply|The candidates are named as extremes without comparing their values.
+The oval is the path|2|interpret|The top of the oval is taken for its highest point.
+On the circle x² +|2|calculate|The multiplier equation is solved, but the constraint is not used.|The gradient (1, 2) must be parallel to (2x, 2y).
+On the disk x² +|3|apply|The edges of the region are not checked.|Check the inside first, then the circle.
+# integrals|Integrals over regions|spherical|Set the bounds of the slices again|Change to any coordinates with a determinant > fields#chain
+Which factor converts dr dθ|1|recall|1=The factor for spherical coordinates is used.
+Why reverse the order in|2|explain|3=An integral without an elementary antiderivative is believed not to exist.
+Which volume element goes with|1|recall|The factor for cylindrical coordinates is used.
+The integral of e^(y²) over|2|calculate|The bounds are swapped without drawing the triangle.|Integrate in x from 0 to y first.
+The part of a ball|3|calculate|The factor sin φ is left out.|Integrate ρ² sin φ with φ from 0 to 60°.
+# potential|Potentials and Green’s theorem|green|Walk around the vortex again|Turn circulation into complex integrals > complexanalysis
+For the counterclockwise unit circle,|2|calculate|1=The value of the area is given without the factor 2.
+A field is the gradient|1|explain|1=The area belongs to Green’s theorem for another field.
+Which of these fields have|2|judge|The partial derivatives Q_x and P_y are compared with the wrong sign.
+The vortex k(−y,x)/(x² + y²)|3|judge|1=Zero curl is believed to mean zero circulation around a hole.
+The field (y² + 2x,|2|calculate|The two partial antiderivatives are simply added, which counts xy² twice.|Integrate y² + 2x in x, then compare the derivative in y.
+The ellipse (5 cos t,|3|calculate|The area is found as the whole line integral of x dy − y dx.|Use half the integral of x dy − y dx.
+# flux|Surface integrals, Stokes and Gauss|surface|Compute the flux in two ways again|State the general theorem for forms > manifolds
+For a surface z =|2|recall|1=The signs of the slopes are not turned around.
+For F = (x,y,z), why|3|explain|1=The floor is ignored without checking the field on it.
+Match each theorem with what|1|recall|The curl and the divergence are exchanged.
+The part of the plane|2|calculate|The area of the shadow is given and not the area of the slanted surface.|Multiply the area of the shadow by √(1 + 4 + 4).
+The field F = (x,|3|calculate|The flux through the closed surface is given without removing the floor.|Close the roof with the disk in the plane z = 0. The flux of the field through this floor is zero.
+Explain with small cells why|3|explain|The two theorems are quoted without saying what makes the inner parts cancel.

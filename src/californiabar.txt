@@ -1,0 +1,117 @@
+<p class="lead">You pass the hardest exam of your life in July. That November your friends take an oath and go to work as lawyers. You cannot. A background review that you filed in June will not be finished until spring. What else does California ask for besides the exam, and when should each request begin?</p>
+A license rests on five things: your education, a separate ethics exam, a review of your character, the bar exam and an oath. They run on different clocks. This tutorial puts them in an order that avoids waiting, and shows what the bar exam tests. It also opens a planned series of lessons on the law itself.
+<p class="note">You need no knowledge of law. Rules and dates were checked on 29 December 2026, and some will change in 2027 and 2028. This is general information and not legal advice. Reading Conscipendium does not count as legal education and cannot replace law school, supervised study or the State Bar’s own instructions. The State Bar decides whether you qualify.</p>
+# education|Qualify to study and to sit|Before the exam
++ choose-study|Choose a recognized way to study law
+Before you begin law study, you need at least two years of college work or an equivalent result on approved exams. Then you need a law degree or four years of study of a kind that the State Bar accepts.[^bpc, subdivisions (c) and (e)]
+<div class="tableView" tabindex="0" role="region" aria-label="Ways to study law"><table><tr><th>Way</th><th>What it asks of you</th><th>First-year exam</th></tr><tr><td>Law school approved by the American Bar Association or accredited in California</td><td>A Juris Doctor degree</td><td>Usually not, if you have two years of college and advance to the second year</td></tr><tr><td>Law school that is registered but not accredited</td><td>Four years of study</td><td>Yes</td></tr><tr><td>Law office or judge’s chambers</td><td>Four years under a qualified lawyer or a judge</td><td>Yes</td></tr></table></div>
+The table follows the State Bar’s pages on legal education and on the first-year exam.[^education][^fylsx] If you studied law abroad or are licensed in another state, different rules apply. Ask the State Bar about your case before you pay for a course.
+Study in a law office asks for much of somebody else’s time. You study at least 72 hours a month, your supervisor works directly with you for at least 20 of them, and you take a written exam every month.[^office]
+Compare results before you choose. In July 2026, 78.1% of people from California schools approved by the American Bar Association passed on their first attempt. From schools accredited only by California it was 31.1%, and from unaccredited schools 45.8%. These are preliminary figures.[^results] They do not show what the schools caused, because the schools admit different students.
+> Write down the name of the school or supervisor and find it on the State Bar’s website. Do this before you pay.
++ register-student|Register with the State Bar
+The law asks you to register within 90 days of beginning law study. The State Bar may accept a later registration for good cause.[^bpc, subdivision (d)] Registration opens your file. It does not enter you for any exam.
+> Your registration appears in the State Bar’s Applicant Portal.
++ take-first-year|Find out whether you owe the first-year exam
+The First-Year Law Students’ Examination has 100 multiple-choice questions on contracts, criminal law and torts. It is given in June and October.[^fylsx] If you must take it, pass it within the first three sittings after you become eligible. You then receive credit for all the law study you have finished. If you pass later, you receive credit for the first year only.[^rules, rule 4.31]
+> You can name the rule that exempts you, or the date on which you will sit.
+# character|Ethics and good character
++ pass-mpre|Pass the ethics exam
+The Multistate Professional Responsibility Examination, or MPRE, asks how a lawyer must behave. It has 60 multiple-choice questions and lasts two hours.[^mpre] California requires a scaled score of at least 86.[^mprecal] You may take it after your first year of law study.[^rules, rule 4.59] In 2027 it is given on March 23 and 24, August 18 and 19 and November 4 and 5. Registration for March closes on January 21, and late registration is not accepted.[^mpre]
+> Your score is 86 or higher, and it appears in your State Bar file.
++ file-character|Apply for the moral character review
+Every applicant has to show good moral character, and the burden of showing it rests on the applicant.[^rules, rule 4.40] The State Bar looks at honesty, respect for the law and respect for other people’s rights.[^moral] It weighs how serious an act was, how long ago it happened and what you have done since. No single act leads automatically to a refusal.[^factors]
+File at the start of your last year of law study, or at least 8 to 10 months before you hope to be admitted. The review generally takes at least 180 days after the application is complete.[^character]
+! Disclose what the form asks for, even if it embarrasses you. An old mistake can often be explained. Hiding it raises a new question about your honesty today. If something in your past worries you, speak to a lawyer who handles these applications before you file.
+A positive decision is valid for 36 months.[^character] Report any change to your answers within 30 days.[^moral]
+> You have a dated confirmation that the application is complete, and not only that it arrived.
+? Why does the order of these steps matter more than their number?|Some of them can only wait in a line. Studying harder shortens none of the 180 days of a character review. Begin the slow steps early, and use the time to study.
+# version|The exam for your year|The bar exam
++ find-version|Find out which exam you will sit
+California is changing its exam. The present one is the General Bar Examination. In July 2026 the California Supreme Court approved a national exam, the NextGen Uniform Bar Examination, which replaces it from July 2028.[^court] February 2028 is therefore the last regular sitting of the present exam. The new one lists nine subjects: business associations, civil procedure, constitutional law, contracts, criminal law, evidence, family law, real property and torts.[^nextgen] It takes nine hours over a day and a half.[^guide]
+That list leaves out community property, which belongs to California’s own law. The court has asked for a proposal for an added paper on California law. The proposal is due by February 26, 2027, and the paper would begin in July 2029.[^court] It would cover seven areas: civil procedure, community property, employment law, evidence, family law, professional responsibility, and wills and succession.[^component]
+Its form is still open. On December 4, 2026 the Committee of Bar Examiners recommended a multiple-choice exam with closed books. On December 17 the Board of Trustees of the State Bar recommended an educational program with an open-book multiple-choice assessment, taken whenever the applicant is ready.[^component] The two reports go to the court, so check again after February.
+Many other states use the Uniform Bar Examination until February 2028. It shares California’s multiple-choice day and adds six 30-minute essays and two 90-minute performance tests.[^ube] Its essays no longer cover wills, trusts or family law as subjects of their own.[^mee]
+Before you choose a date below, guess which subjects disappear first when the exam changes.
+<div class="lab pad" id="barYear"><h3>Match a sitting to its exam</h3><div id="barWhen" class="row" role="group" aria-label="When you plan to sit the exam"></div><div class="valueBox" id="barForm" role="status"></div></div>
+Community property, remedies, trusts and wills stop being subjects of their own in July 2028. Community property and wills are among the areas named for the California paper. Remedies and trusts are not.
+> Write down your sitting and the name of its exam. Buy no study materials that prepare you for the other one.
++ know-parts|Learn the shape of the present exam
+The present exam takes two days.[^february]
+<div class="tableView" tabindex="0" role="region" aria-label="The two days of the General Bar Examination"><table><tr><th>Day</th><th>Morning</th><th>Afternoon</th></tr><tr><td>Tuesday</td><td>Three essays, one hour each</td><td>Two essays, one hour each, and a 90-minute performance test</td></tr><tr><td>Wednesday</td><td>100 multiple-choice questions in three hours</td><td>100 multiple-choice questions in three hours</td></tr></table></div>
+An <strong>essay</strong> gives you a page of facts, and you supply the law from memory. A <strong>performance test</strong> supplies the law too. You receive a file of facts and a small library of statutes and cases, and you write what a supervisor asked for, such as a letter or a brief. The multiple-choice day is the Multistate Bar Examination, or MBE. It covers civil procedure, constitutional law, contracts, criminal law and procedure, evidence, real property and torts.[^mbe]
+The essays can draw on those seven subjects and on business associations, community property, professional responsibility, remedies, trusts, and wills and succession. In civil procedure and evidence, be ready to compare the federal rules with California’s.[^usf]
+> Close this page and write down all thirteen subjects. The ones you forget are the first to study.
++ learn-score|Learn how the score is made
+Each essay and the performance test receive a mark from 40 to 100 in steps of five. An answer that does not engage with the law and the facts can receive 0. The mark for the performance test counts twice. That makes at most 5 × 100 + 2 × 100 = 700 points for the written day.[^grading]
+Suppose you have time to raise one mark by ten points. Is an essay or the performance test the better choice? Decide, then move the controls.
+<div class="lab pad"><h3>Add up the written day</h3><div id="barWritten"></div><div class="valueBox" id="barRaw" role="status"></div></div>
+Ten more points on the performance test add 20 points to the total. Ten more on one essay add 10. The performance test also needs no memorized law, so practice with it repays the time.
+The State Bar then converts the written total to the same 2,000-point scale as the MBE. The conversion depends on how everybody did at that sitting, so nobody can know it in advance. Each half counts for 50%. You pass with a total of 1390. If your first total is from 1350 up to 1390, other graders read your written answers again, and the two readings are averaged.[^grading]
+Now suppose that your MBE score is 1300, below the passing line. Have you failed?
+<div class="lab pad"><h3>Combine the two halves</h3><div id="barHalves"></div><div class="valueBox" id="barTotal" role="status"></div><svg id="barChart" viewBox="0 0 620 340" role="img" aria-label="Written and multiple-choice scores that pass together"></svg><p class="guide">The line joins every pair of scores that adds up to a pass. A point on the line or above it passes.</p></div>
+Not yet. A written score of 1480 makes up for it, because (1300 + 1480) ÷ 2 = 1390. A strong half can carry a weak one, but only as far as the average allows.
+> You can work out the written score that you need for an MBE score of 1340. The answer is 1440.
+# syllabus|Lessons for the bar exam
++ follow-series|Work through the subjects in order
+Conscipendium’s thirty lessons begin with reading a case and end with a full practice exam. They follow the published outlines of the exam. Most of each lesson teaches rules that the states share, so it also serves readers who will sit the Uniform Bar Examination elsewhere. Boxes marked “In California” show where that state goes its own way. <strong>A lesson marked “Planned” is not written yet.</strong> It gets a link below once it is finished. Until then, use the list to check a course or a textbook for gaps.
+Choose your sitting in the box about <a href="#step-find-version">matching a sitting to its exam</a>. The list then shows only what helps for that date.
+<p id="barShown" role="status"></p>
+<div id="barSyllabus">__SERIES californiabar__</div>
+> Choose one group and mark every topic that you could explain to a friend without notes.
++ practice-past|Practice with real questions
+The State Bar publishes past essay questions and performance tests with selected answers.[^past] Write your answer first, within the time limit. Then compare the issues you found with the issues in the published answers. Reading an answer without writing one feels like learning, but it hides what you cannot do yet.
+> You have one timed essay with a list of the issues you missed.
+# apply|Apply and sit
++ file-exam|Apply before the deadline
+Registering as a student does not enter you for the bar exam. Every sitting needs its own application. The next one is on February 23 and 24, 2027. The normal deadline has passed. The last date for a late application is January 4, 2027, with a late fee of $250.[^february] The State Bar had not listed deadlines for July 2027 on the day we looked. In 2026, applications for July opened on March 1, and the last date was June 1.[^dates]
+If you need an accommodation for a disability or a health condition, ask for it early. It is a separate request.
+> Your application is marked as received, and the deadlines are in your calendar.
++ sit-exam|Prepare the day itself
+For February 2027 you must be in your seat at 8:20 a.m. Bring a valid government photo ID and your admittance ticket to every session. Most people type the essays on their own laptop in the software Examplify, though you may write by hand. You mark multiple-choice answers on paper with a No. 2 pencil. If you type, register the software and complete a mock exam beforehand.[^february]
+! Read the bulletin for your own sitting. Breaking a rule of the exam room can cost you the score of a session.
+> The mock exam opened, saved and uploaded on the laptop that you will bring.
+# license|From a pass to a license|After the exam
++ clear-file|Clear everything that is still open
+In July 2026, 48.3% of those who took the General Bar Examination passed.[^results] If you did not, find your weakest part first and return to <a href="#syllabus">the lessons for the bar exam</a>.
+If you passed, you still need the other parts in your file: the character decision, the ethics score, and compliance with any court order for child or family support. Unpaid fees or missing papers also stop you.[^bulletin] Tax obligations can stop you as well.[^rules, rule 4.15]
+> The status page in the portal shows nothing outstanding.
++ take-oath|Take the oath and register
+The State Bar sends your name to the California Supreme Court. After the court’s order arrives, you take the attorney’s oath, in person or by video, and return the oath card.[^bulletin]
+! You may not practice law until you have taken the oath and submitted the card. A passing result alone gives you no right to advise clients.
+A passing score does not last forever. You have five years from the last day of the exam to meet every requirement.[^rules, rule 4.17]
+> You have a State Bar number.
++ keep-learning|Complete the training for new attorneys
+You must finish ten hours of training within a year, counted from the end of the month in which you were admitted. Four of the hours concern legal ethics.[^training]
+> The certificate of completion is saved.
+? You passed the bar exam in July and the ethics exam in August. Your character application was complete in June. Can you be sworn in in November?|Probably not. The review generally takes at least 180 days after the application is complete, so a decision before December would be unusually early. Two finished exams cannot shorten the third requirement. Filing in the previous autumn would have allowed for it.
+# limits|Limits of this series
+These lessons can explain the law and let you practice using it. They cannot give you credit for legal study, judge your character or predict your score. No California lawyer has reviewed a lesson unless its page says so.
+Rules also change after a page is written. Before you rely on a date, a fee or a rule, open the source and look at its own date. For a real legal problem, speak to a licensed lawyer.
+# sources|Sources
+The State Bar’s pages were read for this tutorial on 28 and 29 December 2026. Some were read in copies saved up to three months earlier, so check a date on the live page before you act on it.
+~ bpc|California Legislature, <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&amp;sectionNum=6060">Business and Professions Code section 6060</a>. The conditions for a license that the law itself sets.
+~ rules|State Bar of California, <a href="https://www.calbar.ca.gov/legal-professionals/rules/rules-state-bar/title-4-admissions-and-educational-standards/division-1-admission-practice-law-california">Rules of the State Bar, Title 4, Division 1</a>. The admissions rules, including time limits.
+~ education|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/requirements/education/legal-education">Legal Education</a>. The accepted ways to study law.
+~ office|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/requirements/education/legal-education/Law-Office-or-Judges-Chamber">Study in a Law Office or Judge’s Chamber</a>. Hours, supervision and monthly exams.
+~ fylsx|State Bar of California, <a href="https://calbar.ca.gov/Admissions/Examinations/First-Year-Law-Students-Examination">First-Year Law Students’ Examination</a>. Who takes it, its subjects and its months.
+~ mpre|National Conference of Bar Examiners, <a href="https://www.ncbex.org/exams/mpre">MPRE</a>. Format and dates of the ethics exam in 2027.
+~ mprecal|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/examinations/multistate-professional-responsibility-examination">Multistate Professional Responsibility Examination</a>. The score of 86.
+~ moral|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/moral-character">Moral Character</a>. The qualities under review and the duty to report changes.
+~ factors|State Bar of California, <a href="https://www.calbar.ca.gov/Admissions/Moral-Character/Factors-and-Conduct">Factors and Conduct</a>. How a past act is weighed.
+~ character|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/moral-character/submitting-application">Submitting a Moral Character Application</a>. When to file, how long it takes and how long it lasts.
+~ court|Supreme Court of California, <a href="https://supreme.courts.ca.gov/news-and-events/california-supreme-court-approves-adoption-nextgen-uniform-bar-exam">Approval of the NextGen Uniform Bar Exam</a>, 15 July 2026. The new exam and the timetable for a California paper.
+~ nextgen|National Conference of Bar Examiners, <a href="https://www.ncbex.org/exams/nextgen/content-scope">NextGen UBE Content Scope</a>. The subjects from July 2028.
+~ component|State Bar of California, <a href="https://www.calbar.ca.gov/news/board-approves-california-component-recommendations">Board approves California component recommendations</a>, December 2026. The seven areas and the two proposals for its form.
+~ ube|National Conference of Bar Examiners, <a href="https://www.ncbex.org/sites/default/files/2024-01/NCBE_Understanding_the_UBE.pdf">Understanding the Uniform Bar Examination</a>. The parts of the exam in other states.
+~ mee|National Conference of Bar Examiners, <a href="https://www.ncbex.org/sites/default/files/2025-07/NCBE%20MEE%20Subject%20Matter%20Outline.pdf">MEE Subject Matter Outline</a>. The essay subjects from July 2026.
+~ guide|National Conference of Bar Examiners, <a href="https://www.ncbex.org/sites/default/files/2025-07/NCBE-NextGen-UBE-Examinees-Guide%20J26-F27.pdf">Official Examinees’ Guide to the NextGen UBE</a>. The length and parts of the new exam.
+~ february|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/february-2027-california-bar-exam">February 2027 California Bar Exam</a>. Schedule, deadlines, fees and rules for the day.
+~ dates|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/examinations/dates-and-deadlines">Dates and Deadlines</a>. The dates for July 2026.
+~ grading|State Bar of California, <a href="https://www.calbar.ca.gov/sites/default/files/media/86/86b2a234-210d-442c-889b-0f37168bba03.pdf">Grading policy</a>. Marks, weights, the passing score and the second reading.
+~ mbe|National Conference of Bar Examiners, <a href="https://www.ncbex.org/sites/default/files/2023-01/MBE_Subject_Matter_Outline.pdf">MBE Subject Matter Outline</a>. The seven multiple-choice subjects and their topics.
+~ usf|University of San Francisco School of Law, <a href="https://myusf.usfca.edu/law/academic-and-bar-exam-success-program/about-the-bar">About the California Bar Exam</a>. The thirteen essay subjects and the comparison with California rules. We could not open the State Bar’s own scope document, so check the list there.
+~ past|State Bar of California, <a href="https://www.calbar.ca.gov/admissions/applicant-resources/past-exams">Past Exams</a>. Published questions and selected answers.
+~ results|State Bar of California, <a href="https://www.calbar.ca.gov/index%2ephp/news/state-bar-announces-july-2026-bar-exam-results">July 2026 Bar Exam Results</a>. Pass rates by group.
+~ bulletin|State Bar of California, <a href="https://www.calbar.ca.gov/sites/default/files/2026-04/February-2026-California-Bar-Exam-Successful-Bulletin.pdf">Bulletin for successful applicants</a>. The steps from a passing result to the oath.
+~ training|State Bar of California, <a href="https://info.calbar.ca.gov/knowledge/en/your-new-attorney-training-requirement">Your New Attorney Training Requirement</a>. Hours, topics and deadline.

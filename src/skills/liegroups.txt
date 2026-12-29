@@ -1,0 +1,40 @@
+# matrixgroups|Matrix groups and the exponential|groups|Multiply out the exponential series of a small matrix again|Find a matrix of determinant 1 that is no exponential
+Which of these matrix groups is compact|1|judge|1=A determinant of 1 is believed to bound the entries.
+What is the dimension of SU(3)|1|calculate|1=The condition on the determinant is not counted.
+What is exp(X) for the matrix X with rows (0, 5)|2|calculate|1=The exponential is applied to each entry.
+What is the determinant of exp(X)|2|apply|1=The trace is taken for the determinant.
+A line of irrational slope winds|2|explain|1=A subgroup that is not closed is believed to be no subgroup.
+Enter the dimensions of these groups|2|calculate|A determinant of 1 is believed to lower the dimension of O(n) as well.|How many entries of an antisymmetric matrix can be chosen freely?
+Let X have the rows (0,|2|calculate|The entries of tX are exponentiated one by one.|Calculate X² first.
+Which subsets are closed subgroups of|2|judge|A finite subgroup is believed to be no Lie group.
+# algebra|Lie algebras|algebra|Differentiate the condition of a matrix group at the identity again|Compute the Lie algebra of the group that keeps an alternating form
+Which bracket has the Lie algebra of the rotation|1|recall|3=The bracket of a commutative group is chosen.
+What does a Lie algebra homomorphism need|3|recall|3=The condition is placed on the wrong group.
+Match each Lie group with the matrices|2|apply|The conjugation in the condition for U(n) is left out.
+Let e have the rows (0,|2|calculate|Only the product XY is calculated, which gives 1 in the first row.
+Let X be the 3 ×|3|calculate|exp(X) exp(Y) is believed to equal exp(X + Y) for all matrices.|X² and Y² are zero.
+Show that every matrix in the|2|explain|The product rule is not used, and only one of the two terms appears.
+# su2|SU(2), rotations and representations|representations|List the weights of a tensor product again|Decompose the third tensor power of the 2-dimensional representation
+What is the fundamental group of SO(3)|1|recall|2=A rotation by any number of turns is believed to give a new loop.
+In SU(2), the path from 1 with angle|2|interpret|A full turn of space is believed to bring the element of SU(2) back.
+How does the tensor product of the irreducible|2|calculate|2=The dimensions add up to 6, but their weights do not fit.
+The table lists the weights of four|2|interpret|Any symmetric list of weights is believed to be irreducible.
+The tensor product of two copies|2|calculate|The dimensions are added, which gives 6 in place of 9.|Write down all sums of two weights.
+Which irreducible representations of SU(2) also|2|apply|All representations of SU(2) are believed to come from rotations.
+A representation of SU(2) has the|2|calculate|Each weight is taken for a piece of its own.
+# homogeneous|Compact groups and homogeneous spaces|homogeneous|Find the stabilizer of a point again|Describe the space of flags as a quotient
+What is the dimension of a maximal torus|1|calculate|1=The answer for SU(4) is given.
+Sort these Lie groups by compactness|2|judge|Every unitary group is believed to be compact, with any signature.
+What is the stabilizer of the point i|2|calculate|2=The stabilizer of the point ∞ is given.
+The sphere S⁴ is the quotient SO(5)/SO(4)|1|calculate|n(n + 1)/2 is used, the formula for symmetric matrices.
+The table shows Lie groups that act transitively|2|judge|The dimension of the surrounding real space ℝ⁶ is taken for that of the sphere.
+The planes through the origin of|2|calculate|The dimension of a single plane is given.|Subtract the dimension of the stabilizer.
+The Weyl group of U(4) permutes|2|calculate|The number of diagonal entries is taken for the number of permutations.
+A compact Lie group G acts|3|explain|The average is taken over a finite group only.
+# structure|Haar measure and reductive groups|haar|Shift a set by a group element and measure it again|Find the modular function of the triangular group
+Which groups have a Haar measure of finite|1|recall|1=Commutative groups are believed to be small.
+What does the group U(p, q) preserve|1|recall|1=The signature is taken for a product of the numbers p and q.
+What is the unipotent radical of the group|2|recall|1=The torus is taken for the unipotent radical.
+The matrices with rows (y, x)|3|calculate|The right Haar measure dx dy/y is given.|What does left multiplication do to dx dy?
+The matrix with rows (1, 0)|2|calculate|The entry 1 below the diagonal is taken for a shift by 1.
+The quotient of U(2, 3) by|2|calculate|The complex dimension 6 is given.

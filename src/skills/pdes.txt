@@ -1,0 +1,32 @@
+# transport|Balance laws and transport|transport|Follow the hump along the characteristic lines again|Track heat carried by a flow > flows
+A quantity with density u|2|recall|2=The equation for diffusion is taken for the balance itself.
+u solves uₜ + 3uₓ|2|interpret|1=The direction of travel is reversed.
+In uₜ + u uₓ|2|calculate|1=The speed on the left is given for the shock.
+u solves uₜ + 4uₓ|2|calculate|The solution is moved by the speed and not by speed times time.|The value at (x, t) comes from the point x − 4t.
+Burgers’ equation uₜ + u|3|calculate|The time is found from the largest slope and not from the steepest descent.|Characteristics cross first where the start falls most steeply.
+# waves|The wave equation|waves|Split the hump into two halves again|Hear the shape of a string > sound
+An endless string with speed|2|calculate|3=The speed of the waves is not used.
+A string is released at|1|calculate|The distance between the two halves is used in place of the distance from the start.
+A long string with wave|2|calculate|Both halves are given the full height.|Use d’Alembert’s formula with a start at rest.
+A string of length 0.5|2|calculate|The speed is taken for the frequency.|The n-th wave between fixed ends fits n half waves into the length.
+# heat|The heat equation|heat|Watch the short waves vanish first again|Price an option with the heat equation > stochastic#diffusion
+A very long rod is|2|recall|1=The width is believed to grow at a constant speed, like a wave.
+Which problem is not well|2|judge|1=The future is believed to be harder to find than the past.
+The heat equation starts with|2|recall|1=Jumps are believed to survive, as they do for waves.
+A rod of length π|2|calculate|The square of the wave number is left out of the exponent.
+The curve shows the temperature|2|interpret|The hottest point is believed to cool fastest, whatever the bend of the curve.
+A rod of length 1|2|calculate|The start temperature is believed to drop to zero with insulated ends.|Insulated ends keep the total heat.
+Explain with single sine waves|3|explain|The backward problem is believed to have no solution because time cannot run backward.
+# laplace|Laplace’s equation and types|laplace|Look for the largest value on the rim again|Find harmonic functions from complex ones > complexanalysis#equations
+A nonconstant harmonic function on|2|recall|3=A maximum inside is believed to be possible for a function that is not constant.
+Of which type is the|2|calculate|1=The mixed coefficient is used without being halved or squared correctly.
+Match each equation with what|1|recall|The behavior of the heat equation and of the wave equation is exchanged.
+u is harmonic in a|2|calculate|The value at the center is guessed from the nearest point of the rim.|A harmonic function has the mean of its rim values at the center.
+u is harmonic in the|3|calculate|The function is not made to fit the rim.|Which harmonic polynomial equals cos 2θ times r²?
+Sort these equations by type.|2|calculate|The type is read from the signs of the first two coefficients.
+# weak|Weak solutions and existence|weak|Test the function with a corner again|Meet the function spaces behind the method > functional
+What does a function need|3|recall|1=Two classical derivatives are believed to be necessary.
+The finite element method looks|3|recall|1=The method is believed to be exact at every point in every dimension.
+Put the steps of the|3|apply|The regularity is used before a solution is known to exist.
+For −u″ = 6 on|3|calculate|The integral of u′φ′ is taken with the wrong sign.|Multiply −u″ = f by φ and integrate by parts once.
+The function u(x) = 1|2|calculate|The corner is believed to contribute nothing.|How much does the slope change at the corner?

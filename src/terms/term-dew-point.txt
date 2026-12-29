@@ -1,0 +1,11 @@
+# idea|When air has to let go of its water
+Take a bottle from the refrigerator on a summer day. In a minute it is wet on the outside. The water did not pass through the glass. It came from the air. Air always contains some water as an invisible gas, called vapor, and warm air can keep more of it than cold air. The air that touched the bottle cooled until it held as much vapor as it can at that temperature. After that, drops had to form.
+The temperature at which this begins is the <strong>dew point</strong>. It depends only on how much vapor is in the air. A high dew point means moist air. Above about 18 °C most people find the air muggy, because sweat evaporates slowly.
+# example|A worked example
+A room is at 21 °C with a dew point of 11 °C. A window pane at 9 °C is below the dew point, so it becomes wet.
+# try|Will the window fog up?
+Predict first: you heat the room without adding water. Does the dew point change?
+LAB
+# check|A distinction to remember
+It shows how much vapor the air contains. Relative humidity also depends on the temperature, so it changes during the day although no water is added.
+? In the morning the relative humidity is 90% and at noon 45%. Did half of the water leave the air?|Probably not. Warmer air could hold about twice as much, so the same vapor is a smaller share. If the dew point is the same at both times, so is the amount of water.

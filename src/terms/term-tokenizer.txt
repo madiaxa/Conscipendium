@@ -1,0 +1,12 @@
+# idea|Text in bites
+A language model calculates with numbers and not with letters. So a text has to become a list of numbers. One number for each letter would work, but the lists would be long and each letter says little. One number for each word would need a list of millions of words, and every new name would be missing.
+The middle way uses pieces. Common words get a number of their own, and rare ones are put together from parts: <em>un·happi·ness</em>. The program that cuts the text and assigns the numbers is a <strong>tokenizer</strong>. Its pieces are called <em>tokens</em>.
+A popular way to find the pieces begins with single letters. Look for the pair of neighbors that occurs most often in a large collection of texts and join it into a new piece. Repeat this some ten thousand times.
+# example|A worked example
+A tokenizer might split “unhappiness” into “un,” “happi” and “ness” and send the numbers 403, 9172 and 1108. A common short word is usually one token. The numbers here are invented, because each tokenizer has its own list.
+# try|Join the most frequent pair
+The text is “low low low lower lowest newer newest wider.” Predict which letters are joined first.
+LAB
+# check|A distinction to remember
+Tokens are not the same as words. Counting letters in a word can be hard for a language model partly because it receives the pieces and not their spelling. A model works only with the tokenizer it was trained with.
+? The same sentence costs 12 tokens in English and 30 in Burmese. Why?|The pieces were learned from texts in which English was far more common. Languages that were rare there are cut into smaller bits. The text is not longer in meaning, but it costs more to process.

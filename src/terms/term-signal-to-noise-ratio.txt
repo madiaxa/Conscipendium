@@ -1,0 +1,12 @@
+# idea|A voice at a party
+At a quiet table you understand a whisper. At a loud party you have to shout. How loud the voice is does not decide the matter. What decides is how loud it is <em>compared with everything else</em>. The <strong>signal-to-noise ratio</strong> expresses that comparison: the power of what you want divided by the power of what disturbs.
+It is usually given in <a href="glossary-decibel.html" class="termLink">decibels</a>. Every 10 decibels mean a factor of ten in power. At 0 decibels, signal and noise are equally strong. A telephone call is comfortable at 30, and good music recordings reach 90.
+The ratio limits what can be learned from a photo of a distant galaxy, a medical scan or a radio link. If you repeat a measurement and average, the noise partly cancels while the signal stays. Four repetitions improve the ratio of power by a factor of four.
+# example|A worked example
+A microphone receives a voice with a power of 200 units and a hum of 2 units. The ratio is 100, which is also written as 20 decibels.
+# try|Find the signal
+A pulse is hidden in noise. Predict how many measurements you must average before you see it.
+LAB
+# check|A distinction to remember
+Making both louder does not improve the ratio. An amplifier can enlarge a signal and cannot remove noise that is already in it.
+? A camera image is dark and grainy. You brighten it on the computer. Is the grain gone?|No. Picture and grain become brighter together, and their ratio stays the same. A longer exposure would help, because it collects more light.

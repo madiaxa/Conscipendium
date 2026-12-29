@@ -1,0 +1,26 @@
+# judge|Judging a drawing|measures|Measure one of the cube drawings by hand|Name the measures that a subway map gives up > graphdrawing#applications
+Which digraphs have a drawing in which|1|recall|1=Planarity is confused with the absence of directed cycles.
+A straight-line drawing contains a vertex|1|calculate|One slope is counted for each edge.
+Match each measure of a drawing|1|interpret|Measures are listed without the reader’s trouble.
+A manager wants the organization chart|3|judge|One measure is taken for quality itself.
+Which kind of drawing fits the main question|2|judge|The layout is chosen before the question is known.
+# physics|Forces and equations|forces|Follow the ring from the first to the hundredth round|Compute the spectral layout of a cycle with four vertices > graphdrawing#spectral
+In the layout of Fruchterman and Reingold|1|calculate|3=The powers in the equation are mixed up.
+Put the steps of one round|1|recall|Vertices are moved before all forces are added.
+Why can two runs of the same|2|explain|The result is believed to be the best possible drawing.
+A layout uses eigenvectors|2|interpret|1=A small eigenvalue is taken to mean long edges.
+In a planar graph, the vertices of the outer|1|calculate|The sum is not divided by the number of neighbors.
+Some vertices of a connected graph are nailed|3|explain|Connectedness is not used.
+# order|Grids, trees and layers|layers|Count the crossings of two lower vertices in both orders|Remove the cycles from a small digraph and assign layers > graphdrawing#layers
+A room has only right angles|2|calculate|The two kinds of turns are believed to be equally many.
+Put the decisions of the topology|2|recall|Lengths are chosen before the bends.
+A lower row has the vertices u and v|2|calculate|Edges with a common end are counted as crossing.
+Put the steps of layered drawing|2|recall|The order in a layer is chosen before long edges have places on it.
+Two rows of vertices are joined|3|explain|The case of equal averages is forgotten.
+What do the wishes of Reingold|1|recall|1=Equal subtrees and mirrored subtrees are confused.
+# choose|Other pictures and other purposes|alternatives|Say for each picture what an edge looks like|Choose a picture for a network that you know > graphdrawing#transfer
+A network with 50 vertices and 900 edges|2|judge|1=More rounds are believed to remove crossings that are forced.
+What does it mean to preserve the mental map|1|recall|1=The best drawing for each moment is thought to be best for all.
+Match each picture with the way it shows|1|recall|Fabric and bar visibility are confused.
+In a dominance drawing of an acyclic digraph|2|interpret|One coordinate is taken to be enough.
+In a drawing, a message at a vertex moves|3|explain|The way back is not considered.

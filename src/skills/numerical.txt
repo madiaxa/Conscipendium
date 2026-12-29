@@ -1,0 +1,37 @@
+# floating|Rounding and conditioning|floats|Lose the small number in the sum again|Train a network with fewer digits > neural#model-files
+Which number can be stored|1|judge|1=A short decimal number is believed to be short in binary too.
+In ordinary 64-bit arithmetic, what|1|calculate|1=The exact result is expected.
+A backward stable method is|2|calculate|1=The digits of the condition number are given, not the ones that are left.
+√(x + 1) − √x|2|apply|3=An expression that looks similar is taken for an equal one.
+Whose fault is the large|3|judge|Every large error is blamed on the method.
+For f(x) = xⁿ with|2|calculate|The absolute change of the input is used in place of the relative one.|Use x f′(x)/f(x).
+Two numbers are stored with|2|calculate|The leading digits that cancel are counted as correct ones.|How many of the stored digits survive the subtraction?
+# differences|Difference formulas|difference|Find the best step on the error curve again|Differentiate exactly by going backward > neural#backprop
+Why does the error of|2|explain|1=The formula is believed to be valid only for large steps.
+The curve shows the error|2|interpret|The smallest step is believed to give the smallest error.
+For f(x) = x³ at|2|calculate|The step 2h in the denominator is replaced by h.|Use (f(x + h) − f(x − h))/(2h).
+A method of order 2|3|calculate|The two results are averaged.|Combine the values so that the error term in h² cancels.
+You halve the step three|2|calculate|1=The order is read from the factor 4 as if it were a factor 2.
+# roots|Solving equations|roots|Follow the tangent to the axis again|Minimize a function with many variables > neural#optimization
+Newton’s method is close to|2|calculate|1=The number of correct digits is believed to grow by the same amount in each step.
+Newton’s method follows the tangent|2|design|The start is put at 2.5, where the step should end.
+One step of Newton’s method|2|calculate|The function is not divided by its derivative.|x₁ = x₀ − f(x₀)/f′(x₀).
+The bisection method starts with|2|calculate|The width is believed to shrink to a tenth in each step.|Each step halves the interval.
+# linear|Linear systems and least squares|systems|Compare the residual with the error again|Compress a matrix with singular values > vectors#extension
+You solve Ax = b|3|judge|1=A small residual is taken for a small error.
+Why is a QR factorization|2|recall|1=The two exact problems are believed to differ.
+The system x + y|3|calculate|The change in the solution is believed to be as small as the change on the right side.|Subtract the two equations.
+LU factorization of the matrix|2|calculate|The new row is formed with the reciprocal factor.|What multiple of the first row removes the 6?
+Explain why programs for Gaussian|3|explain|Row exchanges are believed to be needed only if a pivot is exactly zero.
+# areas|Interpolation and quadrature|quadrature|Count the strips for a given error again|Sum heights on a random sample > random
+Through 30 evenly spaced points|2|recall|1=Errors are believed to be largest far from the ends of the table.
+For which integral does the|3|recall|1=The trapezoidal rule is believed to be exact for all polynomials.
+For ∫ x⁴ dx from|2|calculate|The weights 1, 4 and 1 are used without the division by 6.
+The trapezoidal rule with two|2|calculate|The inner heights are counted once only, or the ends twice.|The two ends count half.
+The parabola through (0, 1),|2|calculate|The missing value is read from the straight line between the neighbors.|Find the parabola through all three points.
+# time|Time steps and stiffness|timesteps|Make the step too large again|Simulate a flow with a stable step > flows
+A wave moves at 300|2|calculate|1=The speed is divided by the grid spacing, or a zero is lost.
+For which reason do you|3|explain|1=Implicit methods are believed to be cheaper in each step.
+Match each method with the|1|recall|The order of the method is given as the factor.
+Euler’s method for y′ =|2|calculate|The slope at the end of the step is used, or the exact solution.|yₙ₊₁ = yₙ + h f(tₙ, yₙ).
+For y′ = −50y, the|2|calculate|The limit is found from the condition that the factor is positive.|The factor 1 − 50h must lie between −1 and 1.

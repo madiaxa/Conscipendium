@@ -1,0 +1,12 @@
+# idea|Learning the answers by heart
+A student prepares for an exam by memorizing the solutions of last year’s test. On that test they would get full marks. The new exam has other questions, and they fail. They have learned the examples, not the subject.
+A model that learns from data can make the same mistake. Every collection of data contains a pattern and also accidents: a wrong reading, an unusual day. If the model is flexible enough, it follows both. This is <strong>overfitting</strong>. It looks brilliant on the data it was trained with and fails on new data.
+The remedy is to keep some data hidden. Train on one part and test on the other. Only the second result counts.
+# example|A worked example
+Ten points lie roughly along a line, with some noise. A curve with ten adjustable numbers can pass through every point exactly, bending sharply between them. Asked about an eleventh point, the plain line usually comes closer.
+# try|Make the curve more flexible
+Dots are training data and rings are hidden test data. Predict what happens to the two errors when the curve gets more freedom.
+LAB
+# check|A distinction to remember
+A low training error alone does not show overfitting. Compare it with the error on examples the model has never seen. A gap that grows while training continues is the warning sign. If both errors are high, the model is underfitting.
+? You try fifty models and keep the one with the best result on the test data. Is this result still honest?|Not quite. By choosing among fifty you have used the test data to learn. Keep a third set that you look at only once, at the very end.

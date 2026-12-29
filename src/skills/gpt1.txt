@@ -1,0 +1,15 @@
+# pretraining|Learning from plain text|prediction|Guess the next word in the experiment again|Follow a model from training to use > gpt1#timeline
+Why did the first stage of training|1|explain|1=The network is believed to grade its own answers.
+Why is “whispered” a single token|2|explain|1=The length of a word is believed to decide.
+A transformer block with vectors|2|calculate|The number of parameters is believed to grow in step with d.
+A language model is as uncertain as someone who must choose|2|calculate|The perplexity is taken for the number of bits.
+# transfer|Moving to a new task|transfer|Compare the scores with and without reading again|Compare with learning from another model > optnet#teachers
+The GPT-1 paper of 2018 compares|2|interpret|2=Good pre-training is believed to make fine-tuning unnecessary.
+Put the steps for judging a story|1|recall|The labeled stories are believed to come first.
+A trained network describes a text by 512 numbers. For a|2|calculate|The constant of the new layer is forgotten.
+Two networks of the same design learn from 1,500 labeled|2|explain|A perfect score on the training examples is taken for equal quality.
+# open|Open models|open|Check what was published and what was not again|Look at what the evidence leaves open > gpt1#unsettled
+Why is “the first open-source|2|judge|1=The model is believed to have been kept secret.
+What was missing from the published|2|recall|1=The trained numbers are believed to be missing, although they were published.
+Which of these did OpenAI publish|2|recall|An open license is believed to cover the training data.
+What does each published part of a language model let other|2|interpret|Publishing the trained parameters is thought to make the training repeatable.

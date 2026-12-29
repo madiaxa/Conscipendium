@@ -1,0 +1,12 @@
+# idea|Evolution by lottery
+Fill a jar with ten marbles, five red and five blue. Draw one, note its color, put it back, and do this ten times. Your notes describe the next generation. You might get six red and four blue. Fill a new jar in that proportion and repeat. After some rounds, all marbles have the same color, although neither color was better.
+Living populations do something similar. Parents pass on their gene variants by chance, and some leave more offspring than others through luck alone. This random wandering of the proportions is <strong>genetic drift</strong>. In a small population the luck of single individuals weighs heavily. In a large one it nearly averages out.
+Once a variant is lost, chance cannot bring it back. Only a new mutation or a migrant can.
+# example|A worked example
+In a population of ten plants, five carry a certain variant. A flood happens to kill four of those five. The variant is suddenly rare, although it did nothing wrong. In a population of a million plants, such luck would nearly cancel out.
+# try|Run eight islands
+Eight islands begin with half red and half blue. Neither has an advantage. Predict how many islands will have a single color after 50 generations.
+LAB
+# check|A distinction to remember
+Drift does not adapt anything. It can remove a useful variant or make a slightly harmful one universal. Seeing a change is therefore not enough to show that selection caused it. Compare several separate populations. Drift takes them in different directions.
+? A few birds are blown to an island and found a new population. Many of their descendants have a rare white wing spot. Must the spot be useful there?|No. If one of the few founders happened to have it, it became common by chance. This special case of drift is called the <em>founder effect</em>.

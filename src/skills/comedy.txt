@@ -1,0 +1,37 @@
+# theories|Theories of humor|surprise|Compare the theories with one joke again|Predict when a joke comes too soon > comedy#distance
+In everyday conversation, most|2|interpret|1=Laughter is believed to be always a judgment about a joke.
+In the script theory|2|recall|2=Every joke is believed to need a weaker victim.
+A joke setup is followed by|2|explain|1=Surprise alone is believed to be enough.
+Tickling yourself does not|3|apply|1=Both cases are believed to fail for the same reason.
+A church raffles off|3|explain|1=Those who do not laugh are believed not to notice anything.
+According to Bergson|2|recall|1=Bergson’s idea is mistaken for the superiority theory.
+Match each theory with its central|1|recall|Relief is mistaken for the pleasure of feeling superior.
+Sort each scene by the benign|2|apply|Everything unusual is believed to be a violation.
+Jokes about a tiny mishap|2|apply|1=Waiting is believed to help every joke.
+In a simple model the feeling|1|calculate|The same amount is taken away every month.
+# turn|Setup, turn and lists|resolve|Move the turn to the end again|Improve a weak line of your own > comedy#revise
+“I have a great memory.|1|interpret|3=A joke without a pun is believed to have no turn.
+“I used to be indecisive.|2|explain|Only one of the two readings is seen.
+A joke begins: “Our library|2|judge|A random ending is believed to be as good as one that fits.
+Four endings are offered|1|judge|The most surprising ending is believed to be the best.
+Why do many comic lists|2|explain|1=The number is explained by weak memory.
+Build a comic list of three|1|recall|The pattern is broken by the second item.
+A speaker lists|1|design|Another sensible item is chosen.
+Build a short joke from|2|design|The endings are written before the expectation is known.
+# people|Targets and characters|targets|Ask who looks foolish in the end again|Invent a character who does not notice > comedy#character
+A joke makes fun of a rule|2|interpret|1=Whoever appears in the scene is taken for the target.
+A satirical show presents|3|explain|3=The view of the author is believed to reach every viewer.
+Match each kind of joke with|1|interpret|Every joke is believed to have a victim.
+Which description gives|2|judge|1=A single funny event is believed to carry a whole series.
+Invent a comic character|3|design|The trouble comes from bad luck and not from the flaw.
+# performance|Timing, audience and revision|timing|Cut everything after the turn again|Prepare a toast for a mixed audience > comedy#transfer
+A study measured recordings|3|judge|3=A result about some speakers is extended to all the others.
+Where is silence most useful|1|apply|3=A long pause is believed to belong before the joke only.
+A joke needs three independent pieces|2|calculate|1=The share for one fact is taken for all three.
+A joke needs four independent|2|calculate|The share is divided by four.
+A joke needs three independent facts|2|calculate|The lowest share is taken for the whole audience.
+A comedian tells a new line|3|judge|2=One good evening is taken for proof.
+Suppose that each of ten|3|calculate|Only the chance of exactly seven laughs is counted.
+The turn of this joke should|1|judge|The detail at the end is believed to make the story more real.
+“I went to a restaurant|2|design|More adjectives are added, and the end stays as it is.
+Which part gives the turn away|1|judge|The last line is cut because it explains nothing.

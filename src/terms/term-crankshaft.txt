@@ -1,0 +1,11 @@
+# idea|From up and down to around
+Your knee moves up and down on a bicycle, and the wheel goes around. In between is the crank, a bar that sticks out from the axle. Push its end and the axle turns. An engine does the same with pistons for legs. Each piston is joined by a rod to a pin that sits off the center of a shaft. As the piston moves down, it pushes the pin around. A shaft with such offset pins is a <strong>crankshaft</strong>.
+The turning effort changes during a stroke. It is zero when the rod points straight at the shaft, at the top and at the bottom, and largest somewhere in between. A heavy wheel on the shaft keeps it turning through the dead points. Several cylinders that push at different moments make the rotation smoother.
+# example|A worked example
+If the crank pin sits 43 mm from the center of the shaft, the piston travels 86 mm from its highest to its lowest point. The distance is twice the offset.
+# try|Turn the shaft
+Turn the crank and watch the piston. Predict whether the piston is halfway down after a quarter turn.
+LAB
+# check|A distinction to remember
+The piston exerts no turning effort at the top and bottom of its stroke, because the rod points straight at the shaft. A flywheel or other cylinders carry the shaft through these moments. A camshaft is a different shaft that opens the valves.
+? A single-cylinder engine is stopped exactly at the top. The gas above the piston burns. Why might nothing turn?|The rod and the crank stand in one line, so the push goes straight into the shaft and has no lever to turn it. This is why engines start with the crank already moving.

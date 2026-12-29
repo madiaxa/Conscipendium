@@ -1,0 +1,13 @@
+# idea|Nothing left over
+One recipe for a sandwich needs two slices of bread and one slice of cheese. With ten slices of bread and five of cheese everything is used up. With ten and three, bread is left. Chemical reactions have such recipes too, because atoms join in fixed numbers. The mixture in which nothing is left over has the <strong>stoichiometric ratio</strong>.
+Take natural gas. One molecule of methane, CH₄, needs two molecules of oxygen, O₂. The carbon takes one of them and the four hydrogen atoms the other. By weight, 16 grams of methane need 64 grams of oxygen. Air is only about 23% oxygen by weight, so 275 grams of air are needed, 17 for every gram of gas.
+For gasoline it is about 14.7. Engineers describe the actual mixture by comparing it with this value.
+# example|A worked example
+Gasoline needs about 14.7 kg of air for each kilogram of fuel. Half a kilogram therefore needs about 7.35 kg of air.
+# try|Mix fuel and air
+Predict what is left when there is more air than needed, and when there is less.
+LAB
+In reality a lack of oxygen also produces poisonous carbon monoxide.
+# check|A distinction to remember
+The ratio is fixed by the chemistry and not by what is best for the engine. More fuel than this is called a rich mixture, and less is called a lean one. Engineers sometimes choose either on purpose.
+? Why does a gasoline car measure the oxygen in its exhaust?|To see whether the mixture was right. The catalytic converter cleans the exhaust well only close to the stoichiometric ratio, so the computer corrects the fuel many times a minute.

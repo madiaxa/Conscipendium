@@ -1,0 +1,31 @@
+# A comparison that survives a change of origin
+## Summary
+Move two contestants up the same distance. Their order should stay fixed. A neural comparator trained on paired differences retained 96.00% accuracy after a large shared shift. A model given the two positions separately fell to 68.36%. Subtracting the midpoint at test time restored nearly all the lost performance, even without retraining.
+## The question
+Can a known symmetry protect a learned comparison when the measuring instrument changes its zero? RankNet learns ranking functions from relative judgments. Relation Networks learn functions of pairs. Here we test a deliberately restricted judgment with a known invariance and ask whether the benefit requires changing the learner.
+Take two vectors a and b of eight measurements. A teacher has a fixed preference vector t of eight random signs. Its answer is positive when t · (a − b) is positive and negative otherwise. For any common change c the difference (a + c) − (b + c) is a − b. The network has to infer the teacher’s preferences. We supply the symmetry.
+## A diagnostic for the failure
+A sigmoid neuron with separate weights u and v sees both vectors. Its logit is u · a + v · b. The common shift adds (u + v) · c. Perfect immunity requires u + v = 0, which ordinary finite training need not produce. Even a small residual matters if c is large. Subtracting the pair midpoint gives (a − b)/2 and its negative. The same learned weights now ignore the common shift.
+## Four models or controls
+The difference neuron has eight weights and receives d = (a − b)/√2. The raw neuron has sixteen and sees the concatenated vectors. The centered control also has sixteen but receives the pair after midpoint removal during training and testing. A final diagnostic applies the very same centering to the trained raw neuron only at test time.
+The scale √2 keeps the centered representation’s length equal to the difference representation’s length. With zero initialization the centered updates always occur in opposite pairs. Their logits therefore reproduce those of the difference neuron. This outcome is a check on the implementation.
+## Primary prediction
+At shift magnitude four per coordinate, require an average gain of at least two percentage points versus the raw model and positive gains in nine or more of ten seeds. Smaller shifts and the two centered controls test competing explanations.
+---
+# The comparison can be repaired at inference
+## Method
+Draw each base coordinate independently and uniformly from −1 to 1. Use 160 training pairs with no shift per seed, 0–9. Train bias-free sigmoid units from zero with six passes in fixed order. At each example x update w by 0.12 yx / (1 + exp(y w · x)), where y is the signed teacher label. Each fitted model takes 960 updates. The final diagnostic reuses the raw weights.
+Generate 800 new pairs at each shift magnitude. For each pair add an independent vector of fair signs multiplied by that magnitude to both members. Apply the teacher to the original difference. Count a zero logit as half correct. Compare arms on identical pairs. The whole simulation took about 0.20 seconds including generation of all samples.
+|Shift     Difference      Raw pair       Center both     Center test only
+|4         96.00 ± 0.95    68.36 ± 6.32    96.00 ± 0.95    95.84 ± 0.68
+|0         95.81 ± 0.63    93.58 ± 1.15    95.81 ± 0.63    95.64 ± 0.99
+|1         96.03 ± 1.22    87.75 ± 3.24    96.03 ± 1.22    95.86 ± 1.10
+## Results
+Mean accuracy in percent ± sample SD. The paired gain at shift four was 27.64 ± 6.67 points, positive for all ten seeds. In contrast, the mean gap to the inference-only repair was just 0.16 points. The agreement of both trained invariant models follows from the algebra above. It supplies no second independent replication.
+## Limits and conclusion
+Tested. Explicit subtraction removes a nuisance variable on this task. A simpler change to inference recovers almost all the gain, so the experiment offers little reason to insist on a new training procedure. A linear neuron suffices because the data generator is linear in the difference. No hidden reasoning algorithm was learned.
+Suppose the real preference instead rewards whichever number is closer to zero. Moving both numbers can now reverse the answer. A model limited to differences cannot express this. Mix such tasks with ordinary comparisons and supply a task cue. Failure to learn when to retain the midpoint would rule out a general benefit of the fixed rule.
+## References and replication
+~Burges et al. (2005), Learning to Rank using Gradient Descent, ICML. Microsoft Research publication page at www.microsoft.com/en-us/research/publication/learning-to-rank-using-gradient-descent/
+~Santoro et al. (2017), A simple neural network module for relational reasoning. https://arxiv.org/abs/1706.01427
+~Web and arXiv search, 25 Dec 2026. Run python3 -B optnet_transfer.py. See ranking in optnet-transfer.json.

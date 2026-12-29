@@ -1,0 +1,13 @@
+# idea|A pattern in which all parts keep time
+Hang two equal pendulums side by side and join them with a weak spring. Pull one aside and let go. It swings, slows down and stops, while the other takes over. Then the motion comes back. This looks complicated.
+Now start them in step, both to the left by the same amount. The spring is never stretched, and they go on in step. Or start them as mirror images. The spring is stretched and squeezed, so they swing a little faster, but they remain mirror images.
+Such a pattern, in which every part moves with the same frequency and the shape stays the same, is a <strong>normal mode</strong>. Two pendulums have two of them. Every small motion of the pair is a sum of the two, and each goes on as if the other did not exist.
+Bridges, bells, molecules and crystals have normal modes too. A string has one for each <a href="glossary-harmonic.html" class="termLink">harmonic</a>.
+# example|A worked example
+The mode in step swings 1.00 times each second and the mirrored one 1.05 times. If you pull only one pendulum, you start both modes equally. They drift apart by 0.05 swings each second. After 10 s they differ by half a swing, and the motion has moved to the other pendulum. After 20 s it is back.
+# try|Three ways to begin
+Predict which start gives a motion that never changes its pattern.
+LAB
+# check|A distinction to remember
+A normal mode belongs to the whole system and not to one of its parts. The single pendulum has no mode of its own once the spring is attached. The rule that motions simply add holds for small swings. Large ones can disturb each other.
+? How many normal modes do three equal beads on a stretched string have, if they move only up and down?|Three, one for each independent movement. In the slowest all move the same way. In the fastest, neighbors move in opposite directions.

@@ -1,0 +1,13 @@
+# idea|A bottle made of magnetism
+To fuse hydrogen on Earth, you need a gas of more than 100 million degrees. No wall survives contact with that, and the gas would cool at once. But at this heat the gas is a <a href="glossary-plasma.html" class="termLink">plasma</a>, and its charged particles spiral around magnetic field lines like beads on a wire. So you need field lines that never end at a wall. Bend them into a ring.
+A plain ring is not enough. The field is stronger on the inside of the ring, and the particles slowly drift out. The cure is a twist: the lines must wind around the tube while they run around the ring. In a <strong>tokamak</strong> outer coils make the field along the ring, and a strong current in the plasma itself adds the twist.
+The design comes from the Soviet Union of the 1950s. The name is an abbreviation of Russian words for a ring-shaped chamber with magnetic coils.
+# example|A worked example
+Coils around the ring make a field that runs the long way around. The current adds a field around the tube, and together they give lines that wind like the stripes on a candy cane.
+# try|Twist the field line
+Predict what the line does when the current grows and the twist gets tighter.
+LAB
+The numbers are for an imagined machine about the size of ITER.
+# check|A distinction to remember
+The current makes the machine efficient, and it can also break off suddenly. A stellarator avoids it by twisting the coils.
+? The current in the plasma suddenly breaks off. Can a fusion reactor explode like a bomb?|No. The plasma holds only fuel for seconds and cools at the first disturbance. The sudden stop can still damage the machine, and engineers work hard to avoid it.

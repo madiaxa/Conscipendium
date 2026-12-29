@@ -1,0 +1,27 @@
+# terms|Terms and outside evidence|terms|Decide again which evidence about the signed contract comes in|Argue whether a writing is final only or also complete
+A signed lease that states it is the entire agreement sets rent at $900. The tenant wants to prove that, a week after signing, both agreed on $850. Does the parol evidence rule bar this?|2|apply|1=Complete writings are believed to block later changes too.
+A final but incomplete contract for the sale of a boat says nothing about a trailer. The buyer says that the seller also promised the trailer. Which argument helps the seller most?|2|judge|1=Every spoken promise is believed to be excluded.
+# warranties|Warranties for goods|warranties|List how each warranty arises|Find which warranty survives a disclaimer
+Which statement by a car dealer creates an express warranty?|2|interpret|2=A statement about value is taken for a promise about the goods.
+An art student sells her used kiln to a potter without any statement about it. It fails after a week. Did she give a warranty of merchantability?|2|apply|1=The warranty is believed to come with every sale.
+A contract for a heater says in tiny gray print that there is “no warranty of merchantability.” Why is the disclaimer weak?|2|judge|3=Implied warranties are believed to be impossible to disclaim.
+# conditions|Conditions|conditions|Separate the promise from the condition in five clauses|Find the reason why a condition is excused
+“I will buy your land if the city approves a well.” The city refuses. What is the buyer’s position?|2|interpret|1=The failure of a condition is confused with a breach.
+A buyer’s duty depends on getting a mortgage. The buyer never applies and then refuses to buy. What is the seller’s best argument?|3|judge|3=Substantial performance is believed to satisfy an express condition.
+# performance|Performance, breach and refusal|performance|Compare a flawed delivery with flawed building work again|Decide whether a doubtful statement is a repudiation
+A contract calls for 500 blue folders on 1 March. On 25 February 495 blue and 5 green folders arrive. The office rejects them all. What may the seller do?|2|apply|1=The common law standard is applied to goods.
+A roofer finishes a $20,000 roof with one vent in the wrong place. Moving it costs $300. The owner refuses to pay anything. What is the likely result?|2|judge|1=Perfect performance is demanded for services.
+On 1 April a supplier writes, “Because of a strike, we are not sure that we can deliver on 1 May.” Which responses are open to the buyer of goods?|2|apply|Any expression of doubt is taken for a repudiation.
+# discharge|Excuse and ending by agreement|discharge|Compare the burned hall with the empty street|Argue who bore the risk of an unexpected event
+A printer agrees to print a magazine for a fixed price. Paper then costs 30 percent more. Is the printer excused?|2|judge|2=Any unexpected loss is believed to excuse.
+Match each story with the doctrine.|2|apply|Impossibility and frustration are treated as the same.
+# damages|Measures and limits of damages|damages|Compute the damages for the mixers again with other numbers|Choose between cost of repair and loss in value > enforcecontract#transfer
+A shop has a contract to buy 200 lamps at $30. The seller refuses to deliver. The shop reasonably buys similar lamps at $36 and spends $150 to find them. It saved nothing. Its damages are $[[#1350]].|2|calculate|The cost of finding substitutes is left out, or the full new price is claimed.
+An owner wrongly stops a builder. The price was $50,000, and the whole job would have cost the builder $42,000. The builder has spent $15,000 and has been paid $5,000. The builder’s damages are $[[#18000]].|2|calculate|The payment already received is not subtracted.
+A courier delivers a wedding dress two days late, after the wedding. The bride had told the courier the date when she booked. Why does this matter?|2|apply|3=Knowledge is confused with intent.
+A contract for a $900 party tent says that the customer pays $5,000 if she returns it one day late. The owner’s usual loss is $90 a day. What will a court probably do?|3|judge|1=An agreed sum is believed to be enforceable whatever its size.
+A gardener is hired for one year at $4,000 a month and is wrongly dismissed after two months. She is offered a job as a parking attendant at the same pay and refuses it. Discuss her damages.|3|design|Refusing any job is believed to end the claim.
+# third|Third parties|thirdparties|Separate intended and incidental beneficiaries again|Trace who may sue after a delegation
+A father pays a school to teach his daughter for a year. The school closes after a month. Why can the daughter sue on the contract?|2|apply|3=The two kinds of beneficiaries are confused.
+A baker delegates a cake order to another baker, with notice to the customer. The second baker never delivers. Whom may the customer sue on the original contract?|2|judge|1=Delegation is confused with novation.
+Sort the transfers.|2|interpret|Rights and duties are treated as one thing that moves together.

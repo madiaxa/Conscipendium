@@ -1,0 +1,30 @@
+# operators|Symmetries as operators|generators|Match each symmetry with its generator again|Find conserved currents in fields > quantumfields
+What does Wigner’s theorem|2|recall|1=Unitary and Hermitian operators are exchanged.
+A Hamiltonian commutes with|1|recall|1=The quantity that is turned is taken for the one that is conserved.
+Match each symmetry with the|1|recall|The generators of shifts in place and time change places.
+An antiunitary operator A acts|1|calculate|Numbers are believed to pass through every operator unchanged.
+A particle without spin moves|2|apply|Momentum along the force is believed to be conserved because the force is constant.
+# rotations|Rotations, multiplets and coupling|addition|Combine two spins into totals again|Study representations in general > reptheory
+A spin ½ is turned by 360°.|1|recall|1=A full turn is believed to restore every state vector.
+One of two neutron paths leads|2|design|The angle 180° is chosen, at which the state is only orthogonal to its start.
+A multiplet of angular momentum|1|calculate|1=The number of states is taken to be 2j.
+Two spins 1 are combined. Which|1|recall|1=The total 0 is forgotten.
+The spins 2 and 3/2 are combined.|1|calculate|The numbers of states are added and not multiplied.
+A system is turned by 180°|2|calculate|Every spin above ½ is believed to behave like an ordinary vector.
+In a three-dimensional harmonic|2|calculate|Only pairs of different directions are counted, which gives 3.|How many ways are there to give two quanta to x, y and z?
+A particle with ℓ = 1 and spin|1|calculate|The coefficient is not squared.
+# tensors|Tensor operators and selection rules|wignereckart|Separate the geometry from the dynamics again|Apply selection rules to a real spectrum > spin#tensors
+The Wigner–Eckart theorem splits|2|recall|1=The strength of the transition is looked for in the coefficient.
+A nucleus has spin ½. Why can|2|explain|3=Parity is believed to forbid the quadrupole, although the quadrupole is even.
+A transition by electric dipole|1|recall|1=The dipole operator is believed to be even.
+Which transitions by electric|2|apply|The change of J is checked and the parity is forgotten, or J = 0 to J = 0 is allowed.
+An atom falls from a level|2|apply|The missing line is looked for among the transitions in which m changes.
+A vector operator has the component|2|calculate|The average is believed to be the same for all states of a level.
+One electron with ℓ = 3 has|1|calculate|The parities are added, or the sign of the larger ℓ decides.
+# levels|Patterns of levels|splitting|Put the atom into the cubic crystal again|See degeneracy protect the edge of a crystal > geometricphase#timereversal
+Why do the levels of hydrogen|2|explain|1=The equal energies are believed to be an accident of leaving out the spin.
+An atom is placed into a crystal|2|explain|1=Group theory is believed to deliver the sizes of the splittings.
+An ion has an odd number of|2|apply|1=An electric field without symmetry is believed to remove every degeneracy.
+In hydrogen the angular momentum|2|calculate|j is taken for the orbital quantum number ℓ, which goes up to 3.
+A level with ℓ = 2 has 5 states|2|recall|Five different levels are expected, one for each state.
+Prove Kramers’ theorem: if|3|explain|The number c is pulled through Θ without complex conjugation, so that c² = −1 seems possible.

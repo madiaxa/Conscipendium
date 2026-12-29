@@ -1,0 +1,13 @@
+# idea|Notes for a reader who starts over with each word
+Suppose you write a story but, before each new word, you have to read it again from the beginning. The tenth word is easy. The ten-thousandth takes forever. A language model without a memory aid works like that. To choose the next token, it looks back at all the earlier ones.
+Much of that work is the same each time. For every earlier token the model computes two lists of numbers. The <em>key</em> says what the token has to offer, and the <em>value</em> is what it passes on if it is needed. These do not change when later tokens arrive. So the model keeps them. The stored collection is the <strong>KV cache</strong>. For each new token, only one new key and one new value have to be computed.
+The price is memory. Each token adds keys and values in every layer of the model.
+# example|A worked example
+A prompt has 1,000 tokens. To write the next one, a model without a cache would process all 1,000 again. With the cache it processes one new token and compares it with the stored keys.
+# try|Time against memory
+Predict how the number of tokens processed grows with and without the cache when an answer becomes twice as long.
+LAB
+The memory is for an example with 8 key and value heads of 128 numbers in each layer and 2 bytes for each number.
+# check|A distinction to remember
+The cache saves computing and costs memory. It grows with every token of the conversation, and long conversations can need more memory for the cache than for the model itself.
+? A thousand people start their questions to one model with the same long instructions. How can the cache save work across all of them?|The keys and values of the shared beginning are the same for everyone. They can be computed once, kept and reused, and each person adds only their own part.

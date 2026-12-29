@@ -1,0 +1,12 @@
+# idea|How many votes are surely enough?
+One seat, 100 voters. How many votes make you certain to win? With 51 nobody can catch you. Now fill three seats. You do not need 51, because it is enough to be among the first three. With 26 votes you are safe: if three others also had 26, that would make 104 votes, and only 100 exist.
+The general rule divides the votes by one more than the number of seats, drops any fraction and adds one. This is the <strong>Droop quota</strong>, named after Henry Droop, who proposed it in the 1860s.
+It is used with the <em>single transferable vote</em>, in which voters rank the candidates. Whoever reaches the quota is elected. Votes beyond the quota would be wasted, so they move on to the next choice on those ballots.
+# example|A worked example
+With 100 valid ballots and three seats, the quota is 26. Four candidates cannot each retain 26 because that would need 104 votes. If a candidate receives 40 first preferences, 14 may transfer. Under a simple inclusive fractional rule each of those ballots sends 14/40 onward if it has a continuing preference.
+# try|Change the number of seats
+Predict what happens to the quota when there are more seats, and check why it is always enough.
+LAB
+# check|A distinction to remember
+A quota is a sufficient threshold. A continuing candidate can win below it when the number still in the running equals the number of seats left. Actual transfer and rounding rules vary.
+? For the 100 votes and three seats, why is 25 not enough?|Four candidates could have 25 each, and there are only three seats. One of them would lose in spite of reaching 25.

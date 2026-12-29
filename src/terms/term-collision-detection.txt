@@ -1,0 +1,12 @@
+# idea|Do these shapes touch?
+In a game, the ball does not know that there is a wall. The picture on the screen is only colored dots. Many times a second, the program must compare positions and ask whether two things overlap. This work is <strong>collision detection</strong>.
+Real outlines are complicated, so programs replace them by simple shapes that are quick to compare. For two circles it is enough to compare the distance between the centers with the sum of the radii. For two upright boxes, compare their shadows. If the shadows overlap on the x axis <em>and</em> on the y axis, the boxes overlap. If there is a gap on either axis, they do not.
+With many objects a second problem appears. A thousand objects form almost 500,000 pairs. Programs first sort objects into regions and then compare only near neighbors.
+# example|A worked example
+One box covers x from 0 to 10 and another x from 8 to 20. They overlap from left to right. If their heights overlap as well, the boxes touch.
+# try|Watch the two shadows
+Move the red box. Predict whether overlapping shadows on one axis are enough.
+LAB
+# check|A distinction to remember
+Detection only answers whether there is contact. What happens next, such as stopping, bouncing or losing health, is the collision response and is a separate decision.
+? A fast bullet is in front of a thin wall in one picture and behind it in the next. The program found no overlap. What went wrong?|The program looked only at single moments, and the bullet crossed the wall between two of them. Checking the whole path of the bullet, or using smaller time steps, repairs this.

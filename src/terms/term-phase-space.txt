@@ -1,0 +1,13 @@
+# idea|A map on which every point is a state
+A photograph of a swing does not tell you what comes next. The child could be on the way up or on the way down. You need the position and the motion together.
+Draw a map with the position to the right and the <em>momentum</em>, mass times speed, upward. One point on this map says everything about the swing at one moment. The map is called <strong>phase space</strong>. As time passes, the point moves and draws a curve. Small swings go around in a loop. A swing with enough energy to go over the top runs along an open curve.
+Two curves never cross. If they did, one state would have two futures.
+Each additional coordinate adds two directions to the map, one for the position and one for the momentum. A gas of N atoms needs 6N directions. No one can draw that, but its volume can still be computed, and physicists count the states of a gas in this way.
+# example|A worked example
+A mass of 1 kg on a spring with a stiffness of 1 N/m starts 2 m from the middle, at rest. Its point begins at (2, 0). A quarter of an oscillation later the mass passes the middle at 2 m/s, and the point is at (0, −2). The curve is a circle with the radius 2.
+# try|Send a crowd of states on its way
+The red patch holds many pendulums that start slightly differently. Predict what happens to its shape and to its area.
+LAB
+# check|A distinction to remember
+A loop in phase space is not the path of the object in the room. A pendulum moves back and forth on one arc, while its point goes round. Without friction the area of a crowd of states stays the same, however much its shape is drawn out. With friction it shrinks.
+? How many directions does the phase space of two beads on one straight wire have?|Four. Each bead has one position and one momentum.

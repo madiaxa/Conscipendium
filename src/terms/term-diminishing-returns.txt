@@ -1,0 +1,13 @@
+# idea|The second cup
+The first cup of coffee wakes you up. The second helps a little. The fifth does nothing useful. The coffee is the same each time, but the need for it has changed.
+Production works in a similar way. As long as one ingredient is fixed, such as the oven, the land or your attention, adding more of another helps less and less. The new cook has to wait for the oven. The third hour of study meets a tired mind. If each further unit adds less than the one before, we speak of <strong>diminishing returns</strong>.
+The pattern suggests a rule. Go on adding as long as the <em>next</em> unit brings more than it costs. Do not ask whether the units so far were worth it on average.
+# example|A worked example
+One baker in a small kitchen makes 40 loaves a day. A second adds 30 and a third adds 10, because they share one oven.
+Suppose a baker costs as much as 25 loaves bring in. The first adds 40 and the second 30, so both are worth hiring. The third adds only 10. Yet with three bakers the average is still 80 / 3 ≈ 27 loaves, which looks fine and hides the loss.
+# try|Hire until it stops paying
+Predict the best number of bakers at a wage worth 25 loaves, and then see what a second oven would change.
+LAB
+# check|A distinction to remember
+Diminishing is not the same as negative. The third baker still adds bread. Whether to hire depends on what the next unit adds and not on the average so far.
+? A student learns 50 words in the first hour, 30 in the second and 5 in the third. The fourth hour would mix up earlier words. What is the last hour an example of?|Of negative returns, which go beyond diminishing ones. The total itself falls. Diminishing returns had already begun in the second hour.

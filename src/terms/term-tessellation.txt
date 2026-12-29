@@ -1,0 +1,12 @@
+# idea|No gaps, no overlaps
+Honeybees build cells with six sides, and between the cells there is no wasted space. Bathroom floors, brick walls and the skin of a pineapple show the same idea. Shapes that cover a surface completely, without gaps and without lying on top of each other, form a <strong>tessellation</strong> or tiling.
+Which regular shapes can do it alone? Around each corner the angles must add up to a full turn, 360°. Six triangles do it with 60° each, four squares with 90° and three hexagons with 120°. Nothing else fits.
+If you allow irregular shapes, the variety is endless. The artist M. C. Escher filled the plane with lizards and birds. His trick is simple: cut something off one side of a tile and add it on the opposite side.
+# example|A worked example
+Squares on graph paper form a tessellation. Regular pentagons do not, because three of them leave a gap of 36° around a point.
+# try|Make a tile like Escher
+Push the edge of a square in and out. Predict whether the tiles still fit.
+LAB
+# check|A distinction to remember
+To prove a tiling, show two things. Every point is covered, and no two tiles share any inside.
+? Can every four-sided shape tile the plane, even one with a dent?|Yes. The four angles add up to 360°, so one copy of each can meet at every corner. Turn copies by half a turn around the middle of each side.

@@ -1,0 +1,12 @@
+# idea|The desk and the archive
+You work with files from an archive in the cellar. Each trip takes minutes, so you do not carry a file back after every glance. You keep it on your desk, because you will probably need it again. The desk is small. When it is full, the file that you have not touched for the longest time goes back.
+A processor does the same with data. Its main memory is large and answers slowly. Close to the processor sits a small, fast memory that keeps copies of what was used recently. Such a store is a <strong>cache</strong>. Finding the wanted item there is a <em>hit</em>. Having to fetch it from farther away is a <em>miss</em>.
+The idea returns wherever something is slow to fetch. A browser keeps pictures of pages that you have visited, and an operating system keeps parts of files. It works because most things are used more than once within a short time.
+# example|A worked example
+A hit takes 1 nanosecond and a miss 100 nanoseconds more. If 97 of 100 requests are hits, the average is 1 + 0.03 × 100 = 4 nanoseconds. If only 90 are hits, it is 1 + 0.10 × 100 = 11. Seven more misses in a hundred make the average almost three times as long.
+# try|How rare must a miss be?
+A cache finds 90% of what is asked for. You improve it to 95%. Predict whether the average time falls a little or almost by half.
+LAB
+# check|A distinction to remember
+A cache holds copies, not the only version. You can empty it without losing anything except time. The danger is a different one: the original may change while the copy stays old. A web page that shows yesterday’s price often comes from a stale copy.
+? A program reads a billion different values, each exactly once and in no order. Does a larger cache help?|Hardly. A cache pays off when something is used again, or when its neighbors are. Here nothing returns, so almost every request is a miss at any size.

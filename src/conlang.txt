@@ -1,0 +1,118 @@
+<p class="lead">Say <em>Niro sunan nokara</em> aloud. It means “The child ate the fish” in Velasi, a language that did not exist until this page needed one. By the end you will have a language of your own, with its own sounds, words and grammar, and a short text written in it.</p>
+A <strong>conlang</strong>, short for constructed language, is a language somebody made on purpose. Esperanto was made to help strangers talk. Klingon was made for a film. Yours can be for a story, a game, a diary or the pleasure of building it.
+You do not need to know any linguistics. Each new word is explained where you need it. Every step shows the choice made for Velasi, spoken by an invented people who live on riverboats. Make a different choice each time you can. If a step makes you curious about how real languages work, the three <a href="linguistics-i.html">Linguistics</a> lessons go further.
+# purpose|Decide what the language is for|Start with a person
++ write-brief|Write a one-paragraph brief
+Open a new document and call it your grammar. Answer four questions in it. Who speaks the language? What do they talk about every day? How should it feel to the ear? How much of it do you need?
+```file|The brief for Velasi
+Speakers: families who live and trade on riverboats.
+Daily talk: water, weather, cargo, fish, family, stars.
+Sound: soft and quick. No heavy groups of consonants.
+Needed: about 100 words and enough grammar for a short story.
+```
+The brief settles arguments later. When you cannot choose between two ideas, take the one that suits these speakers.
+> Read the brief to somebody. If they can guess one word your language will certainly need, it is specific enough.
++ set-size|Choose a size you can finish
+Names for a map need only sounds and a few dozen words. A few lines of dialogue need basic grammar. A diary needs hundreds of words. Finish the small version first. A language of 100 words that you can use is better company than a plan for 10,000.
+# sounds|Choose the sounds|Sound and spelling
++ pick-sounds|List the consonants and vowels
+A sound is not the same thing as a letter. The word <em>ship</em> has four letters and three sounds. List sounds, and add an example word for each so that you will still know what you meant next month. Between 8 and 25 consonants and between 3 and 7 vowels is ordinary for the world’s languages.
+<div class="tableView" tabindex="0"><table><tr><th>Velasi consonants</th><th>As in</th></tr><tr><td>p, t, k</td><td>spin, stop, skin</td></tr><tr><td>m, n</td><td>moon, noon</td></tr><tr><td>s, v, h</td><td>sun, vine, hat</td></tr><tr><td>l</td><td>leaf</td></tr><tr><td>r</td><td>one quick tap of the tongue, like the middle of American English <em>ladder</em></td></tr><tr><th>Velasi vowels</th><th>As in</th></tr><tr><td>a, e, i, o, u</td><td>roughly father, bed, machine, more, rule, each kept short and steady</td></tr></table></div>
+Leave out some sounds that your own language has. What is missing gives a language its character as much as what is present. Velasi has no b, d, g or sh, and that alone makes it sound unlike English. Choose only sounds you can pronounce, unless nobody will ever need to speak it.
+For an exact record, look up each sound in the International Phonetic Alphabet, or IPA. It gives one symbol to each speech sound. The interactive chart linked at the end plays them.
+> Say every sound twice in a row. If you cannot hear the difference between two of them, drop one.
++ shape-syllables|Set the shape of a syllable
+A <strong>syllable</strong> is a beat of a word. <em>Banana</em> has three. Write C for a consonant, V for a vowel and N for a consonant that may end a syllable. Put anything optional in brackets. Velasi uses (C)V(N), and only n, l and s may stand at the end. So <em>ta</em>, <em>e</em> and <em>lon</em> are possible, while <em>stra</em> and <em>tap</em> are not.
+This one line does more for the sound of a language than any other choice. Hawaiian syllables never end in a consonant. English allows <em>strengths</em>.
++ rule-stress|Decide which syllable is strongest
+Stress is the extra push on one syllable. In Velasi it falls on the second syllable from the end, so <em>LO-men</em> but <em>no-KA-ra</em>. A fixed rule is easy to remember. You could also stress the first or the last syllable, or let it vary and mark it in the dictionary.
++ choose-spelling|Choose a spelling
+Give each sound one letter, or one fixed pair of letters, in the alphabet you type with. Velasi writes each sound with the letter in the table. If you invent a script, do it after this step, and make a table that converts it to these letters. You will need to type the language long before the script is finished.
+> Write ten imaginary words. Ask a friend to read them aloud from your spelling table. Where they stumble, change the spelling.
+# words|Make the words|Vocabulary
++ generate-words|Make a batch and keep the good ones
+Enter your own sounds below and make a batch. The fields begin with Velasi’s rules. Banned groups are letters you never want side by side, such as <em>uu</em>. Say each word aloud and choose the ones that suit your speakers. Skip any that sound like a joke, or like a common word in a language you know.
+<div class="lab pad"><h3>Word maker and dictionary</h3><div class="inputs"><label>Consonants <input id="clC" value="p t k m n s v h l r"></label><label>Vowels <input id="clV" value="a e i o u"></label><label>May end a syllable <input id="clN" value="n l s"></label><label>Syllable shape <input id="clP" value="(C)V(N)"></label><label>Banned groups <input id="clB" value="aa ee ii oo uu nn ll ss nr lr sr nl ln"></label><label>Fewest syllables <input id="clMin" type="number" min="1" max="6" value="2"></label><label>Most syllables <input id="clMax" type="number" min="1" max="6" value="3"></label></div><div class="panelRow"><button class="primary" id="clMake">Make 24 words</button></div><div id="clWords" class="bank" role="group" aria-label="Generated words. Choose one to add it to the dictionary."></div><div id="clRead" class="valueBox" role="status"></div><div id="clDict" class="scrollx"></div><div class="panelRow"><button class="secondary" id="clSave">Download dictionary.csv</button></div><p class="note">The dictionary stays in this browser on this device. Download it often. The file opens in a spreadsheet.</p></div>
+To give one sound more weight, type it more than once. Entering <code>a a a e i o u</code> makes a common. Real languages use some sounds far more often than others, and a perfectly even mixture sounds artificial.
++ first-words|Give meanings to the first twenty
+Start with things your speakers see and do every day, not with the alphabet. These are the words Velasi started with.
+<div class="tableView" tabindex="0"><table><tr><th>Things</th><th>Actions</th><th>Qualities and pointers</th></tr><tr><td>tavo · river</td><td>tami · see</td><td>vane · big</td></tr><tr><td>keli · boat</td><td>noka · eat</td><td>koru · old</td></tr><tr><td>suna · fish</td><td>hane · carry</td><td>seli · good</td></tr><tr><td>raso · person</td><td>pesa · give</td><td>na · I</td></tr><tr><td>niro · child</td><td>mulo · sleep</td><td>ti · you</td></tr><tr><td>eva · water</td><td>rilu · go</td><td>lo · he, she, it or they (one)</td></tr><tr><td>hosa · fire</td><td></td><td></td></tr><tr><td>lomen · house</td><td></td><td></td></tr><tr><td>itul · star</td><td></td><td></td></tr><tr><td>pilo · bird</td><td></td><td></td></tr></table></div>
+Keep the commonest words short. Velasi uses single syllables for <em>I</em>, <em>you</em> and <em>he or she</em>, and for the small grammar words that come next.
++ divide-meaning|Stop copying English
+English says <em>know</em> for a fact and for a friend. Spanish uses two verbs. Choose a few places where your language divides the world differently, and let the brief guide you. Velasi has two words for <em>go</em>. <em>Rilu</em> means go with the current, and <em>sonal</em> means go against it. It has no separate word for blue. The word <em>evas</em> covers blue and green together, as single words do in many languages.
+For each new entry write a short definition and an example, not only an English word. “sonal · to travel upstream, or to do something slowly and with effort” tells you far more than “sonal · go.”
+> Pick five dictionary entries. At least one should have no exact match in English.
+# grammar|Build the grammar|Putting words together
++ order-sentence|Choose the order of a sentence
+Take a sentence with somebody who acts, an action and something acted on, such as “The child ate the fish.” The first is the <strong>subject</strong>, S. The action is the <strong>verb</strong>, V. The last is the <strong>object</strong>, O. English says S V O. Most of the world’s languages put the subject first and use either S O V or S V O. Verb first is less common, and object first is rare. Velasi uses S O V, so the sentence runs “child fish ate.”
+Then decide where the smaller pieces go, and write down one example of each.
+<div class="tableView" tabindex="0"><table><tr><th>Question</th><th>Velasi</th><th>Example</th></tr><tr><td>Does a quality come before or after its noun?</td><td>After</td><td>raso koru · an old person</td></tr><tr><td>Do words like <em>on</em> and <em>in</em> come before or after?</td><td>After. The word <em>mo</em> covers in, on and at.</td><td>tavo mo · on the river</td></tr><tr><td>How do you show whose something is?</td><td>Owner, then <em>e</em>, then the thing</td><td>raso e keli · the person’s boat</td></tr><tr><td>Are there words for <em>a</em> and <em>the</em>?</td><td>No. The situation tells you.</td><td>keli · a boat, the boat</td></tr></table></div>
++ mark-nouns|Decide what a noun must show
+Must every noun say whether there is one or several? Must it show whether it acts or is acted on? A language may demand either, both or neither. Velasi adds small endings. The ending <em>-ri</em> means more than one, and <em>-n</em> marks the object. When an ending would put two consonants together, an <em>e</em> goes between them.
+<div class="tableView" tabindex="0"><table><tr><th></th><th>One</th><th>More than one</th></tr><tr><td>As subject</td><td>keli · itul</td><td>keliri · ituleri</td></tr><tr><td>As object</td><td>kelin · itulen</td><td>kelirin · itulerin</td></tr></table></div>
+The same ending works on the pointers. <em>Na</em> is I and <em>nari</em> is we. <em>Ti</em> is one of you and <em>tiri</em> is several. <em>Lo</em> becomes <em>lori</em>, they. One rule has supplied three words.
++ mark-verbs|Decide what a verb must show
+English verbs must show time. Some languages care more about whether an action is finished, or about how the speaker knows it happened. Choose what your speakers would never leave out. Velasi keeps to time. No ending means now, <em>-ra</em> means before now and <em>-lu</em> means later. The verb does not change with the subject.
++ ask-deny|Learn to say no and to ask
+Put <em>ve</em> before the verb to deny something. Put <em>ka</em> at the end to ask whether it is so. For other questions, put a question word where the answer would go. In Velasi <em>ho</em> means who and <em>vel</em> means what.
+```out|Asking and answering in Velasi
+Ti tavon tami ka?       Do you see the river?
+Na tavon ve tami.       I do not see the river.
+Ti velen tami?          What do you see?
+```
++ join-ideas|Join one idea to another
+A story needs “and,” “because” and descriptions such as “the child who saw the boat.” Velasi says <em>i</em> for and and <em>sel</em> for because. For a longer description it uses <em>e</em> again. Everything that describes the noun goes first, then <em>e</em>, then the noun.
+```out|A description built from a whole sentence
+Kelin  tamira  e     niro   mulora.
+boat   saw     that  child  slept
+The child who saw the boat slept.
+```
++ test-sentence|Test the grammar on a grid of sentences
+Change the endings and the order to your own and work through the grid. The second line is called a <strong>gloss</strong>. It names each piece in order, so you can see how a sentence is built. A hyphen joins a word to its ending.
+<div class="lab pad"><h3>Sentence bench</h3><div class="inputs"><label>Order <select id="clOrder"><option value="SOV">subject object verb</option><option value="SVO">subject verb object</option><option value="VSO">verb subject object</option><option value="VOS">verb object subject</option><option value="OVS">object verb subject</option><option value="OSV">object subject verb</option></select></label><label>Ending for more than one <input id="clMany" value="ri" maxlength="8"></label><label>Ending for the object <input id="clMark" value="n" maxlength="8"></label><label>Ending for past <input id="clPast" value="ra" maxlength="8"></label><label>Ending for future <input id="clFuture" value="lu" maxlength="8"></label><label>Word for not <input id="clNo" value="ve" maxlength="8"></label></div><div class="inputs"><label>Subject <select id="clSubject"><option>child</option><option>person</option><option>bird</option><option>fish</option></select></label><label>Verb <select id="clVerb"><option>eat</option><option>see</option><option>carry</option><option>give</option></select></label><label>Object <select id="clObject"><option>fish</option><option>boat</option><option>star</option><option>house</option><option>water</option><option>child</option></select></label><label>Time <select id="clTime"><option>past</option><option>present</option><option>future</option></select></label></div><div class="panelRow"><label><input type="checkbox" id="clSubMany"> several subjects</label><label><input type="checkbox" id="clObjMany"> several objects</label><label><input type="checkbox" id="clNot"> not</label></div><div id="clSentence" class="valueBox" role="status"></div><p id="clWarn" class="guide"></p></div>
+> Try “The people will not carry the stars.” With Velasi’s rules it is <em>Rasori itulerin ve hanelu</em>. Then remove the object ending and ask yourself who is doing what.
+# grow|Let the vocabulary grow|Growing up
++ derive-words|Make new words from old ones
+Invent a few endings that turn one word into another. Velasi uses <em>-mi</em> for a person who does something and <em>-to</em> for the place where it is done. Then put whole words together.
+<div class="tableView" tabindex="0"><table><tr><th>Parts</th><th>New word</th><th>Meaning</th></tr><tr><td>hane, carry + mi</td><td>hanemi</td><td>porter</td></tr><tr><td>mulo, sleep + to</td><td>muloto</td><td>cabin of a boat</td></tr><tr><td>noka, eat + to</td><td>nokato</td><td>table, and by extension a family</td></tr><tr><td>eva, water + hosa, fire</td><td>evahosa</td><td>steam</td></tr><tr><td>itul, star + keli, boat</td><td>itulekeli</td><td>moon</td></tr></table></div>
+The moon as a star boat says something about the people who speak this way. Look for one such picture in your own language. The shift from table to family is another. Words drift toward things that are near them in daily life.
++ reach-hundred|Reach a hundred words
+Work by subject and stop at about ten words for each. Good subjects are the body, family, food, weather, travel, tools, feelings, time and numbers up to ten. Add the words your brief mentions. Before making a new root, ask whether you can build the word from what you have.
+> Search your dictionary for the meanings you use most. If two words mean the same thing, give one a narrower meaning.
++ translate-ten|Translate ten test sentences
+Each one tests a different part of the grammar. Do all ten in your language before you look at the answers. When you cannot say something, you have found the next rule to write.
+<ol><li>The child sleeps.</li><li>The child ate the fish.</li><li>The children see the boat.</li><li>I will not eat the fish.</li><li>Do you see the river?</li><li>The old person slept in the boat.</li><li>The person’s boat is big.</li><li>The child gave the fish to the person.</li><li>The child who saw the boat slept.</li><li>We went because the water was good.</li></ol>
+<details><summary>How Velasi says them</summary><div class="tableView" tabindex="0"><table><tr><th>Velasi</th><th>Piece by piece</th></tr><tr><td>Niro mulo.</td><td>child sleep</td></tr><tr><td>Niro sunan nokara.</td><td>child fish-object eat-past</td></tr><tr><td>Nirori kelin tami.</td><td>child-many boat-object see</td></tr><tr><td>Na sunan ve nokalu.</td><td>I fish-object not eat-future</td></tr><tr><td>Ti tavon tami ka?</td><td>you river-object see question</td></tr><tr><td>Raso koru keli mo mulora.</td><td>person old boat in sleep-past</td></tr><tr><td>Raso e keli vane.</td><td>person of boat big</td></tr><tr><td>Niro sunan raso mo pesara.</td><td>child fish-object person at give-past</td></tr><tr><td>Kelin tamira e niro mulora.</td><td>boat-object see-past that child sleep-past</td></tr><tr><td>Nari rilura sel eva selira.</td><td>I-many go-past because water good-past</td></tr></table></div><p>Sentence 7 forced a decision. Velasi has no word for <em>is</em>, so a quality can stand where a verb would. Sentence 10 then needed a past, so the quality took the past ending. Sentence 8 needed a way to say <em>to</em> somebody, and <em>mo</em> was stretched to cover it. Write such decisions in the grammar the moment you make them.</p></details>
+# history|Give it a history, if you like
++ change-sounds|Age the language with two sound changes
+This step is optional. Real languages change over centuries, and they change by rule. Take a rule, apply it to every word that fits and see what happens. Order matters, so apply the first rule everywhere before you start the second.
+<ol><li>Between two vowels, t becomes d and k becomes g.</li><li>An unstressed o at the end of a word disappears after l, r or n.</li></ol>
+<div class="tableView" tabindex="0"><table><tr><th>Old Velasi</th><th>After rule 1</th><th>After rule 2</th><th>Meaning</th></tr><tr><td>noka</td><td>noga</td><td>noga</td><td>eat</td></tr><tr><td>niro</td><td>niro</td><td>nir</td><td>child</td></tr><tr><td>niroto</td><td>nirodo</td><td>nirodo</td><td>nursery, the children’s place</td></tr><tr><td>mulo</td><td>mulo</td><td>mul</td><td>sleep</td></tr></table></div>
+Look at the new forms of <em>child</em> and <em>nursery</em>. The o is gone from the first and safe inside the second. A learner now meets <em>nir</em> beside <em>nirodo</em> and has to remember both. This is how honest irregularity comes about. You did not have to invent an exception.
+If your brief includes a neighboring people, give them the same old words and different rules. You will have two related languages.
+# use|Use it and share it|Finish
++ write-text|Write something short
+Six sentences are enough. Try a greeting, a lullaby, a sign on a door or the start of a story. Write it in the language first. If you write English first, you will bend your language to fit it. Put a gloss under every line.
+```out|The beginning of a Velasi story
+Itulekeli tavo mo tami.        The moon looks on the river.
+Niro ve mulo.                  The child does not sleep.
+“Ti velen tami?”               “What do you see?”
+“Na kelin tami.”               “I see a boat.”
+“Ho kelin hane?”               “Who carries the boat?”
+“Tavo.”                        “The river.”
+```
+> Put the text away for a day. Then translate it back using only your dictionary and grammar. Anything you cannot recover is missing from your notes.
++ finish-grammar|Put the grammar in order
+Arrange your notes under these headings, with an example for every rule. Sounds and spelling. Syllables and stress. Word order. Nouns. Verbs. Questions and denial. Joining ideas. Making new words. Sample text. Dictionary. Four clear pages are enough for somebody else to write a sentence you never thought of.
+> Give a friend the pages and three English sentences. If their translations match yours, the language can live without you.
++ share-language|Share it
+Post the grammar and the sample text where other makers will read them. The groups linked below welcome beginners. To give the language a home of its own, follow <a href="create-a-personal-website.html">Create a Personal Website</a>.
+# trouble|If you get stuck
+? Every word I make sounds like my own language.|Remove two of its most typical sounds and change the syllable shape. Then make a new batch. Changing single letters in existing words will not take you far enough.
+? The language looks like English with different words.|Translate “I am cold,” “I have a sister” and “It is raining” word by word. If all three match English, change how the language handles one of them. For example, cold could be something that is on you.
+? I have too many exceptions to remember.|Keep the exceptions for the commonest words. In real languages, irregular forms survive mostly in words people say every day. Make the rest regular.
+? I no longer remember what an ending means.|Your grammar needs an example at every rule. Stop adding words until each ending appears in one written sentence with a gloss.
+# sources|Sources and further reading
+<ul><li><a href="https://www.ipachart.com/">Interactive IPA chart</a>. Hear each speech sound.</li><li><a href="https://wals.info/chapter/81">World Atlas of Language Structures · Order of subject, object and verb</a>. How common each order is. See also its chapters on <a href="https://wals.info/chapter/1">the number of consonants</a> and <a href="https://wals.info/chapter/2">vowels</a>.</li><li><a href="https://www.zompist.com/kit.html">Mark Rosenfelder · The Language Construction Kit</a>. A longer path through the same decisions.</li><li><a href="https://conlang.org/">Language Creation Society</a>. Conferences, resources and a community of makers.</li></ul>
+Velasi and its speakers were invented for this page. You may borrow any part of them.
+To test a grammar of this kind by machine, continue with <a href="linguistics-ii.html#cfg">writing a grammar with two parses</a>.

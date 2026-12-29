@@ -1,0 +1,112 @@
+# wave|Sound as a wave|push|Connect wavelength and frequency again|Compare with waves of light > optics
+A 170 Hz tone travels at 340|1|calculate|1=The frequency is divided by the speed.
+What travels across the room|1|explain|1=Air is believed to stream from the mouth to the ear.
+In which direction does air|1|recall|1=The curve in a diagram is taken for the path of the air.
+What is the wavelength of a|1|calculate|2=The powers of ten are handled wrongly.
+Which tone has the longest|1|apply|2=A high tone is believed to have long waves.
+What range can young people|1|recall|3=The range of speech is taken for the range of hearing.
+How far does air move for the|2|recall|1=The air is believed to move as far as one can see a string move.
+A wave has a wavelength of|1|calculate|The speed is multiplied by the wavelength.
+A bat sends out ultrasound|1|calculate|The result in meters is given for millimeters.
+The pressure at a microphone|1|calculate|Milliseconds are not turned into seconds.
+A loudspeaker plays a steady|1|explain|A louder tone is believed to travel faster.
+# speed|Speed, distance and echoes|speed|Work out the distance of a cliff again|Use delays to find a position > timekeeping
+Air warms from 0 °C to 20 °C.|1|calculate|1=Thin air is believed to slow the sound.
+You see lightning and hear|1|calculate|1=One second is believed to stand for one kilometer.
+An echo from a cliff returns|1|calculate|1=The way back is forgotten.
+Why is sound faster in water|2|explain|1=A greater density is believed to make sound faster.
+What is the speed of sound|1|calculate|3=The value for another temperature is taken from memory.
+Sound travels 340 m each second.|1|calculate|Meters are given for kilometers.
+A ship sends a pulse of sound|1|calculate|The way back is forgotten.
+A hammer hits a steel rail|2|calculate|The two speeds are subtracted before the division.
+A band plays on a stage with|2|design|The sound from the stage is believed to arrive at once.
+An open organ pipe sounds 440|2|calculate|The pitch of a pipe is believed not to depend on the air.
+# level|Intensity and decibels|level|Turn a ratio into decibels again|Practice logarithms > ratios
+One violin measures 70 dB.|1|calculate|1=The levels are added.
+A small source in the open|2|calculate|1=The level is believed to halve with twice the distance.
+Two equal, unrelated sources|1|calculate|3=The rule for the doubled pressure is used.
+What does 0 dB mean?|1|recall|1=0 dB is believed to mean silence.
+Sound A has 1,000 times the|1|calculate|3=Each factor of ten is counted as 100 dB.
+The level goes up by 3 dB.|1|recall|3=The rule for 10 dB is used.
+Order these sounds from quiet|1|recall|A quiet talk is believed to be softer than leaves.
+One machine gives 60 dB. A|2|calculate|The number of machines is added to the level.
+Turn the ratio of two intensities|1|calculate|The ratio 1/10 is believed to give 0 dB.
+Two machines that do not depend|2|calculate|The levels are added or averaged.
+A small loudspeaker sends out|2|calculate|The area of a circle is used and not that of a sphere.
+A machine measures 90 dB at|2|calculate|A distance ten times as large is believed to lower the level by 10 dB.
+With a machine running you|3|calculate|The levels are subtracted, which gives 5 dB.|Turn both levels into ratios of intensity first.
+# string|Strings and pipes|string|Shorten a string and hear the note again|Solve the same wave for an electron > wavemech
+A string sounds 200 Hz. You|1|calculate|1=A shorter string is believed to sound lower.
+Where does a string that is|1|recall|1=The node of the second harmonic is taken for a node of all.
+The tension of a string is|1|calculate|1=The square root is left out.
+A string of 0.5 m carries waves|1|calculate|2=The length is taken for the whole wavelength.
+Which harmonics does an ideal|2|recall|2=A closed pipe is treated like an open one.
+You touch a string lightly|2|apply|1=Touching is believed to remove the third harmonic.
+A string sounds 100 Hz. Match|2|calculate|The square root is left out.
+The fundamental of a string|1|calculate|The third harmonic is counted from zero.
+The string sounds its third|1|design|The number of nodes is taken for the number of parts.
+A pipe 0.50 m long is open|2|calculate|The next tone of a closed pipe is believed to be twice the lowest one.
+A guitar string is 0.65 m long,|2|calculate|Grams are not turned into kilograms.
+Modern tuning divides an octave|2|calculate|The steps are believed to be equal differences in hertz.
+An open string of a violin|1|calculate|The length is multiplied by 495/440.
+The string swings in its third|1|interpret|The point of the widest swing is taken for a node.
+# timbre|Tone color and beats|timbre|Mix the harmonics of a square wave again|Add waves of matter > wavemech
+Two instruments play the same|1|recall|2=Tone color is confused with pitch.
+What is a pure tone?|1|recall|1=Pure is believed to mean soft.
+Which harmonics make a square|2|recall|3=Higher harmonics are believed to be stronger.
+The fundamental of a note is|2|recall|1=A pitch is believed to need its fundamental.
+What is the envelope of a note?|1|recall|1=The envelope is confused with the spectrum.
+Strings at 440 Hz and 443 Hz|1|calculate|1=The mean of the two frequencies is given.
+Two tones of 440 and 446 Hz|1|calculate|3=The difference is divided by 2.
+A tuner hears the beats slow|1|interpret|2=Slower beats are believed to show a growing difference.
+A fork of 440 Hz and a string|1|calculate|Only one of the two possible frequencies is seen.
+One string sounds at 440 Hz.|1|design|The number of beats is multiplied by the frequency or doubled.
+A sound contains only 600,|2|interpret|The pitch is believed to be the lowest frequency that is present.
+Match each sound with its spectrum.|2|interpret|A clap is believed to have one pitch.
+A string gives 5 beats each|2|calculate|The higher frequency is taken without testing it with the second fork.
+A violinist tunes two strings|2|calculate|The fundamentals are compared, which are far apart.
+# resonance|Resonance|resonance|Tune the bottle once more|Follow a driven oscillation > odes
+What must a small repeated|1|recall|1=A strong push is believed to be necessary.
+You pour water into a bottle|1|explain|1=More water is believed to make a lower note, as in a heavier bell.
+What are formants?|2|recall|1=The word is taken for a part of the ear.
+Why does a guitar need a body?|1|explain|2=The body is believed to add energy to the string.
+A bottle sounds at f = (v/2π)|2|calculate|The square root is left out.
+A small room is 5.0 m long.|2|calculate|A whole wavelength is believed to be needed between the walls.
+You blow across bottles of|1|apply|More water is believed to make a lower note.
+# room|Sound in rooms|room|Calculate the reverberation time again|Calm the canteen > sound#commission
+You double the total absorption|1|apply|1=Absorption is believed to lengthen the sound.
+What is reverberation time?|1|recall|1=Reverberation is confused with an echo.
+A room has a volume of 240|1|calculate|3=The factor 0.161 is left out or misplaced.
+Which surface absorbs all the|1|recall|2=A hard surface is believed to swallow sound.
+How far away must a wall be|2|calculate|2=The distance that sound travels in one second is given.
+A canteen has an absorption|1|calculate|1=The absorption is subtracted.
+Does the material mainly swallow|1|apply|A heavy, hard wall is believed to swallow sound.
+Work out how to calm a loud|1|design|The coefficients are added without the areas.
+A room of 240 m³ has these|1|calculate|The coefficients are averaged without the areas.
+A canteen of 600 m³ has an|2|design|The panels are believed to absorb all of the sound.|First find the total absorption that gives 1.0 s.
+In a noisy hall you make the|2|calculate|The level is believed to fall to a quarter.
+In a canteen with bare walls,|2|explain|Louder speech is believed to make speech clearer in every room.
+# doppler|Moving sources|doppler|Compare a siren before and after it passes|Study the shift for light > relativity
+A siren drives past at constant|2|interpret|1=The largest change is believed to be far away.
+A siren comes toward you. What|1|recall|1=The directions are exchanged.
+A 700 Hz siren moves away at|1|calculate|1=The formula for an approaching siren is used.
+A siren circles around you|2|apply|1=Any motion is believed to change the pitch.
+A siren moves to the right|1|interpret|The place with the widest waves is chosen.
+A siren of 700 Hz comes toward|1|calculate|The speed is added in the denominator, which gives 652 Hz.
+A siren rests and sounds at|2|calculate|The formula for a moving source is used, which gives 463 Hz.
+A car horn has 500 Hz while|3|calculate|The true frequency is believed to lie exactly in the middle, at 450 Hz.|Divide the two equations, so that the true frequency cancels.
+An aircraft flies at twice|2|calculate|The tangent is used in place of the sine.
+# record|Hearing and digital sound|digital|Find the false tone of a slow recording again|Store other data as numbers > shannon
+A recorder samples 8,000 times|2|calculate|2=The sampling rate and the tone are added.
+What carries the motion from|1|recall|1=The nerve is believed to begin at the eardrum.
+How can small delays between|1|explain|2=The delay is believed to make the sound louder.
+What sampling rate is needed|1|calculate|1=One sample for each period is believed to be enough.
+What is an alias?|1|recall|2=An alias is taken for an echo.
+Each extra binary digit adds|1|calculate|The number of digits is given for the range.
+The ears are 0.21 m apart.|1|calculate|The delay is believed to be far too short to notice.
+Follow a sound on its way into|1|recall|The bones are believed to lie behind the cochlea.
+A compact disc stores 44,100|1|calculate|Bits and bytes are confused, or the second channel is left out.
+A device samples 10,000 times|2|calculate|A tone above half the sampling rate is believed to vanish.
+Put the steps of a digital|2|explain|The filter is believed to work just as well after sampling.
+The eardrum has an area of|2|calculate|The ratio of the areas is turned around.
+A recorder measures voltages|1|calculate|Eight digits are believed to give eight steps.

@@ -1,0 +1,12 @@
+# idea|The road not taken
+You own an empty shop and open a small bookstore in it. After a year the store has made 12,000. A success? A neighbor would have rented the room for 20,000. By using it yourself you gave up that rent. Seen this way, the bookstore cost you 8,000, though no such bill ever arrived.
+What you give up by choosing one thing is the <strong>opportunity cost</strong>: the value of the <em>best</em> alternative. It exists because time, space and money can be used only once. It is easy to overlook, since nobody sends an invoice for a missed chance.
+It is not a reproach. The bookstore may be worth 8,000 a year to you because you love it. The idea only makes the price visible.
+# example|A worked example
+You have a free evening. You could earn 60 by working, or go to a concert with a free ticket. The concert costs you the 60 you did not earn, even though you paid nothing at the door.
+# try|What does the evening cost?
+You have one free evening and three offers. Set what each is worth to you, after all expenses. Predict the cost of the concert.
+LAB
+# check|A distinction to remember
+Count only the best alternative and not all of them together, since you could have done only one. Money you have already spent and cannot get back is not part of it. That is a sunk cost, and it is the same whatever you choose now.
+? “The software is free, so it costs us nothing.” What is missing?|The hours of the people who install and learn it. They could have spent that time on the next best project.

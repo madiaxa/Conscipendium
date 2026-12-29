@@ -1,0 +1,35 @@
+# characters|Characters of finite abelian groups|characters|Turn the hand of a clock with another character again|Write down the character table of ℤ/2 × ℤ/4 > reptheory#tables
+How many homomorphisms are there from|1|recall|1=Only the trivial character and one more are counted.
+What is the sum of all|1|recall|2=The result for the trivial character is given.
+On the group ℤ/12, the character|2|calculate|The order is given as 12 for every character.
+A clock has 12 hours, and|2|design|k = 4 is chosen, although it gives 3 different values.
+A character of ℤ/4 sends 1|1|calculate|The value at 0 is believed to be 0.
+Prove that the values of a|2|explain|An example on a cyclic group is taken for the general proof.
+# transform|Fourier transform and convolution|convolution|Convolve two short lists again|Multiply two polynomials with a discrete Fourier transform
+What does the Fourier transform do|1|recall|1=Addition is taken for multiplication, as with logarithms.
+Which statements about the Fourier transform|2|judge|The transform is believed to exist only for cyclic groups.
+On ℤ/3, f has the values|2|calculate|The values are multiplied place by place.
+The function f on ℤ/4 has|2|calculate|The arrows are added by their lengths, which gives 2 everywhere.
+On a group with n elements,|1|calculate|The logarithm is taken to base 10 or multiplied by n².
+# continuous|The circle, the line and Poisson summation|poisson|Apply Poisson’s formula to a Gaussian again|Derive the rule for the theta function > zeta#thetaeq
+A continuous function on the circle|2|recall|3=The mean of f is only the coefficient c₀.
+Which function on the real line|1|recall|1=The transform of e^(−∣x∣) is a multiple of a rational function.
+What does the Poisson summation formula|1|recall|1=The sum is confused with the integral.
+Put the steps in order to|2|explain|x = 0 is set before the coefficients are known.
+f(x) = 3 + 2cos(2πx) has|2|calculate|The coefficient 2 of the cosine is taken for c₁, which gives 17.
+A function f on ℝ has|2|recall|f(ax) is believed to have the transform g(ay).
+Poisson’s formula for a wide Gaussian|2|calculate|The factor √100 is left out.
+# duality|Duality and Haar measure|duality|Match groups with their duals again|Find the dual of the rational numbers with the discrete topology
+To which group is the group|1|recall|1=The circle is believed to be its own dual.
+What characterizes the Haar measure of|2|recall|3=Every homeomorphism is believed to preserve the measure.
+A closed subgroup of a locally|2|recall|1=Compactness is believed to pass to the dual.
+Match each group with its Pontryagin|2|recall|The integers and the circle are each matched with themselves.
+What is the Fourier transform of|2|recall|1=The transform of a point mass is given.
+On the positive real numbers with|1|calculate|The interval is shifted by addition, which gives 14.
+With total measure 1 for ℤ₅,|1|calculate|The measure 1/5 is given, for the numbers divisible by 5.
+The functional equation of ζ can|3|recall|The integral over the ideles is formed before the summation formula is available.
+# walks|Random walks on groups|walks|Predict how fast a walk mixes again|Compare the mixing of a walk on ℤ/n for growing n
+A random walk on a finite|2|explain|2=The value at the trivial character is always 1 and decides nothing.
+A walk on ℤ/6 goes one|2|calculate|The absolute value is taken, so the special role of k = 3 is missed.
+A walk on ℤ/6 goes left|3|design|An uneven choice of direction is believed to break the alternation.
+A walk on ℤ/3 moves to|2|calculate|The value is computed as the sum of the lengths, which gives 1.

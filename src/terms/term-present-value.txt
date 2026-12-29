@@ -1,0 +1,13 @@
+# idea|Money now or money later
+Somebody offers you 100 today or 100 in a year. You take it today, and not only out of impatience. You can put it in the bank and have more than 100 in a year. At 5% interest, 100 today and 105 next year are worth the same. So a promise of 105 next year is worth 100 now.
+You can turn this around for every future payment. Ask how much you would have to set aside today to have the sum at the right time. That is its <strong>present value</strong>. For each year of waiting you divide by 1 plus the interest rate:
+= present value = payment / (1 + rate)ʸᵉᵃʳˢ
+With this, payments at different times become comparable. You can add them up, set them against a price and see whether a machine, a house or a bond is worth it.
+# example|A worked example
+At 5% interest a year, 100 today becomes 105 in one year and 110.25 in two. So 110.25 in two years has a present value of 100. A payment of 1,000 in ten years is worth 1,000 / 1.05¹⁰ ≈ 614 today.
+# try|What is the promise worth?
+Predict how much of 1,000 is left if you have to wait 30 years at 5%.
+LAB
+# check|A distinction to remember
+The answer depends strongly on the rate. At 10%, the same 1,000 is worth only about 386. A calculated value cannot be better than the guessed payments and the guessed rate. Discounting reflects waiting and risk. Rising prices are a separate matter, unless the rate includes them.
+? A lottery pays “one million”: 50,000 a year for 20 years. At 5%, what is it worth today?|About 623,000, if the first payment comes after a year. The late payments count for much less than the early ones.

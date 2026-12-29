@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural networks · Conscipendium</title>
+<meta name="description" content="An interactive encyclopedia lesson. Trace a forward pass, build a perceptron, derive backpropagation and train a neural network from scratch in Python.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="#overview"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><button data-action="browse">Computer science</button><i data-icon="right"></i><button data-action="browse">Machine learning</button></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save lesson" title="Save lesson"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Neural networks</h1>
+<p class="lead">A <strong>neural network</strong> is a computational model that learns to map inputs to outputs by adjusting the strengths of connections between simple processing units called <a href="#perceptron">neurons</a>.</p>
+<p>Can a machine learn to light a lamp only when two switches agree? Read an off switch as 0 and an on switch as 1. A training example gives the two switch settings and the answer we want. A prediction is the answer the machine gives before we tell it how well it did. Begin with addition and multiplication. The later sections show how a small change in a number can improve a prediction.</p>
+<p class="note">You need basic algebra. A little programming helps with the Python sections, and the lesson explains derivatives where it needs them. For modern architectures go to <a href="#recurrence">recurrent memory</a> or <a href="#experts">mixtures of experts</a>. If you came to learn <a href="#model-files">how a model is stored and loaded</a> or <a href="#speech-numbers">how models listen and speak</a>, first read <a href="#forward">Forward propagation</a> and <a href="#attention">Transformers and attention</a>. The later parts build on both.</p>
+<p>In the diagram each circle receives numbers and sends a new number onward. A connection carries a multiplier called a weight. With input 2, weight 3 contributes 6 and weight −3 contributes −6. A layer is a group of circles computed at the same stage. Choose Step to advance one stage or Run forward pass to carry the calculation all the way to the output. This first picture illustrates how numbers flow. We will build a smaller switch circuit below.</p>
+
+<div class="hero lab" id="visual">
+<div class="canvas">
+<button class="icon expand" data-action="expand" aria-label="Expand diagram" title="Expand diagram"><i data-icon="expand"></i></button>
+<svg id="net" role="group" aria-label="Fully connected neural network. Select a neuron to inspect its calculation."></svg>
+</div>
+<div class="strip"><button id="play" class="primary"><i data-icon="play"></i>Run forward pass</button><button id="step" title="Advance one layer"><i data-icon="step"></i>Step</button><button id="reset" class="icon" title="Reset network" aria-label="Reset network"><i data-icon="reset"></i></button>
+<div class="legend"><span>Positive weight</span><span>Negative weight</span></div></div>
+<div id="netRead" aria-live="polite" hidden></div>
+</div>
+</section>
+<article>
+<section id="perceptron" data-group="Foundations" data-name="The perceptron">
+<h2>The perceptron</h2>
+<p>There are four input pairs, 00, 01, 10 and 11. AND lights only for 11. OR lights for either switch or both. Exclusive OR, shortened to XOR, lights for exactly one. Agreement reverses XOR. Write these four target answers down before moving the controls.</p>
+<p>Try a point for each switch that is on. Subtract 1.5 from the total and light the lamp if the result is positive. Only two points can clear that cutoff. The constant −1.5 is the bias. If we change it to −0.5, a single point is enough. The same two inputs now implement OR.</p>
+
+<p>Start with a single decision. Two switches control a light. Can you build a neuron that turns the light on only when <em>both</em> switches are on?</p>
+<details><summary>How to use this lesson</summary><p>You need basic algebra. A little programming helps in the second half. If you’re new to calculus, think of a derivative as a local slope. The numerical experiment in <a href="#backprop">Backpropagation</a> shows how to estimate one using subtraction and division.</p><p>Begin with the switches, then trace one prediction on paper. In the <a href="#practice">training lab</a>, watch the same problem being solved by learned weights. Finally, <a href="#code">write the Python version</a> and compare your output. Later parts follow a trained model <a href="#model-files">into a file</a>, <a href="#loading">back into memory</a> and <a href="#speech-numbers">through a conversation</a>. The <a href="#papers">paper walkthrough</a> and <a href="#quiz">knowledge check</a> let you test what carries over to larger models.</p></details>
+<p>A <strong>perceptron</strong> takes a list of numbers, multiplies each by a learned <strong>weight</strong>, adds a constant called the <strong>bias</strong>, and checks whether the result reaches zero. A switch is either 0 or 1. Give each switch a weight of 1 and set the bias to −1.5.</p>
+<div class="eq">z = w₁x₁ + w₂x₂ + b &emsp; ŷ = 𝟙[z ≥ 0]</div>
+<p>Read ŷ (“y hat”) as the prediction. The indicator 𝟙 is 1 when the statement in brackets is true and 0 otherwise. With both switches on, the score is 1 + 1 − 1.5 = 0.5. With just one on, it is −0.5. This implements the Boolean operation <strong>AND</strong>.</p>
+<div class="lab pad" id="gate"><div class="labhead"><h3>Build a logic gate</h3><button class="reset" id="gateReset"><i data-icon="reset"></i>Reset</button></div>
+<p>Choose a target. Move the weights and bias to classify as many corners as possible. Can you get all four for XOR?</p>
+<div class="split"><div><div class="seg" id="gates"><button class="active">AND</button><button>OR</button><button>XOR</button></div>
+<div id="params"></div><button class="secondary" id="learn">Correct one mistake</button><p class="note" id="gateNote" aria-live="polite"></p></div><div>
+<svg id="plane" viewBox="0 0 300 252" role="img" aria-label="Decision boundary and the four switch combinations"></svg><div id="gateScore"></div></div></div></div>
+<h3>What the weights mean</h3>
+<p>Each extra unit of x₁ changes the score by w₁, keeping x₂ fixed. A negative weight pushes the score down as that input rises. The bias is the score at the origin. Geometrically, z = 0 is a <strong>decision boundary</strong>. Its normal vector w points toward increasing scores. Change b and the line slides parallel to itself. Change the direction of w and the line rotates.</p>
+<p>For d inputs, write the weighted sum as a dot product, z = w·x + b = ∑ᵢ wᵢxᵢ + b. A nonzero w divides the space into two half-spaces. The signed perpendicular distance to the boundary is z / ‖w‖₂. Multiplying w and b by the same positive constant changes the score but leaves the decisions unchanged.</p>
+<h3>Learning from mistakes</h3>
+<p>Let y be the desired answer and η (“eta”) a positive step size. For one example, calculate the error e = y − ŷ. The classical perceptron rule for labels in {0, 1} is.[^perceptron]</p>
+<div class="eq">w ← w + η e x &emsp;&emsp; b ← b + η e</div>
+<p>If an example should be on but is off, e = 1. The update increases <em>its</em> score by η(‖x‖² + 1). The extra 1 comes from the bias. The same update can hurt another example, so revisit all the examples. In the lab, choose OR and correct one mistake at a time with η = 0.5.</p>
+<details><summary>Why does training stop for separable data?</summary><p>Append 1 to each input to absorb the bias into the weight vector. Use signs t = 2y − 1. Suppose a unit vector u separates a finite dataset with margin γ &gt; 0, meaning t(u·x) ≥ γ, and ‖x‖ ≤ R. Start w at zero and use unit steps. Each mistake adds tx to w, increasing u·w by at least γ.</p><p>On a mistake t(w·x) ≤ 0. Thus ‖w + tx‖² ≤ ‖w‖² + R². After m mistakes, mγ ≤ u·w ≤ ‖w‖ ≤ R√m. Hence m ≤ (R/γ)². Cycling through all examples eventually yields an error-free pass. Without a separating margin the argument fails.</p></details>
+<h3>Why XOR breaks the model</h3>
+<p>For <strong>exclusive OR</strong> (XOR), the light is on when exactly one switch is on. In the diagram, the two positive corners sit diagonally opposite each other. Try drawing a single straight line with both positives on one side and both negatives on the other.</p>
+<p>There is a short proof. Correctly rejecting (0, 0) and (1, 1) requires b &lt; 0 and w₁ + w₂ + b &lt; 0. Add these inequalities to obtain w₁ + w₂ + 2b &lt; 0. Accepting (1, 0) and (0, 1) requires w₁ + b ≥ 0 and w₂ + b ≥ 0, which imply the opposite. No choice of learning rate can resolve this contradiction.</p>
+</section>
+<section id="layers" data-name="Multilayer networks">
+<h2>Multilayer networks</h2>
+<p>Try giving one helper the OR question and another the AND question. Let the final helper add one point when OR is on and subtract two when AND is on. With a cutoff of half a point, the scores for 00, 01, 10 and 11 are 0, 1, 1 and −1. Exactly one switch wins. The intermediate answers are hidden units because the task gives us only the switches and the target.</p>
+<details><summary>How could the final helper detect agreement instead?</summary><p>Negate the four scores and add 0.5. The results 0.5, −0.5, −0.5 and 1.5 are positive exactly when both switches match. Use a zero cutoff.</p></details>
+
+<p>Give two neurons different jobs. One detects “at least one switch,” the other detects “both switches.” Feed their outputs into a third neuron that accepts the first signal and vetoes the second. The middle computations form a <strong>hidden layer</strong>. Only the input and the desired final answer appear in the training data.</p>
+<div class="eq">s = x₁ + x₂ &emsp; h₁ = 𝟙[s ≥ 1] &emsp; h₂ = 𝟙[s ≥ 2]<br>ŷ = 𝟙[h₁ − 2h₂ − 0.5 ≥ 0]</div>
+<table><thead><tr><th>Input</th><th>h₁ (OR)</th><th>h₂ (AND)</th><th>Final score</th><th>ŷ</th></tr></thead><tbody><tr><td>0, 0</td><td>0</td><td>0</td><td>−0.5</td><td>0</td></tr><tr><td>0, 1</td><td>1</td><td>0</td><td>0.5</td><td>1</td></tr><tr><td>1, 0</td><td>1</td><td>0</td><td>0.5</td><td>1</td></tr><tr><td>1, 1</td><td>1</td><td>1</td><td>−1.5</td><td>0</td></tr></tbody></table>
+<p>Look at the middle columns as new coordinates. The two positive examples now occupy the <em>same</em> point (1, 0). One line can separate it from (0, 0) and (1, 1). This change of coordinates is a <strong>representation</strong>. In a trained network, the parameters that produce it can be discovered from the final error alone.</p>
+<h3>From individual units to matrices</h3>
+<p>A dense layer connects every input to every output. Put one example in each row of X. Put each neuron's weights in a column of W. Entry Zᵢⱼ is the dot product of row i and column j, plus bias bⱼ. The same bias vector is added to every row, an operation called <strong>broadcasting</strong>.</p>
+<div class="eq">A⁽⁰⁾ = X &emsp; Z⁽ˡ⁾ = A⁽ˡ⁻¹⁾W⁽ˡ⁾ + b⁽ˡ⁾ &emsp; A⁽ˡ⁾ = φ⁽ˡ⁾(Z⁽ˡ⁾)</div>
+<p>Superscripts in parentheses label layers. The function φ is an activation. For a batch of B examples, d inputs and h units, X is B × d, W is d × h, b is length h and Z is B × h. Matrix multiplication eliminates the shared inner dimension d by summing over it. Some papers use column vectors and write Wx instead. Transpose the whole equation to switch conventions.</p>
+<div class="lab pad"><h3>Count the parameters</h3><p>Change the widths of a dense network. Each neuron after the input has one bias.</p><div id="widths"></div><div id="count" class="result"></div></div>
+<p>A <strong>multilayer perceptron</strong> (MLP) usually uses continuous activations. It is feedforward when values follow a directed acyclic graph from inputs to outputs. The diagram above has three trainable transformations. Its input column merely holds data.[^mlp]</p>
+</section>
+<section id="activations" data-name="Activation functions">
+<h2>Activation functions</h2>
+<p>Imagine passing a score through a rule that outputs zero for every negative value and leaves positive values unchanged. At inputs −2, 0 and 3 the outputs are 0, 0 and 3. This rule is the rectified linear unit, or ReLU. Its bend matters. Without such a change of slope, stacking weighted sums and offsets still gives just one weighted sum with an offset.</p>
+
+<p>If each layer only multiplies and adds, two layers collapse into one. Expand (XW₁ + b₁)W₂ + b₂ to get X(W₁W₂) + (b₁W₂ + b₂). No number of these affine maps can solve XOR with a single final threshold. A nonlinear activation between them breaks the identity.</p>
+<div class="lab pad"><h3>Explore a neuron's response</h3><p>Compare the output with the slope that will carry the learning signal backward.</p><div class="seg" id="acts"><button>Step</button><button>Sigmoid</button><button class="active">Tanh</button><button>ReLU</button><button>GELU</button></div>
+<svg id="curve" viewBox="0 0 600 220" role="img" aria-label="Activation and tangent at the selected input"></svg><div id="actRange"></div><div class="result" id="actRead"></div></div>
+<ul><li><strong>Step.</strong> A hard threshold has slope zero away from its discontinuity. A derivative gives no useful direction for changing its decision.</li>
+<li><strong>Sigmoid.</strong> σ(z) = 1/(1 + e<sup>−z</sup>) maps a score to (0, 1). Its slope σ(1 − σ) is at most ¼ and tends to zero in either tail. It is useful for binary probabilities.</li>
+<li><strong>Hyperbolic tangent.</strong> tanh(z) = 2σ(2z) − 1 centers the range around zero. Its derivative is 1 − tanh²(z). We will use it in the XOR model.</li>
+<li><strong>Rectified linear unit.</strong> ReLU(z) = max(0, z) has slope 1 on the positive side and 0 on the negative side. We choose 0 at the kink. A unit that stays negative for all data can stop learning.</li>
+<li><strong>Gaussian error linear unit.</strong> GELU(z) = zΦ(z), where Φ is the standard normal cumulative distribution. This smooth gate permits small negative outputs. The plot uses the common tanh approximation.</li></ul>
+<details><summary>How can these simple functions represent curves?</summary><p>On a bounded interval, draw a piecewise linear approximation to a continuous curve. Start with a line a + bx. At each knot t add c max(0, x − t), choosing c to equal the required change in slope. A hidden ReLU layer supplies those bends. Even bx can be written as b[ReLU(x) − ReLU(−x)].</p><p>By uniform continuity on a closed bounded interval, sufficiently fine spacing makes the error as small as desired. This one-dimensional construction illustrates approximation. It says nothing about the training time, number of examples or behavior outside the interval.</p></details>
+</section>
+<section id="forward" data-group="How networks learn" data-name="Forward propagation">
+<h2>Forward propagation</h2>
+<p>Running a network with fixed parameters is called <strong>inference</strong>. A forward pass evaluates its operations in dependency order. During training we also keep the intermediate values needed to differentiate the loss. Trace one example all the way through before writing any loops.</p>
+<h3>One prediction by hand</h3>
+<p>Use the XOR example x = (1, 0), with target y = 1. For clarity this miniature network has just two tanh hidden units. Its first weight matrix has rows (0.5, −0.5) and (0.2, 0.4). Set both hidden biases to zero. The output weights are (1, −1) and the output bias is zero.</p>
+<ol><li><strong>Hidden scores.</strong> Multiply each row of W₁ by the associated input and sum the results. The second row contributes nothing because x₂ = 0. This gives a = (0.5, −0.5).</li>
+<li><strong>Hidden activations.</strong> Apply tanh separately. Now h ≈ (0.462117, −0.462117).</li>
+<li><strong>Output score.</strong> The dot product with (1, −1) gives z ≈ 0.924234. This raw score is a <strong>logit</strong>, the log odds log[p/(1 − p)] for a sigmoid output.</li>
+<li><strong>Probability.</strong> Apply σ(z) to obtain p ≈ 0.7159. At a threshold of 0.5 the predicted class is 1. Keep the probability for training.</li></ol>
+<p>In the <a href="#overview">opening diagram</a>, select an input to change its value or select a hidden neuron to see its dot product. Use Step to follow the computation one layer at a time. That example has two output scores for two mutually exclusive classes. We normalize them jointly using softmax.</p>
+<h3>Choosing an output</h3>
+<table><thead><tr><th>Task</th><th>Output per example</th><th>Typical objective</th></tr></thead><tbody><tr><td>Predict a temperature</td><td>One real number</td><td>Mean squared error</td></tr><tr><td>Is a light on?</td><td>One sigmoid</td><td>Binary cross-entropy</td></tr><tr><td>Which digit from 0 to 9?</td><td>Ten scores, one softmax</td><td>Categorical cross-entropy</td></tr><tr><td>Which tags apply?</td><td>One sigmoid per tag</td><td>Sum of binary losses</td></tr></tbody></table>
+<p>For K mutually exclusive classes, softmax produces pⱼ = exp(zⱼ) / ∑ₖ exp(zₖ). Adding the same constant to every score cancels in the ratio. Subtract the largest score first to prevent overflow. With two classes p₁ = σ(z₁ − z₂), so the logit difference alone is sufficient.</p>
+<div class="lab pad"><h3>Turn scores into probabilities</h3><p>Change a score, then lower the temperature T. The calculation uses softmax(z / T).</p><div id="scores"></div><div id="probs"></div><div class="result" id="ce"></div></div>
+</section>
+<section id="loss" data-name="Loss functions">
+<h2>Loss functions</h2>
+<p>A correct yes or no answer can hide different confidence levels. If the target is one, predictions 0.6 and 0.99 both clear a 0.5 threshold. Squaring the differences gives 0.16 and 0.0001. A loss is the numerical penalty we ask training to reduce. Changing the penalty changes how strongly individual mistakes influence learning.</p>
+
+<p>A <strong>loss</strong> assigns a cost to a prediction given the target. A training objective typically averages this cost over examples, possibly adding a penalty on parameters. Use the same objective when comparing gradients. A sum and a mean differ by the batch size.</p>
+<h3>From likelihood to cross-entropy</h3>
+<p>For a binary label y, a model assigning probability p to class 1 gives the observed label probability p<sup>y</sup>(1 − p)<sup>1−y</sup>. Under a conditional independence assumption, multiply these terms across examples. A logarithm turns the product into a sum. Negating it turns likelihood maximization into loss minimization.</p>
+<div class="eq">ℓ = −y log p − (1 − y) log(1 − p)</div>
+<p>With y = 1 and p ≈ 0.716, the loss is about 0.334 natural log units, or nats. Lowering p to 0.51 leaves the predicted class unchanged but raises the loss to 0.673. At 0.01 the loss exceeds 4.6. Accuracy discards this distinction.</p>
+<p>For multiple classes and a one-hot target vector y, ℓ = −∑ⱼ yⱼ log pⱼ = −log p<sub>true</sub>. For a target distribution q, cross-entropy equals its own entropy plus the Kullback–Leibler divergence D<sub>KL</sub>(q ‖ p). Only the divergence depends on the model when q is fixed.</p>
+<details><summary>Why compute the loss directly from logits?</summary>
+<p>A large positive z can round σ(z) to exactly 1. Computing log(1 − p) then produces negative infinity. Substitute σ(z) algebraically to get log(1 + exp(z)) − yz. For positive z, factor out exp(z) inside the log. Both signs can be handled by one stable expression.</p>
+<pre>loss = max(z, 0) - y*z + log1p(exp(-abs(z)))</pre>
+<p>For many classes use m + log ∑ⱼ exp(zⱼ − m) − z<sub>true</sub>, where m = maxⱼ zⱼ. This is log-sum-exp minus the correct score. Functions that expect logits generally perform this computation internally. Feeding probabilities into such a function effectively normalizes twice.</p></details>
+<h3>Regression and the cost of large errors</h3>
+<p>With loss ½(ŷ − y)² the derivative with respect to ŷ is ŷ − y. The factor ½ simplifies the derivative. Squared error favors the conditional mean and corresponds, up to scaling and constants, to a fixed-variance Gaussian observation model. Absolute error favors a conditional median and gives large residuals less influence.</p>
+</section>
+<section id="backprop" data-name="Backpropagation">
+<h2>Backpropagation</h2>
+<p>Trace a tiny example before using symbols. If one stage triples its input and the next doubles the result, increasing the input by 0.01 increases the first result by 0.03 and the final result by 0.06. The two sensitivities multiply to six. This is the chain rule. When an input influences the answer through two routes, add the signed contributions of both routes.</p>
+
+<p>We have a scalar loss and many parameters. If one weight increases a tiny amount, how much does the loss change? The <strong>partial derivative</strong> gives that local rate with the other parameters fixed. Collect all partial derivatives into a vector called the <strong>gradient</strong>.</p>
+<p>Backpropagation applies the chain rule in reverse order, reusing intermediate derivatives. At a multiplication u = ab, an incoming derivative g = ∂ℓ/∂u sends gb to a and ga to b. At u = a + b, both inputs receive g. If a variable contributes through multiple paths, <strong>add</strong> the contributions. This is reverse-mode automatic differentiation.[^backprop]</p>
+<h3>Work backward through the same example</h3>
+<p>Start at the loss with ∂ℓ/∂ℓ = 1. For sigmoid followed by binary cross-entropy, the first two derivatives simplify considerably.</p>
+<div class="eq">∂ℓ/∂p = −y/p + (1 − y)/(1 − p)<br>∂p/∂z = p(1 − p)<br>∂ℓ/∂z = (∂ℓ/∂p)(∂p/∂z) = p − y</div>
+<p>Call this last scalar δ. For our positive example, δ ≈ −0.2841. Increasing the logit a little would reduce the loss. Let v be the two output weights and c the output bias. Recall that z = h·v + c and h = tanh(a).</p>
+<table><thead><tr><th>Derivative</th><th>Local rule</th><th>Approximate value</th></tr></thead><tbody>
+<tr><td>∂ℓ/∂c</td><td>δ</td><td>−0.2841</td></tr>
+<tr><td>∂ℓ/∂v</td><td>h δ</td><td>(−0.1313, 0.1313)</td></tr>
+<tr><td>∂ℓ/∂h</td><td>v δ</td><td>(−0.2841, 0.2841)</td></tr>
+<tr><td>∂ℓ/∂a</td><td>v δ ⊙ (1 − h²)</td><td>(−0.2234, 0.2234)</td></tr>
+<tr><td>∂ℓ/∂W₁</td><td>xᵀ (∂ℓ/∂a)</td><td>Rows (−0.2234, 0.2234) and (0, 0)</td></tr></tbody></table>
+<p>Here ⊙ means elementwise multiplication. The hidden bias gradient equals ∂ℓ/∂a. The second row of W₁ gets zero gradient for this example because the corresponding switch was off. It may receive a large gradient for another example.</p>
+<div class="lab pad"><h3>Check a derivative numerically</h3><p>Perturb the first hidden weight around 0.5. The other parameters stay fixed. Compare backpropagation with a central difference.</p><div class="eq">g ≈ [L(w + ε) − L(w − ε)] / (2ε)</div><div id="epsilon"></div><div class="result" id="gcRead"></div><p class="note">Try ε near 1, then near 10⁻¹⁵. Large steps measure curvature over a wide interval. Tiny steps subtract nearly identical floating-point numbers.</p></div>
+<h3>One weight, two routes to the answer</h3>
+<p>Suppose a hidden unit sends the same number h to two branches. One returns 3h and the other returns h². The prediction is their sum. At h = 2, the branches return 6 and 4. Before calculating, predict how much the sum changes if h rises by 0.01.</p>
+<p>The first branch adds 0.03. The second adds 2.01² − 2² = 0.0401. The total rises by 0.0701. For an arbitrarily small change the rate is 3 + 2h, which is 7 here. Backpropagation adds the two contributions at the fork. Following just the last branch would give 4. Multiplying the two rates would give 12. Multiplication belongs to successive operations along one route.</p>
+<p>Now suppose h = wx with x = 2 and w = 1. The target is 9 and the loss is half the squared error. Our prediction is 10, so the rate of change of loss with prediction is 10 − 9 = 1. The gradient for w is 1 × 7 × 2 = 14. A step of size 0.001 changes w to 0.986. That gives h = 1.972, prediction 9.804784 and loss about 0.324, down from 0.5.</p>
+<details><summary><span>Would a step ten times as large do ten times as well?</span></summary><p>It sets w to 0.86, h to 1.72 and the prediction to 8.1184. The loss is about 0.389. The larger step overshot the target and helped less. The gradient describes the slope here. It cannot tell us how far the slope continues.</p></details>
+<h3>The batched algorithm</h3>
+<p>Let A be the previous layer’s B × d activations, W a d × h matrix, Z = AW + b, and D = ∂L/∂Z of shape B × h. Each row of D describes how the loss changes with that row of scores. For mean cross-entropy with a sigmoid or a softmax and normalized targets, initialize the output D as (P − Y)/B.</p>
+<div class="eq">∂L/∂W = AᵀD &emsp; ∂L/∂b = ∑ᵢ D[i, :]<br>∂L/∂A = DWᵀ &emsp; D<sub>previous</sub> = (DWᵀ) ⊙ φ′(Z<sub>previous</sub>)</div>
+<p>Read AᵀD entry by entry. Weight Wₖⱼ contributes Aᵢₖ to the derivative of Zᵢⱼ for every example i, so its total derivative is ∑ᵢ AᵢₖDᵢⱼ. For a bias, the local derivative is always 1. Reversing a broadcast therefore means summing over the broadcast dimension.</p>
+<ol><li>Cache the activations and any scores needed for derivatives during the forward pass.</li><li>Initialize D at the output. Include the mean factor exactly once.</li><li>Walk the layers backward. Store dW and db before passing the derivative through Wᵀ and the preceding activation.</li><li>Once gradients are complete, let an optimizer update the parameters. Reusing an already updated W would differentiate a different computation.</li></ol>
+<details><summary>Derive the softmax gradient and interpret a Jacobian</summary><p>The Jacobian J of a vector function contains one derivative per output-input pair. For softmax, Jᵢⱼ = pᵢ(𝟙[i = j] − pⱼ). The diagonal reflects the effect of raising a class’s own score. Off-diagonal entries are negative because classes compete for the same probability mass.</p><p>Multiplying by the upstream derivative −yᵢ/pᵢ and summing over i gives −yⱼ + pⱼ∑ᵢ yᵢ = pⱼ − yⱼ. This is a vector–Jacobian product. You need no K × K array. With temperature T, differentiating with respect to the unscaled logits introduces an additional 1/T.</p></details>
+<details><summary>What does backpropagation cost?</summary><p>A dense B × d by d × h product requires order Bdh arithmetic operations. Backward propagation uses two products of the same order, plus elementwise work. Numerical differentiation by central differences instead needs two forward evaluations per parameter. Reverse mode is particularly efficient for a scalar loss with many inputs.</p><p>Caching each layer’s activations costs memory proportional to the batch size times the sum of layer widths, in addition to parameters, gradients and optimizer state. Activation checkpointing saves selected intermediates and recomputes others during the backward pass.</p></details>
+</section>
+<section id="optimization" data-name="Gradient descent">
+<h2>Gradient descent</h2>
+<p>Suppose the penalty is (w − 3)². At w = 1 the penalty is 4 and the slope is −4. A negative slope means a small step right reduces the penalty. Subtract 0.1 times that slope to get 1.4, where the penalty is 2.56. A step multiplier of 2 would jump to 9 and raise the penalty to 36. The multiplier is the learning rate.</p>
+
+<p>Backpropagation supplies derivatives. An <strong>optimizer</strong> uses them to choose a step. Collect the parameters in θ and write the gradient as g. Gradient descent uses θ<sub>new</sub> = θ − ηg. In our example the first weight becomes approximately 0.5 − 0.1(−0.2234) = 0.52234 at learning rate 0.1.</p>
+<p>Why subtract? Locally, L(θ + Δ) ≈ L(θ) + g·Δ. Choosing Δ = −ηg predicts a loss change of −η‖g‖². This approximation deteriorates over large steps. For the simple bowl L(w) = ½kw² with k &gt; 0, each step multiplies w by (1 − ηk). Convergence from a nonzero start requires 0 &lt; ηk &lt; 2. Strong curvature limits the safe step size.</p>
+<h3>Batches and epochs</h3>
+<p>An <strong>epoch</strong> is one pass through the training set. Full-batch descent computes one gradient per epoch. Stochastic gradient descent (SGD) uses one example or a small batch per step. With 1,000 examples and batches of 64, keeping the last 40 examples gives 16 updates per epoch. Shuffle training examples between epochs when their order has no meaning.</p>
+<h3>Momentum and Adam</h3>
+<p>Momentum preserves part of previous updates. One convention uses u ← βu + g followed by θ ← θ − ηu. Persistent gradients reinforce each other and alternating components partly cancel. A variant scales g by 1 − β, changing the effective learning rate.</p>
+<p><strong>Adam</strong> maintains exponential averages of the gradient and its elementwise square. Begin with m = v = 0 and count updates t starting at 1.[^adam]</p>
+<div class="eq">m ← β₁m + (1 − β₁)g &emsp; v ← β₂v + (1 − β₂)g²<br>m̂ = m/(1 − β₁<sup>t</sup>) &emsp; v̂ = v/(1 − β₂<sup>t</sup>)<br>θ ← θ − η m̂ / (√v̂ + ε)</div>
+<p>Bias correction compensates for the initial zeros. The denominator scales each coordinate by a typical recent gradient magnitude. Common starting values are β₁ = 0.9, β₂ = 0.999 and ε = 10⁻⁸. The learning rate still needs tuning. In AdamW, weight decay shrinks weights separately from this adaptive scaling.</p>
+<details><summary>Why can a deep network be hard to train?</summary><p>Each backward step multiplies by a weight matrix and local slopes. Repeated contraction can erase a signal, while repeated expansion can amplify it. For a sigmoid chain with scalar unit weights the derivative shrinks at least as fast as (¼) raised to the number of sigmoid layers.</p><p>Inspect activation and gradient norms by layer. Standardize input features using training statistics, initialize carefully, and consider residual connections. For an exploding global gradient, clipping uses g ← g min(1, c/‖g‖) for nonzero g and threshold c. Clipping alone cannot restore vanished gradients.</p></details>
+</section>
+<section id="practice" data-group="In practice" data-name="Train a network">
+<h2>Train a network</h2>
+<p>Return to the four combinations of switch positions. This time give the network no instructions about OR or AND. Use two inputs, four tanh hidden units and one sigmoid output. There are 8 input weights, 4 hidden biases, 4 output weights and 1 output bias. Each update averages the four gradients.</p>
+<div class="lab pad" id="trainer">
+<div class="labhead"><h3>XOR training lab</h3><button class="reset" id="restart"><i data-icon="reset"></i>Reset</button></div>
+<div class="grid2"><div id="lr"></div><div id="startSeed"></div></div>
+<div class="run"><button id="train" class="primary">Train 1,000 steps</button><button class="secondary" id="once">Single step</button><button class="secondary" id="hundred">+100 steps</button></div>
+<div class="stats" id="stats"></div>
+<div class="split"><div><h4>Predicted probability</h4><canvas id="field" width="420" height="420" role="img" aria-label="Learned probability across two input dimensions"></canvas><div class="scale">0 <b></b> 1</div></div>
+<div><h4>Mean loss by step</h4><svg id="history" viewBox="0 0 330 185" role="img" aria-label="Cross-entropy over training"></svg>
+<table><thead><tr><th>Input</th><th>Target</th><th>p</th><th>Class</th></tr></thead><tbody id="predictions"></tbody></table></div></div>
+<p class="note">The horizontal axis is x₁ and the vertical axis is x₂. Each circle shows a training label. The background shows the model’s probability for class 1. Changing the seed restarts the run.</p>
+<details><summary>Inspect all 17 parameters and gradients</summary><table><thead><tr><th>Parameter</th><th>Value</th><th>Gradient</th></tr></thead><tbody id="parameters"></tbody></table></details></div>
+<h3>Three experiments to run</h3>
+<ol><li>Use seed 1 and η = 0.5. Step once, then train. Watch the class predictions after they all become correct. Why does the loss keep falling?</li>
+<li>Reset, reduce η to 0.01 and train for the same number of updates. Compare progress per step. Then raise η during training and see how the loss responds.</li>
+<li>Change the seed and repeat. Compare the colors between the four training points. Which of those intermediate predictions were actually constrained by labels?</li></ol>
+<p>Perfect classification only states that each probability falls on the correct side of 0.5. Cross-entropy rewards further increases in probability assigned to the true label. Infinitely many functions match the four labels. The surface in between reflects the architecture, initialization and optimizer.</p>
+</section>
+<section id="code" data-name="Build from scratch">
+<h2>Build from scratch</h2>
+<p>Recreate the lab in Python 3 with the standard library. Save the program as <code>network.py</code> and run <code>python3 network.py</code> from its directory. No packages, dataset downloads or graphics processor are required.</p>
+<h3>Implementation checklist</h3>
+<ol><li>Represent the 17 parameters by a flat list. The first eight slots store W₁ row by row. The next four store b₁, then four for W₂ and one for b₂.</li>
+<li>Write <code>forward</code> first. Return h, z and p so you can reuse h in the backward pass and z for stable loss evaluation.</li>
+<li>Start each batch with a zero-filled gradient list. Compute one example at a time and accumulate into the same slots. Divide δ by the batch size once.</li>
+<li>Before training, perturb each parameter in both directions. Compare all 17 finite differences with the analytic gradients. Repeat after training.</li>
+<li>Update the whole list together. A fixed sine sequence makes the demonstration reproducible across Python and JavaScript. For larger models use the initialization rules in the next section.</li></ol>
+<div class="lab" id="codeLab"><div class="labhead"><strong>network.py</strong><div class="run"><button id="copyCode"><i data-icon="copy"></i>Copy</button><a class="secondary" id="download" href="#python" download="network.py"><i data-icon="download"></i>Download</a></div></div><pre tabindex="0" id="python">__PYTHON__</pre></div>
+<h3>Check your result</h3>
+<p>At the default settings, expect these losses and probabilities, allowing for small floating-point differences. Compare the first loss before debugging later steps.</p>
+<pre>Step    0   loss 0.920707
+Step  200   loss 0.158536
+Step 1000   loss 0.005263
+
+(0, 0)   target 0   p 0.00145
+(0, 1)   target 1   p 0.99423
+(1, 0)   target 1   p 0.99393
+(1, 1)   target 0   p 0.00770</pre>
+<details><summary>Debug a run that does not match</summary><ul><li><strong>Initial loss differs.</strong> Verify the parameter order, seed, tanh and bias slots. Print each hidden activation.</li><li><strong>Gradient check fails.</strong> Compare individual indices. A factor of four suggests batch averaging. A sign flip suggests reversing target and prediction. A failure confined to the first layer suggests a missing tanh derivative or an incorrect transpose.</li><li><strong>Loss stays near 0.693.</strong> A constant probability of ½ gives log 2. Check for identical hidden units, zero output weights paired with zero hidden activations, or tiny steps.</li><li><strong>NaN or infinity.</strong> Inspect logits before computing loss, use stable formulas, verify finite inputs and lower the learning rate.</li></ul></details>
+<details><summary>Extension exercise · Replace tanh with ReLU</summary><p>Define <code>h[j] = max(0.0, a[j])</code> in the forward pass. Replace the backward line with <code>da = dh if h[j] &gt; 0 else 0.0</code>. A central difference can straddle the kink at zero. For the derivative test, move hidden biases slightly away from zero and check that no perturbed score crosses it. Try several initializations. A unit that never turns on gets no gradient from the data.</p></details>
+</section>
+<section id="generalization" data-name="Generalization">
+<h2>Generalization</h2>
+<p>Suppose you train a handwriting reader on one person’s pages and test on photographs of those very same pages. It may recognize the paper or lighting. If your goal is reading new writers, reserve entire writers for the final test. The ability to succeed on genuinely new examples is generalization. Choosing settings after seeing the final scores makes those examples part of development.</p>
+
+<p>XOR is a complete truth table. It tests whether an implementation can fit four points. To estimate how a model behaves on new inputs, we need a separate experiment with unseen examples.</p>
+<h3>A model that learns the photographer</h3>
+<p>Suppose you photograph each of 60 plants from ten angles. A random split of the 600 photographs can put the same plant and the same pot on both sides. A network that recognizes a scratch on a pot could do well without recognizing the leaf. Its score answers a question about another picture of a familiar plant.</p>
+<p>For a new plant in the same greenhouse, assign whole plants to groups first. For example, use 40 plants to fit weights, ten to choose settings and ten for the final check. Keep every view and every cropped copy with its plant. For an unfamiliar greenhouse, hold out whole greenhouses instead. With only one greenhouse you cannot measure that kind of transfer.</p>
+<p>Record a simple comparison too. Predict from a crop of the pot alone, then from a leaf with the pot hidden. If the pot works well, vary the pots and photograph the plants again. Changing the background can test an explanation that an accuracy score alone cannot settle. See <a href="teaching-machines-to-classify.html#networks">how to check the probabilities as well</a>.</p>
+<h3>Design a fair experiment</h3>
+<p>Sample independent points (u, v) uniformly from [−1, 1]². Label points inside a circle of radius 0.6 as 1. Flip 5% of labels at random. This creates a nonlinear boundary and irreducible label noise. Keep the flips independent of the inputs.</p>
+<pre>from random import Random
+rng = Random(42)
+def point():
+    u, v = rng.uniform(-1, 1), rng.uniform(-1, 1)
+    inside = u*u + v*v &lt; 0.36
+    return (u, v), int(inside != (rng.random() &lt; 0.05))
+
+fit = [point() for _ in range(512)]
+valid = [point() for _ in range(256)]
+test = [point() for _ in range(1024)]</pre>
+<p>Replace the final main block of the program with the code above followed by the loop below. Keep the checkpoint with the smallest validation loss. Evaluate the reserved test set once after selection.</p>
+<pre>theta = initialize()
+best_loss = float("inf")
+for epoch in range(200):
+    rng.shuffle(fit)
+    for k in range(0, len(fit), 32):
+        _, g = loss_and_grad(theta, fit[k:k+32])
+        theta = [w - 0.2*d for w,d in zip(theta,g)]
+    val = loss_and_grad(theta, valid)[0]
+    if val &lt; best_loss:
+        best_loss, best = val, theta.copy()
+
+def accuracy(model, data):
+    return sum((forward(model,x)[2] &gt;= 0.5) == y
+               for x,y in data) / len(data)
+
+print("Validation loss", best_loss)
+print("Test accuracy", accuracy(best, test))</pre>
+<p>In a reference run with these settings, the validation loss was 0.259. The selected checkpoint classified 89.9% of the 1,024 test examples correctly. Always predicting 0 gave 67.1%. These are results for one particular split and training run.</p><p>The clean rule is correct in expectation 95% of the time against noisy labels. This is an expected ceiling for independent predictions, so a finite test sample may land above or below 95%. Always compare with a constant-class baseline. The circle covers only π(0.6)²/4 ≈ 28% of the square before label noise.</p>
+<h3>Recognize underfitting and overfitting</h3>
+<p>If both training and validation losses are high, verify the computation, train longer, or add capacity. If training loss falls while validation loss rises persistently, the model may be fitting idiosyncrasies of the training data. Keep the best validation checkpoint, gather more diverse data or add regularization.[^regularization]</p>
+<ul><li><strong>Initialization.</strong> Identical hidden units with identical outgoing weights receive identical gradients. Break symmetry. For a tanh layer, Xavier initialization uses variance 2/(fan-in + fan-out). For a ReLU layer, He initialization commonly uses variance 2/fan-in. Fan-in and fan-out count inputs and outputs per dense unit.[^glorot][^he-init]</li>
+<li><strong>L2 regularization.</strong> Add λ‖W‖²/2 to the objective, contributing λW to its gradient. With plain SGD this multiplies weights by 1 − ηλ before subtracting the data gradient.</li>
+<li><strong>Dropout.</strong> During training, independently keep each activation with probability q and scale survivors by 1/q to preserve the expected value. Disable this randomness at ordinary inference.</li>
+<li><strong>Leakage.</strong> Fit transformations such as means and standard deviations on training data alone. Keep examples from the same subject together when evaluating performance on new subjects. Forecasting generally needs chronological splits.</li></ul>
+<details><summary>Choose metrics for rare classes</summary><p>If only 1% of cases are positive, always predicting negative yields 99% accuracy with zero recall. Precision = TP/(TP + FP) asks what fraction of predicted positives are correct. Recall = TP/(TP + FN) asks what fraction of actual positives were detected. TP, FP and FN are true positives, false positives and false negatives.</p><p>Choose a decision threshold on validation data according to the costs of errors. Also check calibration. Among predictions near 0.8, the observed positive fraction should be near 0.8 if they are well calibrated. Performance can shift when deployment data differ from training data.</p></details>
+</section>
+<section id="architectures" data-group="Beyond the basics" data-name="Modern architectures">
+<h2>Modern architectures</h2>
+<p>The same forward pass, scalar loss and reverse chain rule apply to much larger networks. What changes is which inputs interact, which weights are shared, and how information travels over long distances.</p>
+<h3>Convolutional networks and shared filters</h3>
+<p>Take a photograph of a handwritten seven. A short horizontal stroke can occur near the top left of one photograph and near the center of another. A fully connected layer can learn those two cases separately. A <strong>convolutional layer</strong> makes a stronger assumption. If a patch of the photograph matters here, look for that same patch everywhere. The adjustable numbers that perform one search form a <strong>filter</strong>, also called a kernel.</p>
+<p>Start with a single row of brightness measurements [2, 5, 4, 1]. Lay three weights [−1, 0, 1] across the first three values. Multiply aligned entries, add them and add a bias, here zero. Slide one place and reuse the same weights. Most learning libraries call this convolution even though the unflipped operation is cross-correlation.[^convnets]</p>
+<div class="eq">Left patch [2, 5, 4] gives −2 + 0 + 4 = 2<br>Right patch [5, 4, 1] gives −5 + 0 + 1 = −4</div>
+<p>The two results form a <strong>feature map</strong>. This filter detects direction. A larger value on the right gives a positive response. Adding ten to every input leaves both responses unchanged because the weights sum to zero. Applying a rectifier gives [2, 0]. If we also need the opposite edge direction, we can train another filter with opposite signs. Learned filters can come to represent many other local patterns.</p>
+<h3>The gradient of a shared weight</h3>
+<p>Suppose the loss derivatives with respect to the two outputs before rectification are 3 and −2. The first weight multiplies 2 in the first patch and 5 in the second. Its derivative is 3 × 2 − 2 × 5 = −4. The second and third weights receive 3 × 5 − 2 × 4 = 7 and 3 × 4 − 2 × 1 = 10. The bias contributes once to each output, so its derivative is 3 − 2 = 1. One gradient step with rate 0.01 moves the first weight from −1 to −0.96.</p>
+<p>An input can also appear twice. The brightness 5 multiplies the middle weight 0 in the first patch and the left weight −1 in the second. The derivative reaching that input is 3 × 0 + (−2) × (−1) = 2. If an earlier layer produced those brightness values, this is the signal that trains it. The calculation explains why overlapping patches require accumulation during the backward pass.</p>
+<h3>Channels, borders and the size of a feature</h3>
+<p>A color pixel usually has three numbers, one per <strong>channel</strong>. A conventional 3 × 3 filter looks at nine positions and three channels per position, then sums all 27 products to give one number. Sixteen filters each with one bias have (27 + 1) × 16 = 448 parameters. The output has sixteen channels. A second 3 × 3 filter that uses all of them now needs 144 weights before its bias. A 1 × 1 filter can mix those sixteen channels at one pixel without looking at a neighbor.</p>
+<p>A <strong>stride</strong> of two moves the window two pixels at a time. <strong>Padding</strong> adds a border, often zeros, so more windows fit. With input length n and p extra pixels on either side, the last valid start for a width k filter is n + 2p − k measured from the padded left edge. Count the allowed starts 0, s, 2s and so on. This gives the <a href="https://arxiv.org/abs/1603.07285">output size</a> at stride s and ordinary adjacent filter positions.</p>
+<div class="eq">Output length = ⌊(n + 2p − k) / s⌋ + 1</div>
+<p>Use the formula separately in both directions. On a 32 × 32 image with p = 1, s = 2 and k = 3 the side becomes 16. There are 16 × 16 × 16 = 4,096 output values for the sixteen filters. Producing them uses 110,592 multiplications, even though only 432 distinct filter weights participate. Parameter count measures how much there is to learn. Computation also depends on the number of places where we apply it.</p>
+<p>The <strong>receptive field</strong> of one output is the region of the original input that could influence it. Two width-three filters with stride one cover five original positions. If the first layer strides by two, adjacent outputs are two input positions apart. A second width-three filter sees three overlapping regions beginning at 0, 2 and 4. Their union covers positions 0 through 6.</p>
+<div class="lab pad"><h3>Design a two-layer camera</h3><p>Use a 32 × 32 RGB image. Both layers produce sixteen channels and have a one-pixel border of zeros. The second uses a 3 × 3 filter with stride one. Predict what doubling the first stride does to the first layer’s weights, arithmetic and the final receptive field.</p><div id="nnConv"></div><div id="nnConvRead" class="valueBox" role="status"></div></div>
+<p><strong>Pooling</strong> summarizes a small region by its largest value or its average. A max pool over [2, 7, 3, 1] returns 7. In the backward pass only the winning input gets the incoming derivative when there is a unique maximum. An average pool returns 3.25 and gives one quarter of the derivative to each input. Either can reduce resolution. Moving a stroke across a window boundary can change the result abruptly.</p>
+<p>A stride-one convolution away from the borders has a useful property. Moving the picture one pixel moves its responses one pixel too. This is <strong>equivariance</strong>. If averaging a map over all its positions leaves a classification unchanged when the object moves, that is <strong>invariance</strong> for that move. The distinction matters. A digit reader might welcome invariance. A program placing a box around a pedestrian needs to know where the object moved.</p>
+<details><summary>How would you detect a one-pixel registration mistake?</summary><p>Place one bright pixel well away from the edge in an otherwise black image. Shift it one column and compare the two feature maps. In a stride-one layer the response should shift one column. Repeat with stride two. An offset of one can move the pixel to a different part of each sampled patch. Try two pixels before concluding the filter is broken.</p></details>
+</section>
+<section id="recurrence" data-name="Memory through time">
+<h2>Memory through time</h2>
+<p>A microphone records a sequence of pressures. The meaning of a sound can depend on the sounds before it. Instead of reserving one input wire for every moment in a recording, a <strong>recurrent neural network</strong> applies the same cell each time a new measurement arrives. It carries a list of numbers called the <strong>hidden state</strong>. The state belongs to a particular recording. The weights are shared across recordings.[^rnn]</p>
+<div class="eq">hₜ = tanh(xₜWₓ + hₜ₋₁Wₕ + b)</div>
+<p>The subscript t means the current step. xₜ is the current input, Wₓ transforms it and Wₕ transforms the previous state. Add a bias b and apply tanh separately to each coordinate to keep it between −1 and 1. With three input features and five state features the two matrices have shapes 3 × 5 and 5 × 5. Together with five biases that is 45 parameters whether there are ten steps or a thousand. A separate readout might predict a label at the end or a next value at every step.</p>
+<h3>One weight used three times</h3>
+<p>To see the arithmetic, temporarily remove tanh, use one number for the state, and set hₜ = whₜ₋₁ + xₜ. Start at zero, take w = 0.5 and read 2, 0, 1. The states are 2, 1 and 1.5. If the desired final output is 2, the half squared loss is 0.125. Which way should w move?</p>
+<p>Draw the cell once for each step and join the states. This drawing is the <strong>unrolled</strong> network. The derivative of the final loss with respect to the final state is 1.5 − 2 = −0.5. A step backward multiplies that by w. At each use of w multiply the local state derivative by the preceding state to find that use’s contribution.</p>
+<div class="tableView" role="region" tabindex="0" aria-label="Backward pass through three time steps"><table><thead><tr><th>Step</th><th>Previous state</th><th>Derivative reaching state</th><th>Contribution to weight</th></tr></thead><tbody><tr><td>3</td><td>1</td><td>−0.5</td><td>−0.5</td></tr><tr><td>2</td><td>2</td><td>−0.25</td><td>−0.5</td></tr><tr><td>1</td><td>0</td><td>−0.125</td><td>0</td></tr></tbody></table></div>
+<p>The same weight owns all three contributions. Their sum is −1. A step of size 0.1 raises w to 0.6. The last output becomes 2 × 0.6² + 1 = 1.72, closer to 2. Updating w after each row would mix three different networks into a supposedly single derivative. Accumulate first. This use of the chain rule is <strong>backpropagation through time</strong>.</p>
+<h3>Why long memories are difficult to train</h3>
+<p>In the linear cell an early input’s influence after twenty more steps is w²⁰. At w = 0.5 less than a millionth remains. At w = 2 it grows to over a million. A tanh cell adds another factor at each step, 1 − hₜ², which can be very small near saturation. With several coordinates the corresponding factors are matrices of partial derivatives called Jacobians. They can amplify some directions and suppress others.</p>
+<p>A common response to an exploding gradient is to <strong>clip</strong> its length. A gradient (6, 8) has length 10. A limit of 5 scales both entries by half, giving (3, 4) and preserving direction. Clipping cannot recover a signal that has already faded to zero. Truncating the backward pass to blocks of 100 steps allows state to cross a block boundary while cutting the gradient there. A fact can still influence a later prediction even when that prediction can no longer directly train the earlier write.</p>
+<h3>Learn when to write and when to read</h3>
+<p>A long short-term memory cell, or <strong>LSTM</strong>, carries a second state c. Three gates are vectors of numbers between zero and one. Each gate uses a learned transformation of the current input and previous hidden state followed by a sigmoid. The candidate g usually uses tanh. The symbol ⊙ means multiply corresponding entries.</p>
+<div class="eq">cₜ = fₜ ⊙ cₜ₋₁ + iₜ ⊙ gₜ<br>hₜ = oₜ ⊙ tanh(cₜ)</div>
+<p>Read f as the fraction of the old cell to keep, i as the fraction of the candidate to write and o as the fraction of the exposed signal to send onward. If c starts at 0.8, f = 0.95, i = 0.1 and g = −0.4, the new cell is 0.76 − 0.04 = 0.72. With o = 0.5 the hidden output is about 0.308. Closing the output gate can hide the cell’s contents without erasing them.</p>
+<p>The direct derivative along the cell connection is f when the gates and candidate are held fixed. Even 0.99 repeated a hundred times leaves about 0.366. Additional paths through the gates also contribute. Gating gives the network a way to learn retention. It offers no guarantee of perfect recall. Follow the <a href="optimizing-neural-networks.html#recurrent">recurrent language model</a> example to compare state size and long-distance recall.</p>
+<details><summary>When should a speech recognizer clear its state?</summary><p>Keep the state when a recording is split only to fit a buffer. Clear it for an unrelated recording unless the task explicitly links the two. For padded batches use a mask so an artificial silent tail cannot change the recorded final state. A bidirectional network reads both forward and backward, so it also needs access to later sounds before producing the same answer as an offline pass.</p></details>
+</section>
+<section id="residual" data-name="Residuals and normalization">
+<h2>Residual connections and normalization</h2>
+<p>Suppose a useful feature already represents the brightness of a patch. The next layer needs to subtract a small estimate of glare. It could reconstruct the entire brightness, or it could predict just a correction. A <strong>residual block</strong> adds that correction to its input. With x = (3, 1) and F(x) = (−0.2, 0.1) the output is (2.8, 1.1). Setting F to zero recovers the original exactly.[^resnet]</p>
+<div class="eq">y = x + F(x) &emsp; Derivative of y with respect to x = I + J<sub>F</sub></div>
+<p>The identity matrix I sends a copy of the incoming gradient down the direct path. The other path sends the derivative through the correction. They add just as the contributions of a shared filter did. If a scalar correction has slope −1, the two paths cancel. A shortcut helps gradients travel through depth but does not rule out cancellation. If a block changes the number of features, the direct path may need a projection to make the shapes agree.</p>
+<h3>Choosing which values to normalize</h3>
+<p>For <strong>layer normalization</strong>, take one token’s features [1, 3, 5]. The mean is 3. The variance, the average squared distance from 3, is 8/3. Subtract 3 and divide by the square root of the variance plus a small positive ε. Ignoring ε here gives [−1.225, 0, 1.225]. Each coordinate can then learn a scale γ and an offset β. If every entry is the same, ε prevents a division by zero.[^layernorm]</p>
+<div class="eq">normalized output = γ ⊙ (x − mean) / √(variance + ε) + β</div>
+<p>Adding 100 to all three entries gives the same centered values. If the overall level matters, a path around this operation can preserve it. In a pre-normalized block y = x + F(LN(x)), normalization changes what the correction sees while the original x travels along the direct path.</p>
+<p><strong>Batch normalization</strong> usually takes a different slice through the data. For one feature it pools observations from the batch, and often spatial positions in an image. During ordinary evaluation it uses running statistics collected during training. If a prediction changes when you put an unrelated example beside it, check whether the model is still in training mode. Layer normalization across each individual token has no such dependency on its neighbors in the batch.</p>
+</section>
+<section id="attention" data-name="Transformers &amp; attention">
+<h2>Transformers and attention</h2>
+<p>A token is a piece of input such as a word or part of one. An embedding assigns it a learned list of numbers. In one attention calculation the current position sends a request, the query. Each available position offers a description, the key, and information to pass along, the value. A closer query–key match can receive a larger share of the result.</p>
+<p>If two positions receive weights 0.75 and 0.25 and their values in one column are 4 and 12, the output in that column is 0.75 × 4 + 0.25 × 12 = 6. Repeat for each column. A large weight alone does not tell you what information the value carried.</p>
+
+<p>In the phrase “the keys to the cabinet are missing,” the verb agrees with “keys.” How can a token draw on the right earlier information? <strong>Self-attention</strong> computes a data-dependent mixture of token representations. The matrices that produce the mixture are learned during training. The mixture itself is computed anew for each sequence.</p>
+<p>Convert token IDs into rows of an embedding table and supply position information. For a sequence of T tokens with d features each, stack the vectors in X of shape T × d. Three projections form queries Q = XW<sub>Q</sub>, keys K = XW<sub>K</sub> and values V = XW<sub>V</sub>. A query scores each key, then those scores determine how much of each value to collect.[^attention]</p>
+<div class="eq">Attention(Q, K, V) = softmax((QKᵀ)/√dₖ + M) V</div>
+<ol><li>With Q and K of shape T × dₖ, the product QKᵀ is T × T. Entry (i, j) scores how much query i matches key j.</li><li>Under an independent, zero-mean, unit-variance approximation, the dot product has variance dₖ. Dividing by √dₖ keeps scores from growing solely because of dimension.</li><li>For causal prediction set Mᵢⱼ to −∞ when j &gt; i, otherwise zero. A row-wise softmax then gives future positions zero probability.</li><li>Multiplying by V of shape T × dᵥ returns one weighted average of values per query, shape T × dᵥ.</li></ol>
+<div class="lab pad"><h3>Compute one attention head</h3><p>Choose a query in a toy sequence. The two-dimensional queries and keys below are hand-picked. Each value is a scalar so you can check the sum.</p>
+<div class="seg" id="tokens"><button>rain</button><button class="active">fills</button><button>rivers</button></div>
+<label class="check"><input id="mask" type="checkbox" checked> Causal mask</label><div id="attn"></div></div>
+<h3>From one head to language modeling</h3>
+<p>Multi-head attention uses several sets of projections. Concatenate their outputs and project back to width d. A common pre-normalized decoder block computes U = X + AttentionBlock(LN(X)), then Y = U + MLP(LN(U)). The MLP applies the same nonlinear network separately to every token. Attention mixes tokens, while this MLP mixes features.</p>
+<p>A vocabulary projection produces one logit per possible next token. For a training sequence [A, B, C, D], inputs [A, B, C] predict targets [B, C, D]. The causal mask allows parallel training without seeing future targets. At generation time, sample or select one token, append it and repeat. Caching earlier keys and values saves repeated projection work.</p>
+<details><summary>Calculate cost and perplexity</summary><p>For one full attention head the score product costs order T²dₖ operations. Explicitly storing its matrix takes T² entries. Doubling sequence length quadruples the number of pairs. Implementations can tile the computation to reduce working memory without changing the mathematical result.</p><p>Perplexity is exp(mean next-token negative log likelihood) when natural logs are used. A loss of log 4 gives perplexity 4. Compare models on the same data with the same tokenization and masking. Different definitions of a token change the unit of measurement.</p></details>
+<h3>How embeddings acquire meaning</h3>
+<p>Suppose a vocabulary assigns the IDs 4 to “river,” 5 to “staple” and 91 to “stream.” Numerical distance between those IDs has no linguistic meaning. The embedding table uses an ID as a row address. If its shape is 10,000 × 64, the input lookup returns 64 features and the table contains 640,000 trainable numbers. Looking up the same ID twice creates two paths back to the same row. Its gradient receives both contributions.</p>
+<p>To see why two rows might become similar, imagine that either “river” or “stream” often helps the model predict “bank.” If similar updates lower both losses, useful directions in the two vectors may align. Contexts differ as well. A video stream can pause. The embedding row for “stream” starts the same in both cases, while attention and the following networks can produce different <strong>contextual representations</strong> at the two positions.</p>
+<p>The order of the pieces matters. Swapping the roles in “dogs chase cats” changes the meaning. Without information about order, an unrestricted attention head sees a collection of key and value pairs. Reordering the pairs together leaves a fixed query’s weighted sum unchanged. A model can add a vector for each position or rotate query and key coordinates by angles that depend on position. In the rotation approach, the angle difference between a query and key depends on their separation. A causal mask adds a separate constraint on who can read whom.</p>
+<h3>From one row of scores to a training signal</h3>
+<p>Take the last query in a three-token sequence. Suppose the scaled scores are [0, ln 2, 0]. Exponentiating gives [1, 2, 1]. Dividing by four gives attention weights [0.25, 0.5, 0.25]. With values [8, 0, 4] the answer is 3. The second position received the largest weight and contributed zero in this particular coordinate. It still changed the denominator. An attention diagram alone cannot tell us what the network would predict if we removed a word.</p>
+<p>At the middle query the final position lies in the future. With those same scores, masking gives weights [⅓, ⅔, 0] and the value becomes 8/3. Masking after softmax by simply setting the last weight to zero would leave a sum of 0.75. Exclude forbidden entries before normalizing, and handle padding so every query you use has a valid key.</p>
+<p>Suppose the final vocabulary probabilities are [0.6, 0.3, 0.1] and the third token is correct. Its loss is −ln(0.1) ≈ 2.303. The gradient with respect to the three vocabulary logits is [0.6, 0.3, −0.9]. Descent pushes up the third logit and pushes down its rivals. This is a second use of softmax. The first normalized attention over positions. This one normalizes predictions over possible tokens.</p>
+<h3>Training, generation and a test for leakage</h3>
+<p>During training the answer for every prefix is already in the text. Giving the correct previous tokens to the model is called <strong>teacher forcing</strong>. A batch can contain many sequence lengths. Pad the short sequences to fit, exclude padding from the loss and divide by the number of scored targets. Otherwise a short example padded to a long length could appear to be mostly a lesson in predicting blank space.</p>
+<p>During generation choose from the model’s own distribution. Always choosing the largest logit is greedy decoding. Sampling first divides the logits by a positive <strong>temperature</strong> and applies softmax. Two choices with logits ln 4 and 0 have odds 4 to 1 at temperature 1. At temperature 2 their odds become 2 to 1. Higher temperature flattens these odds. Greedy selection can miss the most likely whole sentence because each choice changes the probabilities that follow.</p>
+<details><summary>Why can the most likely first word lose?</summary><p>Suppose A starts 60% of sentences and B starts 40%. The best ending after A has probability 0.5 and the best after B has probability 0.9. For these two-word sentences the best A sequence has probability 0.30. The best B sequence has probability 0.36. Greedy decoding starts with A and never examines that second sequence.</p></details>
+<p>To test a causal model, turn off training randomness and run two equal-length sequences with an identical prefix but different endings. Compare their vocabulary logits at every position inside that prefix. They should agree to numerical tolerance. A change suggests that a future value leaked into the computation. Then check the target alignment separately. A network trained to predict the token at its own position can pass the causality test by copying the input while learning little about the next token.</p>
+</section>
+<section id="experts" data-name="Mixture of experts">
+<h2>Mixture-of-experts models</h2>
+<p>Imagine a model reading “the river bank” and “the investment bank.” Attention can bring different clues into the vector for “bank.” Now ask a different question. Must every resulting vector go through the very same feedforward network? A <strong>mixture of experts</strong>, often shortened to MoE, provides several candidate transformations and a rule for combining their outputs. In a sparse mixture only some candidates run for a particular input.</p>
+<p>In a causal decoder, the words before “bank” can already influence the routing decision there. A clue that comes later cannot. Even so, there is no guarantee that the network develops a river expert or a finance expert. An expert may respond to punctuation, a syntactic pattern, a frequent sequence of bytes or a mixture of unrelated features.</p>
+<h3>Where the experts fit</h3>
+<p>Return to the decoder block above. Keep attention and the residual path. Replace its ordinary feedforward network with several small feedforward networks, each accepting and returning a vector of width d. Call them E₁ through Eₙ. A <strong>router</strong> takes the incoming vector x and computes one score per expert, often by multiplying x by a d × n weight matrix. Each score says how strongly this input should be sent to that expert.</p>
+<ol><li><strong>Choose.</strong> Keep the k highest scores. This set is often called top-k. Different tokens in the same sentence can choose different sets. The next layer makes its own decisions.</li><li><strong>Weight.</strong> In this version, apply softmax to the selected scores so the surviving weights sum to one. Set all other weights to zero. Other implementations retain some of the original probability mass instead.</li><li><strong>Compute.</strong> Gather the tokens chosen for each expert, run that expert on its smaller batch and return the transformed vectors to their original token positions.</li><li><strong>Combine.</strong> Multiply each returned vector by its routing weight, sum the vectors for that token and add the residual. A model may also run a shared expert for every token.</li></ol>
+<div class="eq">Mixture M(x) = Σ gᵢ(x) Eᵢ(x) &emsp; Block output = x + M(x)</div>
+<p>Here x represents the input to a simplified block without normalization. The quantities Eᵢ(x) are usually vectors of internal features. The routing weights are the coefficients gᵢ. A mixture can occur many times before the network gives one final probability distribution. An ensemble of separate classifiers often combines complete predictions instead.</p>
+<h3>Route one token by hand</h3>
+<p>Three experts A, B and C would return 2, 8 and −4 in one coordinate. Their scores are ln 3, 0 and −1. Keep the best two. A and B win. Their exponentials are 3 and 1, so their shares are ¾ and ¼. The mixture gives ¾ × 2 + ¼ × 8 = 3.5. If the residual coordinate is 5, the block returns 8.5. In a sparse implementation we can skip computing C altogether. We show its hypothetical answer so you can try another route.</p>
+<div class="lab pad"><h3>Watch a routing decision change</h3><p>Adjust the positive strengths before normalization. Each strength is the exponential of a score. First lower A below C. Then change the number of active experts to one. Equal strengths use alphabetical order. The target for the mixture alone is 6.</p><div id="nnRoute"></div><div id="nnRouteBars"></div><div class="valueBox" id="nnRouteRead" role="status"></div></div>
+<h3>How the router and experts learn</h3>
+<p>Use half squared error on the mixture alone, with target 6. The derivative arriving at 3.5 is 3.5 − 6 = −2.5. A receives ¾ of this derivative, or −1.875. B receives −0.625. C receives zero from this token’s prediction. For each selected expert, ordinary backpropagation continues from that incoming derivative. Across a batch an expert can still learn from all the other tokens that selected it.</p>
+<p>The router also learns. Raising A’s score raises its own share and takes some share away from B. While the selected set stays fixed, differentiating the softmax gives a particularly useful result for a scalar output. Write sᵢ for a selected score and M for the current mixture.</p>
+<div class="eq">∂M / ∂sᵢ = gᵢ (Eᵢ − M)<br>∂loss / ∂sᵢ = (M − target) gᵢ (Eᵢ − M)</div>
+<p>For A this gives (−2.5) × 0.75 × (2 − 3.5) = +2.8125. For B it gives −2.8125. Descent reduces the score of A and raises the score of B. The router learns to lean toward the expert whose current response is more helpful. The experts also change their responses. For a vector output, take the dot product of the incoming gradient with Eᵢ − M instead of multiplying two scalars.</p>
+<details><summary>Where does the subtraction of the mixture come from?</summary><p>Write the weighted sum as a fraction with numerator Σ exp(sⱼ)Eⱼ and denominator Σ exp(sⱼ) over the selected set. Differentiating the numerator contributes gᵢEᵢ. Differentiating the denominator contributes −gᵢM. Their sum is gᵢ(Eᵢ − M). An expert whose output already equals the mixture makes no first-order difference to that coordinate when its score alone changes.</p></details>
+<p>The choice of winners is discrete. Near a tie, a tiny change can swap one whole expert for another. The derivative above treats the current set as fixed and cannot predict that jump. There is a more subtle trap with one winner. If we renormalize only that winner, its share is always one. Its score then receives zero gradient through this share. A top-one design such as the <a href="https://arxiv.org/abs/2101.03961">Switch Transformer</a> can keep the winning probability from the softmax over all candidates and multiply the winning output by it. That leaves a differentiable dependence on the scores even between changes of winner.</p>
+<h3>Stored and active weights</h3>
+<p>Give a layer four experts. Each maps width 256 to a hidden width of 1,024 and back with two dense matrices. Ignore biases. One expert has 2 × 256 × 1,024 = 524,288 weights. The router has 256 × 4 = 1,024. Storing the whole layer takes 2,098,176 weights. With two winners a single token uses 1,049,600, counting the router. At two bytes per weight those totals are about 4 MiB stored and 2 MiB active. Attention, embeddings and other layers would add their own costs.</p>
+<p>A dense block with the width of one expert uses only 524,288 weights. The two-winner layer therefore does more arithmetic than that block. Its advantage appears when the comparison allows many stored weights while limiting work per token. A batch of tokens can collectively select every expert even if each token takes only two. At training time every stored weight may also require gradients and optimizer state.</p>
+<h3>When everybody wants the same expert</h3>
+<p>Route twelve tokens to one expert each among four. A perfectly even assignment gives three per expert. Suppose the counts are [7, 2, 2, 1]. If each worker processes one token per turn, the busiest needs seven turns. The fourth worker finishes after just one turn. Enforcing a limit of four per expert leaves three assignments at the busiest expert without a slot, even though sixteen places exist in total.</p>
+<p>A common <strong>capacity factor</strong> multiplies the average assignments per expert before rounding up to a whole number. With T tokens, k choices and n experts, the average is Tk/n. Under a fixed limit a system can reroute an excess assignment, skip that expert contribution while preserving the residual path, or buffer it for another pass. A system with variable batches can process everything and accept the delay. These policies can produce different answers.</p>
+<div class="lab pad"><h3>Run a busy layer</h3><p>Twelve tokens each choose one of four workers. Set the number sent to A. Divide the rest as evenly as possible among B, C and D. Compare the idle places and the assignments above capacity. Raise the capacity factor until all assignments fit.</p><div id="nnLoad"></div><div id="nnLoadRead" class="valueBox" role="status"></div></div>
+<p>A router can develop a feedback loop. One expert happens to perform well early, gets more examples, improves faster and draws still more work. A <strong>load balancing loss</strong> is an extra training cost intended to discourage that concentration. In a common single-winner form let fᵢ be the fraction of tokens sent to expert i and Pᵢ its mean router probability before selecting winners. Add a small positive coefficient times n Σ fᵢPᵢ to the task loss. During this gradient calculation hold the observed fractions fixed and differentiate through the probabilities.</p>
+<p>When both lists are uniform the expression before the small coefficient is 1. When every token goes to the same expert with probability approaching one, it approaches n. The balancing term can reduce pressure on a busy expert. If its coefficient is too large the router may sacrifice a good prediction to meet a workload target. Track the prediction loss separately. A uniform workload alone gives no evidence that each expert learned a useful skill.</p>
+<p>If the experts live on different chips, workers exchange batches of features, run their local experts and send the results back. This exchange among workers is often called <strong>all-to-all communication</strong>. Small batches can spend much of their time waiting for messages. Compare tokens per second, time per request, peak worker load, overflow and accuracy at the same batch size. An arithmetic saving cannot tell you how much time was spent on the network connecting the chips.</p>
+<h3>How to test a claim of specialization</h3>
+<p>Suppose expert B receives many mathematical expressions. It might simply receive most digits. Prepare pairs with the same digits in prices, dates and equations. Record which routes change. Then force a different available route for a controlled subset, keep the remaining computation fixed and measure the change in loss. Repeat on fresh examples. Separate frequency of selection from the effect of losing that expert. Other experts might already compute similar features.</p>
+<p>Compare the <a href="https://arxiv.org/abs/1701.06538">sparsely gated layer of Shazeer and colleagues</a> with <a href="https://arxiv.org/abs/2401.04088">Mixtral</a>, which selects two of eight feedforward experts per layer. Try <a href="optimizing-neural-networks.html#experts">balancing the queues</a> or <a href="making-a-conscipendium-style-neural-network-in-rust.html#classify">write two specialists in Rust</a> with a known route before building a learned router.</p>
+<details><summary>Eight experts have 10 million weights each and 20 million other weights run on every token. What fraction of stored weights runs with two winners?</summary><p>The model stores 80 + 20 = 100 million and uses 20 + 20 = 40 million per token. The active fraction is 40%. The tempting answer of 25% counts only the expert weights. Here the 20 million shared weights already include routing.</p></details>
+</section>
+<section id="diffusion" data-name="Diffusion">
+<h2>Diffusion</h2>
+<p>Picture a dark square on a light background. At each round mix in a little random variation in brightness. After many rounds the outline is hard to see. In training we know which random change was added and can score a guess about it. In generation the system starts with noise and repeatedly estimates how to move toward a plausible image. Several different squares could explain a noisy patch, so a reconstruction need not recover the original.</p>
+
+<p>In AI image generation, a text prompt can have many valid visual interpretations. Ask for a picture of a red sailboat. There are thousands of plausible answers. A regressor trained to predict the whole picture from those words with squared error tends toward their average. Where would the mast be? Almost everywhere. A diffusion model instead learns how the distribution of possible pictures changes when the pictures are progressively obscured. Randomness lets two samples from the same prompt take different paths.</p>
+<h3>Destroy the signal in a controlled way</h3>
+<p>Write an image as a vector x₀ with one coordinate per channel per pixel. A 64 × 64 RGB image has 12,288 coordinates. Choose small positive noise variances β₁,…,β<sub>T</sub> below one, let αₜ = 1 − βₜ and let āₜ be the product of all α values up to t, with ā₀ = 1. The forward Markov chain takes a fresh standard normal vector z at every step.</p>
+<div class="eq">xₜ = √αₜ xₜ₋₁ + √βₜ z &nbsp; &nbsp; z ∼ N(0, I)</div>
+<p>Substitute the previous step. At t = 2 the independent noise terms have total variance α₂β₁ + β₂ = 1 − α₁α₂. Repeating the argument gives the distribution at any one time directly.</p>
+<div class="eq">xₜ = √āₜ x₀ + √(1 − āₜ) ε &nbsp; &nbsp; ε ∼ N(0, I)</div>
+<p>If āₜ = 0.36, x₀ = 0.5 and ε = −1 in a single coordinate, xₜ = 0.3 − 0.8 = −0.5. A single noisy pixel cannot tell us how much came from the image. Nearby pixels, patterns learned from many examples, the noise level and the prompt all supply evidence. This direct formula samples a marginal. Reusing one ε for every t would change the joint distribution of the forward trajectory.</p>
+<h3>Train one network at many noise levels</h3>
+<ol><li>Sample a minibatch of images and captions. Draw a time index for each image and a noise tensor of the same shape as the image representation.</li><li>Use the direct formula to form xₜ. Pass xₜ, an embedding of t and the encoded caption c to a network ε<sub>θ</sub>. Its output has the same shape as xₜ.</li><li>Average (ε − ε<sub>θ</sub>(xₜ,t,c))² over coordinates and examples. Backpropagate through the network and update θ. The added noise is the target, so no one labels noise by hand.</li></ol>
+<p>For fixed input, expanding E[(ε − a)²] gives Var(ε) + (E[ε] − a)², with both expectations conditional on that input. The best squared-error predictor returns the conditional mean. For Gaussian corruption this also gives the <strong>score</strong>, the direction of increasing log density of noisy examples. Differentiate the Gaussian kernel with respect to xₜ and average over plausible clean images to get ∇ log pₜ(xₜ | c) = −E[ε | xₜ,c] / √(1 − āₜ). A score is a vector, not a scalar rating of beauty.</p>
+<h3>Generate by taking many small steps</h3>
+<p>Start from standard Gaussian noise at a time where almost no signal remains. Call the network once to estimate ε̂. Rearrange the forward formula for a provisional clean image. For an earlier index s, one deterministic DDIM step is</p>
+<div class="eq">x̂₀ = (xₜ − √(1 − āₜ) ε̂) / √āₜ<br>xₛ = √āₛ x̂₀ + √(1 − āₛ) ε̂</div>
+<p>Run the network again on xₛ. As structure emerges, the estimate can become more specific. The original DDPM sampler instead draws from an approximate reverse transition. One common choice for adjacent steps uses mean [xₜ − βₜ ε̂ / √(1 − āₜ)] / √αₜ and variance βₜ(1 − āₜ₋₁)/(1 − āₜ) per coordinate. That variance is zero at the final step. A sampler and its network must agree on time, scaling and whether the prediction represents noise, clean data or a velocity.</p>
+<div class="lab pad"><div class="labhead"><h3>One seed, two possible shapes</h3><button class="reset" id="diffReset">Reset</button></div>
+<div class="seg" id="diffPrompt"><button class="active">No prompt</button><button>Ring</button><button>Diamond</button></div>
+<div class="panelRow"><button class="secondary" id="diffSeed">New noise</button><span id="noiseLabel"></span></div>
+<div class="twins"><figure><canvas width="24" height="24" id="noisy" aria-label="Current sample"></canvas><figcaption>Current sample</figcaption></figure><figure><canvas width="24" height="24" id="estimate" aria-label="Predicted clean image"></canvas><figcaption>Clean estimate</figcaption></figure></div>
+<div id="diffSlider"></div><div class="panelRow"><button id="diffBack" class="secondary">Previous step</button><button id="diffStep" class="primary">Next step</button></div><div id="diffResult" class="valueBox"></div>
+<p class="note">An exact toy denoiser replaces the trained network here. It knows 18 possible 24 × 24 images, two shapes in nine positions each. A prompt restricts the possible shapes. Display contrast is fixed and extreme values are clipped only for drawing.</p></div>
+<p>At step zero, switch prompts. The noise on the left stays fixed while the average on the right changes. Move forward until one position wins. Each candidate image u gets weight proportional to its prior probability times exp(−‖xₜ − √āₜ u‖² / [2(1 − āₜ)]). Normalize these weights and take the weighted average to get x̂₀. The lab uses the deterministic update above. An actual image model cannot enumerate the possible images. Its network learns to approximate the needed prediction.</p>
+<h3>Words at the input</h3>
+<p>In a latent diffusion pipeline, an autoencoder first learns a compact spatial representation. For example, an RGB image of 512 × 512 might become 4 × 64 × 64 latent values, a 48-fold reduction in scalar count. These values describe learned features and are not four literal ink colors. During generator training we noise the encoded examples. During synthesis we denoise latents and run the decoder at the end. Compression can discard fine detail.</p>
+<p>A U-Net mixes local detail with context at coarser resolutions through downsampling, upsampling and skip connections. A diffusion transformer can process patches as tokens instead. In cross-attention, visual locations supply queries and the text encoder supplies keys and values. A patch attending to “red” and “sail” can use those features to change its prediction. This mechanism does not guarantee correct binding, spelling or counts.</p>
+<p>With <strong>classifier-free guidance</strong>, train sometimes with the condition dropped. At inference combine the two outputs as ε̂ = ε̂<sub>empty</sub> + w(ε̂<sub>text</sub> − ε̂<sub>empty</sub>). Here w = 1 gives ordinary conditioning. Larger w extrapolates toward the prompt and can reduce variety or distort colors. The toy lab uses a hard restriction instead. A seed fixes initial pseudorandom draws within a particular implementation. It does not encode the words or identify a training picture.</p>
+<h3>Reading newer papers</h3>
+<p>In continuous time, the forward process can be written dX = f(X,t)dt + g(t)dW. When running t downward, the reverse SDE uses drift f − g²∇ log pₜ and a reverse Brownian increment. A probability-flow ODE uses half the score correction and no noise, with the same one-time distributions under exact assumptions. Flow matching trains a velocity field along a chosen probability path. Check each paper’s time direction before comparing signs. The <a href="capitalism.html#ito">Itô calculus lesson</a> develops the stochastic notation.</p>
+<details><summary>Why not decode the first clean estimate and stop?</summary><p>At high noise many scenes fit. Their conditional average can blur incompatible features. Smaller updates retain random information that helps later estimates resolve the ambiguity. Try stopping at step one in the lab.</p></details>
+<p>When evaluating a generator, test varied prompts and seeds, look for stereotyped associations and check for unusually close matches to training examples. Denoising can learn structure and can also memorize. The objective alone gives no guarantee of factual accuracy, originality or permission to reuse material.</p>
+<p class="note">Read the original methods in <a href="https://arxiv.org/abs/2006.11239">DDPM</a>, <a href="https://arxiv.org/abs/2010.02502">DDIM</a>, <a href="https://arxiv.org/abs/2112.10752">Latent Diffusion</a>, <a href="https://arxiv.org/abs/2207.12598">Classifier-Free Guidance</a>, <a href="https://arxiv.org/abs/2212.09748">DiT</a>, <a href="https://arxiv.org/abs/2011.13456">score-based SDEs</a> and <a href="https://arxiv.org/abs/2210.02747">Flow Matching</a>.</p></section>
+<section id="model-files" data-group="From file to answer" data-name="How a model is stored">
+<h2>The contents of a model file</h2>
+<p>You trained the switch network, closed the program, and the trained numbers vanished with it. A language model that took months to train would vanish in the same way if nobody saved it. So what exactly has to be written down for a different computer to give the same answers next year?</p>
+<p>Think about what the program needs to compute one prediction. It needs the 17 parameters. It also needs to know what each number is for, because the same 17 numbers in a different order make a different network. Finally it needs the calculation itself, which is multiply, add, tanh and sigmoid in the right sequence. A saved model is a record of these things. The parameters take up nearly all of the space.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="What a stored model contains"><table><thead><tr><th>Part</th><th>What it records</th><th>In the switch network</th></tr></thead><tbody>
+<tr><td>Weights and biases</td><td>Every learned number</td><td>17 numbers</td></tr>
+<tr><td>Names and shapes</td><td>Which numbers belong to which array, and its rows and columns</td><td>W₁ is 2 × 4, b₁ has 4 entries, W₂ has 4, b₂ has 1</td></tr>
+<tr><td>Number format</td><td>How many bytes hold one number, and how to read them</td><td>4 bytes each</td></tr>
+<tr><td>Configuration</td><td>The architecture, such as the number of layers and the activation function</td><td>2 inputs, 4 tanh units, 1 sigmoid output</td></tr>
+<tr><td>Tokenizer</td><td>For a language model, the list that turns pieces of text into the row numbers of the embedding table, and back</td><td>None, because the inputs are already numbers</td></tr></tbody></table></div>
+<p>The configuration is usually a short text file. The program that runs the model holds the code for each kind of layer and reads the configuration to learn how many of them to build. This is why a new architecture often needs a new version of the program, even though the file opens without an error.</p>
+<p>A file saved in the middle of training is a <strong>checkpoint</strong>. It may hold more than the finished model needs, because training has to continue where it stopped. Adam keeps two running averages for every parameter, so a checkpoint with its optimizer state can be about three times the size of the weights alone. None of that is needed for inference, and it is left out of the file that people download.</p>
+<h3>Bytes per number</h3>
+<p>A <strong>byte</strong> is eight bits, and a bit is a 0 or a 1. Computers usually store a weight as a <strong>floating-point number</strong>, which works like scientific notation. In −2.58 × 10³ you can see a sign, some digits and a power of ten. A floating-point number has the same three parts in base two. Some bits hold the sign, some hold the power of two and the rest hold the digits. More bits for the digits give finer steps. More bits for the power give a wider range.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Number formats and the size of a model"><table><thead><tr><th>Format</th><th>Bits for sign, power and digits</th><th>Bytes per weight</th><th>8 billion weights</th></tr></thead><tbody>
+<tr><td>float32</td><td>1, 8 and 23</td><td>4</td><td>32 GB</td></tr>
+<tr><td>float16</td><td>1, 5 and 10</td><td>2</td><td>16 GB</td></tr>
+<tr><td>bfloat16</td><td>1, 8 and 7</td><td>2</td><td>16 GB</td></tr>
+<tr><td>8-bit blocks</td><td>Whole numbers that share a scale</td><td>About 1.06</td><td>8.5 GB</td></tr>
+<tr><td>4-bit blocks</td><td>Whole numbers that share a scale</td><td>About 0.56</td><td>4.5 GB</td></tr></tbody></table></div>
+<p>Here a gigabyte (GB) is a billion bytes. The size follows from one multiplication. Eight billion weights at 2 bytes each make 16 billion bytes. Compare the two 16-bit formats. The largest number that float16 can hold is 65,504, while bfloat16 reaches as far as float32 does and records fewer digits. Large models are often trained and shared in bfloat16, because a number that overflows does more harm than one that is rounded a little.</p>
+<h3>Open a real file</h3>
+<p>One widely used format is <strong>safetensors</strong>. Its layout is short enough to learn completely.[^safetensors]</p>
+<ol><li>The first 8 bytes hold one whole number. It says how long the header is.</li>
+<li>The header follows, written as readable text. For each array it gives a name, a number format, a shape, and the positions where the array’s bytes begin and end. Positions count from the end of the header.</li>
+<li>All the remaining bytes are the numbers, one array after another, with no gaps.</li></ol>
+<p>The lab builds such a file from the switch network after 1,000 training steps with seed 1. It has 17 weights at 4 bytes each, which is 68 bytes of numbers. Before you look, guess how large the whole file is. Then choose an array to see which bytes belong to it.</p>
+<div class="lab pad"><h3>Look inside a model file</h3>
+<div class="bank" id="mfTensor" role="group" aria-label="Part of the file"></div>
+<div id="mfDump" class="hexDump" tabindex="0" role="region" aria-label="Bytes of the file"></div>
+<div id="mfRead" class="valueBox" role="status"></div>
+<div class="panelRow"><button class="secondary" id="mfOwn">Use my network from the training lab</button><button class="secondary" id="mfSave">Download this file</button></div>
+<p class="note">Each pair of characters is one byte in base sixteen, where the digits run from 0 to 9 and then from a to f. The characters on the right show the same bytes read as text, with a dot for a byte that is not a printable character.</p></div>
+<p>The whole file is 308 bytes. The header takes 232 of them, more than three times the space of the numbers it describes. In a model with billions of weights the header is still only some thousands or millions of bytes, so the balance reverses completely.</p>
+<p>The bytes of one number appear in a surprising order. The header length 232 is e8 in base sixteen, and the file begins e8 00 00 00 00 00 00 00. The smallest part comes first. This order is called <strong>little-endian</strong>. Most current processors store numbers this way, so they can use the bytes without rearranging them. A program that assumed the opposite order would read a header length of more than 16 quintillion and stop at once.</p>
+<h3>Write and read the file yourself</h3>
+<p>Save this program as <code>model_file.py</code> next to the <code>network.py</code> you made in <a href="#code">Build from scratch</a>. It needs only the standard library. In <code>struct.pack</code>, the sign &lt; asks for little-endian order, Q is an 8-byte whole number and f is a 4-byte floating-point number.</p>
+<div class="lab" id="mfCodeLab"><div class="labhead"><strong>model_file.py</strong><div class="run"><button id="mfCopy"><i data-icon="copy"></i>Copy</button></div></div><pre tabindex="0" id="mfPython">__MODELFILE__</pre></div>
+<p>After the training log it prints these lines.</p>
+<pre>Largest change 1.6435423244587355e-07
+(0, 0) target 0 before 0.001448 after 0.001448
+(0, 1) target 1 before 0.994234 after 0.994234
+(1, 0) target 1 before 0.993928 after 0.993928
+(1, 1) target 0 before 0.0077 after 0.0077</pre>
+<p>Python calculates with 8-byte numbers and the file keeps 4-byte ones, so each weight moved by less than two ten-millionths. The four answers agree to six decimal places. This comparison is the right test for any saved model. Run the same inputs before saving and after loading, and look at the difference.</p>
+<h3>Common file formats</h3>
+<div class="tableView" tabindex="0" role="region" aria-label="Model file formats"><table><thead><tr><th>File</th><th>What it holds</th><th>Worth knowing</th></tr></thead><tbody>
+<tr><td>.safetensors</td><td>Arrays with names and shapes. The configuration and tokenizer are separate files beside it.</td><td>It contains no code. A large model may be split into several numbered files, with an index that says which array is in which file.</td></tr>
+<tr><td>.gguf</td><td>Weights, configuration and tokenizer in one file</td><td>Used by llama.cpp and programs built on it. Its weights are often stored in 4 to 8 bits.[^gguf]</td></tr>
+<tr><td>.pt, .pth</td><td>Whatever a PyTorch program chose to save</td><td>It uses Python’s pickle format, which can carry instructions that run when the file is opened.</td></tr>
+<tr><td>.onnx</td><td>The weights and also the graph of operations</td><td>A program can run it without separate code for that architecture. Very large weights go in a second file.</td></tr></tbody></table></div>
+<p>The pickle format deserves a warning. Opening an untrusted pickle file is like running an untrusted program, because the file can name any function for Python to call. Since version 2.6, PyTorch’s <code>torch.load</code> accepts only plain data and a list of approved types unless you ask otherwise. The PyTorch documentation still describes this as a reduction of the risk and not a guarantee.[^serialization] Prefer a format without code, download from the original publisher, and compare the file’s <a href="cryptography.html">hash</a> with the published one when there is one.</p>
+</section>
+<section id="quantization" data-name="Smaller weights">
+<h2>Weights in fewer bits</h2>
+<p>An 8-billion-weight model in a 16-bit format needs 16 GB before it has read a single word. Many laptops and most phones cannot spare that. Must every weight keep all 16 bits?</p>
+<p>Consider measuring a room. If you only need to know whether a sofa fits, a tape marked in centimeters is enough, and nobody asks for micrometers. A weight is similar. The network adds thousands of products together, and small errors in both directions partly cancel. <strong>Quantization</strong> replaces each weight by the nearest mark on a coarser ruler and stores only the number of the mark.</p>
+<h3>Round four weights by hand</h3>
+<p>Here is the second row of W₁ from the trained switch network, rounded to three decimals. The values are −2.581, 2.307, 0.200 and −3.604. Give each one 4 bits. Four bits have 16 patterns. We use the whole numbers from −7 to 7 so that zero stays in the middle.</p>
+<ol><li><strong>Choose the ruler.</strong> The largest weight, ignoring its sign, is 3.604. It should land on mark 7. The distance between marks, called the <strong>scale</strong>, is 3.604 / 7 ≈ 0.5149.</li>
+<li><strong>Store the marks.</strong> Divide each weight by the scale and round. The results −5.01, 4.48, 0.39 and −7 become −5, 4, 0 and −7.</li>
+<li><strong>Read them back.</strong> Multiply by the scale. The restored weights are −2.574, 2.060, 0 and −3.604.</li></ol>
+<p>The second weight lost about 0.25 and the third disappeared entirely. No error can exceed half the scale, which is 0.257 here. The largest weight set that limit for everyone. One unusually large weight therefore makes the ruler coarser for all the weights that share it, and for this reason real formats give each small group its own scale. A common 4-bit layout groups 32 weights. It stores 32 × 4 = 128 bits of marks and one 16-bit scale, or 144 bits in total. That is 4.5 bits per weight.</p>
+<div class="eq">s = max |w| / (2ᵇ⁻¹ − 1)<br>q = round(w / s)<br>ŵ = s q</div>
+<p>Here w is the original weight, b is the number of bits, s is the scale, q is the stored whole number and ŵ is the restored weight.</p>
+<p>Now make a prediction. The switch network answers all four cases correctly with 32-bit weights. How few bits can each weight have before an answer changes? Then try the second setting, in which all 17 parameters share one ruler.</p>
+<div class="lab pad"><h3>Squeeze the switch network</h3>
+<div class="bank" id="qzGroup" role="group" aria-label="How the scale is shared"></div>
+<div id="qzBits"></div>
+<svg id="qzPlot" class="plot" viewBox="0 0 620 300" role="img" aria-label="Each weight before and after rounding"></svg>
+<div id="qzTable"></div>
+<div id="qzRead" class="valueBox" role="status"></div>
+<p class="note">Hollow circles are the original weights. Filled circles are the restored ones. The size counts the stored marks and one 32-bit scale for each ruler.</p></div>
+<p>With one ruler for each array, the network still answers correctly at 2 bits, when each weight can only be a positive value, a negative value or zero. The confidence suffers first. The probability for two switches on rises from 0.008 to 0.191, and the loss grows about tenfold. With one ruler for everything, 2 bits are no longer enough, because the largest output weight decides the scale and most of the others round to zero.</p>
+<p>This tiny task is forgiving, since each answer only has to land on the correct side of 0.5. Do not carry the exact number of bits over to a large model. What carries over is the pattern. Down to about 8 bits the change is usually hard to measure, near 4 bits it is often acceptable, and below that quality tends to fall quickly. Test the quantized model on the task you care about, because an average score can hide a loss in one skill.</p>
+<details><summary>Why does quantization also make a model faster?</summary><p>The multiplications are rarely what the processor waits for when it writes text. It waits for the weights to arrive from memory. Fewer bytes arrive sooner. The next section measures this.</p></details>
+<details><summary>Can a model be trained to tolerate rounding?</summary><p>Yes. In quantization-aware training, the forward pass uses rounded weights while the optimizer updates a precise copy. Rounding has slope zero almost everywhere, so the backward pass pretends the rounding step is the identity. This trick is called the straight-through estimator.</p></details>
+</section>
+<section id="loading" data-name="Loading and running it">
+<h2>From a file to the first word</h2>
+<p>You start a language model on your computer. The first time, you wait for several seconds. You ask a question, a short pause follows, and then words appear one after another at a steady pace. Three different things limit those three stages. Knowing which is which tells you what would make each of them faster.</p>
+<ol><li><strong>Read the description.</strong> The program opens the configuration and the header. It now knows every array’s name, shape and position in the file.</li>
+<li><strong>Build the empty network.</strong> It prepares each layer without numbers in it, and checks that every array the layers expect is present with the right shape.</li>
+<li><strong>Bring in the weights.</strong> The arrays move from storage to the memory of the processor that will do the work. If they are stored in blocks of 4 bits, they usually stay that way.</li>
+<li><strong>Read the prompt.</strong> The tokenizer turns your text into token numbers. The network processes all of them together, a stage called <strong>prefill</strong>.</li>
+<li><strong>Write the answer.</strong> The network produces one token at a time, and each new token becomes part of the input for the next. This stage is called <strong>decoding</strong>.</li></ol>
+<h3>Loading is limited by the slowest road</h3>
+<p>A 16 GB model on a solid-state drive that delivers 4 GB each second needs at least 16 / 4 = 4 seconds. A hard disk at 0.2 GB each second needs 80 seconds. The processor makes no difference here, because it is waiting. The lesson on <a href="data-storage.html">data storage</a> explains why the two drives differ so much.</p>
+<p>Many programs avoid copying the file at all. With <strong>memory mapping</strong>, the operating system lets the program treat the file as if it were already in memory. Nothing is read at first. When the program touches a weight that has not arrived, the system fetches a small piece of the file around it, called a page, and the program continues. Two programs that map the same file can share one copy. Mapping needs the bytes in the file to be exactly the bytes the calculation uses. That explains the plain layout you saw in the last section.</p>
+<p>A graphics processor (GPU) usually has its own memory, so the weights must cross once more from main memory to the GPU. After that they stay there. This is why the second question starts faster than the first.</p>
+<h3>Reading the prompt once</h3>
+<p>Recall from <a href="#attention">attention</a> that each token compares its query with the keys of the tokens before it and collects their values. The keys and values of earlier tokens do not change when a new token is added. A program that recomputed them for every word would repeat almost all of its work.</p>
+<p>So the program keeps them. The stored keys and values are the <strong>KV cache</strong>. Suppose the prompt has 1,000 tokens and the answer has 200. With the cache, the network processes the 1,000 prompt tokens once. That pass already predicts the first token of the answer. Each of the other 199 needs one more pass over one new token, so the network handles 1,199 token positions. Without the cache it would process 1,000, then 1,001, and so on up to 1,199, for a total of 219,900. The cache saves more than 99% of the work.</p>
+<pre>ids = tokenizer.encode(prompt)
+scores, cache = model(ids, cache=None)        # prefill, all prompt tokens at once
+while len(ids) &lt; limit:
+    token = choose(scores)                    # for example, the highest score
+    if token == END:
+        break
+    ids.append(token)
+    scores, cache = model([token], cache)     # decode, one new token
+print(tokenizer.decode(ids))</pre>
+<p class="note">This is an outline that shows the order of events. The names stand for parts that a real library supplies.</p>
+<p>The saved work costs memory. Each layer keeps one key and one value for every token.</p>
+<div class="eq">cache bytes per token = 2 × layers × key–value heads × width of a head × bytes per number</div>
+<p>The published shape of Llama 3.1 8B has 32 layers and 8 key–value heads of width 128. At 2 bytes per number this gives 2 × 32 × 8 × 128 × 2 = 131,072 bytes for each token. A conversation of 8,000 tokens needs about 1 GB. One of 128,000 tokens needs about 16.8 GB, which is more than the 16-bit weights themselves. Long documents run out of memory for this reason even when the model fits comfortably.</p>
+<h3>Writing is limited by memory speed</h3>
+<p>Consider one conversation and a dense model too large for the processor’s fast local storage. Estimate that each new token requires reading the model’s weight bytes once from main memory. The amount of data that memory can deliver each second is its <strong>bandwidth</strong>. Under this assumption bandwidth sets a ceiling. Batching several conversations can reuse a weight across tokens, changing the estimate.</p>
+<div class="eq">tokens per second ≤ memory bandwidth / size of the weights</div>
+<p>With 16 GB of weights and a bandwidth of 100 GB per second, the ceiling is 100 / 16 = 6.25 tokens each second. Store the same model at 4.5 bits per weight and it shrinks to 4.5 GB. The ceiling rises to about 22. A real program stays below the ceiling, because it also reads the cache and spends time on arithmetic.</p>
+<p>Make a prediction before you use the lab. You have a model that fits in memory. Which change raises the ceiling, a shorter conversation or fewer bits per weight?</p>
+<div class="lab pad"><h3>Memory and generation speed</h3>
+<p>Choose a model</p><div class="bank" id="ldModel" role="group" aria-label="Model"></div>
+<p>Choose how the weights are stored</p><div class="bank" id="ldBits" role="group" aria-label="Weight format"></div>
+<div id="ldSet"></div>
+<svg id="ldPlot" class="plot" viewBox="0 0 620 190" role="img" aria-label="Memory needed compared with memory available"></svg>
+<div id="ldRead" class="valueBox" role="status"></div>
+<p class="note">The shapes follow the published configurations of Llama 3.2 1B, Llama 3.1 8B and Llama 3.1 70B, with 1.24, 8.03 and 70.6 billion weights. The cache uses 2 bytes per number. Working memory for other intermediate results is left out, so leave some room to spare.</p></div>
+<p>A shorter conversation frees memory but leaves this ceiling where it is. Fewer bits per weight help with both. The limit assumes that every weight is used for every token. A <a href="#experts">mixture-of-experts model</a> uses only some of its weights for each token, so it can write faster than its file size suggests, although all of its weights still need a place in memory.</p>
+<h3>When the model does not fit</h3>
+<p>Suppose a 16 GB model meets a GPU with 12 GB of memory. The program can leave 4 GB in main memory and let the ordinary processor compute those layers. If the GPU’s memory delivers 400 GB per second and main memory delivers 50, one token takes at least</p>
+<div class="eq">12 / 400 + 4 / 50 = 0.03 + 0.08 = 0.11 seconds</div>
+<p>A quarter of the model takes almost three quarters of the time. With everything on the GPU, a token would take 0.04 seconds. A slightly smaller format that fits completely is often the better choice.</p>
+<p>A service that answers many people uses the same limit to its advantage. Once a weight has arrived, it can be applied to eight conversations as easily as to one. Processing requests together is called <strong>batching</strong>. Each person sees about the same speed while the machine writes several times as much text. The caches of all those conversations then compete for memory.[^pagedattention]</p>
+<h3>Find the fault</h3>
+<div class="tableView" tabindex="0" role="region" aria-label="Common faults when running a model"><table><thead><tr><th>What you see</th><th>Likely cause</th><th>What to check</th></tr></thead><tbody>
+<tr><td>Fluent answers that ignore the question</td><td>The prompt was not laid out as it was in training, for example the marks that separate the speakers are missing</td><td>The chat template that came with the tokenizer</td></tr>
+<tr><td>Random words or symbols</td><td>The tokenizer belongs to another model, or an array was read in the wrong format</td><td>That all files come from the same download</td></tr>
+<tr><td>An error about shapes or missing names</td><td>The configuration does not match the weights, or the program does not know this architecture</td><td>The version of the program</td></tr>
+<tr><td>Out of memory after a long conversation</td><td>The cache has grown</td><td>The length limit and the lab above</td></tr>
+<tr><td>Very slow writing</td><td>Some layers are running from main memory or from disk</td><td>How many layers the program reports on the GPU</td></tr></tbody></table></div>
+<details><summary>A model has 40 GB of weights. Your memory delivers 200 GB per second. A friend suggests a processor with twice the arithmetic speed and the same memory. What happens?</summary><p>The ceiling while writing is 200 / 40 = 5 tokens per second, and it depends only on the memory. The new processor hardly helps there. It can shorten prefill, because reading a long prompt applies each weight to many tokens as soon as it arrives, and then the arithmetic is the limit.</p></details>
+</section>
+<section id="speech-numbers" data-group="Models that listen and speak" data-name="Sound as numbers">
+<h2>A voice as a sequence of numbers</h2>
+<p>Say “ship” and then “chip.” Most people hear the difference at once, although the two recordings differ mainly in a silence of a few hundredths of a second before the hiss. A network that turns speech into text has to notice that silence. First someone has to decide which numbers it will see.</p>
+<p>A microphone measures air pressure many times a second, and each measurement is a <strong>sample</strong>. Speech systems often use 16,000 samples per second, so ten seconds of speech become 160,000 numbers. The lesson on <a href="the-physics-of-sound.html">sound</a> explains how fast you must sample. One sample says almost nothing on its own. What separates one speech sound from another is the mixture of low and high frequencies, and how the mixture changes.</p>
+<h3>Cut the sound into short frames</h3>
+<p>Take the first 25 milliseconds (ms) of the recording, which is 400 samples. Measure how much energy it holds at each frequency. Move forward by 10 ms and measure again. Each position is a <strong>frame</strong>, and ten seconds give about 1,000 of them. Put the frames side by side, with time running across and frequency running up, and shade each point by its energy. The picture is a <strong>spectrogram</strong>.</p>
+<p>Why 25 ms? A frame can tell two frequencies apart only if it lasts long enough for them to drift out of step. Two tones that differ by 40 cycles per second, written 40 Hz, need about 1/40 of a second, which is 25 ms. A longer frame separates closer tones. It also blurs together everything that happens inside it.</p>
+<p>The lab uses a made-up sound with two steady tones at 400 and 600 Hz and two clicks that are 30 ms apart. Predict what a very short frame will show clearly and what it will blur. Then try a very long one.</p>
+<div class="lab pad"><h3>Choose the length of a frame</h3><div id="spLen"></div>
+<svg id="spPlot" class="plot" viewBox="0 0 620 330" role="img" aria-label="Spectrogram of two tones and two clicks"></svg>
+<div id="spRead" class="valueBox" role="status"></div>
+<p class="note">A stronger mark means more energy. The sound lasts 300 ms and exists only as numbers on this page, so nothing plays.</p></div>
+<p>Short frames show two separate clicks and one wide band in place of two tones. Long frames show two thin tones and one smear in place of two clicks. No frame length is best for both. Around 25 ms is a compromise that suits speech.</p>
+<h3>Match the ear</h3>
+<p>People easily hear the step from 200 to 300 Hz. The step from 7,000 to 7,100 Hz is hard to notice, although it is just as wide. The <strong>mel scale</strong> spaces frequencies by how far apart they sound. One common version is m = 2595 log₁₀(1 + f / 700), where f is in hertz. It maps 1,000 Hz to about 1,000 mel. The energies are added up in bands that are equally wide on this scale, often 80 of them, and then a logarithm is taken because loudness also grows by ratios.</p>
+<p>The result is a <strong>mel spectrogram</strong>. OpenAI’s Whisper, a widely used speech-to-text model, was introduced with exactly these choices. It uses 16,000 samples per second, frames of 25 ms every 10 ms, 80 mel bands and pieces of 30 seconds.[^whisper] A piece has 3,000 frames. A <a href="#architectures">convolution</a> with stride 2 halves that to 1,500 positions, and each position then plays the role that a word had in the attention section.</p>
+<p>Some systems skip the hand-made picture and let the first layers learn their own from the raw samples. The rest of this lesson works with either choice.</p>
+</section>
+<section id="speech-to-text" data-name="Speech-to-text">
+<h2>From speech to text</h2>
+<p>A recording of the word “hello” might fill 50 frames, while the word has five letters. Which frames belong to the h? Nobody marked them. The training data usually contains only the recording and the sentence. Speech-to-text (STT), also called automatic speech recognition, has to learn the words and their positions together.</p>
+<h3>First answer. One symbol for every frame</h3>
+<p>Let the network output one symbol for every frame, chosen from the letters and one extra symbol called the <strong>blank</strong>, written –. The blank means “nothing new here.” Two rules turn the row of symbols into text.</p>
+<ol><li>Replace every run of the same symbol by one copy.</li><li>Then remove the blanks.</li></ol>
+<p>So h h – e l l – l o becomes h – e l – l o and then “hello.” The blank between the two l’s matters. Without it, the run would shrink to a single l and give “helo.”</p>
+<p>Many rows give the same text. A slow speaker produces more repeated symbols than a fast one. Training therefore raises the total probability of all the rows that give the right sentence, and does not care which one it was. This method is called <strong>connectionist temporal classification</strong> (CTC).[^ctc]</p>
+<p>Work a case with two frames. In each, the blank has probability 0.6 and the letter a has 0.4. The most likely single row is – –, with probability 0.6 × 0.6 = 0.36, and it gives an empty text. Three rows give “a.” They are a a with 0.16, a – with 0.24 and – a with 0.24. Together they reach 0.64. The best text differs from the text of the best row.</p>
+<p>The lab has five frames and the symbols –, t and o. It opens on the best symbol of every frame. Read off the text, and then see whether that text is also the most likely one.</p>
+<div class="lab pad"><h3>Collapse a row of symbols</h3><p>Press a frame to change its symbol.</p>
+<div id="ctFrames" class="ctcFrames"></div>
+<div id="ctRead" class="valueBox" role="status"></div>
+<div id="ctTable"></div>
+<p class="note">The probabilities are invented. With three symbols and five frames there are 3⁵ = 243 rows, and the lab adds up all of them. A real system uses a method called dynamic programming, which reaches the same total without listing the rows.</p></div>
+<p>The best row spells “too” with probability 0.161, and no other single row beats it. Yet 0.398 of the probability belongs to rows that spell “to,” against 0.192 for “too.” A careful decoder compares texts and not rows.</p>
+<p>A CTC model can write while you are still talking, because each frame gets its symbol as it arrives. Its weakness is that each frame chooses without knowing what the others chose. Systems often add a language model that prefers “two tickets” to “too tickets.”</p>
+<h3>Second answer. Listen, then write</h3>
+<p>The other common design has two parts. An <strong>encoder</strong> reads all the frames and turns each into a vector that takes its surroundings into account. A <strong>decoder</strong> then writes the text one token at a time, like the language model in <a href="#loading">the last part</a>. It uses cross-attention at every step. Its queries come from the text so far, while the keys and values come from the sound. Whisper works this way. Special tokens at the start tell it the language and whether to transcribe or translate.</p>
+<p>The decoder knows what sentences look like. That helps when a truck drowns out a word, and it creates a new kind of mistake. Given silence or noise, the decoder can still write a fluent sentence that nobody said. A 2024 study of Whisper found invented phrases or sentences in about 1% of the recordings it examined, and judged that 38% of these inventions could cause harm.[^careless] In medicine or law, keep the recording and have a person check the text against it.</p>
+<h3>Scoring a transcript</h3>
+<p>Compare the transcript with what a careful person wrote, called the reference. Count the substituted words S, the deleted words D and the inserted words I, using as few changes as possible. Divide by the number of words N in the reference.</p>
+<div class="eq">word error rate = (S + D + I) / N</div>
+<p>Suppose the reference is “turn left at the old mill” and the system wrote “turn left at old bill.” One word is missing and one is wrong, so the word error rate (WER) is 2 / 6 ≈ 33%. Lower is better. The rate can pass 100% if the system inserts many words.</p>
+<div class="lab pad"><h3>Count the word errors</h3>
+<label class="pick">Reference <input type="text" id="weRef" value="Do not take both tablets" autocomplete="off"></label>
+<label class="pick">Transcript <input type="text" id="weHyp" value="do take both tablets." autocomplete="off"></label>
+<label class="check"><input type="checkbox" id="weNorm" checked> Ignore capital letters and punctuation</label>
+<div id="weTable"></div><div id="weRead" class="valueBox" role="status"></div></div>
+<p>The opening example has a rate of only 20%, and it reverses a medical instruction. The rate counts every word equally. Read the errors as well as the number.</p>
+<p>Also ask whose speech was tested. A study published in 2020 gave recordings of interviews to five commercial systems. The average rate was 0.35 for Black speakers and 0.19 for white speakers.[^disparities] One overall average would have hidden this. Report the rate separately for the accents, ages, languages and noise that your users bring.</p>
+<details><summary>The reference is “stop.” The system writes “please stop it now.” What is the word error rate?</summary><p>No word was replaced or lost and three were inserted. The rate is 3 / 1 = 300%.</p></details>
+</section>
+<section id="text-to-speech" data-name="Text-to-speech">
+<h2>From text to speech</h2>
+<p>Read this sentence aloud. “Dr. Shah moved to 12 Elm Dr. in 1998.” You said “doctor” once and “drive” once, although both are written Dr. You also chose where to pause and which word to stress. None of that is on the page. A text-to-speech (TTS) model has to supply it.</p>
+<p>Speech-to-text goes from many numbers to a few words and has one right answer, or nearly. Text-to-speech goes from a few words to tens of thousands of samples per second, and many different recordings would be right. Most systems divide the distance into steps.</p>
+<ol><li><strong>Write out the text.</strong> Abbreviations, dates, prices and symbols become words. This is <strong>text normalization</strong>.</li>
+<li><strong>Find the sounds.</strong> Words become <strong>phonemes</strong>, the units of sound that tell words apart. The words “ship” and “chip” differ in their first phoneme.</li>
+<li><strong>Plan the timing and melody.</strong> Each phoneme gets a length, a pitch and a loudness. Together these are called <strong>prosody</strong>.</li>
+<li><strong>Draw the sound.</strong> A network produces a mel spectrogram, frame by frame or all at once.</li>
+<li><strong>Make the wave.</strong> A second network, the <strong>vocoder</strong>, turns the spectrogram into samples that a loudspeaker can play.</li></ol>
+<h3>Give every sound its time</h3>
+<p>Text and spectrogram have different lengths, which is the alignment problem again in the other direction. One solution is to predict a duration for each phoneme and repeat its vector for that many frames. Suppose a frame covers 256 samples at 22,050 samples per second. It lasts 256 / 22,050 ≈ 11.6 ms, so a vowel of 120 ms fills about 10 frames.</p>
+<p>Another solution lets the decoder use attention to decide where in the text it is. That is flexible, and it can fail by skipping a word or repeating one. Predicted durations avoid this failure.</p>
+<p>In the lab, choose a meaning before you change the speed. The written sentence stays the same.</p>
+<div class="lab pad"><h3>Plan the sentence “I read it”</h3>
+<p>Choose the meaning</p><div class="bank" id="tsTense" role="group" aria-label="Meaning"></div>
+<p>Choose the melody</p><div class="bank" id="tsTune" role="group" aria-label="Melody"></div>
+<div id="tsRate"></div>
+<svg id="tsPlot" class="plot" viewBox="0 0 620 300" role="img" aria-label="Length and pitch of each sound"></svg>
+<div id="tsRead" class="valueBox" role="status"></div>
+<p class="note">The lengths and pitches are plausible values chosen for this page. A trained model predicts them from recordings. The symbols are from the International Phonetic Alphabet, in which iː is the vowel of “reed” and ɛ is the vowel of “red.”</p></div>
+<h3>The sound of an averaged voice</h3>
+<p>Imagine two training recordings of the same sentence. In one the pitch rises to 220 Hz at the end, and in the other it falls to 140. A network trained with squared error predicts the average, 180, which neither speaker used. The same thing happens to every fine detail of the spectrogram, and the result sounds flat and muffled. You met this problem in <a href="#diffusion">diffusion</a>, where the average of many sailboats was a blur.</p>
+<p>The remedies are similar too. Some models receive pitch, energy and duration as extra inputs, so that less is left to average.[^fastspeech] Others learn to sample one believable version by diffusion or flow matching, or by competing against a second network that tries to tell real recordings from generated ones.</p>
+<h3>From picture to wave</h3>
+<p>The mel spectrogram tells how much energy each band has. It leaves out where in its cycle each wave stands, and it merges neighboring frequencies. The vocoder has to invent the missing details so that the waves join smoothly from frame to frame. In our example it must make 256 samples from every 80 numbers.</p>
+<p>Early neural vocoders produced one sample at a time, so one second of speech took more than 20,000 steps in a row. Later designs make all samples in parallel. HiFi-GAN was reported in 2020 to run about 168 times faster than real time on one GPU of that period, and its smallest version 13 times faster on an ordinary processor.[^hifigan] The usual measure is the <strong>real-time factor</strong>, the computing time divided by the length of the speech. Taking 2 seconds to make 8 seconds of speech gives 0.25. A live conversation needs a value below 1, with room to spare.</p>
+<h3>Speech as a language</h3>
+<p>A newer route borrows the language model. A <strong>neural codec</strong> is a pair of networks trained to compress sound into a short list of whole numbers and to rebuild it. EnCodec at one of its settings describes each second with 75 frames of 8 codes. Each code picks one of 1,024 entries, which takes 10 bits. That makes 75 × 8 × 10 = 6,000 bits per second. Ordinary 16-bit samples at 24,000 per second take 384,000, which is 64 times as many.[^encodec]</p>
+<p>Codes are tokens. A model can learn to continue a sequence of text tokens with sound tokens, exactly as it continues a sentence, and the codec turns them back into sound. VALL-E, described in 2023, was trained on 60,000 hours of English in this way. It could imitate a voice it had never met from a 3-second recording.[^valle] Some newer models put text and sound tokens in one network and answer speech with speech directly.</p>
+<h3>Judge a voice, and protect the person behind it</h3>
+<p>There is no single right recording to compare with, so the standard test asks people. Listeners rate clips from 1 to 5, and the average is the <strong>mean opinion score</strong>. In its paper, the Tacotron 2 system scored 4.53 where professional recordings scored 4.58 in the same test.[^tacotron] Scores from different tests cannot be compared, because listeners, sentences and headphones differ. A useful extra check is to feed the generated speech to a speech-to-text model and measure the word error rate. That tests whether the words are clear. It does not tell you whether the voice is pleasant.</p>
+<p>A copied voice can be used to deceive. The United States Federal Trade Commission has warned about callers who imitate a relative in trouble and ask for money.[^ftc] Copy a voice only with the clear permission of the person it belongs to, say what it will be used for, and tell listeners that the speech is generated. If a familiar voice asks you for money, end the call and dial that person yourself, on a number you already know.</p>
+</section>
+<section id="voice-guide" data-name="Plan a talking device">
+<h2>Put it together. A guide that listens and answers</h2>
+<p>An invented museum wants a handheld guide that works without a network connection. A visitor asks a question aloud, the device writes it down, a language model composes an answer, and the device speaks it. The device has 8 GB of memory that delivers 50 GB per second. The operating system keeps 2 GB. Allow 1 GB for caches and other working memory.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Models for the museum guide"><table><thead><tr><th>Model</th><th>Weights</th><th>Size at 16 bits</th></tr></thead><tbody>
+<tr><td>Speech-to-text</td><td>1.5 billion</td><td>3.0 GB</td></tr><tr><td>Language model</td><td>3 billion</td><td>6.0 GB</td></tr><tr><td>Text-to-speech</td><td>0.1 billion</td><td>0.2 GB</td></tr></tbody></table></div>
+<p>Decide what you would change so that everything fits. Then work out whether the language model can keep up with the voice, which speaks 150 words a minute. Count about 0.75 words for each token.</p>
+<div class="lab pad"><div id="vgTasks"></div></div>
+<details><summary>Worked answer</summary><p>At 16 bits the models need 3.0 + 6.0 + 0.2 = 9.2 GB, and the working memory brings this to 10.2. Only 8 − 2 = 6 GB are available. The language model is the largest part, so begin there. At 4.5 bits per weight it takes 3 × 4.5 / 8 ≈ 1.69 GB. The total becomes 3.0 + 1.69 + 0.2 + 1 = 5.89 GB, which fits with almost nothing to spare. Storing the speech-to-text model at 8.5 bits per weight as well makes it 1.59 GB and the total about 4.5 GB.</p><p>The voice speaks 150 / 60 = 2.5 words each second, or 2.5 / 0.75 ≈ 3.3 tokens. At 16 bits the language model’s ceiling is 50 / 6 ≈ 8.3 tokens per second, and at 4.5 bits it is about 50 / 1.69 ≈ 30. Both are faster than the voice. Memory is the reason to shrink the model.</p><p>Speed still matters in one place. The device should begin to speak when the first sentence is ready and compose the rest while it talks. A first sentence of 15 tokens takes at least 1.8 seconds at 8.3 tokens per second and 0.5 seconds at 30. A visitor would notice the difference.</p><p>Two tests remain before the device meets the public. Measure the word error rate with visitors of many accents in a noisy hall. Then check that the smaller language model still answers correctly about the museum’s own objects.</p></details>
+</section>
+<section id="papers" data-group="Going further" data-name="Reading research papers">
+<h2>Reading research papers</h2>
+<p>When an equation looks unfamiliar, write the shapes above each term. Circle learned quantities, underline values computed from the current example, then trace one scalar output to the loss. The same operation often appears under several names.</p>
+<table><thead><tr><th>Notation</th><th>How to read it</th></tr></thead><tbody>
+<tr><td>θ* = arg min<sub>θ</sub> L(θ)</td><td>The parameter choice minimizing the objective. An optimizer generally returns an approximation.</td></tr>
+<tr><td>𝔼<sub>(x,y)∼D</sub>[ℓ]</td><td>Average loss under a distribution. A sample mean estimates it.</td></tr>
+<tr><td>X ∈ ℝ<sup>B×T×d</sup></td><td>A real-valued tensor with axes for examples, positions and features.</td></tr>
+<tr><td>∇<sub>θ</sub> L</td><td>All first partial derivatives with respect to the parameters.</td></tr>
+<tr><td>∝ exp(sᵢ)</td><td>Proportional to the exponential score. Normalize across the relevant axis for probabilities.</td></tr>
+<tr><td>p(x₁…xₜ) = ∏ᵢ p(xᵢ | x<sub>&lt;i</sub>)</td><td>A joint probability factored into predictions conditioned on the preceding tokens.</td></tr>
+</tbody></table>
+<h3>Read a real result critically</h3>
+<p>Open <a href="https://arxiv.org/pdf/1706.03762#page=4">section 3.2 of <em>Attention Is All You Need</em></a>. Reconstruct its first equation with T = 4, d = 512 and eight heads of width 64. Check each dimension before following the performance claims. Then read the paper’s model variations in Table 3. Identify what was changed, which dataset was used, and whether higher or lower scores mean better performance.</p>
+<details><summary>Worked answer · Count the attention parameters</summary><p>Each head has three 512 × 64 matrices. Eight heads give 786,432 weights. Concatenation produces 4 × 512 activations for one four-token sequence. The output projection adds 512 × 512 = 262,144 weights, for 1,048,576 total without biases. Each head uses a 4 × 4 score matrix and the divisor √64 = 8.</p><p>Table 3 reports English-to-German development results on newstest2013. For the head-count comparison, the authors adjust head widths to keep total dimension fixed. Lower perplexity and higher BLEU are favorable. This comparison concerns the tested setup. It does not establish a universal optimum for the number of heads.</p></details>
+<h3>Separate the claim from the evidence</h3>
+<ul><li><strong>Baseline.</strong> Is the comparison given similar data, compute, tuning effort and evaluation conditions?</li><li><strong>Ablation.</strong> If a component is removed, what else changes, including the parameter budget? Can the measured difference isolate the proposed mechanism?</li><li><strong>Variation.</strong> Look for multiple seeds, uncertainty estimates, held-out splits and details of preprocessing. Tiny gains may depend on one run.</li><li><strong>Reproduction.</strong> Record shapes, initialization, optimizer settings, schedule, loss reduction, masking and metric code. First reproduce one forward pass, then a gradient, then a short training curve.</li></ul>
+</section>
+<section id="quiz" data-group="Reference" data-name="Knowledge check">
+<h2>Knowledge check</h2><p>Choose an answer to see the reasoning. You can retry any question.</p><div id="questions"></div><div class="row"><strong id="grade" aria-live="polite"></strong><button id="retry" class="secondary">Start over</button></div>
+</section>
+<section id="glossary" data-name="Glossary">
+<h2>Glossary</h2><dl id="terms"></dl></section>
+<section id="transfer-review" data-name="One last question"><h2>One last question</h2><details><summary>What happens if you stack linear layers without any nonlinear activation?</summary><p>They combine into one linear transformation, or one affine transformation if you include biases.</p></details></section>
+<section id="sources" data-name="References">
+<h2>References</h2>
+<p>These readings connect the lesson to the underlying algorithms. The chapter links give longer derivations, and the papers show how researchers describe and test the methods.</p>
+<ol class="references">
+<li data-key="perceptron"><a href="https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote03.html">Cornell CS 4780 · The perceptron</a>. Linear classifiers and the mistake bound.</li>
+<li data-key="mlp"><a href="https://www.deeplearningbook.org/contents/mlp.html">Goodfellow, Bengio &amp; Courville (2016) · Deep Feedforward Networks</a>. Chapter 6 of <em>Deep Learning</em>, including XOR and computational graphs.</li>
+<li data-key="backprop"><a href="https://doi.org/10.1038/323533a0">Rumelhart, Hinton &amp; Williams (1986) · Learning representations by back-propagating errors</a>. A foundational account of learning hidden representations.</li>
+<li data-key="adam"><a href="https://arxiv.org/abs/1412.6980">Kingma &amp; Ba (2015) · Adam: A Method for Stochastic Optimization</a>. Compare Algorithm 1 with the two moment updates above. See also <a href="https://www.deeplearningbook.org/contents/optimization.html">Deep Learning, Chapter 8</a>.</li>
+<li data-key="regularization"><a href="https://www.deeplearningbook.org/contents/regularization.html">Goodfellow, Bengio &amp; Courville (2016) · Regularization for Deep Learning</a>. Early stopping, weight penalties and dropout.</li>
+<li data-key="glorot"><a href="https://proceedings.mlr.press/v9/glorot10a.html">Glorot &amp; Bengio (2010) · Understanding the difficulty of training deep feedforward neural networks</a>. Signal scale across layers.</li>
+<li data-key="he-init"><a href="https://arxiv.org/abs/1502.01852">He et al. (2015) · Delving Deep into Rectifiers</a>. Initialization for rectified units.</li>
+<li data-key="convnets"><a href="https://www.deeplearningbook.org/contents/convnets.html">Deep Learning, Chapter 9 · Convolutional Networks</a>. Sparse connections and weight sharing.</li>
+<li data-key="rnn"><a href="https://www.deeplearningbook.org/contents/rnn.html">Deep Learning, Chapter 10 · Sequence Modeling</a>. Unrolling, gated units and long-term dependencies.</li>
+<li data-key="resnet"><a href="https://arxiv.org/abs/1512.03385">He et al. (2016) · Deep Residual Learning for Image Recognition</a>. Shortcut paths and optimization.</li>
+<li data-key="layernorm"><a href="https://arxiv.org/abs/1607.06450">Ba, Kiros &amp; Hinton (2016) · Layer Normalization</a>. The dimensions over which statistics are computed.</li>
+<li data-key="attention"><a href="https://arxiv.org/abs/1706.03762">Vaswani et al. (2017) · Attention Is All You Need</a>. Scaled dot-product attention, multi-head projections and architecture comparisons.</li>
+<li data-key="safetensors"><a href="https://github.com/huggingface/safetensors">Safetensors</a>. The format description lists every field of the header.</li>
+<li data-key="gguf"><a href="https://github.com/ggml-org/ggml/blob/master/docs/gguf.md">GGUF specification</a>. A single file with metadata, tokenizer and weights. The block sizes above come from the ggml source code.</li>
+<li data-key="serialization"><a href="https://docs.pytorch.org/docs/stable/notes/serialization.html">PyTorch · Serialization semantics</a>. What <code>torch.save</code> writes, and the limits of <code>weights_only</code>.</li>
+<li data-key="pagedattention"><a href="https://arxiv.org/abs/2309.06180">Kwon et al. (2023) · Efficient Memory Management for Large Language Model Serving with PagedAttention</a>. Prefill, decoding, batching and the memory used by the cache.</li>
+<li data-key="whisper"><a href="https://arxiv.org/abs/2212.04356">Radford et al. (2022) · Robust Speech Recognition via Large-Scale Weak Supervision</a>. The Whisper paper, including its input features and known failures.</li>
+<li data-key="ctc"><a href="https://doi.org/10.1145/1143844.1143891">Graves et al. (2006) · Connectionist Temporal Classification</a>. The blank symbol and the sum over all rows.</li>
+<li data-key="careless"><a href="https://arxiv.org/abs/2402.08021">Koenecke et al. (2024) · Careless Whisper</a>. Invented passages in transcripts and their consequences.</li>
+<li data-key="disparities"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7149386/">Koenecke et al. (2020) · Racial disparities in automated speech recognition</a>. Error rates for two groups of speakers and five systems.</li>
+<li data-key="fastspeech"><a href="https://arxiv.org/abs/2006.04558">Ren et al. (2020) · FastSpeech 2</a>. Predicted duration, pitch and energy.</li>
+<li data-key="hifigan"><a href="https://arxiv.org/abs/2010.05646">Kong, Kim &amp; Bae (2020) · HiFi-GAN</a>. A parallel vocoder and its speed.</li>
+<li data-key="encodec"><a href="https://arxiv.org/abs/2210.13438">Défossez et al. (2022) · High Fidelity Neural Audio Compression</a>. The EnCodec neural codec.</li>
+<li data-key="valle"><a href="https://arxiv.org/abs/2301.02111">Wang et al. (2023) · Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers</a>. The VALL-E paper, including the authors’ note on misuse.</li>
+<li data-key="tacotron"><a href="https://arxiv.org/abs/1712.05884">Shen et al. (2017) · Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions</a>. The Tacotron 2 paper and its listening test.</li>
+<li data-key="ftc"><a href="https://consumer.ftc.gov/scams/family-emergency-scams">Federal Trade Commission · Family emergency scams</a>. Consumer advice, including alerts about cloned voices.</li>
+</ol>
+</section>
+</article><footer class="row"><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save lesson</button></footer>
+</main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

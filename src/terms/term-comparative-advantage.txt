@@ -1,0 +1,12 @@
+# idea|What does it cost you in other things?
+A surgeon types faster than any assistant in the hospital. Should the surgeon do the typing? An hour of typing costs the hospital an hour of surgery, which is a high price. The assistant gives up far less by typing. So the slower typist should type.
+The point is to measure cost in <em>other work given up</em>, not in minutes. Whoever gives up the least of the other thing has the <strong>comparative advantage</strong>. Unless the two people have exactly the same trade-off, each has a comparative advantage in something. If each does more of that work, the total grows, and a trade can leave both with more than before. David Ricardo made the argument famous in 1817 with cloth and wine.
+# example|A worked example
+In an hour, Ana makes 6 chairs or 3 tables, and Bo makes 2 chairs or 2 tables. A table costs Ana 2 chairs and costs Bo only 1. If Bo makes tables, Ana makes chairs and they swap at 1.5 chairs for a table, both do better than alone.
+Check Ana’s gain. In one hour she makes 6 chairs and swaps 3 of them for 2 tables. Alone, 2 tables would have cost her 4 chairs, and she would have had 2 left. Now she has 3 chairs and 2 tables. Bo spends the hour on 2 tables and receives 3 chairs, where alone he could have made only 2.
+# try|Change the skills
+Ana makes 3 tables an hour. Predict what happens when Bo becomes as fast as you like but his ratio of chairs to tables matches Ana’s.
+LAB
+# check|A distinction to remember
+Ana is faster at both, which is an absolute advantage. What decides the trade is the ratio. The gain is a possibility for the pair and does not say how it will be shared. In a whole country, some workers can lose while the total rises.
+? A country is worse at producing everything than its neighbor. Does it have anything to sell?|Yes. It has a comparative advantage in whatever it is <em>least</em> worse at, because there it gives up the least. Its wages will be lower, but trade still leaves it with more than producing everything alone.

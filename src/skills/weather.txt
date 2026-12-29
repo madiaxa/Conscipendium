@@ -1,0 +1,84 @@
+# pressure|Air pressure and height|column|Weigh the air above you again and watch how pressure falls as you climb|Work out how a warm layer lifts a pressure surface > flows#shear
+Why does pressure usually decrease with|1|explain|2=Pressure is thought to depend on what the air contains and not on how much of it lies above.
+What mass of air stands on|2|calculate|1=The weight of the air is badly underestimated because air feels light.|Divide the pressure of about 100,000 Pa by g.
+A whole layer of air becomes|3|interpret|3=Air is expected to keep its thickness when it warms.
+Why do weather maps show a|1|explain|1=The correction is mistaken for a repair of the instrument.
+Pressure falls with height because less|1|recall|The force of gravity is believed to fade quickly with height.
+In a standard atmosphere, the pressure|2|calculate|The same number of hectopascals is taken off at each step instead of the same fraction.|Halve the value of the row above.
+Air has a pressure of 100,000|2|calculate|The gas constant and the temperature are multiplied with the pressure instead of dividing it.|Use the ideal gas law in the form p = ρRT.
+The layer between 1000 and 500|3|calculate|The ratio of the pressures is used without its natural logarithm.|Find the scale height RT/g first.
+A station 400 m above the|1|calculate|The correction is subtracted although there is more air above sea level.
+# energy|Energy from the Sun and the ground|radiation|Balance the planet again with a different share of reflected sunlight|Find how a stronger greenhouse effect changes the balance > climate#balance
+A surface receives 400 W/m² net.|1|calculate|1=The ground flux is taken off, and the sensible heat is forgotten.
+Why is the average sunlight above|1|explain|1=The factor is blamed on clouds and not on the shape of the Earth.
+What would the ground temperature be|2|recall|2=The present average temperature is confused with the one without greenhouse gases.
+Which place receives more sunlight above|3|interpret|2=The equator is believed to receive the most sunlight on every day of the year.
+When is the Earth closest to|1|recall|2=Summer in the north is explained by a smaller distance to the Sun.
+A wet meadow and a dry|2|explain|2=The difference is looked for in the reflected light and not in evaporation.
+What makes the air near the|1|explain|1=Cold air is believed to arrive from far above.
+Follow the energy of sunlight until|1|recall|The air is believed to be heated mainly by sunlight passing through it.
+Does it show on a thermometer|2|interpret|Any use of heat is believed to show on a thermometer.
+The Earth receives 340 W/m² on|2|calculate|The reflected part is given instead of the absorbed one.
+On 21 June the Sun stands|2|calculate|The latitude itself is given as the height of the Sun.|How many degrees lie between 50° and 23.4°?
+Which facts explain why a summer|1|explain|Distance from the Sun is believed to make the seasons.
+All values are in W/m², and|2|calculate|Dry ground is expected to evaporate something in any case.
+# adiabatic|Cooling of rising air|firstlaw|Move a parcel up and down again and read its temperature|Follow air over a mountain and down the other side > weather#ridge
+A dry parcel rises adiabatically into|1|explain|1=Cooling is believed to require that heat leaves the parcel.
+By how much does a dry|1|calculate|3=The parcel is given only half of its height.
+Outside air at 250 hPa and|3|calculate|2=Outside air at −50 °C is believed to stay cold when it is compressed.
+Why does rising air cool more|2|explain|1=Shade and not released heat is believed to matter inside a cloud.
+A dry parcel of air rises.|2|explain|The temperature is believed to fall before the parcel expands.
+A parcel starts at 20°C on|2|calculate|The dry rate is used all the way up, although drops form at 1 km.|Change the rate at the cloud base.
+Air at 900 hPa has a|3|calculate|The ratio of the pressures is turned upside down, which gives a colder value.|Compressed air must come out warmer.
+Air at 20°C rises from sea|3|calculate|The descent is given the slow rate of the ascent, which returns the air to its first temperature.|There are no drops left on the way down.
+# humidity|Humidity|moisture|Cool air without removing vapor again|Judge when heat becomes dangerous for a body > weather#cooling
+Air cools at constant vapor pressure|1|recall|1=The dew point is taken for a middle value and not for saturation.
+Winter air is heated in a|2|explain|1=The dew point is believed to depend on the temperature of the room.
+In dry air, how do the|2|interpret|1=The wet bulb is believed to reach a lower temperature than the dew point.
+Roughly how much more vapor does|2|recall|2=One degree is believed to make hardly any difference.
+Match each measure with its meaning.|1|recall|Relative humidity is mistaken for the amount of vapor in the air.
+Air at 24°C has a dew|1|apply|Fog is expected as soon as the air begins to cool.
+At 20°C, saturated air has a|1|calculate|The vapor pressure itself is read as a percentage.
+Explain why a wet-bulb temperature near|3|explain|Drinking enough is believed to be sufficient protection at any humidity.
+Air can hold about 7% more|2|calculate|The increase is believed to happen only once.
+# clouds|How clouds and fog form|fog|Mix warm breath with cold air again|Explain how air pollution can change a cloud > weather#droplets
+Cold and warm moist air mix,|3|explain|3=The mixture is believed to be colder than both of its parts.
+What do cloud drops need besides|1|recall|1=Only frozen water is believed to form clouds.
+Match each kind of fog with|2|apply|All fog is believed to come from cooling at night.
+Match each cloud with what it|2|interpret|Clouds are read by their beauty or color and not by how they form.
+Sort these clouds by the height|1|recall|The prefix “alto” is translated as “the highest.”
+In nature a cloud drop forms|1|recall|Pure air is believed to form drops as soon as its humidity passes 100%.
+A clear, calm night follows a|2|explain|The air is believed to cool first and the ground afterward.
+Match each light in the sky|2|recall|A halo is taken for a small rainbow made by drops.
+# rain|From drops to rain|rain|Let drops of different sizes fall again|Follow rain into a river > forecast#river
+How much more water does a|2|calculate|1=The ratio of the diameters is given and not the ratio of the volumes.
+Snow melts in a warm layer|2|apply|2=Every kind of ice from the sky is called hail.
+Where do you look for a|1|recall|1=The rainbow is confused with a halo, which surrounds the Sun.
+In a cloud at −15 °C,|3|explain|Crystals are believed to grow only by colliding with drops.
+A raindrop falls at a steady|1|calculate|The drop is treated as if it kept accelerating in free fall.
+A storm drops 25 mm of|2|calculate|Square kilometers are turned into square meters with a factor of a thousand.|One square kilometer has a million square meters.
+Snow falls from a cloud. What|3|apply|The temperature at the ground alone is believed to decide the kind of precipitation.
+# stability|Stability of the air|stability|Give the lifted parcel different surroundings again|Read the stability of the air from a smoke plume > weather#smoke
+At the same pressure and composition,|1|apply|2=Warm air is believed to be heavier because it holds more energy.
+Why do the tops of thunderstorms|2|explain|1=The atmosphere is believed to end at the top of the clouds.
+The air cools by 8 °C|2|interpret|3=The dry rate alone is used, and the rate inside a cloud is forgotten.
+The lid over a town sinks|2|calculate|1=Only one of the two changes is counted.
+A parcel at 22°C stands in|1|apply|Pressure and not density is believed to push the parcel.
+The line shows the temperature of|2|apply|The bubble is lifted until it reaches 0°C and not until it matches its surroundings.
+The air has 15°C at the|2|calculate|A temperature that falls with height is taken as proof of instability.
+Put the layers of the atmosphere|1|recall|The stratosphere is placed at the top because airplanes fly near it.
+A town gives off 50 g|3|calculate|The speed of the wind is left out, so only the size of the layer is used.|How much air passes the town each second?
+# storms|Soundings and severe storms|sounding|Compare the four balloon flights again|Read how wind turns with height > tornado2021#turning
+What does the area between the|2|interpret|1=The area is believed to measure water and not energy.
+What updraft speed would a CAPE|2|calculate|1=The factor 2 under the root is forgotten.|All the energy turns into ½w².
+You hear thunder. What should you|1|judge|1=Shelter from rain is taken for shelter from lightning.
+The energy that works against a|2|recall|The inhibition is confused with the available energy above it.
+You count 6 seconds between lightning|1|calculate|The seconds are read directly as kilometers.
+On this balloon flight, the temperature|2|interpret|The coldest point of the curve is taken for the lid.
+A friend plans a hike across|3|judge|A clear sky at noon is taken as a sign that no storms will come.
+# measure|Observing and applying|waterbudget|Close the budgets again|Plan one forecast from beginning to end > forecast#snowcase
+Water storage gains 2 mm locally|1|calculate|3=The rain is not subtracted.
+Take the usual estimate that cloud|2|calculate|3=The difference is multiplied by 100 m and not by 125 m.
+Why does a wind machine in|3|explain|3=Wind itself is believed to protect the blossoms from any cold.
+Where should a thermometer hang if|1|apply|The reading in the Sun is believed to be the true temperature on a hot day.
+It is a clear, calm night|3|judge|The machine is believed to warm the air by itself.

@@ -1,0 +1,12 @@
+# idea|Say what you want, not how to find it
+You tell a librarian: “I would like the titles of all books by Woolf, sorted by year.” You do not say which shelf to go to or in what order to look. <strong>SQL</strong> lets you speak to a database in the same manner. You describe the result, and the database decides how to get it.
+A question has a fixed form. SELECT names the columns you want to see. FROM names the table. WHERE states a condition that rows must meet. ORDER BY sorts. With JOIN you connect two tables, for instance loans with members. Other commands add rows, change them or delete them.
+The language dates from the 1970s and is still in use nearly everywhere, because the question stays the same even when the machine behind it changes completely.
+# example|A worked example
+SELECT name FROM members WHERE town = ’Dale’ asks for the names of all members who live in Dale.
+# try|Ask the table
+Choose the question. Predict which rows come back.
+LAB
+# check|A distinction to remember
+You describe the result that you want and not the steps. The database chooses the steps, for example whether to use an index.
+? Someone types DELETE FROM members and forgets the WHERE. What happens?|Every row is deleted, since no condition limits the command. Careful people first run a SELECT with the same WHERE to see which rows will be hit, and they work inside a <a href="glossary-database-transaction.html" class="termLink">transaction</a>.

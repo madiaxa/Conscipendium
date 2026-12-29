@@ -1,0 +1,11 @@
+# idea|Twins with different weights
+An atom is known by its protons. Six of them make it carbon, seven make it nitrogen, whatever else is inside. The nucleus also holds neutrons, which add weight but no charge. Since the charge decides how many electrons surround the atom, and the electrons decide its chemistry, two atoms with the same protons behave almost alike even if one has more neutrons. Such twins are <strong>isotopes</strong> of one element. The name means <em>same place</em>, because they share a box in the periodic table.
+The number in a name like carbon-14 counts protons and neutrons together. Some combinations hold together forever. Others are unstable and decay after a while. Stable or not, heavier isotopes react and evaporate slightly more slowly, and scientists read old climates from such small differences.
+# example|A worked example
+Every carbon atom has 6 protons. Carbon-12 has 6 neutrons and carbon-14 has 8. They behave almost alike in chemistry, but carbon-14 is radioactive.
+# try|Build a nucleus
+Choose protons and neutrons. Predict what changes when you add a neutron: the name of the element, or its weight?
+LAB
+# check|A distinction to remember
+Not every isotope is radioactive. Most of the atoms around you are stable isotopes.
+? An atom loses an electron. Has it become another isotope?|No. It has become an ion, an atom with a charge. The nucleus is unchanged, so both the element and the isotope are the same.

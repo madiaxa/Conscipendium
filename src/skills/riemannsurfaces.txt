@@ -1,0 +1,34 @@
+# maps|Branches and holomorphic maps|charts|Follow a root around its branch points again|Describe the surface of a cube root with three branch points
+A square root of z(z − 1)(z − 2)|2|calculate|1=A closed path is believed to restore every value.
+What are the holomorphic functions on a compact|1|recall|1=Polynomials are believed to stay finite at ∞.
+What is the degree of the map z ↦ z³ + 1/z|2|calculate|1=The pole at 0 is not counted.
+Which points of the Riemann sphere|2|calculate|The point ∞ is not tested.|What happens on a very large circle?
+The map z ↦ z³ −|2|calculate|The multiplicity is believed to be 3, the degree of the polynomial.
+# tori|Tori and elliptic functions|tori|Change the basis of a lattice again|Express the derivative of ℘ through ℘
+For which τ is the torus ℂ/(ℤ + ℤτ)|2|apply|1=Lattices are compared by their shape alone, and 2i is believed to be similar to i.
+Why has no elliptic function exactly one|2|explain|1=Elliptic functions are believed to have no poles.
+The torus with τ = (1|2|calculate|The number 2 is taken for the new imaginary part because i/2 goes to 2i.|Apply τ ↦ −1/τ first.
+The Weierstrass function ℘ is a|2|calculate|The branch point at the pole is left out.
+An elliptic function for the lattice|3|calculate|The second zero is believed to be the mirror image in the real axis.|What do the zeros add up to, up to lattice points?
+# genus|Genus and branching|branching|Count the branch points of a double cover again|Find all branched covers of the sphere by a torus with two sheets
+A compact Riemann surface covers the sphere with 2|1|calculate|1=Half the number of branch points is given, without the subtraction of 1.
+A surface lies over the sphere with 3 sheets|2|design|The −2 of the sphere is not multiplied by the number of sheets.
+What is the genus of a smooth projective plane|1|calculate|1=The degree is taken for the genus.
+Match each equation with the genus|2|calculate|The branch point at ∞ is forgotten for odd degree.
+The projective curve x⁴ + y⁴|3|calculate|Each branch point is counted once and not with e − 1 = 3.|Solve for y and look for values with fewer than four solutions.
+# divisors|Differentials, divisors and Riemann–Roch|riemannroch|Balance zeros and poles on the sphere again|Show that every curve of genus 2 is a double cover of the sphere
+How many linearly independent holomorphic|2|calculate|1=The degree of the polynomial is taken for the dimension.
+What is the degree of the divisor of a nonzero|1|recall|1=The rule for functions, degree 0, is used for differentials.
+A divisor D on a compact Riemann surface|2|calculate|3=The term 1 is left out.
+Order the divisors on a compact surface|2|calculate|The canonical divisor is treated by the formula for large degree.
+The function z²(z − 1)/(z −|2|calculate|The order 3 of the numerator is given.
+Let P be a point on|2|calculate|The dimension n + 1 of the sphere is used.
+Use the Riemann–Roch theorem to show|3|explain|A surface of genus 0 is called a sphere because of its topology alone.
+# geometry|Uniformization and modular curves|uniformization|Match a genus with its universal cover again|Find the genus of X₀(N) for a new prime N
+Which is the universal cover of a compact|1|recall|1=The cover of a torus is chosen.
+Which space do the cusp forms of weight 2|2|recall|1=Forms of weight 2 are confused with functions.
+For Γ₀(23) the index is 24|2|calculate|The two cusps are not subtracted.
+The genus of X₀(N) is 1 + m/12|2|calculate|The terms for the elliptic points are added and not subtracted.
+Sort these Riemann surfaces by their|3|judge|All open subsets of the plane are believed to have the plane as their cover.
+The quotient of the upper half-plane|1|calculate|The area is divided by the index.
+For Γ₀(11) the index is 12,|2|calculate|The number of cusps is subtracted without being halved.

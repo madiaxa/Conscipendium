@@ -1,0 +1,43 @@
+# budget|The cost of a network|budget|Change the size and the text in the calculator again|Combine savings that act on different costs > optnet#together
+A training run is repeated with three|1|calculate|2=The two factors are added.
+Which estimate gives the operations|2|recall|2=Parameters are believed to act on each other.
+A model uses 20 billion parameters|2|calculate|A power of ten is lost.
+Match each method with the cost|2|apply|Every method is believed to save the same kind of cost.
+# steps|Better training steps|steps|Compare the two update matrices again|Check a claimed speedup > optnet#evidence
+What does the Muon optimizer|3|recall|2=Muon is confused with Adam, which divides each entry.
+A study tunes an established|2|judge|3=The drop is taken for a law and not for a weak comparison.
+A deep network has several parallel|3|explain|1=A stable sum is confused with an inverse of a special form.
+At each layer, a mixing step|2|calculate|The gains of 5% are added, which gives a factor of 6.
+# experts|Experts and routing|experts|Spread the tokens over the experts again|Find out what recurrence saves > optnet#recurrent
+A mixture-of-experts layer has 256|2|explain|1=Idle experts are believed to need no memory.
+Why do designers of mixture|2|explain|1=Every expert is believed to need every token.
+A layer has 64 experts|1|calculate|The share 1/16 is read as 16 experts.
+A mixture of experts holds 300 billion parameters and uses|2|calculate|Storage is believed to fall with the share of the weights that a token uses.
+# lookback|Attention over long texts|lookback|Double the length of the text again|Design a state of fixed size > optnet#recurrent-designs
+A model attends fully to all|2|calculate|3=A cache is believed to remove the comparisons.
+A sparse attention method picks|3|explain|2=The cache is confused with the weights.
+Why do many trained transformers|3|explain|1=A large share of attention is taken for a sign of importance.
+The curves show the total number|2|interpret|The steepest curve is chosen, although a fixed window grows in a straight line.
+# recurrent|Recurrent language models|recurrent|Combine two updates by hand again|Compare networks that loop in depth > optnet#loops
+A state update doubles h|2|calculate|3=The second step is not applied to the 3 that was added before.
+Which operation specifically|2|recall|2=Longer memory is confused with repeated processing.
+Which design still has a growing|2|judge|1=A state of fixed size is believed to grow with the text.
+A memory starts at 8 and retains|1|calculate|The loss of a quarter of 8 is subtracted twice.
+Each of 24 layers holds 65536|2|calculate|The number of bytes is divided by 1,000,000, although a MiB has 1,048,576.
+A network has 2 layers with 3.5 million parameters each and|2|calculate|Each repetition is thought to need its own parameters.
+# rewards|Learning from marks|marks|Follow the rewards of one group again|Compare marks with a teacher’s advice > optnet#teachers
+In reinforcement learning with a group|2|calculate|1=A right answer is believed to earn a push in every case.
+After reinforcement learning, a model|3|judge|1=A better first attempt is taken for new abilities.
+A coding model is rewarded when|1|recall|2=Any training on known answers is given the same name.
+What distinguishes on-policy|2|explain|2=The student is believed to teach the teacher.
+Put the steps of one round of reinforcement|2|recall|The average is subtracted before the answers are checked.
+# votes|Several attempts|votes|Change the chance of a single attempt again|Plan the attempts for a hard question > optnet#transfer
+Independent attempts at a yes-or-no|2|apply|1=More votes are believed to improve every method.
+A model solves a task with a chance|2|calculate|The chances are added, which gives 60%.|Work out the chance that all three attempts fail.
+A model answers a question many times, and the most|2|judge|More attempts are believed to help at any level of skill.
+A model solves 10% of a set of programming tasks. You may|3|design|A majority vote is used where a checker would accept a single right attempt.
+# evidence|Judging a claimed gain|evidence|Repeat the comparison with fewer questions again|Read a research paper critically > neural#papers
+Two models are tested on 30|3|calculate|2=A small gap is believed to be convincing with few questions.
+A new training method scores 3|2|judge|A repeated result is taken for a weakness of the claim.
+Four studies compare a new model|2|judge|The largest gain is chosen without a look at the number of questions.
+A model answers half of 400 independent test questions|2|calculate|The uncertainty of one model is taken for the uncertainty of the difference.

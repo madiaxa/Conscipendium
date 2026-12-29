@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cache · Conscipendium</title>
+<meta name="description" content="A cache is a small, fast store that keeps copies of things used recently. It saves the longer way to the place where the originals are kept.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-cache.js"></script><meta name="dateCreated" content="2026-12-26"><meta name="dateModified" content="2026-12-26T07:01:05Z"></head>
+<body data-page="term-cache">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Cache</h1><div class="timing" data-minutes="5" data-words="400">5 min read · 400 words</div>
+<p class="lead">A cache is a small, fast store that keeps copies of things used recently. It saves the longer way to the place where the originals are kept.</p>
+</section>
+<article>
+<section id="idea" data-name="The desk and the archive"><h2>The desk and the archive</h2>
+<p>You work with files from an archive in the cellar. Each trip takes minutes, so you do not carry a file back after every glance. You keep it on your desk, because you will probably need it again. The desk is small. When it is full, the file that you have not touched for the longest time goes back.</p>
+<p>A processor does the same with data. Its main memory is large and answers slowly. Close to the processor sits a small, fast memory that keeps copies of what was used recently. Such a store is a <strong>cache</strong>. Finding the wanted item there is a <em>hit</em>. Having to fetch it from farther away is a <em>miss</em>.</p>
+<p>The idea returns wherever something is slow to fetch. A browser keeps pictures of pages that you have visited, and an operating system keeps parts of files. It works because most things are used more than once within a short time.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A hit takes 1 nanosecond and a miss 100 nanoseconds more. If 97 of 100 requests are hits, the average is 1 + 0.03 × 100 = 4 nanoseconds. If only 90 are hits, it is 1 + 0.10 × 100 = 11. Seven more misses in a hundred make the average almost three times as long.</p>
+</section>
+<section id="try" data-name="How rare must a miss be?"><h2>How rare must a miss be?</h2>
+<p>A cache finds 90% of what is asked for. You improve it to 95%. Predict whether the average time falls a little or almost by half.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>A cache holds copies, not the only version. You can empty it without losing anything except time. The danger is a different one: the original may change while the copy stays old. A web page that shows yesterday’s price often comes from a stale copy.</p>
+<details><summary><span>A program reads a billion different values, each exactly once and in no order. Does a larger cache help?</span></summary><p>Hardly. A cache pays off when something is used again, or when its neighbors are. Here nothing returns, so almost every request is a miss at any size.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="the-rust-compiler.html#optimize">The Rust Compiler</a></li><li><a href="advanced-rust.html#wrappers">Advanced Rust</a></li><li><a href="databases-and-the-cloud.html#shapes">Databases and the Cloud</a></li><li><a href="the-operating-system.html#turns">The Operating System</a></li><li><a href="processing-unit.html#reorder">The Processing Unit</a></li><li><a href="neural-networks.html#backprop">Neural Networks</a></li><li><a href="optimizing-neural-networks.html#recurrent">Optimizing Neural Networks</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Cache_(computing)" aria-label="Cache on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T07:01:05Z">26 December 2026 at 07:01:05 UTC</time>.<br>Created on <time datetime="2026-12-26">26 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

@@ -1,0 +1,106 @@
+# motion|Plates and their motion|shell|Work out the motion of two stations again|Work out a motion from receivers on both sides of a fault > plates#rupture
+Two stations move east at 32|1|calculate|1=The two speeds are added although both stations move the same way.
+What is the lithosphere?|1|recall|2=The plates are believed to float on a liquid core.
+Two receivers both move 30 mm|1|calculate|1=The two motions are added, although they are equal.
+About how fast do plates move?|1|recall|3=Plate motion is believed to be fast enough to see.
+What lies under the plates and|1|recall|3=The mantle under the plates is believed to be liquid.
+Your fingernails grow about 35 mm|1|calculate|The change from millimeters to kilometers is off by a factor of a thousand.
+A station moves 30 mm per|2|calculate|The two parts are added to 70.
+Sort the layers of the Earth|2|apply|The mantle is believed to be a sea of molten rock.
+Which observations support the idea that|1|judge|The matching shape of two coasts is believed to be the only evidence.
+# spreading|Sea-floor spreading|stripes|Reconstruct the spreading ridge again|Close the balance between new and old sea floor > plates#forces
+Matching markers of age 4 million|2|calculate|1=Only one side of the ridge is counted.|Add the two distances first.
+One flank moves at 20 mm|1|calculate|2=The two rates are averaged.
+Why does rock melt under a|2|explain|3=Friction is believed to melt the rock.
+Why are the magnetic stripes roughly|2|explain|3=The mirror pattern is blamed on two eruptions.
+Why is sediment thickness an imperfect|2|judge|3=Sediment is believed to come only from land.
+A band of sea floor 60|1|calculate|Kilometers and millimeters are mixed.
+A marker 90 km from the|1|calculate|The rate of one side is doubled.
+Three stripes on one side of|3|calculate|A constant rate is assumed for the whole time.
+Put the way in which a|2|recall|The stripes are believed to form after the rock has moved away.
+A friend says that the ages|3|judge|A single observation is believed to be enough to decide between two explanations.
+# boundaries|Plate boundaries and landscapes|margins|Compare the four boundaries again|Identify an unfamiliar coast from its traces > plates#fieldwork
+Why can magma form above a|2|explain|1=Friction is believed to melt the plate.
+Which observation most directly supports lateral|1|interpret|2=An even sea floor is taken for a sign of sideways motion.
+What do we call the descent|1|recall|2=Subduction is confused with the quiet sliding of a fault.
+Which fault forms where the crust|2|recall|1=The faults of stretching and of squeezing change places.
+You stand on one side of|2|interpret|1=The motion is believed to reverse when you change sides.
+What is isostasy?|1|recall|1=Isostasy is confused with a property of earthquake waves.
+Where do the volcanoes of a|2|recall|1=The volcanoes are expected where the slab enters the mantle.
+Two continents collide. Why can mountains|3|explain|1=High mountains are believed to hold the magma back.
+Match each movement of two plates|1|recall|Every boundary is believed to have volcanoes.
+A block of crust with a|2|calculate|Half of the block is believed to lie below.|Compare the weight of the block with the weight of the mantle it pushes aside.
+Which kind of force made this|2|interpret|Folds are believed to form where the crust is stretched.
+Put the chain that feeds the|2|explain|The slab is believed to melt as soon as it reaches the hot mantle.
+The arrows show the motion of|2|interpret|The absolute direction of one plate is used and not the motion of one plate relative to the other.
+# slab|Earthquakes under a coast|section-map|Fit the section through the coast again|Judge a coast from depth, trench and volcanoes > plates#fieldwork
+Quakes deepen 45 km over 90|2|calculate|1=The slope is turned upside down.
+What is the epicenter?|1|recall|1=The epicenter is confused with the focus.
+Quakes begin at 30, 60 and|2|calculate|1=The depth is taken for the distance.
+What does a map of epicenters|1|interpret|2=The map is believed to hide the number of events and not their depth.
+How deep are the deepest earthquakes|1|recall|1=Earthquakes are believed to stop at the bottom of the crust.
+A slab goes down 40 km|1|calculate|The slope is multiplied the wrong way round.
+The dots are earthquakes under a|2|interpret|The place of the deepest earthquakes is taken for the start of the slab.
+A slab sinks at an angle|2|calculate|The length along the slab, 156 km, is given.
+Earthquakes line up along a slab|1|calculate|The depth is believed to grow by the same number of kilometers as the distance.
+# forces|Forces that move the plates|forces|Compare the forces on a plate again|Estimate how long an ocean plate survives > plates#stripes
+Which plate force is directly associated|1|recall|3=Ridge push is mistaken for the pull of the slab.
+What is slab pull?|1|recall|3=Plates are believed to attract each other across an ocean.
+A ridge 1,000 km long adds|2|calculate|1=The length and the width are added.
+New sea floor is made all|1|explain|2=The core is believed to make room for the new crust.
+New sea floor forms along 60,000|2|calculate|The change from millimeters to kilometers is missed by a factor of a thousand.
+The ocean floor covers 300 million|2|calculate|The ocean floor is believed to be as old as the continents.
+Which observations suggest that slab pull|2|interpret|Currents in the mantle are believed to carry all plates like rafts at the same speed.
+Mantle rock rises at 5 cm|1|calculate|Kilometers are converted to centimeters with the wrong power of ten.
+# faults|Faults and the earthquake cycle|rupture|Keep the slip budget again|Apply the budget to a real great earthquake > kamchatka#budget
+Plate motion loads a fault at|2|calculate|1=The creep is not subtracted.
+What can an estimated slip deficit|3|judge|3=The deficit is believed to give the size and date of the next earthquake.
+What is elastic rebound?|1|explain|3=The whole plate is believed to jump back.
+What is creep on a fault?|1|recall|1=Creep is confused with an earthquake.
+A slip deficit equals that of|2|judge|1=A fault is believed to work like a clock.
+Receivers approach at 24 mm a|2|calculate|1=The steady slip is not subtracted.
+Put the events of an earthquake|1|recall|The rock is believed to bend only during the earthquake.
+A fault takes up 35 mm|1|calculate|The creep is added to the loading.
+A fence was built across a|1|calculate|Meters are not converted, which gives 0.03 mm.
+A trench across a fault shows|2|calculate|The span is divided by the number of earthquakes and not by the number of intervals.|How many gaps lie between four earthquakes?
+A headline says, “The fault is|3|judge|“Overdue” is believed to mean that the date is near.
+# waves|Seismic waves and location|waves|Locate the epicenter again with three stations|Find out what S waves say about the core > plates#waves
+P waves travel at 6 km|2|calculate|1=A distance is believed to include a direction.
+The P and S waves arrive|1|calculate|3=The seconds are divided and not multiplied.
+Why are three stations needed to|2|explain|2=A station is believed to measure the direction of the source.
+The focus is 50 km from|2|calculate|3=The focus distance is taken for a horizontal distance.|The distance, the depth and the map distance form a right triangle.
+What can S waves not travel|1|recall|3=The solid mantle is believed to be liquid.
+Is this a property of P|1|recall|The two kinds of waves change places.
+Two stations already place the earthquake|2|apply|The third circle is only made to touch one of the other two.
+P waves travel at 8 km/s|3|calculate|The difference of the two speeds is multiplied by the time.|How much later does the S wave arrive for each kilometer?
+An earthquake starts at 10:15:00. A|1|calculate|The speed is multiplied by the distance.
+Put the way to find an|1|recall|The epicenter is believed to lie at the station where the waves arrive first.
+# size|Moment and magnitude|size|Scale the rupture again|Find why a first magnitude can be too low > kamchatka#magnitude
+The mean slip triples while slipped|2|calculate|1=The two factors are added.
+Which quantities make up the seismic|1|recall|2=The moment is confused with the effects of the earthquake.
+The seismic moment grows a thousandfold.|2|calculate|1=Each factor of ten is believed to be one unit of magnitude.
+The moment doubles. By about how|3|calculate|2=Doubling the moment is believed to add a full unit.|Take two thirds of the logarithm of 2.
+A patch of 20 km by 10 km has|1|calculate|The two sides are added.
+A patch of 20 km by 10 km slips|2|calculate|Square kilometers are converted with a factor of a thousand and not a million.
+One full unit of magnitude multiplies|2|calculate|A unit of magnitude is believed to be a factor of ten in the moment.
+The rupture must reach magnitude 7.0,|3|design|The area alone is believed to decide the magnitude, without the slip.
+# shaking|Shaking, tsunamis and risk|shaking|Read again why soft ground shakes more than rock|Follow a real tsunami across the Pacific > kamchatka#crossing
+Why might two neighborhoods report different|2|explain|2=All buildings are believed to react in the same way.
+What is the difference between magnitude|1|recall|3=The two numbers are believed to be scales for small and large events.
+Why can soft ground shake more|2|explain|2=Soft ground is believed to swallow the waves, as a cushion would.
+A tsunami moves from 4,000 m|2|calculate|3=The square root is forgotten.
+Which offshore earthquakes are the most|2|apply|1=Every strong earthquake under the sea is believed to make a tsunami.
+Does this belong to the hazard,|2|apply|Hazard and risk are believed to be the same.
+A building sways most strongly at|2|calculate|Taller buildings are believed to be in greater danger in every earthquake.
+Two towns are equally far from|3|judge|The distance from the rupture is believed to decide the damage alone.
+# landscape|Uplift, erosion and field evidence|rivers|Follow the rock from the summit to the delta again|Reconstruct an unfamiliar coast from its traces > plates#fieldwork
+An old shoreline is now 18|2|calculate|1=The rise of the sea is subtracted and not added.
+Rock rises 3 mm a year,|1|calculate|1=The uplift is given without the erosion.
+How can a river cross a|2|explain|1=Rivers are believed to be younger than every ridge they cross.
+Which observations point to a subducting|1|interpret|A river is taken for a sign of subduction.
+Which of these can carry rock|1|apply|Only running water is believed to move rock.
+Three old shorelines were dated. The|2|calculate|The highest shoreline is believed to have risen fastest.
+Follow a grain of quartz from|1|recall|Sand is believed to turn into rock by drying out.
+On an unknown coast you find|3|design|One observation is believed to prove the whole story.
+Two receivers on both sides of|1|calculate|The two rates are added.
+A river carries 20 million tonnes|3|calculate|The mass is not converted into a volume.

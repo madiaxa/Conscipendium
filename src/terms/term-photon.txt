@@ -1,0 +1,13 @@
+# idea|Light comes in portions
+You can pour water in any amount, it seems, until you look closely enough and find molecules. Light is similar. A lamp seems to shine smoothly. A sensitive detector in a nearly dark room, however, clicks: click … click click … click. Each click is one portion of light, a <strong>photon</strong>. There are no half clicks.
+How much energy a portion has depends only on the color. Blue portions are larger than red ones, and X-ray portions are thousands of times larger still. That is why sunlight can burn your skin with its ultraviolet part, while a radiator, which gives off far more energy in infrared, only warms you.
+Albert Einstein used this idea in 1905 to explain how light knocks electrons out of metal. The name <em>photon</em> came into use in 1926.
+# example|A worked example
+A photon of green light with a wavelength of 530 nanometers carries about 2.3 electronvolts, or 3.7 × 10⁻¹⁹ joules. A one-watt green lamp sends out about 2.7 × 10¹⁸ of them each second.
+# try|Free an electron
+A metal gives up an electron only if a single photon brings enough energy. Predict whether brighter red light will do it.
+LAB
+For simplicity every photon here frees one electron. In reality only a few do.
+# check|A distinction to remember
+Brighter light has more photons and not stronger ones. Dim blue light can release electrons from a metal that bright red light leaves alone, because each blue photon has enough energy by itself. Photons still show the interference patterns of waves.
+? Send light through two slits so weakly that only one photon is under way at a time. What appears on the film after a week?|Single dots at first, and in the end the striped pattern of a wave. Each photon arrives as one portion, and where it arrives follows the wave.

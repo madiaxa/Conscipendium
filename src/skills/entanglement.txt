@@ -1,0 +1,32 @@
+# states|Entangled states|density|Trace out one half of the pair again|Entangle a system with its surroundings > openquantum
+What does it mean that a pure|1|recall|1=Entanglement is believed to be a force.
+A qubit has the density operator|1|interpret|2=The mixture is confused with a state that points along z.
+A pure state of two systems|2|recall|1=The number of Schmidt coefficients is taken for the dimension.
+A pair of qubits is in the state (∣00⟩|1|calculate|The parts are believed to have no more entropy than the whole.
+Which states of two qubits|2|calculate|Any sum of several terms is believed to be entangled.
+A pair of qubits is in the state √0.8|2|calculate|The square roots are used as probabilities.
+For a∣00⟩ + b∣01⟩ + c∣10⟩ +|1|calculate|The sign of the last term is believed not to matter.
+# bell|Bell’s theorem|bell|Play the game with shared plans and with a shared pair again|Ask which assumption has to go > quantumrigor#gleason
+Two people win the CHSH game|2|judge|1=The result is believed to prove a signal faster than light.
+What is the largest value of|1|recall|1=The limit for local plans is given.
+Three pairs of measuring directions|2|calculate|The directions are chosen in parallel, which gives only S = 2.
+In the CHSH game the best shared|2|calculate|The angle 45° is used, which gives 50%.
+Ana and Ben share an entangled|3|explain|The sudden change of the state is believed to be visible to Ben.
+# protocols|Copying and teleporting|teleportation|Go through the four results of the teleportation again|Compare quantum and classical messages > shannon
+Which property of quantum mechanics|2|explain|2=Randomness is believed to forbid copying.
+Quantum teleportation has been|1|recall|3=The pair alone is believed to carry the state across.
+Put the steps of teleportation|2|recall|Ben is believed to correct his qubit before he knows the result.
+A machine that copies two states|2|explain|The rule is believed to forbid the copying of orthogonal states too.
+Ana teleports the state α∣0⟩|2|apply|A wrong place of α and β is confused with a wrong sign.
+In superdense coding Ana and|1|recall|One qubit is believed to carry one bit always.
+# noise|Mixed pairs and measurements|mixed|Add noise until the entanglement is gone again|Watch noise at work in a qubit > openquantum#bloch
+A two-qubit state has a partial|2|recall|3=Entangled states are believed to violate a Bell inequality in every case.
+A source makes pairs in the|2|calculate|The limit for a violated Bell inequality, 0.707, is used for entanglement.
+Two states are not orthogonal.|1|recall|2=States that are not orthogonal are believed to be impossible to tell apart at all.
+The state p∣Φ⁺⟩⟨Φ⁺∣ + (1 −|1|calculate|The state is believed to be entangled for every p above 0.
+Two states occur equally often|2|calculate|1 − 0.6 is used for the chance of success.
+# computing|Quantum computing|circuits|Turn the arrow of Grover’s search again|Compare the classes of easy and hard problems > pnp
+Grover’s search looks for one|1|recall|1=The gain is believed to be exponential for every search.
+The code with three qubits stores|2|explain|1=Each qubit is believed to need its own measurement.
+Grover’s search among N entries|2|calculate|More calls are believed to help always.
+The code with three qubits corrects|2|calculate|The chance of a flip is multiplied by 3, because there are three qubits.

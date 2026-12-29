@@ -1,0 +1,33 @@
+# sequences|Completeness and sequences|sequences|Find the number N for a smaller tolerance again|Prove convergence without knowing the limit > functional#norms
+Let S be the set|2|explain|2=The bound √5 is believed to be a fraction.
+Which statement says that aₙ|3|interpret|1=The quantifier for ε is not reversed when the statement is denied.
+A bounded sequence of real|3|judge|3=A second limit point is believed to be possible even if there is only one.
+A sequence has the terms|2|design|The first number with a distance of exactly 0.5 is chosen.
+The set of all numbers|1|calculate|The largest element is looked for in place of the least upper bound.|List a few values with even and with odd n.
+As n grows, √(n² +|2|calculate|The two roots are both taken to grow without bound, so the limit is called infinite.|Multiply by the sum of the two roots.
+A sequence begins with a₁|3|calculate|The equation for the limit is solved without choosing the right root.|If the limit is L, then L = √(6 + L).
+Which statements hold for every|3|judge|A sequence with a convergent subsequence is believed to converge.
+# series|Series|series|Reorder the alternating series again|Ask how a Fourier series converges > harmonic
+Which series converges, but not|2|judge|2=The terms are believed to tend to zero although they approach 1 in size.
+The power series Σ n²|2|calculate|The radius for x² is given as the radius for x.
+Sort these series by their|2|judge|Terms that tend to zero are believed to be enough.
+The series Σ 1/(n(n +|2|calculate|The sum is found from the first few terms.|Write 1/(n(n + 2)) as half a difference.
+# continuity|Continuity and compactness|continuity|Look for a δ at every marked place again|Move compactness to spaces of functions > functional#compact
+Which function is continuous on|2|judge|1=Boundedness of the slope is not considered, or √x is believed to fail because of its steep start.
+On which set does every|3|judge|3=The limit point 0 is not seen to be missing.
+The graph of f jumps|1|interpret|A steep part of the graph is taken for a break.
+A map T of a|3|judge|1=Shrinking every distance is believed to be the condition of the theorem.
+To prove that x² is|2|design|The δ is chosen for one point and used at another.|For x within 1 of 2, abs(x + 2) is below 5.
+Give a continuous function on|2|explain|The theorem is quoted for a set that is not closed or not bounded.
+# uniform|Uniform convergence and limits|uniform|Find the largest gap between the functions again|Exchange limits under weaker conditions > measuretheory#convergence
+On which interval do the|2|judge|2=Convergence at every point is taken for uniform convergence.
+Continuous functions fₙ converge at|3|judge|1=A continuous limit is believed to be enough.
+Which sequences converge uniformly on|3|judge|Convergence at every point is taken for uniform convergence.
+The functions fₙ(x) = n|3|calculate|The value at a fixed x is taken for the largest one.|Find the maximum of the function with a derivative.
+For gₙ(x) = 2nx e^(−n|3|calculate|The limit is taken inside the integral.|Calculate the integral for fixed n first.
+# calculus|Derivative and integral|derivative|Use the mean value theorem for a bound again|Differentiate functions that have no slope in the usual sense > functional#distributions
+Let f be differentiable on|2|calculate|1=The start value 1 is left out.
+Which function on [0, 1]|2|judge|3=Any infinite number of jumps is believed to prevent integration.
+Put these statements in an|2|apply|The mean value theorem is used before the fact about extreme points.
+For f(x) = x on|2|calculate|The upper sum is taken with left endpoints.|On each strip the largest value stands at the right end.
+Let f(x) = x² sin(1/x)|3|judge|A derivative is believed to be continuous.

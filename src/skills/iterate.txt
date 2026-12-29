@@ -1,0 +1,27 @@
+# choice|Requirements and choices|choice|Compare the three trays by cost and time again|Weigh a choice with uncertain results > decisions#value
+A tray must hold a|1|judge|1=A low price is believed to make up for a requirement that is not met.
+A version costs 15 cents|2|calculate|3=Cost and time are added instead of being divided.
+Tray B costs less and|2|interpret|1=The better version is called dominated.
+Is the statement a constraint|1|interpret|Every wish of a customer is treated as a firm limit.
+A tray costs 90 cents|1|calculate|A reset is counted before the first use as well.
+Three trays hold the kit|2|interpret|The slowest or the most expensive tray is dropped, although it is best at something else.
+A school asks for “a|3|design|Words such as better or strong are left without a way to check them.
+# geometry|Models and tolerances|variation|Try the largest and the smallest cut again|Add up the tolerances of an assembly > joining#lock
+Cutting 4 cm corners from|1|calculate|1=Only one of the two corners on each edge is subtracted.
+Squares are cut from the|2|interpret|3=A smaller cut is believed to leave a narrower base.
+A sheet of 20 by|1|calculate|The volume is worked out with the whole sheet as the base.
+Cut equal squares from the|2|design|The deepest tray is believed to hold the most.
+Squares of side x are|2|calculate|Each edge is shortened by x and not by 2x.
+A tray is folded from|2|calculate|The tolerance is taken for the whole width of the range.
+# experiment|Fair comparisons|experiment|Change the order of the two trials again|Ask whether a small gain could be luck > optnet#evidence
+Two versions of a package|2|explain|1=Pairing is believed to remove practice effects too.
+Put one turn of iterative|1|recall|The prediction is written after the result is known.
+Package B is 2 seconds|2|calculate|The measured difference is believed to belong to the design alone.
+Three people pack one box|2|calculate|The spread between people is taken for uncertainty about the change.
+Version B of a tray|2|judge|A measured difference is taken for proof of its cause.
+# release|Verification, validation and release|release|Compare checking the drawing with watching the user again|Test a design under a new supplier > iterate#transfer
+A kit is meant to|2|interpret|2=A correct measurement is taken for evidence that the product serves its purpose.
+A tray passed a spill|1|explain|1=A change is believed to touch only the part that was changed.
+Checking that a folded tray|1|recall|The two words are exchanged.
+What does each observation tell|2|interpret|Passing one kind of test is believed to cover all the others.
+A thumb opening is added|2|recall|Only the new feature is tested.

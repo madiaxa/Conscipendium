@@ -1,0 +1,121 @@
+# reading|Reading pitch|staff|Name the notes in three clefs again|Read a part for a transposing instrument > music#transposing
+Which written note is on the fourth line|2|interpret|2=The tenor clef is read like an alto clef, one line lower.
+Where is middle C in treble clef|1|recall|3=The middle line is taken for middle C.
+Name each note with its octave|2|interpret|The position is read in treble clef whatever the clef says.|Begin with the one note that the clef fixes.
+In bass clef, the second space|2|interpret|The names of the treble spaces are used for the bass clef.
+This staff has a treble clef|2|interpret|Only lines are counted, and the spaces between them are left out.
+# keys|Keys and intervals|signatures|Count the sharps and flats of a key again|Name the interval of an augmented second > music#minor
+Which two written notes share|1|recall|2=B and C are believed to have a black key between them.
+How many piano moves from E|1|recall|1=Every pair of neighboring letters is believed to be two semitones apart.
+A signature contains F♯, C♯ and G♯|2|interpret|1=The last sharp is not counted.
+An accidental changes F4|2|apply|2=An accidental is believed to last until it is canceled in a later bar.
+From C up to G there are|1|calculate|The first note is counted as a step.
+From C up to E there are|1|calculate|The letters are counted and not the semitones.
+Put the sharps in the order|1|recall|The sharps are put in alphabetical order.
+A key signature with four flats|2|apply|The last flat is taken for the name of the key.|For flats look at the last but one.
+Count the semitones upward|2|calculate|The half steps from E to F and from B to C are counted as whole steps.
+Start at C and go up by perfect fifths|1|apply|A fourth is taken for a fifth, which leads to F.
+Go around this circle|1|interpret|One step is believed to be a whole tone.
+# duration|Duration and meter|values|Work out how long a measure lasts again|Play two rhythms against each other > rhythm#cross
+At 80 bpm in 4/4|2|calculate|1=The length of a whole beat is given.
+How many sixteenth notes fit|3|calculate|1=The second dot is not counted.|A quarter holds four sixteenths. Each dot adds half of what was added before.
+Which subdivision distinguishes|2|explain|1=Any bar of six eighths is believed to have three beats.
+In 4/4 at 120 beats|1|calculate|The length of one beat is given.
+How many eighth notes last|1|calculate|The dot is believed to double the value.
+At 100 quarter notes per minute|2|calculate|A triplet eighth is given the length of a normal one.
+Sort these time signatures|1|recall|The upper number is taken for the number of beats in every meter.
+A passage in 9/8|2|calculate|Nine beats are counted where three are conducted.
+The dots are beats at 60|1|apply|The dot is believed to add one beat to every note.
+The eight switches are the eighth notes|1|apply|The beats are placed on the first four eighth notes.
+# directions|Directions and the route through a score|instructions|Follow the marks and repeats of a part again|Prepare a part with cues > music#parts
+A dot above the notehead|1|recall|1=The two dots are mixed up.
+On the second pass|1|apply|1=Both endings are played on every pass.
+Put these dynamic marks|1|recall|*mf* is believed to be softer than *mp*.
+Match each mark with what|1|recall|A fermata is mistaken for a gradual slowing.
+A score says D.S. al Coda|2|apply|The jump to the coda is taken on the first pass.
+Measures 1 to 6 are repeated|2|calculate|The first ending is counted in both passes.
+A player rests from measure 21|2|calculate|1=The first measure at the letter is not counted.
+A player begins a rest of 24|1|calculate|The entrance is put into the last measure of the rest.
+A B♭ clarinetist receives a cue|2|apply|1=The cue is copied in concert pitch.
+# chords|Chords|chords|Build the triads by counting semitones again|Tune a chord with pure ratios > xen#just
+Which pitches form a C minor|1|recall|2=The fifth is lowered together with the third.
+Which pitch is in the bass|1|recall|1=The letter before the slash is taken for the bass.
+What triad is built on the second|1|apply|1=F is raised, although it belongs to the key as it is.
+What is the leading tone|1|recall|1=The dominant is taken for the leading tone.
+Is the triad major, minor|2|apply|The letters are read without counting the semitones between them.
+Spell each triad|2|apply|Every third on the white keys is believed to be major.
+Match each chord with the semitones|2|recall|The major seventh is given to the dominant chord.
+Name the triads of D major|3|apply|All triads of a major key are believed to be major.
+Press the keys of a C minor|1|apply|The third is taken four semitones above the root.
+Press the three keys of the dominant triad|1|apply|The chord on the fourth degree is called the dominant.
+# function|Function and cadence|function|Compare the four cadences again|Aim a dominant at another degree > music#color
+In C major, which chord is the dominant|1|recall|2=The chord a fifth below is taken for the dominant.
+What does C–F–G7–Am|2|interpret|1=Any phrase that does not end on the tonic is called a half cadence.
+Which phrase ending is open|2|interpret|3=A deceptive cadence is taken for a half cadence.
+Match each cadence|1|recall|The plagal and the authentic cadence are mixed up.
+In G major the chords|2|apply|The numerals are counted from C and not from the keynote.
+In C major, choose the chord|1|apply|The chord that is farthest from C is believed to pull the most.
+Press the four keys of the dominant seventh chord in C|2|apply|The seventh is taken as F♯, a major seventh above G.
+You are given a short melody|3|design|Every melody note is given its own chord.
+# voices|Voice leading and nonchord tones|voices|Move single voices from chord to chord again|Write a held note over changing chords > music#together
+In G7 resolving to C|2|apply|1=The leading tone and the seventh are both led the wrong way.
+One voice holds its note|1|recall|1=Every movement that is not parallel is called contrary.
+Over which written triad|1|apply|1=A note of the key is believed to belong to every triad of the key.
+Which bar change can keep|2|apply|1=C major is believed to contain F.
+A C prepared on F|3|interpret|1=A note that arrives late is mistaken for one that arrives early.
+Match each decoration|2|recall|A neighbor tone is mistaken for a passing tone.
+What does F do in a short|1|interpret|1=Every note between two chord tones is called a neighbor.
+In strict four-part writing|3|judge|Parallel thirds are believed to be forbidden as well.
+A keyboard player goes from C|2|design|A chord change is believed to require that every voice moves.
+A tune holds E over|1|apply|The neighbors are taken a semitone away on both sides, whatever the key.
+# melody|Melody, words and song|shape|Give a short motive a second form again|Write a phrase that ends open > music#answer
+In a step sequencer each slot|1|apply|3=A held note is written as many repeated ones.
+What changes when E–F–G|2|interpret|3=The change of the first step is seen the wrong way round.
+What is a melisma|1|recall|3=Many syllables on one note are called a melisma.
+Two tunes have identical extremes|2|explain|1=Only the range is believed to decide how hard a tune is.
+How can the accompaniment give|2|design|3=Moving the accompaniment into the range of the voice is believed to support it.
+How can you test whether an ending|2|design|1=Several features are changed at once.
+Write a short melody over given|2|design|The small notes are written before the landing notes.
+Is the motive kept or changed|3|interpret|A slower version is believed to have new notes.
+A composer sets “over the water”|2|judge|Only the rhyme and the number of syllables are checked.
+Which note of this melody|1|interpret|The last note is taken for the high point.
+The bars show eight eighth notes|2|apply|The first syllable is put on the beat, although it is weak.
+# chromatic|Chromatic harmony, minor and jazz|color|Find the dominant of another degree again|Tune a blue seventh > xen#just
+In C major which note in D7|2|explain|1=The usual F of the key is believed to pull upward.
+Which pitch in E7 points|2|apply|1=The natural seventh of A minor is taken.
+In C major a dominant seventh chord can aim|3|apply|The dominant is sought a fifth below its goal.|Count up seven semitones from the root of the goal.
+A song in C major borrows|2|apply|The third of F minor is given as A.
+The progression ii–V–I|2|apply|The degrees are counted from C.
+Each mode can be played|1|recall|The names of Lydian and Mixolydian are mixed up.
+A harmonic minor raises|2|calculate|The sixth degree is believed to rise as well.
+Press the seven notes of the A harmonic|2|apply|The natural minor scale is played with G.
+Press the four keys of the dominant seventh chord that leads|2|apply|The white key F is used, which gives a minor third.
+Press the notes of the C major pentatonic|1|recall|F or B is kept.
+# transposing|Transposing instruments|transposing|Write one sounding note for four instruments again|Transfer a passage to another ensemble > music#band
+Which written pitch produces|2|calculate|1=The note is moved down, although the instrument already sounds lower.
+Which note sounds when a modern|3|calculate|1=The extra octave of the tenor saxophone is forgotten.
+Which instrument normally sounds two|1|recall|1=The piccolo is believed to sound two octaves higher.
+A cello and double bass read|1|recall|1=The bass is believed to sound as written.
+Every instrument should sound C4|3|apply|The written note is moved in the direction in which the instrument sounds.|Ask how far below the page each instrument sounds.
+A piece is in concert E♭|3|apply|The concert key is given to every part.
+# scoring|Writing for instruments|strings|Go through the abilities of each section again|Recast a passage for concert band > music#band
+A line disappears only when|2|judge|1=Several things are changed at once, so the cause stays unknown.
+At 120 beats per minute, how much|1|calculate|1=A beat is counted as one second.
+A violin section sees divisi|1|recall|1=Divisi is mistaken for a double stop.
+How can a wind section sustain|2|design|1=A common breath is believed to be unnoticed.
+A player finishes damping|2|calculate|1=The time of the entrance is subtracted from the end of the damping alone.
+Why count players on a band roster|2|explain|2=A staff is believed to stand for one player.
+Match each instrument with the sounding pitch|2|recall|The viola and the cello are believed to share an octave.
+Match each direction with its technique|1|recall|Sul ponticello is mistaken for the use of a mute.
+Sort these woodwinds|1|recall|The saxophone is grouped by its brass body and not by its reed.
+Sort these instruments by whether|1|recall|Every drum is believed to lack a definite pitch.
+A solo flute plays a melody|3|design|The flute is only told to play louder.
+An orchestral piece is arranged|2|judge|A band is thought of as an orchestra with louder strings.
+# tuning|Tuning and form in numbers|tuning|Multiply by the twelfth root of 2 again|Measure how far the fifth is off > xen#edo
+In 12edo, what multiplies|1|recall|1=Equal steps are believed to add and not to multiply.
+How many cents are in one semitone|1|recall|2=The size of an octave is given.
+The note A sounds at 440 Hz|1|calculate|The octave is believed to add 12 hertz, one for each semitone.
+The note A4 has 440 Hz|3|calculate|The semitones are added as equal amounts of hertz.|Multiply by the twelfth root of 2 once for each semitone.
+What stays the same when a motif|2|explain|2=The number of attacks per second is believed to stay, although the notes last longer.
+Match each form with its plan|1|recall|Rondo and ternary form are mixed up.
+A movement of 96 measures|2|calculate|The measures are treated as beats.

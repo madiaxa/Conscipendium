@@ -1,0 +1,17 @@
+# rivals|Rival explanations|rivals|Design the test that can tell the two explanations apart again|Apply the same reasoning to a moth and its background > pepperedmoth#test
+A parrot seems to name hidden|2|design|1=More trials of the same kind are believed to decide.
+Investigators report that nobody signals to|2|judge|1=No intention is believed to mean no signal.
+A dog picks the right one|2|design|A larger number of trials is believed to separate the explanations.
+Two explanations predict how often a|2|interpret|A success rate of 100% is believed to prove that the horse calculates.
+# signals|Signals and results|knowledge|Compare the trials with and without knowledge again|Play the horse and find the signal > cleverhans#signal
+A horse answers sums correctly in|2|interpret|1=A preference for certain people is assumed without need.
+Dog handlers are told falsely that|2|interpret|3=The alarms are believed to be right because the dogs are trained.
+Which experiment best supports the claim|3|design|1=The report of the owners is believed to be a measurement.
+Of 40 tests in which the|1|calculate|The two shares are divided and not subtracted.
+Put the way from an observation|2|design|A plausible signal is believed to need no test.
+A horse taps the right one|1|interpret|12 correct answers are believed to show at least some ability.
+# precautions|Precautions in research|today|Look for the same nod in other fields again|Plan a blinded trial of a claim about the immune system > immune2#claims
+In a drug trial, neither the|1|recall|1=A single-blind trial hides the treatment from the patients only.
+Match each precaution with the influence|2|apply|One precaution is believed to protect against every influence.
+A teacher grades essays and knows|3|design|A fair teacher is believed to be safe from expectation.
+A research team cannot hide the|2|design|2=The people with the strongest interest are believed to be good judges.

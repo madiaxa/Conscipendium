@@ -1,0 +1,12 @@
+# idea|The width of the pipe
+Think of water in a pipe. A wide pipe lets more liters through each second than a narrow one, however long it is. A data connection has a similar limit: so many bits each second and no more. That limit is its <strong>bandwidth</strong>.
+Your data usually crosses several connections in a row: the radio in your home, the line to the street, the network of the provider and the server at the other end. A wide pipe behind a narrow one stays half empty. The narrowest one decides, and making any other part faster changes nothing.
+Bandwidth is advertised in <em>bits</em>, with a small b as in Mb/s. Files are measured in <em>bytes</em>, with a capital B as in MB, and a byte is 8 bits. Forgetting this makes a new line seem eight times slower than promised.
+# example|A worked example
+A line of 80 megabits per second carries 10 megabytes each second, since a byte has 8 bits. A file of 600 megabytes therefore needs at least 60 seconds.
+# try|Find the narrow part
+A file of 600 megabytes comes from a server through your home line and your Wi-Fi. Predict which slider will shorten the wait.
+LAB
+# check|A distinction to remember
+The slowest link on the way sets the limit. Bandwidth is a maximum, and what you get is usually less. It also differs from latency, the delay before the first piece arrives. In the study of signals, the same word means the width of a range of frequencies.
+? A satellite link has a high bandwidth, yet a phone call over it feels awkward. Why?|A call needs few bits each second, so bandwidth is no problem. What hurts is the long delay while the signal travels up and down. More bandwidth cannot shorten it.

@@ -1,0 +1,11 @@
+# idea|One key for the bathroom
+A café has one bathroom and one key. Whoever wants in takes the key and brings it back afterward. If the key is gone, you wait. Nobody has to watch, and two guests never meet inside.
+Programs need such a key when several <em>threads</em> work on the same data. Adding 1 to a counter looks like one step, but it is three: read the number, add 1, write it back. If two threads read 5 at the same moment, both write 6, and one count is lost. A <strong>mutex</strong> prevents this. A thread <em>locks</em> it before touching the counter and <em>unlocks</em> it afterward. Any other thread that tries to lock it is put to sleep until it is free.
+# example|A worked example
+Four threads add to one total. Each takes the lock, reads the total, adds its number, writes the result and opens the lock. No thread can read the total between another thread’s reading and writing.
+# try|Lose a count
+Two threads each add 1 to a counter that stands at 5. Step through both ways and predict the result.
+LAB
+# check|A distinction to remember
+A mutex protects only if every user of the value takes the lock. Two mutexes taken in different orders by two threads can leave both waiting forever.
+? Thread A holds the mutex for the account of Ann and wants the one of Ben. Thread B holds the one of Ben and wants the one of Ann. What happens, and how do you prevent it?|Both wait forever, which is called a deadlock. Agree on an order, for example alphabetical, in which all threads take the locks.

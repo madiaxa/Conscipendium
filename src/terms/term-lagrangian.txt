@@ -1,0 +1,13 @@
+# idea|One quantity that chooses the path
+Throw a ball straight up and catch it two seconds later. Between the throw and the catch it could in principle have gone up a little, or a lot, or have waited at the top. It always does the same thing. How can you tell the real path from the others?
+At each moment, take the energy of motion and subtract the energy of position. The difference is the <strong>Lagrangian</strong>, written L = T − V. Now add up L over the whole flight, moment by moment. The total is called the <em>action</em>.
+Every imaginable path between the same two events has an action. For the real path, a small change of the path leaves the action the same, apart from an effect of second order. For a short throw like this one, the real path has the smallest action of all.
+This one statement replaces the bookkeeping of forces. It also survives where forces lose their meaning, in relativity and in quantum physics.
+# example|A worked example
+A ball of 1 kg returns to your hand after 2 s. Suppose that it rises to the height h along a parabola. The average energy of motion is then ⅔h² joules, and the average energy of position is 9.8 × ⅔h joules. Over 2 s the action is (4/3)(h² − 9.8h) joule-seconds. It is smallest at h = 4.9 m. Newton’s law gives the same height, since the ball falls for one second and ½ × 9.8 × 1² = 4.9.
+# try|Look for the smallest action
+Predict where the lowest point of the curve lies. Then move the ball’s highest point there.
+LAB
+# check|A distinction to remember
+The Lagrangian is not the total energy. The energy adds the two parts, and the Lagrangian subtracts one from the other. Nor is the action always smallest. On long paths it can be level without being a minimum, as the ground is on a mountain pass.
+? A book lies on a table for 3 seconds with an energy of position of 10 joules. What are its Lagrangian and its action?|It does not move, so L = 0 − 10 = −10 J at every moment. Over 3 s the action is −30 joule-seconds.

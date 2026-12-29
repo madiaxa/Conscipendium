@@ -1,0 +1,11 @@
+# idea|Moving together
+Plot the height and the weight of a hundred people as dots. The cloud of dots rises from the lower left to the upper right, because tall people tend to be heavier. It is not a line, since there are tall light people and short heavy ones. <strong>Correlation</strong> measures how closely such a cloud follows a straight line.
+The usual number, written r, lies between −1 and 1. A value of 1 means that all dots lie on one rising line. A value of −1 means one falling line. Near 0 there is no straight-line pattern. The sign tells the direction and the size tells how tight the cloud is. It does not tell how steep the line is.
+# example|A worked example
+Taller people tend to weigh more, so height and weight have a positive correlation. The exact points do not lie on a line, so the value is well below 1.
+# try|Shape the cloud
+Predict how a cloud with r = 0.5 looks. Most people expect a clearer pattern than there is.
+LAB
+# check|A distinction to remember
+Two quantities can depend on each other completely and still have a correlation of 0. If y = x² and x takes the values −1, 0 and 1, the rise on one side cancels the fall on the other. A strong correlation does not show which quantity causes the other, or whether either does.
+? The number of storks in some regions correlates with the number of births. Name two explanations that do not involve storks bringing babies.|Larger regions have more of both. Rural regions may have more storks and also larger families. In both cases a third quantity drives the two.

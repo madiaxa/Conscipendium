@@ -1,0 +1,82 @@
+# lines|Lines, pins and hidden attacks|geometry|Mark the squares that two pieces attack again|Find every undefended piece in ten positions of your own > advancedchess#geometry
+A white queen stands on b3 and|1|interpret|1=The queen’s attack along a diagonal is overlooked.
+White has a king on h5 and a pawn|3|explain|1=The capture is confused with an ordinary one on the pawn’s square.
+White’s king stands on e1 and d2|1|interpret|2=A piece that blocks a check is believed to forbid the queen’s move.
+Black’s queen on d8 looks down|1|interpret|1=The queen is believed to be able to pass over the bishop.
+White has a queen on d1 and a bishop|1|calculate|1=The recapture is overlooked.
+A white bishop on d3 stands between|2|explain|2=A double check is confused with an attack on two pieces.
+White has Kh5 and a pawn on g5.|2|apply|The two pawns are believed to stand on the square where the capture ends.
+After a king hunt, White’s queen|1|interpret|Only one of the two targets is checked for a clear line.
+Mark every square that both the|2|interpret|A square is counted although another piece stands in between.
+Mark every black piece or pawn|2|interpret|A piece is believed to be protected because it stands close to its king.
+# calculation|Candidate moves and calculation|candidates|Calculate two branches from the same position again|Write down a whole tree before you move a piece > advancedchess#candidates
+You calculated one variation in|2|apply|3=The calculation is believed to need a fresh start from the first move.
+Black has a king on e8, an empty|1|interpret|1=The capture on f7 is looked for without a check of the open lines.
+Black’s knight on d7 is pinned.|2|explain|1=Castling is believed to put the rook on the king’s square.
+White plans a capture on e7 with|2|judge|1=The nearest piece is believed to be the right one.
+You compare a speculative attack|2|judge|3=The value of an attack is believed to be the average of its lines.
+You reconstruct a position from|2|judge|1=An error of seeing is taken for an error of counting.
+Black to move after 1.e4 e5 2.Nf3|2|calculate|The attacked rook is saved, and a stronger check is overlooked.
+You have ten minutes for a critical|2|apply|The first good move is played before the reply has been looked at.
+# attack|Sacrifices and mating attacks|sacrifice|Play the bishop sacrifice on h7 again|Decide for five positions whether the sacrifice on h7 works > advancedchess#greek
+White wants to mate with a rook|2|explain|2=The queen is believed to guard the mating square.
+A black knight on f6 guards h7|2|interpret|1=The knight’s departure is believed to close the line.
+Analysis finds a better defense|3|judge|1=A beautiful end is taken as proof that the whole attack was sound.
+What is a smothered mate?|1|recall|1=Any mate near the edge is taken for a smothered mate.
+In a windmill, a white rook on|2|explain|3=The bishop is believed to pin all pieces.
+White gives a bishop on h7 and|3|recall|1=The corner is believed to be the safest square.
+Reconstruct the rook lift and forced|2|recall|The exchange on h6 is placed before the pawn move that makes it possible.
+White gives a bishop on h7, and|1|recall|The queen enters before the knight has given check.
+White to move in the game between Paul|2|calculate|A quiet move is looked for, although each move must give check.
+White to move in the game between Adolf|3|calculate|The queen is kept, and the black king escapes.
+White to move. The black king has|1|interpret|The bishop is moved to a square that no rook protects.
+White to move in the game between Emanuel|3|calculate|The second bishop is not given, and Black defends g7.
+Black to move. White threatens|2|apply|The king is moved, although only the queen can help.
+White to move. Force a smothered|2|apply|The queen gives check from a square that does not force the rook to capture.
+White to move in the game between Carlos|3|judge|The attacked queen is moved away.
+White to move. Use a discovered|2|calculate|The rook takes another pawn, and the black queen escapes.
+White to move. Begin with a bishop|2|apply|The queen joins before the king has been drawn out.
+Black to move in an example by|3|apply|The knight is captured or the king moves, although a pawn can close the line.
+# plans|Pawn structures and long plans|structures|Match the structures and plans again|Take a master game and name the plan before each pawn move > advancedchess#structures
+What can a minority attack accomplish|2|explain|3=The smaller group is believed to win a passed pawn by itself.
+The kings have castled on opposite|1|explain|1=The wing itself is believed to give the pawns speed.
+What are hanging pawns?|1|recall|2=The name is taken literally.
+White has an isolated pawn on d4|1|recall|1=Open lines are believed to help the side with the target.
+Black’s pawns are fixed on light|2|explain|1=A bishop is believed to be best against pieces on its own color.
+Match each chess plan to the position|1|recall|The plans are matched by their names and not by the pawns.
+Match each pawn structure with|2|recall|The minority attack is believed to belong to an isolated pawn.
+Black to move in the game between|3|judge|The rook is believed to be worth more than any square.
+Mark every black pawn that can|1|interpret|Pawns on both colors are marked.
+What does it mean to win the exchange?|1|recall|1=Any trade of pieces is called winning the exchange.
+Count with 1, 3, 3, 5 and 9 for|2|calculate|The usual values are added on only one side.
+In a race of pawn storms, White|3|calculate|Only the number of moves is compared, and not whose turn it is.|Write down the moves in turn, beginning with White.
+White advances the g- and h-pawns|2|judge|A move in the center is believed to be the right answer to every attack on the wing.
+# defense|Defense and drawing resources|defend|Find the endless check again|Save a lost position against a computer with a stalemate trick > advancedchess#defend
+A sample line shows the same position|2|judge|1=Checks are believed not to count as positions.
+A player a rook behind has a king|2|apply|2=Normal activity is believed to help, although only a trick can save the game.
+The stronger side has an extra|2|judge|Stalemate is believed to be possible in a position with check.
+White to move. Black threatens|3|calculate|The queen is taken, and the game is believed to be saved without a second sacrifice.
+White to move and draw. Black’s|3|calculate|Any check is believed to be as good as another.
+# endgames|King, pawn and rook endings|kings|Walk the triangle with the king again|Study one ending a week until you can win it without thinking > advancedchess#kings
+What is zugzwang?|1|recall|1=Zugzwang is confused with mate or stalemate.
+In a king ending White reaches|2|explain|2=The return is believed to be only a repetition.
+A white rook stands on a8 in front|3|explain|1=The rook’s attack from the side is taken for a barrier against the king.
+A position in which whoever has|1|recall|The word for a compulsory move is confused with stalemate.
+White to move. In three king moves,|3|apply|The king goes straight back and leaves White to move.
+White to move and draw in Richard|3|apply|The king runs only after one of the pawns.
+White to move in the game between José|3|judge|The pawn on c3 is defended, although the active king is worth more.
+Black to move. Hold the draw against|2|apply|The rook stays on the sixth rank, where the pawn is now protected.
+White to move. The black king is|3|calculate|The pawns are exchanged one by one, and nobody breaks through.|Look for a move that gives up a pawn in order to free its neighbor.
+White to move and win in the final|3|calculate|A pawn is believed to become a queen in every case.|Ask what Black’s rook does after each promotion.
+# evidence|Engines, ratings and evidence|engines|Sort proofs and estimates again|Test your own training for a month with a record of results > advancedchess#evidence
+An engine without endgame tables|2|interpret|1=An estimate is taken for a proof.
+What do seven-piece endgame tablebases|1|recall|1=The table is confused with an opening book.
+Chase and Simon showed chess positions|1|recall|2=Memory for any picture is believed to grow with skill at chess.
+What is the Einstellung effect|1|recall|2=The effect is taken for ordinary forgetting.
+Two players differ by 200 rating|1|recall|1=A small lead in rating is believed to change almost nothing.
+A player scores exactly the expected|1|explain|3=Each win is believed to bring points, whatever was expected.
+With 90 minutes plus a 30-second|1|calculate|The seconds are given as minutes.
+In an Elo system with K = 20, a|2|calculate|The full factor K is added for a win.
+Sort the statements about a chess|1|judge|A number from an engine is taken for a proved result.
+A player meets four opponents.|3|calculate|Every win is counted in full, without a look at the expected score.|Add the four expected scores first.
+A newspaper reports: “Children|3|design|A difference between two groups is taken for the effect of the training.

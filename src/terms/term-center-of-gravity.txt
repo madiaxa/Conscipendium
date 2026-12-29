@@ -1,0 +1,12 @@
+# idea|One point that stands for the whole
+A broom has thousands of parts, and gravity pulls on each. Yet you can balance the whole broom on one finger if you find the right place. There the pull on one side exactly cancels the pull on the other. For questions of balance and falling, you may pretend that all the weight sits at this one point, the <strong>center of gravity</strong>.
+To find it, take the average position of all parts, where a heavy part counts more than a light one. With two weights on a plank, the point divides the distance in the opposite ratio of the weights: it is close to the heavy one.
+The point also tells you whether something will tip over. Draw a line straight down from it. While the line meets the ground inside the base, the object stands. Once it falls outside, the object tips.
+# example|A worked example
+A child of 20 kg and an adult of 60 kg sit 4 meters apart on a light plank. The balance point is where 20 × a = 60 × b with a + b = 4. That gives a = 3 and b = 1, so it lies one meter from the adult.
+# try|Find the balance point
+Predict where the plank balances when the two weights are equal, and then when one is three times the other.
+LAB
+# check|A distinction to remember
+The point need not be inside the body. That of a ring lies in the empty middle. Near the ground, the center of gravity and the center of mass are the same point. An object stands as long as this point stays above its base.
+? You stand with your back and heels against a wall and bend down to touch your toes. Why do you fall forward?|Normally your hips move backward while your head moves forward, which keeps the center of gravity above your feet. The wall stops your hips, so the point moves out over your toes.

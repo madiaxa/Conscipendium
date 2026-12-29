@@ -1,0 +1,15 @@
+# idea|Directions that survive
+Pull a printed rubber sheet to twice its width. An arrow drawn across the sheet becomes twice as long and still points across. An arrow drawn upward does not change at all. Every slanted arrow, however, leans over toward the horizontal. Only two directions keep their line.
+Such a direction is what mathematicians call an <strong>eigenvector</strong> of the transformation. The factor by which it is stretched is its <strong>eigenvalue</strong>. In the example the eigenvalues are 2 and 1. The German word <em>eigen</em> means <em>own</em>, so these are the transformation’s own directions.
+They are useful because they make a complicated transformation simple. Along its own directions it only multiplies. If you apply it a hundred times, you raise the eigenvalues to the hundredth power, and that is all. The direction with the largest eigenvalue soon dominates everything.
+In symbols, for a matrix A, a vector v that is not zero and a number λ, read <em>lambda</em>:
+= A v = λ v
+# example|A worked example
+The matrix with rows (2,1) and (1,2) takes (1,1) to (3,3) and (1,−1) to itself. Every vector splits into these two directions. Under repeated application the first component in this basis triples at each step, while the second stays fixed.
+To see the splitting, take (3, 1) = 2 × (1, 1) + 1 × (1, −1). The matrix sends it to 3 × (2, 2) + (1, −1) = (7, 5).
+# try|Hunt for the own directions
+The blue arrow goes in and the red one comes out. The matrix has the rows (2, 1) and (1, 2). Turn the blue arrow and predict where both will lie on one line.
+LAB
+# check|A distinction to remember
+The zero vector is excluded because every multiplier would fit. The multiplier itself can be zero. A quarter turn of the real plane has no real eigenvector, though complex eigenvectors exist.
+? A mirror flips a picture left to right. What are its eigenvectors and eigenvalues?|Upright arrows stay as they are, so they have the eigenvalue 1. Arrows pointing across are reversed, so they have −1. Slanted arrows change their line.

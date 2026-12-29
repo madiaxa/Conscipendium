@@ -1,0 +1,35 @@
+# surfaces|Naming a closed surface|surfaces|Add handles and cross-caps one at a time and read the counts again|Find all ways to glue the sides of a hexagon in pairs and name the surfaces
+A sphere gets one handle and two|2|apply|2=The handle is not converted into two cross-caps.|What is a handle worth once there is a cross-cap?
+Why can no closed orientable surface|2|explain|1=The Euler number is believed to count something and so to be positive.
+Give the Euler number and the first|2|calculate|A handle is believed to lower the Euler number by 1.
+A closed connected surface is made of triangles|2|calculate|Each edge is counted once for every triangle.|On how many triangles does each edge lie?
+A sphere has two handles and one|2|apply|Surfaces are compared by the number of handles alone.
+Why can the Klein bottle not be|2|explain|2=The Euler number is believed to decide whether a surface fits into space.
+# sameness|What counts as the same|mug|Compare the three kinds of sameness for the mug again|Decide which capital letters are homotopy equivalent but not homeomorphic
+A trefoil and a round circle are|2|judge|1=A knot is believed to be a property of the curve and not of its place in space.
+Sort the properties of a figure|1|interpret|Being convex is believed to survive bending.
+Explain why the figure eight|2|explain|The crossing point is believed to look like any other point.|What happens if you remove the crossing point?
+What does Alexander’s horned sphere|2|interpret|2=The sphere itself is believed to change its type, and not its place in space.
+# branches|Tools of the branches|differential|Balance sources, sinks and saddles again|Prove that a surface with a field without zeros has Euler number 0 by drawing the field along a triangulation
+How does topology prove that every|2|explain|1=Fundamental groups are confused with homology groups.
+A subgroup of index 4 in the free|2|calculate|A subgroup is believed to need fewer generators than the group.
+A smooth tangent field on a closed|2|calculate|Saddles are counted with index +1.|What is the Euler number of the surface?
+A weather service claims that|3|judge|The theorem is believed to forbid vertical wind as well.
+A tangent field on a torus has|1|apply|The Euler number of the torus is believed to be 1.
+The tangent bundle of a closed manifold|2|recall|1=A twisted bundle is confused with one that has a field without zeros.
+The total Stiefel–Whitney class of|2|calculate|The coefficients are not reduced modulo 2.
+A closed surface has two disks cut|1|calculate|1=Only one of the two removed disks is counted.
+Match each branch of topology with|1|recall|Geometric and differential topology are exchanged.
+What does pointless topology take|1|recall|1=Pointless is taken to mean that open sets are missing.
+Match each idea with its counterpart|2|recall|The map of frames is believed to run in the direction of the continuous map.
+# applications|Topology in the world|matter|Follow the argument from the thin layer to a whole number again|Find a measured whole number in a field you know and ask which space it belongs to
+Put the steps in the history|1|recall|Listing’s word and Poincaré’s theory are believed to come from the same time.
+A chain has several contacts|1|interpret|Contacts that overlap are believed to be parallel.
+A chain of ten places has a contact|1|apply|The relation is believed to change as soon as the second contact leaves its neighbor.
+A program is supposed to read|3|explain|The program is believed to be able to wait for the end of the stream.|How many digits has it read when it answers?
+Why does dirt in a thin layer|2|explain|1=The material is believed to be free of any influence of dirt.
+In a topological quantum field theory|2|calculate|The torus is believed to give the number 0, like its Euler number.
+Space is measured to be flat|2|judge|1=Flat is believed to mean infinite.
+A team wants to find out whether|2|judge|A local measurement is believed to show the shape of the whole.
+A continuous rule for planning|2|interpret|1=The circle is believed to be the simplest case that works.
+A crocheted figure has corners|2|design|Corners with many seams are believed to be the obstacle, and not odd ones.

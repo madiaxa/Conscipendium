@@ -1,0 +1,12 @@
+# idea|Start from a neighbor you can solve
+You know that the square root of 25 is 5. What is the square root of 26? It must be a little more than 5. If the number under the root grows by 1, the root grows by about 1/10. So the answer is near 5.1, and you needed only a solved problem next door and the size of the difference.
+Physicists do the same with equations. The path of a planet around the Sun alone has an exact formula. The pull of the other planets is small, so they add its effect as a correction. Then they correct the correction, because the planet has moved a little. This method is <strong>perturbation theory</strong>. The small extra influence is the perturbation, and the corrections are called first order, second order and so on.
+In quantum mechanics it gives the energies of atoms in an electric or a magnetic field, starting from the energies of the undisturbed atom.
+# example|A worked example
+For √26 the first correction gives 5 + 1/10 = 5.1. The second order subtracts 1/1,000, which gives 5.099. The exact value is 5.09902. Try the same for √35, still starting from 25. The first correction gives 6, the second 5.9, and the exact value is 5.916. The larger the disturbance, the more slowly the corrections help.
+# try|Let the disturbance grow
+Predict up to which value two corrections stay within one hundredth of the exact root.
+LAB
+# check|A distinction to remember
+Small does not mean small in everyday terms. The disturbance has to be small compared with something in the solved problem, here with 25. And more corrections do not always help. In many quantum problems the terms shrink at first and later grow, so one stops in time.
+? You want √99 by this method. Would you start from 81 or from 100?|From 100. The difference is only −1, so 10 − 1/20 = 9.95 is already very good. The exact value is 9.9499. From 81 the difference is 18, and the first correction gives 10.

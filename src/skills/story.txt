@@ -1,0 +1,56 @@
+# reader|Curiosity and clarity|gap|Compare openings that open a gap again|Open an article about a dry topic > story#topic
+A reader says that a page is confusing|2|judge|1=Excitement is believed to make up for a page that nobody can follow.
+What makes a reader curious|1|explain|1=Complete ignorance is believed to create the strongest curiosity.
+What does bad writing do|1|recall|2=Plain words are taken for bad writing.
+“It had happened again.”|2|interpret|2=An opening without facts is believed to say too much.
+A writer cannot see that a page|2|explain|1=The gap is explained by a lack of skill with words.
+What is the curse of knowledge|1|recall|2=The curse is mistaken for a lack of knowledge.
+Listeners recognized the tapped|1|calculate|The number of people is given as the percentage.
+What does each fault|2|interpret|Every weak page is simply called boring.
+Write an opening of two|2|design|All facts are held back, so the reader has nothing to ask about.
+A leaflet for new patients|2|design|The abbreviations are kept because the writer knows them.
+# plot|Cause, scenes and stakes|want|Turn a list of events into a chain again|Give every scene a change > story#scenes
+Which link shows that one event|1|interpret|1=An event that comes later is believed to be an effect.
+A pure coincidence saves|2|explain|1=Coincidence is believed to be wrong because it is unlikely.
+What are the stakes|1|recall|1=The stakes are mistaken for the plan of the author.
+How do you recognize a scene|2|judge|1=A quiet scene is believed to be useless.
+What is the difference between a scene|1|recall|1=Showing or telling is believed to be better in every place.
+Turn these events into a chain|2|apply|The events are ordered by excitement and not by cause.
+“Tom missed the train.|2|design|The sentences are joined with “and then.”
+Mira needs a key|2|apply|The conflict is mistaken for the outcome.
+Is it a scene or a summary|1|interpret|Any sentence in the past tense is taken for a summary.
+Which part shows only an order|1|interpret|Every later event is believed to be a consequence.
+# tension|Tension and point of view|tension|Change who knows what in one scene again|Tell one event from two points of view > story#view
+The audience sees a bomb|1|recall|1=Any danger is called a surprise.
+Which feeling does the scene aim|2|interpret|Mystery and suspense are used as one word.
+In a draft a wall collapses|3|design|A louder collapse is believed to create more suspense.
+The curve shows the tension|1|interpret|The first hill is taken for the climax.
+A story is told in close third|2|judge|1=A sound behind the person is believed to be beyond their knowledge.
+Match each sentence with its point|2|recall|Close third person is mistaken for a narrator who knows everything.
+“Lena waited at the gate.|3|design|Paul’s feeling is only put into other words.
+The passage is in close third|1|interpret|Any mention of another person is believed to break the point of view.
+# sentences|Detail, weight and rhythm|weight|Move the news to the end of a sentence again|Edit a page of your own > story#workshop
+When is telling better|2|judge|1=The most important moments are believed to need a summary.
+Which sentence shows and does not|1|interpret|2=A judgment about character is taken for a picture.
+The passage should show that|1|interpret|Naming the feeling is taken for showing it.
+Show in two or three sentences|3|design|The feeling is named with a synonym.
+Where in a sentence does new|1|recall|3=The first word is believed to carry the most weight.
+Why does “The man who came|2|explain|1=The verb itself is blamed and not its place.
+“It was from her dead|2|design|The news stays in the first half of the sentence.
+Eight sentences in a row|1|interpret|2=Equal length is believed to look exact and so to please.
+“He locked the shop.|2|design|All sentences are made longer in the same way.
+# words|Cutting and revising|words|Remove the filters from a passage again|Repair a whole page > story#transfer
+Which change removes an empty|2|interpret|1=A stronger adverb is taken for a stronger sentence.
+Which test does a word|1|recall|2=Rare words are believed to improve a text.
+“The decision was made|1|apply|The noun is kept, as in “made a decision.”
+Which part can be cut without|1|judge|A fact such as the date is cut and the empty phrase stays.
+Why should you revise the structure|2|explain|1=Sentences are put first because they are quicker to repair.
+Revise a draft from the largest|1|recall|Spelling is corrected before the scenes are chosen.
+# dialogue|Dialogue and writing about a topic|talk|Find the meaning under a line again|Give an article a question to follow > story#topic
+What is subtext|1|recall|1=The word is taken literally, as a note below the text.
+A father and his grown|3|design|The father says openly what he feels.
+Which are common conventions|1|recall|Every line is believed to need its own tag.
+In one line a person says|1|interpret|A short answer is taken for the most open one.
+How should a report for a busy|2|apply|1=The rule for stories is applied to a report.
+What is a good way to open|1|judge|2=A definition is believed to be the clearest beginning.
+Put the parts of a report|1|design|The evidence comes first and the recommendation last.

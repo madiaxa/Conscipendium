@@ -1,0 +1,55 @@
+# choice|Choosing a joint|families|Slide and squeeze the two cards again|Plan a part that one person can assemble > iterate#brief
+What makes a rivet a|2|explain|3=A rivet is thought of as a bolt that needs a nut.
+Does the joint hold by|1|recall|A brazed or glued joint is believed to melt the parts together.
+Moving a bracket load farther|1|explain|2=Only the size of the force is considered and not its arm.
+Which way of joining suits|2|judge|The strongest joint is believed to be the best one for every job.
+A maker wants to fix|3|judge|A weld is believed to be stronger than a bolt for every pair of metals.
+# pins|Shear, bearing and load paths|pins|Compare the pin in single and in double shear again|Trace the load through a whole building > damage#path
+A 200 N load acts|1|calculate|1=Millimeters are changed to meters with a factor of 100.
+Changing a centered pin connection|3|explain|1=Double shear is believed to relieve every part of the joint.
+A larger pin requires a|2|explain|1=A larger pin is believed to help or harm only the pin itself.
+A force of 1,500 N|1|calculate|The unit N/mm² is not recognized as a megapascal.
+Two plates overlap and are|1|interpret|The head of the bolt is chosen, because it is seen to press on the plate.
+A pin of 10 mm|3|calculate|The two shear planes are forgotten, or the hole is not subtracted from the width.
+# bolts|Bolts and preload|bolts|Load the tightened bolt in the experiment again|Ask what becomes of the clamp after a million cycles > joining#service
+With 8 kN preload, a|3|calculate|2=The whole pull is subtracted from the preload.|Which part of the pull goes to the bolt, and which part relieves the plates?
+Why might two bolts tightened|2|explain|1=A torque wrench is believed to measure the tension of the bolt.
+A bolted joint is tightened|2|explain|The bolt is believed to feel the whole outside pull from the start.
+A bolt of 12 mm|2|calculate|The same torque is believed to give the same preload in every condition.
+A nut on a thread|1|calculate|The nut is believed to advance by its whole pitch for any turn.
+A joint is pulled open|3|design|The preload is set equal to the clamp that must remain, without the part that the pull takes away.|Work out how much of the 10 kN relieves the plates.
+# fits|Fits and tolerances|lock|Compare the largest and the smallest hole again|Set a tolerance for a folded part > iterate#variation
+What is the smallest diametral|2|calculate|1=The largest shaft is paired with the smallest hole, which gives the largest interference.
+A hole measures 20.000 to|2|calculate|The two smallest and the two largest sizes are paired.
+Which kind of fit does|2|interpret|Only the nominal size is compared, so all fits look the same.
+A steel ring with an|2|calculate|The hole is believed to become smaller when the ring is heated.
+# processes|Welding, brazing and soldering|bond|Follow two clean surfaces until they join again|See how the wall of a rocket nozzle is cooled > rocketry#cooling
+Filler with a 620 °C|2|apply|1=The lower limit of 450 °C between soldering and brazing is not used.
+Which process uses a nonconsumable|1|recall|1=The two gas-shielded processes are confused.
+Match each process with what|2|recall|Every weld is believed to need a filler and an arc.
+Braze two steel parts. Put|2|recall|The filler is melted first and dripped onto cold parts.
+Molten steel in an arc|1|explain|The shielding gas is believed only to cool the weld.
+# weldstrength|Strength and shape of welds|throat|Measure the throat of a fillet again|Plan the inspection of a weld > joining#evidence
+What changed in the heat-affected|2|recall|1=The zone is believed to have melted, because heat changed it.
+Match each part of a|1|recall|The heat-affected zone is confused with the fusion zone.
+For an ideal equal-leg 6|2|calculate|2=The leg is multiplied by √2 instead of being divided by it.
+A fillet weld needs a|2|design|The leg is set equal to the throat.
+A fillet weld has equal|2|calculate|The leg is used as the thickness that carries the load.
+A long weld on one|2|design|A larger weld is believed to hold the plate straighter.
+# adhesives|Adhesive joints|adhesives|Lift the edge of the bonded strip again|Test how a glued joint ages > joining#evidence
+Why can a wide bonded|2|explain|1=The load is believed to spread evenly over the whole area.
+Two strips overlap over a|1|calculate|Both faces of the adhesive are counted, which halves the stress.
+Does the load act mainly|1|interpret|Only the size of the pull is considered and not its direction.
+Which steps make a glued|2|design|More glue is believed to give a stronger joint.
+After a test all of|2|interpret|Any broken bond is blamed on a weak glue.
+# fatigue|Repeated loads|service|Count the cycles of the vibrating strip again|Judge a crack in a damaged structure > damage#cracks
+A repeated stress rises from|1|calculate|1=The whole range is given in place of half of it.
+A stress swings between −40|1|calculate|The minus sign is dropped, which gives a mean of 70.
+A joint lasts 100,000 cycles|3|calculate|All cycles are added together as if they did equal harm.
+A plate with a welded|2|interpret|The middle of the smooth plate is chosen, because the bending is thought to matter alone.
+# evidence|Inspection and qualification|evidence|Match each fault with a test that can find it again|Choose an instrument for a hidden crack > damage#machines
+Why could penetrant examination miss|2|explain|1=The method is believed to work on steel alone.
+Which record describes what happened|1|recall|3=The instructions for making a weld are confused with the record of the test.
+Which test suits the suspected|2|apply|X-rays are believed to find every kind of fault best.
+Does the test leave the|1|recall|Every trustworthy test is believed to destroy the part.
+A shop wants to use|2|recall|A test of the welder is believed to replace a test of the procedure.

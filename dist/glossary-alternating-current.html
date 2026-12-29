@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alternating current · Conscipendium</title>
+<meta name="description" content="Alternating current changes its direction many times a second. Wall sockets supply it, while a battery supplies current in one direction only.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-alternating-current.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-alternating-current">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#engineering">Engineering</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Alternating current</h1><div class="timing" data-minutes="5" data-words="390">5 min read · 390 words</div>
+<p class="lead">Alternating current changes its direction many times a second. Wall sockets supply it, while a battery supplies current in one direction only.</p>
+</section>
+<article>
+<section id="idea" data-name="A push that keeps reversing"><h2>A push that keeps reversing</h2>
+<p>A battery pushes electric charge around a circuit in one direction. A wall socket pushes it one way, then the other way, over and over. The push is the <strong>voltage</strong>, and it follows a smooth wave called a sine wave. The number of complete waves in a second is the <strong>frequency</strong>, measured in hertz (Hz). Much of the world uses 50 Hz, and North America uses 60 Hz.</p>
+<p>Why accept such restlessness? A changing current makes a changing magnetic field, and a changing magnetic field makes a voltage in a coil nearby. Two coils side by side can therefore turn a low voltage into a high one, or back again. That device is a transformer. High voltage carries the same power with less current, so less energy is lost as heat in long lines.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>In a 50 Hz network, the voltage goes through 50 full cycles each second and passes zero 100 times. A socket marked 230 volts has peaks of about 325. The marked number is the steady voltage that would heat a wire just as much.</p>
+<p>The factor between 325 and 230 is the square root of 2, about 1.41. Heating depends on the square of the voltage. The square of a sine wave averages half of its largest value, and the root of one half turns the peak of 325 into 230.</p>
+</section>
+<section id="try" data-name="One twenty-fifth of a second"><h2>One twenty-fifth of a second</h2>
+<p>Predict first. If you double the frequency, does the peak of the wave change? Then set the socket to the one in your own country.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The electrons mostly jiggle in place, and energy still travels along the line. Alternating voltage is easy to raise and lower with a transformer, which made long lines practical. Modern electronics can also send direct current over long distances.</p>
+<details><summary><span>Why does a lamp on a 50 Hz network flicker 100 times a second and not 50?</span></summary><p>The lamp is fed whenever current flows, in either direction. Each cycle has one push forward and one push back, so the brightness rises twice in every cycle.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="electricity-generation.html#rectification">Electricity Generation</a></li><li><a href="create-a-dynamo.html#coils">Create a Dynamo</a></li><li><a href="the-hammond-organ.html#setting">The Hammond Organ</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Alternating_current" aria-label="Alternating current on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#engineering">Engineering</a><a href="lessons.html#physics">Physics and chemistry</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

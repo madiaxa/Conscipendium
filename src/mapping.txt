@@ -1,0 +1,76 @@
+<p class="lead">Your telephone has a map of your street. It shows the shops that paid for a place on it. It does not show the bench in the shade, the gap in the hedge or the wall where the cat sleeps. For those you need a map that you draw yourself. Your legs can measure the distances, and a compass gives the directions.</p>
+In this tutorial you will survey a walk around your neighborhood and turn your notes into a map with a true scale. You need to be able to multiply and to use a ruler and a protractor.
+! Watch the traffic and not the compass when you cross a road. Stay on public ground, or ask before you step on private land. Leave the names and habits of your neighbors off the map.
+# plan|Purpose and scale|Before you walk
++ choose-purpose|Choose a purpose and a border
+A map leaves out nearly everything. That is why it helps. Decide what yours is for, such as shade on hot days, places to sit, trees with fruit or safe ways to school. Then draw a border around an area that you can walk around in half an hour, about 300 to 500 m across.
+Write down the five to ten things that the map must show. Whatever is not on the list stays off, however pretty it is.
+> You can finish the sentence “This map helps somebody to …”
++ choose-scale|Choose the scale
+The <strong>scale</strong> says how much smaller the map is than the ground. At 1 to 2,000, written 1:2,000, one centimeter on paper stands for 2,000 centimeters outside, which is 20 meters.
+Will your area fit on one sheet? Predict which scale you need for 400 m on a sheet that is 21 cm wide.
+<div class="lab pad"><h3>Fit the ground on the paper</h3><p class="guide">Set the width of your area first, then the paper. Leave a margin of 2 cm on each side.</p><div id="mapScaleVars"></div><svg class="plot xp" id="mapScalePlot" viewBox="0 0 620 300" role="img" aria-label="The sheet of paper with the area drawn on it at the chosen scale"></svg><div class="valueBox" id="mapScaleRead" role="status"></div></div>
+It is 1:2,500, because at that scale 400 m becomes 16 cm, and only 17 cm are free between the margins. A larger second number means a smaller drawing.
+> Write the scale in a corner of your sheet, together with the number of meters that one centimeter stands for.
+# tools|Your legs and your compass|Your instruments
++ measure-pace|Measure your pace
+A <strong>pace</strong> is two steps, counted each time the same foot touches the ground. It is a surprisingly steady measure if you walk normally and do not try to make it a round number.
+Mark 20 m on level ground with a tape measure. North Carolina State University suggests <a href="https://content.ces.ncsu.edu/using-a-compass-and-pacing">a course of 66 feet</a>, which is almost the same. Walk it four times and count the paces, with halves if you need them.
+<div class="lab pad"><h3>The length of your pace</h3><p class="guide">The numbers below are an example. Replace them with your own.</p><div class="inputs" id="mapPaceForm"></div><div class="valueBox" id="mapPaceRead" role="status"></div></div>
+> Your four counts differ by no more than one pace. If they differ by more, walk again without watching your feet.
++ read-compass|Read a direction as a number
+A <strong>bearing</strong> is a direction given as an angle, clockwise from north. North is 0°, east is 90°, south is 180° and west is 270°.
+<ol><li>Hold the compass level in front of you and point its long arrow at the thing you want to walk to.</li><li>Turn the ring until the arrow drawn inside it lies under the north end of the needle.</li><li>Read the number at the mark by the long arrow.</li></ol>
+Iron and steel pull the needle away. The United States Geological Survey warns of <a href="https://pubs.usgs.gov/fs//0079-99/report.pdf">pocket knives, belt buckles, trucks and power lines</a>. Step away from parked cars, and put your telephone in the other hand.
+The compass in a telephone works too. Move it in the shape of an eight first, and find out in its settings whether it shows true or magnetic north.
+> Take the bearing to a lamp post, walk there and look back. The two numbers should differ by 180°. If they differ by 170° or 190°, there is iron near one of the two places.
++ correct-north|Correct for true north
+A needle points to magnetic north, which is not the direction to the North Pole. The angle between them is called <strong>declination</strong>. It depends on where you are and changes over the years. The National Centers for Environmental Information explain it and have <a href="https://www.ncei.noaa.gov/products/magnetic-declination">a calculator for any place</a>. East counts as positive and west as negative.
+= true bearing = compass bearing + declination
+With a declination of 10° west, a compass bearing of 45° becomes 45 − 10, or 35°.
+> You wrote down the declination of your place with its sign and the date. If your telephone already shows true north, write 0.
+# walk|A loop with notebook and pencil|Walk and record
++ walk-loop|Walk a loop that ends where it began
+Begin at a point that you can find again, such as a manhole cover. Walk along a street until the direction changes. That stretch is called a <strong>leg</strong>. Write down its bearing before you walk it and the number of paces afterward. Then begin the next leg. End exactly at the starting point.
+<div class="tableView" tabindex="0" role="region" aria-label="Example of survey notes"><table><thead><tr><th>Leg</th><th>Compass bearing</th><th>Paces</th><th>Seen on the way</th></tr></thead><tbody><tr><th>1</th><td>98°</td><td>122</td><td>Bench on the left after 40</td></tr><tr><th>2</th><td>186°</td><td>84</td><td>Fountain on the right after 60</td></tr><tr><th>3</th><td>279°</td><td>118</td><td>Oak on the left after 15</td></tr><tr><th>4</th><td>12°</td><td>80</td><td>Gap in the hedge after 70</td></tr></tbody></table></div>
+Why a loop? You know that you came back to the same point. If your drawing does not come back, the gap shows how good your measurements are. A walk in one direction would never tell you.
+> Your notebook has a bearing and a count for every leg, and at least one thing beside each.
++ close-gap|Draw the loop and look at the gap
+Here is the example, with a pace of 1.48 m. Will the loop close? And what happens to the gap if you forget the declination? Decide before you move the slider.
+<div class="lab pad"><h3>The loop and its gap</h3><p class="guide">Leave the table as it is and change the declination first. Then type your own walk into the table.</p><div class="tableView" tabindex="0" role="region" aria-label="Bearings and paces of the loop"><table><thead><tr><th>Leg</th><th>Compass bearing (°)</th><th>Paces</th></tr></thead><tbody id="mapLegs"></tbody></table></div><div id="mapLoopVars"></div><div class="bank" id="mapShare" role="group" aria-label="Treatment of the gap"></div><svg class="plot xp" id="mapLoop" viewBox="0 0 620 420" role="img" aria-label="The measured loop, drawn from the starting point, with north at the top"></svg><div class="valueBox" id="mapLoopRead" role="status"></div><p class="note">The example is invented. Leave a row empty if you have fewer legs. The drawing changes its scale so that the loop always fits.</p></div>
+The declination turns the whole loop but does not change the gap. So a loop that closes proves that your legs fit together. It does not prove that north is right. For that you need the correction.
+A gap of up to about 5% of the way is good for paces and a hand compass. If it is much larger, one leg is probably wrong. Look for a leg that points in the same direction as the gap, and walk that one again.
+To hide a small gap, move each corner a little toward the place where it should be. A corner after half of the way moves by half of the gap. The button Share the gap does this.
+> Your gap is less than about 5% of the whole way, or you know which leg you will walk again.
++ cross-sights|Place what you cannot walk to
+A church tower stands behind private gardens. You can still place it. Take its bearing from two points that are already on your map, and draw both lines. The tower stands where they cross.
+Each bearing is a few degrees off. What happens to the tower when the two lines run almost side by side?
+<div class="lab pad"><h3>Two lines to one tower</h3><p class="guide">You stand at two points that are 100 m apart. Begin with lines that meet at 90°. Then make the angle narrow, down to 10°.</p><div id="mapSightVars"></div><svg class="plot xp" id="mapSight" viewBox="0 0 620 380" role="img" aria-label="Two lines of sight with their possible error, and the area in which the tower can stand"></svg><div class="valueBox" id="mapSightRead" role="status"></div><p class="note">Each bearing may be off by 3° in either direction.</p></div>
+Lines that meet at a wide angle, between about 60° and 120°, leave a small area. If they are almost parallel, a tiny error moves the crossing far away. So choose two points that see the tower from clearly different sides.
+> A third line from another point passes close to the crossing.
+# draw|From notes to a map|Draw it
++ plot-legs|Draw the loop on paper
+Draw a thin vertical line for north. Put a dot for the starting point. With the protractor, mark the true bearing of the first leg, and with the ruler its length. At a scale of 1:2,500, a leg of 180 m is 180 ÷ 2,500 meters long, which is 7.2 cm.
+Go on from the end of each leg, always measuring the angle from a new line to the north. Share the gap at the end. Then add the things you saw, each at its number of paces along its leg.
+> Measure the distance between two far corners on the paper and turn it into meters. Walk it if you can. The two should agree within about a tenth.
++ add-symbols|Add symbols and a legend
+Use one simple symbol for each kind of thing, and make it look like the thing if you can. Vary the shape and not only the color, so that the map works on a gray copy. Explain every symbol in a box, the <strong>legend</strong>.
+Write names horizontally and next to what they name. If two labels touch, leave out the less important one.
+> Cover the legend and ask somebody what three symbols mean. If they guess two, your symbols work.
++ finish-map|Add what every map needs
+<ul><li><strong>A title</strong> that names the place and the purpose</li><li><strong>An arrow</strong> to the north, with a note that it is true north</li><li><strong>A bar</strong> that shows 50 m or 100 m. It stays correct when somebody enlarges the page, and the words 1:2,500 do not.</li><li><strong>The date</strong> and your name, because hedges grow and benches move</li><li><strong>A sentence about how you measured,</strong> such as “Paces and hand compass, good to about 5 m”</li></ul>
+> A stranger could say where north is, how far it is to the fountain and how old the map is.
+# test|Let somebody else use it|Test it
++ test-map|Send a friend to the bench
+Give the map to somebody who does not know the area, and ask them to find one thing on it. Walk behind them and say nothing. Mark each place where they stop, turn the map or look around. Those are the places to redraw.
+> Your friend found it without a word from you, or you know exactly which corner misled them.
+# faults|Find a fault
+? The loop has a huge gap.|Look for a bearing that you read from the wrong end of the needle. It is wrong by 180°. A leg that you counted in steps instead of paces is twice as long as it should be.
+? The map looks right but is turned.|The declination has the wrong sign, or you corrected it twice. The telephone may have done it already.
+? All distances are too long.|You probably walked with shorter paces than on the test course, because of a slope, bags or company. Measure your pace again under the same conditions.
+? A hill lies in the way.|On a slope you count more paces for the same distance on the map. Count each leg twice, up and down, and note that the result is less certain.
+# next|What to read next
+<a href="measurement-and-uncertainty.html">Measurement and Uncertainty</a> explains why four counts are better than one. <a href="vector-spaces.html">Vectors, Matrices and Hilbert Spaces</a> shows what you did when you laid one leg after another. If you want to count what grows inside your border, go on to <a href="survey-wild-plants.html">Survey Wild Plants</a>.
+# sources|Sources and what was tested
+The example walk is invented. The scale, the loop and the crossing lines were checked with a program. <strong>Nobody has yet surveyed a neighborhood from this page.</strong> The limits of 5% and a tenth are rough guides by the author, not a standard.
+<ul><li>The pace as two steps, the test course and the use of the compass: North Carolina State University, <a href="https://content.ces.ncsu.edu/using-a-compass-and-pacing">Using a Compass and Pacing</a>.</li><li>Declination, its sign and the correction: National Centers for Environmental Information, <a href="https://www.ncei.noaa.gov/products/magnetic-declination">Magnetic Declination</a>.</li><li>Iron near a compass, and the meaning of a scale: United States Geological Survey, <a href="https://pubs.usgs.gov/fs//0079-99/report.pdf">Finding Your Way with Map and Compass</a>, Fact Sheet 079-99.</li><li>True, grid and magnetic north on a printed map: United States Geological Survey, <a href="https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean">What do the different north arrows mean?</a></li></ul>

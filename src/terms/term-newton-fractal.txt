@@ -1,0 +1,12 @@
+# idea|Which valley will you roll into?
+There is a famous recipe for solving equations. Guess a solution, look at the slope there, follow the slope down to zero and use that place as the next guess. This is Newton’s method, and close to a solution it is wonderfully fast.
+But what if you begin far away and there are several solutions? You will arrive at one of them. Which one? You might expect that it is always the nearest. Color each starting point by the solution it reaches, and you see that this is only true near the solutions. Between them the colors interlock in chains of drops, and every drop is edged by smaller drops. The border between the colors is a <strong>Newton fractal</strong>.
+It has a strange property. With three colors, you never find a place where only two of them meet. Wherever two touch, the third is there too.
+# example|A worked example
+For z³ = 1 there are three solutions and three regions. Every border point has all three regions arbitrarily close to it.
+# try|Choose a starting point
+The picture belongs to z³ = 1. Predict where the point goes, and then nudge it.
+LAB
+# check|A distinction to remember
+Some equations also have starting points from which the method never reaches a solution, such as z³ − 2z + 2 = 0 near zero.
+? A calculator uses Newton’s method and returns a solution that you did not expect. What should you change?|The starting value. Begin close to the solution that you are looking for, and check the result in the equation.

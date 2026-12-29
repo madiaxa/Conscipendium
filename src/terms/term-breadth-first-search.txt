@@ -1,0 +1,12 @@
+# idea|Spreading like a ripple
+Drop a stone into a pond. The ripple reaches everything one meter away before anything two meters away. <strong>Breadth-first search</strong> explores a network in the same way. It finishes all places one step from the start, then all places two steps away, and so on. When it first touches the goal, it cannot have missed a shorter way, because every shorter distance has already been searched.
+A program keeps a waiting line, called a <em>queue</em>. It takes the place at the front, looks at its neighbors, marks each new one with a number one higher and sends it to the back of the line. Marking matters. Without marks the search would visit the same places again and again.
+# example|A worked example
+In a maze, write 0 on the start. Write 1 on every free neighbor of it, then 2 on every unmarked neighbor of a 1. When a number lands on the exit, that number is the length of the shortest way.
+To recover the way itself, walk back from the exit. At each step go to any neighbor whose number is one smaller, until you stand on 0.
+# try|Flood a maze
+Dark cells are walls. Let the numbers spread one ring at a time. Predict the number that will land on the exit.
+LAB
+# check|A distinction to remember
+It finds the way with the fewest steps. If steps have different costs, such as a swamp that takes three times as long, the fewest steps need not be the cheapest way, and another algorithm such as Dijkstra’s is needed.
+? A friend always follows one corridor to its end before trying the next. The friend reaches the exit. Is that way the shortest?|There is no guarantee. This is depth-first search. It finds some way out, and a shorter one may start at a turning that the friend never tried.

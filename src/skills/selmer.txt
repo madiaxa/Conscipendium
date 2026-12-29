@@ -1,0 +1,21 @@
+# descent|Local tests and descent|descent|Test an equation modulo several numbers again|Carry out a 2-descent for the number 5
+The equation 3x³ + 4y³ + 5z³ = 0 has nonzero|2|interpret|1=The theorem on quadratic forms is believed to be refuted.
+On y² = x(x − n)(x + n), why is each|2|explain|1=A square product is believed to need prime factors.
+The right triangle with the sides|1|calculate|The factor 1/2 in the area of a triangle is left out.
+On the curve y² = x(x|2|calculate|The signs are dropped, so all three classes seem to be 1.
+Which equations have a solution in|2|judge|An equation is believed to be solvable if its coefficients are small.|Look modulo 3 and at the signs.
+# selmergroup|Selmer groups and rank|selmergroup|Read the exact sequence as a product of orders again|Decide what a second descent can add
+An elliptic curve over ℚ has trivial torsion|2|interpret|1=The Selmer group is believed to give the rank exactly.
+Which group measures the failure|1|recall|2=The two groups called Ш and class group are exchanged.
+An elliptic curve has torsion of order 1, rank 1|2|calculate|The two orders are added.
+A 2-descent shows that an elliptic curve|3|judge|The order of Ш[2] is believed to be any power of 2.
+The curve y² = x³ −|2|calculate|The torsion is ignored, which gives 16 for Ш[2].|What does doubling do to the torsion points?
+Explain why the 2-Selmer group of|2|explain|A solution at every prime is believed to give a rational solution.
+# euler|Euler systems and congruences|euler|Take the norm of a cyclotomic number again|Follow how a derived class bounds a class group
+What relates the members of an Euler system|2|recall|2=A norm relation is confused with a congruence.
+How does an Euler system bound|2|recall|1=The direction of the bound is reversed.
+The vector (1, 0) equals 3/5|2|explain|2=The entries of one vector are believed to cause the denominator.
+The product of 1 − xη over all 7th roots|1|calculate|The product is believed to be (1 − x)⁷.
+Put the steps of Kolyvagin’s argument|3|explain|The auxiliary prime is chosen before it is clear what it must do.
+The product of 1 − ζ|2|calculate|The product is believed to be the order of the root in every case.|Which polynomial has these roots?
+The vector (1, 0) is a|1|calculate|The two coefficients are exchanged.

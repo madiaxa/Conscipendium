@@ -1,0 +1,30 @@
+# Teaching a classifier to ignore a shortcut
+## Summary
+Imagine a camera that almost always photographs one species against blue cloth and another against red. Changing the cloth in a second copy of each training example can prevent a classifier from relying on color. In a synthetic test, the intervention helped when the association reversed and cost accuracy when it persisted. A control using extra independent examples captured much of the benefit.
+## What the intervention changes
+Kaushik, Hovy and Lipton studied human edits that change the correct label. Our edit preserves the label and changes a nuisance feature. Sagawa and colleagues studied generalization across groups, including cases where a misleading background works for most examples. We compare three uses of a fixed number of model updates. We know exactly which field is the background.
+Choose a label y uniformly from −1 and +1. Draw four independent measurements with mean 0.55y and standard deviation one, using Gaussian noise. Append a background sign that equals the label with probability 0.95 in the original training set. A classifier can perform well on training data by reading just this last sign.
+## Why a paired edit can work
+Write m for the signed score from the measurements alone. Changing the sign of the background changes the two signed scores to m + b and m − b, where b is the signed background contribution for the first example after absorbing any constant part into m. With logistic loss L the paired objective obeys
+|[L(m + b) + L(m − b)] / 2 ≥ L(m)
+This follows from convexity. For a fixed midpoint, making one prediction more confident cannot compensate for making the other less confident. The objective therefore discourages a background-dependent difference in score. Sequential updates need not minimize the objective exactly.
+## A prediction before scoring
+Compare the edited and repeated arms in a test population where the background agrees with the label only 5% of the time. Require an average gain of two percentage points or more and wins for at least nine of ten seeds. Score two additional populations and a third training policy to learn what the intervention costs.
+---
+# Matched updates, unequal information
+## Network and sampling
+For each seed 0–9 draw 200 original examples. Pair each with a copy whose background is reversed, a duplicate, or a fresh example from a population with a fair independent background. The third policy sees more unique foregrounds. It uses the same number of presentations but leaves half the data strongly correlated.
+A fixed layer turns each input x into two responses, max(0,x) and max(0,−x). These ten hidden responses feed a sigmoid with ten weights and no bias. Start the weights at zero and run six passes over 400 examples per arm. Present each original immediately before its partner. Update by adding 0.12 yh / (1 + exp(y w · h)) to w for hidden vector h. All arms use 2,400 updates. Count tied predictions as half correct.
+Test on 800 fresh cases per row, shared between arms. Each row changes only the probability that the background agrees with the label. The full run took about 0.15 seconds including generation of all samples.
+|Agreement       Reverse partner      Repeat         Fresh partner
+| 5%                84.06 ± 1.61     35.09 ± 11.02      74.08 ± 3.15
+|50%                84.78 ± 2.06     64.59 ±  5.83      83.10 ± 1.11
+|95%                85.60 ± 1.53     95.78 ±  0.49      92.70 ± 0.85
+## Results
+Mean accuracy in percent ± sample SD. Under reversal, editing gained 48.98 ± 10.56 points over repeating, positive in all ten runs. At 95% agreement it lost 10.18 ± 1.43 points in the paired comparison, losing every run. The same intervention helps or hurts depending on what survives deployment.
+## Conclusion and a missing control
+Tested for a known nuisance. The fresh arm still has expected agreement of 72.5% across its training mixture. The experiment cannot separate the benefit of pairing from the benefit of balancing backgrounds. Randomly permute the edited backgrounds across cases within each class to preserve counts while breaking the pairs, and compare against deleting the background feature. If deletion matches editing, the case for paying to create partners weakens. Real edits can change the true label.
+## References and replication
+~Kaushik, Hovy and Lipton, Learning the Difference that Makes a Difference. https://arxiv.org/abs/1909.12434
+~Sagawa et al., Distributionally Robust Neural Networks for Group Shifts. https://arxiv.org/abs/1911.08731
+~Web and arXiv search, 25 Dec 2026. Run python3 -B optnet_transfer.py. See shortcut in optnet-transfer.json.

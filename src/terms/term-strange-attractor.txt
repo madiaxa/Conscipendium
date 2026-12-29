@@ -1,0 +1,12 @@
+# idea|Order without repetition
+Let a marble roll in a bowl. Wherever it starts, it ends at the bottom. The bottom is an <em>attractor</em>, a place that motions approach. A clock pendulum with a drive settles into the same swing again and again. Its attractor is a loop.
+In the 1960s and 1970s people found a third kind. The motion is drawn toward a certain shape, just as before. But within this shape it never comes to rest and never repeats. Two motions that begin side by side soon go separate ways, although both stay on the shape. Look at it closely, and each line turns out to be several lines, and each of these several more. A <strong>strange attractor</strong> is such a fractal shape.
+A simple recipe makes one: stretch, fold, repeat, as when a baker kneads dough. Stretching drives neighbors apart, and folding keeps everything in the bowl.
+# example|A worked example
+The Hénon rule stretches and folds the plane at every step. Its attractor has a dimension of about 1.26 and looks like layers within layers.
+# try|Let the dots fall
+The Hénon rule sends each point (x, y) to (1 − ax² + y, 0.3x). Predict whether the shape changes if you start somewhere else.
+LAB
+# check|A distinction to remember
+An attractor can also be a single point or a cycle. Those are not strange.
+? A weather model runs on a strange attractor. Does it follow that nothing at all can be said about next year’s weather?|No. The day cannot be predicted, but the shape can. It contains the possible weather, and so statements such as “no snow in July” remain safe.

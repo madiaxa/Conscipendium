@@ -1,0 +1,13 @@
+# idea|Seats that can be taken
+In a theater each seat takes one person. Whoever comes later has to sit further back. Electrons in an atom behave in this way. The places are called states, and each one has a definite energy. No two electrons can be in the same state. This rule is the <strong>Pauli exclusion principle</strong>, named after Wolfgang Pauli, who proposed it in 1925.
+A state includes more than a region around the nucleus. It also includes the direction of the electron’s <a href="glossary-electron-spin.html">spin</a>, which has two values. So each region, called an orbital, has room for exactly two electrons.
+The rule holds for electrons, protons and neutrons, and for all other particles with a spin of one half. It does not hold for light. Any number of photons can share one state, and in a laser beam they do.
+# example|A worked example
+Helium has two electrons, and both fit into the lowest orbital. Lithium has three. The third one has to take the next orbital, which lies much higher. To pull it off costs only 5.4 electronvolts, against 24.6 for helium. That is why lithium reacts with water and helium reacts with nothing.
+# try|Seat ten electrons
+Add the electrons one by one. Predict which atoms have a full outer shell.
+LAB
+In orbitals of equal energy the electrons first spread out with equal spins, because they repel each other.
+# check|A distinction to remember
+The exclusion principle is not a force, and it is not the electric repulsion of the electrons. It would hold for them without any charge. Two electrons can also be near the same place, if their spins or their motions differ.
+? What would atoms look like if electrons did not follow this rule?|All electrons would crowd into the lowest orbital. Heavy atoms would be smaller than light ones, there would be no outer electrons to form ordinary bonds, and the elements would not repeat their properties.

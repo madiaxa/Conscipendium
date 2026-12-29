@@ -1,0 +1,12 @@
+# idea|All or nothing
+You hand over the money and receive the bread. If the shop closes at the moment between the two, you want your money back. A deal should happen completely or not at all, because the state in the middle is worse than either end.
+Databases face the same problem. Many tasks need several changes, and a computer can fail between any two of them. So the program announces a beginning, makes its changes and then announces the end, which is called a <em>commit</em>. Everything in between is a <strong>transaction</strong>. Until the commit, the database keeps notes that let it undo each change. If something goes wrong, it returns to the state before the beginning. This is called a <em>rollback</em>.
+While one transaction is under way, others should not see its half-finished state. After the commit, the result must survive a power failure.
+# example|A worked example
+Moving $50 between two accounts means one subtraction and one addition. If the power fails between them, the database undoes the subtraction.
+# try|Cut the power
+Moving $50 takes four steps. Choose the moment of the failure and predict the balances after the restart.
+LAB
+# check|A distinction to remember
+A transaction protects against half-finished work. It does not check whether the finished work makes sense.
+? Two people book the last seat at the same moment. How does a transaction help?|Each booking reads the free seats and takes one within a single transaction. The database lets one finish first. The other then sees that no seat is left and is refused, so the seat is not sold twice.

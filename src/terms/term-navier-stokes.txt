@@ -1,0 +1,14 @@
+# idea|Newton’s law for a drop
+Take a tiny drop in a river and mark it in your mind. What makes it speed up or slow down? Three things push on it. The pressure behind it may be higher than the one in front. Faster and slower neighbors drag it along or hold it back, which is friction, or viscosity. And gravity pulls. Newton says: add up the pushes, divide by the mass, and you have the acceleration. Write this down for every drop at once, and you have the <strong>Navier–Stokes equations</strong>. In words:
+= mass × acceleration = pressure push + friction + gravity
+A second equation says that no water is created or lost.
+They describe honey on a spoon and air around an airplane, blood in a vein and the weather. Yet they are among the hardest equations in physics. The flow carries itself along, so each speed depends on itself, and small eddies feed on larger ones.
+# example|A worked example
+In a river, pressure and gravity push the water forward while friction at the bed holds it back. The equations add up these pushes for every small piece of water.
+# try|A case that can be solved
+In a narrow, straight channel the pushes balance. Predict where the water is fastest and what doubling the width does.
+LAB
+The solution holds while the flow is slow and smooth.
+# check|A distinction to remember
+The flow carries itself along, so the unknown speed is multiplied by itself. That makes eddies possible and exact solutions rare. Nobody has proved that smooth solutions always exist in three dimensions.
+? If the equations are known, why can nobody forecast the weather for a month?|Small errors in the starting data grow, and computers cannot follow the smallest eddies. The equations are right as far as we can tell. Our knowledge of the present state is not good enough.

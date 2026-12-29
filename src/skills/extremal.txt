@@ -1,0 +1,31 @@
+# turan|Mantel and Turán|turan|Change the number of groups in the Turán graph again|Turn the theorem into a bound for independent sets > extremal#ramsey
+What is the largest number of edges in a|1|calculate|3=All pairs are divided by a wrong number of groups.
+Which graph on n vertices without K₅|1|recall|3=The number of parts is taken equal to the size of the forbidden graph.
+A graph on 20 vertices has more than|1|calculate|All pairs are halved, which gives 95.
+Put the steps of a proof of Mantel|2|explain|Cauchy–Schwarz is applied before the sum over the edges is formed.
+The most edges in a graph on 14|2|calculate|Four groups are used.|How many groups avoid K₄?
+Give an upper bound for the edges|2|apply|The forbidden size 6 is used for r.
+Every graph on 60 vertices with|2|apply|The bound n/d is used.
+# stone|Forbidden subgraphs in general|stone|Go through the table of chromatic numbers again|Work on a bipartite pattern > extremal#bipartite
+What determines the leading term|1|recall|1=A pattern with more edges is believed to be easier to avoid.
+What does the Erdős–Stone–Simonovits|2|interpret|1=The value for chromatic number 3 is used.
+Which argument gives the upper bound|2|explain|3=The argument for triangles is used.
+The largest number of edges in a graph on 15|2|calculate|A star with three edges is believed to allow degree 3.
+For each graph H give its|2|calculate|The chromatic number itself is put in place of χ − 1.
+A graph on 7 vertices without|2|calculate|The bound is taken for the exact value.
+# color|Coloring and Ramsey bounds|colorbounds|Go through the table of coloring bounds again|Compare algorithms that color > coloringalg
+A simple graph has largest degree 7|1|recall|2=The bound for graphs with parallel edges is used.
+A graph has 30 vertices, its largest|2|calculate|The quotient is rounded down.
+How do the known general bounds|2|recall|1=Growth is believed to be polynomial from below.
+With R(2, l) = l and the inequality|2|calculate|The bound is believed to be the true value.
+# density|Densities and graphons|density|Work out the densities of the path again|Test Sidorenko’s inequality on two blocks > extremal#sidorenko
+What does Sidorenko’s conjecture say|2|recall|1=The restriction to bipartite graphs is dropped.
+The homomorphism density t(F, G)|1|calculate|Only maps to different vertices are counted in the denominator.
+A large graph has 70% of all|2|calculate|The value for a random graph is given.
+A graphon is W(x, y) = 1|2|calculate|The density p³ of a random graph is given.|When do three points lie in the same half?
+Prove that the density of the 4-cycle|3|explain|Cauchy–Schwarz is used only once.
+# regularity|Regularity and removal|regularity|Go through the idea of the energy again|Derive the removal lemma > extremal#removal
+What does Szemerédi’s regularity|1|recall|2=The lemma is confused with Ramsey’s theorem.
+A large graph has few triangles|2|interpret|1=Few triangles are taken for none.
+Two large sets U and V of equal|2|judge|A density of 1/2 is believed to be enough for regularity.
+Match each version of the regularity lemma|2|recall|All versions are believed to have the same price.

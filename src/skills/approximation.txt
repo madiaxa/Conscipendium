@@ -1,0 +1,38 @@
+# perturbation|Perturbation theory|nudge|Shift a level by a small disturbance again|Expand scattering in the same way > feynman
+What is the first-order change|1|recall|1=The formulas of first and second order are exchanged.
+A weak disturbance leaves the|2|explain|1=The direction is believed to be upward, because a disturbance costs energy.
+The terms of a perturbation|2|judge|1=More terms are believed to be better always.
+Two levels lie at 0 and 5 eV.|2|calculate|The matrix element is not squared, or the sign is lost.
+A particle is in a box with|2|calculate|The full height is given, as if the particle were always in the left half.
+The ground state of an atom|2|calculate|The shift is believed to grow in proportion to the field.
+# degenerate|Coinciding levels|degenerate|Let two levels approach each other again|Follow a state around the crossing point > geometricphase
+Two levels coincide, and a|2|explain|1=Any choice among states of equal energy is believed to be as good as another.
+Two levels at distance 0 are|1|calculate|1=Only the shift of one level is given.
+The dashed lines show two levels|2|design|The gap is believed to be v and not twice v.
+Three states have the same|3|calculate|The averages in the given states are used, which are all zero.|Look for the eigenvalues of the matrix.
+# variational|The variational method|variational|Lower the bound with the slider again|Improve a trial state for many electrons > identical#hartreefock
+You calculate the average energy|1|explain|2=A guess is believed to miss the true energy in both directions.
+In the best simple trial state|2|explain|3=The effective charge is believed to follow from the exclusion principle.
+A trial state with one adjustable|3|judge|A low energy is believed to prove that the trial state is good.
+The curve shows the average|1|interpret|The value closest to the middle of the scale is chosen.
+For hydrogen the trial state|3|calculate|The value of b is chosen by trial and the derivative is not used.|Write s for √b and find the lowest point of a parabola.
+A trial state for helium gives|2|calculate|The full charge 2 is inserted, which gives −74.8 eV.
+# semiclassical|Semiclassical waves|wkb|Fit waves into the smooth valley again|Derive the rule from paths > pathintegral
+Where is the amplitude of a|2|interpret|1=A fast particle is believed to leave a stronger trace.
+A smooth valley has two soft|2|calculate|1=The half in n + ½ is overlooked.
+A semiclassical wave runs from|1|calculate|The amplitude and the probability density are confused.
+In the valley V(x) = c x⁴ the|3|calculate|The ratio 13/4 is used, without the half.|First find the ratio of the two areas.
+The semiclassical wave is a|3|explain|The method is believed to need a small energy, while it works best for high levels.
+# transitions|Transitions and decay|goldenrule|Drive the transition with a pulse again|Turn the rate into a cross section > scattering
+A disturbance acts as a smooth|2|explain|1=The condition for resonance is confused with the condition for no transition.
+You double the strength of|1|calculate|1=The rate is believed to grow in proportion to the disturbance.
+An excited state lives half|1|calculate|1=A short life is believed to mean a narrow line.
+Why can an excited atom in|2|explain|1=Light is believed to be stored in the atom like water in a sponge.
+An excited state of sodium|1|calculate|h is used for ħ, which gives a value about six times too large.
+The rate of spontaneous emission|2|calculate|The matrix element is not squared, which gives 4.
+# speed|Slow and sudden changes|adiabatic|Sweep the levels through each other again|Collect a phase on a slow loop > geometricphase
+A magnetic field that holds|1|explain|1=A quantum state is believed to be fixed in space like a gyroscope.
+A trapped atom sits in the|2|explain|1=The state is believed to adjust at once to the new trap.
+Match each problem with the|2|apply|The variational method and perturbation theory are exchanged when no solved neighbor is known.
+A system is swept through an|2|calculate|The chance is believed to be halved because the speed is halved.
+A tritium nucleus decays and|3|calculate|The overlap 0.838 is given without being squared.|Calculate the overlap of the old and the new state. ∫ r² e^(−ar) dr from 0 to infinity is 2/a³.

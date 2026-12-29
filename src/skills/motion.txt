@@ -1,0 +1,34 @@
+# laws|Newton’s laws|laws|Work through the forces on the cart and the falling hammer again|Find the equation of motion of a bead on a turning hoop > lagrangian#coordinates
+A parachutist sinks at a constant|1|explain|1=A body that moves is believed to need a net force in the direction of its motion.
+Which observer is at rest in|1|apply|3=A person at rest relative to the elevator is believed to be in an inertial frame.
+A horizontal force of 12 N|2|calculate|The whole pull of 12 N is divided by the mass, as if there were no friction.|Draw the forces along the floor and add them with their signs.
+A person of 60 kg stands on|2|calculate|The scale is believed to show the weight mg whatever the elevator does.|Write the second law for the person alone, with two forces.
+A book lies on a table that|2|interpret|Two forces that cancel on one body are taken for action and reaction.|Ask on which body each force acts.
+# energy|Work and energy|energy|Raise the energy of the bead in the double valley again|See what tunneling adds to turning points > wavemech
+A particle moves on a line in|1|interpret|1=A body that stands still for a moment is believed to have no acceleration.
+Which force cannot be derived|1|recall|2=Every restoring force is suspected of using up energy.
+Sort these forces.|1|recall|Air resistance is called conservative because it has a formula, like gravity.
+A particle moves on a line with|2|calculate|The minus sign in F = −V′ is forgotten.
+The curve is a potential energy|2|interpret|The force is believed to point toward higher potential energy.|The particle turns where its kinetic energy is zero. Which way does V fall there?
+# momentum|Momentum and collisions|momentum|Go through the two skaters and the collision that sticks again|Find the energy available in a collision near the speed of light > relativity#collisions
+Two carts collide on a level|1|explain|1=Kinetic energy is believed to be conserved in every collision.
+Two blocks on ice are pushed|2|calculate|Equal and opposite forces are believed to give equal kinetic energies.
+On a level track without friction,|3|calculate|The first cart is believed to stop, which happens only when the masses are equal.|Two unknowns need two equations, one for momentum and one for kinetic energy.
+A bullet of 10 g hits a block|3|calculate|Energy conservation is used for the impact itself, where much of the energy turns into heat.|Split the event into the impact and the swing. Which quantity is conserved in each?
+# orbits|Angular momentum and orbits|orbits|Change the launch speed of the orbiting stone again|Watch angular momentum come in steps > spin
+A particle moves under a force|1|explain|1=A central force is believed to leave the momentum itself unchanged.
+A planet moves around a star on an|2|interpret|1=More energy is believed to mean a tighter orbit.
+A stone is thrown sideways|3|design|The distance is believed to grow in proportion to the launch speed.|Energy and angular momentum are the same at the near and the far point.
+A skater turns at 2.0 turns|2|calculate|Kinetic energy is believed to be conserved because angular momentum is.
+A planet moves around a star on a circle|2|calculate|The period is believed to grow in proportion to the radius.
+A rocket switches its engine|2|calculate|The speed of a circular orbit, √(GM/r), is given, which is smaller by the factor √2.|What is the total energy of a body that arrives infinitely far away with no speed left?
+# oscillator|Oscillations and resonance|resonance|Change the friction and the rhythm of the push in the experiment again|Couple many oscillators into a wave > lagrangian#fields
+A mass hangs on an ideal spring|1|calculate|1=The period is believed to grow in proportion to the mass.
+A mass of 0.5 kg hangs on a|1|calculate|The angular frequency is given in cycles per second, without the factor 2π.
+A lightly damped oscillator|2|interpret|1=Resonance is believed to mean that the displacement is in step with the push.
+The friction of an oscillator|2|explain|1=A higher peak is believed to be wider as well.
+Two equal pendulums are joined|2|explain|1=The coming and going of the motion is blamed on the spring alone.
+Two equal carts are joined|2|interpret|Any start in which both carts move is taken for a mode.
+A pendulum, a floating cork|3|explain|The likeness is believed to be a coincidence or to hold for swings of any size.
+An oscillator obeys x″ + γx′|2|calculate|The decay time of the displacement, 2/γ, is given for the energy.
+Two equal carts of mass m are|3|calculate|The middle spring is believed to change by x and not by 2x.|How much shorter does the middle spring become when both carts move inward by x?

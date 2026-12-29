@@ -1,0 +1,17 @@
+# scripts|Kinds of scripts|setting|Compare the three scripts on the stone again|Sort writing systems by their signs > language#writing
+What is the everyday Egyptian script|1|recall|1=Hieratic, the script of priests, is confused with the everyday script.
+A long text in an unknown|2|judge|1=A larger set of signs is believed to be only a longer alphabet.
+Two different signs both stand for|1|recall|1=Homonyms, which have the same form, are confused with homophones.
+Sort the scripts by what a|2|apply|Every sign that is not a letter is taken for a word sign.
+Egyptian hieroglyphs do several kinds of|2|recall|Hieroglyphs are believed to be pictures of ideas only.
+# method|Decipherment as a test|test|Predict the second name before you look at it again|Break a cipher by testing guesses > cipher#shift
+Why is the name of a|1|explain|1=The length of a word is believed to matter more than its sound.
+Sounds for some signs were derived|2|explain|1=A name is chosen because it is easy, and not because it could prove the guess wrong.
+A name has 6 different signs|2|calculate|The second sign is believed to have six free places as well.
+Put the steps of a careful|2|design|The table of sounds is filled in before anything has tested it.
+In an unknown script a first|1|apply|The order of the first name is kept and not that of the second.
+# evidence|What the evidence shows|older|Go through the timeline of the decipherment again|Judge how far evidence reaches in another case > knowing#rivals
+Hieroglyphs in the rings of Ramesses|2|explain|1=The names are believed to matter for their contents and not for their age.
+Put the steps toward reading hieroglyphs|2|recall|The stone is believed to have been read as soon as it was found.
+A stone carries the same decree|2|judge|A bilingual text is believed to be a dictionary.
+Scholars had a Greek translation of|3|explain|The delay is explained by a lack of effort and not by a wrong assumption.

@@ -1,0 +1,13 @@
+# idea|One name for the motion of many
+A single electron in empty space is simple. In a metal it is surrounded by countless others, which push it and make room for it. To follow all of them is hopeless.
+Yet the electron together with its disturbed surroundings often moves like one particle. It has a charge and an energy, and it seems heavier or lighter than a free electron. Such a disturbance that behaves like a particle is called a <strong>quasiparticle</strong>. A person who walks through a dense crowd is a rough picture. The person is slowed by the people who step aside, and one could describe this as a heavier walker in an empty street.
+Some quasiparticles have no single particle at their center. A <em>phonon</em> is a small portion of sound, in which all atoms of a crystal take part. A <em>hole</em> is a missing electron that moves like a positive charge.
+# example|A worked example
+In silicon, a missing electron leaves a gap. A neighbor jumps in, and the gap has moved by one place the other way. The billions of electrons that remain could be counted, but it is much easier to follow the one gap. Every computer chip is designed in this way.
+In some metals with cerium or uranium the electrons respond to a force as if they had hundreds of times their usual mass.
+# try|Follow the gap
+Seven electrons share eight places. Move one electron at a time to the left. Which way does the gap go?
+LAB
+# check|A distinction to remember
+A quasiparticle cannot leave its material. There is no beam of holes in empty space. It also does not live forever. The description works as long as the disturbance lasts much longer than one swing of its wave.
+? A sound wave runs through a crystal. No atom travels with it. Does it make sense to speak of a particle?|Yes, in the sense of a quasiparticle. The sound comes in portions with a definite energy and momentum, and these can collide with electrons and with each other.

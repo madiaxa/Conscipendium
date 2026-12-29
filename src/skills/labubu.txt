@@ -1,0 +1,19 @@
+# chance|Chance and sealed boxes|box|Calculate the chance of finding nothing again|Find the average wait for a full set > probability#waiting
+A series has a rare figure|1|judge|1=A long run without success is believed to make the next box lucky.
+Six figures are equally likely in|2|calculate|3=Every figure is multiplied, although only the last one is missing.
+The odds of a rare figure|2|calculate|The chance of finding one is given, or the two chances are added.
+A series has three figures, all|3|calculate|Three boxes are believed to be enough on average.
+A sealed box costs $15, and|2|calculate|The price of one box is taken for the price of the figure.
+Some people want to forbid the|3|judge|The question is believed to be settled by whether one likes the toy.
+# scarcity|Scarcity, signals and imitation|resale|Test both explanations of a falling price again|Follow a price from supply to demand > economy#demand
+Why can a large wave of|3|explain|1=The end of a craze is explained by the size of the crowd alone.
+The maker of a scarce toy|2|interpret|1=A falling price is believed to show lost interest.
+What does a high resale price|2|judge|1=A high price is believed to count the interested people.
+A toy shows others that its|2|explain|1=Copies are believed to harm only the buyers of copies.
+The resale price of a toy|2|judge|Every falling price is believed to be a sign of less interest.
+# sales|Sales figures and stock|sales|Compare the same number with two earlier ones again|Plan stock for uncertain demand > factory#queues
+Income was 2 in one half-year,|2|interpret|2=The latest figure is compared only with the highest one.
+Shops order extra goods at the|2|explain|1=The new goods are believed to feed the craze.
+Match each number about a toy|2|interpret|One number is believed to describe the whole craze.
+Income in three half-years was 4,|2|calculate|The change is always divided by the first number.
+A shop sells 1,000 toys a|1|calculate|Only the difference in the last month is counted.

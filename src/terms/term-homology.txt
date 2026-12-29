@@ -1,0 +1,12 @@
+# idea|Loops that surround something
+How do you count holes without seeing the whole? Look for loops. In a sheet of paper, every closed loop is the edge of a piece of the sheet. Cut a hole, and there is a loop around it that is no longer the edge of anything, because a part of the inside is missing. Such loops betray holes.
+<strong>Homology</strong> makes a calculation of this. Take all closed loops, and treat as nothing those that bound a piece of the space. What is left describes the holes. The same works one dimension higher with closed surfaces. The skin of a balloon encloses a cavity, so it is a closed surface that is not the edge of any solid piece <em>of the skin</em>.
+For a computer you build the space from corners, edges and triangles. Then homology becomes arithmetic with tables of numbers. The number of independent holes in each dimension is a <a href="glossary-betti-number.html" class="termLink">Betti number</a>.
+# example|A worked example
+A torus has two independent loops that bound no surface in it, one along the ring and one around the tube. So its first homology group is made of pairs of whole numbers.
+# try|Fill or open a triangle
+Four small triangles form a large one. Fill them one by one. Predict how many independent holes are left.
+LAB
+# check|A distinction to remember
+Homology ignores the order of loops, and the fundamental group does not. In the plane without two points, going around A and then B differs from B and then A in the fundamental group. In homology both give the same class.
+? What are the holes of a hollow ball and of a solid one?|The hollow ball has one hole of dimension 2, its cavity. Loops on it all bound something. The solid ball has no hole at all.

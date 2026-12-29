@@ -1,0 +1,39 @@
+# charts|Charts and smooth maps|charts|Change between the two charts of the sphere again|Give an atlas for real projective space
+What is required of the change from one chart|1|recall|2=Smooth charts are believed to keep lengths.
+Why can a sphere not be covered by a single|2|explain|1=Curvature is held responsible for a topological obstacle.
+What is a partition of unity used for|1|recall|1=The word partition is taken to mean disjoint pieces.
+Stereographic projection from the north pole|1|calculate|The coordinates are divided by the length 5 and not by its square.
+The real line gets one chart,|3|judge|Different atlases are believed to give manifolds that are not diffeomorphic.
+# tangent|Tangent vectors and derivatives|tangent|Push a velocity through a map again|Compare the derivatives of a map in two charts
+A curve in ℝ² passes through (1, 2)|1|calculate|3=The components of the velocity are paired with the wrong partial derivatives.
+The map F(r, t) = (r|2|calculate|The determinant is believed to be 1 because the map only changes coordinates.
+Let F(x, y) = (x² −|2|calculate|The map itself is applied to the vector and not its derivative.|Write the matrix of partial derivatives at (1, 2) first.
+On the unit sphere the tangent|2|calculate|The vector is made parallel to the position and not perpendicular.
+# levelsets|Manifolds from equations|levelsets|Test the derivative of an equation at every solution again|Show that a set with a corner is no submanifold
+For which c is the set x² + y² − z²|2|judge|3=Every value with an unusual shape is believed to be singular.
+What is the dimension of the group O(3)|2|calculate|2=All 9 entries of the equation are counted, although it is symmetric.
+Which of these sets are smooth submanifolds|2|judge|A curve without a gap is believed to be smooth.
+The surface x² + y² − z² = c is cut|2|interpret|The two branches of the section for c above 0 are taken for two pieces of the surface.
+In ℝ⁶ a set is given|1|calculate|The number of equations is taken for the dimension.
+Show that the matrices with determinant|3|explain|The derivative is checked only at the identity matrix.
+# fields|Vector fields and bundles|fields|Compute the bracket of two fields again|Find a manifold whose tangent bundle is not trivial
+What does it mean for the flows of two|1|recall|2=Commuting flows are confused with parallel fields.
+Which sphere has a trivial tangent bundle|2|recall|1=The most familiar sphere is chosen.
+The drawing shows a vector field in the plane|2|interpret|A center is believed to have index −1 because the arrows turn.
+On the plane let X =|2|calculate|The coefficients are multiplied and not differentiated.|Apply each field to the coefficient of the other.
+The flow of the field x|1|calculate|The velocity at the start is used for the whole time, which gives 3 + 3t.
+A vector field on a closed|2|calculate|The indices are believed to add up to 0 on every surface.|What must the sum of all indices be?
+# forms|Differential forms and integration|forms|Exchange two factors of a wedge product again|Integrate a form over a torus in space
+What is d(x dy − y dx)|2|calculate|1=The sign of dy ∧ dx is overlooked, so the terms cancel.
+A region of area A in the plane has|2|apply|2=The form x dy is confused with x dy − y dx.
+On a manifold of dimension 5, the 2-forms|1|calculate|Ordered pairs of directions are counted, which gives 20.
+(dx + 2 dy) ∧ (3|1|calculate|The order of dy and dx is ignored, which gives 10.
+Let ω = x² y dz|2|calculate|The form is integrated and not differentiated.
+The ellipse x²/9 + y²/4 =|2|calculate|The area itself is given, without the factor 2.|Apply d to the form first.
+The integral of the 2-form x|2|calculate|The surface area 4π is given and not the volume.
+# derham|De Rham cohomology|derham|Integrate a closed form around a hole again|Find the cohomology of a product with the Künneth formula
+The form (x dy − y dx)/(x² + y²)|2|explain|2=A form that is exact near every point is believed to be exact.
+Match each statement about a differential form|1|recall|Closed and exact are exchanged.
+The torus T³ is the product|2|calculate|All forms with periodic coefficients are counted and not only their classes.
+Which of these forms on the|3|judge|A pole at the origin is believed to prevent a form from being exact.
+Let ω be a volume form|2|explain|The argument leaves out that the manifold has no boundary.

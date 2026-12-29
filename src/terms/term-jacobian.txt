@@ -1,0 +1,12 @@
+# idea|A magnifying glass on a transformation
+A map of the world stretches Greenland and hardly changes Kenya. The transformation from globe to map is complicated as a whole. Yet if you look at one small village, the map does something simple: it stretches a little in one direction, a little in another and perhaps turns the picture. Close up, every smooth transformation looks like a simple one.
+The <strong>Jacobian matrix</strong> is the description of this close-up. Suppose the inputs are x and y and the outputs are u and v. Four numbers say everything: how fast u changes with x, how fast u changes with y, and the same two for v. Each is a <a href="glossary-derivative.html" class="termLink">derivative</a>.
+The <em>determinant</em> of the matrix combines the four numbers into one, the factor by which small areas are multiplied. A negative sign means that the patch has also been flipped over, as in a mirror.
+# example|A worked example
+Stretch horizontally by 3 and reflect vertically while doubling height. The derivative is diagonal with entries 3 and −2. A small unit square becomes a rectangle with area 6. Its orientation flips, so the determinant is −6. In polar coordinates the two local scale factors are 1 and r, which explains the extra r in a disk integral.
+# try|Move the little square
+The transformation sends (x, y) to (x² − y², 2xy). Predict where a small square is stretched most.
+LAB
+# check|A distinction to remember
+A zero determinant means the linear approximation loses a direction. It does not prove two inputs have the same image. The map x ↦ x³ is one-to-one even at zero.
+? A transformation has the determinant 1 everywhere. Does it leave shapes unchanged?|It keeps areas, not shapes. A square may become a long, thin parallelogram with the same area.

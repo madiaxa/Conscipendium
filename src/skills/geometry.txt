@@ -1,0 +1,148 @@
+# axioms|Axioms and parallels|parallels|Compare the parallels in three geometries again|Find which step of a familiar proof needs the parallel postulate
+In the construction of an equilateral triangle|2|judge|1=The use of a center is doubted, although it is allowed by an axiom.
+What was new about Euclid|1|recall|3=Euclid is credited with inventing geometry and not with ordering it.
+Two unit circles have centers (0, 0)|2|explain|1=The distance of the centers is not compared with the radii.
+An equilateral triangle with side 2|1|calculate|The whole base is used in the right triangle and not half of it.
+In Tarski’s language, what does B(a,b,c)|1|recall|1=Between is believed to exclude the endpoints.
+Which are the only basic objects|1|recall|1=Lines and circles are believed to be basic objects as in Euclid.
+What does ab ≡ cd say|1|recall|1=The sign for congruence is read as parallel.
+B(a, b, a) holds. What follows|2|apply|2=The letters are read as numbers.
+What is remarkable about Tarski|2|recall|3=An elementary theory of the plane is believed to contain all of arithmetic.
+What does Playfair’s formulation say|1|recall|3=The Euclidean statement is confused with the hyperbolic one.
+Two lines p + tv and q + sw|2|explain|3=Equations with two unknowns are believed to have endless solutions.
+Which geometry has no parallel lines|1|recall|2=Hyperbolic lines curve away, so the geometry is believed to lack parallels.
+Through a point beside a line|1|apply|The hyperbolic and the elliptic case are exchanged.
+Which geometry fits?|1|apply|Many parallels are believed to go with a large angle sum.
+Prove that the angles of a|2|explain|The equality of alternate angles is believed to hold without the parallel postulate.
+Express in Tarski’s language, with only|3|apply|Equal lengths alone are believed to make m the midpoint, although m could lie off the segment.
+# constructions|Compass and straightedge|constructible|Follow the degree of a constructed number again|Decide for which whole degrees an angle can be constructed
+Why does a required coordinate of degree|3|explain|2=Every irrational number is believed to be out of reach.
+Which regular polygons can be constructed|2|judge|A polygon with 9 sides is believed to follow from one with 3 sides.
+The number √(1 + √2) has|2|calculate|Nested roots are believed to have the degree of the outer root alone.
+To trisect an angle of 60°|3|calculate|The right side 1/2 is not doubled together with the left side.|Insert t = 20° and clear the fraction.
+Can a segment of this length|2|judge|A fourth root is believed to be as impossible as a cube root.
+Explain why the doubling of the|3|explain|The failure of many attempts is taken for a proof.
+# incidence|Finite and projective planes|projectivecoordinates|Join two points with a cross product again|Construct a projective plane with 13 points > geometry#finiteplanes
+The seven points of the Fano plane|2|calculate|The digits are added with carrying.
+A projective plane of order five loses|2|calculate|2=Only one point of the removed line is subtracted.
+Which point at infinity belongs|2|apply|1=The two coordinates of the direction are exchanged.
+The nine points have coordinates (x, y) modulo 3|2|apply|The line is stopped at the rim, so only two points are found.|What is 2 + 1 modulo 3?
+A projective plane of order n|2|calculate|The order is taken for the number of points on a line.|Count the points on all lines through one point.
+In the plane over the remainders|2|calculate|The solution x = −1/2 is kept as a fraction.|Which remainder x satisfies 2x = 4?
+The cross product (1, 1, 1)|2|calculate|The coefficients of the line are taken for its direction.
+The cross-ratio of a, b, c,|1|calculate|The two quotients are multiplied and not divided.
+What does every invertible projective map|2|judge|Parallel lines are believed to stay parallel, as under affine maps.
+# triangles|Triangles and coordinates|triangleproof|Prove one congruence rule again|Prove the theorem of Menelaus with ratios of areas
+Which weights give the intersection of the three|1|recall|1=The midpoint of a side is taken for the centroid.
+A triangle has the corners A, B and C|2|design|The two weights are exchanged.
+The triangle has the corners A|2|calculate|The weight of A is given as 0 because A is the origin.
+In a triangle ABC the points|2|calculate|The three ratios are believed to add up to a fixed number.
+The map with the matrix rows|1|calculate|The area is multiplied by the sum of the diagonal entries.
+A point has the squared distances|2|calculate|The distances are not squared before the equations are compared.|Write the three circle equations and subtract the first.
+Which data always make two Euclidean|2|judge|Three equal angles are believed to fix the size.
+Two triangles are similar, and their|1|calculate|The area is multiplied by 5/3, the ratio of the sides.
+A triangle has two equal sides|2|explain|The line from C is assumed to bisect the angle and to meet the midpoint at once.
+# motions|Groups of motions|motionsplane|Combine two reflections again|Classify all discrete groups of motions that fix a point
+Match each product of reflections in|1|recall|Three reflections are believed to give a rotation.
+Two mirrors cross at an angle|1|calculate|The angle between the mirrors is taken for the angle of rotation.
+The matrix with rows (2, 1)|2|calculate|The denominator is not made real, so the parts are read off too early.
+Sort these matrices of determinant 1|2|apply|A matrix without zeros is believed to be a rotation.|Calculate the trace of each matrix.
+Motions of the plane are written|2|calculate|The two shifts are added without turning the second one.|Follow the point 0.
+Which groups of shifts of the|3|judge|Every group with a countable list of elements is believed to be discrete.
+Let g be a rotation about|2|explain|The maps are applied from left to right, so the point P is examined.
+# noneuclid|Hyperbolic and elliptic planes|disk|Measure a distance in the disk again|Prove that the hyperbolic plane has no rectangles
+In the Poincaré disk, which curves|1|recall|1=The lines of the Klein model are given.
+How far is the rim of the Poincaré disk|2|recall|1=The length on the paper is given.
+Two lines in the Poincaré disk share only|2|recall|1=Limiting parallels are confused with lines that have a common perpendicular.
+A figure in the Poincaré disk moves|1|interpret|1=The scale of the picture is believed to grow toward the rim.
+At r = 0 the distance ln|1|calculate|The logarithm of 1 is believed to be 1.
+In this disk the lines are diameters|2|interpret|An arc that ends on the rim is believed to be no line because it is curved.
+How many points do two distinct great circles|1|recall|1=The answer for the elliptic plane is given.
+What are the straight lines of a sphere|1|recall|2=Circles of latitude are believed to be straight.
+What does elliptic geometry do with opposite|1|recall|1=Points are believed to be taken away.
+On a sphere the angles of a triangle|1|recall|The sphere and the saddle are exchanged.
+In the Poincaré disk with curvature|2|calculate|The value 0.8 is given, as if the paper showed true lengths.
+All three corners of an ideal|2|calculate|The area is believed to be infinite because the sides are infinitely long.
+A triangle on the unit sphere|2|calculate|The excess in degrees is not changed to radians.
+Which statements hold in the hyperbolic|3|judge|Similar figures of different sizes are believed to exist in every geometry.
+# curvature|Curvature and measuring on surfaces|curvature|Turn a missing angle into an area again|Find a surface in space with constant negative curvature
+A geodesic triangle on a surface of constant curvature K = 1|1|calculate|2=The area is subtracted, as for negative curvature.
+A triangle on a unit sphere has three|1|calculate|2=The answer is given in degrees and without the subtraction.
+A triangle on a surface of curvature −1|2|calculate|3=The angle sum of a quadrilateral is used.
+A circle on a sphere has the same radius|2|explain|1=A curved surface is believed to give every circle more room.
+Very small triangles on a sphere|1|explain|1=Any curved surface is called hyperbolic.
+Triangles at curvature −1 get larger|2|explain|2=Large sides are believed to give a large area.
+Each angle of this triangle on a sphere|2|design|The excess is not divided among the three angles.
+A cylinder has the circumference 10.|2|calculate|The seam is not crossed, which gives √65.|Unroll the cylinder more than once.
+A sphere has the radius 3.|2|calculate|One third of the hemisphere is taken, because 30° is one third of 90°.
+The surface X(u, v) = (u,|2|calculate|The surface is believed to be flat at that point, so E = 1.
+A vector is carried in parallel|2|calculate|The curvature 1/R is used and not 1/R².
+Two principal curvatures are given at|1|calculate|Two negative curvatures are believed to give a negative product.
+The defect of a corner is|2|calculate|The sum of the angles is given and not what is missing from 360°.
+A torus is divided into triangles.|3|apply|Twelve corners of degree 5 are expected, as on a sphere.|What is the sum of all 6 − d on a torus?
+# spaces|Topological spaces|open|Test the rules for open sets again|Show that a product of two connected spaces is connected
+What survives when a rubber sheet|1|recall|1=Small stretches are believed to keep distances.
+Which rule holds for the open sets|1|recall|1=Unions and intersections are exchanged.
+What is the intersection of all intervals|2|calculate|1=The intervals are believed to shrink to nothing.
+Which subsets of the line are open|1|judge|A union of two pieces is believed not to be open.
+What makes a map between topological spaces|1|recall|1=Continuous maps are confused with open maps.
+What is a homeomorphism|1|recall|3=A homeomorphism is believed to be a bijection of sets.
+t ↦ (cos t, sin t) wraps|2|explain|1=The map itself is believed to jump.
+What does Hausdorff mean|1|recall|1=Hausdorff is confused with discrete.
+Match each word with an example|1|apply|Homeomorphic is confused with isometric.
+Why is the interval (0,1] not compact|2|explain|1=An interval without its end is believed to be unbounded.
+Which subsets of ℝⁿ are compact|1|recall|1=Closed is left out of the condition.
+A continuous real function on a compact|2|apply|2=Bounded values are not deduced from compactness.
+The curve y = sin(1/x) is joined|3|judge|1=Connected and path connected are believed to be the same.
+Which of these subsets of the number line|1|judge|A bounded interval without its ends is called compact.
+Can different distances give the same open|2|explain|3=A metric is believed to be determined by its open sets.
+You glue the ends of an interval|1|interpret|2=The two ends are believed to stay separate points.
+What is the product of two circles|1|interpret|3=The second circle is replaced by a segment.
+Is [0, ½) open in the space|2|apply|1=Openness is tested in the line and not in the interval.
+The sides of a square are|2|interpret|The directions of the sides are ignored, so all words seem to give a torus.
+One point is added to each|2|apply|Both ends of the line are believed to need a point of their own.
+Which formulas define a distance on|2|judge|Every formula that is symmetric and not negative is called a distance.|Test the points 0, 1, 2 and −1.
+Prove that a continuous real function|2|explain|A bounded function is believed to reach its bound in every case.
+# surfaces|Surfaces and their invariants|homology|Count corners, edges and faces again|Identify a surface from a list of glued triangles
+Why can one chart not cover a whole sphere|2|explain|1=The size of the sphere is believed to matter.
+Which loops exist on a torus|2|interpret|1=The torus is treated like a sphere.
+What is the boundary of the oriented triangle|2|calculate|1=The sign of the edge [a, c] is overlooked.
+What is the Euler characteristic of a sphere|1|recall|1=The value of the torus is given.
+What is the Euler characteristic of a torus|1|recall|1=The value of the sphere is given.
+What does “the boundary of a boundary|2|explain|1=The boundary itself is believed to be empty.
+A cube has 8 corners, 12 edges|1|calculate|All three numbers are added.
+A closed orientable surface with two holes|1|calculate|Only one unit is subtracted for each hole.
+A closed convex solid has 12|2|calculate|The sides of all faces are counted without halving.
+Three separate open disks are cut|2|calculate|The holes are counted as handles, each with −2.
+Four closed curves are drawn on a square|2|interpret|A curve that crosses the rim of the square is believed to be open.
+Explain how to tell from a|3|explain|The Euler characteristic alone is believed to determine the surface, although the torus and the Klein bottle share the value 0.
+# distances|Conics and other distances|conics|Measure the distances from both foci again|Find all points with equal street distance from two places
+Two motors move a pen along the x axis|1|calculate|1=The straight distance is given.
+An ellipse consists of the points whose distances|2|design|The sum of the distances is taken for half the long axis.
+Sort these curves in the plane.|2|apply|The curve xy = 1 is not recognized because it has no squares.
+The ellipse x²/25 + y²/9 =|2|calculate|The squares of the half axes are added and not subtracted.
+The parabola y = x²/8 reflects|2|calculate|The number 8 itself is taken for the height of the focus.
+Enter the length of the vector|1|calculate|The sign of −4 is kept, which gives −1 for the first norm.
+In a grid of streets, a|2|calculate|The two numbers of blocks are multiplied, which gives 12.
+Show that the street length, the|3|explain|The failure of rotations to keep the length is claimed without a calculation.
+# dimensions|Geometry in three and four dimensions|thurston|Match the eight geometries with examples again|Find the geometry of a torus bundle from its gluing matrix
+How many model geometries did Thurston|1|recall|2=The number of families in dimension four is given.
+You walk straight on in a flat space|2|interpret|1=Every flat space is believed to be infinite.
+How many planes can rotate independently|2|explain|2=One plane is counted for each pair of axes that share a direction.
+How many real dimensions has the space|1|calculate|1=Complex dimensions are given.
+Two surfaces in general position|2|apply|1=The answer for three dimensions is given.
+Removing an open ball from a closed|2|calculate|3=The rim of the ball is counted as well.
+Can someone who measures only in small|2|judge|1=Small angles are believed to show the global shape.
+Match each closed three-manifold with its|2|apply|Every product is believed to be flat.
+The two ends of T² ×|3|apply|Only the identity is believed to give a flat space.|Which of the matrices have finite order?
+The product of two closed orientable|2|calculate|The two characteristics are added without the correction by 2.
+In S² × S² the spheres|2|calculate|The mixed term is counted once, which gives 6.
+S² × S² and the connected|3|explain|Equal Euler characteristics are believed to make two such spaces equal.
+# spacetime|Geometry of spacetime|events|Calculate the interval between two events again|Derive the angle between three light rays seen by a moving observer
+Two events have Δt of 4 seconds and Δx of 5|1|calculate|1=The larger number is believed to be the time.
+Two events are 4 seconds and 5 light-seconds|2|design|The quotient is turned upside down and exceeds the speed of light.
+Two events are 10 seconds and|1|calculate|The squares are added, as in Euclidean geometry.
+A clock moves at 0.6 of|2|calculate|The time is multiplied by γ and not divided.
+Sort the pairs of events by|1|apply|Two events at the same time are believed to have no separation.
+With light at speed 1, two|2|calculate|The speeds are added, which gives the speed of light.
+Two events have a spacelike separation.|3|explain|The order is believed to change because light from one event arrives later.

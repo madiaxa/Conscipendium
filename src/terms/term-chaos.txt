@@ -1,0 +1,12 @@
+# idea|Exact rules, useless forecasts
+Drop two leaves into a stream side by side. A minute later they are far apart. The water follows strict laws, and no coin was tossed. Yet a difference too small to see at the start decided everything.
+A system behaves like this when it stretches small differences at every step and then folds everything back into a limited space, as a baker stretches and folds dough. Two crumbs that began as neighbors soon end up anywhere. If a system follows fixed rules, stays within bounds and grows small differences rapidly, its behavior is called <strong>deterministic chaos</strong>.
+You can still forecast for a while. If errors double every step, then making the measurement a thousand times better buys only about ten more steps. This is why weather forecasts improve slowly, even with much better instruments.
+# example|A worked example
+The rule x → 3.9 x (1 − x) uses no chance. Two starts that differ by one part in a million give unrelated values after a few dozen steps.
+# try|Two almost equal starts
+The rule is x → r x (1 − x). The second start differs by one part in a million. Predict at which step you will see the two lines part.
+LAB
+# check|A distinction to remember
+An irregular record is not enough to show chaos, because chance also gives irregular records.
+? A sequence repeats after 7 values, but it looks wild. Is it chaotic?|No. Once a value comes back, everything after it repeats, and small errors do not keep growing. Chaos never settles into a cycle.

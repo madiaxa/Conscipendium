@@ -1,0 +1,101 @@
+# senses|Signatures and sensors|senses|Name the trail that each sensor follows again|Follow the signals of the human senses > mind#senses
+Why does silencing a submarine’s|1|explain|2=Every sensor is believed to listen.
+Which of these is a|1|recall|1=Active and passive sensors are confused.
+What is the difference between|1|recall|1=Passive is taken as a mark of quality and not of the way it works.
+Match each kind of search|1|recall|One sensor is believed to find every machine.
+Which trails can give a|1|recall|Water is believed to hide a submarine from everything but sound.
+An advertisement promises a film|3|judge|Invisibility to one sensor is believed to be invisibility to all.
+# echo|Radar ranges and echoes|echo|Turn the delay of an echo into a distance again|Compare radar with the echo of sound > sound#speed
+A radar echo returns after 0.0004|1|calculate|1=The way there and back is taken for the distance.
+What does a radar cross|2|explain|1=The number is taken for the real size of the target.
+An echo returns after 0.001|1|calculate|1=The way there and back is taken for the distance.
+Put the steps of a|1|recall|The delay is believed to give the distance without a division by two.
+A radar echo returns after 0.0002|1|calculate|The way there and back is taken for the distance.
+A target flies straight toward|2|calculate|The factor 2 is left out, although the wave travels both ways.
+# fourth|The rule of the fourth root|fourth|Halve the range on the slider again|Find other laws with a high power > ratios#scaling
+An echo becomes 16 times|2|calculate|1=The square root is taken once and not twice.
+Why does the received echo|2|explain|1=The weakening is explained by absorption and not by spreading.
+The distance to a target|1|calculate|2=The spreading on only one trip is counted.
+An echo becomes 10,000 times|2|calculate|1=The square root is taken once and not twice.
+To see a target from|2|calculate|Ten times less range is believed to need an echo that is ten times smaller.
+The dashed circle shows how|2|calculate|Half the echo is believed to give half the range.
+A radar sees a target with|2|calculate|The distance is believed to grow in proportion to the echo.
+A coating removes 75% of|2|calculate|A loss of 75% of the echo is believed to take away 75% of the range.
+# shape|Where a shape sends the wave|shape|Turn the plate in the beam again|Follow light rays from mirrors to images > optics#image
+Why do an upright tail|2|explain|2=The paint is believed to matter more than the angle between the faces.
+Why are the edges of|2|explain|1=The edges are believed to swallow the wave.
+What does a stealth shape|1|recall|1=The shape is believed to swallow the wave.
+Does the feature make the|2|interpret|Only the size of the airplane is believed to decide the echo.
+A radar beam comes from|1|interpret|The beam is believed to turn by the same angle as the plate.
+An airplane is seen from|1|interpret|The largest surface is believed to give the largest echo from every side.
+Match each form with the|2|interpret|A flat plate is believed to be dangerous from every direction.
+A flat mirror faces a|1|calculate|The beam is believed to turn by the same angle as the plate.
+# waves|Wavelength and absorbing layers|waves|Compare the gap of two absorbers again|Watch light cancel light in a thin film > optics#phase
+Why does shaping work less|2|explain|1=Long waves are believed to be faster.
+A flat plate is square|2|interpret|2=The strength of the echo is taken for the real area.
+How wide is the gap|2|calculate|2=The half wavelength of the whole detour is taken for the gap.
+A coating lowers the echo|1|calculate|1=20 dB is read as a factor of 20.
+An absorber with an air|2|calculate|The gap is divided by four and not multiplied.
+The gap of a simple|1|calculate|The gap is believed to be half a wavelength.
+Red is the wave that|3|interpret|The two waves are believed to be in step at the sheet for every gap.
+Radio waves travel 300,000 km|2|calculate|A higher frequency is believed to belong to a longer wave.
+Inside a coated tube a|2|calculate|Four losses of two thirds are added and not multiplied.
+An airplane has a tiny|3|explain|A small echo is believed to be a fixed property of the airplane, whatever the radar.
+# history|The aircraft and their time|oxcart|Put the aircraft in order again|Compare how other aircraft were developed > mustang#timeline
+Why was the F-117 built|2|explain|2=Flat plates are believed to be the best shape in principle.
+Whose book on waves at|1|recall|3=A famous name from electromagnetism is chosen.
+Which airplane began to fly|1|recall|3=The first airplane of the workshop is confused with a later one.
+How many SR-71s were shot|1|recall|1=The losses in accidents are counted as losses to an enemy.
+What are chines?|1|recall|1=The ridges are taken for containers.
+Put these airplanes in the|2|recall|The Blackbird is believed to be younger than the faceted airplanes.
+Which features of the Blackbird|2|interpret|Every unusual feature of the airplane is believed to serve stealth.
+Match each aircraft with its|1|explain|All spy planes and stealth aircraft are believed to use one method.
+Put these steps in the|2|recall|The airplane is believed to have been public from its first flight.
+On its last delivery in|2|calculate|64 minutes and 20 seconds are entered as 64.2 minutes or as 1.64 hours.
+Published estimates of the SR-71’s|3|judge|A machine is believed to be either stealthy or not.
+# heat|Heat, titanium and the intake|heat|Paint the hot skin black again|Follow the air through a jet engine > engine#station
+What does black paint do|2|explain|1=Sunlight is believed to matter more than the hot air.
+Why did a Blackbird drip|1|explain|1=The leaks are believed to be a mistake.
+What supplied most of the|2|recall|1=The blades are believed to do most of the work at every speed.
+What was an unstart?|2|recall|1=The word is taken literally.
+A surface radiates in proportion|1|calculate|Twice the temperature is believed to give twice the radiation.
+Titanium grows by 8.6 millionths|2|calculate|The growth is believed to be too small to matter for the design.
+Why was titanium chosen for|1|explain|A material is believed to be chosen because it is easy to work with.
+Follow the air through a|2|recall|Air that is faster than sound is believed to enter the compressor directly.
+# race|Speed and warning time|race|Beat the clock with another airplane|Follow relative motion of two moving bodies > motion#laws
+A radar sees a target at|1|calculate|1=A zero is lost in the division.
+Two airplanes are first seen|2|calculate|2=The whole warning of the slow airplane is given and not the difference.
+A crew needs 200 s|2|calculate|The fastest airplane is believed to leave the shortest warning in every case.
+A missile needs 60 s|1|calculate|The missile is believed to be aimed at the place where the airplane is seen.
+A radar sees an echo|3|calculate|The faster airplane is believed to leave less time in every case.
+# ships|Ships, radar and magnetism|shipshape|Lean the side of the ship again|Follow the magnetic field of a loudspeaker coil > speaker#coil
+Why do the sides of|2|explain|1=The lean is believed to serve speed.
+Which ship was built to|1|recall|3=The test ship is confused with a later warship.
+Four ships are seen from|2|interpret|A leaning side is believed to be as dangerous as an upright one.
+What does degaussing do?|1|recall|2=The mine is believed to work by radio.
+You are three times as|2|calculate|2=The square is used, as for sound or light.
+A hull disturbs the magnetic|2|calculate|The square is used, as for sound or light.
+The side of a ship|2|calculate|The wave is believed to turn by the same angle as the wall.
+The Earth is round, so|2|calculate|The two heights are added before the root is taken.
+A steel hull disturbs the|2|calculate|The coil is believed to hide the hull by a field as strong as possible.
+# silent|Sound under water|silent|Listen for the submarine again|Study decibels and loudness > sound#level
+A submarine becomes 20 dB|2|calculate|2=20 dB is a hundredth of the power, and the root for the distance is left out.
+Why does a submarine’s propeller|1|explain|1=The slow turning is explained by the use of fuel.
+Why are machines on a|1|explain|2=The mounts are believed to save weight.
+What makes a submarine easier|1|recall|Only the engine is believed to make noise.
+Sound spreads evenly, so its|3|calculate|Twice as many decibels are believed to halve the distance twice.
+Sound travels at about 1,500|1|calculate|The way there and back is taken for the distance.
+A sensor moves ten times|2|calculate|All signals are believed to weaken alike with distance.
+# glow|Heat rays and visible light|glow|Match the lamps to the sky again|Find the color of a hot body > light#filament
+Why do some stealth aircraft|1|explain|1=The place of the exhaust is explained by rising air.
+How did the lamps of|2|explain|1=The lamps are believed to dazzle the lookout.
+What was dazzle painting meant|1|recall|1=Every camouflage is believed to aim at being unseen.
+A black airplane flies toward|2|apply|A dark color is believed to hide an airplane in every light.
+The wavelength at which a|2|calculate|A hotter body is believed to shine at a longer wavelength.
+What makes the infrared signature|2|interpret|A shape that hides an aircraft from radar is believed to hide it from every sensor.
+# hunt|Finding the hidden|hunt|Pair each sensor with a remedy again|Catch faint radio signals with an antenna > antenna#aim
+What is the weakness of|2|explain|1=Stealth aircraft are believed to be invisible to every radar.
+What does a bistatic system|1|recall|2=A receiver that only listens is confused with a system without any wave.
+What does each method use|2|interpret|Every method against stealth is believed to use a stronger radar.
+Match each sensor with a|1|recall|One remedy is believed to help against several sensors.
+A radar on the left|2|interpret|The wave is believed to vanish when it does not return to the sender.

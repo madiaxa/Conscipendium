@@ -1,0 +1,12 @@
+# idea|A fingerprint for a message
+A fingerprint is small, it belongs to one person, and you cannot rebuild the person from it. A <strong>hash function</strong> does the same for data. It takes any message, a word or a film, and stirs its bits so thoroughly that a short string of fixed length comes out. The same input always gives the same string. Change one comma, and the string looks completely different.
+Programs use quick hash functions to sort things into numbered drawers. Security needs more. For a <em>cryptographic</em> hash function nobody should be able to find a message that fits a given fingerprint, or two messages with the same one, faster than by blind trial. With 256 bits, blind trial is hopeless.
+# example|A worked example
+SHA-256 gives 256 bits for a single letter and for a whole film. If you download a file and its fingerprint equals the one its publisher announced, the file arrived unchanged.
+# try|Change one letter
+Type any text. This small demonstration makes a fingerprint of only 32 bits. Predict how many bits change when you alter one letter.
+LAB
+This toy is far too weak for security.
+# check|A distinction to remember
+A hash is not encryption, because no key turns the fingerprint back into the message. Two messages with the same fingerprint must exist, since there are more messages than fingerprints. A good function makes it impractical to find them.
+? A website stores only hashes of passwords. A thief steals the list. Are the passwords safe?|Not all of them. The thief can hash millions of common passwords and compare. Weak passwords are found this way, which is why sites add a <a href="glossary-password-salt.html" class="termLink">salt</a> and use a deliberately slow function.

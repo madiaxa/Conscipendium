@@ -1,0 +1,12 @@
+# idea|Rounding to save space
+You measure a table and write down 1.2 meters, although the tape shows 1.2037. You have rounded to a scale with marks 0.1 apart. The note is shorter and nearly as useful. <strong>Quantization</strong> is rounding done systematically. A range of values is divided into a fixed number of levels, and for each value only the number of the nearest level is stored.
+With 8 levels, three bits are enough for each value, because 2³ = 8. With 65,536 levels, as on a music CD, 16 bits are needed. Fewer levels save memory and time but leave an error of up to half a step.
+The idea appears wherever the smooth world meets the counting computer: in sound, in the colors of a picture and in the weights of large neural networks, which are often squeezed from 16 bits to 4.
+# example|A worked example
+Take the weights 0.62, −0.31 and 0.08 with marks 0.1 apart. The marks are 6, −3 and 1. Read back, they give 0.6, −0.3 and 0.1. Four bits are enough for each mark, where the original weights used 32.
+# try|Coarser and coarser
+Predict how many bits the curve needs before you can no longer see steps.
+LAB
+# check|A distinction to remember
+The error can be as large as half the distance between two marks. Halving the distance halves the error and costs one more bit for each value. A sound recording is quantized too, when each sample is rounded to one of 65,536 levels.
+? A sunset photo shows broad stripes in the sky where the color should change smoothly. What has happened?|Too few levels. Neighboring shades were rounded to the same value, and the eye sees the edges between them. This is called <em>banding</em>. A little random noise before rounding hides it.

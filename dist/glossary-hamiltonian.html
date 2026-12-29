@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hamiltonian · Conscipendium</title>
+<meta name="description" content="The Hamiltonian of a system is usually its total energy, written with positions and momenta. Its slopes tell how the system changes from one moment to the next.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-hamiltonian.js"></script><meta name="dateCreated" content="2026-12-26"><meta name="dateModified" content="2026-12-26T07:12:48Z"></head>
+<body data-page="term-hamiltonian">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#physics">Physics and chemistry</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Hamiltonian</h1><div class="timing" data-minutes="5" data-words="454">5 min read · 454 words</div>
+<p class="lead">The Hamiltonian of a system is usually its total energy, written with positions and momenta. Its slopes tell how the system changes from one moment to the next.</p>
+</section>
+<article>
+<section id="idea" data-name="Energy that tells what happens next"><h2>Energy that tells what happens next</h2>
+<p>A mass on a spring has an energy of motion and an energy of position. If you write the first with the <em>momentum</em> p, which is mass times speed, the total is H = p²/(2m) + ½kx². Here m is the mass, k the stiffness of the spring and x the distance from rest.</p>
+<p>The total energy, written with positions and momenta, is the <strong>Hamiltonian</strong>. It is more than a number to be kept constant. Its slopes give the motion. How fast H grows with p is the speed of the mass. How fast H grows with x, with the sign turned round, is the force, and so the rate at which p changes.</p>
+<p>So the state now, together with H, fixes the state a moment later. Repeat that, and you have the whole future.</p>
+<p>In quantum physics the Hamiltonian becomes an operation on the state of the system. The energies that a measurement can give are its <a href="glossary-eigen.html" class="termLink">eigenvalues</a>, and it again governs how the state changes with time.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>Let m = 1 kg and k = 1 N/m. At x = 3 m and p = 4 kg m/s, H = 8 + 4.5 = 12.5 J. The slope with p is p/m = 4 m/s, the speed. The slope with x is kx = 3 N, so p shrinks by 3 kg m/s in each second.</p>
+</section>
+<section id="try" data-name="Follow the arrow"><h2>Follow the arrow</h2>
+<p>Each point of the plane is a state of the mass. The curve joins the states of equal energy. Predict whether the arrow points along the curve or across it.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The Hamiltonian must be written with momenta, not with speeds. Only then do its slopes give the motion. It equals the total energy in the usual cases, but not in all. In a rotating frame of reference, for example, the two can differ.</p>
+<details><summary><span>A free particle of 2 kg has H = p²/(2m). What do the slopes say at p = 6 kg m/s?</span></summary><p>The slope with p is p/m = 3 m/s, so it moves at that speed. H does not depend on x, so no force acts and p stays 6.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="analytical-mechanics.html#hamiltonian">Analytical Mechanics</a></li><li><a href="statistical-mechanics.html#quantum">Statistical Mechanics</a></li><li><a href="relativistic-quantum-mechanics.html#squareroot">Relativistic Quantum Mechanics</a></li><li><a href="quantum-mechanics-i.html#evolution">Quantum Mechanics I: States and Amplitudes</a></li><li><a href="quantum-mechanics-ii.html#equation">Quantum Mechanics II: Waves, Wells and Tunnels</a></li><li><a href="quantum-mechanics-iv.html#nudge">Quantum Mechanics IV: Approximation Methods</a></li><li><a href="identical-particles.html#fields">Identical Particles and Second Quantization</a></li><li><a href="mathematics-of-quantum-mechanics.html#domains">The Mathematics of Quantum Mechanics</a></li><li><a href="symmetry-in-quantum-mechanics.html#timereversal">Symmetry in Quantum Mechanics</a></li><li><a href="geometric-phases-and-topological-matter.html#adiabatic">Geometric Phases and Topological Matter</a></li><li><a href="quantum-many-body-theory.html#meanfield">Quantum Many-Body Theory</a></li><li><a href="dynamical-systems.html#mechanics">Dynamical Systems</a></li><li><a href="problems-on-graphs.html#hamilton">Problems on Graphs</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Hamiltonian_mechanics" aria-label="Hamiltonian on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#physics">Physics and chemistry</a><a href="lessons.html#mathematics">Mathematics</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T07:12:48Z">26 December 2026 at 07:12:48 UTC</time>.<br>Created on <time datetime="2026-12-26">26 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

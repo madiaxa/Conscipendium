@@ -1,0 +1,32 @@
+# law|The group law|grouplaw|Add two points on a curve again|Find a rational point of large height by doubling
+A line meets a cubic with|1|explain|1=A root of a cubic is believed to be irrational in general.
+On y² = x³ + ax|1|recall|1=The curve is believed to be symmetric about the other axis.
+Which condition makes y² = x³|1|recall|3=The discriminant of a quadratic is remembered.
+On y² = x³ + 1 the|2|calculate|The third point of the tangent is not reflected.
+For the curve y² = x³|2|calculate|c = 0 is chosen because the curve then passes through the origin.
+On y² = x³ + 17|2|calculate|The reflection at the end is forgotten, which gives (4, 9).|The three x-values add up to the square of the slope.
+The line through (−1, 0) with|2|calculate|The quadratic is solved for only the root that is already known.
+Compute P + Q for two|1|recall|The third point on the line is taken for the sum.
+# torsion|Torsion and complex points|torsion|Find the points of finite order on a curve again|Work out the division polynomial for 3
+How many points P with 4P|2|recall|1=Only the points on one circle of the torus are counted.
+A curve y² = x³ +|2|apply|1=A denominator is not recognized as a sign of infinite order.
+Which group cannot be the group|2|recall|1=12 is believed to be too large.
+Which groups occur as the rational|2|recall|ℤ/3 × ℤ/3 is accepted, although it needs a cube root of unity in the field.
+The curve y² = x³ −|1|apply|Points with y = 0 are believed to be the zero of the group.
+Over ℂ an elliptic curve is|2|calculate|O is counted among the points of order 3.
+# finite|Reduction and Tate module|reduction|Count points modulo a prime again|Use point counts to bound the torsion
+What are the possible numbers of|2|calculate|2=The bound 2√7 is replaced by 1.
+What is the determinant of the|2|recall|3=The value p + 1 from the count of points is given.
+Count the points of y² =|2|calculate|One solution y is counted for each square, although y and −y both count.|List the squares modulo 5 first.
+A curve over ℚ has 6|2|apply|The smaller count, 6, is taken for the bound.
+A curve has 9 points over|2|calculate|The sign of the trace in the polynomial is not reversed.
+What does the modularity theorem say|2|recall|Modularity is believed to determine the rank.
+# rank|Descent, heights and rank|rank|Follow the descent to a finite list again|Bound the rank of a curve with a point of order 2
+What does the weak Mordell–Weil theorem|1|recall|1=The quotient is confused with the whole group.
+A rational point has the canonical|1|calculate|1=The height is multiplied by 3 and not by 9.
+Put the steps in order to|2|explain|The bound on heights is used before the points have been made smaller.
+For an elliptic curve over ℚ,|2|recall|1=A property of single primes is named.
+Match each object with what it|2|recall|The Selmer group is confused with the group that measures its excess.
+A curve has the group E(ℚ)|2|calculate|Only the two free parts are counted.
+The canonical height satisfies h(P +|1|calculate|The factors 2 are forgotten.
+Outline why an elliptic curve over|3|explain|The finiteness of the quotient alone is believed to be enough, although the real numbers modulo 2 show the opposite.

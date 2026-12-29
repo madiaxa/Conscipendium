@@ -1,0 +1,13 @@
+# idea|What comes next?
+“Would you like a cup of …” You have already filled the gap, probably with <em>tea</em> or <em>coffee</em>, hardly with <em>gravel</em>. You could even put numbers on it. A program that does this for any beginning is a <strong>language model</strong>. It receives text and answers with a list: each possible next piece and its probability.
+From such a list a program can write. Pick one piece, add it to the text and ask again. A whole essay comes from repeating this small step. The pieces are <a href="glossary-tokenizer.html" class="termLink">tokens</a>, whole words or parts of words.
+The simplest model counts. It goes through many books and notes what follows each word. Large models use a neural network and take thousands of earlier tokens into account.
+# example|A worked example
+After “The cat sat on the,” a model might give “mat” a probability of 0.3, “floor” 0.2 and “theorem” almost none. If it chooses “floor,” that word becomes part of the text for the next prediction.
+# try|A model that has read five sentences
+This model has counted the pairs of words in “the cat saw the dog. the dog saw the cat. the cat slept. the dog ate. the bird saw the cat.” Let it write.
+LAB
+Always taking the likeliest word leads this model in a circle. A little chance makes it more varied and sometimes sillier.
+# check|A distinction to remember
+The model is trained to predict text that is likely, and a likely sentence can be false. Counting pairs of words in a library already gives a simple language model. Large ones use neural networks with billions of weights.
+? The small model writes “the bird saw the dog.” That sentence was never in its text. Where did it come from?|It joined pairs it had seen: the–bird, bird–saw, saw–the, the–dog. Models can produce new sentences without anything having checked that they are true.

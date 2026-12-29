@@ -1,0 +1,40 @@
+# circuits|Voltage, current and power|circuit|Change the load on the battery again|Read the values of a source without shorting it > power#bench
+A load draws 2 A|1|calculate|1=Voltage and current are divided.
+What does a potential difference|1|recall|1=Voltage is confused with current.
+Why is it safer to|2|explain|1=The meter is believed to work with one kind of current only.
+A heater draws 5 A|1|calculate|Power and energy are taken for the same quantity.
+A battery of 12 V|2|calculate|The minutes are not changed into seconds.
+A 12 V battery feeds|2|design|A larger resistance is believed to draw more power.
+A battery has an emf|2|calculate|The terminals are believed to show 12 V under every load.
+A source of 12 V|3|design|The smallest resistance is believed to receive the most power, because it draws the largest current.
+# induction|Induction and rectification|induction|Turn the coil at two speeds again|Follow the magnetic field of a loudspeaker coil > speaker#coil
+What induces a voltage in|1|recall|1=A strong field is believed to be enough, even if it does not change.
+What does a bridge rectifier|2|recall|1=The output of a bridge without a capacitor is believed to be smooth.
+What is the root-mean-square value|2|calculate|2=The mean of the rectified wave is taken for its root-mean-square value.
+What happens to the voltage|2|calculate|2=The strength of the field alone is believed to set the voltage.
+The magnetic flux through a|2|interpret|The voltage is believed to be largest where the flux is largest.
+A coil of 100 turns|2|calculate|The number of turns is left out.
+The same kind of coil,|2|calculate|The turns per second are used without the factor 2π.
+Which kind of current reaches|2|interpret|Every current in one direction is called constant.
+# plants|Power stations, water and wind|engines|Follow the heat through the power station again|Compare a steam cycle with a jet engine > engine#station
+With fixed head and efficiency,|1|calculate|1=The flow is believed to enter squared, like a speed.
+What is the second-law limit|2|calculate|1=The ratio of the temperatures is given and not its difference from 1.
+What hydraulic power does 0.04|2|calculate|1=The factor for gravity is left out.
+The wind speed doubles. How|2|calculate|2=Only the energy of each kilogram is counted, and not the larger mass that arrives.
+Follow the energy in a|1|recall|The turbine and the generator are taken for the same machine.
+A power station delivers 1,000|2|calculate|40% is added to the output instead of dividing by the efficiency.
+Air of 1.2 kg/m³ blows|2|calculate|The speed is squared and not cubed.
+# direct|Solar cells and other direct conversion|direct|Compare light and band gap again|Balance a day of sun against a day of use > power#assessment
+Which device converts light directly|1|recall|1=A solar farm that makes steam is confused with a solar cell.
+What must a photon supply|2|explain|2=Long waves are believed to carry more energy.
+Does this source need a|1|recall|Every source of electricity is believed to need a generator.
+Solar panels of 10 m²|1|calculate|The panel is believed to give its full power during all hours of daylight.
+The energy of a photon|2|calculate|Light with a longer wavelength is believed to have more energy.
+# delivery|Power lines and the grid|delivery|Raise the voltage of the line again|Find the losses inside a computer chip > cpu#power
+Transmission current halves at fixed|2|calculate|1=The loss is believed to follow the current directly.
+Why is total instantaneous power|3|explain|1=Each phase is believed to be constant by itself.
+A plant of 10 MW|2|calculate|3=The hours of the year are counted wrongly, or megawatts and megawatt-hours are mixed.
+A line carries the same|2|calculate|The loss is believed to fall as much as the current.
+A line with a resistance|2|calculate|The voltage of the line is put into V²/R, although this formula needs the voltage lost along the line.
+An ideal transformer has 1,000|2|calculate|The current is believed to change in the same direction as the voltage.
+A remote clinic needs 1|3|judge|A source with enough average power is believed to be enough on every day.

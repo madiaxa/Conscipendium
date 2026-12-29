@@ -1,0 +1,26 @@
+# spaces|Graphs and complexes as spaces|space|Fold a small tree up leaf by leaf, then find the loop that a new edge makes|Work out the chessboard complex of three rows and four columns > graphsurfaces#complexes
+A connected graph has 12 vertices and 20|2|calculate|2=The spanning tree is taken to have as many edges as vertices.
+Prove that a connected graph with a cycle|3|explain|A loop is said to be stuck without an invariant that shows it.
+The clique complex of a graph is formed|2|interpret|1=The faces of a polyhedron are confused with the cliques of its graph.
+The points of a complex are the squares|2|calculate|Placements of rooks are counted in order.
+Which statements about the matching complex|2|recall|The vertices of the graph are mistaken for the points of the complex.
+# surfaces|Embeddings, rotations and genus|rotations|Trace the three faces of the three houses with your finger|Find the genus of K₇ from its rotation system > graphsurfaces#genus
+A graph with 5 vertices and 8 edges is embedded|1|calculate|1=The number 2 of the sphere is used for the torus.
+Put the steps in order to find the genus|2|recall|The faces are counted from a flat picture of the graph.
+A rotation system of a connected graph with 7|2|calculate|The genus is confused with the Euler characteristic.
+Prove that every rotation system of K₃,₃|3|explain|The parity from Euler’s formula is not used.
+What does the formula for the genus|1|calculate|1=The value is rounded down.
+Explain why no graph that needs 8 colors|3|explain|A single failed drawing is given as a reason.
+# planar|Planarity and minors|planarity|Contract five edges of the Petersen graph to get K₅|Compare the forbidden minors of planar and linkless graphs > graphsurfaces#links
+Which statement is the exact content of Wagner|1|recall|1=A minor is confused with a subgraph.
+The Petersen graph has no cycle|2|explain|The bound for triangles is used, which is too weak here.
+Suppose a property of finite graphs is kept|2|interpret|3=The existence of a finite list is taken for a way to compute it.
+Which operations or relations always turn|2|judge|The line graph is believed to stay planar.
+Match each graph with a statement about its embeddings|2|recall|Nonplanar is confused with linked in space.
+# prices|Crossings, pages and copies|crossing|Count the crossings of four kilns and four yards by quadrants|Estimate the crossings of a network that you know > graphsurfaces#books
+A simple graph has 100 vertices and 1,000|2|calculate|The condition or the power of E is remembered wrongly.
+Derive the crossing lemma|3|explain|A crossing is given the probability p² in place of p⁴.
+Zarankiewicz’s drawing of the complete bipartite|1|calculate|The two factors of one side are taken as squares.
+Sort the graphs by the smallest number of pages|3|apply|Planar graphs are all believed to need one page.
+A base graph has 2 vertices and 3 edges|2|calculate|A loop is thought to lift to one long cycle for every voltage.
+The edges of a base graph carry elements|3|explain|Zero voltage on every edge is demanded instead of on the whole walk.

@@ -1,0 +1,27 @@
+# Which reading should survive?
+## Summary   /   Tested
+A recurrent cell that saves the highest rated reading beat a last-write rule by 4.23 points with twelve distractors per slot. A well chosen threshold tied it. The ranking rule tolerated rescaling but failed when a distractor outranked the truth. The order in which the generator places distractors explains why longer sequences sometimes look easier.
+## Question and earlier work
+Does retaining a running maximum protect two measurements well enough for a downstream comparison? Attention can select items for long-term recall [1]. Selective state space models can change what they retain based on the input [2]. An earlier Conscipendium experiment copied one item using an explicit cue [3]. We vary the reliability of a graded cue and compare four hand-written update rules on one fixed classifier.
+## Method
+Draw two independent triples from [−1,1]³ uniformly. The sign of x+y−z for task 0 or x−y+z for task 1 labels their difference (x,y,z). Present the first triple and its distractors, then the second and its distractors. Give each true triple cue .9, the first random distractor .6 and all others .2. Start each block with the true triple and exchange it with a uniformly selected position, possibly its own.
+Initialize two zero vectors and two zero scores per case. In the first rule a strictly larger cue replaces the vector and score in its slot. Ties retain the earlier item. For the other rules replace a vector on any cue at least .5 or at least .8, or move it a fraction equal to the cue toward each new reading. Always subtract the second final vector from the first.
+Train the 60-weight network described in Putting the pieces together with the stamp masked, three distractors, 15% training label noise and maximum writes. Freeze it. Change only the write operation at evaluation. Each condition tests 500 clean examples per task per seed. A tied prediction earns half credit. Training favors the maximum rule. This measures what a reader can substitute at inference, leaving retraining as a separate question.
+---
+# The trap in a longer stream
+## Results
+Each cell gives mean accuracy in percent and sample standard deviation over seeds 1000–1011. All four arms read identical cases within a condition. The last two conditions each modify the twelve-distractor test.
+|Distractors    Highest cue   Last >= .5   Last >= .8     Blend
+| 1             93.69 (2.31)  68.87 (1.27) 93.69 (2.31) 78.22 (1.28)
+|12             93.85 (2.84)  89.62 (2.57) 93.85 (2.84) 71.02 (1.51)
+|64             94.12 (2.52)  93.24 (2.40) 94.12 (2.52) 55.52 (1.39)
+|Half cues      93.85 (2.84)  50.00 (0.00) 50.00 (0.00) 75.87 (1.54)
+|False high     65.83 (1.59)  89.62 (2.57) 91.73 (2.88) 71.03 (1.42)
+The primary paired difference at twelve distractors against last ≥ .5 was +4.23 ± 0.72 points with twelve wins. This clears the two-point, nine-win screen. Halving every cue blocks both thresholds completely. Raising only the .6 decoy in slot zero to .95 costs the maximum rule 25.91 ± 2.73 points against last ≥ .8.
+## Why does the weaker rule catch up?
+For d distractors, the .6 decoy follows the .9 target only if the target stays first. That happens with probability 1/(d+1). At 64 distractors this generator almost always places the target after its strongest rival. For a uniform permutation the rival would follow half the time. A blend has a different weakness. Each subsequent .2 write multiplies the old contribution by .8.
+The highest cue is a good choice only when its ordering deserves trust. Repeat with uniform shuffling, equally trained gates and cues inferred from observations. A tie with a threshold across noisy rankings would weaken the case for tracking an extra score per slot.
+## Reproduction and prior work
+~Run writes in optnet_trials.rs with optnet_stream.rs. About 120 ms total on Apple silicon. See optnet-trials.csv. Web and arXiv checked 25 December 2026 for selective recall.
+~[1] Raffel & Ellis, 2015. Feed-forward attention. arXiv 1512.08756.
+~[2] Gu & Dao, 2023. Mamba. arXiv 2312.00752. [3] Conscipendium, optnet-gate.pdf.

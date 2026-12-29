@@ -1,0 +1,12 @@
+# idea|How much can you lose?
+Suppose you put 500 into a friend’s bakery as a part owner. The bakery takes out loans, the oven explodes, and debts of 2 million remain. Would you have joined if the bank could take your home? Probably not, and neither would thousands of strangers who each own a small piece of a large company.
+<strong>Limited liability</strong> draws a line. The law treats the company as a person of its own, with its own property and its own debts. The owners can lose what they have paid in. Beyond that, their houses and savings are safe. This makes it possible to collect money from many people who do not know each other or the business well.
+The losses do not vanish at the line. Those who are still owed money bear them, so lenders ask for higher interest or for guarantees.
+# example|A worked example
+You buy shares for 500. The company fails owing 2 million. Your shares become worthless and you lose the 500. The people who are owed money share what the company still has and cannot send you a bill.
+# try|Who bears the loss?
+A company owes more than it owns. Predict what each side loses in the two cases.
+LAB
+# check|A distinction to remember
+The company itself remains liable for all it owes. The limit has exceptions, for example when an owner has personally guaranteed a loan or misused the company. It also moves some of the risk from owners to lenders, customers and others.
+? A bank lends to a small new company only if the founder signs for the loan personally. What has happened to the limit?|For this loan it is gone. The founder has given a private promise next to the company’s promise. For all other debts the limit remains.

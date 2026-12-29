@@ -1,0 +1,12 @@
+# idea|How far and which way
+“The treasure is 50 steps from here.” That is not much use without the direction. “Fifty steps to the northeast” is. Some quantities, such as temperature or price, are complete with one number. Others need a direction as well: a displacement, a speed, a force. They are <strong>vectors</strong>.
+You can draw a vector as an arrow. You can also write it as a list of numbers: 3 east, 4 north, in short (3, 4). The two descriptions say the same.
+Two vectors are added by putting them end to end. Walk along the first arrow and then along the second. The sum leads directly from the start to the end. In numbers it is even simpler: add the entries one by one. Because it is so simple, people use lists as vectors even when no direction in space is meant, such as the 1,000 numbers with which a language model describes a word.
+# example|A worked example
+Walk 3 km east and 4 km north. Your displacement is (3, 4), and its length is √(3² + 4²) = 5 km.
+# try|A swimmer in a river
+You swim straight across, and the current carries you along. Predict where you come out, and whether the current makes the crossing slower.
+LAB
+# check|A distinction to remember
+A vector has no fixed starting point. The same displacement can begin anywhere. In more general use, anything that can be added and scaled by the usual rules is a vector, including a list of 1,000 measurements.
+? Two people pull a cart, each with 100 newtons. Is the total force 200?|Only if they pull in the same direction. At a right angle it is about 141, and in opposite directions it is 0.

@@ -1,0 +1,35 @@
+# learning|Social learning|copying|Follow a skill through three generations again|Compare the inheritance of habits with that of genes > evolution#selection
+Two neighboring groups of chimpanzees use|3|judge|3=A shared habit inside a group is believed to prove learning.
+Each learner acquires each step of|2|calculate|1=The second teacher is believed to add nothing.
+A skill has 20 steps. Each|2|calculate|The loss is taken from the first number twice, which leaves 12 steps.
+Match each path of transmission with|1|apply|Learning from a teacher is confused with learning from a parent.
+A skill has 20 steps, and|3|calculate|The probability of one step is taken for that of the whole skill.
+# adoption|The curve of adoption|curve|Follow the number of new users month by month again|Forecast the sales of a new product > marketing#diffusion
+In a closed group, adoption depends|2|explain|1=Growth is believed to be fastest at the start.
+Downloads of an app are highest|2|interpret|1=Every process of adoption is believed to follow an S-shaped curve.
+A new water filter works well,|2|apply|1=A benefit that cannot be seen is confused with one that cannot be tried.
+The share x of a group|2|design|The largest increase is expected when most people already use it.
+A share of 0.2 of a|2|calculate|The same amount is added every month.
+Everett Rogers named qualities that help|1|apply|Trying something oneself is confused with seeing it at a neighbor’s.
+# thresholds|Thresholds and networks|threshold|Let the crowd join one person at a time again|Compare the spread of news and of behavior > marketing#networks
+Ten people have the thresholds 0,|2|calculate|2=The next person is believed to join at a threshold just above the number reached.
+Two crowds of 100 people have|3|judge|1=The behavior of a crowd is believed to show the wishes of its members.
+A behavior is adopted only after|3|interpret|1=Random long ties are believed to speed up every kind of spread.
+Which of these is best described|1|apply|1=Risky behavior is believed to spread as easily as news.
+Would one contact usually be enough,|1|apply|Every kind of spread is believed to work like an infection.
+Six people join a protest when|2|calculate|All are believed to join once the protest has started.
+# selection|Biased copying, drift and hits|bias|Let the names drift again without new ones|Compare chance and quality in a market > marketing#luck
+A fan buys the watch that|1|apply|1=Success in one field is believed to be success in the copied one.
+In a population of 50, everyone|2|explain|1=Without a difference in quality, nothing is believed to change.
+Several isolated groups each show strong|2|interpret|2=Conformity is believed to make all groups alike.
+In an experiment, eight separate audiences|2|interpret|1=Unpredictable rankings are taken for proof that quality does not matter.
+In a group of 50 people,|3|calculate|All names are believed to have the same chance, whatever their number.
+A share of 0.6 of a|3|calculate|The learner is believed to take A with the share 0.6, as in copying one random person.
+Two new songs, A and B,|1|calculate|Both songs are believed to keep an equal chance.
+# contact|Contact and claims about spread|contact|Decide what was borrowed, the form or the idea, again|Test a family tree of languages > language#change
+Several languages far from China call|2|interpret|1=Different names are believed to mean different things.
+A person who cannot read sees|2|interpret|1=Seeing a script is believed to pass on its signs.
+Two old maps show the same|3|judge|1=The real river is believed to be better evidence because it is true.
+A custom is found in two|3|judge|A useful feature in both places is believed to prove contact.
+Match each result of contact with|2|apply|Every result of contact is called borrowing.
+A new greeting has spread through|3|design|The final number of users is believed to show how the greeting spread.

@@ -1,0 +1,12 @@
+# idea|What stays true while everything changes
+You move a pile of books from one table to another, one at a time. After each trip both piles have changed. But the number of books on the two tables together is the same as before. When the first table is empty, you know without counting that all books are on the second.
+A loop in a program repeats a few steps and changes some values each time. A statement that is true every time the loop comes to the same point is a <strong>loop invariant</strong>. It explains why the loop gives the right result, for every input at once.
+Two things must be shown. The statement is true before the first round. If it is true before a round, that round leaves it true. Then it is also true at the end, and together with the reason for stopping it gives the answer.
+# example|A worked example
+A program adds the numbers 5, 4, 3, 2, 1. It keeps a sum and the next number n. Before each round, “the sum plus all numbers from n down to 1” is 15. At the start that is 0 + 15. After one round it is 5 + 10, and after two rounds 9 + 6. When n is 0 nothing is left to add, so the sum itself is 15.
+# try|Two parts of one total
+Predict first. Which of the numbers in the drawing will stay the same as you move through the rounds?
+LAB
+# check|A distinction to remember
+An invariant does not show that the loop ends. For that you need a quantity that gets smaller in every round and cannot fall below zero, such as the number of books on the first table. A statement can also be invariant and useless. “The sum is a whole number” is true in every round and says nothing about the result.
+? You move two books at a time and stop when the first table is empty. It starts with 7 books. Is the invariant still true, and what goes wrong?|The total number of books never changes. But after three trips one book is left, and a trip with two books is no longer possible. The invariant holds, and the plan still does not reach its end.

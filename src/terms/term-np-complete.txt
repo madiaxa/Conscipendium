@@ -1,0 +1,11 @@
+# idea|Easy to check, hard to find
+A sudoku can keep you busy all evening. Checking somebody’s finished grid takes a minute. Many puzzles of practical life have this shape: a timetable without conflicts, a loading plan for trucks, a seating plan for a difficult family. Problems whose solutions can be <em>checked</em> quickly form a class called NP.
+In 1971 Stephen Cook showed something surprising, and Leonid Levin found it independently. Some problems in NP are so expressive that every other NP problem can be rewritten as one of them. These are the <strong>NP-complete</strong> problems. A fast method for a single one would be a fast method for all. Thousands of them are known, and in more than fifty years nobody has found one, nor proved that there is none.
+# example|A worked example
+Can three time slots separate all conflicts in a timetable? A finished plan is easy to check, and every problem in NP can be turned into such a timetable. So the problem is NP-complete.
+# try|Color the conflicts
+Lines join courses that share a student. Give each course one of three time slots so that no line joins equal slots. Checking is easy. Notice how you search.
+LAB
+# check|A distinction to remember
+It is not proved that such problems need a long time. A quick method for one would give a quick method for all, and nobody has found one or shown that none exists.
+? Your delivery problem is NP-complete. Should you give up?|No. Small cases can be solved exactly, clever programs often solve large ones, and a route that is 2% longer than the best may be good enough. The word warns you not to expect a method that is always fast and always perfect.

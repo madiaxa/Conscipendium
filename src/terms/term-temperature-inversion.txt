@@ -1,0 +1,12 @@
+# idea|The lid on the valley
+Normally it gets colder as you climb. On some winter mornings it is the other way around. Frost lies in the valley, while hikers on the hill sit in the sun without coats. Below them lies a gray lake of fog. A layer in which the temperature rises with height is a <strong>temperature inversion</strong>.
+On clear, calm nights the ground gives off its heat to the sky and cools the air that touches it. Cold air is heavy and flows down into the valley like water. The warmer air stays above it.
+An inversion works like a lid. Smoke that rises soon meets air that is warmer than itself and stops. With the smoke of many cars and stoves the air below becomes unhealthy. In December 1952 such a layer lay over London for days, and thousands of people died in the smog.
+# example|A worked example
+After a clear, calm night the thermometer shows 1 °C in the valley and 6 °C on the hill 200 m above it. Smoke from the chimneys spreads out flat below the warm air.
+# try|How high does the smoke get?
+Smoke cools by about 1 °C for every 100 m as it rises. Predict where it stops when the inversion is strong.
+LAB
+# check|A distinction to remember
+Air in such a layer is very stable, so smoke and moisture stay below it. Wind or a sunny morning can remove it.
+? Fruit growers fight frost on clear nights with large fans on towers. How can a fan help without heating anything?|A few meters up the air is warmer. The fan mixes it down to the blossoms. On a windy night there is no inversion, and the fan would be useless.

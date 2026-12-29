@@ -1,0 +1,28 @@
+# single|Methods for one winner|plurality|Count the same ballots with a runoff and with elimination again|Let the methods disagree on one set of ballots > vote#ballots
+First choices are A 42%, B|1|calculate|2=A majority is believed to be required.
+Three candidates get 40, 35 and|1|calculate|1=A majority is believed to be required.
+For 21 ABC, 19 BCA and|2|calculate|1=The leader of the first round is believed to win.
+Count an election by instant runoff.|1|recall|The ballots of the removed candidate are thrown away.
+Nine voters rank three candidates. In|2|interpret|The candidate with the most last places is removed.
+# rankings|Rankings and majorities|ranks|Compare each pair of candidates again|Search for a set of ballots without a Condorcet winner > vote#criteria
+What defines a Condorcet winner?|1|recall|3=Winning by points is confused with winning every pair.
+What is a Condorcet winner?|1|recall|1=The leader in first choices is believed to beat everyone one against one.
+Under 2–1–0 Borda scoring, a candidate|1|calculate|1=Only the number of rankings is counted.
+Four candidates are ranked and a|1|calculate|The second place receives the points of the first.
+Rosa is a Condorcet winner among|2|interpret|The Condorcet winner is believed to need the most first choices.
+Four voters rank A over B|3|calculate|Only first choices are counted in each pair.
+A Borda count gives 2, 1|2|calculate|Only the first places are given points.
+Match each criterion with what it|2|recall|The majority and the Condorcet criterion are believed to be the same.
+# ratings|Approval and ratings|intensity|Mark the same opinion on three kinds of ballot again|Ask what a voter gains by exaggerating > vote#criteria
+How can a voter express support|1|recall|1=Approval is confused with ranking.
+Match each voting method with what|1|recall|A ranking is believed to show how strongly a voter feels.
+In an approval vote 30 ballots|1|calculate|A ballot with two approvals is split into halves.
+Three voters give A 5 points|2|interpret|The winner by points is believed to have a majority in every case.
+# seats|Seats and districts|seats|Hand out the seats one at a time again|Draw districts that turn a minority into a majority > checks#representation
+A party receives 30% of votes.|1|calculate|3=The share of votes is confused with a share of half the seats.
+What is the standard integer Droop|1|calculate|1=The quota is rounded without adding one.
+There are 1,000 valid votes and|1|calculate|The votes are divided by the number of seats and not by one more.
+A party has 24% of the|1|calculate|The percentage is taken for the number of seats.
+Three parties have 100, 80 and|3|calculate|The exact shares are rounded, and the divisions are not carried out.
+Fifty voters live in five districts|2|design|The share of the votes, 40%, is believed to limit the share of the districts.
+A sports club with 60 members|2|judge|A method is believed to be fair without any drawback.

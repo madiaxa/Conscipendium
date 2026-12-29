@@ -1,0 +1,48 @@
+# sizing|Requirements and sizing|constraint|Move the point on the constraint graph again|Turn a wish into requirements for any product > iterate#brief
+What should a designer write|1|recall|1=The look of the airplane is settled before its job.
+On a constraint graph, what|2|interpret|2=The line is believed to concern the engine.
+Adding 10 kg of payload|2|explain|2=The extra mass is explained by a rule and not by the structure that carries it.
+A design misses its range|3|judge|3=A single weather assumption is blamed for a mistake in the method.
+An airplane of 6,000 N must|2|calculate|The cruise speed is used, which gives a wing that is far too small.
+A light airplane must carry|2|calculate|The shares are taken from the payload and not from the takeoff mass.
+The shaded side of each|3|interpret|The point with the most power is believed to be the best design.
+# structure|Loads and structure|spar|Set the caps of the spar farther apart again|Compare the wing with a beam on two supports > mechanical#bending
+The largest load expected in|1|recall|1=The two words are exchanged.
+Why are the caps of|2|explain|1=The structure is explained by the flow of the air.
+An airplane weighs 6,000 N|1|calculate|The safety factor is multiplied with the weight and not with the limit load.
+Match each part of a|1|recall|Ribs are believed to carry the bending of the wing.
+This is a slice through|1|interpret|Metal in the middle is believed to be best protected.
+An airplane of 6,000 N is|3|calculate|The whole lift is placed on one half of the wing.
+# proving|Flutter, landing loads and tests|flutter|Add the balance weight to the aileron again|Plan a test for a rocket stage > rocketry#testing
+Which change moves the start|2|design|3=More weight is believed to calm the aileron wherever it sits.
+Why do builders load a|1|explain|3=The load test is confused with weighing the airplane.
+Who should make the first|1|judge|1=The person who built an airplane is believed to know best how to fly it.
+A light airplane of 600|2|calculate|Twice the rate of descent is believed to double the energy.
+A new homebuilt airplane is|2|recall|The highest speed is tried early to get it over with.
+An engine needs 28 liters of fuel per hour at full power.|2|calculate|The reserve alone is given and not the whole flow.
+# handling|Instruments and basic flying|fourskills|Practice the climb and the descent again|Learn how the motions of an airplane arise > flight#motions
+You want to descend at|1|apply|1=Pulling back is believed to control the descent.
+Which instrument do you compare|1|recall|3=Every gyroscope instrument is believed to drift equally.
+Which instrument tells the pilot|1|recall|The altimeter is believed to show the height above the ground.
+An altimeter is set to|2|calculate|The direction of the error is reversed.
+Put the parts of a|1|recall|The airplane is flown onto all three wheels at once.
+Before a flight you move the stick to the right and then|1|apply|A check that the controls move freely is thought to be enough.
+You fly a circle around a barn at an airspeed of 80 knots|2|calculate|The bank is kept the same all the way around the circle.
+# airport|Runways and traffic patterns|airport|Fly around the field in the drawing again|Read the lights and marks from the cockpit > aircraft#trip
+A wind of 16 knots|2|calculate|2=The cosine is used, which gives the headwind.
+Fly the standard traffic pattern|1|recall|The downwind leg is believed to be flown in the landing direction.
+You fly the left-hand traffic|2|interpret|The base leg is confused with the turn after takeoff.
+A runway points to a|1|recall|The two ends are believed to carry the same number.
+The wind blows from 200°|2|apply|The airplane is landed with the wind, because the direction the wind comes from is forgotten.
+# planning|Planning and navigation|plan|Correct a course for wind again|Read the winds of a weather map > forecast#signs
+The true course is 090°,|2|calculate|1=Westerly variation is subtracted.
+You want to fly straight|2|design|The nose is turned with the wind and not against it.
+A trip is 120 nautical|2|calculate|The speed through the air is used for the time.
+An empty airplane has a|2|calculate|The arms are averaged without their masses.
+A true course is 270°,|2|calculate|Easterly variation is added.
+# judgment|Weather, emergencies and judgment|emergencies|Decide the emergencies on paper again|Decide as a flight controller > moon#alarms
+The engine stops in a|1|apply|2=The nearest runway is believed to be within reach from any height.
+An emergency happens in flight.|1|recall|The radio is used before the airplane is under control.
+Match each sign with the|2|interpret|Only a cloud directly ahead is believed to be a warning.
+The engine of a small|2|apply|Finding the cause is believed to be more urgent than flying.
+A pilot with 90 hours|3|judge|A promise to other people is counted as a reason to accept more risk.

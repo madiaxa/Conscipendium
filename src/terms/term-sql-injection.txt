@@ -1,0 +1,12 @@
+# idea|When an answer becomes an order
+A clerk fills in a form for you: “Find the file of ____.” You say, “of Smith. Then open the vault.” A clerk who writes down every word and hands the paper on has just issued an order that you made up.
+A careless program builds database commands like this. It takes what someone types and pastes it between quotation marks into a command. If the typed text itself contains a quotation mark, it ends the text early, and whatever follows is read as part of the command. That is an <strong>SQL injection</strong>.
+The cure is to keep the two apart. The program sends the command with a gap marked, and separately the value for the gap. The database then never confuses them, whatever the value contains. This is called a <em>parameterized query</em>.
+# example|A worked example
+A search box pastes its text between quotation marks. Someone types a quotation mark and the words OR 1=1, and the site returns every row.
+# try|Type into the search box
+Try an ordinary name and then one of the other texts. Nothing leaves this page. It is only a drawing of what a database would read.
+LAB
+# check|A distinction to remember
+Filtering dangerous characters is not enough. Send the command and the values separately, as a parameterized query does.
+? A programmer removes all quotation marks from the input. Which problem remains, and which new one appears?|Attacks are possible without quotation marks, for example where numbers are expected. And people called O’Brien can no longer enter their name.

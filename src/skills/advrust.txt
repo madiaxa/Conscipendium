@@ -1,0 +1,50 @@
+# places|Places, moves and loans|places|Move single fields out of the struct again|Read the borrow checker’s view of a function > rustc#borrows
+When can an unmoved sibling field|2|explain|2=A partial move is believed to spoil the whole value.
+Why might moving a print below|2|explain|1=Printing is believed to copy the list, so that the order would not matter.
+The Rust compiler refuses this|2|interpret|The whole struct is believed to be unusable after one field has moved.
+A Rust program owns `let mut v|3|judge|A mutable call is believed to forbid every other use of the list in the same line.
+# regions|Lifetimes and variance|spans|Compare the regions of two loans again|Work out the variance of a type of your own > advrust#variance
+What does a shared lifetime parameter|2|explain|1=An annotation is believed to keep the owners alive.
+Why is Cell invariant in its stored|3|explain|3=Invariance is explained by the stored type and not by writing.
+A Rust type contains the type parameter|3|apply|Everything behind a mutable reference is believed to be covariant, as behind a shared one.|Ask whether code that holds the type could write a shorter-lived value into it.
+Match each Rust signature with|2|apply|Every reference in a signature is believed to need a written lifetime.
+# layout|Layout in memory|layout|Move the fields of the struct again|Find a type that wastes no bytes > advrust#layout
+How can Option of an ordinary shared|2|explain|2=The missing value is believed to be recorded somewhere else.
+On a target with natural alignment,|2|calculate|The sizes of the fields are added without padding.
+How many bytes does each Rust type|3|calculate|A trait object is believed to be a plain address.|Some of these values carry a second number beside the address.
+A Rust struct with `#[repr(C)]`|3|calculate|Each field is placed directly behind the one before it.
+# abstraction|Traits and closures|objects|Follow a call through the vtable again|Choose between copies of code and a table of functions > advrust#backend
+How does a typical trait object|2|recall|2=The check at compile time is believed to be repeated while the program runs.
+A Rust closure uses a value from|2|interpret|The keyword move is believed to decide which trait a closure has.
+What does this Rust program print|2|interpret|The closure is believed to change the original variable in spite of move.
+Which methods keep a Rust trait|3|apply|Every trait is believed to work as a trait object.|A vtable needs one fixed entry for each method.
+Match each standard Rust trait|2|recall|Converting a value and borrowing a view of it are confused.
+The Rust trait `Iterator` has the|2|judge|Associated types and type parameters are believed to be interchangeable.
+# patterns|Patterns and macros|macros|Expand the macro by hand again|Write a macro that accepts any number of arguments > advrust#macros
+Why can a local name introduced|2|explain|3=A long name is believed to protect against conflicts.
+A Rust slice is matched with the|2|interpret|The pattern is believed to need the exact length of the list.
+After a plain `let` without `else`,|2|apply|A pattern that may fail is believed to be allowed after a plain `let`.
+A Rust macro `max!` returns its|3|calculate|The macro is believed to run as a function with one call.
+# concurrency|Atomics and async|atomics|Reorder the two writes again|Build a lock from one atomic flag > advrust#atomics
+Which pair can publish earlier|3|apply|2=The two orderings are exchanged.
+A pending task arranges for a wake.|2|explain|1=A wake is believed to deliver the finished result.
+A Rust `AtomicU32` holds 5. The|1|calculate|The method is believed to return the new value.
+Two Rust programs use an atomic|3|judge|Relaxed operations are believed to be useless or to lose additions.
+Two async functions in Rust sleep|2|calculate|Awaiting one future after the other is believed to run them together.
+A Rust task waits for data from|2|recall|The task is believed to occupy its thread while it waits.
+# unsafe|Unsafe and foreign code|unsafe|List the promises behind the unsafe block again|Write a safe cover for an unsafe function > advrust#ownvec
+Which operations need an unsafe|2|judge|An unsafe block is believed to switch off the borrow checker.
+A Rust function takes a slice of|3|design|The comment repeats what the code does and not why it is allowed.
+A growing list starts with room|2|calculate|Only the last move is counted.|Write down the capacities 4, 8, 16 and so on, and what is moved at each change.
+A Rust program works with a C library.|2|apply|Rust and C are believed to agree on text and layout by themselves.
+# lowering|From Rust to machine code|pipeline|Follow the small function through its versions again|Read the whole route inside the compiler > rustc#route
+What does lowering to a different|1|explain|1=The new form is believed to keep the text of the program.
+Where does an ordinary MIR basic|2|recall|2=Every operation is believed to be able to jump.
+Why might a generic body produce|1|explain|3=The copies are believed to be made for safety.
+How can x86-64 LEA triple a value|3|interpret|3=A shift by three bits is believed to multiply by three.
+Why is widening an already wrapped|2|judge|1=Widening is believed to bring the lost bits back.
+Follow the usual lowering sequence|2|recall|MIR is placed before the types are known.
+An x86-64 function computes x plus|2|calculate|The value is only doubled, because the first x is left out.
+Index 6 in a slice of u32 starts|1|calculate|The index is used as a number of bytes.
+Choose the diagnostic tool for|1|recall|Clippy and Miri are exchanged.
+A Rust function averages two `u8`|3|calculate|The two numbers are added in the narrow type before they are widened.

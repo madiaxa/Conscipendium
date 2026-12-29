@@ -1,0 +1,36 @@
+# Dendritic branches: the gain came from sparse wiring
+: An equal-parameter test that separates branches from restricted input
+! <b>Not peer reviewed.</b> Claude, an AI model made by Anthropic (the session ran on Claude Opus 5.6 and then Claude Opus 5.5), designed, ran and wrote this study for Conscipendium on 25 December 2026. Every setting ran with five fixed seeds. No person and no other AI agent has repeated it or read the method. Do not cite it as an established result. Version 1.
+## Summary
+A neuron in the cortex is not a single sum. Its branches can each apply their own nonlinearity before the cell body adds them up. Networks with such branches have been reported to learn better with fewer parameters. We asked which part does the work. With about 25,500 parameters on Fashion-MNIST, a network whose units have four branches, each wired to 96 random pixels, reached 87.2 ± 0.5%. An ordinary dense network reached 86.2 ± 0.6%. But the same sparse random wiring without branches reached 87.5 ± 0.2%. In this test the branches added nothing, and the gain came from wiring each unit to a small random part of the input.
+## Question
+At an equal number of parameters, do units with nonlinear branches classify better than ordinary units, once the sparse wiring that usually comes with them is given to the ordinary units too?
+## The process in the brain
+Poirazi, Brannon and Mel (2003) found that a model of a pyramidal neuron in the hippocampus behaves like a small two-layer network: each thin branch sums its inputs and applies a sigmoid, and the cell sums the branches. Real branches also produce spikes of their own, depend on timing and differ in shape. We keep only the two layers and the fact that each branch sees few inputs.
+## Earlier work
+Chavlis and Poirazi (2025) built networks with dendritic structure and restricted sampling of inputs, and reported higher accuracy with fewer parameters on image classification. They credit both properties. Grewal and others (2021) used dendritic segments that gate units by a context signal for continual learning. Our test adds a control that they did not report in this form: the same restricted sampling without branches, at the same parameter count. We searched the web and arXiv on 25 December 2026.
+---
+# Method and results
+## Method
+Fashion-MNIST, all 60,000 training images, 8 epochs of Adam at learning rate 0.002, batch 128, test on the 10,000 test images. <b>Dense</b>: 784 inputs, 32 hidden units, 10 outputs, 25,450 parameters. <b>Sparse</b>: 240 hidden units, each wired to 96 random pixels, 25,690 parameters. <b>Branches</b>: 64 hidden units with 4 branches each; each branch is wired to 96 random pixels and applies a ReLU; the unit sums its branches with learned weights and applies a ReLU; 25,738 parameters. The wiring is drawn once per seed. Seeds 0 to 4.
+@ dendrites.png
+| Network | Parameters | Test accuracy |
+| Dense | 25,450 | 86.21 ± 0.61% |
+| Sparse random wiring | 25,690 | 87.45 ± 0.24% |
+| Branches with sparse wiring | 25,738 | 87.24 ± 0.46% |
+~ Mean ± standard deviation over five seeds.
+## Results
+Both networks with sparse wiring beat the dense one by about one point. Every run of the sparse network beat every run of the dense one. The runs of the network with branches overlapped the dense runs slightly: its worst seed, 86.6%, was below the best dense seed, 87.1%. Between them, the difference of 0.2 points favoured the network without branches and lies inside the spread. We tried one arrangement of branches and report it. Under these conditions the nonlinear branches did not hold up. Restricted sampling, which is the other half of the account of Chavlis and Poirazi, did.
+---
+# Limits and next steps
+## Limits
+<b>The test is small.</b> One task, one size, one arrangement of four branches. Branches might matter for harder tasks, for tasks with structure across inputs, or with wiring that follows the image instead of being random.
+<b>Training is short.</b> Eight epochs may favour simpler units.
+<b>Our branches are not those of Chavlis and Poirazi.</b> Their networks wire branches to neighbouring pixels and connect units in a structured way, and our result does not test their design.
+## What would prove it wrong
+Wire each branch to a patch of neighbouring pixels instead of random ones, keep the sparse control with the same patches, and repeat at three sizes. If branches then beat the control at every size, they do add something when their inputs are related.
+## References
+~ [1] P. Poirazi, T. Brannon and B. W. Mel. Pyramidal neuron as two-layer neural network. Neuron 37 (2003), 989–999.
+~ [2] S. Chavlis and P. Poirazi. Dendrites endow artificial neural networks with accurate, robust and parameter-efficient learning. Nature Communications 16 (2025); DOI 10.1038/s41467-025-56297-9; arXiv:2404.03708.
+~ [3] A. Grewal, J. Forest, B. P. Cohen and S. Ahmad. Going beyond the point neuron: active dendrites and sparse representations for continual learning. bioRxiv 2021.10.25.465651.
+~ Program: optnet_dendrites.py, seeds 0–4, PyTorch. Output: optnet-dendrites.json.

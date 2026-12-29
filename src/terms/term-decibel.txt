@@ -1,0 +1,12 @@
+# idea|A ladder of multiplications
+The loudest sound we can bear carries about a million million times the power of the faintest one we can hear. Writing such numbers is a nuisance. It is easier to count how many times you have to multiply by 10. A thousand is three such steps, a million is six. One step is called a <em>bel</em>, and a tenth of it is a <strong>decibel</strong>, written dB.
+So adding decibels means multiplying the power. Ten more is 10 times the power, 20 more is 100 times, and 3 more is almost exactly twice. In a formula, the number of decibels is 10 times the <a href="glossary-logarithm.html" class="termLink">logarithm</a> of the ratio.
+If you compare voltages or sound pressures and not powers, the factor is 20 in place of 10, because power grows with the square of the voltage. Doubling a sound pressure therefore adds 6 dB.
+# example|A worked example
+A sound of 60 decibels has 1,000 times the intensity of one of 30. Two equal machines together are only 3 decibels louder than one, because 3 decibels are a factor of about 2.
+# try|Add machines to a room
+One machine makes 60 dB. Predict the level with 2, with 10 and with 100 of them.
+LAB
+# check|A distinction to remember
+A decibel value needs a reference. For sound in air, 0 is close to the faintest sound that a young ear can hear. To most people, 10 decibels more sounds about twice as loud, although the intensity is ten times as great.
+? A concert of 100 dB is made 10 dB quieter. Is it now a tenth less loud?|No. The power falls to one tenth, not by one tenth. To most listeners it sounds about half as loud.

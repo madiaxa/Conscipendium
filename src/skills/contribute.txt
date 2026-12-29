@@ -1,0 +1,53 @@
+# outcomes|Learning outcomes|outcome|Rewrite one vague goal so that it can be observed|Plan a lesson backward from its last problem > contribute#first
+Why might an interactive explanation|2|explain|A prediction is taken for a way to entertain the reader.
+A web figure shows rows of seats|2|design|2=The number of controls is explained by the browser and not by the idea.
+A learning outcome should name|1|judge|Words such as “know” and “appreciate” are believed to describe something that can be seen.
+In backward design a lesson is|2|apply|The activity is chosen first, and a goal is found for it afterward.
+A teacher writes: “The students|3|design|The goal names a topic and not an action, or it has no measure of success.
+# learning|Evidence about learning|learning|Compare rereading with recalling again|Plan practice that returns after days and weeks > contribute#understanding
+Match each finding about learning|1|recall|The testing effect is taken for a claim about grades.
+In courses taught by lecture alone,|2|calculate|Percentage points and percent are taken for the same thing.|Subtract the two rates first. Then divide the difference by the starting rate.
+One group reads a text twice. Another|3|judge|A good feeling right after study is taken for lasting knowledge.
+A set of three problems should|2|design|Help is given in the same amount throughout.
+# interaction|Controls and feedback|controls|Choose a control for each task again|Write a reply to every likely wrong answer > contribute#feedback
+Match each task for a reader with|1|apply|A slider is believed to suit every number.
+The question is: “Four rows have|2|interpret|Every wrong answer is taken for a guess.|Look for a calculation with 4 and 5 that gives each number.
+A learner is asked for 3/4 of 20|2|judge|Feedback is believed to be complete when it gives the right answer.
+A program accepts a number if it|2|calculate|The tolerance is believed to be a share of the answer and not a distance.
+# cases|Cases that tell ideas apart|review|Find the input that reveals the wrong formula again|Choose test cases for a formula with three quantities > dynamicweb#testing
+A calculator should multiply the|1|apply|1=Any small numbers are believed to be a good test.
+Which test cannot tell rows × seats|1|apply|1=A case with two different numbers is believed to be the ambiguous one.
+A row holds four seats and there|1|calculate|1=The two numbers are added.
+With three rows of four, you add one row.|1|calculate|1=The number of rows is added and not the length of a row.
+With three rows of four, you add one seat|1|calculate|1=The length of a row is added and not the number of rows.
+Five rows of six seats hold [[#30]]|1|calculate|One more row is counted as one more seat.
+An automatic check finds no missing|2|judge|2=A check of the links is believed to check the content.
+# access|Accessible pages|access|Use the page with the keyboard only|Test a page with a screen reader > contribute#access
+What does `role="status"` on an|2|recall|1=The role is believed to change the appearance.
+A website has a light and a dark|2|explain|2=Variables are believed to be a demand of the browser.
+Which changes make an interactive|2|judge|A label for people who see the page is believed to be enough.
+A person with a screen reader cannot|2|interpret|The line with the picture is believed to be complete because the picture is visible.
+The guidelines for web content|3|calculate|The two values are divided without the added 0.05.|Add 0.05 to each brightness before you divide.
+# publishing|Files, formats and builds|integrate|Change one source file and follow it to the finished page|Explain a failed build from its message > contribute#integrate
+A static site generator turns text|2|apply|The finished page is believed to follow the source by itself.
+A generator writes finished web|1|explain|2=The format of the page is given as the reason.
+Why does a static site generator|2|explain|2=Visitors are believed to run the build.
+In web publishing, what is a slug?|1|recall|1=The word is taken in its everyday sense.
+What is a terminal?|1|recall|3=A window for commands is confused with one of the browser.
+You type a command with the relative|2|apply|2=The contents of the file are suspected although it was not found.
+In Markdown, what does a line that|1|recall|3=The sign is taken for a numbered list.
+A section of a web page has an|2|explain|1=The visible heading is believed to be the target of a link.
+What does an SVG file contain?|1|recall|1=Every picture is believed to consist of pixels.
+JSON shows an error after your|1|interpret|3=Straight quotation marks are taken for the mistake.
+Which quotation marks does JSON|1|recall|1=Typographic quotation marks are believed to be the correct ones.
+The build stops with an error.|1|apply|3=The search begins with documents and not with the message.
+Match each file with what belongs|1|recall|The calculation is looked for in the text file.
+A program builds web pages from|1|apply|The page is reloaded before the build has run.
+A program turns the files in one|1|interpret|A finished page is taken for a source because it can be opened and edited.
+The page `site/lessons/shadows.html`|2|apply|The two dots are believed to stay in the same folder.
+A parser refuses this JSON file.|2|interpret|The line after the missing sign is blamed, as in the error message.
+# pilot|Trying a page with readers|pilot|Watch one reader without helping|Judge whether five testers are enough for your page > contribute#pilot
+Each tester notices a certain problem|2|calculate|The chances of the testers are added.|First work out the chance that all three miss the problem.
+You watch a person who uses a new|1|apply|An interpretation is written down as if it had been seen.
+A tester has been stuck on your|2|judge|Helping is believed to make the test more useful.
+Five friends of the author, all|3|judge|A high success rate of the testers is believed to hold for everybody.

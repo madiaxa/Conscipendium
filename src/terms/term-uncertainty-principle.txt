@@ -1,0 +1,13 @@
+# idea|Two spreads that cannot both be small
+A short click has no clear pitch, and a clear pitch needs a long tone. In quantum mechanics a particle is described by a wave, and it has the same trouble. A wave that is squeezed into a small region is a mixture of many wavelengths. The wavelength stands for the momentum, which is mass times velocity. So a particle in a small region has no definite momentum.
+Prepare many particles in exactly the same way. Measure the position of half of them and the momentum of the others. Both sets of results scatter. Let Δx and Δp be the two <a href="glossary-standard-deviation.html">standard deviations</a>. The <strong>uncertainty principle</strong> says that their product can never be smaller than a fixed number, half of the reduced Planck constant.
+= Δx × Δp ≥ ħ/2, with ħ ≈ 1.05 × 10⁻³⁴ joule seconds
+Earle Kennard proved it in this form in 1927, the year in which Werner Heisenberg had proposed the idea.
+# example|A worked example
+An electron is held within about 0.1 nanometers, the size of an atom. Then its velocity must scatter by at least 580 kilometers per second. A grain of dust of one microgram, placed to within a thousandth of a millimeter, scatters by only about 5 × 10⁻²⁰ meters per second. Nobody could notice that.
+# try|Squeeze an electron
+Predict what happens to the spread of the velocities when you make the region ten times smaller.
+LAB
+# check|A distinction to remember
+The principle does not say that clumsy instruments disturb the particle. It limits what any preparation can produce, even with perfect instruments. It also leaves one quantity free. You may make the position as sharp as you like, if you accept the spread in momentum.
+? Can the energy of an electron in an atom be zero, with the electron at rest in the nucleus?|No. At rest in one place it would have a sharp position and a sharp momentum. Squeezing the electron closer to the nucleus raises the energy of its motion. The size of the atom is a compromise between this and the attraction.

@@ -1,0 +1,12 @@
+# idea|The height of the electric hill
+Water flows from a high place to a low one. The greater the difference in height, the more each liter can do on its way down. Electric charge behaves in a similar manner. The “difference in height” between two points is the <strong>voltage</strong>. It tells how much energy each unit of charge can deliver on the way from one point to the other. One volt is one joule for each coulomb.
+A battery is like a pump that lifts charge up again. A resistor is like a narrow pipe. How much flows depends on both, on the push and the narrowness: current = voltage / resistance. This is Ohm’s law.
+As with height, only <em>differences</em> count. “The voltage of this wire” makes sense only if one says compared with what. Usually it is the ground.
+# example|A worked example
+A 9-volt battery gives 9 joules to each coulomb of charge that goes around the circuit. Across a resistance of 450 ohms, it drives 9 / 450 = 0.02 amperes.
+# try|Push and narrowness
+Predict what happens to the current when you double the voltage, and to the power.
+LAB
+# check|A distinction to remember
+Voltage is always between two points, so a single wire has no voltage by itself. A bird on one power line is safe because both feet are at nearly the same level. A high voltage can exist with no current, as in a charged cloud before lightning.
+? A spark from a doorknob has thousands of volts and does you no harm. A wall socket with 120 or 230 can kill. How does that fit?|The spark carries a tiny amount of charge and is over in an instant. The socket goes on pushing current through the body. The energy depends on voltage <em>and</em> charge.

@@ -1,0 +1,12 @@
+# idea|Through a hill that is too high
+Roll a ball toward a hill. If it is too slow to reach the top, it comes back, every time. An electron in the same situation usually comes back too. But now and then it appears on the other side, although it never had enough energy for the top. This is <strong>quantum tunneling</strong>.
+The reason is that an electron is described by a wave. At the foot of the hill the wave does not stop at once. Inside the hill it shrinks quickly, but it does not reach zero. If the hill is thin, a little of the wave is left at the far side. The size of the wave gives the chance of finding the electron there. When it is found, it is a whole electron with its full energy.
+Each additional bit of thickness reduces the chance by the same factor. So a thick hill stops everything, and a thin one leaks.
+# example|A worked example
+Let an electron be 1 electronvolt short of the top. Each 0.1 nanometers of wall then lowers the chance by a factor of about 2.8. A wall of 1 nanometer lowers it by about 28,000, and one of 2 nanometers by 28,000 × 28,000, which is about 800 million.
+# try|Make the wall thicker
+Predict first. Which reduces the leak more, doubling the thickness or doubling the energy that is missing?
+LAB
+# check|A distinction to remember
+The particle does not borrow energy or drill a hole, and it is no slower afterward. The Sun depends on tunneling, because its protons would hardly ever meet otherwise. Everyday objects do not tunnel, because the factor for each step of thickness grows enormous with the mass.
+? A flash memory stores electrons behind a thin layer of glass. Why do makers not simply make the layer thinner, to write faster?|A thinner layer leaks. The chance of tunneling rises by a fixed factor for each bit of thickness removed, so stored electrons would escape much sooner.

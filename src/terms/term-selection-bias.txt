@@ -1,0 +1,11 @@
+# idea|The people you did not ask
+In the Second World War, returning bombers were examined for bullet holes. Many were in the wings and few in the engines. So the wings needed more armor? The statistician Abraham Wald argued for the opposite. The airplanes that had been hit in the engines were not there to be examined. They had not come back.
+A conclusion can go wrong because of <em>who or what ended up in the data</em>. If the way into the sample is connected with the question, the result is distorted. This is <strong>selection bias</strong>. Asking the guests of a restaurant whether they like it, asking on the internet whether people have internet, or studying only successful companies to learn the secret of success: each time a part of the truth is missing from the room.
+# example|A worked example
+A restaurant asks its guests on Saturday whether they like the food. Nearly all say yes. Those who disliked it stopped coming and were never asked.
+# try|Ask only those who stayed
+Guests who disliked the food come back less often. In truth half of the town likes the food. Predict what a survey among the people in the restaurant finds.
+LAB
+# check|A distinction to remember
+A larger sample does not remove the error. It only makes the wrong answer look more certain. Choosing at random is the usual remedy.
+? “All the old buildings I know are beautifully made. People used to build better.” What is missing?|The old buildings that were badly made. They collapsed or were torn down. Only the good ones survived to be admired.

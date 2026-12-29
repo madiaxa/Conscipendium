@@ -1,0 +1,36 @@
+# courts|Binding and persuasive authority|hierarchy|Decide the weight of each decision again|Find the binding authority in a two-court problem > readlaw#transfer
+Which decision must a state trial court follow on a question of its own state’s contract law?|1|recall|1=Federal courts are believed to stand above state courts on every question.
+A federal district court in Ohio hears a contract dispute between citizens of two states. Ohio law governs. Whose reading of an Ohio contract statute controls?|2|apply|1=The usual federal ladder is applied to a question of state law.
+A court of appeals is sure that a precedent of the supreme court above it was wrongly decided. The facts are the same in every important respect. What must it do?|2|apply|1=Any appellate court is believed to have the power to overrule.
+A decision that a court may adopt for its good reasons but need not follow is called [[persuasive]] authority.|1|recall|All published decisions are believed to bind.
+A federal district court in the Second Circuit must interpret a federal statute. Sort the decisions by their weight.|2|apply|All federal courts of appeals are believed to bind every district court.
+# parts|Elements of an opinion|opinion|Label the numbered sentences of the short opinion again|Brief one of the real decisions cited on the page
+What does it mean that an appellate court “reversed and remanded”?|1|recall|3=Remand is confused with a further appeal.
+Match each element of a judicial opinion with the question it answers.|1|recall|The holding is confused with the disposition.
+Five judges vote to affirm. Three of them join one opinion, and two write separately to say that the case can be decided on a narrower ground. Four dissent. What is the opinion of the three called?|2|explain|1=Winning the judgment is confused with having a majority for the reasons.
+A justice writes, “I join the judgment but not the reasoning.” What kind of opinion is this?|2|interpret|1=Disagreement with the reasons is taken for disagreement with the result.
+Under the rule in Marks v. United States, what counts as the holding when no rationale has a majority?|2|apply|3=A divided decision is believed to have no holding.
+# holdings|Holding and dictum|holding|Change one fact of the skateboard case again|State three widths of a new holding > readlaw#transfer
+Which test best shows that a sentence in an opinion is dictum?|1|explain|1=The place of a sentence is believed to decide its force.
+A court holds that an innkeeper is liable for a guest’s stolen coat because the lock on the door was broken. It adds, “An innkeeper would also be liable for a car stolen from the lot.” What is the added sentence?|2|apply|1=Everything a court writes is believed to be binding.
+A precedent excused a farmer from a contract because a flood destroyed the only field named in it. In a new case a drought ruins one of many fields from which a farmer could have delivered. Which difference matters most?|3|judge|1=The most visible difference is chosen instead of the one the reasoning used.
+Showing that an important fact makes an earlier case different is called [[distinguishing;to distinguish;distinguish]] it.|2|explain|Distinguishing is confused with overruling.
+A court held that a restaurant was liable when a waiter spilled boiling soup on a guest, because the waiter was carrying four bowls at once. State the holding once narrowly and once broadly, and say which statement the reasoning supports.|3|design|The broadest statement is presented as what the court decided.
+# text|Elements and small words of a statute|statute|Change the joining word in the definition again|Map the elements of a statute with an exception
+A statute punishes anyone who “knowingly enters a dwelling at night without permission.” Prosecutors prove everything except that it was night. What follows?|1|apply|1=Proving most of the elements is believed to be enough.
+A tax applies to a boat that is “longer than 30 feet or powered by a diesel engine.” Which boat escapes it?|2|apply|1=The limit “longer than 30” is read as “30 or longer” or overlooked.
+A lease law says: “A landlord shall return a deposit within 21 days, unless the tenant caused damage and the landlord sends a list of repairs.” When may the landlord keep part of the deposit after 21 days?|2|interpret|One of the two conditions is believed to be enough.
+A claim must be filed “within 30 days after” notice. The day of notice does not count. Notice came on June 10. The last day to file is July [[#10]].|2|calculate|The day of notice is counted as the first day.
+A statute defines “firearm” to include a starter pistol. Everyday speech does not. Which meaning controls when the statute is applied?|1|explain|1=Ordinary meaning is believed to win over a definition.
+# reading|Choosing between readings|interpretation|Work through the four tools again with a new word|Argue both sides of an unclear criminal statute
+A rule bars “knives, daggers, swords and other weapons” from a courtroom. A visitor carries a heavy umbrella. Which canon gives the visitor the best argument?|2|apply|2=A canon about conflicting rules is used although there is only one rule.
+In McBoyle v. United States, why was an airplane not a “motor vehicle” under the statute on stolen vehicles?|2|recall|1=The decision is explained by the date of an invention. Airplanes were well known in 1919.
+Match each canon of interpretation with its idea.|1|recall|The first two canons are exchanged.
+A judge finds a statute clear, but a committee report suggests a different purpose. Under the usual order of tools, what should come first?|2|judge|1=The report is believed to have the force of law.
+An ordinance says, “No person may sleep in a railway station.” A passenger with a ticket dozes for ten minutes, sitting upright. Give the best argument for each side and choose a result.|3|judge|Only one side is argued, as if the text had a single possible reading.
+# good|Checking authority|current|Go through the four questions for one rule you use|Check a real statute and note its version and date
+A new statute doubles the damages for unpaid rent and says nothing about earlier events. A tenant failed to pay before it took effect. Under the approach of Landgraf, what should a court presume?|2|apply|1=The newest text is believed to govern every pending case.
+A tool that lists later cases which affirm, criticize or overrule a decision is called a [[citator]].|1|recall|A citator is confused with a search engine for facts.
+A research tool supplies a case with a perfect quotation. You cannot find the case in any reporter or court database. What should you do before you cite it?|2|judge|2=Precise detail is taken for evidence that the source exists.
+Put the steps for deciding whether a new statute governs an old event in order.|2|explain|The presumption is applied before the text of the statute is read.
+An opinion of the California Court of Appeal is marked “not to be published.” It fits your client’s case exactly, and no exception applies. How may you use it in a brief to another California court?|2|apply|2=The federal rule, which permits citation, is carried over to California.

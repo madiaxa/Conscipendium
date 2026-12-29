@@ -1,0 +1,65 @@
+# data|Corpora and annotation|corpus|Divide the examples by author again and see what leaks|Judge labels that people disagree about > classify#criteria
+Why split examples by author when|2|judge|1=Splitting by author is believed to balance the classes.
+Two annotators agree on 90% of|2|calculate|1=Chance agreement is subtracted, but the rest is not rescaled.
+Two people label 100 comments as|3|calculate|Chance agreement is assumed to be one half without a look at how often each label is used.
+A classifier is tested on messages|2|judge|Only identical messages in both sets are believed to leak.
+# bayes|Bayesian classification|bayes|Multiply the odds for each word again|Calculate a probability after two tests > probability#bayes
+What assumption makes the naive Bayes|1|recall|1=The assumption about words is confused with equal class sizes.
+The odds for spam are 1|1|calculate|The likelihood ratio is given as the probability.
+Of all messages 20% are spam.|2|calculate|The share of spam with the word, 30%, is given, and the direction of the condition is reversed.
+Before reading, the odds for spam|2|calculate|The two ratios are added.
+# information|Information and entropy|information|Set the coin for the greatest surprise again|Find the shortest average code > inference#efficiency
+How surprising is a token of|1|calculate|1=The denominator is copied as the number of bits.
+Four equally likely drawers hold one|1|calculate|1=One question for each drawer is counted.
+How many bits does a result|1|calculate|1=The denominator is copied as the number of bits.
+What is the entropy of a|1|recall|1=One bit is counted for each side of the coin.
+A model is trained to minimize|3|explain|1=An even distribution is believed to be the safest prediction for any source.
+A word with probability 1/32 carries|1|calculate|The number of halvings is confused with the denominator.
+A source sends four messages with|2|calculate|The surprisals are averaged without their probabilities.
+A coin lands on heads with|1|design|An outcome that is almost certain is believed to carry the most information.
+# lm|N-gram language models|bigram|Count the pairs in the small corpus again|See how a network predicts the next token > neural#attention
+A bigram model sees “blue” 20|1|calculate|2=The count of the pair is divided by 100 and not by the count of the first word.
+In a corpus the word “find”|1|calculate|2=The count is given without division.
+Why add a small count to|1|explain|1=Smoothing is confused with collecting more text.
+In a text that follows Zipf’s|1|calculate|2=The rank is taken for the count.
+A word is frequent in a|3|explain|1=Frequency alone is believed to decide the estimate.
+In a corpus *red* occurs 40|1|calculate|The two counts are divided the wrong way round.
+The vocabulary has 10 words. *Red*|2|calculate|One is added to the denominator only once.
+A model gives the four words|3|calculate|The average of the probabilities is inverted and not their geometric mean.
+# sequences|Hidden sequences and alignment|sequences|Follow the best route to each state again|Compare with a machine whose states are visible > language#transduction
+What does the Viterbi algorithm keep|2|explain|1=All routes are believed to be needed until the end.
+Which two operations separate the Viterbi|2|recall|1=The two operations inside the forward algorithm are named.
+What can the EM training of|2|explain|1=Word links are believed to need a grammar.
+A Viterbi decoder with 6 labels|2|calculate|A step is counted for each word and not for each gap between words.
+Find the most probable route from|2|interpret|The most probable first arrow is followed.
+A hidden Markov model starts in|3|calculate|Only the better of the two routes is kept, as in the Viterbi algorithm.
+# meaning|Segmentation and representation|representation|Compare the neighbors of two words again|Read the geometry of an embedding > tda#cloud
+In a stream of syllables without|1|interpret|1=Transitions are believed to be weakest inside words.
+Why are antonyms such as “hot”|2|explain|3=Closeness is taken for sameness of meaning.
+Which pairs should have a high|1|judge|Pairs of frequent words are believed to have a high value.
+In a stream of syllables *pa*|1|calculate|The count of the pair is divided by the count of the second syllable or of the whole stream.
+Two words have the vectors (3,|2|calculate|The dot product is given without dividing by the lengths.
+Word x has probability 1/100 and|2|calculate|The ratio 8 is given without taking the logarithm.
+# decoding|Decoding|decoding|Compare the greedy path with the best sentence again|Search with several candidates > neural#attention
+What can go wrong when a|2|explain|1=A weak choice is believed to break the grammar.
+An assistant can act now, with|2|calculate|1=The small chance of a mistake is weighed without its cost.
+What does lowering the temperature do|1|explain|3=Temperature is believed to control length.
+Match each decoding method with what|2|recall|Beam search is believed to try all outputs.
+A model gives the first token|1|calculate|The best output is believed to begin with the best token.
+The next token has the probabilities|1|calculate|Every token below p is removed, as if p were a limit for single tokens.
+# codes|Codes, noise and effort|efficiency|Read the stream of bits again until each word is complete|Send a message through a noisy channel > shannon#noise
+A prefix code uses 0, 10,|1|apply|1=The stream is cut into pieces of equal length.
+Each bit is sent three times|2|calculate|1=Repeating is believed to change nothing.
+What does research on dependency length|2|recall|1=A tendency is taken for a law that every sentence obeys.
+A Huffman code is built for|3|calculate|Every message is given two bits, as in a code of equal length.
+A binary prefix code already has|2|design|The next word is believed to need one more bit than the longest.
+The words 10110 and 11100 differ|2|calculate|A distance of 5 is believed to correct 4 or 5 errors.
+Four systems are compared by accuracy|2|judge|The slowest system is rejected, although it is the most accurate.
+# evaluation|Evaluation and significance|evaluation|Resample the sentences again and watch the interval|Plan a fair comparison of two models > classify#choose
+A speaker said three words, and|1|calculate|1=The words that were right are counted.
+A 95% bootstrap interval for the|2|interpret|1=No proven difference is taken for proven equality.
+Test whether a new language model|2|design|The measure is chosen after the results are known.
+Two systems were tested on the|3|judge|Testing many versions is believed to make the winner more certain.
+A detector reads 1,000 messages. It|2|calculate|Recall is divided by all messages and not by the spam.
+On a shared test set exactly|3|calculate|Only one of the two directions is counted, or the shared right answers are included.
+A team reports that its new|2|design|Any higher number is taken for an improvement.

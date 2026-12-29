@@ -1,0 +1,11 @@
+# idea|How fast can it become money?
+You own a rare violin worth 50,000, and tomorrow you must pay 300 for a repair. On paper you are rich. In practice you have a problem, because nobody buys such a violin by tomorrow at a fair price. A note in your pocket would help more. <strong>Liquidity</strong> describes this difference: how quickly a thing turns into cash and how much of its value is lost on the way.
+Cash is perfectly liquid. Money in a bank account comes close. Shares of large companies follow, then bonds of small firms, then houses, then violins. What makes something liquid is the presence of many buyers and sellers at the same time.
+# example|A worked example
+Shares of a large company can be sold in seconds at nearly the quoted price. A house worth 300,000 might take months, or be sold this week for 250,000. The house may be the better investment and is still less liquid.
+# try|Sell in a hurry
+Each buyer offers a price for a few pieces only. Predict what happens to the average price when you have to sell a large number at once.
+LAB
+# check|A distinction to remember
+Being liquid is not the same as being rich. A firm can own valuable buildings and fail because it cannot pay this month’s wages. Liquidity can also disappear just when many people want to sell at once.
+? A profitable shop cannot pay its suppliers this week, because its customers pay only next month. What does it lack?|Liquidity, not value. A short loan would bridge the gap. Many firms fail this way although their business is sound.

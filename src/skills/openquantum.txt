@@ -1,0 +1,29 @@
+# decoherence|Decoherence|leaks|Let the surroundings take a record again|Follow the entropy of a pair > entanglement#schmidt
+A molecule is in a superposition|1|explain|1=The record is believed to matter only when somebody reads it.
+Which statements about decoherence|2|explain|Decoherence is believed to need friction or an observer.
+Each passing particle multiplies|1|calculate|The losses of contrast are added and not multiplied.
+A dust grain is in a superposition|1|calculate|1=The rate is believed to grow in proportion to the distance.
+What does decoherence by itself|2|explain|2=Decoherence is believed to solve the whole problem of measurement.
+A qubit is in an equal superposition,|2|calculate|The coherence is squared once and not for both corners of the matrix.
+A superposition of two places|1|calculate|Decoherence is believed to take as long as friction.
+A colleague says that decoherence|3|judge|A density operator without coherence is taken for proof that one result has occurred.
+# channels|Channels and master equations|channels|Apply the Kraus operators by hand again|Compare completely positive maps with unitary ones > quantumrigor
+Which form does every physical|2|recall|3=The adjoint is forgotten.
+What does the assumption of|2|explain|1=Forgetful is taken to mean without energy.
+Match each process with what|2|apply|Dephasing is believed to change the populations.
+A qubit is in the state (∣0⟩|2|calculate|The coherence is multiplied by the same factor as the population.
+A physical change of a qubit|2|calculate|The factors themselves are added and not their squares.
+# relaxation|Relaxation of a qubit|bloch|Let the arrow relax in the Bloch ball again|Compare with a drive on resonance > amplitudes#rabi
+A qubit has T₁ = 40 μs. What|1|calculate|1=Coherence is believed to last no longer than the energy.
+A two-level system is in contact|1|recall|1=Heat is believed to drive both directions equally.
+A qubit has T₁ = 100 μs and|1|calculate|The factor ½ in front of 1/T₁ is left out.
+A qubit relaxes in a cold environment.|2|interpret|The end of the path or the point farthest from the start is chosen.
+A qubit with T₁ = 40 μs is|1|calculate|The loss is believed to be linear in time, so nothing would be left.
+A qubit with the frequency|1|calculate|The environment is believed to be so cold that the upper state is never found.
+# watching|Watching and memory|jumps|Follow one history without a click again|Correct errors by watching carefully > entanglement#codes
+An excited atom may emit a|2|explain|1=A detector that stays silent is believed to tell nothing.
+A transition is watched more|1|recall|1=Watching is believed to push the system along.
+An excited atom sits in a very|2|interpret|1=A faster decay is believed to be the mark of memory.
+An atom starts in an equal|3|calculate|The chance of the excited state is given as 1/6, without dividing by the chance of silence.|Use Bayes’ rule for the two cases.
+A qubit is driven with the|1|calculate|Twice the watching is believed to double the rate.
+An excited atom sits in a cavity|2|calculate|A fast environment is believed to give the excitation back.

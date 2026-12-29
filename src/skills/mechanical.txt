@@ -1,0 +1,58 @@
+# model|Models, units and checks|model|Follow the method for unfamiliar problems again|Check a finite element result by hand > mechanical#practice
+Match each quantity with its|1|recall|Energy and power are taken for the same quantity.
+Which of these expressions have|2|apply|Only force divided by area is recognized, because the other forms are not reduced to basic units.|Write each quantity in kilograms, meters and seconds.
+The deflection of a simulated|3|interpret|The finest grid is believed to give the true value of every quantity.
+A colleague shows you a|3|judge|A result with many decimal places is believed to need no check.
+# statics|Equilibrium and free bodies|statics|Draw the free body of the beam again|Find the forces in a joint with an offset load > joining#loads
+A 12 N force acts|1|calculate|1=The force is divided by the arm.
+A point load P sits|1|calculate|1=Each support is believed to carry the whole load.
+A 100 N force acts|2|calculate|1=Sine and cosine change places.|Draw the force as the long side of a right triangle.
+A beam 4 m long|2|calculate|The larger reaction is given to the support farther from the load.|Take moments about one support, so that its own force drops out.
+The board balances on the|1|design|The two people are placed at the same distance although their weights differ.
+A beam rests on a|2|calculate|The loads are shared equally between the supports without taking moments.
+A bracket sticks out horizontally|2|calculate|The moment at a fixed end is forgotten, because only the forces are balanced.
+# dynamics|Dynamics and power|dynamics|Work through the table of balances again|Calculate the torque of a robot joint > robotics#dynamics
+A 4 kg cart has|1|calculate|1=Mass and force are multiplied.
+Which balance leads to the|2|apply|Newton’s second law is used for everything, even if it takes an extra integration.
+A cart of 2 kg|2|calculate|The factor one half of the kinetic energy is left out.
+A motor delivers 3 kW|2|calculate|The power is divided by the revolutions per minute without changing them to radians per second.|Change the speed to radians per second first.
+A small weight sits 0.2|2|calculate|A steady speed is believed to mean that there is no acceleration.
+# stress|Stress, strain and stiffness|stress|Stretch the bar in the tensile test again|Size a pin that is cut in two places > joining#pins
+An axial force of 600|1|calculate|1=The unit is lost, and newtons per square millimeter are not read as megapascals.
+A bar carries 100 MPa|2|calculate|1=The two numbers are divided the wrong way or a factor of 1,000 is lost.
+A steel bar is 2|2|calculate|The strain is given as the extension, without multiplying by the length.
+A bar has the length|2|calculate|The extension is believed not to depend on the length.
+A round tie rod carries|2|design|The stress is calculated with the diameter in place of the area.|Work out the area that 100 N on each square millimeter would need.
+The curve shows a tensile|2|interpret|The highest point of the curve is taken for the beginning of permanent deformation.
+# bending|Beams and shafts|bending|Move the load along the beam and watch the moment again|Judge a beam that has stayed bent > damage#yield
+Where is elastic bending stress|1|recall|1=The middle of the section is believed to carry the most, because it is the middle.
+What is the largest bending|2|calculate|2=The result for a load spread over the whole span is used.
+The beam rests on two|1|interpret|The top is chosen, because the load presses there.
+The drawing shows the shear|2|interpret|The largest moment is looked for where the shear force is largest.
+A beam with a rectangular|2|calculate|Twice the material is believed to be twice as stiff.
+A rectangular beam is 20|3|calculate|The moment is left in N·m while the other lengths are in millimeters, or the full depth is used for the distance.
+# failure|Materials and failure|materials|Read the table of failure mechanisms again|Follow a crack through millions of cycles > joining#service
+Which kind of failure is|1|apply|Every break is blamed on one load that was too large.
+A steel has a yield|1|calculate|The two numbers are subtracted, or the fraction is turned over.
+A slender column with hinged|2|calculate|Twice the length is believed to halve the load.
+Which changes make a shaft|2|design|A constant load is believed to be harmless, because it does not change.
+A wide plate carries 200|3|calculate|The length is entered in millimeters although the unit contains meters.|Write a in meters.
+# vibrations|Vibrations|vibrations|Change the damping in the resonance experiment again|Choose the damping of a robot joint > robotics#control
+If spring stiffness quadruples at|2|calculate|1=The frequency is believed to grow in proportion to the stiffness.
+What does a damping ratio|2|recall|1=Any damping at all is believed to prevent oscillation.
+A weight on a spring|1|interpret|Faster pushes are believed to give a larger movement in every case.
+A mass of 2 kg|2|calculate|Radians per second and hertz are taken for the same.
+A machine on rubber feet|3|design|Half the stiffness is believed to give half the frequency.
+# thermofluid|Thermodynamics and fluid mechanics|thermo|Draw the boundary and the signs of heat and work again|Follow the energy of a fuel through an engine > engine#lost
+In the convention ΔU +|1|recall|2=The sign of work is taken from the other convention, in which work done on the system is positive.
+About what gauge pressure acts|1|calculate|3=The pressure of the atmosphere is added although gauge pressure is asked.
+A gas in a cylinder|2|calculate|The work is added to the heat instead of being subtracted.
+Water flows at 1 m/s|1|calculate|Half the diameter is believed to double the speed.
+Water with a density of|2|calculate|The diameter is left in millimeters.
+# heat|Heat transfer and cooling|heat|Follow the resistances through a wall again|Cool a drive that holds a load > robotics#heat
+For fixed area, conductivity and|1|calculate|2=The thickness is believed not to matter in a steady state.
+Match each way of moving|1|recall|Convection and conduction are confused, because both warm an object that is touched.
+Mass flow through a cooling|2|calculate|1=Less water is believed to carry less heat, although the heat input is fixed.
+A wall of 1 m²|2|calculate|The thicker layer is believed to resist more, whatever it is made of.
+A brick wall has a|3|design|Twice the insulation is believed to halve the heat flow, although the brick also resists.|Find the total resistance that lets 10 W pass at 30 K.
+A cooling loop takes up|1|calculate|The heat is divided by the heat capacity alone, without the flow.

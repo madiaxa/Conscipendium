@@ -1,0 +1,12 @@
+# idea|A small table for thoughts
+Somebody tells you a phone number, and you look for a pen. For a few seconds the number stays alive because you repeat it to yourself. Then somebody asks what time it is, and the number is gone. The place where it was held is <strong>working memory</strong>: a small table on which you lay the few things that you are using right now.
+On this table you do not only store. You also work. To calculate 17 + 28 you keep the numbers, add 7 and 8, keep the carried 1 and add the rest. If there is too much on the table, something falls off.
+How much fits? George Miller spoke of seven things in 1956. Later studies suggest about four, if grouping is prevented. Grouping is the great trick. What you know as a unit takes up only one place.
+# example|A worked example
+Work out 17 + 28 in your head. You keep both numbers, add 7 and 8, remember the 5 and the carried 1, and finish with 45. Writing the numbers down makes the task easy because the paper does the holding.
+# try|How many can you keep?
+Read the letters, hide them, say them aloud and then check. Predict which row is easier.
+LAB
+# check|A distinction to remember
+It is more than a short store, since you also work on what it holds. Its capacity is small, and grouping helps. The letters FBICIANASA are ten items, or three if you know the names. Working memory is separate from the long-term memory of facts and events.
+? A recipe on a slide has eleven steps, and the audience is lost at the fifth. What do you change?|Show fewer steps at a time, or leave the earlier ones visible. Paper and slides can do the holding, so the listeners have room to understand.

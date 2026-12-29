@@ -1,0 +1,21 @@
+# networks|Network design|list|Send a question through both kinds of network again|Compare the layers of a network > internet#route
+In Napster’s design, what did the|1|recall|1=The servers are believed to have stored the music.
+A peer-to-peer network has no central|2|interpret|1=A search that fails is believed to prove that the file does not exist.
+Each peer passes a question to|2|calculate|1=Each step is believed to add the same number of messages.
+A network keeps working when 30%|2|explain|2=The missing 4% are believed to matter for their files and not for their links.
+Each peer has 4 connections, and paths never meet. A question reaches|1|calculate|The neighbor that sent the question is counted as new.
+Sort the properties by the design|2|judge|A network without a center is believed to be better in every respect.
+Each peer has 4 connections, and paths never meet. A question travels|2|calculate|Only the peers of the last step are counted.
+# liability|Liability for tools|lesson|Ask the three questions about one service again|Follow the remedies of a copyright owner > rights#enforcement
+A company can see what its|2|apply|1=Control and profit are confused with an encouragement to copy.
+A file-sharing program had no central|2|explain|3=The network without a center is believed to have been illegal itself.
+Match each question with the kind|2|recall|Knowledge and control are exchanged.
+The maker of a file-sharing program|2|judge|A tool that can be misused is believed to prove a bad purpose.
+Put these events in order.|2|recall|The network without a center is believed to have come before the one with a central list.
+A company offers a program that|3|judge|The answer is believed to follow from the number of misusers alone.
+# loss|Evidence of economic loss|money|Compare sales with a world without copying again|Estimate the effect of an advertisement > marketing#cause
+Income from recorded music fell after 1999,|2|judge|1=The number of downloads is believed to give the loss.
+A company multiplies the number of|2|interpret|1=The assumption is looked for in the counting and not in the behavior of buyers.
+Songs are downloaded illegally 10 million|1|calculate|Every download is counted as a lost sale.
+Yearly sales fall from $100 million|2|calculate|The whole fall is blamed on copying, because both happened at the same time.
+Income from recorded music fell after 1999.|2|judge|The change that is talked about most is believed to be the only one.

@@ -1,0 +1,13 @@
+# idea|Two recipes, one color
+Mix red light and green light on a white wall. You see yellow. Yet there is no yellow light on the wall. A sodium lamp gives a yellow that looks much the same, with light of almost a single wavelength. How can two such different lights look alike?
+Because the eye does not measure wavelengths. It has three kinds of <em>cones</em>, and each reports only one number: how strongly it is excited. Whatever mixture of light excites the three in the same way <em>is</em> the same color for us. That different mixtures can match is called <strong>metamerism</strong>, and such a pair is a pair of <em>metamers</em>.
+Without it there would be no screens. Three kinds of tiny lamps are enough to imitate most colors, though the light is quite unlike the light of the real thing.
+# example|A worked example
+A lemon and its photograph on a screen can look equally yellow. The lemon reflects many wavelengths, while the screen shines only red and green light. The eye has three types of cone, and both mixtures excite them in the same way.
+# try|Match a yellow
+The target is pure light of 580 nm. Mix a green and a red lamp until two of your cone types are excited just as strongly.
+LAB
+The curves of the cones are simplified. The third type hardly reacts to these lights and is left out.
+# check|A distinction to remember
+A match can break when the lighting changes. Two pieces of cloth that agree in the shop may differ in daylight, because each reflects the new light in its own way. A match can also differ between two people, whose eyes are not exactly alike.
+? You match a button to a coat under the lamps of a shop. Outside they clash. What should you have done?|Compared them under several kinds of light. Two dyes that match under one lamp are often metamers and not the same dye.

@@ -1,0 +1,11 @@
+# idea|A book sent as postcards
+You want to send a long book, but the post accepts only postcards. So you copy the book onto a thousand cards. On each you write the address, the sender and a number. The cards travel separately. Some arrive in the wrong order, and one gets lost. Your friend sorts them by number, notices that card 418 is missing and asks for it again.
+The internet works like this. Each card is a <strong>packet</strong>. The label in front is called the <em>header</em> and the rest the <em>payload</em>. Why not send everything in one piece? Because then a long message would block the line for everybody else. With packets, many conversations share a line, a broken route can be avoided, and a single error costs only one small piece.
+# example|A worked example
+A photo of 1.5 million bytes might travel as about a thousand packets of up to 1,500 bytes. Some may take a different route or arrive early. Each carries a number, so the receiver can put them in order.
+# try|Lose a packet
+A message has twelve packets. Predict how many must be sent in total when some are lost.
+LAB
+# check|A distinction to remember
+The network does not promise that a packet arrives. When every one is needed, the two ends notice a missing number and send that piece again. A live call may prefer to skip it, because a late sound is useless.
+? Why not make packets very small, so that a loss costs almost nothing?|Each needs a header of the same size. With tiny packets most of the traffic would consist of labels.

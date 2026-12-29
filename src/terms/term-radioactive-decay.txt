@@ -1,0 +1,12 @@
+# idea|Popcorn atoms
+Watch popcorn in a pan. You cannot say which kernel will pop next. Still, the crackling as a whole follows a pattern: lively at first, then slower as fewer kernels are left. Unstable atomic nuclei behave similarly, with one striking difference. They do not need heat. They pop by themselves, and an old nucleus is no closer to it than a new one.
+A nucleus is unstable when its mixture of protons and neutrons does not hold together well. At some moment it throws something out and becomes the nucleus of another element. This is <strong>radioactive decay</strong>. In <em>alpha</em> decay it throws out two protons and two neutrons. In <em>beta</em> decay a neutron turns into a proton and an electron flies off. <em>Gamma</em> rays carry away leftover energy.
+In a certain time, always the same for a given kind, half of the nuclei are gone. This is the <a href="glossary-half-life.html" class="termLink">half-life</a>.
+# example|A worked example
+A smoke detector contains americium-241. Its nuclei throw out helium nuclei at a steady average rate, and half of them have changed after 432 years.
+# try|Let them decay
+Each round, every nucleus has the same chance to decay. Predict whether the number falls evenly.
+LAB
+# check|A distinction to remember
+Nobody can say when one particular nucleus will decay. Only the average of very many is predictable.
+? A nucleus of carbon-14 has existed for 20,000 years. Is it now more likely to decay soon than a fresh one?|No. Nuclei do not age. Its chance for the coming year is exactly as large as on the first day.

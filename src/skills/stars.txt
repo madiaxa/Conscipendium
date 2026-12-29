@@ -1,0 +1,47 @@
+# distance|Brightness and distance|brightness|Use the square of the distance once more|Travel to a star at high speed > relativity
+Star A and star B look equally|1|calculate|1=Brightness is believed to fall in proportion to the distance.
+A star has a parallax of 0.05|1|calculate|2=The parallax is multiplied by a round number and not inverted.
+Why does a telescope on Mars,|2|explain|1=The atmosphere is believed to limit the angle.
+A star at 25 parsecs has a|1|calculate|The distance and the parallax are believed to be equal numbers.
+Astronomers give brightness|2|calculate|The factor of the brightness is taken for the factor of the distance.
+At the Earth, sunlight brings|2|calculate|The distance is not squared.
+A star has the parallax 0.010|2|calculate|The largest parallax is believed to give the largest distance.
+# color|Color, temperature and spectra|color|Find a temperature from the strongest color again|See how atoms make lines > matter
+The light of a star is strongest|1|calculate|1=The ratio is turned around, so shorter waves mean cooler stars.
+The Sun’s spectrum peaks in|1|explain|1=The color is believed to be removed by the atmosphere.
+What produces the dark lines|1|explain|2=The lines are believed to be a fault of the instrument.
+Hydrogen lines are weak in|2|explain|Weak lines are believed to mean that the element is missing.
+Put these stars in order from|1|recall|Red is believed to be the color of the hottest stars.
+The star Betelgeuse has a surface|1|calculate|The temperature and the constant are multiplied or divided the wrong way around.
+In the laboratory a line of|2|calculate|The shift is divided by the speed of light, or the direction is reversed.
+# size|Size and the diagram of stars|diagram|Place four kinds of stars in the diagram again|Work with power laws > ratios#scaling
+A star has half the Sun’s surface|2|calculate|1=The fourth power is replaced by a square.
+Two stars have the same temperature.|1|calculate|1=The luminosity is believed to follow the radius and not its square.
+A star lies in the upper right|1|interpret|3=A cool star is believed to be small.
+Why are most stars found on|1|explain|3=Stars are believed to travel along the main sequence.
+A star has the same surface|2|interpret|A great luminosity is believed to mean a hotter surface.
+On this diagram of temperature|1|interpret|A faint star is believed to be cool.
+A star has twice the Sun’s|2|design|The temperature is raised to the second power only.
+A white dwarf has 0.010 times|1|calculate|A hot star is believed to be bright in every case.
+# fusion|Balance and fusion|fuel|Compare the mass before and after fusion again|Try to bring fusion to the Earth > nuclear
+Fusion in the center of a main-sequence|1|explain|1=Fusion is believed to feed itself in every star.
+Four hydrogen atoms have a|1|explain|3=Mass is believed to stay the same in every process.
+What did the detection of low-energy|2|interpret|2=Contraction is believed to be the present source of the energy.
+Match each stage with its main|2|recall|A white dwarf is believed to be fusing.
+The fusion in the center of|2|explain|A slower fusion is believed to let the center cool without end.
+The Sun gives off 3.83 × 10²⁶|2|calculate|The lost mass is taken for the mass of hydrogen that fuses.
+# life|Mass, age and clusters|mass|Compare the fuel with the use of fuel again|Date events with other clocks > timekeeping
+Luminosity on the main sequence|2|calculate|1=More fuel is believed to mean a longer life.
+A star’s luminosity follows|2|calculate|The luminosity is not divided into the greater amount of fuel.
+The hydrogen in the center|1|recall|3=The whole star is believed to swell and heat.
+In a star cluster, all main-sequence|2|interpret|2=The missing stars are believed never to have formed.
+On the main sequence, luminosity|2|calculate|The lifetime is believed to grow with the mass.
+All stars of a cluster formed|2|explain|The brightest stars are believed to show the age because they are the oldest.
+# ends|Remnants and new elements|ends|Match remnants with the mass at birth again|Study curved space around a black hole > relativity
+What holds up a white dwarf|2|recall|1=A white dwarf is believed to be held up by fusion.
+Why does fusion in a massive|1|explain|1=Iron is believed to be too rare to fuse.
+The Sun’s spectrum contains|1|explain|1=The Sun is believed to make iron itself.
+Which remnant does a single|1|recall|Every star is believed to end as a black hole.
+Match each origin with elements|2|recall|All elements are believed to come from the beginning of the universe.
+Put the stages in the life|1|recall|A star like the Sun is believed to end in a supernova.
+A black hole has the radius|2|calculate|The radius is believed to grow with the cube root of the mass, as for a solid ball.

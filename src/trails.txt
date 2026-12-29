@@ -1,0 +1,433 @@
+// The focused Lesson Paths. DESIGN.md explains the format under "Add a focused path".
+// # the id of a broad path
+// id | Name | One sentence | words that find it
+// ids of lessons and tutorials in reading order. A case study has a plus sign. A question mark allows for a page that is not published yet.
+
+# mathematics
+school-math-again | School Mathematics Again | Rebuild numbers, fractions, shapes and letters from pictures you can check. | basics refresher return adult arithmetic pre-algebra fractions percentages geometry school beginner
+arithmetic shapes ratios algebra trig
+
+road-to-calculus | The Road to Calculus | Go from fractions to rates of change without a gap on the way. | precalculus derivative integral limits prepare
+arithmetic ratios algebra shapes trig calculus
+
+all-of-calculus | Calculus from One Variable to Fields | Measure change along a curve, then across a surface and through a moving fluid. | multivariable vector calculus gradient divergence curl flux Stokes integral series
+calculus fields vectors surface
+
+vectors-and-tensors | Vectors, Matrices and Tensors | Move arrows with tables of numbers, then build machines that take several arrows at once. | linear algebra matrix eigenvalues multilinear tensor product rank
+vectors tensor tensorcost fieldalgebras
+
+chance-and-information | Chance and Information | Weigh news against what you believed, count surprise in bits and make chance by machine. | probability Bayes entropy Shannon random numbers coding
+probability shannon random
+
+prove-it | Learn to Prove Things | Turn a hunch into a proof, then find out what no proof can reach. | proof logic Gödel induction contradiction computability undecidable
+proofs logic sets pnp +fermat
+
+measure-the-world | Measure the World | Get trustworthy numbers from a ruler, a stack of paper, a walk and a shadow. | measurement uncertainty error hands on practical surveying
+measurement paperstack mapping trig timekeeping sunclock
+
+pattern-and-tiling | Patterns, Tilings and Fractals | Cover a floor, a sphere and a stranger plane, then zoom into shapes that never turn smooth. | tessellation Escher hyperbolic Penrose symmetry fractal dimension
+shapes proofs geometry tiling fractal
+
+curves-you-can-draw | Curves You Can Draw | Draw with two pins and a string, then with a moving point. | ellipse parametric conic spirograph cycloid Bezier
+trig ellipse calculus curves animation
+
+prime-numbers | Prime Numbers | Follow the primes from simple division to the line where the zeta function vanishes. | primes number theory Riemann hypothesis zeta gaussian factorization
+proofs gaussian numtheory zeta +fermat
+
+math-of-voting-and-choice | The Mathematics of Choosing | See the same votes elect different winners, and the same facts support different choices. | voting Arrow decision game theory fairness ranking social choice
+ratios vote decisions gametheory
+
+# higher-mathematics
+abstract-algebra | Abstract Algebra | Study symmetry by itself, and use it to show why some equations have no formula. | groups rings fields modules Galois quintic symmetry
+sets groups rings galois
+
+real-analysis | Analysis from the Ground Up | Prove what calculus takes on trust, repair the integral and treat whole functions as points. | real analysis Lebesgue measure Hilbert Banach epsilon delta functional
+sets realanalysis measuretheory functional
+
+differential-equations | Differential Equations | Write down how something changes and work out what it will do. | ODE PDE heat equation wave equation numerical methods modeling
+odes pdes numerical dynamics
+
+dynamical-systems | Dynamical Systems | Watch simple rules settle, split and turn wild, from one equation to the edge of what a forecast can do. | dynamic systems nonlinear dynamics phase portrait attractor stability bifurcation logistic map chaos Lyapunov butterfly
+odes dynamics bifurcations logisticmap chaos fractal
+
+chaos-and-forecasts | Chaos and Forecasting | Find out why a perfect rule can still defeat a prediction, and what forecasters do about it. | butterfly effect Lorenz weather prediction ensembles sensitive dependence dynamic systems
+dynamics bifurcations logisticmap chaos forecast
+
+complex-numbers | Complex Functions and Their Surfaces | Let functions take complex numbers and find the surfaces on which they feel at home. | complex analysis residue contour Riemann surface holomorphic
+realanalysis complexanalysis topology algtopology manifolds riemannsurfaces
+
+topology-path | Topology | Learn what survives stretching, count holes with algebra and find the holes in a cloud of data. | homology cohomology manifold donut Euler characteristic persistent
+topology ?topspaces algtopology ?topologyfields tda
+
+curved-space | Curved Space | Take calculus onto a surface that bends, and measure how much. | differential geometry manifold Riemannian curvature metric geodesic tensor general relativity mathematics
+topology algtopology manifolds liegroups riemannian
+
+symmetry-groups | Symmetry and Its Representations | Turn symmetries into matrices, from a triangle to the groups that govern particles. | representation theory characters Lie groups Lie algebras Fourier harmonic analysis
+groups rings forms reptheory finitegl harmonic liegroups
+
+algebraic-geometry | Algebraic Geometry | Read shapes from equations and equations from shapes. | varieties schemes commutative algebra curves polynomial ideals
+rings commutative varieties algebraiccurves ellipticcurves
+
+number-fields | Algebraic Number Theory | Give the whole numbers new neighbors and see which laws of factoring survive. | ideals class group ring of integers units ramification
+gaussian numtheory rings galois numberfields
+
+elliptic-curves | Elliptic Curves | Add points on a curve, then see why the same curve guards messages and proves theorems. | cryptography ECC group law Mordell rational points BSD Fermat
+numtheory varieties algebraiccurves ellipticcurves modularforms +fermat
+
+random-processes | Probability with Proofs | Put chance on firm ground, from coin tosses to paths that never settle down. | stochastic Brownian motion martingale measure theory Itô random walk
+probability realanalysis measuretheory stochastic
+
+counting-things | Counting and Combinatorics | Count without listing, and find out when a pattern cannot be avoided. | combinatorics discrete mathematics pigeonhole binomial graphs
+sets discrete ?discretemath graphs pnp +sunflower
+
+categories-path | Categories and Homology | Learn the language that algebra, topology and arithmetic share. | category theory functor homological algebra exact sequence
+rings commutative topology algtopology categories
+
+# automorphic-forms
+modular-forms | Modular Forms | Meet functions with more symmetry than seems possible, and read arithmetic from their coefficients. | tau Hecke Ramanujan Eisenstein modular group q-expansion
+complexanalysis numtheory modularforms poincare
+
+langlands-road | The Road to Langlands | Travel from the symmetries of equations to a bridge between two parts of mathematics. | Langlands program Galois representations automorphic reciprocity Shimura
+galois numberfields modularforms ellipticcurves galoisrep shimura langlands
+
+l-functions | L-Functions and What They Count | Read fractions out of infinite sums and ask what their primes know. | Hecke characters special values Selmer Birch Swinnerton-Dyer Bloch-Kato zeta
+zeta numberfields heckel ellipticcurves galoisrep selmer
+
+theta-and-lattices | Lattices and Theta Functions | Count points in a lattice and carry the answer from one group to another. | theta correspondence Siegel-Weil quadratic forms unitary groups lifting
+forms slopes unitary thetalift siegelweil
+
+# data-and-decisions
+strategic-decisions | Game Theory and Incentives | Start with a shared dinner bill and work up to strategic forecasts, traffic and auctions. | game theory strategic rational agents Bayesian Nash algorithmic mechanism design equilibrium
+gametheory agents algorithmicgames
+
+neural-networks | Neural Networks | See how a network learns from its mistakes, then train one of your own to read digits. | deep learning machine learning backpropagation gradient descent AI artificial intelligence perceptron
+algebra calculus neural dataset rust rustnet +neuralese
+
+machine-learning | Machine Learning | Describe data, draw borders between classes, then let layers of numbers find the borders. | AI classification regression supervised learning model training
+datasci relationships classify neural optnet
+
+language-models | How Language Models Work | Follow a sentence into a network and find out how the next word comes out. | LLM GPT transformer attention tokens embeddings chatbot AI Claude ChatGPT
+language semantics inference neural attention prompt +gpt1 +neuralese
+
+build-ai-in-rust | Build AI in Rust | Write a digit reader, a language model and a network that learns from a stream. | program neural network LLM scratch code Rust machine learning
+rust neural rustnet rustllm optnet ruststream
+
+work-with-ai | Work Well with AI | Learn what a model does with your words, ask it clearly and check what it says. | prompting prompt engineering chatbot evaluate evidence
+argument neural prompt knowing +neuralese +cleverhans
+
+data-literacy | Read Data with Care | Learn what an average hides, what a correlation means and when a study deserves trust. | statistics graphs correlation causation percentage news misleading literacy
+ratios datasci relationships knowing +pepperedmoth
+
+data-science | Data Science | Go from a table of numbers to a model that you can defend. | statistics analysis regression classification inference probability
+probability datasci relationships classify tda
+
+decide-well | Make Better Decisions | Compare options that differ in many ways, and think ahead when others choose too. | decision analysis criteria game theory uncertainty choice planning
+ratios decisions gametheory ethics
+
+chess-path | Chess | Learn how the pieces move, plan an attack and see how a machine beat the champion. | chess openings tactics strategy Kasparov beginner
+chess advancedchess gametheory +deepblue
+
+do-research | Do and Publish Research | Ask a question that evidence can answer, measure it, then write it up. | science paper method experiment hypothesis scientific publishing
+measurement datasci knowing publishpaper +cleverhans
+
+puzzles | Puzzles and Games | Solve a cube, win a won position and find the move that both players regret. | Rubik cube chess game theory fun recreational
+cube chess gametheory pnp
+
+# mind-and-language
+how-the-mind-works | How the Mind Works | Follow a signal from one nerve cell to attention, memory and habit. | brain neuroscience psychology neurons memory cognition
+mind attention recall discipline +cleverhans
+
+learn-to-learn | Learn How to Learn | Keep your attention in one place, remember what you read and turn it into a habit. | study skills memory spaced repetition focus student exam
+attention recall discipline organize
+
+work-and-habits | Habits and Good Work | Build a routine that survives a bad week and work that others can rely on. | productivity self-discipline work ethic planning procrastination
+attention discipline workethic organize
+
+linguistics | Linguistics | Take language apart into sounds, words, sentences and meanings. | phonetics morphology syntax semantics grammar computational
+language semantics inference etymology +rosetta
+
+invent-a-language | Invent a Language | Study a tiny language, then make one for people who do not exist. | conlang constructed language toki pona fiction worldbuilding
+language tokipona conlang story worlds
+
+toki-pona | Speak Toki Pona | Learn a whole language of about 130 words in five weeks. | constructed language minimal words sitelen
+language tokipona learntoki
+
+history-of-words | Words Through Time | Trace a word back through the centuries and test the stories people tell about it. | etymology history language change origin writing decipherment
+language etymology culture +rosetta
+
+think-clearly | Think Clearly | Find the reasons behind a claim, test them and argue about right and wrong fairly. | critical thinking logic argument philosophy fallacy reasoning ethics
+argument knowing ethics propaganda
+
+philosophy | Philosophy | Ask what you can know, what follows from what and what you ought to do. | epistemology logic ethics reasoning
+knowing ethics proofs logic
+
+# matter-and-energy
+atoms-to-stars | From Atoms to Stars | Learn what holds matter together, then find the same forces at work in a star. | chemistry nucleus fusion astronomy astrophysics elements
+matter nuclear optics stars
+
+chemistry-basics | Matter and Its Reactions | See why substances stick, burn, dissolve and give off heat. | chemistry atoms bonds molecules reactions thermodynamics water
+matter heat cell water bread
+
+thermodynamics | Heat and Entropy | Learn the laws that every engine obeys, then count atoms to see why. | thermodynamics energy second law temperature statistical mechanics engine
+matter heat engine motion statmech
+
+electricity-from-scratch | Electricity from Scratch | Turn a magnet into a current, a current into light and a kite of wire into a station. | electric power generator circuit magnet energy grid
+matter power dynamo light electromagnetism
+
+light-and-color | Light and Color | Bend it, split it, make it and find out why one gray looks like two. | optics lens laser rainbow LED vision
+optics light color stars
+
+waves | Waves You Can Hear and See | Follow a wave through a string, a lens and an antenna. | wave physics sound light radio interference frequency
+sound optics communication antenna stealth
+
+clean-energy | Energy for a Changing Climate | Compare the ways we make power, and see what each one leaves in the air. | renewable solar wind nuclear carbon climate electricity
+heat power nuclear climate dynamo
+
+telling-time | Telling Time | Follow the clock from a shadow on the ground to the beat of an atom. | clocks sundial atomic calendar navigation relativity
+timekeeping sunclock motion electromagnetism relativity
+
+# quantum-physics
+classical-mechanics | Classical Mechanics | Predict a throw from its forces, then again from one principle. | Newton Lagrangian Hamiltonian force energy momentum physics motion
+calculus vectors motion lagrangian
+
+electromagnetism-path | Electricity, Magnetism and Light | Collect four laws about fields and find light inside them. | Maxwell equations field charge current induction waves
+surface motion electromagnetism optics
+
+relativity-path | Special Relativity | Start from the speed of light and find out what it does to clocks and rulers. | Einstein spacetime time dilation Lorentz E=mc2
+motion electromagnetism relativity
+
+spacetime-and-curvature | Toward Curved Spacetime | Join relativity with the geometry of bent spaces, the mathematics behind gravity. | general relativity Einstein gravity Riemannian manifold tensor
+relativity tensor topology algtopology manifolds liegroups riemannian
+
+quantum-mechanics | Quantum Mechanics | Go from the experiment with two slits to the hydrogen atom and beyond. | wave function Schrödinger superposition spin hydrogen uncertainty
+probability vectors amplitudes wavemech spin approximation
+
+quantum-information | Quantum Information | Share one state between two people, send it, lose it and find out what noise does. | quantum computing qubit entanglement teleportation Bell decoherence
+vectors shannon amplitudes entanglement openquantum
+
+quantum-math | The Mathematics Behind Quantum Theory | Ask what an operator really is, and let symmetry predict the levels of an atom. | Hilbert space operator spectral theorem Lie groups representation
+functional quantumrigor liegroups reptheory qsymmetry
+
+quantum-matter | Quantum Matter | Find out why some metals lose all resistance and some gases become one wave. | superconductivity condensed matter topological insulator many-body Bose Fermi
+statmech approximation identical manybody geometricphase
+
+particle-collisions | Particle Collisions | Aim one particle at another, predict where it goes and draw what happened in between. | scattering cross section Feynman diagram collider partial waves
+approximation scattering identical quantumfields feynman
+
+quantum-field-theory | Quantum Field Theory | Join quantum mechanics with relativity and compute what happens when particles are made. | QFT Feynman diagrams renormalization Standard Model gauge particle physics
+relativity identical pathintegral dirac quantumfields feynman renormalization gaugetheory
+
+statistical-physics | Statistical Physics | Predict heat, pressure and magnetism by counting what atoms could be doing. | entropy Boltzmann partition function Ising information
+probability heat shannon motion statmech
+
+# machines-and-flight
+learn-to-fly | Learn to Fly | Find out what holds a wing up, then plan, build and pilot an airplane. | aviation airplane pilot lift aerodynamics kite
+kite trig flight aircraft stealth +mustang
+
+rocket-science | Rocket Science | Leave the ground, land on the Moon and bring the rocket home. | space orbit Apollo NASA spacecraft launch
+calculus flight rocketry moon reuse +apollo13
+
+mechanical-engineering | Mechanical Engineering | Draw a part, calculate its load, join it and find out why another one broke. | engineering stress gears bolts weld machine design
+blueprint mechanical joining damage
+
+build-a-car | Build a Car | Learn how an engine and a frame work, then put a vehicle together. | automobile engine vehicle welding mechanic garage
+blueprint mechanical joining engine buildcar
+
+robotics-path | Robots | Give a machine joints, a sense of balance and a program to steer by. | robotics automation control motor kinematics AI
+mechanical cpu robotics neural
+
+make-things-at-home | Make Things at Home | Build a generator, a speaker, a radio antenna and a clock that needs no battery. | DIY project hands on craft maker family weekend
+paperstack dynamo speaker antenna sunclock
+
+design-products | Design a Product | Test a rough idea with paper and scissors, then write it down so a factory could make it. | product design prototype engineering iteration manufacturing industrial
+iterate designdoc blueprint factory decisions
+
+manufacturing | How Things Are Made | Follow a part from a drawing through the machines and onto a truck. | factory production lean machining industry supply
+blueprint mechanical joining factory organize
+
+structures-and-disasters | When the Ground Shakes and the Wind Blows | Read the cracks a disaster leaves and learn what would have stood. | earthquake tornado hurricane building damage safety structure
+plates weather mechanical joining damage chase +kamchatka +tornado2021
+
+# computers-and-code
+models-of-computation | Models of Computation | Build a machine, test what it remembers and follow two routes to universal computation. | automata theory theoretical computer science finite state Turing Busy Beaver cellular automaton
+machines automata computability cellular
+
+how-computers-work | How Computers Work | Build a processor from switches, share it among programs and keep their data safe. | computer architecture CPU operating system memory storage transistor
+cpu os storage compiler +setun
+
+learn-rust | Learn Rust | Write your first safe program, make it fast and see what the compiler does with it. | programming language ownership borrow systems
+rust advrust rustc iced
+
+learn-to-program | Learn to Program | Find out how text becomes a running program, then write your own. | coding beginner software development first language
+cpu compiler rust iced
+
+compilers | Compilers | Follow a line of code down to its bytes. | parsing lexer code generation LLVM machine code language design
+logic cpu compiler rust advrust rustc
+
+websites | Make a Website | Put up a page, let it answer its readers and store what they send. | HTML CSS JavaScript web development design hosting
+internet website dynamicweb database logo +napster
+
+networks-and-security | Networks and Security | Send a message across the world and make sure that only one person can read it. | internet cryptography encryption hacking privacy protocol cybersecurity
+communication internet cipher random
+
+cryptography-path | Cryptography | Learn why a lock can be public, and what mathematics keeps the key secret. | encryption RSA public key security number theory
+proofs gaussian numtheory cipher random pnp
+
+run-linux | Run Your Own Linux | Learn what an operating system does, then install one piece by piece. | Gentoo kernel terminal server open source
+cpu os gentoo internet
+
+theory-of-computation | What Computers Cannot Do | Meet problems that no program can decide and others that may take forever. | computability complexity Turing P NP halting algorithm
+proofs logic ?automata ?computability pnp graphs coloring
+
+make-a-video-game | Make a Video Game | Plan a small world, draw it, then program it until somebody else can play. | game development gamedev Bevy Rust level design
+designdoc gamedesign perspective rust bevy
+
+computer-graphics | Computer Graphics | Turn a scene into numbers and the numbers into a picture. | 3D rendering raster ray tracing graphics image
+perspective color rendering vectors +photocraft
+
+databases-and-cloud | Data That Lasts | Keep a file for years and serve it to thousands of people without losing any of it. | database SQL cloud storage backend server SSD
+cpu storage internet database dynamicweb
+
+teach-online | Make Lessons for Others | Write a lesson that a reader can try out, then share it. | education teaching author contribute interactive writing
+contribute makelesson recall website
+
+telecommunications | Telecommunications | Carry a voice by wire, wave and light, and find out how much a channel can hold. | radio signal mobile phone fiber bandwidth information theory
+sound communication shannon antenna internet
+
+# life-and-earth
+biology-basics | Biology from the Cell Up | See how matter comes alive, how life changes and how living things depend on each other. | life science cell evolution ecosystem genetics
+matter cell evolution ecology +pepperedmoth
+
+immune-system | The Immune System | Follow an infection from the first cell to a lasting memory, and judge a vaccine trial. | immunology vaccine virus antibody health medicine disease
+cell immune immune2 datasci
+
+weather-path | Weather | Learn why clouds form and winds turn, and how a forecast is made. | meteorology storm clouds wind pressure tornado forecast
+weather flows forecast chase +tornado2021 +tornado2025
+
+climate-path | Climate Change | Follow heat and carbon through the air, the sea and living things. | global warming greenhouse carbon ocean environment
+weather flows forecast climate ecology
+
+fluid-dynamics | Fluid Dynamics | Watch air and water flow, from a stream around a post to the equations that describe it. | Navier-Stokes turbulence vortex flow aerodynamics
+fields surface weather flows pdes flight
+
+ecology-in-the-field | Ecology in the Field | Learn how an ecosystem holds together, then count the plants near your home. | nature plants fieldwork environment biodiversity survey
+evolution ecology survey mapping
+
+food-from-field-to-bread | From the Field to the Loaf | Keep a field fertile, then feed yeast and bake what it grew. | farming agriculture baking food soil yeast cooking
+ecology farming cell bread
+
+earthquakes | Earthquakes and Moving Continents | Locate an earthquake, watch plates travel and see what the shaking does to a town. | plate tectonics geology seismology tsunami volcano
+plates joining damage +kamchatka
+
+clean-water | Clean Water | Follow a pollutant out of a lake and learn what each step of treatment removes. | water treatment desalination environment pollution public health
+matter ecology water
+
+# society-and-money
+personal-money | Look After Your Money | Compare prices, understand a loan and begin to invest for the long run. | personal finance saving budget investing stocks retirement interest
+ratios unitprice economy market investing
+
+economics | Economics | Begin at a bakery that needs a loan and end with a market that nobody runs. | capitalism markets money trade strategy
+economy market gametheory farming factory +flashcrash
+
+start-a-business | Start a Business | Find out who needs what you make, tell them honestly and register the company. | entrepreneur startup company marketing selling LLC small business
+economy marketing business logo website
+
+government-and-elections | Government and Elections | See how votes become power, and what keeps power in its place. | democracy politics voting constitution civics populism
+vote checks populism +campaign1960
+
+media-literacy | Messages That Try to Move You | Take apart posters, ads, slogans and jokes that travel. | propaganda advertising misinformation meme persuasion news media
+argument propaganda marketing culture meme +campaign1960 +labubu
+
+culture-and-ideas | How Ideas Spread | Ask why one song becomes a hit and one word outlives an empire. | culture trends viral meme sociology networks
+culture meme etymology comedy +labubu
+
+creators-rights | Rights for Creators | Learn what you may copy, share and sell, then publish something of your own. | copyright license public domain music fair use publishing
+rights logo publish +napster
+
+ethics-in-public | Right, Wrong and Public Life | Argue about what is fair, then ask how a state should decide it. | ethics justice political philosophy morality citizenship
+argument ethics vote checks
+
+# art-and-stories
+draw-and-paint | Draw What You See | Give a flat page depth, then choose colors that hold together. | drawing art perspective color sketch illustration
+perspective color logo flags
+
+animation-path | Animation | Make a ball bounce on paper, then in a program. | animate cartoon motion flip book film
+perspective animation flipbook curves rendering
+
+write-stories | Write Stories | Give a character something to want, a world to want it in and a reason to laugh. | fiction writing novel creative worldbuilding plot comedy
+story worlds comedy conlang
+
+graphic-design | Graphic Design | Choose colors, shapes and symbols that say one thing clearly. | logo design flag typography branding visual
+color flags logo website +photocraft
+
+plan-a-project | Plan a Creative Project | Write a plan others can follow, test it early and finish it. | project management design document organize deadline productivity
+iterate designdoc organize discipline
+
+be-funny | Comedy | Take a joke apart, build a better one and send it into the world. | humor jokes standup meme funny
+story comedy culture meme
+
+# sound-and-music
+read-and-write-music | Read and Write Music | Read a part, harmonize a tune and feel a beat well enough to play against it. | music theory notation harmony composition rhythm chords
+rhythm music flute
+
+produce-a-song | Produce and Release a Song | Build a song on a computer and publish it under your own name. | music production FL Studio DAW beat recording
+rhythm flstudio music rights publish
+
+physics-of-music | The Physics of Music | Hear why a string, a pipe and a drum each sound like themselves. | acoustics sound waves instrument harmonics speaker organ
+sound speaker music flute +hammond
+
+strange-tunings | Music Beyond Twelve Notes | Divide the octave another way and use mathematics to choose how. | microtonal xenharmonic tuning temperament just intonation
+sound music xen vectors temperament
+
+# graph-theory
+graphs-and-algorithms | Graphs and Algorithms | Draw a problem as a network, then ask how fast a computer can solve it. | graph theory shortest path algorithm computer science network
+discrete graphs ?graphproblems coloring pnp
+
+graph-coloring | Coloring and Scheduling | Give clashing exams different hours, and learn how a computer looks for the fewest. | graph coloring chromatic number four color theorem timetable register allocation
+graphs coloring ?coloringalg pnp
+
+random-networks | Networks Made by Chance | Join strangers by lot and see when one group swallows the town. | random graphs Erdős Rényi giant component enumeration probabilistic method
+probability graphs ?graphenum ?randomgraphs
+
+unavoidable-patterns | Patterns Nobody Can Avoid | Find out how large a crowd must be before some order appears in it. | extremal Ramsey Turán combinatorics
+discrete graphs ?extremal ?randomgraphs +sunflower
+
+draw-networks | Draw a Network | Turn a tangle into a picture that people can read, on paper and on a doughnut. | graph drawing planar crossing layout visualization geometric topological
+graphs ?graphdrawing ?graphsurfaces ?geometricgraph
+
+networks-everywhere | Networks Everywhere | Find the same shape in roads, the internet, a food web and a rumor. | network science social internet ecology connections
+discrete graphs internet culture ecology
+
+# bar-exam
+become-a-california-lawyer | Become a Lawyer in California | See the whole way to a license, then learn to read a case and answer an essay. | law school bar exam attorney license
+californiabar readlaw baressay ?lawyerethics ?performancetest ?counselclient
+
+contract-law | Contracts | Decide when a promise binds, and what a court can do when it is broken. | contract agreement breach damages offer acceptance remedies
+readlaw baressay formcontract enforcecontract
+
+injury-law | Injuries and Torts | Decide who must pay for an accident, a faulty product or a false story. | torts negligence liability personal injury defamation products
+readlaw baressay ?negligence ?othertorts
+
+constitutional-law | Constitutional Law | Ask what each branch of government may do, and which rights stand in the way. | constitution civil rights due process equal protection free speech Congress president
+checks readlaw baressay ?powers ?civilrights
+
+family-and-estates | Families and Estates | Follow what a couple owns through a marriage, a divorce and a will. | community property wills trusts divorce inheritance family law
+readlaw baressay ownland ?communityproperty ?familylaw ?makewill ?trusts
+
+rehearse-the-bar-exam | Rehearse the Bar Exam | Plan your months of study, then practice each part of the exam. | bar prep study plan performance test multiple choice MBE essay practice
+californiabar ?barplan readlaw baressay ?performancetest ?barchoice ?mockbar
+
+criminal-law | Crime and the Accused | Prove each element of a crime, then test how the police found the proof. | criminal law procedure police evidence rights
+readlaw baressay provecrime accused ?admitevidence ?hearsay
+
+property-law | Land, Homes and Mortgages | Follow a piece of land as it is owned, shared, sold and borrowed against. | real estate property law deed landlord mortgage
+readlaw baressay ownland formcontract sellland
+
+going-to-court | Going to Court | Take a dispute from the first filing to the judgment. | civil procedure lawsuit litigation trial judge jury evidence
+readlaw baressay startlawsuit ?winlawsuit ?admitevidence ?hearsay
+
+law-for-business | Law for Business | Find out who answers for a company and what its promises are worth. | corporations partnership LLC agency employment contract
+readlaw baressay formcontract enforcecontract runbusiness ?employlaw
+
+read-the-law | Law for Citizens | Read what courts and legislatures write, and see who limits whom. | constitution legal civics statutes cases rights
+argument checks californiabar readlaw ?civilrights rights

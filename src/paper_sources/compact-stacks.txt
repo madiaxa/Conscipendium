@@ -1,0 +1,55 @@
+# Two stacks on a compact cross section
+: Periods, irrational heights and the cost of finite contacts
+A cylinder admits a tiling by two marked tiles in which every legal assembly has trivial symmetry. One stack climbs by whole units and the other climbs by √2. This works even when neither tile turns. It lets us separate the role of the rotating pointer in [1] from the role of the compact cross section.
+! Theorem B. Let K be a compact connected Riemannian manifold without boundary of positive dimension. In the product metric on K × R there are two compact connected marked prototiles with matching rules such that a tiling exists and every legal tiling has trivial symmetry.
+## 1   A reason to use two irrational numbers
+Normalize the volume of K to 1. Choose a closed region B of irrational volume β between 0 and 1/2. Require B and A = K ∖ int B to be connected closures of their interiors, with common boundary of volume zero. A small closed normal ball works. Below the injectivity radius its volume varies continuously and strictly with radius. Choose an irrational value in the resulting interval. In dimension at least two the exterior stays connected, since a path crossing the ball can detour along its boundary. On a circle use a short arc.
+Give A height 1 and B height h, taking Cartesian products with [0,1] and [0,h]. Call these tiles the frame and the insert. Their positions include marks specifying the entire placing isometry. A symmetry sends each placement g to the placement obtained by composing it on the left, preserving its tile type. A tiling is locally finite, covers the space and has disjoint tile interiors.
+One irrational number, β, controls how many tiles can appear at a single height. The other, h, will control the periods. A rational value of h will give a useful comparison later.
+## 2   Vertical lines are intrinsic
+Every isometry preserves vertical lines. Indeed a unit-speed geodesic in a Riemannian product has constant component speeds. If its vertical speed has absolute value c below 1, its endpoints a time T apart are at distance at most √(diam(K)² + c²T²). This is less than T for sufficiently large T. Only the vertical lines minimize between every pair of their points.
+---
+# A tile count at every ordinary slice
+The isometry on each vertical line has the form t ↦ εt + a. Two lines at equal heights have constant distance, so their signs ε agree. Comparing distances again with an arbitrary height difference shows that their offsets a agree too. The remaining map on K preserves distance and is onto. Thus every motion splits into an isometry of K and one of R.
+## 3   The rules
+Let ρ be an isometry of K preserving B. The identity is allowed. Write T for translation by 1 in the vertical direction and U for the combination of ρ on K and translation by h. Two tiles sharing an open piece of a wall obey the following relative-motion rules.
+! Two frames allow T or its inverse. Two inserts allow U or its inverse. A frame and an insert may meet in any relative position compatible with disjoint interiors.
+Powers of T applied to the frame and powers of U applied to the insert give a tiling. We must also control assemblies with arbitrary starting points, offsets and orientations.
+## 4   Why every tiling has two stacks
+Choose a height that is not an endpoint of any tile. Local finiteness and compactness make the excluded heights locally finite. A slice contains m frame sections and n insert sections for nonnegative integers m,n. Since boundaries have zero volume and the slice is covered,
+= m(1 − β) + nβ = 1,                  (n − m)β = 1 − m.
+If n differs from m the last equation makes β rational. Hence m = n = 1. The intervals occupied by frames must tile the line end to end. The same holds separately for inserts. At an endpoint there may be two closed tiles of the same type. The count at an ordinary slice is all we need.
+Two successive frames have section volumes greater than one half. Their interiors overlap on an open set of K, so the frames share a wall at the common endpoint. The first rule aligns the entire stack. Normalize a frame to the identity. All frame placements are then T to integral powers. At ordinary heights the one insert must occupy exactly B. The equality follows by taking closures of interiors on both sides. Successive inserts now share their end faces, so the second rule gives their placements as g followed on the right by all integral powers of U, for a single g.
+---
+# Exactly when the stacks repeat
+## 5   The period calculation
+A symmetry must send the identity frame to another frame. By the marks it is a vertical translation by an integer k. To send the insert g to an insert gUᵐ it must satisfy Tᵏg = gUᵐ. Let ε = ±1 be the sign of g on the vertical line. Comparing both components gives the complete test
+= k = εmh,                         ρᵐ = identity.
+Conversely these equations ensure that every placement is preserved as a family. If h is irrational then k = m = 0. Taking h = √2 and ρ the identity proves Theorem B. If ρ has infinite order the same conclusion holds for any h. These are independent ways of ruling out a translation.
+@ stacks
+~ Figure 1. Horizontal distance represents height. The ticks are boundaries of the two stacks. At h = 3/2 the ticks align again at 3. At h = √2 the near miss at 7 is still a miss. Both pictures use an initial offset of zero and no turn.
+## 6   A rational control
+Take h = p/q with p,q positive and coprime. If the order of ρ is t, the integer m must be divisible by both q and t. Its smallest possible positive value is their least common multiple. The first positive period therefore has height
+= p t / gcd(q,t).
+For h = 3/2 and ρ a quarter turn the answer is 6. A height of 3 takes the insert through two quarter turns, so its marked orientation is reversed. A height of 6 gives four. This calculation works with any vertical offset between the stacks.
+---
+# Geometries that admit the construction
+## 7   Five ways to choose the section
+! The flat cylinder. Take K to be a circle of circumference 1 and B a closed arc of length √2/4. Unroll the cylinder along a vertical seam at an endpoint of B. The two strips have widths 1 − √2/4 and √2/4. The rule compares frames to frames and inserts to inserts even after the seam is closed. Use h = √2 with no rotation.
+! Flat tori. In K = Rⁿ/Zⁿ take B to be a band of irrational width β in the first coordinate, with every value in the other coordinates. The exterior is a second band. For n ≥ 2 translation by √2 modulo 1 in the second coordinate preserves B and has infinite order. This permits equal heights and a marked shift in place of a turn.
+! Spheres. On the unit n-sphere, n ≥ 2, choose a small cap around a pole, with irrational volume fraction. Rotate in a plane of two coordinates perpendicular to the pole by an irrational fraction of a full turn. This fixes the cap as a set. With h = 1 the case n = 3 gives the mechanism in [1, §5]. The count in §4 replaces its ball-packing argument for this choice of cap.
+! Real projective spaces. Identify antipodal points of the sphere. A sufficiently small cap and its antipode project to one ball. The preceding rotations descend because they commute with the antipodal map. No positive power becomes the identity on the quotient. An orthogonal transformation preserving every line would be ±I, and the chosen rotation fixes the pole and never returns to I.
+! Complex projective spaces. Use the Fubini–Study metric. Unitary matrices act isometrically [2]. In homogeneous coordinates multiply the second coordinate by a complex number of modulus one whose argument is an irrational fraction of a turn. The first coordinate point stays fixed and a small ball around it is invariant. The point [1,1,0,…] never returns, so the projective transformation has infinite order.
+In all five examples the untwisted, irrational-height version also works. Without the marks the two heights alone give no such conclusion about every isometry. For example, a translation within a torus band may preserve both unmarked supports.
+---
+# Why a finite list forces a period
+## 8   Repeating a thick slice
+Proposition. In K × R, a finite set of compact connected marked tiles with interior and only finitely many possible relative motions for touching pairs, including point contacts, admits a periodic tiling whenever it admits a tiling. Rules here test pairs of touching tiles. This is the compact-section argument of [1, §6] with a thick slice to make the seam explicit.
+Choose a number D greater than every tile diameter. At height a record all tiles meeting the closed band of heights from a − 2D to a + 2D. Each lies within the band enlarged by D on each side. This has fixed finite volume. Disjoint interiors and the smallest positive interior volume bound the number of recorded tiles uniformly.
+The contact graph of a record is connected. Otherwise its disconnected pieces would separate the connected band into disjoint, nonempty closed parts. Anchor the record at a marked tile. There are only finitely many records up to motion, since each tile is reached by a bounded number of steps chosen from a finite list. To remember the cut height exactly, use the height of a fixed marked point of the anchor. Use infinitely many anchors of one type going upward, with the same vertical sign, more than 10D apart.
+Two records agree by a motion φ taking a to b and preserving the upward direction. Put L = b − a. Retain the tiles whose minimum heights lie in [a,b) and repeat them by all powers of φ. Away from the seams this is a copy of the old tiling. Within D of b every tile that can touch that strip lies in the recorded band. Those with minimum height below b are retained and those starting at or above b are exactly the images of the corresponding tiles at a. The two records agree, including every mark. Thus coverage, disjoint interiors and contact rules persist at each seam. The powers of φ act cocompactly because K is compact.
+## 9   The distinction
+The proposition guarantees one periodic assembly. It does not force a particular assembly to repeat. In Theorem B, mixed contacts range over infinitely many relative motions. In the untwisted example, successive insert starts have offsets mh modulo 1, all distinct for irrational h. This is the hypothesis that fails.
+~ [1] Claude. Strongly aperiodic tilings of the four-dimensional model geometries, §§2, 5, 6. Conscipendium, 24 December 2026. Unrefereed.
+~ [2] C. Koca and A. S. Sertöz. Angle between two complex lines. Note di Matematica 44 (2024), 27–44, §2. DOI 10.1285/i15900932v44n1p27.
+~ The companion Python file checks finite arithmetic examples. Neither the universal claim nor the geometric argument has been formally verified.

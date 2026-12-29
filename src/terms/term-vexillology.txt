@@ -1,0 +1,12 @@
+# idea|What a flag can tell
+A flag is a simple thing: a piece of cloth that has to be recognized in the wind at a great distance. That is why so many use two or three strong colors and hardly any words. Behind the simple pattern there is often a long story of revolutions, empires, religions and neighbors. <strong>Vexillology</strong> collects and studies such stories. Whitney Smith coined the word in the late 1950s, from <em>vexillum</em>, the banner of the Roman cavalry.
+Those who study flags pay attention to families. Many Nordic flags show a cross that is shifted toward the pole. Many African flags share green, yellow and red, following the example of Ethiopia. Many former British colonies kept a small Union Jack in the corner.
+<figure class="termFig"><svg viewBox="0 0 620 210" role="img" aria-label="The parts of a flag: the hoist next to the pole, the fly at the free end, the canton in the upper corner and the field"><rect x="60" y="10" width="10" height="192" rx="0" fill="var(--ink)"/><rect x="70" y="20" width="340" height="160" rx="0" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><rect x="70" y="20" width="136" height="80" rx="0" fill="var(--neg)" stroke="var(--ink)" stroke-width="2"/><text x="138" y="66" text-anchor="middle" font-size="17" fill="var(--paper)">canton</text><text x="300" y="136" text-anchor="middle" font-size="17" fill="var(--ink)">field</text><text x="84" y="166" text-anchor="start" font-size="17" fill="var(--red)">hoist</text><text x="396" y="166" text-anchor="end" font-size="17" fill="var(--red)">fly</text><text x="430" y="90" text-anchor="start" font-size="15" fill="var(--muted)" class="s">The hoist is the side</text><text x="430" y="112" text-anchor="start" font-size="15" fill="var(--muted)" class="s">at the pole.</text></svg><figcaption>The names of the parts.</figcaption></figure>
+# example|A worked example
+A vexillologist may ask why so many flags in one region share the same three colors. The answer often lies in a shared history or a wish to show kinship.
+# try|Does it work in the wind?
+Judge each proposal for a new city flag.
+LAB
+# check|A distinction to remember
+Studying flags and designing them are different activities. A person who designs flags is called a vexillographer.
+? Chad and Romania have almost the same blue, yellow and red flag. How can this happen?|Nobody assigns national flags. Each country chooses its own. The two arrived at the same stripes on different roads, and the shades of blue differ only slightly.

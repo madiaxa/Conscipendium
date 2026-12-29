@@ -1,0 +1,43 @@
+# counting|Counting choices|choose|Decide whether order counts and whether repeats are allowed again|Count poker hands > probability
+How many subsets with 3 elements|1|calculate|1=Ordered triples are counted.
+In how many ways can 5|2|calculate|2=The coins are treated as different.|Place the coins in a row and set two dividers.
+Which identity says that a subset|2|explain|1=The symmetry of the binomial coefficients is named.
+A committee is chosen from a|2|design|Only the pair 8 and 3 is looked for by multiplying the two numbers.
+Of 40 students, 25 take art,|1|calculate|1=The students who take both are subtracted twice.
+How many permutations of 4 objects|2|calculate|1=Only the cyclic orders of length 4 are counted.
+One hundred people drop their names|3|recall|1=The probability is believed to vanish for many people.
+From 1 to 200 there are|2|calculate|The multiples of 35 are not subtracted.
+Count the ways to choose 3|2|calculate|The third number is divided by 6 to get the last one, which is not even a whole number.
+The letters of the word BANANA|2|calculate|The equal letters are treated as different, which gives 720.
+Among the numbers from 1 to|3|calculate|The numbers divisible by all three primes are not subtracted again at the end.|Count the multiples of 2, 3, 5, then of 6, 10, 15, then of 30.
+# recurrences|Recurrences and generating functions|recurrences|Solve a recurrence with two starting values again|Find a generating function for partitions
+Which formula solves aₙ = 5aₙ₋₁|2|calculate|1=Only the recurrence is checked and not the starting value 0.
+A word of length n uses|2|explain|1=The rule against two A in a row is ignored.
+What is the coefficient of x³|1|calculate|1=The factor 2 is multiplied by 3 and not raised to the third power.
+Which generating function counts the ways|2|apply|1=The two geometric series are added and not multiplied.
+A tiling of a strip of|1|calculate|The sequence is started with 1, 1, which gives 13.
+The characteristic equation of aₙ =|3|calculate|For a double root the factor n is left out.
+In the product (1 + x|2|interpret|The largest exponents are multiplied.
+Prove by induction that every postage|2|explain|Only one starting value is checked, although the step jumps by 3.
+A tower of rings needs 2ⁿ|1|calculate|The limit 100 is divided by 2 for each ring only a few times, or 127 is taken for less than 100.
+# graphs|Graphs, walks and trees|graphs|Count edges with the degrees again|Plan a round trip through every edge of a street map
+A graph has 7 vertices, each|1|calculate|1=Each edge is counted at both of its ends.
+Which cycle is a bipartite graph?|1|apply|1=The number of colors is believed not to depend on the length.
+Five workers each know at least|2|judge|1=The equal numbers of workers and machines are believed to be enough.
+A connected graph has exactly two|1|recall|1=The condition for a closed walk is not separated from that for an open one.
+In which graphs is there a|2|apply|A graph with vertices of odd degree is accepted because it is connected.
+You want to draw this figure|2|interpret|A corner with an even number of lines is chosen.
+A connected graph has 20 vertices|1|recall|1=One edge fewer than vertices is believed to allow a cycle.
+How many trees are there on|2|recall|1=The exponent n − 2 is remembered as 2 for every n.
+Match each graph with its number|2|calculate|The number of edges is taken for the number of spanning trees.
+Which lists can be the degrees|2|judge|An even sum is believed to be enough.
+A tree has three vertices of|3|calculate|Each vertex of degree 3 is believed to bring three leaves.|Write the sum of the degrees in two ways.
+The complete bipartite graph with parts|1|calculate|The numbers of vertices are added.
+Prove that every graph has an|2|explain|The number of all vertices is claimed to be even.
+# planar|Plane graphs and colorings|coloring|Count vertices, edges and faces again|Show that the graph of three houses and three wells is not planar
+A connected planar drawing has 10|1|calculate|1=The outer region is not counted.|Use V − E + F = 2.
+Why is the complete graph with|2|explain|1=An odd cycle is believed to prevent a plane drawing.
+Sort these graphs by chromatic number.|2|apply|The 5-cycle with a center is believed to need only three colors.
+Put the steps in order to|2|explain|The tree is counted before the cycles are removed.
+A connected plane drawing has only|3|calculate|Each edge is counted for only one face.|Combine 3F = 2E with Euler’s formula.
+Corners get the colors 1, 2|1|interpret|A corner with only one colored neighbor is believed to be stuck.

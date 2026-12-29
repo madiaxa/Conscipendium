@@ -1,0 +1,37 @@
+# amplitudes|Amplitudes and interference|slits|Turn the arrows of the two slits again|Sum the amplitudes of all paths > pathintegral
+An event can happen in two|1|calculate|1=The probabilities of the two ways are added, although nothing records the way.
+Behind two slits, each slit|2|calculate|1=The probabilities are added and not the amplitudes.
+Two amplitudes of equal length|2|design|Half of the largest probability is taken for half of the largest length.
+A particle can reach a detector|2|calculate|The probabilities 0.36 and 0.09 are added and subtracted.
+Electrons pass two slits one|3|explain|The stripes are believed to need several electrons that push each other.
+# states|States and probabilities|states|Find the probabilities of a state with complex coefficients again|Describe a state that is only partly known > openquantum
+A state is (∣1⟩ + 2i∣2⟩)/√5.|1|calculate|1=The size of the coefficient is not squared.
+You multiply the state of a|1|explain|1=A common factor of the whole state is confused with a relative phase.
+An energy measurement gives|2|explain|1=The measurement is believed to separate states that have the same energy.
+The state (3∣1⟩ − 4∣2⟩)/5 is|1|calculate|The coefficients themselves are taken for the probabilities.
+A system is in the state N(2∣1⟩|1|calculate|The coefficients are added with their signs and factors of i before squaring.
+A system is in the state (∣1⟩|2|calculate|The factor i is dropped, which would give certainty.
+# observables|Observables and measurements|operators|Work out an average from a matrix again|Find the measurements that a density matrix allows > entanglement
+A spin points along a direction|2|calculate|3=The cosine of the half angle is not squared.
+An observable has only the|1|calculate|1=The average itself is read as a probability.
+You want to predict the results|2|apply|The phases are given to the eigenvectors of the observable and not to those of the Hamiltonian.
+A spin ½ points along a direction|2|calculate|The whole angle is used in cos², as for polarized light.
+An observable has the matrix|2|calculate|The numbers on the diagonal are taken for the possible results.|Results are eigenvalues. Their sum is 3 and their product is −4.
+A beam of 1,000 atoms with|2|explain|The atoms are believed to keep their spin up along z while x is measured.
+# uncertainty|Commutators and uncertainty|commutators|Multiply the spin matrices in both orders again|Find the limits of measurements with rigor > quantumrigor
+Two observables A and B commute.|2|explain|1=The existence of common states is taken to mean that every state is one.
+What does the uncertainty relation|2|explain|1=The relation is read as a statement about clumsy instruments.
+Which pairs of observables|2|apply|Kinetic energy and momentum are believed to disturb each other like place and momentum.
+From [X, P] = iħ follows [X,|2|calculate|The order in the circle x, y, z is ignored, so the minus sign is lost.
+An electron is confined so|2|calculate|The factor ½ in the relation is left out, or h is used for ħ.
+# evolution|Change with time|evolution|Follow the phases of two energies again|Let the Hamiltonian change slowly > approximation#adiabatic
+A system is in a single eigenstate|1|explain|1=A changing phase is believed to be a changing average.
+A state is an equal superposition of two energies 2|1|calculate|1=The period is believed to grow with the energy difference.
+A spin stands at 90° to a constant|2|explain|1=A spin is believed to turn toward the field like a compass needle.
+A drive is far from resonance|2|interpret|1=Waiting longer is believed to help although the drive is off resonance.
+A pulse would flip a spin for|2|explain|1=Checking is believed to speed the change up or to have no effect.
+In the Heisenberg picture,|2|recall|1=The commutator is confused with a count of possible results.
+The drive is exactly on resonance|2|design|The full flip is chosen, which takes twice as long.
+A state is an equal superposition of two energies that|1|calculate|ħ is used for h, which gives the time for one radian.
+A drive turns a two-level system|1|calculate|The ratio is formed without squares.
+A pulse turns a spin from up|3|calculate|The whole angle of 18° is used in the cosine and not half of it.|What is the chance of up after a turn of 18°? Each check starts again from up.

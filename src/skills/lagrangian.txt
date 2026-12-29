@@ -1,0 +1,34 @@
+# lagrange|Lagrangians and the action|coordinates|Follow the pendulum and the turning hoop again|Sum over all paths and not only the stationary one > pathintegral
+A ball is thrown up and caught|1|explain|1=The principle is confused with a principle of least energy.
+A bead slides without friction|2|explain|1=A force that is missing from the equation is believed to be zero.
+A bead sits at the bottom of|3|calculate|1=Any rotation is believed to push the bead away from the bottom.|Expand the effective potential for small angles and look at the sign of the quadratic term.
+A bead slides on a vertical|2|design|The balance is looked for at the angle itself and not at its cosine.
+A stone of mass m falls straight|1|calculate|The potential energy is added, which gives the energy and not the Lagrangian.
+A pendulum of length r swings|2|calculate|The length is lost, because the coordinate is an angle and not a distance.|Find ∂L/∂θ′ and ∂L/∂θ separately.
+Two weights of 3 kg and 1 kg|2|calculate|Only the difference of the masses is used for the inertia.
+# noether|Symmetry and conservation|noether|Match each symmetry with its conserved quantity again|Find what a symmetry allows a particle to be > relativity#groups
+The Lagrangian of a system|2|apply|1=The velocity is believed to be conserved and not the momentum that belongs to it.
+Which symmetry of a closed|1|recall|1=The symmetries behind energy and momentum change places.
+A particle moves in the plane|2|apply|A potential that depends on x is believed to break every symmetry.
+Each quantity generates a transformation|2|recall|A quantity is believed to generate a shift of itself.
+A particle moves in space with|2|apply|All three components of the angular momentum are believed to be conserved because the potential looks round.|Which shifts and turns leave x² + y² unchanged?
+# hamilton|The Hamiltonian form|hamiltonian|Turn one Lagrangian into a Hamiltonian by hand again|Turn the Hamiltonian into an operator > wavemech
+A particle with charge Q moves|2|recall|1=The canonical momentum is always believed to be mass times velocity.
+For H = p²/(2m) + V(q), what|1|recall|2=The minus sign of the second equation is lost.
+A beam of particles passes|2|explain|1=Squeezing the beam is believed to calm its momenta too.
+A particle has L = ½ m (x′)²|1|calculate|The potential energy keeps the minus sign that it has in the Lagrangian.
+A free particle in special|3|calculate|The inner derivative of the root is forgotten.|Apply the chain rule to the root.
+These curves show the motion|2|interpret|The closed curves are taken for full turns because they look like circles.|What is the angular velocity at the moment when a swing reverses?
+# poisson|Poisson brackets and canonical changes|poisson|Calculate the bracket of position and momentum again|Replace the bracket by a commutator > amplitudes
+A quantity f(q, p) does not|1|recall|1=A quantity is believed to be conserved if its bracket with the position is zero.
+Which function generates rotations|2|calculate|2=The square of the distance is taken for the generator, because rotations keep it.
+Which changes of variables|2|calculate|Exchanging position and momentum is believed to need no minus sign.
+With {f, g} = ∂f/∂x ∂g/∂p −|1|calculate|The bracket is taken for an ordinary product, which gives x²p.
+For H = p²/(2m) + b x⁴, the|2|calculate|The sign of the bracket {p, x} = −1 is lost.
+The length of a swinging pendulum|3|calculate|The energy is believed to stay the same because there is no friction.|Which area in phase space stays fixed when a system changes slowly?
+# fields|Hamilton–Jacobi theory and fields|hamiltonjacobi|Differentiate the action of a free particle again|Quantize the field > quantumfields
+S(q, t) is the action along|2|recall|1=The derivatives with respect to place and time change places.
+A field in one dimension has|2|calculate|The two terms are added without squaring the wave number or taking the root.
+A free particle of mass m leaves|2|calculate|The derivative of 1/t is given as 1/t² without the change of sign.
+A string has the Lagrangian|2|calculate|The square root is forgotten, which gives 10,000 m/s.
+A mechanical system has a list|3|explain|The position x is believed to be the coordinate that changes with time, as for a particle.

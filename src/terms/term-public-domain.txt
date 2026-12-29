@@ -1,0 +1,13 @@
+# idea|What belongs to everyone
+When a copyright ends, nobody inherits the work. It passes to everybody. You may print <em>Hamlet</em>, put it on a stage in space suits or sell it on mugs, and you need not ask or pay anyone. Works that no copyright controls are in the <strong>public domain</strong>.
+A work can get there in several ways. Its time may have run out. In many countries that happens 70 years after the death of the author. It may never have been protected, like bare facts or, in the United States, most works made by the federal government. Or the author may have given up the rights, where the law allows this.
+Versions have a life of their own. The melody by Mozart is free. The recording from last year is not.
+# example|A worked example
+The plays of Shakespeare are in the public domain. You may print them, film them or rewrite them. A new translation or a recording made last year is a separate work and can have its own protection.
+# try|How long does it last?
+Many countries count 70 years from the end of the year in which the author died. Predict from which year on a work becomes free.
+LAB
+This is one common rule and not legal advice. The United States uses other rules for older works.
+# check|A distinction to remember
+Being easy to find online does not put a work in the public domain. The rules on time differ between countries, so a work can be free in one place and protected in another. A license that permits many uses is also different, because the owner still holds the rights.
+? You find a photograph on the internet without a name or a copyright sign. May you use it on a poster?|Not for that reason alone. Protection usually begins by itself when a photo is made, with or without a sign. Look for its source and its license.

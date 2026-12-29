@@ -1,0 +1,30 @@
+# source|Common law or Article 2|source|Sort the six deals by governing law again|Apply the predominant purpose test to a deal with equal parts
+A retired teacher sells her piano to a neighbor for $900. Neither has ever traded in pianos. Which law governs the sale?|2|apply|1=Article 2 is believed to cover merchants only.
+A contract to landscape a garden for $12,000 includes $4,000 of plants. The parties disagree about a changed term. Which fact best supports applying the common law?|2|judge|1=Any goods in a mixed contract are believed to bring in Article 2.
+# offer|Offers and their end|offer|Go through the ways in which an offer ends again|Find the reason why an offer cannot be revoked
+Which statement is an offer?|2|interpret|3=Every price statement is taken for an offer.
+A dealer in tractors signs a note: “This price is good for 30 days.” The farmer pays nothing for the promise. On day 10 the dealer revokes. What is the effect?|2|apply|1=The common law rule on options is applied to a merchant’s sale of goods.
+A merchant signs a written promise to hold an offer to sell goods open for six months. Nobody pays for it. Under Article 2 the promise binds the merchant for at most [[#3]] months.|2|calculate|The stated time is believed to control.
+An owner offers a guide $500 to lead him up a mountain, payment only on reaching the top. Halfway up, the owner says, “I revoke.” What is the guide’s best argument?|3|judge|3=Part performance is believed to complete the acceptance.
+Match each event with its effect on an offer.|1|recall|Revocation and rejection are confused, though different people do them.
+# accept|Acceptance and forms|acceptance|Move the dates of the two letters again|Decide the terms after a conflict of forms > formcontract#transfer
+A seller’s offer arrives on 1 June. Under the mailbox rule, put these events in the order in which they take legal effect.|2|apply|The dates of posting are used for all messages.
+A buyer posts a rejection on Monday. She changes her mind and posts an acceptance on Tuesday. The rejection arrives on Wednesday and the acceptance on Thursday. Is there a contract?|2|apply|1=The dispatch rule is applied although a rejection was sent first.
+A caterer offers to cook a dinner for $2,000. The client answers, “Agreed, but with dessert included.” What is the client’s answer at common law?|2|apply|1=The rule of Article 2 is applied to services.
+A wholesaler accepts a shop’s order for lamps and adds, “Buyer waives all claims for defects.” The shop says nothing. Is the added term part of the contract?|3|judge|1=Every added term is believed to enter between merchants who stay silent.
+# consideration|Consideration and changes|consideration|Name the reason why each of three promises lacks consideration|Decide whether a raise for the same work is enforceable
+Sort the promises by whether they have consideration.|2|interpret|A good reason for a promise is taken for consideration.
+Halfway through a job, a roofer says that he will leave unless he gets $1,000 more. Nothing unexpected has happened. The owner agrees. What is the usual result at common law?|2|apply|1=Agreement alone is believed to bind.
+A mill and a bakery agree in good faith to raise the price of flour under an existing contract. The bakery gets nothing in return. Is the change binding under Article 2?|2|apply|1=The common law rule on existing duties is applied to goods.
+# reliance|Reliance and restitution|reliance|State the three parts of promissory estoppel from memory|Choose between a contract, estoppel and restitution in one problem
+An employer promises a retiring worker a pension “for your years of service.” She retires at once in reliance on it. The employer stops paying after a year. What is her strongest theory?|3|judge|2=Past service is treated as performance under an offer.
+A roofer repairs the wrong house by mistake. The owner is away and learns of it a month later. Why is restitution uncertain here?|2|apply|1=Restitution is believed to need a contract.
+# defenses|Defenses to formation|defenses|Match each defense with what must be shown|Argue who bore the risk of a mistake
+Which contracts are usually voidable and not void?|1|recall|Every defective contract is believed to be void.
+A collector buys a painting labeled “artist unknown” for $400. Both sides doubt who painted it. It turns out to be worth $90,000. Why will a claim of mutual mistake probably fail?|3|judge|2=The doubt that both sides had is overlooked.
+An adviser whom an elderly client trusts visits late at night, says that the papers must be signed at once and refuses to let the client call a daughter. Which defense fits best?|2|interpret|2=Pressure is confused with a wrong belief about facts.
+# writing|The statute of frauds|writing|Apply the one-year rule to three promises|Find every way around a missing writing in a sale of goods
+On 1 March 2027 a company promises by telephone to hire Dana for the month of June 2028. Why does the promise need a writing?|2|apply|1=The length of the job is counted in place of the time from the agreement.
+A toolmaker orally agrees to make 300 brackets, for $3,000, that fit only one customer’s machine. Half are finished when the customer cancels. Which exception helps the toolmaker?|2|apply|2=Any contact between businesses is taken for a confirmation.
+A signed note says, “Sold to Ray, my oak planks at $8 each.” The parties had orally agreed on 200 planks. What is the main weakness of the note as a writing for goods?|2|judge|1=Every term is believed to be required in the writing.
+By telephone, a homeowner agrees to sell her cottage to a cook for $150,000. Nothing is signed. The cook pays $20,000, moves in and builds a kitchen. The owner then refuses to transfer the cottage. Argue for each side whether the agreement can be enforced.|3|design|The missing writing is believed to end the matter.

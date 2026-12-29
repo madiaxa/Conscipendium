@@ -1,0 +1,47 @@
+# place|Place value|places|Regroup the bundles in the experiment again|Write numbers in base two > setun
+What is the value of|1|interpret|1=The places are counted from the left.
+A number is written 23|2|calculate|1=The digits are read as an ordinary number in base ten.
+In bundles of five and|2|calculate|A place without a bundle is left out, which gives 24.|How many groups of 25 fit into 54?
+Rounded to the nearest hundred,|2|calculate|The answer moves in the wrong direction when a digit is just below 5.|Look only at the digit to the right of the place you keep.
+# whole|Addition and multiplication|multiply|Cut the rectangle into parts again|Multiply expressions with letters > algebra#rearrange
+Which calculation gives the same|2|apply|The nearness of both numbers to 400 is not used, or one of the two steps is lost.
+A student calculated 604 −|2|judge|A loan from the hundreds is written down but not subtracted there.
+Which expression equals 8 ×|2|explain|1=The 8 is multiplied by the tens only.
+What is 2⁴ × 5?|1|calculate|1=2⁴ is taken to be 2 × 4.
+36 × 47 = [[#1692]].|2|calculate|Only the products 30 × 40 and 6 × 7 are added.|Split the rectangle into four parts.
+5,003 − 2,768 = [[#2235]].|1|calculate|The smaller digit is always taken from the larger one, which gives 3,235.|Count up from 2,768 to 3,000 first.
+# division|Division and primes|divide|Share the pieces and look at the remainder again|Calculate with remainders alone > numtheory
+Eggs are packed in boxes|2|apply|1=The remainder is dropped, and four eggs have no box.
+Why has 5 ÷ 0|2|explain|2=Division by zero is believed to give zero.
+Which of these numbers are|2|apply|51 and 91 look prime because no small factor is obvious.
+Divide 805 by 17. The|1|calculate|The remainder is written as a decimal digit.|How often does 17 fit into 80?
+The greatest common divisor of|2|calculate|The product of the numbers is given for the smallest common multiple.|Split both numbers into primes.
+# negative|Negative numbers|negative|Walk along the number line again|Read a sign as a direction > vectors
+What is −6 − (−9)?|1|calculate|1=Subtracting a negative number is treated like subtracting a positive one.
+A diver is at −18|1|apply|1=Rising is subtracted.
+What is (−5) × (−3)|2|calculate|1=The product of two negative numbers is given a minus sign.
+Put these numbers in order,|1|recall|−7 is placed after −2.5 because 7 is larger than 2.5.
+(−2)³ − (−12) ÷ 4|2|calculate|The minus sign is carried through although three factors share it.|Work out the sign first, then the size.
+# fractions|Comparing and adding fractions|fractions|Place the fractions on the line again|Compare shares with different wholes > ratios#shares
+Which number is closest to|2|judge|1=The numerators are added and the denominators ignored.
+What is 2/3 + 1/4?|1|calculate|1=Numerators and denominators are each added.
+Which fraction is the largest?|2|explain|A larger denominator is believed to make a fraction smaller, whatever the numerator.
+Sort these fractions by their|2|interpret|The numerators are compared without the denominators.
+Set the fraction so that|2|calculate|The denominators 2 and 3 are averaged, which gives 2/5.
+4 1/6 − 1 3/4|2|calculate|The whole numbers and the fractions are subtracted without regrouping.|Turn 4 1/6 into sixths.
+# products|Multiplying and dividing fractions|fractionproducts|Shade a part of a part again|Combine probabilities of independent events > probability
+How many pieces of 3/4|1|calculate|2=The length is multiplied by 3/4 instead of divided.
+Half of the students in|1|calculate|1=The two fractions are subtracted.
+(5/6) ÷ (10/9) in lowest|2|calculate|The first fraction is turned over instead of the second.|Multiply by the reciprocal of the second fraction.
+Explain without a rule for|2|explain|Dividing is believed to make a number smaller in every case.
+# decimals|Decimals and percent|decimals|Move the digits through the places again|Compare changes in percent > ratios#change
+Which list is ordered from|1|interpret|3=The digits after the point are read as whole numbers, so 35 beats 4.
+Which fraction has a decimal|3|apply|Only a denominator of 10 or 100 is believed to give a decimal that ends.
+Match each number with an|1|recall|0.05 is taken for one fifth.
+0.25 × 1.2 = [[#0.3]]|1|calculate|The places after the point are not counted together.|Multiply 25 by 12 first.
+15% of 260 is [[#39]].|2|calculate|The 15% is added to the new amount twice or taken from the wrong base.|Find 10% and half of it.
+# order|Order of operations|order|Compare the two orders of the same calculation again|Write a calculation as a tree > compiler
+What is 20 − 6|1|calculate|1=The addition is done before the subtraction, although both have the same rank.
+3 + 4² = [[#19]]|1|calculate|The square is applied to the whole sum in both cases.
+48 ÷ (2 + 2²)|2|calculate|The division is done after the subtraction, from left to right.|Begin inside the parentheses, then the power.
+Put the steps for 2|2|apply|The operations are done from left to right without regard to their rank.

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hausdorff dimension · Conscipendium</title>
+<meta name="description" content="The Hausdorff dimension measures how much space a set of points fills, even if it is too ragged to count as a line or a surface. It need not be a whole number.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-hausdorff.js"></script><meta name="dateCreated" content="2026-12-14"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-hausdorff">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#mathematics">Mathematics</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Hausdorff dimension</h1><div class="timing" data-minutes="5" data-words="437">5 min read · 437 words</div>
+<p class="lead">The Hausdorff dimension measures how much space a set of points fills, even if it is too ragged to count as a line or a surface. It need not be a whole number.</p>
+</section>
+<article>
+<section id="idea" data-name="Covering a shape with smaller and smaller pieces"><h2>Covering a shape with smaller and smaller pieces</h2>
+<p>How many small coins do you need to cover a line? Halve the size of the coins, and you need twice as many. For a square you need four times as many, because 4 = 2². For a solid block filled with small balls it is eight, 2³. The exponent is the dimension: 1, 2, 3.</p>
+<p>Now take a shape made by removing the middle third of a line, then the middle third of each remaining piece, and so on forever. Shrink the pieces that cover it to a third of their size. You need only twice as many, not three times. The exponent s must satisfy 3ˢ = 2, which gives s ≈ 0.63. The shape is more than scattered points and less than a line.</p>
+<p>The <strong>Hausdorff dimension</strong> makes this idea precise for every set. Cover the set with pieces of any small sizes, raise each diameter to the power s and add up. For large s the total can be made as close to zero as you like. For small s it grows without limit. The dimension is the value of s at which this changes.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A unit interval can be covered by n pieces of length 1/n. The sum n^(1−s) tends to zero above s = 1. Below 1, any cover with diameters at most δ has sum of diameters at least 1, hence s-cost at least δ^(s−1). That bound tends to infinity.</p>
+</section>
+<section id="try" data-name="Find the exponent that balances"><h2>Find the exponent that balances</h2>
+<p>The cover has pieces of a third of the size at each step. Predict at which s the total stays at 1 when the steps go on.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>One clever cover shows only that the dimension is not larger than some value. To show that it is not smaller, you must prove that <em>no</em> fine cover can do better. That is usually the hard part.</p>
+<p>A dimension that is not a whole number is typical of fractals, but it is not required. The border of the Mandelbrot set has dimension 2 and is no solid area.</p>
+<details><summary><span>A coastline needs 2.4 times as many pieces when the pieces are half as long. Estimate its dimension.</span></summary><p>Solve 2ˢ = 2.4. The exponent is log 2.4 / log 2 ≈ 1.26, between a smooth line and a surface.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="analyzing-fractals.html#similarity">Analyzing Fractals</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Hausdorff_dimension" aria-label="Hausdorff dimension on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#mathematics">Mathematics</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-14">14 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

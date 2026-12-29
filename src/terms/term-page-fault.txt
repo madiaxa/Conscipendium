@@ -1,0 +1,11 @@
+# idea|The page is not here yet
+A library catalog lists millions of books. Most stand in a cellar, not on the open shelves. When you ask for one from the cellar, the librarian says “one moment,” fetches it, puts it on a shelf and gives it to you. From then on it is at hand.
+A computer treats memory like this. It gives each program a large set of addresses, divided into <em>pages</em>, commonly 4,096 bytes. Not every page has a place in real memory. When a program touches one that has none, the processor cannot finish the instruction. It raises a <strong>page fault</strong> and calls the <a href="glossary-kernel.html" class="termLink">kernel</a>. The kernel finds a free place, brings the content if necessary and lets the program repeat the instruction. The program notices nothing, except perhaps a delay.
+# example|A worked example
+A program opens a large file by mapping it into memory. The first touch of each page causes a fault, the kernel reads that page from the disk and the program continues.
+# try|Touch the pages
+The program has six pages, but only three fit into memory. Touch them and predict when a fault occurs.
+LAB
+# check|A distinction to remember
+Despite its name, a page fault is often part of normal work. Only when the address does not belong to the program does the kernel treat it as an error and usually end the program.
+? A computer with too many open programs becomes extremely slow, and the disk works without a pause. What is happening?|The programs need more pages than fit into memory. Each touch throws out a page that will soon be needed again. This is called <em>thrashing</em>. More memory or fewer programs help.

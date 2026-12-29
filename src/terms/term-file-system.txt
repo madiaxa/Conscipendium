@@ -1,0 +1,11 @@
+# idea|The catalog of a library without shelves
+A drive knows nothing about letters or photos. It offers millions of numbered boxes of equal size, called <em>blocks</em>, and can fill or read box number 907. That is all. To find your letter again, someone must write down which boxes it is in and in which order.
+A <strong>file system</strong> is this bookkeeping. It keeps a record for each file with its name, its length, its dates and the list of its blocks. Folders are records too. They hold names and point to other records. The file system also keeps a list of the free blocks. When you open a letter, the program asks for it by name, and the file system turns the name into block numbers.
+# example|A worked example
+A letter of 9,000 bytes on a drive with blocks of 4,096 bytes needs three blocks. They might be numbers 51, 52 and 907. The file system records the name, the length and that list. The last block is only partly used.
+# try|Fill the blocks
+Blocks hold 4,096 bytes each. Predict how much space a file of 1 byte occupies.
+LAB
+# check|A distinction to remember
+Deleting a file usually removes the record and marks the blocks as free. The contents may stay until something else is written there. A full record book can also stop you from adding files while the drive still has room.
+? You move a film of 5 gigabytes to another folder on the same drive, and it takes no time at all. How is that possible?|The blocks stay where they are. Only the records of the two folders change. Moving it to a different drive means copying every block.

@@ -1,0 +1,115 @@
+# readings|Reading a clock and its rate|count|Separate a wrong setting from a wrong rate again|Judge the limits of an instrument > measurement
+Two clocks differ by exactly|1|judge|1=A constant difference is taken for a wrong rate.
+What is the resolution of a|1|recall|1=Resolution is confused with accuracy.
+A clock always runs exactly|1|apply|1=Accuracy and stability change places.
+What does synchronization mean|1|recall|1=Synchronization is believed to require clocks of one kind.
+A clock is 2 s ahead at the|1|calculate|2=The drift of all three days is added once more.
+Match each word with its question.|1|recall|Accuracy and stability change places.
+A clock is 3 seconds behind|2|calculate|The two errors are believed to cancel, so the clock seems to have a perfect rate.
+At a true time of 0 s a clock|2|calculate|The error of the first interval is subtracted only once, although it grows.
+You must find out how good|2|design|A single comparison is believed to be enough.
+The curves show how far four|2|interpret|The clock with the smallest offset is believed to be the best in every respect.
+# sky|Days, months and years|sky|Follow the Sun and a star for one day again|Study the motion of orbits > motion
+Why is a sidereal day about|2|explain|1=The Sun is believed to move faster than the stars.
+How long is a sidereal day|1|recall|2=The four minutes are added to the solar day.
+Why is the cycle of lunar phases|2|explain|1=The Moon is believed to slow down.
+By how much are twelve lunar|1|calculate|2=The difference is taken for a whole month.
+What is the equation of time?|2|recall|3=The equation of time is confused with time zones.
+By how many degrees does the|1|calculate|1=The hours of a day are taken for degrees.
+Match each unit with the motion|1|recall|The solar day and the sidereal day are exchanged.
+In one mean solar day of 24|2|calculate|The Earth is believed to turn by exactly 360° in a solar day.
+The Moon travels once around|2|calculate|The two periods are subtracted or averaged.|Subtract the number of rounds in one day.
+At your place the Sun reaches|2|calculate|The direction is reversed, because the Sun rises in the east.
+A navigator on the equator|1|calculate|An error of a minute is believed to be harmless at sea.
+# calendar|Calendars|sky|Count the leap days of four centuries again|Study other ways to count > arithmetic
+How many leap days does the|1|calculate|1=Every fourth year is counted, without the exceptions of the centuries.
+Was 1900 a leap year in the|1|apply|1=Every year that 4 divides is believed to be a leap year.
+The Gregorian calendar has|1|calculate|The three left out leap days are forgotten.
+Mark every leap year of the|1|apply|The year 2000 is believed to be an exception like 1900.
+The Julian calendar has a leap|2|calculate|A difference in the third decimal is believed to have no effect.
+Nineteen years of 365.2422|2|calculate|The Moon and the Sun are believed to have no common period at all.
+# flows|Water clocks and other flows|flows|Mark the levels of a water clock again|Follow the flow of water through pipes > water
+A cylindrical water clock drains|2|calculate|1=The level is believed to fall evenly.
+Ancient daylight was split|1|recall|2=The hours are believed always to have had the same length.
+Water leaves a tank through a small hole.|1|recall|1=The speed is believed to grow in proportion to the depth.
+A cylindrical tank drains through|2|calculate|1=The level is believed to fall evenly.
+Why are the marks on a cylindrical|1|explain|1=The temperature is believed to be the main cause.
+After three quarters of the|2|calculate|The level is believed to fall evenly, which gives one quarter.
+Water leaves a tank through a small hole 0.45|1|calculate|The square root or the factor 2 is left out.
+A cylindrical tank empties|1|calculate|The marks are believed to be 8 cm apart.
+A cylindrical tank has a cross|2|calculate|The speed at the start is used for the whole time, which gives half of the value.
+Someone wants a water clock|3|design|A cylinder that empties is believed to have even marks if the hole is small enough.
+In ancient Rome the daylight|1|calculate|The hours are believed always to have had the same length.
+# swing|Pendulums and balance wheels|oscillators|Choose the length of a pendulum again|Derive the period from the forces > motion
+For small swings, how does|1|recall|1=The period is believed to be proportional to the length.
+A pendulum is made four times|1|calculate|1=The square root is left out.
+How long is a pendulum with|1|calculate|3=The number of seconds is taken for the length.
+What happens to the period|2|recall|2=The period is believed not to depend on the angle at all.
+What replaces gravity in a|1|recall|3=The word balance is believed to mean a weight.
+A pendulum clock is carried up a|2|apply|1=Thin air is believed to matter more than gravity.
+Order these clocks from the|1|recall|A pendulum clock is believed to be better than a quartz watch.
+A pendulum of 1 m needs 2 seconds|1|design|Half the time is believed to need half the length.
+A simple pendulum is 0.80 m|1|calculate|The time for half a swing is given.
+A steel pendulum rod grows|2|calculate|The half from the square root is forgotten, which gives 10.4 s.
+A pendulum clock is carried up by|3|calculate|The effect on gravity is used for the period without the square root.|How does the period depend on the distance from the center of the Earth?
+The period of a pendulum grows|2|calculate|The period is believed not to depend on the angle at all.
+# quartz|Quartz clocks and stability|quartz|Turn parts per million into seconds again|Study sampling and digits > sound
+A clock runs fast by 20 parts|1|calculate|3=The powers of ten are handled wrongly.
+Why does the Allan deviation|3|explain|3=The deviation is believed to measure the temperature.
+Why do watch crystals vibrate|1|explain|1=The number is believed to be a technical limit.
+A clock gains 1 second a day.|1|calculate|1=One second a day is believed to be one part per million.
+What does the Allan deviation|2|recall|1=Stability is confused with accuracy.
+A quartz crystal in a watch|1|calculate|The number of halvings is guessed and not counted.
+A clock that is fast by 10|1|calculate|The parts per million are divided by 100 as if they were percent.
+A chain of circuits halves|1|calculate|The frequency is divided by the number of steps.
+A watch crystal is right at|2|calculate|The difference in temperature is not squared.
+The average rate of a clock|3|calculate|The standard deviation around the mean is calculated.|Write down the differences between neighbors first.
+Turn each error of the rate|1|calculate|A part per million is believed to be too small to notice in a year.
+# decay|Dating by decay|decay|Count half-lives backward again|Follow the nuclei that decay > nuclear
+A closed sample retains one|1|calculate|1=The divisor is taken for the number of half-lives.
+What stays constant in radioactive|1|recall|2=The number of decays is believed to stay constant.
+A sample has an eighth of its|1|calculate|1=The half-life is multiplied by 8.
+A rock lost some of its daughter|2|explain|1=A loss is believed to make the rock look older.
+You count 10,000 decays. How|1|calculate|3=The square root is handled wrongly.
+A sample keeps a quarter of|1|calculate|A quarter is believed to be reached after four half-lives.
+A bone contains 30% of the|2|calculate|The share is believed to fall in a straight line with time.
+A mineral contained no lead|3|calculate|The share of lead is taken for the share that is left, which gives one half-life.|How many uranium atoms were there at the start for each one that remains?
+You want to count decays with|2|calculate|The number is believed to grow in proportion to the accuracy.
+Which conditions must hold|2|judge|Decay is believed to depend on the temperature.
+# atomic|Atomic clocks and relativity|resonance|Steer an oscillator with cesium again|Derive the slowing of moving clocks > relativity
+What defines the SI second|1|recall|1=The second is believed to be tied to the Earth still.
+How many cycles of the cesium|1|recall|1=The number of the quartz crystal is given.
+Why was the second taken away|1|explain|1=A slow change of the day is believed to make it unmeasurable.
+How does an atomic clock use|2|explain|1=Atoms are believed to swing back and forth like a pendulum.
+What does a frequency comb|2|recall|2=The comb is taken for a single laser line.
+Two identical clocks sit one|2|calculate|2=Atomic clocks are believed to be free of the effect of gravity.
+A clock sits higher in a gravity|1|recall|1=Gravity is believed to speed clocks up.
+A clock moves fast past you.|1|recall|1=Motion is believed to speed clocks up.
+A frequency comb has lines|2|calculate|The offset is dropped, although it matters for a clock.
+Put the steps in the control|1|explain|The atoms are believed to send out the ticks themselves.
+In a fountain clock the atoms|2|calculate|A longer flight is believed to make the resonance wider.
+Because of weaker gravity a|1|calculate|The two effects are added.
+Near the ground a clock that|2|calculate|The effect is believed to appear only in space.
+A clock flies past you at 0.60|2|calculate|The time is multiplied by 1.25 and not divided by it.
+# civil|Civil time from many clocks|ensemble|Weigh several clocks again|Combine uncertain readings > measurement
+What does UT1 describe?|2|recall|1=UT1 is confused with atomic time.
+Terrestrial Time is realized|2|recall|The leap seconds of UTC are used in place of the fixed offset.
+Clock A has an uncertainty|2|calculate|1=The uncertainties are not squared.
+Why are leap seconds added|1|explain|3=Leap seconds are confused with leap days.
+Which clock should measure|1|apply|1=The wall clock is believed to run evenly at all times.
+A reads +2 ns with weight 4|1|calculate|The plain average of both readings is taken.
+What does an epoch give to|1|recall|1=The epoch is confused with the unit.
+A day is divided into 100,000|1|calculate|1=The two numbers are divided the wrong way around.
+Why store a long count as an|2|explain|1=Integers are believed to use no memory.
+Clock A has a standard uncertainty|2|calculate|The poorer clock is believed to make the mean worse than clock A alone.
+International Atomic Time (TAI)|2|calculate|The two differences are added.
+Unix time counts the seconds|1|calculate|The first of March is counted as day 60.
+A signed 32-bit number can|1|calculate|The sign bit is counted too, which gives 136 years.
+# network|Clocks in a network|network|Work out offset and delay again|Follow a message through the network > internet
+In a Network Time Protocol|2|calculate|3=Only one direction is used.
+In a network time exchange|2|calculate|1=The whole difference is given and not half of it.
+When is the usual offset estimate|1|explain|1=A short way is believed to be sufficient.
+A message leaves at 0 ms and|1|design|The whole round trip is added to the server’s time.
+Your clock shows 100 ms when|2|calculate|The time of the server between arrival and answer is counted as network delay.
+A request and its answer have|2|calculate|The whole delay is given for the largest error.
+You ask a time server eight|2|judge|All readings are believed to be equally good.

@@ -1,0 +1,23 @@
+# lattices|Lattices and special points|modular|Move a point to the fundamental domain again|Find all special points whose lattice has class number 1
+What do the points of the quotient SL₂(ℤ)|1|recall|1=Two spaces with an action of the modular group are confused.
+Into which point does τ = i/3 go|1|calculate|1=Every purely imaginary point is believed to be equivalent to i.
+The class number of an imaginary quadratic|2|recall|3=The degree over the quadratic field and over ℚ are believed to differ here.
+The point τ = 2 + i/2 is brought|1|calculate|The inverse of i/2 is given as i/2 again.
+The point τ = (5 +|2|calculate|The denominator is not made real.
+Match each lattice ℤ + ℤτ|1|apply|The half turn is not counted.
+# groups|Symmetric spaces and signatures|ball|Turn a signature into a dimension again|Describe the Shimura variety of a group with signature (2, 2)
+What is the complex dimension of the symmetric|1|calculate|1=The rank of the form is given.
+Match each group with the dimension of its|2|calculate|n² or the size is used in place of g(g + 1)/2.
+The symmetric space of a unitary|1|calculate|The numbers p and q are added.
+Let a Hermitian form on ℂ³|2|explain|A line is described by three coordinates without removing the common factor.
+# cohomology|Cohomology and Galois action|cohomology|Separate the two actions on cohomology again|Predict the degree and dimension of a representation for signature (1, 4)
+Why does the cohomology of a Shimura variety|2|explain|1=Hecke operators are believed to be scalars on the whole space.
+Which operators act on the ℓ-adic cohomology|2|apply|Complex conjugation is placed on the geometric side.
+For a unitary group of signature|2|apply|The real dimension 6 is taken for the middle degree.
+Two families of operators act on|2|explain|Commuting operators are believed to have the same eigenvalues.
+# padic|p-adic Hodge theory|polygons|Draw the Newton and the Hodge polygon again|List the possible slopes for a representation of dimension 3
+What are the Hodge–Tate weights|1|recall|1=Both weights are believed to be equal because the curve is one object.
+The Newton and Hodge polygons|2|recall|1=The positions of the two polygons are exchanged.
+An eigenform of weight 6 has at p|2|calculate|The product is taken to be p⁶.
+A crystalline representation of dimension 2|2|judge|The condition on the common endpoint is not tested.
+The representation of an eigenform of|2|calculate|The weight 4 of the form is taken for a Hodge–Tate weight.

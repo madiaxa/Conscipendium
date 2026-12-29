@@ -1,0 +1,38 @@
+# selection|Selection and its limits|limit|Watch what goes unnoticed in the ball game again|Explain a missed alarm at night > attention#commission
+About half the viewers of a|1|interpret|1=What is not noticed is believed not to have reached the eye.
+Some people notice their name in|2|interpret|1=The exception is believed to refute attention.
+In Posner’s cueing task, an arrow|2|design|1=The second kind of trial is believed only to add more data.
+What is covert attention?|1|recall|2=The word covert is understood as secret watching.
+Failing to see an obvious event|1|recall|The failure is confused with a defect of the eyes.
+Is attention pulled by the event|1|apply|Every quick look is believed to be a decision.
+In a cueing task the mean|2|calculate|Only the full difference of 70 ms is given.
+A driver on the phone, with|2|explain|Free hands are believed to mean free attention.
+# search|Visual search|search|Hunt for the upright red bar again with more items|Predict the slope for a new kind of target > attention#competition
+Search time stays flat when more|1|interpret|1=A flat line is believed to appear for any target.
+Why does a red bar among|1|explain|2=The bars are believed to be checked one by one.
+One mark differs from all the|1|apply|The letters are read one by one, although the odd mark differs in a single feature.
+In a search with one check|2|calculate|The same time is given for displays with and without a target.
+Is the search fast at every|1|apply|A bright color is believed to make every search fast.
+# brain|Attention in the brain|competition|Bias one neuron again|Test a cause in the brain and not only a link > attention#compare
+In a normalization model of attention,|2|calculate|1=The two responses are added.
+What makes a causal case that|3|judge|1=Activity during a task is believed to prove a cause.
+What did recordings show about sustained|2|recall|1=Attention is believed to be steady.
+Why is alternating between two written|2|explain|2=The brain is believed to do two demanding tasks at the same moment.
+In a normalization model, a neuron|2|calculate|The weights are applied without dividing by their sum.
+Switching between two tasks costs 0.8|2|calculate|The cost of switching is counted only once.
+A neuron answers two objects together|2|design|The stronger object alone is believed to set the response.
+# head|Attention in a network|machine|Steer the attention head again|Follow a needle in a longer haystack > attention#keep
+What does the key do in|2|recall|1=The key is confused with the value.
+Two items have equal scores. What|1|calculate|2=Equal scores are believed to matter by their size.
+In a softmax, one relevant item|3|calculate|2=The score is believed to have to equal the number of distractors.|Set the exponential of the score equal to 100.
+A word has a high attention|3|design|1=The weight is believed to be the influence itself.
+What is a context window?|1|recall|1=The term is confused with a window on the screen.
+Does a language model get tired|2|judge|2=A machine that does not tire is believed never to miss anything.
+An attention head computes its output|1|recall|The weights are believed to exist before the comparison.
+Match each part of an attention|1|recall|Key and value are confused.
+Two items have the softmax weights|1|calculate|Softmax weights are believed to be independent of each other.
+Two words compete for attention. The|2|design|Three times the weight is believed to need three times the score.
+One query is (1, 2). The|2|calculate|The longest key is believed to get the highest score.
+Two items have the scores ln|2|calculate|The value with the larger weight is passed on alone.
+A relevant word has a score|2|calculate|The weight is believed not to depend on the number of distractors.
+Is it true of human attention,|2|apply|The shared name is believed to prove a shared mechanism.

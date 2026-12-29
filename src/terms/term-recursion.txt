@@ -1,0 +1,13 @@
+# idea|A task that contains a smaller copy of itself
+How do you count the people in a queue when you can see only the person in front of you? Ask that person: “How many are you, up to the front?” They ask the next one in the same words. The first person in the queue has nobody to ask and says “one.” Each of the others adds one to the answer and passes it back.
+Nobody counted the whole queue. Each person solved the task by handing a smaller version of the same task to someone else. A method or a definition that uses itself in this way is <strong>recursion</strong>.
+It needs two parts. The <em>base case</em> is a version so small that it can be answered at once, like the first person. The <em>recursive step</em> leads every other version to a smaller one. If either is missing, the questions never come to an end.
+# example|A worked example
+The product 4 × 3 × 2 × 1 is written 4! and called the factorial of 4. It equals 4 × 3!, and 3! equals 3 × 2!, and so on down to 1! = 1. On the way back the results are 1, then 2 × 1 = 2, then 3 × 2 = 6, then 4 × 6 = 24.
+A folder on a disk is recursive too. It contains files and other folders, and each of those is a folder in the same sense.
+# try|The way down and the way back
+The rule is “triangle(n) = n + triangle(n − 1), and triangle(1) = 1.” How many additions does triangle(5) need? Decide, then move the slider.
+LAB
+# check|A distinction to remember
+Recursion is not the same as going around in circles. A circular definition such as “a hill is a small mountain, and a mountain is a large hill” never reaches the ground. A recursive one gets closer to its base case with every step. Many recursive methods can also be written as a loop, and the result is the same.
+? Someone writes f(n) = n × f(n − 1) and nothing else. What is f(3)?|It has no value. The rule asks for f(2), f(1), f(0), f(−1) and so on forever, because no base case stops it.

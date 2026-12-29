@@ -1,0 +1,12 @@
+# idea|From a score to a probability
+Will a student pass the exam? Every hour of study helps, so you might draw a straight line: 10% more for each hour. After 12 hours the line promises 120%, which is nonsense. A probability must stay between 0 and 1.
+<strong>Logistic regression</strong> solves this in two steps. First it adds up the clues, each multiplied by a weight, to a <em>score</em> that may be any number. Then it sends the score through an S-shaped curve. A very low score gives almost 0, a score of zero gives 50%, and a very high score gives almost 1.
+The score has a meaning of its own. It is the logarithm of the <em>odds</em>, the chance of yes divided by the chance of no. Computers find the weights by trying to make the known outcomes as probable as possible.
+# example|A worked example
+A score of 0 gives a probability of 50%. A score of 2 gives about 88%.
+# try|Bend the line
+The dots are students who failed (bottom) or passed (top). Move the curve until it fits.
+LAB
+# check|A distinction to remember
+Despite its name it is mostly used to choose between classes. A weight multiplies the odds and is not added to the probability.
+? A weight for “contains the word <em>prize</em>” is 0.7. What does it do to the odds that a message is spam?|It multiplies them by e⁰·⁷ ≈ 2. Odds of 1 to 4 become 1 to 2, and the probability rises from 20% to 33%.

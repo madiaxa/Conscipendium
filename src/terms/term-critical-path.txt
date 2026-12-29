@@ -1,0 +1,12 @@
+# idea|The chain that decides the end
+You cook dinner. The rice takes 20 minutes, the sauce 35, and the table can be set while both cook. How long until you eat? Not the sum of everything, because some tasks run side by side. What counts is the longest chain of tasks in which each has to wait for the one before. This chain is the <strong>critical path</strong>.
+Every task on it has no room for delay. If the sauce takes ten minutes longer, dinner is ten minutes later. Tasks off the path have some spare time, called <em>slack</em> or <em>float</em>. The rice could start 15 minutes later and nobody would notice.
+To find the path, go through the tasks in order. Each one can begin when the last of its predecessors ends. The task that ends last closes the critical path, and you follow it back.
+# example|A worked example
+Painting takes 3 days and wiring takes 5. Both can start at once, and moving in takes 2 days after both. The critical path is wiring and moving, 7 days.
+# try|Move the critical path
+Painting and wiring start together, and moving in needs both. Predict what happens to the finish when painting takes 4 days, and then 6.
+LAB
+# check|A distinction to remember
+Critical does not mean most important or most difficult. It means that a delay here delays the end. Finishing the painting a day sooner changes nothing.
+? You may pay to shorten one task by a day. Which one should you choose?|One on the critical path, and only if no second path is equally long. If two paths tie, shortening one of them changes nothing.

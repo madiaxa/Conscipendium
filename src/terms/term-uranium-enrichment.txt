@@ -1,0 +1,13 @@
+# idea|Sorting twins by weight
+Natural uranium is a mixture. Of 1,000 atoms, 993 are uranium-238 and only 7 are uranium-235, the kind that slow neutrons split easily. Most power reactors need 30 to 50 of them per 1,000. So the share must be raised. This is <strong>uranium enrichment</strong>.
+Chemistry cannot help, because both kinds behave almost identically. The only handle is weight, a difference of about one percent. The uranium is turned into a gas, and the gas is spun in tall cylinders faster than the speed of sound. The heavier molecules crowd a little more toward the wall. What is taken from the middle is slightly richer. One such <em>centrifuge</em> achieves little, so thousands are connected in a row and side by side.
+The same plants could go on to 90%, which weapons use. That is why international inspectors watch them closely.
+# example|A worked example
+Fuel for most power reactors has between 3 and 5% uranium-235. Of 1,000 atoms in such fuel, between 30 and 50 are of the kind that slow neutrons split.
+# try|How much effort at each stage?
+The effort is counted in separative work. Predict how much of the way to 90% is done at 5%.
+LAB
+The curve starts with natural uranium and leaves 0.3% in the remainder.
+# check|A distinction to remember
+The first step is the hardest. Much of the total work has been done by the time the uranium reaches 5%.
+? What is <em>depleted</em> uranium?|What is left over after enrichment, with only 0.2 or 0.3% uranium-235. It is a dense, weakly radioactive metal and piles up in large amounts.

@@ -1,0 +1,46 @@
+# fractions|Fractions as shares|shares|Compare the shares of the two rooms again|Divide a share of a share > arithmetic#fractionproducts
+Which change preserves the value|1|explain|1=Adding the same number to both terms is believed to keep the value.
+A field is split into|2|judge|1=The share of the plots is taken for the share of the land.
+Of 56 puzzle pieces, 21|1|calculate|The fraction is shortened by a factor that divides only one of its terms.
+A path runs for a|1|calculate|The denominators are added along with the numerators.
+Mara spends 1/4 of her|2|calculate|The fraction of the rest is taken from the whole.|How much is left after the first part?
+# percent|Percent and change|change|Follow the same change from two starting values again|Judge a risk that doubled > datasci
+Which decimal equals 0.6%?|1|calculate|1=The percent sign is removed by moving the decimal point one place.
+A box holds exactly 24|2|apply|Any percentage is believed to be possible for a small number of whole things.
+A garden has 45 square|1|calculate|The part is divided by the remainder and not by the whole.
+Fill exactly 35% of the|1|calculate|35% is read as 35 spaces, or as 3 or 5 of the 20.
+A town opens its first|2|judge|2=A start from zero is treated as a start from one hundred percent.
+Two schools each raise attendance|2|explain|2=Equal gains in percentage points are believed to be equal relative gains.
+A rate rises from 40%|2|calculate|Percentage points and percent are treated as the same thing.
+A price rises by 20%|2|calculate|The two percentages are added, which gives 50%.|Turn each change into a factor.
+# reverse|Finding the starting amount|reverse|Undo the price reduction again|Solve for an unknown start with a formula > algebra#rearrange
+A reservoir loses a quarter|2|calculate|1=The same fraction is added back, although the base has become smaller.
+After a 30% reduction a|2|calculate|The 30% is taken from the reduced amount and added.
+Find the first faulty step|2|judge|Adding the same percentage is believed to undo the reduction.
+A bill of $150 includes|3|calculate|The tax is subtracted as 25% of the final price.|The price with tax is 125% of the price before tax.
+# ratio|Ratios between parts|ratios|Mix the parts in the experiment again|Read a ratio as a slope > trig#similar
+In a basket of pears|1|interpret|1=A ratio of two parts is taken for a share of the whole.
+For every two square tiles|1|apply|1=The same number is added to both parts.
+A collection of 72 red|2|calculate|The total is divided by one of the parts and not by the sum of the parts.|How many buttons make one full group?
+A bag holds red and|3|calculate|The two ratios are joined without a common number for the shared part.|Scale both ratios so that the number of blue marbles agrees.
+# rates|Rates and units|rates|Convert the speed with its units again|Carry units through a physical formula > motion
+A pump delivers 2.5 liters|1|apply|1=A conversion to hours is added although no hours are asked for.
+A boat travels 18 kilometers|2|calculate|1=The hour of rest is left out of the time.
+Traveling at 72 kilometers per|2|calculate|The factor 3.6 is multiplied where it should be divided.|Write 72 kilometers as meters and one hour as seconds.
+Match each rate with its|2|apply|A rate and its reciprocal are treated as the same number.
+One tap fills a tub|2|calculate|The times of the two taps are averaged or added.|What part of the tub does each tap fill in one minute?
+# proportional|Proportional prediction|scaling|Move the total along the line again|Test a line against fresh data > algebra#checkingmodels
+Which billing rule makes a|2|judge|1=A steady price per hour is believed to be enough even with a booking charge.
+Which condition is needed for|2|explain|Twice as many workers are believed to halve the time in every case.
+A shop charges $18 per|2|calculate|The order fee is left out of the average.
+A steady pump delivers 18|1|calculate|The 4 extra minutes are added to the liters.
+# pooling|Weighted averages|pooling|Combine the two shows by their audiences again|Weigh evidence by its uncertainty > measurement
+Which quantities should weight class|2|explain|1=The numbers of passes are used as weights, which counts the result twice.
+A courier travels at 10|2|explain|1=Equal distances are believed to make a simple average right.
+One machine produces 2 faulty|2|calculate|The two percentages 4 and 5.2 are averaged without their weights.
+A cyclist rides up a|3|calculate|The two speeds are averaged, which gives 45 km/h.|Choose a distance and work out both times.
+# scale|Scale and dimension|dimensions|Enlarge the stage in the experiment again|Find out why large animals need thick legs > shapes#scaling
+A square banner is enlarged|1|recall|1=Area is believed to grow with the same factor as length.
+A rectangular model doubles in|2|apply|The volume is believed to double when two edges double.
+On a plan at 1|1|calculate|The centimeters are not converted to meters.
+On a map at 1|2|calculate|The scale for lengths is used for the area.|Square the scale factor before you use it.

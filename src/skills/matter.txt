@@ -1,0 +1,108 @@
+# atoms|Atoms, isotopes and ions|identity|Build another ion from its three counts|Weigh the elements made in stars > stars
+Why did large deflections of|1|explain|2=The experiment is believed to have counted neutrons, which were not known.
+How many neutrons and electrons|2|calculate|2=A negative charge is taken for missing electrons.
+What does the law of multiple|2|recall|3=Multiple proportions are believed to compare electron counts.
+What decides which element|1|recall|2=The element is believed to depend on the number of neutrons.
+A neutral atom loses two electrons.|1|explain|1=Losing electrons is believed to give a negative charge.
+An atom of carbon-14 has [[#6]]|1|calculate|The mass number is taken for the number of neutrons.
+A sulfur ion S²⁻ with Z = 16|1|calculate|Two electrons are taken away and not added.
+Build an ion of magnesium with|1|design|The charge is set by changing the number of protons.
+In one oxide of carbon, 1.00|1|interpret|The masses are compared with carbon and not with each other.
+Chlorine consists of 75.8%|2|calculate|The plain average of the two masses is taken.
+# quanta|Light and orbitals|light|Match each jump of the electron with a color again|Solve the hydrogen atom > spin#hydrogen
+Which transition in hydrogen|2|apply|3=A larger jump is believed to give a longer wave.
+Why does hydrogen emit only|1|explain|1=The colors are believed to come from the state of matter.
+A photon has twice the energy|1|calculate|1=Energy and wavelength are believed to grow together.
+Which pair of principal and|1|apply|1=The orbital number is allowed to equal n.
+What does an orbital describe?|1|explain|1=An electron is believed to circle on a path.
+How many radial nodes does|2|recall|2=The number of nodes is taken to be n.
+A photon of green light has|1|calculate|The energy is multiplied by the wavelength.
+The levels of hydrogen are|2|calculate|The difference is formed from n and not from 1/n².
+Mark every set of quantum numbers|2|apply|Negative values of m are believed to be forbidden.
+# configuration|Electron configurations|fill|Fill the subshells of one more element|Follow the exclusion principle into quantum theory > identical#pauli
+Why does a d subshell have|1|explain|1=The two directions of the spin are forgotten.
+How many unpaired electrons|2|apply|1=The four electrons in 2p are believed to form two pairs.
+How many electrons fit into|1|calculate|1=The rule of eight electrons is used for every shell.
+What is the configuration of|3|apply|1=The electrons are removed from 3d before 4s.
+How do electrons spread over|1|recall|1=The first orbital is believed to be completed before the next begins.
+Put these subshells in the|2|recall|3d is placed before 4s because its shell number is smaller.
+A p subshell has 3 orbitals|1|calculate|Each orbital is believed to hold a single electron.
+Give the number of unpaired|2|apply|An even number of electrons is believed to be fully paired.
+Order these atoms by the energy|2|apply|A larger atomic number is believed to mean a looser outer electron within a period.
+# bonds|Chemical bonds and Lewis structures|bonding|Draw the electrons of one more ion|Follow electrons through a whole metal > manybody
+Why is a salt usually a much|2|explain|1=The ions are believed to form only on melting.
+What is the bond order of O₂|2|calculate|1=The difference is not divided by 2.
+What mainly holds the solid|1|apply|Quartz is believed to be made of ions, because it is hard.
+What does resonance in nitrate|2|explain|1=One of the drawings is taken for the real molecule.
+How many valence electrons|1|calculate|1=The electrons of the inner shell are counted too.
+The nitrogen in NH₄⁺ has the|2|calculate|The four bonds are believed to use up five electrons.
+The molecule N₂ has 8 bonding|1|calculate|Removing one electron is believed to lower the bond order by 1.
+In a Lewis structure of ozone,|2|calculate|All electrons of a bond are counted for one atom.
+# shape|Molecular shape and forces|geometry|Turn the molecule and add its bond dipoles again|Follow the forces between molecules in water > water
+Which comparison explains why|2|explain|1=A polar bond is believed to make every molecule polar.
+What is the bond angle in methane?|1|recall|1=The bonds are believed to stand at right angles, as in a flat drawing.
+Is the molecule polar?|2|apply|A molecule with polar bonds is always called polar.
+Why can ethanol molecules donate|2|explain|1=Hydrogen on carbon is believed to form equally strong hydrogen bonds.
+What is separated when water|1|explain|1=Boiling is believed to split the molecules.
+Why does pentane boil at a|2|explain|3=Equal formulas are believed to allow different masses.
+Match each molecule with the|2|apply|NH₃ is believed to be flat because it has three bonds, like BF₃.
+Order these substances by their|2|apply|The heavier molecule is believed to boil at the higher temperature in every case.
+# amounts|Amounts of substance|amount|Turn a mass into a number of particles again|Use the mole for a gas > heat
+How much solute is in 200 mL|1|calculate|1=The concentration is divided by the volume.
+How many particles are in one|1|recall|1=The charge of the electron is confused with the constant of Avogadro.
+What is the mass of 2 mol of|1|calculate|1=The mass of one mole is given.
+10.0 mL of a 0.200 M solution|1|calculate|The volume of water added is believed to be the final volume.
+A sample of 9.0 g of water,|1|calculate|The mass is multiplied by the molar mass.
+A tank of 10.0 L holds 0.50|1|calculate|The temperature is inserted in degrees Celsius.
+A compound contains 40.0% carbon,|2|calculate|The percentages by mass are read as numbers of atoms.|Take 100 g, so that each percentage becomes a mass in grams.
+# reactions|Equations and yields|balance|Balance one more equation with whole numbers|Dose a reaction in a water plant > water
+What are the smallest whole-number|1|calculate|2=Coefficients that are not the smallest are accepted.
+For N₂ + 3H₂ → 2NH₃, how much|2|calculate|1=The other reactant is believed to set the limit.
+Which coefficients balance|1|calculate|1=The atoms of oxygen are not counted on both sides.
+Why may you not change a formula|1|explain|1=The rule is believed to be one of style.
+2 mol N₂ and 3 mol H₂ react|2|calculate|1=The substance with the smaller amount is believed to be the limit.
+Balance the equation for burning methane.|1|calculate|The oxygen in both products is not added.
+A reaction could give 40 g|1|calculate|The loss is given and not the yield.
+Balance the reaction N₂ + 3|2|design|The coefficients of the equation are entered without the factor for six molecules.
+Balance the equation for burning propane.|1|calculate|Oxygen is balanced before carbon and hydrogen and is not checked again.
+When limestone is heated, CaCO₃|2|calculate|One gram is believed to give one gram.
+Aluminum reacts with an excess|2|calculate|The ratio 3/2 is turned upside down or left out.
+# energy|Energy and direction of reactions|energy|Compare heat and entropy at two temperatures again|Follow entropy through an engine > heat
+A change has ΔH = +20 kJ/mol|2|calculate|3=The enthalpy is left out of ΔG = ΔH − TΔS.
+A solution warms as two substances|1|interpret|1=A warm solution is believed to have taken up energy.
+Burning carbon to CO₂ gives|2|calculate|The two values are added.|Write CO₂ as the common end of two ways.
+A reaction in a cup warms 100|1|calculate|The mass or the change of temperature is left out.
+For a decomposition ΔH = +178|2|calculate|Kilojoules and joules are not converted.
+For paper in air at room temperature|2|explain|A negative ΔG is believed to mean a fast reaction.
+# kinetics|Speed of reactions|kinetics|Read the order from two experiments again|Follow growth and decay with calculus > odes
+At fixed B, doubling A quadruples|1|calculate|1=The factor of the rate is taken for the order.
+The rate becomes 8 times as|1|calculate|1=The factor of the rate is taken for the order.
+A first-order reaction has|1|calculate|2=After two half-lives nothing is believed to be left.
+The curve shows the energy|1|interpret|A catalyst is believed to lower the energy of the products.
+The initial rate of a reaction|2|interpret|The orders are read from the coefficients of the equation.|Compare two experiments in which only one concentration changes.
+A reaction has the activation|3|calculate|The rate is believed to grow in proportion to the temperature, by 3%.|Use the Arrhenius equation for both temperatures and divide.
+# equilibrium|Chemical equilibrium|equilibrium|Let the two rates become equal again|Find equilibrium from the counting of states > statmech
+An ideal A ⇌ B mixture has|2|calculate|2=Equilibrium is believed to mean equal concentrations.
+What changes when both rate|2|explain|1=Faster reactions are believed to give more product.
+What happens at equilibrium?|1|explain|1=Equilibrium is believed to be a standstill.
+For H₂ + I₂ ⇌ 2 HI the equilibrium|3|calculate|The change of HI is believed to be x and not 2x.|Both sides of the equation for K are perfect squares.
+The reaction N₂ + 3 H₂ ⇌ 2|2|apply|A catalyst is believed to shift the equilibrium.
+# acids|Acids, bases and buffers|acids|Follow the titration through the half-way point again|Control the pH of drinking water > water
+How does hydronium activity|1|calculate|1=The scale of pH is believed to be linear.
+At what point in a weak monoprotic|2|recall|1=The half-way point is confused with the end point.
+What is the pH of 0.001 M HCl?|1|calculate|2=The pOH is given for the pH.
+What does a buffer do?|1|explain|2=A buffer is believed to make everything neutral.
+Match each pH with a common|1|recall|Coffee is believed to be basic because it tastes bitter.
+At 25 °C a solution with pH|1|calculate|The pOH is believed to equal the pH.
+Acetic acid has Kₐ = 1.8 ×|2|calculate|A weak acid is believed to split completely.
+50 mL of 0.10 M HCl are mixed|2|calculate|The new volume of 90 mL is forgotten.
+A buffer contains acetic acid|1|calculate|The ratio itself is added, or acid and base are exchanged.
+A weak acid is titrated with|2|interpret|The middle of the steep part is taken for the point of equal amounts.|How much base is needed to turn all of the acid? How much for half?
+# redox|Redox reactions and cells|redox|Follow the electrons through the zinc and copper cell again|Store energy in a battery > power
+A cell transfers 0.20 mol electrons|2|calculate|1=Each copper ion is believed to need one electron.
+What happens at the anode of|1|recall|1=The names of the electrodes are exchanged.
+Which electrode does it describe|1|recall|The names of the electrodes are exchanged.
+The oxidation number of manganese|1|calculate|The charge of the ion is left out, which gives 8 for both.
+The standard potentials are|3|calculate|The two potentials are added with their signs, which gives −0.42 V.
+A current of 2.00 A flows for|2|calculate|One electron is counted for each copper ion, which gives 1.27 g.
+A battery has the voltage 1.50|2|calculate|The lamp is believed to receive the full 1.50 V.

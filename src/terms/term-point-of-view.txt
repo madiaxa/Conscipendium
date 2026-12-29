@@ -1,0 +1,12 @@
+# idea|Where does the camera stand?
+A door slams. <em>I jumped up and ran into the hall.</em> Or: <em>Marta jumped up. Upstairs, Paul was already regretting it.</em> It is the same event. In the first version we sit inside one head and must wait, with the narrator, to learn who slammed the door. In the second we float above the house and see into two rooms.
+The position from which a story is told is its <strong>point of view</strong>. The common choices are first person (<em>I</em>), third person close to one character (<em>she</em>, but only her thoughts) and all-knowing third person, where the narrator can enter any mind. Second person (<em>you</em>) is rare and strange.
+The choice is about information. It decides what the reader can know, when, and whom to trust.
+# example|A worked example
+“I heard the key turn” keeps us inside one person. “She heard the key turn, and he hoped she had not” enters two minds.
+# try|Who can know this?
+Decide from which position each sentence is told.
+LAB
+# check|A distinction to remember
+First and third person are only the grammar. The more important choice is whose knowledge limits the telling. A story in the third person can stay as close to one mind as a diary.
+? You want to hide from the reader that the narrator is the thief. Which point of view makes this hardest, and why is it often tried anyway?|First person. The narrator knows the truth and must keep silent about it without lying clumsily. When it works, the surprise is great. See <a href="glossary-unreliable-narrator.html" class="termLink">unreliable narrator</a>.

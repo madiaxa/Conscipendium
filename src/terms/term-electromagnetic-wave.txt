@@ -1,0 +1,11 @@
+# idea|Two fields that keep each other going
+Shake a magnet, and you make a changing magnetic field. A changing magnetic field creates an electric field around it. A changing electric field, in turn, creates a magnetic one. Once started, the two go on producing each other and move away from the place where they began. This traveling disturbance is an <strong>electromagnetic wave</strong>.
+In empty space all of them travel at the same speed, about 300,000 km each second. What distinguishes them is the <em>wavelength</em>, the distance from crest to crest. Radio waves can be meters or kilometers long. Shorter ones warm your food or show your bones. In between lies a narrow band that our eyes can detect, and we call it light. Speed equals wavelength times frequency, so a short wave has a high frequency.
+# example|A worked example
+A radio wave of 100 MHz is 3 m long. Green light has a frequency about five million times as high and a wavelength of about 0.0005 mm. Both are the same kind of wave.
+# try|Slide along the spectrum
+Each step makes the wave ten times shorter. Predict how many steps lie between an FM radio wave and visible light.
+LAB
+# check|A distinction to remember
+It needs no material to travel through. That is why sunlight and radio from spacecraft reach the Earth across empty space.
+? A spacecraft near Mars sends a radio message and flashes a lamp at the same moment. Which signal arrives first?|They arrive together. Both are electromagnetic waves, and in empty space all of them have the same speed.

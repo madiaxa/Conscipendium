@@ -1,0 +1,147 @@
+# series|The series and the Euler product|euler|Multiply out a few factors of the Euler product again|Find the Euler product of the sum over μ(n) > numtheory#characters
+For which real numbers s does|1|recall|2=The harmonic series at s = 1 is believed to converge.
+What is the exact value of|1|recall|1=The sum over the odd squares is remembered in its place.
+Which fact turns the sum over|1|explain|2=The infinitude of the integers is confused with unique factorization.
+What is the probability that two|2|apply|1=The complement is formed wrongly from ζ(2) − 1.
+Match each input with the value|1|recall|The value at 0 is believed to be infinite, because the sum of ones diverges.
+The sum of 1/n² over all odd|2|calculate|The odd terms are believed to make up exactly half of the sum.
+The factor of the Euler product|1|calculate|The factor is given as 1 − 1/9, without taking the reciprocal.
+Two randomly chosen large whole numbers|2|calculate|The probability 1/5 for one number is not squared.
+Which identities hold for Re s|3|apply|ζ(s)² is confused with ζ(2s).|The coefficient of 1/nˢ in a product is a sum over the divisors of n.
+Derive from the Euler product and|2|explain|The infinitude of the primes is assumed when the product is written down.
+Turn on the numbers n whose|2|apply|Numbers that contain a further prime, such as 10 or 14, are included because they are even.
+The energy radiated by a hot|2|recall|The continued value is taken for the sum of the cubes.
+Compute the partial sums of ζ(2)|1|calculate|The squares are added before the reciprocal is taken.
+The sum of 1/n² over all numbers|2|calculate|The two geometric series are added and not multiplied.
+For s = 2 + it|2|explain|The arrows are believed to be able to point back to 0 for some t.
+# continuation|Continuation and the functional equation|mirror|Follow a point and its mirror image again|Compute ζ(−3) from ζ(4)
+In 1/nˢ with s = σ|1|explain|1=Real and imaginary part change their roles.
+What does the statement ζ(−1) =|1|interpret|1=A continued value is taken for the limit of partial sums.
+What kind of singularity does ζ(s)|1|recall|1=The order of the pole is believed to be 2.
+The functional equation relates ζ(s) to|1|recall|3=The mirror is placed at 1 and not at 1/2.
+Which identity, obtained from Poisson summation,|2|recall|1=The Euler product is taken for the source of the symmetry.
+For an odd primitive Dirichlet character|3|apply|2=The trivial zeros of ζ are carried over to an odd character.
+For Z(s) = π^(−s/2)Γ(s/2)ζ(s), the pole|2|calculate|1=The residue is given without the factor 1/2.
+The term 1/4ˢ at s =|2|calculate|The imaginary part is believed to change the length of the term.
+For Re s > 0 the|2|calculate|The factor is taken to be 1 − 2⁻¹ in place of 1 − 2.
+The functional equation gives ζ(1 − 2k) = −B/(2k), where B is the Bernoulli number with index 2k. With B₄|2|calculate|The division by 2k is left out, which gives 1/30.
+Give the mirror point 1 −|1|calculate|The imaginary part is believed to stay, as in a mirror image across the critical line.
+The theta function ϑ(u) = ∑|2|calculate|The value of u itself is used in place of its square root.
+Explain why ζ(−1) = −1/12 does|2|explain|The equation is read as a statement about partial sums.
+A zero is supposed to lie|1|interpret|The point is moved to the critical line itself.
+Near s = 1, ζ(s) =|2|calculate|The pole is believed to make every value near 1 infinite.
+The functional equation gives ζ(1 − 2k) = −B/(2k), where B is the Bernoulli number with index 2k. With B₆|2|calculate|The division by 2k is forgotten, which gives −1/42.
+# zeros|Zeros and the Riemann hypothesis|zeros|Place zeros on the plane again|Study what an off-line zero would do to the primes > zeta#whyhalf
+Where are the trivial zeros of|1|recall|1=All negative integers are named, and the odd ones are not zeros.
+How can a computation prove that|3|explain|1=Checking finitely many points is believed to cover a whole region.
+Where can zeros of the zeta|2|apply|−3 is counted among the trivial zeros.
+If the Riemann hypothesis holds, how|2|recall|1=The exponent 1/3 from another error term is remembered.
+H is the harmonic number 1|2|recall|1=Every deep statement about primes is taken to be the prime number theorem.
+Which statements are equivalent to the|3|judge|Consequences and older theorems are believed to be equivalent to the hypothesis.
+The drawing shows the complex plane|1|interpret|A trivial zero is chosen as a nontrivial one.
+A polynomial in s has real|2|apply|1=A zero off the line is believed to push its partner onto the line.
+If ζ had a zero at|1|apply|Only one of the two symmetries is used.
+The number of nontrivial zeros with|3|calculate|The logarithm is taken of T itself.|First compute T/2π.
+What has been proved without assuming|3|judge|A fixed zero-free strip is believed to be classical, although the known regions narrow with the height.
+The table lists properties of points|2|interpret|The value −1/2 at 0 is doubted, because the sum of ones diverges.
+Near height T the average gap|2|calculate|The logarithm is taken of T and not of T/2π, which gives 0.91.
+A computer has checked that the|2|judge|A very large number of examples is taken for a proof.
+# primes|Primes and the explicit formula|primes|Add waves from more zeros again|Estimate how a zero changes the count of primes
+In the explicit formula for ψ(x),|2|interpret|1=A zero is believed to add only a constant.
+Which statement about the zeros of|2|recall|1=The prime number theorem is believed to need the full Riemann hypothesis.
+Chebyshev’s function ψ adds ln p|1|calculate|Only the primes themselves are counted and not their powers.
+Compute Chebyshev’s function ψ in the|2|calculate|Factors are added only at primes, so 4 and 8 leave N unchanged.
+A pair of zeros 1/2 ±|3|calculate|The wave is believed to repeat at equal steps of x.|Exponentiate the step in ln x.
+ln x at x = 10⁶|1|calculate|The common logarithm 6 is used, which gives 166,667.
+If ∣ψ(x) − x∣ ≤ Cx^0.7|2|interpret|The exponent is linked with 1 minus the real part of the zero.
+Suppose the absolute error in ψ(x)|2|calculate|1=The exponent −1 from x^(−s−1) is counted, but its sign or that of 0.03 is lost.
+The curve is a wave from|1|interpret|The trough is taken for the end of a period.
+Von Mangoldt’s function Λ(n) is ln|2|calculate|Λ(4) is taken to be ln 4 or 0.
+Is the statement about π(x), the|2|judge|Legendre’s conjecture is confused with Bertrand’s postulate.
+# lfunctions|Dirichlet L-functions|lfunctions|Evaluate a character at a few numbers again|Prove that a value L(1, χ) is not zero > numtheory#ideals
+What does the generalized Riemann hypothesis|1|recall|1=Simplicity of zeros is confused with their position.
+Which inequality is the key to|2|recall|1=A true but weaker inequality is believed to be enough.
+What does the Pólya–Vinogradov inequality bound?|2|recall|3=The bound on a character sum is confused with a count of primes.
+How is the proof extended from|3|apply|1=The wrong character is replaced.
+The inequality 3 + 4 cos|2|calculate|cos 2φ is replaced by 2 cos φ.
+The character χ₄ modulo 4 is|1|calculate|The even terms 1/2 and 1/4 are included, although χ₄ is 0 there.
+Let χ₀ be the principal character|3|apply|All L-functions are believed to have a pole at 1.
+Let χ be the character modulo|2|calculate|The sign of χ(2) is ignored, which gives 2.
+Complete the table of the character|2|calculate|χ is believed to be additive, so that χ(4) would be 2i.
+# gaussian|The Gaussian zeta function|gaussianzeta|Compare the two factors of the Gaussian zeta function again|Recover a prime of norm 29 from the counts > gaussian#zetafunction
+The Gaussian zeta function factors as|1|recall|2=The series over the norms that occur is taken without the factor ζ(s).
+Which Gaussian primes are zeros of|2|apply|1=A number that is prime is believed to be a zero of the zeta function.
+Why is no zero of the|2|explain|2=An unproved claim about the imaginary parts is used.
+What is the order of the|2|apply|1=Both factors are believed to vanish at every negative integer.
+Which of these numbers are zeros|2|apply|Only the zeros of the factor ζ(s) are counted.
+Sort these Gaussian integers by whether|1|apply|The positive number 3 is counted because −3 is a zero.
+Why can the Dedekind zeta function|2|explain|1=The original series are believed to have different domains.
+The function π^(−s)Γ(s)G(s) has residue 1/4|2|calculate|1=The factor π⁻ˢΓ(s) at s = 1 is ignored.
+The Gaussian ideal counts at norms|3|calculate|1=Only one of the two Euler factors is removed.
+How many Gaussian prime elements have|2|calculate|1=The associates are not counted separately.
+Let G be the Dedekind zeta|3|calculate|1=The sign of the residue of Γ at −1 is lost.
+Multiply ζ(s) and L(s, χ₄) =|2|calculate|The coefficients at n are multiplied, and not summed over all divisors.
+The Gaussian zeta function has the|1|calculate|The two values are added, which gives 0.
+# landau|Landau’s lemma and one-sided bounds|landau|Follow the first singularity on the real axis again|Find a transform whose first singularity is not a pole
+Why can an upper bound for|3|explain|1=A lower bound is believed to follow by a change of sign.
+Put the steps of Landau’s one-sided|2|explain|The nonnegative difference is formed after the transform.
+A function g on [0, ∞)|3|recall|3=A singularity at some complex point is believed to be enough.
+Cauchy’s estimate bounds the j-th derivative|3|explain|1=Poles are blamed, although theta functions have none.
+In the one-sided criterion, why must|3|explain|1=The zeros of ζ are believed to lie on the real segment.
+The integral of x^0.4 · x^(−s−1)|2|calculate|The shift by 1 from x^(−s−1) is added to the exponent.
+A function g on [1, ∞)|3|explain|Absence of real singularities is believed to say nothing about complex ones, or to say so for every g.
+# finite|Curves over finite fields|finite|Count the points of a small curve again|Compare the roots for a curve of genus 2 > varieties#points
+An elliptic curve modulo the prime|2|recall|1=The trace is believed to be positive.
+What role does high multiplicity play|3|explain|3=Multiplicity is taken for an error in counting.
+For an elliptic curve over a|2|calculate|The product 49 is given in place of its square root.
+An elliptic curve over the field|1|calculate|The bound √7 is used without the factor 2.
+A curve E over the field|3|calculate|The trace is squared without subtracting 2p.|First compute a² − 2p.
+The zeta function of the projective|2|calculate|The point at infinity is forgotten.
+# twists|Characters and auxiliary quadratic fields|inert|Sort primes by the character of a quadratic field again|Choose a field in which given primes split > numberfields#splitting
+χ is the character of ℚ(√−d).|2|calculate|1=The weights 0 and 2 change places.
+In the sum S_d, what weight|2|calculate|1=The value χ(p) = −1 is used also at p².
+Why is Q = 18,480 chosen|3|explain|1=The class number is believed to be the reason.
+In the transform of R, zeros|3|interpret|1=The two kinds of zeros are believed to add up.
+Up to X, at most a|3|explain|1=Having one good prime is confused with having no bad one.
+Put the steps that exclude a|3|explain|The field is chosen before the height of the suspected zero is known.
+Let χ(n) be the character of|2|calculate|A prime power is given the weight of its prime, whatever the exponent.
+# lengths|Divisibility and lengths of vectors|gram|Compare a volume with the lengths of its sides again|Prove a lower bound for a determinant with whole entries
+Every prime between n and 2n|2|explain|1=The inequality is read as a lower bound.
+Why does Chebyshev’s method with binomial|3|explain|2=The primes that the method sees are misplaced.
+In the partner lemma, which residue|3|recall|1=The sign from complex conjugation is lost.
+For p ≡ 3 (mod 4),|3|recall|1=The rate for ordinary primes is used at a supersingular one.
+In the Bargmann–Fock norm, what is|2|recall|1=The monomials are believed to have length 1.
+What constant does the Chowla–Selberg period|3|recall|1=The value ζ(2) is expected wherever a constant appears.
+Hadamard’s inequality bounds a Gram determinant|2|recall|1=The lengths are added and not multiplied.
+For the single vector v =|2|calculate|2=The conjugate is formed with the wrong sign, so that it stays positive.
+The vectors (3, 4) and (0,|2|calculate|The area itself, 6, is given for the Gram determinant.
+A determinant of a matrix with|1|explain|A nonzero determinant is believed to be as small as one likes.
+A lattice in the plane has|2|calculate|The square root of the area is given, as if both lengths were equal.
+The primes between 5 and 10|1|calculate|The number 5 itself is included among the primes above n.
+# balance|Balancing estimates|root|Move the exponent until the two costs meet again|Balance three costs with one parameter
+A method has error costs x/m|1|calculate|1=The largest m is chosen without looking at the second cost.
+Suppose r = a[B(R(x) − R(y))|2|calculate|2=The terms at the second cutoff are dropped.
+An argument reaches n · m|2|explain|1=The size of h is discussed, although only its sign and that of n − D matter.
+Suppose D(h − 3E) − 2δ|3|calculate|3=The factor D/n is taken to be 1.|Collect the terms with h first.
+Why is the number of theta|3|explain|1=The number is believed to come from a count of zeros.
+A proof also needs an error|2|explain|2=A hypothesis is demanded where a classical bound is enough.
+Suppose 100(h − 6) − 100|3|calculate|1=The divisor 990 is replaced by 99.
+For a fixed positive C, which|2|explain|3=The sign of the exponent is overlooked.
+Theorem C gives D(h − 3ℰ)|2|calculate|The term is believed to vanish only when h is 0.
+A method has two error costs,|1|apply|One of the two costs is made small while the other grows.
+Two error costs are x to|1|calculate|The exponents are added and not set equal.
+The total cost x/m + 4m|2|calculate|The factor 4 is moved into m without a square root.
+An error of x^(−0.5 + 6ε)|2|calculate|The factor 6 is forgotten, which gives 0.06.
+# formal|Structure and checking of a long proof|checked|List what a proof checker does and what it leaves to people again|Read the statement of a formal theorem line by line > proofs#kernel
+A proof assistant such as Lean|1|judge|1=The machine is believed to leave the inferences to people.
+A theorem has been proved in|1|apply|The checker is believed to know what the author meant.
+A paper states a theorem, sketches|2|judge|1=A sketch is taken for a full proof.
+Where does Rubinstein’s December 2026 outline|2|recall|1=An outline is believed to contain every proof.
+Why must the target space Y₀|3|explain|1=Finiteness is linked with the wrong kind of space.
+What does the seesaw identity state?|3|recall|1=The identity is overstated as a claim about every form.
+Why does a congruence on a|3|explain|2=A geometric property is named in place of the row operations.
+What bounds the auxiliary prime N|3|explain|1=An invariant of the field is named, although it does not depend on N.
+What kind of argument proves Theorem|3|recall|1=A tool from another step is named.
+What bounds the denominators, the congruence|3|recall|1=The inequality for volumes is confused with the control of denominators.
+Which input of Theorem C does|3|recall|1=A classical result is named as the non-classical one.
+A claimed proof of a famous|2|judge|Acceptance by the checker is believed to settle every question.

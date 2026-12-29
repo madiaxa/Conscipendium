@@ -1,0 +1,12 @@
+# idea|Four steps in a closed cylinder
+An engine turns heat into motion by a trick: it squeezes a gas while it is cool and lets it push while it is hot. Hot gas pushes harder than cool gas resists, and the difference is the gain.
+The <strong>Otto cycle</strong> describes this in four clean steps. <em>One</em>, the piston compresses the gas. <em>Two</em>, the gas is heated in an instant while the piston stands still. This is the model for the burning of the fuel. <em>Three</em>, the hot gas expands and drives the piston. <em>Four</em>, the remaining heat is let out, and everything begins again. It is named after Nikolaus Otto, who built a successful four-stroke engine in 1876.
+In a diagram of pressure against volume the steps form a loop. The area inside is the work gained in one round.
+# example|A worked example
+Its efficiency depends on the compression ratio r. With r = 10 and cold air as the gas, it is 1 − 1/10⁰·⁴ ≈ 60%.
+# try|Squeeze harder
+Predict what a higher compression ratio does to the loop and to the efficiency.
+LAB
+# check|A distinction to remember
+No real engine reaches this figure. Heat leaks into the walls, burning takes time and parts rub. The model shows an upper limit and the direction of improvement.
+? A real engine with ratio 10 reaches 35%, not 60%. Name two reasons.|Heat escapes into the cylinder walls and with the exhaust, burning takes time, the parts rub, and hot burning gas stores more energy than cold air would. Any two of these will do.

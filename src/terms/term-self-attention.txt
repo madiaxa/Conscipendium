@@ -1,0 +1,12 @@
+# idea|Every word looks around
+“The animal did not cross the street because it was too tired.” What does <em>it</em> refer to? You looked back, weighed <em>animal</em> against <em>street</em> and chose. In “because it was too wide,” you would have chosen the street. To understand one word, you need others, and which ones depends on the sentence.
+<strong>Self-attention</strong> gives a language model this ability. For each position the model makes three lists of numbers. The <em>query</em> says what the position is looking for. The <em>key</em> says what it has to offer. The <em>value</em> is the information that it passes on. The query of <em>it</em> is compared with the key of every word. The better the match, the larger the share. Then the values are added up in these shares, and the result becomes the new description of <em>it</em>.
+“Self” means that the sequence looks at itself and not at another text.
+# example|A worked example
+In “the keys to the cabinet are missing,” the position of “are” can give the word “keys” a weight of 0.8 and “cabinet” a weight of 0.2. If their values in one column are 5 and 10, the result is 0.8 × 5 + 0.2 × 10 = 6.
+# try|Turn the attention
+The word <em>are</em> looks back at two nouns. Set how well each matches. Predict what equal scores give.
+LAB
+# check|A distinction to remember
+The weights are computed afresh for every sentence. What training fixes is the set of matrices that produce the queries, keys and values. A large weight shows where information came from. It does not by itself explain why the model gave an answer.
+? A text twice as long takes how much more work, if every word compares itself with every other?|Four times as much. This is one reason why very long texts are costly and why researchers look for ways to compare fewer pairs.

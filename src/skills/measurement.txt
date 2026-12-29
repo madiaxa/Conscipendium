@@ -1,0 +1,40 @@
+# reading|Reading a scale|reading|Read both ends of the rod again|Measure a thickness below one division > paperstack
+A box must pass through a straight|2|apply|1=Averages are compared, although the widest part decides.
+A pipe may bulge between its|2|judge|3=Better readings of the ends are believed to describe the middle too.
+Every position on a scale reads|1|explain|2=A constant shift is believed to stay in a difference.
+A pointer stands above a printed|1|recall|1=The change is taken for scatter between samples.
+A display rounds to the nearest|1|calculate|1=The whole step is taken for the largest error of one rounding.
+A scale indicates 12.7 cm at|1|calculate|The reading at the far end is taken for the length.
+Two endpoints read 17 and 29|2|calculate|The two errors are believed to cancel, so only half a centimeter is allowed.
+The left end is on 7 mm. Put|1|design|The length is set as a position, without the offset of the left end.
+# calibration|Precision, bias and calibration|calibration|Compare the gauge with a reference again|Look for bias in data about people > datasci
+A gauge gives nearly identical|1|interpret|2=Little scatter is taken for proof of accuracy.
+A researcher wants to estimate|2|design|1=Reading the same display again is believed to repeat the whole measurement.
+A scale reads 10.5 and 30.5|2|calculate|1=One of the two points is fitted and the other is not checked.
+A gauge reads 2% high at every|2|calculate|2=Multiplying by 0.98 is believed to undo a rise of 2% exactly.
+Match the measurement term|1|recall|Bias and repeatability change places.
+A mass balance reads 0.7 g|1|calculate|The correction is subtracted, although the balance reads low.
+Which actions can expose a|2|judge|More readings or more digits are believed to reveal a constant error.
+Select the first claim that|2|judge|An explanation is accepted as if it had been observed.
+# uncertainty|Uncertainty of a result|statistical|Add up the budget line by line again|Judge an estimate from a sample > inference
+Which evidence alone is weakest|2|judge|3=A checked limit is believed to be as weak as a few trials.
+When does the usual square-root|2|recall|1=Copies of one reading are believed to count as new readings.
+Which evaluation uses a Type|2|recall|1=Fresh repeated readings are taken for a source of Type B.
+All readings use one uncertain|2|explain|2=A shared error is believed to shrink with more readings.
+Two additive effects can each|1|calculate|The rule for independent uncertainties is used where the extremes may coincide.
+For observations 8, 10 and|2|calculate|The squares are divided by 3 and not by 2.
+Independent readings of the|1|calculate|The standard deviation is divided by 16 and not by 4.
+Two uncorrelated contributions|1|calculate|The two uncertainties are added directly.
+The sides of a rectangle have|2|calculate|The percentages are added, or the absolute uncertainties of the sides are combined.
+A length is the mean of 25|2|calculate|The calibration is also divided by the root of the number of readings.|Which of the two contributions becomes smaller when you repeat the reading?
+A team measures a table 100|2|judge|The average is believed to approach the true value without limit.
+# decisions|Design and decisions|decision|Compare the interval with the limit again|Set tolerances for a machine part > mechanical
+A row of beads has a small|2|explain|2=The gaps are believed to make the beads look smaller.
+A part must be at most 12 mm|2|judge|1=The part of the interval beyond the limit is ignored.
+Which statement describes a|1|recall|2=A tolerance is confused with the scatter of the readings.
+An aligned row of 50 identical|1|calculate|The allowance of the whole row is given for a single tile.
+An opening ranges from 30.1|2|calculate|The largest opening is paired with the largest insert.
+Sort the possible length intervals|2|apply|An interval that crosses the limit is judged by its middle.
+A width must be at most 40|1|design|The limit itself is chosen, without room for the error of the reading.
+A stack of 200 sheets is 20.4|1|calculate|The bound of 0.5 mm is given for the single sheet.
+A shaft must have a diameter|2|calculate|The bound is subtracted for the guarantee, which would accept bad shafts.

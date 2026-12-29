@@ -1,0 +1,117 @@
+# fuel|Fuel, air and displacement|fuel|Weigh the air for a liter of gasoline again|Compare the energy in several fuels > reuse#carrier
+What usually limits the power|2|explain|1=The fuel pump is believed to set the limit.
+What is the stoichiometric ratio?|1|recall|1=The ratio is confused with the performance of a car.
+What does displacement measure?|1|recall|2=The size of the cylinders is confused with the size of the engine.
+Which weighs more, the fuel|1|explain|1=Air is believed to weigh almost nothing.
+A four-stroke engine at 3,000|1|calculate|A cycle is believed to take one turn.
+Each cylinder of an engine|1|calculate|The bore is used as the radius.
+A four-stroke engine of 2.0 liters runs|3|calculate|The engine is believed to fill all its cylinders on every turn.
+A car engine loses power|2|explain|More fuel is believed to give more power in every case.
+# strokes|The four-stroke cycle|strokes|Turn the crank through one full cycle again|See the same four jobs in a jet engine > engine#jet
+Which of the four strokes|1|recall|1=The effort of compression is taken for a source of energy.
+How fast does the camshaft|2|explain|1=Each valve is believed to open on every turn.
+What joins the piston to|1|recall|1=The two shafts are confused.
+What opens the valves?|1|recall|1=The pressure of the piston is believed to open the valves.
+Both valves are closed and|1|apply|3=The direction of the piston is not used, although both valves are also closed in the power stroke.
+What does a flywheel do?|1|explain|1=The flywheel is taken for a pump.
+Put the four strokes of|1|recall|Power and compression change places.
+Match each stroke with what|1|recall|A valve is believed to be open in every stroke.
+A four-stroke engine runs at|2|calculate|The camshaft is believed to turn as fast as the crankshaft.
+A four-stroke cycle begins at|2|interpret|One turn is believed to hold the whole cycle.
+Put the events in one|1|recall|The spark is believed to come when the piston is on its way down.
+# compression|Compression, knock and diesel engines|squeeze|Squeeze the gas to one tenth again|Compare the ideal loop with a heat engine in general > heat#engine-limit
+Why does a higher compression|2|explain|1=Squeezing is believed to add energy to the fuel.
+What does a high octane|2|recall|1=A high number is believed to mean more power.
+A cylinder holds 550 cm³|1|calculate|1=The swept volume is divided by the smallest volume.
+What is knock?|1|recall|3=A sound outside the cylinder is blamed.
+How does a diesel engine|1|recall|1=Every engine is believed to need a spark plug.
+Is this typical of a|1|recall|The diesel engine is believed to squeeze a mixture of air and fuel.
+An ideal engine turns 55%|1|calculate|The heat that is lost is given in place of the work.
+Move the piston up until|1|interpret|A tenth of the stroke is chosen and not a tenth of the volume.
+In the ideal gasoline cycle|2|calculate|The efficiency is believed to grow in proportion to the ratio.
+A diesel engine squeezes air|2|calculate|The temperature is believed to rise by the factor 17.
+An engine knocks under heavy|2|apply|More compression is believed to calm the burning.
+An engine has the compression|3|calculate|The exponent g is used in place of g − 1.
+# losses|Where the energy goes|lost|Follow 100 units of fuel through the car again|Compare the losses with those of a power station > power#engines
+About what share of the|1|recall|1=The best efficiency of the engine is taken for that of the whole car.
+What is pumping loss?|2|recall|1=The word pump is taken for the filling station.
+Why must an aluminum engine|1|explain|3=Aluminum is believed to conduct heat badly.
+Why does hot exhaust mean|2|explain|3=All lost energy is believed to be unburned fuel.
+Which kind of loss is|1|recall|The heat of the cooling water is counted as friction.
+An engine burns fuel with|1|calculate|The 15% are subtracted from the 100 kW.
+A car uses 6 liters|2|calculate|All the energy of the fuel is believed to move the car.
+An engine burns 5 g|1|calculate|The heat is divided by the power.
+Which measures reduce the work|3|design|A large engine that runs gently is believed to save fuel.
+# torque|Torque and power|torque|Read the torque and the power curve again|Match a motor with a robot joint > robotics#actuators
+An engine gives 200 N·m at 3,000|1|calculate|1=Torque and power are taken for the same.
+What does torque describe?|1|recall|1=Torque is confused with power.
+An engine turns at twice|1|calculate|1=The speed is believed not to matter for the power.
+What does variable valve timing|2|recall|1=The gain is looked for in the weight.
+An engine gives 100 N·m while|1|calculate|The two numbers are multiplied, but watts are not changed into kilowatts.
+An engine gives 200 N·m at 150|1|calculate|The torque is divided by the speed of turning.
+Calculate the power from the|2|calculate|The revolutions per minute are multiplied with the torque directly.
+The curve shows the torque|2|interpret|The point with the largest torque is believed to give the largest power.
+An engine gives 100 N·m at|2|calculate|The gears are believed to raise the power.
+A four-stroke engine of 2.0 liters gives|3|calculate|The formula for a two-stroke engine, 2πT/V, is used.
+# improve|Better engines|improve|Compare the methods and what they cost again|Plan an escort fighter that needs power at height > mustang#altitude
+Why does a car use|3|explain|1=The gear is believed to change the power that the car needs.
+What does a turbocharger use|1|recall|1=The compressor is believed to run on the battery.
+An Atkinson-type engine expands its|3|judge|1=The longer expansion is believed to cost efficiency.
+An engine has a best|2|explain|2=The test is believed to be false.
+How does a hybrid keep|2|explain|1=The engine is believed to be most efficient at full power.
+Why is the air cooled|2|explain|3=Cool air is believed to bring fuel with it.
+What drives the turbine of|1|recall|2=The turbine is believed to be driven by the crankshaft.
+An engine uses 240 g|2|calculate|A larger fuel use for each kilowatt-hour is believed to mean more power.
+A turbocharger raises the pressure|2|calculate|Only the pressure is counted, and the higher temperature is forgotten.
+Match each method with what|2|recall|Every improvement is believed to act on the same loss.
+A neighbor drives mostly on|2|explain|The battery is believed to be a second source of energy.
+# emissions|Exhaust gases|clean|Follow what forms in the flame again|Follow the carbon after it leaves the tailpipe > climate#carbon
+Why must a gasoline engine|3|explain|2=λ is believed to decide whether carbon dioxide forms.
+Which exhaust gas depends only|1|recall|2=Carbon monoxide is confused with carbon dioxide.
+When do nitrogen oxides form?|2|recall|1=All pollutants are believed to come from a cold engine.
+Match each exhaust gas with|1|recall|The catalytic converter is believed to remove carbon dioxide as well.
+Octane is C₈H₁₈. A mole|2|calculate|A kilogram of fuel is believed to make at most a kilogram of gas.
+Does it happen with too|2|interpret|More air is believed to make every exhaust gas cleaner.
+Match each device with the|2|recall|One catalyst is believed to clean every kind of exhaust.
+# design|Balance and size|size|Size the engine from its power again|Choose a layout for smooth running > engine#balance
+In a four-stroke engine with|3|recall|1=The four pistons are believed to cancel every force, because two rise as two fall.
+Why do engines rarely run|2|explain|1=The limit is looked for in the spark.
+What do balance shafts do?|2|recall|1=The shafts are confused with the balancing of wheels.
+What is the enemy of|1|recall|2=Rust is believed to be the main cause of broken parts.
+A stroke of 90 mm|1|calculate|1=Only one stroke is counted for each turn.
+A ferry needs 150 kW|1|calculate|3=A zero is lost in the multiplication.
+Two equal pistons share a|1|design|The pistons are set to move together.
+Size a four-stroke engine for|3|calculate|The factor 2 is forgotten, although each cylinder fires only on every other turn.
+The cylinders of a four-stroke|2|calculate|360° are divided by the number of cylinders.
+An engine must run at|2|design|Only one stroke is counted for each turn, which gives twice the length.
+An engine runs 1,000 hours|2|calculate|Strength against a single load is believed to be enough.
+# service|Making and repairing engines|fault|Find the missing thing in each case again|Plan the inspection of a returned rocket engine > reuse#inspect
+Why does a honed cylinder|2|explain|1=The scratches are believed to change the volume.
+How are engine blocks first|1|recall|2=The block is believed to be pressed like a small part.
+Why change the oil early|1|explain|1=New oil is blamed and not the new surfaces.
+An engine turns over but|2|apply|1=The smell of fuel is believed to say something about the spark.
+Find out why an engine|1|recall|A part is replaced before the cause is known.
+Put the making of an|1|recall|Honing is believed to come before boring.
+The table shows the pressure|2|interpret|The highest values are looked at, or the low value is blamed on the fuel.
+A gasoline engine is cranked|2|interpret|Every engine that does not start is believed to lack fuel.
+A car loses coolant, but|3|apply|White vapor is always taken for harmless water from a cold start.
+# jet|Jet engines|jet|Walk through the rooms of the engine again|Explain thrust with the momentum of a propeller > flight#engine
+A jet engine pushes an|2|explain|1=The jet is believed to need air behind it to push against.
+Why do airliner engines have|2|explain|2=All the air is believed to pass through the combustor.
+What does the turbine of|1|recall|1=The turbine is believed to drive the airplane like a wheel.
+What is the bypass ratio?|1|recall|2=The ratio is confused with the Mach number.
+Follow the air through a|1|recall|The turbine is placed before the combustion chamber.
+Air passes through this jet|2|interpret|The end of the compressor is chosen, because the pressure is highest there.
+Two engines fly at 200|3|calculate|The jet speed is used without subtracting the speed of flight.
+Each stage of a compressor|1|calculate|The gains of the stages are added.
+A compressor raises the pressure|2|calculate|Only the combustor is believed to heat the air.
+# choice|Hot parts and the right engine|family|Compare the engines and their jobs again|Choose an engine for the island ferry > engine#transfer
+Why are many turbine blades|3|explain|2=A single crystal is believed to be another material with another melting point.
+Why are gas turbines a|2|judge|1=The kind of fuel is believed to be the obstacle.
+How can turbine blades survive|2|explain|1=Speed is believed to protect the blades.
+What is a surge?|2|recall|3=The word is taken from electrical engineering or radio.
+Which engine works in space?|1|apply|1=An engine for very high speed is believed to work without air.
+Match each engine with a|1|apply|The most powerful engine is believed to suit every job.
+Match each aircraft with the|2|apply|The fastest jet is believed to be the best at every speed.
+A ferry needs 297,000 kWh|2|calculate|The work is multiplied by the efficiency.
+A farm needs an engine|3|judge|The engine with the lowest price is believed to be the cheapest over its life.

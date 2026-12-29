@@ -1,0 +1,31 @@
+/* Learning routes share the page palette, typography and focus styles. */
+#activeRoute,.chapterGuide,.studyLinks,#nextOnRoute,.chapterCheck,.goalLookup,#followRoute{
+ font:400 1rem/1.5 var(--sans);color:var(--body);overflow-wrap:anywhere;text-align:left;min-width:0}
+#activeRoute,.chapterGuide,.chapterCheck{
+ background:var(--soft);border-inline-start:3px solid var(--red);border-radius:0 12px 12px 0;
+ padding:1rem 1.2rem;margin:1rem 0;max-width:100%}
+#activeRoute .routeLine{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.4em 1em}
+#activeRoute .routeLine span,#activeRoute small,.chapterGuide span,.goalLookup small{color:var(--muted);font-size:.92em}
+#activeRoute details{padding:0;background:transparent;border:0;margin:.45rem 0 0}
+#activeRoute details summary{cursor:pointer;display:list-item;font-weight:600}
+#activeRoute button,#activeRoute a,.chapterGuide a,.studyLinks a,#nextOnRoute a,#goalHits button,#targetSkill a{
+ color:var(--red);font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+#activeRoute button{padding:.45em .75em}
+#activeRoute small,.chapterGuide span,.goalLookup small{display:block}
+#activeRoute li,.chapterGuide li{margin:.48em 0;line-height:1.45}
+#activeRoute ol,.chapterGuide ol{padding-inline-start:1.4em;margin:.4em 0}
+.chapterGuide ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));column-gap:2.2rem}
+.studyLinks{display:flex;gap:.35rem 1rem;flex-wrap:wrap;margin-block:1.2rem;border-top:1px solid var(--line);padding-top:.55rem}
+.studyLinks a{font-size:.92rem;padding-block:.42em}
+#nextOnRoute{margin:0 0 1.5rem}
+.goalLookup{margin:1.25rem 0}
+.goalLookup input{display:block;border:1px solid var(--muted);background:var(--paper);color:var(--ink);border-radius:9px;padding:.7rem;width:100%;margin:.4rem 0}
+#goalHits{max-height:18rem;overflow:auto}
+#goalHits button{display:block;text-align:left;width:100%;padding:.65rem .5rem;border-bottom:1px solid var(--line);text-decoration:none}
+#goalHits button:hover,#goalHits button:focus-visible{background:var(--tint)}
+#followRoute{margin:.9rem 0}
+#followRoute .primary{display:inline-flex;white-space:normal;max-width:100%;text-align:left;padding:.7em 1em}
+#targetSkill{margin-bottom:.6rem}
+@media print{#activeRoute,.goalLookup,#followRoute,#nextOnRoute{display:none}}
+#sectionGoal{display:flex;align-items:center;gap:.6em 1em;flex-wrap:wrap;border:1px solid var(--line);border-radius:.7rem;padding:1rem;margin-block:1rem;font:1rem/1.5 var(--sans)}
+#sectionGoal small{flex-basis:100%;color:var(--muted)}

@@ -1,0 +1,13 @@
+# idea|A language with nothing but functions
+How little does a programming language need? In the 1930s Alonzo Church showed that numbers, lists and loops can all be left out. <strong>Lambda calculus</strong> keeps three things.
+A <em>name</em>, such as x. A <em>function</em>, written λx. followed by its result: λx. x+1 would be “take x and give x + 1.” And an <em>application</em>: put a function next to a thing to use the function on it.
+There is one rule for computing. To apply λx.B to A, take the body B and put A wherever x stands. This is called a <em>beta reduction</em>. Computing means repeating the rule until nothing is left to do.
+A function takes only one input. For two inputs, let the first call return a function that waits for the second.
+# example|A worked example
+Read λx.λy.x as a function that, given x, returns a function that ignores y. Applying it to a and then b gives (λy.a)b and finally a, assuming the variable names are distinct. Each substitution is a beta reduction.
+# try|Reduce step by step
+The expression is (λx.λy.x) a b. Predict which of the two letters is left at the end.
+LAB
+# check|A distinction to remember
+Avoid capturing a free name. In (λx.λy.x)y, rename the inner y to z before substituting. The result λz.y still refers to the original free y. The tempting λy.y would be an identity function.
+? Which choice above can serve as “true” and which as “false”?|“First” as true and “Second” as false. Then “condition a b” gives a if the condition is true and b otherwise. An <em>if</em> needs no extra building block.

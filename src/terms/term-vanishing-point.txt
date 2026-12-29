@@ -1,0 +1,12 @@
+# idea|Where the rails seem to meet
+Stand in the middle of a straight, empty road. Its edges run closer and closer together until they touch at the horizon. You know that they do not. The road is as wide there as here. It only fills a smaller part of your view because it is farther away.
+A picture with perspective copies this. All lines that run parallel in the world and lead away from you head for one common point on the paper, the <strong>vanishing point</strong>. In Florence, around 1415, Filippo Brunelleschi demonstrated the method, and it changed painting for centuries.
+Each direction has its own point. A house seen from a corner has two on the horizon. If you look up at a tower, a third one appears high above.
+# example|A worked example
+Stand between straight railway tracks. The gap between the rails is as wide far away as it is at your feet, but it takes up less and less of your view. In the drawing, both rails run to one point on the horizon.
+# try|Move the point
+Predict what happens to the road when your eyes are higher, and when the point moves sideways.
+LAB
+# check|A distinction to remember
+Each direction has its own vanishing point, so a drawing can have many. Lines parallel to the picture itself have none and stay parallel. The point belongs to the picture and not to the scene. The rails never meet.
+? In a photograph, the walls of a tall building lean toward each other. Is the building crooked?|No. The camera was tilted upward, so the vertical edges have a vanishing point too. Hold the camera level, and they stay parallel in the picture.

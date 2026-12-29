@@ -1,0 +1,11 @@
+# idea|Two pens on one page
+Two people keep a tally on the same sheet. Each reads the number, adds one in their head and writes the result. If both read at the same moment, both write the same number, and one visitor is lost. Neither made a mistake. The trouble is that reading and writing were separate steps, and someone else came in between.
+Programs that do several things at once have <em>threads</em>, lines of work that share the same memory. When two threads touch the same place at the same time, at least one of them writes and nothing coordinates them, there is a <strong>data race</strong>. The result can change from run to run. Such errors are hard to find, because they may appear once in a million runs and vanish while you watch.
+# example|A worked example
+Two threads each add 1 to a counter that holds 7. Both read 7, both calculate 8 and both write 8. Two additions were made and the counter grew by one.
+# try|Interleave two threads
+Each thread reads the counter, adds 1 and writes. The counter begins at 7. Predict which orders give 9.
+LAB
+# check|A distinction to remember
+Two threads that only read are harmless. A race condition is the wider idea that a result depends on timing, and it can occur even when every single access is protected by a lock.
+? Ten threads read a table of prices that never changes. Do they need a lock?|No. A data race needs at least one writer. Locks would only make the threads wait for each other.

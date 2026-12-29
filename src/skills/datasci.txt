@@ -1,0 +1,54 @@
+# questions|Questions and data tables|questions|Sort the questions by type again|Plan a small study from start to finish > datasci#project
+A loan table has 400 rows|2|interpret|1=Each row is taken for a different borrower.
+Match each question with its type|1|judge|A question about a cause is treated like one about an association.
+Which plot suits the question|1|apply|A bar chart is used for a spread of measurements.
+Put the steps of a data project|2|recall|The model is fitted before anybody looks at the data.
+Of 50 loans, 27 came back on time, 3 came back late and 20|2|calculate|Missing values are counted as late returns, or dropped without a word.
+# center|Center|center|Move the outlier in the experiment again|Choose a summary for incomes and defend it > datasci#ethics
+One extremely high income replaces|1|interpret|1=Every summary is believed to follow an extreme value.
+The incomes are 20, 22, 24, 26 and 500|1|judge|1=The mean is taken for the typical value in every group.
+For the values 2, 3, 3, 8 and 9|1|calculate|The most frequent value or the middle of the range is taken for the median.
+Four friends are 20, 22, 24 and 26|2|calculate|The new value is set to the wanted mean itself.|All five ages have to add up to 5 × 30.
+# spread|Spread|spread|Calculate one standard deviation by hand again|Standardize a value > datasci#distributions
+The quartiles are 12 and 20|1|calculate|The two quartiles are averaged.
+Complete the squared deviations|2|calculate|The minus sign survives the square.|Find the mean first.
+The squared deviations of four values|2|calculate|The square root is forgotten, which gives the variance.
+Resting heart rates have the mean 72 and the standard|1|calculate|The difference from the mean is not divided by the standard deviation.
+# groups|Comparing groups|groups|Split the totals into groups again|Look for a hidden cause in a new claim > datasci#experiments
+A treatment is better in each group|2|recall|2=The reversal is put down to missing cases.
+The pass rate is 90% in one class and 50% in another. The|1|calculate|The two rates are averaged as if the classes had the same size.
+Two clinics treat easy and hard cases. Complete the rates|2|calculate|The rates for easy and hard cases are averaged, although their numbers differ.|Add the successes first and the cases next. Divide only at the end.
+An airline is late less often than its rival at every|2|explain|The overall rate is trusted because it rests on the most data.
+# probability|Probability|probability|Fill in the table of 10,000 people again|Use the evidence of one word > classify#conditional
+A and B are independent|1|calculate|1=The probabilities are added, although both events have to happen.
+A condition affects 1% of people|3|calculate|The share of detected cases is confused with the share of true cases among the positives.|Count people. Begin with the 100 who have the condition.
+Heights are normally distributed|1|calculate|The distance from the mean is not divided by the standard deviation.
+A fair coin is tossed four times. The chance of at least|1|calculate|The chance of one head is multiplied by the number of tosses.
+A condition affects 2% of people. A test finds 90% of those|2|calculate|The share of sick people who test positive is taken for the share of positive people who are sick.|Split the 1,000 people into sick and healthy before you use the test.
+# samples|Samples and intervals|sampling|Draw samples of different sizes again|Judge the uncertainty of a correlation > relationships#confidence
+For independent observations with fixed|2|calculate|1=The standard error is believed to shrink in step with the sample size.
+A poll has 52% with a margin|2|interpret|1=A value above 50% is taken for certain, whatever the margin.
+An app asks its users|2|judge|A very large sample is believed to be free of bias.
+A sample of 100 independent values|2|calculate|The standard deviation is used in place of the standard error.
+# tests|Hypothesis tests|tests|Repeat the test on pure noise again|Judge a gain that could be luck > optnet#evidence
+You run twenty tests on pure noise|2|calculate|1=At the 5% level false alarms are believed to be excluded.
+A study reports p = 0.03|3|explain|The p-value is read as the probability that the null hypothesis is true.
+A coin shows heads in all six tosses. If the test asks only|2|calculate|A result that would surprise in both directions is counted in one direction only.
+The null hypothesis says that a treatment has no effect.|2|interpret|The two kinds of error are exchanged.
+# lines|Correlation and fitted lines|regression|Fit the line by hand again|Look at four data sets with one correlation > relationships#quartet
+What is risky about extrapolation|1|explain|3=The danger is looked for among the measured points.
+Fit the line to the points|2|design|The line is drawn through the two outermost points.
+Which marked point changes the slope|2|interpret|The point farthest from the line is chosen, without a look at its place along x.
+Which numbers can be a correlation|1|recall|Negative correlations are believed to be impossible or worthless.
+A fitted line is y = 2x + 3|2|calculate|The subtraction is turned around, which changes the sign.
+# evaluation|Model evaluation|prediction|Move the threshold of the classifier again|Compare two unfamiliar models > classify#confusion
+A classifier has 30 true positives|1|calculate|2=The false positives are divided by the true ones.
+Of 12 flagged items 9 are damaged|2|calculate|1=Recall is confused with precision, which divides by the flagged items.
+A test finds 45 of 50 sick people|2|calculate|The denominators of recall and precision change places.
+Of 100 messages, 20 are spam|2|calculate|The flagged messages are all counted as spam.
+A model judges 800 full-time students with an accuracy of|2|calculate|The two accuracies are averaged without regard to the size of the groups.
+# experiments|Experiments and causes|experiments|Assign the groups by chance again|Look for another explanation of a trend > relationships#causation
+Why randomize treatment assignment|2|explain|3=Assigning groups by chance is confused with drawing a sample by chance.
+People who take vitamin pills|3|design|A larger survey of pill takers is proposed, although it cannot separate the pills from other habits.
+Which of these are experiments, and which only observe?|2|judge|A comparison is called an experiment because it uses many data.
+Hospitals with more doctors report more deaths. Explain|3|judge|A strong association is read as a cause.

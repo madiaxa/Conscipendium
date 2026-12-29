@@ -1,0 +1,18 @@
+# drag|Drag and cooling|drag|Compare the drag areas of the two airplanes again|Work out the drag of a whole airplane > flight#polar
+The drag area of an|2|recall|2=Drag area is confused with the area that gives lift.
+Why did the laminar-flow wing|2|judge|1=A smooth layer is believed to rub harder, because it moves more slowly at the wall.
+Air enters the radiator duct|2|explain|1=Any duct that heats air is believed to give a net push.
+A duct passes 5 kg|1|calculate|The mass flow is multiplied by the speed at the exit alone.
+A fighter has a drag|2|calculate|The power is worked out with the pressure in place of the force.
+# range|Range|range|Change the three factors of the range equation again|Compare the equation with the one for rockets > rocketry#equation
+Which changes would raise the|2|apply|More structure is believed to help, because the airplane becomes stronger.
+Match each part of the|2|recall|Drop tanks are believed to help on the way home.
+A propeller airplane starts a|3|calculate|The burned fuel is divided by the mass at the start in place of the logarithm.
+A designer wants an airplane|3|judge|All three changes are believed to add the same number of kilometers for every airplane.
+# escort|Altitude, fuel and combat|escort|Send the escort out with a larger drop tank again|Judge what limits a whole system > factory#bottleneck
+What did the two-stage supercharger|2|explain|1=The gain is explained by better fuel and not by more air.
+An escort fighter of the|2|explain|1=Larger external tanks are believed to extend the trip without limit.
+The long-range P-51 Mustang had|2|explain|1=The order of the tanks is explained by the fuel and not by the balance.
+Mustangs were credited with more|3|judge|2=The difference is explained by a mistake in counting.
+At 25,000 feet the air|1|calculate|The power of an engine is believed not to depend on the height.
+A fighter carries 180 gallons|3|calculate|The fuel in the external tanks is counted for the way home.

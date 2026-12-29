@@ -1,0 +1,76 @@
+# constituents|Constituents|structure|Try the replacement and movement tests on the sentence again|Trace a phrase to the place where it is understood > semantics#movement
+What is a constituent?|1|recall|1=The first word is taken for the head of any group.
+“She called up the library.” Which|2|judge|1=Words that stand side by side are believed to form a unit.
+In “the old map fell,” the|1|recall|A unit of the sentence is called a clause, which needs a verb.
+This tree belongs to “I saw|2|interpret|The phrase is attached to the nearest noun and not to the verb.
+# features|Agreement and selection|features|Find the head of the subject again|Write agreement into the rules of a grammar > semantics#cfg
+Why is “The label on the|1|explain|1=The verb is believed to agree with the nearest noun.
+Which verb requires both an object|1|apply|2=Needing an object is confused with needing an object and a place.
+Why is each sentence ungrammatical in|2|interpret|A missing phrase is taken for an error of agreement.
+Choose the noun that decides the|1|interpret|The noun closest to the verb is chosen.
+# grammar|Context-free grammars|cfg|Derive the sentence step by step again|Place a pattern in the Chomsky hierarchy > language#limits
+What makes a production context-free?|1|recall|2=The probability of a rule is confused with its form.
+Use the rules S → NP|2|apply|A symbol farther right is replaced before the leftmost one.
+“I saw the archivist with the|1|interpret|1=The ambiguity is looked for in one word and not in the structure.
+In a grammar where a prepositional|3|calculate|The number of readings is believed to double with each phrase.
+Sort the languages by the simplest|3|apply|A copy is confused with a mirror image, which a stack can check.
+# parsing|Parsing|chart|Fill the cells of the chart again, short spans first|Estimate the work of a parser for a longer sentence > semantics#counting
+Why store the possible categories of|1|explain|1=Storing partial results is believed to remove ambiguity.
+Number the gaps between words, starting|1|interpret|1=The numbers are read as words and not as gaps.
+A chart parser numbers every position|1|calculate|1=The words are counted and not the gaps around them.
+How many shift and arc moves|2|calculate|1=Only one kind of move is counted.
+An arc-standard parser analyzes “dogs chase|3|apply|The subject is attached only at the end.
+A chart has one cell for|2|calculate|The words are squared, so that spans are counted backward too.
+# probability|Probabilistic grammars|probability|Multiply the rules along the tree again|Estimate probabilities for pairs never seen > inference#smoothing
+A parse uses three rule instances|1|calculate|1=The probabilities are added.
+A sentence has exactly two parses,|2|calculate|1=The probability of the parse is given without dividing by the sum.
+A parse uses rules with probabilities|1|calculate|A rule that is used twice is counted once.
+“He ate the pasta with a|2|explain|1=The categories alone are believed to decide the attachment.
+A treebank holds 200 verb phrases,|1|calculate|The count is divided by all rules in the treebank and not by those for the same phrase.
+# evaluation|Evaluation of parsers|project|Work out precision and recall by hand again|Ask whether a difference could be luck > inference#significance
+A system returns 10 spans and|1|calculate|The number of correct spans is divided by the wrong total.
+A parser returns 8 spans, the|2|calculate|The mean of precision and recall is used in place of the harmonic mean.
+A parser returns 20 spans, the|2|calculate|Precision and recall are exchanged.
+A dependency parser reads 20 words.|2|calculate|The labeled score is divided by the 18 words with the right head.
+Which decisions keep a comparison of|2|judge|Failed sentences are removed because they “have no result.”
+# dependencies|Movement and pronouns|movement|Put the moved phrase back into its gap again|Follow a pronoun through a longer text > semantics#discourse
+Where is the gap in “Which|2|interpret|1=The gap is placed after the first verb.
+What do linguists call a part|1|recall|1=The gap and the region that forbids a gap are confused.
+In “Mary’s mother introduced herself,” whom|2|interpret|1=The nearest name is believed to be the antecedent.
+*Which letter* is understood in a|2|interpret|The phrase is connected with the first verb, *think*.
+Can the pronoun and the name|3|judge|A pronoun is believed to be impossible whenever it comes before the name.
+# composition|Composition of meaning|meaning|Apply the function to its arguments one at a time again|Give a new word a category and test it > semantics#categorial
+In a semantics with entities (type|2|recall|1=The type of a verb without an object is given.
+In a categorial grammar, a word|1|apply|3=The slash is copied where it should be used up.
+Let *chooses* mean λy.λx. x chooses|2|apply|The arguments are inserted in the order of the words.
+In a categorial grammar X/Y looks|3|apply|The direction of the slash is ignored.
+# quantifiers|Quantifiers and scope|scope|Mark who chose what in the table again|Translate a sentence with two quantifiers into logic > logic#syntax
+Which reading of “Every reader chose|1|interpret|1=The two readings are exchanged.
+Two readers each chose exactly one|2|interpret|1=A choice for each reader is taken for a shared choice.
+Three readers each chose a map.|2|interpret|“Every reader chose a map” is believed to need one shared map.
+One reader chose only a road|1|interpret|1=The reading with a shared map is chosen.
+What does it mean that the|2|explain|3=The technical term is read in its everyday sense.
+In which sentence can “a red|3|judge|1=A more general word is believed to be safe in every sentence.
+Every reader chose a map, but|2|design|One map is given to every reader.
+“Most members voted” is true if|1|calculate|Exactly half, or the number just below it, is taken to be enough.
+# events|Events, time and degrees|events|Name the role of each phrase again|Express a possible event in logic > semantics#time
+Which semantic role does the subject|1|interpret|1=Every subject is believed to be an agent.
+In Reichenbach’s analysis, what is the|2|apply|1=The past perfect is treated like the simple past.
+Why can “She is taller than|2|explain|1=The comparative is believed to include the plain adjective.
+“Mia cut the rope with a|1|apply|The tool is taken for the one who acts.
+Reichenbach describes a tense by the|3|apply|The reference point is left out, so *left* and *has left* look the same.
+Does the adjective need a comparison|2|judge|All adjectives that allow *more* are believed to be equally vague.
+# lexicon|Relations between word meanings|lexicon|Test each pair of words with “every” and “part of” again|Follow a change of meaning through time > etymology#meaning
+Match each relation with a pair|1|apply|A part is confused with a kind.
+Are the two senses related, or|2|judge|Every word with two meanings is called a homonym.
+Every tulip is a flower. Which|2|judge|The step from a kind to its class is believed to be safe under negation too.
+Three of these words name kinds|1|apply|A word that is often used together with *vehicle* is taken for a kind of vehicle.
+# pragmatics|Pragmatics and shared knowledge|cooperation|Try to cancel each inference with a second sentence again|Calculate what a listener infers > semantics#rsa
+A speaker could have said “all”|1|interpret|1=“Some” is believed to say nothing about “all.”
+On the view that a conversation|2|explain|1=An assertion is believed to add possibilities.
+“Some of the lights were on.|2|judge|1=Whatever a listener concludes is called an entailment.
+A table holds one green cup|2|interpret|3=The word is judged alone and not against the words that were not used.
+What kind of inference is it?|3|judge|Presupposition and entailment are confused, because both follow from the sentence.
+Three independent facts are open: whether|2|calculate|Half of the worlds are removed, as if one fact had been settled.
+A table holds a green cup|3|calculate|Both objects are green, so the word is believed to say nothing.
+“Are you coming to the party?”|2|explain|The refusal is believed to be a second meaning of the sentence.

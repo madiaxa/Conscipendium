@@ -1,0 +1,7 @@
+<circle cx="118" cy="112" r="83" stroke="var(--neg)" fill="var(--soft)" stroke-width="3"/>
+<path d="M15 112H390M118 13V211" stroke="var(--muted)" stroke-width="1.5"/>
+<path d="M118 112H184.4V62.2Z" fill="var(--tint)" stroke="var(--red)" stroke-width="3"/>
+<path d="M144 112A26 26 0 0 0 138.8 96.4M174 112V102H184.4" stroke="var(--red)" stroke-width="2"/>
+<path d="M184.4 62.2H218.44" stroke="var(--muted)" stroke-width="2" stroke-dasharray="3 4"/>
+<path d="M201 112C215.14 25.08 229.28 29 243.42 29S271.7 25.08 285.84 112S314.12 195 328.26 195S356.54 198.92 370.68 112" stroke="var(--neg)" stroke-width="3"/>
+<circle cx="184.4" cy="62.2" r="6" fill="var(--red)"/>

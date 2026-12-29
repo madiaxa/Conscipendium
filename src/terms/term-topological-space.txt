@@ -1,0 +1,12 @@
+# idea|Nearness without a ruler
+On a subway map distances are wrong. Yet it tells you what matters: which stations are connected and which lie between others. Can one speak of nearness, of limits and of unbroken paths without measuring anything? Yes. It is enough to say which sets count as <em>open</em>.
+On the line, a set is open if every point in it has some room on both sides that also belongs to the set. The interval from 0 to 1 without its ends is open. With its ends it is not, because the point 1 has no room to the right.
+A <strong>topological space</strong> takes only the rules from this example. There is a set of points and a list of subsets called open. The empty set and the whole set are on the list. Any collection of open sets, put together, is open. The common part of two open sets is open. Nothing else is required. A function is then continuous if the points that it sends into an open set always form an open set.
+# example|A worked example
+On the line, a set is open when every point in it has a small interval around it that stays inside the set. The interval from 0 to 1 without its ends is open. With its ends it is not, because no interval around 1 stays inside.
+# try|Is this list a topology?
+The space has only three points, a, b and c. Turn sets on and off. The empty set and the whole are always included.
+LAB
+# check|A distinction to remember
+Open and closed are not opposites. The whole space is always both, and the interval from 0 to 1 with only one of its ends is neither.
+? Two people use different rulers, one in meters and one that stretches far-away places. Can they agree on which sets of the line are open?|Yes, as long as each ruler finds the same points close together. Different distances can lead to the same topology. This is why topology ignores stretching.

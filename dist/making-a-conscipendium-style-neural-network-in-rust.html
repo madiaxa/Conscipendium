@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make a Conscipendium-Style Neural Network in Rust · Conscipendium</title>
+<meta name="description" content="Code a recurrent memory, two specialists and a learning signal that spreads across their layer. Reverse a shortcut and see which parts earn their keep.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/ruststream.js"></script><meta name="dateCreated" content="2026-12-25"><meta name="dateModified" content="2026-12-25T19:59:10Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="ruststream">
+<a href="#overview" class="skip">Skip to tutorial</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html#tutorials"><i data-icon="book"></i>All tutorials</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#tutorials">Tutorials</a><i data-icon="right"></i><a class="subjectLink" href="lessons.html#computer-science">Computer science</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save tutorial" title="Save tutorial"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share tutorial" title="Share tutorial"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Make a Conscipendium-Style Neural Network in Rust</h1><div class="timing" data-minutes="45" data-words="5296">About 3 to 4 hours · 13 steps · 5,296 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke-width="3" fill="none" stroke="var(--ink)">
+<path d="M28 74h18V42h16v32h20V60h14v14h43M28 158h16v-13h15v13h22v-32h14v32h44" />
+<g fill="var(--soft)"><rect x="139" y="49" width="43" height="46" rx="8"/><rect x="139" y="135" width="43" height="46" rx="8"/></g>
+<path d="M182 72l84-18m-84 18 84 41m-84-41 84 99m-84-13 84-104m-84 104 84-45m-84 45 84 13M276 54l80 59h-80m0 58 80-58" stroke="var(--muted)"/>
+<rect x="239" y="20" width="74" height="186" rx="37" stroke="var(--red)" stroke-dasharray="4 6"/>
+<g fill="var(--paper)" stroke="var(--red)"><circle cx="276" cy="54" r="17"/><circle cx="276" cy="113" r="17"/><circle cx="276" cy="171" r="17"/></g>
+<circle cx="356" cy="113" r="16" fill="var(--ink)"/>
+<path d="M151 83V61h18v22m-18 86v-22h18v22" stroke="var(--red)"/>
+</g>
+</svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#data-and-decisions">Data and Decisions</a> / Teach two rules in Rust · One page</span><a href="paths.html#ruststream">Show on its path</a><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav><details class="pathPrep"><summary>Background and review</summary><p><strong>Assumed knowledge</strong> · <a href="make-a-neural-network-from-scratch-in-rust.html">Make a Neural Network from Scratch in Rust</a></p><p><strong>Review a section</strong> · <a href="make-a-neural-network-from-scratch-in-rust.html#gradient">Calculate how to change one weight</a> · <a href="neural-networks.html#backprop">Backpropagation</a></p></details>
+<p class="lead">A sensor sends several readings. Only one is trustworthy. Another sensor does the same. A colored stamp on the report usually gives away the right answer. How do you teach a network to compare the readings when it can get almost every training question right by looking at the stamp?</p>
+<p class="note">You’ll write a small recurrent classifier by hand in Rust. Start with <a href="introduction-to-rust.html">Rust</a>, arrays, loops and <a href="neural-networks.html#backprop">the chain rule</a>. The <a href="make-a-neural-network-from-scratch-in-rust.html">digit tutorial</a> teaches a fully trainable hidden layer. Here we freeze the feature extractor, train three output rows and investigate what happens when the data change. All examples are synthetic. The <a href="optimizing-neural-networks.html#exploration">research behind this experiment</a> has not been peer reviewed.</p>
+<div class="lab pad"><h3>Catch a shortcut before writing any code</h3><p>Both models below learned from the same examples with seed 42. One saw each report with both stamps. The other saw each report twice. Hold the measurements still and read the two predictions in each row. Which model would you trust if the color convention changed?</p><div id="rsCase"></div><div id="rsCaseRead" class="valueBox" role="status"></div><p class="note">These are the trained Rust weights evaluated in this page. The arrows compare two separate predictions. Try task 1 with y = 1.5. A probability above 50% selects class 1.</p></div>
+<div class="facts"><div><strong>You will finish with</strong><p>A Rust program that learns two rules from noisy streams, tests every gradient and compares eight training setups.</p></div><div><strong>Have ready</strong><ul><li>Rust with edition 2024 support and Cargo</li><li>A text editor and a terminal</li><li>A directory where you can create a new project</li></ul></div></div><div class="stepBar" id="stepBar"><span id="stepCount" role="status">13 steps</span><div class="stepTrackBar"><i id="stepFill"></i></div><a id="stepNext" href="#overview">Start</a><button type="button" id="stepClear">Clear ticks</button></div></section>
+<article>
+<section id="problem" data-name="Two jobs for the same sensors" data-group="I · Read a stream"><h2>Two jobs for the same sensors</h2>
+<div class="tableView" role="region" tabindex="0" aria-label="Architecture of the stream classifier"><table><thead><tr><th>Stage</th><th>What flows to the next stage</th><th>What changes</th></tr></thead><tbody><tr><th>Memory</th><td>Two triples become three differences.</td><td>Two slots reset for each report.</td></tr><tr><th>Hidden layer</th><td>Three differences and a stamp become twenty features.</td><td>The weights here stay fixed. Training creates a second view.</td></tr><tr><th>Prediction</th><td>One specialist and one shared row produce a probability.</td><td>Each row learns twenty weights.</td></tr><tr><th>Learning</th><td>Label and prediction give a gradient and a new error trace.</td><td>The trace adjusts future steps. A small store preserves past examples.</td></tr></tbody></table></div>
+<h3 class="step" id="step-start"><span class="stepNo"></span>Create the project</h3><label class="stepDone"><input type="checkbox" data-step="start" aria-label="Done · Create the project"> Done</label>
+<p>Use a folder where the name signals is free. You need only the standard library. Check that your installed <a href="https://doc.rust-lang.org/book/ch01-03-hello-cargo.html">Cargo</a> supports the 2024 edition. The recorded runs used rustc 1.99.1.</p>
+<figure class="cmd sh"><figcaption><span>In a terminal</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>rustc --version
+cargo new --bin --edition 2024 --vcs none signals
+cd signals</code></pre></figure>
+<p>Replace the starter text in src/main.rs with listing 1 and append listings 2 through 9 in order. The file is incomplete until you reach main in listing 8. Rust allows functions to refer to types defined later in the same module. Save the file after each listing. Compare with the <a href="assets/papers/optnet_stream.rs">complete source</a> if you get stuck.</p>
+<h3 class="step" id="step-target"><span class="stepNo"></span>Work one case on paper</h3><label class="stepDone"><input type="checkbox" data-step="target" aria-label="Done · Work one case on paper"> Done</label>
+<p>A genuine reading is a triple of numbers. Subtract sensor B’s triple from sensor A’s to get (x, y, z). The report includes a task number. Job 0 asks whether x + y − z is positive. Job 1 asks whether x − y + z is positive. Both return zero for an exact tie.</p>
+<p>For A = (0.7, 0.6, 0.1) and B = (0.2, −0.4, 0.1) the difference is (0.5, 1, 0). The first score is 1.5 and the second is −0.5. The very same measurements need opposite answers. A classifier that receives no task information must sometimes fail. A pair of specialists can disagree while sharing the useful fact that increasing x raises both scores.</p>
+<p>Now add 0.2 to both first coordinates. Nothing changes in the difference. Subtraction builds that guarantee into the input. For a task about whether A alone exceeds a safety limit we would have discarded necessary information. Write down the change that should preserve a label before choosing this representation.</p>
+<div class="callout expect"><strong>Check</strong><p>At x = 0, y = z, both scores are zero. For identical triples both labels are therefore zero. Our model has no bias and may predict a tie on such boundary cases.</p></div>
+<h3 class="step" id="step-sample"><span class="stepNo"></span>Generate reports with two kinds of noise</h3><label class="stepDone"><input type="checkbox" data-step="sample" aria-label="Done · Generate reports with two kinds of noise"> Done</label>
+<p>Use a 64-bit state to generate repeatable draws. Wrapping arithmetic keeps the low 64 bits at overflow. Dividing the high 32 bits by 2³² gives a number in [0,1). Two runs with the same seed take the same draws. The generator is for this simulation only.</p>
+<p>Give the true reading a cue of 0.9. Add a distractor rated 0.6 and any remaining distractors at 0.2. Move the true reading to a random position in each sensor’s block. Each event holds a slot number, its cue and three measurements. A Vec can hold reports of different lengths.</p>
+<p>The stamp is a signed input. During training it agrees with the clean answer 95% of the time. Independently corrupt the training label with probability 0.15. Generate the stamp first. Otherwise it could reveal the annotation error. The learning code gets the noisy label and never sees the clean answer.</p>
+<figure class="cmd file"><figcaption><span>Listing 1 · src/main.rs · Types and repeatable samples</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>type Reading = [f64; 3];
+type Code = [f64; 20];
+
+struct Rng(u64);
+impl Rng {
+    fn next(&amp;mut self) -&gt; f64 {
+        self.0 = self.0.wrapping_mul(6364136223846793005).wrapping_add(1);
+        (self.0 &gt;&gt; 32) as f64 / 4294967296.0
+    }
+    fn draw(&amp;mut self) -&gt; Reading {
+        std::array::from_fn(|_| 2.0 * self.next() - 1.0)
+    }
+}
+
+#[derive(Clone, Copy)]
+struct Event {
+    slot: usize,
+    cue: f64,
+    x: Reading,
+}
+
+struct Case {
+    stream: Vec&lt;Event&gt;,
+    job: usize,
+    stamp: f64,
+    label: f64,
+}
+
+fn sample(r: &amp;mut Rng, job: usize, gap: usize, agree: f64, noise: f64) -&gt; Case {
+    let a = r.draw();
+    let b = r.draw();
+    let [x, y, z] = std::array::from_fn(|i| a[i] - b[i]);
+    let score = if job == 0 { x + y - z } else { x - y + z };
+    let truth = if score &gt; 0.0 { 1.0 } else { 0.0 };
+    let stamp = (2.0 * truth - 1.0) * if r.next() &lt; agree { 1.0 } else { -1.0 };
+    let label = if r.next() &lt; noise { 1.0 - truth } else { truth };
+    let mut stream = Vec::new();
+    for (slot, value) in [a, b].into_iter().enumerate() {
+        let start = stream.len();
+        stream.push(Event {
+            slot,
+            cue: 0.9,
+            x: value,
+        });
+        for j in 0..gap {
+            stream.push(Event {
+                slot,
+                cue: if j == 0 { 0.6 } else { 0.2 },
+                x: r.draw(),
+            });
+        }
+        let index = (r.next() * (gap + 1) as f64) as usize;
+        stream.swap(start, start + index);
+    }
+    Case {
+        stream,
+        job,
+        stamp,
+        label,
+    }
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>A gap of 3 produces eight events, four per sensor. Each slot has exactly one 0.9. A gap of zero produces two events.</p></div>
+</section>
+<section id="state" data-name="Choose what to remember"><h2>Choose what to remember</h2>
+<h3 class="step" id="step-memory"><span class="stepNo"></span>Write a recurrent cell</h3><label class="stepDone"><input type="checkbox" data-step="memory" aria-label="Done · Write a recurrent cell"> Done</label>
+<p>A recurrent cell reads one event and changes its state. For each slot keep three measurements and the strongest cue so far. Copy a new measurement only if its cue strictly beats the record. Equal scores keep the earlier item. Construct the state inside remember so a second report always starts empty.</p>
+<p>All three write rules use the same equation. For mix = 0 keep the old value. For mix = 1 replace it. A fractional mix moves partway toward the new value.</p>
+<div class="eq">next = old + mix × (new − old)</div>
+<p>Suppose the first reading in a coordinate is 4 with cue 0.9 and the next is 10 with cue 0.6. Best retains 4. Last accepts both cues and ends at 10. Blend starts at zero, reaches 3.6 and then reaches 7.44. You can spot an accidental overwrite by trying those numbers. They are deliberately larger than the simulated readings.</p>
+<figure class="cmd file"><figcaption><span>Listing 2 · src/main.rs · Recurrent memory</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[derive(Clone, Copy)]
+enum Write {
+    Best,
+    Last,
+    Blend,
+}
+
+fn remember(events: &amp;[Event], mode: Write) -&gt; Reading {
+    let mut cells = [[0.0; 3]; 2];
+    let mut best = [0.0; 2];
+    for &amp;Event { slot, cue, x } in events {
+        let mix = match mode {
+            Write::Best =&gt; {
+                if cue &gt; best[slot] {
+                    1.0
+                } else {
+                    0.0
+                }
+            }
+            Write::Last =&gt; {
+                if cue &gt;= 0.5 {
+                    1.0
+                } else {
+                    0.0
+                }
+            }
+            Write::Blend =&gt; cue,
+        };
+        best[slot] = f64::max(best[slot], cue);
+        for (v, new) in cells[slot].iter_mut().zip(x) {
+            *v += mix * (new - *v);
+        }
+    }
+    std::array::from_fn(|i| cells[0][i] - cells[1][i])
+}</code></pre></figure>
+<p>The pattern &amp;Event copies a small value from a borrowed slice. The zip pairs a mutable coordinate with one incoming number. The function returns the difference only after both blocks finish. Its state has eight numbers even when the input grows. Our generator keeps the events in a vector for convenience. An actual stream could feed the loop one event at a time.</p>
+<div class="callout warn"><strong>Careful</strong><p>We supplied the cue. A model that estimates reliability would need another input, a training objective and a test of its mistakes. This cell demonstrates a recurrent update. It cannot perform the open-ended retrieval of a <a class="termLink" title="Glossary · Language model" href="glossary-language-model.html">language model</a>.</p></div>
+<h3 class="step" id="step-encode"><span class="stepNo"></span>Build a fixed hidden layer</h3><label class="stepDone"><input type="checkbox" data-step="encode" aria-label="Done · Build a fixed hidden layer"> Done</label>
+<p>Keep a direct path for x, y, z and the stamp. Create sixteen more features by walking around those four inputs in pairs, including the last paired with the first. Try all four sign choices on each pair. For the pair (0.5, 1), the sums are 1.5, 0.5, −0.5 and −1.5. A rectified linear unit sets negative results to zero. Each of these units is a neuron with two fixed nonzero weights.</p>
+<p>The low two bits of i select the first coordinate. The expression i &amp; 4 checks the bit with place value four. If it is set, flip the first sign. The mask 8 controls the other sign. This creates four pairs times four sign choices. Sort their indices so we can silence all but the six strongest responses without losing which feature is which. Stable sorting settles equal scores by earlier index. At most ten of twenty values survive when we include the direct path.</p>
+<p>Divide every component by the Euclidean length so that an unusually large reading cannot dominate just by scale. If the length is zero, the tiny floor prevents division by zero. This normalization is a design choice. Scale could matter for another problem.</p>
+<figure class="cmd file"><figcaption><span>Listing 3 · src/main.rs · Frozen features</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn encode(diff: Reading, stamp: f64, keep: usize) -&gt; Code {
+    let [x, y, z] = diff;
+    let raw = [x, y, z, stamp];
+    let mut h = [0.0; 20];
+    h[..4].copy_from_slice(&amp;raw);
+    for i in 0..16 {
+        let a = raw[i % 4];
+        let b = raw[(i + 1) % 4];
+        let u = if i &amp; 4 == 0 { a } else { -a };
+        let v = if i &amp; 8 == 0 { b } else { -b };
+        h[i + 4] = (u + v).max(0.0);
+    }
+    let mut order: [usize; 16] = std::array::from_fn(|i| i + 4);
+    order.sort_by(|&amp;a, &amp;b| h[b].total_cmp(&amp;h[a]));
+    for &amp;i in order.iter().skip(keep) {
+        h[i] = 0.0;
+    }
+    let length = h.iter().map(|x| x * x).sum::&lt;f64&gt;().sqrt().max(1e-12);
+    h.map(|v| v / length)
+}
+
+#[derive(Clone, Copy)]
+struct Pair {
+    codes: [Code; 2],
+    job: usize,
+    y: f64,
+}
+
+fn prepare(c: &amp;Case, cfg: Config) -&gt; Pair {
+    let d = remember(&amp;c.stream, cfg.write);
+    let s = if cfg.mask { 0.0 } else { c.stamp };
+    let other = if cfg.flip { -s } else { s };
+    Pair {
+        codes: [encode(d, s, cfg.keep), encode(d, other, cfg.keep)],
+        job: c.job,
+        y: c.label,
+    }
+}</code></pre></figure>
+<p>Prepare a second view by reversing only the stamp and encoding again. A sign change can alter which hidden units win. Flipping the stamp coordinate of an already encoded vector would leave the old winners in place. The label stays fixed because the generator never uses the stamp to compute truth.</p>
+<div class="callout expect"><strong>Check</strong><p>Setting keep to zero leaves the normalized direct path. Setting mask to true hides the stamp in both views. Setting flip to false repeats the same input twice and preserves the number of computations.</p></div>
+</section>
+<section id="classify" data-name="Combine a specialist and a shared prediction" data-group="II · Teach the network"><h2>Combine a specialist and a shared prediction</h2>
+<h3 class="step" id="step-predict"><span class="stepNo"></span>Define the weights and the forward pass</h3><label class="stepDone"><input type="checkbox" data-step="predict" aria-label="Done · Define the weights and the forward pass"> Done</label>
+<p>Use a row of twenty weights for each task, followed by one shared row. For task 0 add rows 0 and 2. For task 1 add rows 1 and 2. Multiply this effective row by the code and sum. The resulting score is the logit. One report uses forty of the sixty prediction weights and also determines which row receives the next update.</p>
+<p>This is a small example of conditional computation with an explicit route. In a <a href="neural-networks.html#experts">mixture of experts</a> with a learned router, the network has to choose a route. Giving the route here lets us ask what happens when otherwise incompatible tasks have private weights.</p>
+<p>If two nonzero features are 0.6 and 0.8 and the corresponding effective weights are 1 and −0.5, the logit is 0.2. The sigmoid turns it into a probability of about 0.55. Compute the exponential of a nonpositive number in either branch. This keeps a very negative logit from asking the computer for exp(1000).</p>
+<figure class="cmd file"><figcaption><span>Listing 4 · src/main.rs · Settings and prediction</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[derive(Clone, Copy)]
+struct Config {
+    write: Write,
+    keep: usize,
+    flip: bool,
+    mask: bool,
+    robust: bool,
+    replay: bool,
+    pull: f64,
+    rate: f64,
+    spread: f64,
+    boost: f64,
+    shared_only: bool,
+}
+
+const MODEL: Config = Config {
+    write: Write::Best,
+    keep: 6,
+    flip: true,
+    mask: false,
+    robust: true,
+    replay: true,
+    pull: 0.002,
+    rate: 0.18,
+    spread: 0.5,
+    boost: 4.0,
+    shared_only: false,
+};
+
+#[derive(Clone, Default)]
+struct Net {
+    w: [Code; 3],
+    slow: [Code; 3],
+    signal: [f64; 2],
+}
+
+fn sigmoid(a: f64) -&gt; f64 {
+    let e = (-a.abs()).exp();
+    if a &gt;= 0.0 {
+        1.0 / (1.0 + e)
+    } else {
+        e / (1.0 + e)
+    }
+}
+
+impl Net {
+    fn logit(&amp;self, h: Code, job: usize) -&gt; f64 {
+        (0..20)
+            .map(|i| h[i] * (self.w[2][i] + self.w[job][i]))
+            .sum()
+    }
+    fn gain(&amp;self, job: usize, cfg: Config) -&gt; f64 {
+        let m = (1.0 - cfg.spread) * self.signal[job] + cfg.spread * self.signal[1 - job];
+        1.0 + cfg.boost * (m - 0.35).max(0.0)
+    }
+}</code></pre></figure>
+<p>Default creates zeros for all rows and both traces. It is safe to start this output layer at zero. The fixed hidden units already compute different functions and the task rows receive different examples. Identically initialized trainable hidden neurons on identical paths could remain identical.</p>
+<p>The slow rows are additional training state. They never enter logit. Config is Copy so we can make a one-field change and inherit the remaining settings with ..MODEL. Keep these switches in one place to compare variants under the same data draws.</p>
+<h3 class="step" id="step-derivative"><span class="stepNo"></span>Derive the correction before programming it</h3><label class="stepDone"><input type="checkbox" data-step="derivative" aria-label="Done · Derive the correction before programming it"> Done</label>
+<p>For label y and logit a, the negative log probability of the right class is log(1 + exp(a)) − ya. For a large positive a, factor exp(a) out of the <a class="termLink" title="Glossary · Logarithm" href="glossary-logarithm.html">logarithm</a>. A single expression now works on both sides of zero.</p>
+<div class="eq">loss = max(a, 0) − ya + log(1 + exp(−|a|))</div>
+<p>The <a href="https://doc.rust-lang.org/std/primitive.f64.html">ln_1p method</a> handles the final logarithm even for a tiny argument. Differentiating the original expression gives exp(a)/(1 + exp(a)) − y, or sigmoid(a) − y. The <a class="termLink" title="Glossary · Derivative" href="glossary-derivative.html">derivative</a> of a with respect to an active weight equals the corresponding input h. Multiply them and average the two views.</p>
+<div class="eq">derivative for weight i = ½[(p₁ − y)h₁ᵢ + (p₂ − y)h₂ᵢ]</div>
+<p>At zero weights both predictions equal 0.5. For a positive label and a feature equal to 0.6 in both views, the derivative is −0.3. Descent increases that weight. If the two values were equal and opposite their first derivatives would cancel. This helps explain why changing the stamp can break the shortcut.</p>
+<figure class="cmd file"><figcaption><span>Listing 5 · src/main.rs · Loss and reliability</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[derive(Clone, Copy, Default)]
+struct History {
+    mean: f64,
+    var: f64,
+    seen: usize,
+}
+
+impl History {
+    fn observe(&amp;mut self, loss: f64) -&gt; f64 {
+        let delta = loss - self.mean;
+        self.mean += 0.3 * delta;
+        self.var = 0.7 * (self.var + 0.3 * delta * delta);
+        self.seen += 1;
+        if self.seen &lt;= 2 {
+            1.0
+        } else {
+            sigmoid(3.0 - self.mean / (self.var.sqrt() + 0.1))
+        }
+    }
+}
+
+fn gradient(net: &amp;Net, p: Pair) -&gt; (Code, f64, f64) {
+    let mut grad = [0.0; 20];
+    let mut loss = 0.0;
+    let mut error = 0.0;
+    for h in p.codes {
+        let a = net.logit(h, p.job);
+        loss += 0.5 * (a.max(0.0) - p.y * a + (-a.abs()).exp().ln_1p());
+        let d = sigmoid(a) - p.y;
+        error += 0.5 * d.abs();
+        for (g, v) in grad.iter_mut().zip(h) {
+            *g += 0.5 * d * v;
+        }
+    }
+    (grad, loss, error)
+}</code></pre></figure>
+<p>Each item also keeps a short history. With each visit the moving mean takes 30% of the distance to the new loss. The variance update accounts for movement of that mean. A persistently high loss with small variation reduces the example’s influence after two visits. A rare but correctly labeled example may look just as difficult. Compare with robust set to false before trusting the rule.</p>
+<p>Notice that <a class="termLink" title="Glossary · Gradient" href="glossary-gradient.html">gradient</a> returns three different quantities. The signed derivative sets direction, the loss measures the cost of the label and the mean absolute prediction error updates a signal for later cases. The history and signal are controls on the optimizer. We do not differentiate through those controls.</p>
+</section>
+<section id="signal" data-name="Let an error affect the whole layer"><h2>Let an error affect the whole layer</h2>
+<h3 class="step" id="step-modulation"><span class="stepNo"></span>Compute a shared learning gain</h3><label class="stepDone"><input type="checkbox" data-step="modulation" aria-label="Done · Compute a shared learning gain"> Done</label>
+<p>A neuromodulator can influence how readily connections change. In this simplified analogy each expert keeps a trace of past absolute errors. Every active weight in its row and the shared row uses the same multiplier. Spreading halfway toward the neighbor makes both experts read the layer average. Their own features and gradients still set the direction of each change.</p>
+<div class="lab pad"><h3>Warn the other specialist</h3><p>Set the share to zero. Raise the other trace. Then share half. Can the idle expert change the next step without supplying its gradient?</p><div id="rsGain"></div><div id="rsGainRead" role="status" class="valueBox"></div></div>
+<p>Take traces 0.1 and 0.9. Their average is 0.5. Subtract the threshold 0.35, clip below zero and multiply by four. Adding one gives a gain of 1.6. The specialist rate rises from 0.18 to 0.288. The shared row takes 40% of that rate to limit interference. With trust one and derivative −0.3, the specialist increases by 0.0864 before the slow pull.</p>
+<figure class="cmd file"><figcaption><span>Listing 6 · src/main.rs · Modulated learning</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>impl Net {
+    fn learn(&amp;mut self, p: Pair, history: &amp;mut History, cfg: Config) -&gt; f64 {
+        let j = p.job;
+        let rate = cfg.rate * self.gain(j, cfg);
+        let (grad, loss, error) = gradient(self, p);
+        let trust = if cfg.robust {
+            history.observe(loss)
+        } else {
+            1.0
+        };
+        for row in [j, 2] {
+            if row == j &amp;&amp; cfg.shared_only {
+                continue;
+            }
+            let scale = if row == 2 { 0.4 } else { 1.0 };
+            for (i, g) in grad.iter().enumerate() {
+                let fast = &amp;mut self.w[row][i];
+                let slow = &amp;mut self.slow[row][i];
+                *fast -= rate * scale * trust * g;
+                let gap = *slow - *fast;
+                *fast += cfg.pull * gap;
+                *slow -= 0.0002 * gap;
+            }
+        }
+        self.signal[j] += 0.2 * (error - self.signal[j]);
+        loss
+    }
+}</code></pre></figure>
+<p>Use the old traces first. Only after applying the gradient do we move the active trace 20% toward the observed error. That order keeps the warning causal. The inactive specialist retains its weights and its trace. A stale warning can keep the gain high long after a change. The trace lies between zero and one, so the chosen gain never exceeds 3.6.</p>
+<p>Calculate the gap after the gradient but before moving either partner. Move the fast value 0.2% toward the slow one and the slow value 0.02% back toward the fast one. If the fast weight has reached 1 and the slow one is 0, the result is 0.998 and 0.0002. A sign mistake makes them diverge. The slow copy can preserve old behavior or impede a useful change.</p>
+<div class="callout expect"><strong>Check</strong><p>The same gradient is valid for both active rows because their weights add inside logit. The 0.4 multiplier changes the optimizer. A finite-difference check of the loss should still see the full derivative in both rows.</p></div>
+</section>
+<section id="replay" data-name="Train one task after the other"><h2>Train one task after the other</h2>
+<h3 class="step" id="step-practice"><span class="stepNo"></span>Keep a small store of earlier examples</h3><label class="stepDone"><input type="checkbox" data-step="practice" aria-label="Done · Keep a small store of earlier examples"> Done</label>
+<p>An epoch means one pass over a task’s examples. Generate 160 reports once per task and revisit them eight times in the same order. Each item owns its history. Recreating the history on every visit would prevent trust from ever changing.</p>
+<p>Keep the first 32 task 0 pairs when task 0 ends. During task 1, follow positions 0, 4, 8 and so on with a replay update. The index counts through forty replays per epoch and wraps around the 32 entries. After eight epochs each saved item gets ten more visits. Using the first entries is convenient for these independent draws. An ordered stream could make that sample severely biased.</p>
+<figure class="cmd file"><figcaption><span>Listing 7 · src/main.rs · A bounded replay store</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[derive(Clone, Copy)]
+struct Item {
+    pair: Pair,
+    history: History,
+}
+
+fn train(seed: u64, cfg: Config) -&gt; Net {
+    let mut r = Rng(seed);
+    let mut net = Net::default();
+    let mut store: Vec&lt;Item&gt; = Vec::new();
+    for job in 0..2 {
+        let mut data: Vec&lt;Item&gt; = (0..160)
+            .map(|_| Item {
+                pair: prepare(&amp;sample(&amp;mut r, job, 3, 0.95, 0.15), cfg),
+                history: History::default(),
+            })
+            .collect();
+        for epoch in 0..8 {
+            for (i, item) in data.iter_mut().enumerate() {
+                net.learn(item.pair, &amp;mut item.history, cfg);
+                if !store.is_empty() &amp;&amp; i % 4 == 0 {
+                    if cfg.replay {
+                        let index = (i / 4 + epoch * 40) % store.len();
+                        let old = &amp;mut store[index];
+                        net.learn(old.pair, &amp;mut old.history, cfg);
+                    } else {
+                        net.learn(item.pair, &amp;mut item.history, cfg);
+                    }
+                }
+            }
+        }
+        if job == 0 {
+            store.extend(data.into_iter().take(32));
+        }
+    }
+    net
+}</code></pre></figure>
+<p>The two tasks cost 2 × 160 × 8 = 2,560 ordinary updates. Task 1 adds 320 more. With replay off we spend the same number of updates repeating current cases. Repeats also advance those cases’ histories, so this comparison measures a training policy, including that side effect.</p>
+<p>The saved codes alone need 32 × 2 × 20 × 8 = 10,240 bytes, before labels, task IDs, histories and allocation. In this small problem the raw readings could be cheaper. Storing features saves running the encoder again. If the encoder changes, yesterday’s feature number six might mean something different today.</p>
+<div class="callout warn"><strong>Careful</strong><p>A saved feature <a class="termLink" title="Glossary · Vector" href="glossary-vector.html">vector</a> may reveal information about the original data. This example uses generated numbers only.</p></div>
+</section>
+<section id="evaluate" data-name="Measure a model that has stopped learning" data-group="III · Test the design"><h2>Measure a model that has stopped learning</h2>
+<h3 class="step" id="step-score"><span class="stepNo"></span>Make two tests that disagree about the shortcut</h3><label class="stepDone"><input type="checkbox" data-step="score" aria-label="Done · Make two tests that disagree about the shortcut"> Done</label>
+<p>Test on a fresh stream with twelve distractors per slot and clean labels. Compute accuracy separately for the old and new task. The function hit gives half credit for exactly tied scores. Evaluate only the original view. Reading the edited version as well would change the deployment rule.</p>
+<p>Use the same seed for both test conditions so the triples, positions and labels match. Changing agreement from 95% to 5% reverses the association in expectation. Running the generator from the beginning for each configuration also keeps the training cases aligned.</p>
+<figure class="cmd file"><figcaption><span>Listing 8 · src/main.rs · Test a frozen model</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn hit(net: &amp;Net, p: Pair) -&gt; f64 {
+    let margin = net.logit(p.codes[0], p.job) * (2.0 * p.y - 1.0);
+    if margin &gt; 0.0 {
+        1.0
+    } else if margin &lt; 0.0 {
+        0.0
+    } else {
+        0.5
+    }
+}
+
+fn evaluate(net: &amp;Net, seed: u64, cfg: Config, agree: f64) -&gt; [f64; 2] {
+    let mut r = Rng(seed + 100_000);
+    std::array::from_fn(|job| {
+        let mut total = 0.0;
+        for _ in 0..500 {
+            let c = sample(&amp;mut r, job, 12, agree, 0.0);
+            total += hit(net, prepare(&amp;c, cfg));
+        }
+        total / 5.0
+    })
+}
+
+fn main() {
+    let seed = std::env::args()
+        .nth(1)
+        .map_or(42, |s| s.parse::&lt;u64&gt;().expect(&quot;integer seed&quot;));
+    assert!(seed &lt;= u64::MAX - 100_000, &quot;seed too large&quot;);
+    for (name, cfg) in [
+        (&quot;combined&quot;, MODEL),
+        (
+            &quot;linear&quot;,
+            Config {
+                mask: true,
+                keep: 0,
+                robust: false,
+                pull: 0.,
+                boost: 0.,
+                replay: false,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;no edits&quot;,
+            Config {
+                flip: false,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;no replay&quot;,
+            Config {
+                replay: false,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;one head&quot;,
+            Config {
+                shared_only: true,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;last cue&quot;,
+            Config {
+                write: Write::Last,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;blend&quot;,
+            Config {
+                write: Write::Blend,
+                ..MODEL
+            },
+        ),
+        (
+            &quot;mask stamp&quot;,
+            Config {
+                mask: true,
+                ..MODEL
+            },
+        ),
+    ] {
+        let net = train(seed, cfg);
+        let [a, b] = evaluate(&amp;net, seed, cfg, 0.05);
+        let [u, v] = evaluate(&amp;net, seed, cfg, 0.95);
+        println!(&quot;{name:12} reversed {a:5.1} {b:5.1}   familiar {u:5.1} {v:5.1}&quot;);
+    }
+}</code></pre></figure>
+<p>The two numbers after reversed give the old and new task accuracies in percent. The familiar pair uses the original stamp convention. Dividing the total by five converts a count out of 500 into a percentage. The linear comparison removes the stamp, the nonlinear features and several learning controls. It tests whether that whole package is worth its cost. It cannot tell us which part caused a difference.</p>
+<h3 class="step" id="step-tests"><span class="stepNo"></span>Check every weight</h3><label class="stepDone"><input type="checkbox" data-step="tests" aria-label="Done · Check every weight"> Done</label>
+<p>The last listing belongs in the same file. Rust includes this module during <a href="https://doc.rust-lang.org/book/ch11-01-writing-tests.html">testing</a>. The test check_every_partial changes one weight at a time by a tiny amount in both directions, recomputes the loss, and divides the difference by twice the change. The unused row must give zero. Use independent clones so every comparison starts from the same weights.</p>
+<figure class="cmd file"><figcaption><span>Listing 9 · src/main.rs · Tests for invariants and gradients</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn memory_resets_and_ignores_weaker_writes() {
+        let e = Event {
+            slot: 0,
+            cue: 0.9,
+            x: [1.0, 2.0, 3.0],
+        };
+        let f = Event {
+            slot: 0,
+            cue: 0.6,
+            x: [0.0; 3],
+        };
+        assert_eq!(remember(&amp;[e, f], Write::Best), e.x);
+        assert_eq!(remember(&amp;[f, e], Write::Best), e.x);
+        assert_eq!(remember(&amp;[], Write::Best), [0.0; 3]);
+        assert_eq!(remember(&amp;[e, f], Write::Last), f.x);
+    }
+
+    #[test]
+    fn normalized_and_sparse() {
+        let h = encode([0.4, 0.7, -1.1], 1.0, 6);
+        assert_eq!(h[4..].iter().filter(|&amp;&amp;v| v &gt; 0.0).count(), 6);
+        assert!((h.iter().map(|v| v * v).sum::&lt;f64&gt;() - 1.0).abs() &lt; 1e-12);
+        assert_eq!(encode([0.0; 3], 0.0, 6), [0.0; 20]);
+    }
+
+    #[test]
+    fn check_every_partial() {
+        let p = prepare(&amp;sample(&amp;mut Rng(5), 0, 3, 0.95, 0.0), MODEL);
+        let mut net = Net::default();
+        net.w[0][2] = 0.7;
+        let g = gradient(&amp;net, p).0;
+        let eps = 1e-5;
+        for row in 0..3 {
+            for (i, &amp;v) in g.iter().enumerate() {
+                let mut plus = net.clone();
+                let mut minus = net.clone();
+                plus.w[row][i] += eps;
+                minus.w[row][i] -= eps;
+                let numeric = (gradient(&amp;plus, p).1 - gradient(&amp;minus, p).1) / (2.0 * eps);
+                let expected = if row == 1 { 0.0 } else { v };
+                assert!((numeric - expected).abs() &lt; 1e-8);
+            }
+        }
+    }
+
+    #[test]
+    fn sharing_changes_gain_without_writing_idle_weights() {
+        let mut net = Net::default();
+        net.signal = [1.0, 0.0];
+        assert!((net.gain(1, MODEL) - 1.6).abs() &lt; 1e-12);
+        assert_eq!(
+            net.gain(
+                1,
+                Config {
+                    spread: 0.0,
+                    ..MODEL
+                }
+            ),
+            1.0
+        );
+        let p = prepare(&amp;sample(&amp;mut Rng(2), 0, 3, 0.95, 0.0), MODEL);
+        net.learn(p, &amp;mut History::default(), MODEL);
+        assert_eq!(net.w[1], [0.0; 20]);
+        assert_ne!(net.w[2], [0.0; 20]);
+    }
+
+    #[test]
+    fn finite_loss_and_repeatable_training() {
+        let mut net = Net::default();
+        let p = prepare(&amp;sample(&amp;mut Rng(7), 0, 3, 0.95, 0.0), MODEL);
+        net.w[0][0] = 1e6;
+        assert!(gradient(&amp;net, p).1.is_finite());
+        assert_eq!(train(8, MODEL).w, train(8, MODEL).w);
+    }
+}</code></pre></figure>
+<figure class="cmd sh"><figcaption><span>Run inside signals</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo test
+cargo run --release
+cargo run --release -- 43</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Expect five passing tests. The first run uses 42. The second supplies 43 after Cargo’s separator. The program prints results and exits. It trains again each time and writes no checkpoint.</p></div>
+<figure class="cmd out"><figcaption><span>Reference run · seed 42 · percent correct</span></figcaption><pre tabindex="0"><code>combined     reversed  76.8  96.6   familiar  76.8  96.6
+linear       reversed  94.6  97.2   familiar  94.6  97.2
+no edits     reversed  11.2   5.2   familiar  94.0  94.8
+no replay    reversed  89.4  96.8   familiar  89.4  96.8
+one head     reversed  51.8  90.6   familiar  51.8  90.6
+last cue     reversed  66.6  84.2   familiar  66.6  84.2
+blend        reversed  62.6  69.6   familiar  62.6  69.6
+mask stamp   reversed  89.0  97.6   familiar  89.0  97.6</code></pre></figure>
+<p>If a gradient differs by a factor of two, check the half weights on the two views. If every reversed result follows familiar accuracy even without edits, check whether the stamp really enters raw. If all results are 50%, check the sign of the logit and whether the weights you update belong to the model you later test. Preserve the first failing seed.</p>
+</section>
+<section id="change" data-name="Make the next decision"><h2>Make the next decision</h2>
+<h3 class="step" id="step-compare"><span class="stepNo"></span>Decide which mechanisms belong</h3><label class="stepDone"><input type="checkbox" data-step="compare" aria-label="Done · Decide which mechanisms belong"> Done</label>
+<p>The combined network is an experiment. For seed 42 the linear version does better on both reversed tasks. Across twelve fresh seeds the combined version averaged 89.18% and the masked linear version 91.50%. The rules really are linear in the differences. When you know exactly which input is irrelevant, start by removing it.</p>
+<div class="tableView" role="region" tabindex="0" aria-label="How the fourteen studies enter the design"><table><thead><tr><th>Research question</th><th>Decision in this program</th></tr></thead><tbody><tr><th>Memory gates and confidence writes</th><td>Use two recurrent cells. Compare Best, Last and Blend.</td></tr><tr><th>Relative comparisons and edited backgrounds</th><td>Subtract the triples. Compare editing the stamp, repeating it and masking it.</td></tr><tr><th>Pattern separation and dendritic branches</th><td>Use competition between fixed rectified pairs. Try keep = 16 and keep = 0. The grouped branch experiment did not establish a gain.</td></tr><tr><th>Steady surprise and slow partners</th><td>Track each item’s loss and keep a slow row. Turn each off separately to expose costs.</td></tr><tr><th>Latent replay</th><td>Freeze the encoding and replay actual codes. The earlier paper sampled summaries.</td></tr><tr><th>Fatigue, surprise cuts and falling votes</th><td>The task selects its specialist. There is no router queue, token cache or vote to optimize. None of these studies established a reason to add one here.</td></tr><tr><th>Layer modulation and the combined comparison</th><td>Let past error change the next rate. Keep a simpler competitor and report the outcomes on both jobs.</td></tr></tbody></table></div>
+<p>These studies borrow ideas from <a href="https://arxiv.org/abs/1912.01100">latent replay</a>, <a href="https://arxiv.org/abs/1705.07241">diffusing learning signals</a>, <a href="https://arxiv.org/abs/2002.10585">learned control of plasticity</a> and <a href="https://arxiv.org/abs/1701.06538">sparse expert routing</a>. The fixed gates and traces here are teaching choices. The task supplies the routes and the measurement cues. The three new <a href="optimizing-neural-networks.html#exploration-stream">papers</a> explain the controls, variability and limits.</p>
+<h3 class="step" id="step-repeat"><span class="stepNo"></span>Repeat the studies or change one assumption</h3><label class="stepDone"><input type="checkbox" data-step="repeat" aria-label="Done · Repeat the studies or change one assumption"> Done</label>
+<p>To reproduce all three comparisons, put <a href="assets/papers/optnet_trials.rs">optnet_trials.rs</a>, <a href="assets/papers/optnet_stream.rs">optnet_stream.rs</a> and <a href="assets/papers/optnet_summary.py">optnet_summary.py</a> together in an empty scratch folder outside signals. Use Python 3.9 or later for the summary. The redirection creates or replaces optnet-trials.csv in that folder. Keep the <a href="assets/papers/optnet-trials.csv">recorded results</a> separately.</p>
+<figure class="cmd sh"><figcaption><span>In the scratch folder on macOS or Linux</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>rustc --edition 2024 -O optnet_trials.rs -o trials
+./trials &gt; optnet-trials.csv
+python3 -B optnet_summary.py</code></pre></figure>
+<p>The first comparison reverses one or both tasks and scores each new example before learning from it. The second keeps the trained model fixed and changes the write rule. The third trains every variant from scratch. In the summary, wins always count the reference model named in the heading. A positive difference favors that model.</p>
+<p>Return to signals. The generator swaps the true reading into one random position. With twelve distractors the strong decoy comes later only when the true one stays first. Replace the two lines beginning with let index and stream.swap in listing 1 with this loop. It chooses the last remaining event uniformly and repeats for each shorter prefix.</p>
+<figure class="cmd file"><figcaption><span>Optional experiment · replace the swap inside sample</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>        for end in (1..=gap).rev() {
+            let pick = (r.next() * (end + 1) as f64) as usize;
+            stream.swap(start + end, start + pick);
+        }</code></pre></figure>
+<p>Predict what will happen to Last when the strong decoy now follows the true item about half the time. Run the tests and both seeds again. The extra draws change subsequent examples. Compare Best and Last within the new generator and use fresh seeds for a formal test. Restore the original swap before matching the reference table.</p>
+<details><summary><span>How can I check the shuffle experiment?</span></summary><p>On seed 42 with the shuffle, the reversed scores were 87.6% and 91.6% for Best in the combined row, against 53.4% and 61.4% for Last. The earlier last-write result depended heavily on the placement of the distractor. This is a follow-up demonstration using a development seed.</p></details>
+<details><summary><span>What would justify keeping the complex version?</span></summary><p>Choose a task where the measurements interact, for instance a rule involving the product xy. Decide what improvement would justify extra memory before training. Give both variants the same data and tuning budget. Keep a final set of unseen streams for the decision, including streams with unreliable cues.</p></details>
+</section>
+<aside class="fieldwork" id="extension"><h3>Extension challenge</h3><p>Disable one optional component and keep the training budget fixed.</p><p><b>Check your work</b> Compare the same held-out sequences over repeated seeds and report one case where the change hurts.</p></aside></article><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="near"><a href="make-a-neural-network-from-scratch-in-rust.html" data-stop="rustnet"><small>Another branch · Teach a program to read digits</small><strong>Make a Neural Network from Scratch in Rust</strong><span>Use Rust to turn a drawing into ten probabilities.</span><em>About 2 to 3 hours</em></a></li><li class="lead"><a href="introduction-to-rust.html" data-stop="rust"><small>Another path · Computers and Code</small><strong>Introduction to Rust</strong><span>Learn Rust from the first line to threads. Follow values as they move, argue with a borrow checker and build a tested command-line program.</span><em>2 hr 15 min</em></a></li></ul><p><a href="optimizing-neural-networks.html">← Back to Optimizing Neural Networks</a><a href="paths.html#data-and-decisions">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/build-ai-in-rust">Build AI in Rust</a></div></nav><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-language-model.html">Language model</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Language_model" aria-label="Language model on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-logarithm.html">Logarithm</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Logarithm" aria-label="Logarithm on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-derivative.html">Derivative</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Derivative" aria-label="Derivative on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-gradient.html">Gradient</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Gradient" aria-label="Gradient on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-vector.html">Vector</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)" aria-label="Vector on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related pages"><div><strong>See also</strong><span><a href="introduction-to-rust.html">Introduction to Rust</a><a href="neural-networks.html">Neural Networks</a><a href="optimizing-neural-networks.html">Optimizing Neural Networks</a><a href="make-a-neural-network-from-scratch-in-rust.html">Make a Neural Network from Scratch in Rust</a><a href="create-an-llm-in-rust.html">Create an LLM in Rust</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a><a href="lessons.html#data-science">Data science</a></span></div></nav><footer class="row"><a href="lessons.html#tutorials">All tutorials</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save tutorial</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-25T19:59:10Z">25 December 2026 at 19:59:10 UTC</time>.<br>Created on <time datetime="2026-12-25">25 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

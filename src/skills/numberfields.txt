@@ -1,0 +1,33 @@
+# integers|Algebraic integers and discriminants|integers|Test a number with its minimal polynomial again|Find the ring of integers of a cubic field
+Which of these numbers is an|1|apply|2=The rule for d ≡ 1 modulo 4 is used for 7 as well.
+The number (1 + √13)/2 is|1|calculate|The product is computed as (1 + 13)/4.
+Give the discriminant of the quadratic|2|calculate|The remainder of a negative number is computed wrongly, so −23 is multiplied by 4.
+Show that 1/2 is not an|2|explain|It is only observed that 2x − 1 has the root 1/2, without excluding other polynomials.
+# ideals|Ideals, splitting and Frobenius elements|splitting|Factor a few primes in a quadratic field again|Describe the splitting in the field of 5th roots of unity
+What is unique in the ring|1|recall|1=Unique factorization of elements is believed to hold in every field.
+What happens to the prime 13|1|apply|1=13 is confused with a prime that leaves remainder 3 modulo 4.
+A prime p has the prime|2|calculate|3=The numbers e and f are added over the two ideals in a wrong way.
+How do these primes behave in|2|apply|3 is believed to stay prime, because no element has norm 3.
+Choose a prime p from the|1|apply|A prime with remainder 1 modulo 4 is chosen.
+In a Galois extension of ℚ|2|recall|1=The share of the elements of order 3 is given.
+In ℤ[√−5] the ideal 𝔭 =|2|calculate|The norm is taken to be the product of the norms of the two generators.
+Modulo 7, x² + 5 ≡|2|calculate|The factorization is looked for over ℤ, where x² + 5 has no factors.
+In ℚ(ζ), with a primitive 5th|3|calculate|The order of the Frobenius element is taken for the number of prime ideals.
+A prime p does not divide|2|interpret|The number of factors is taken for the order.
+# classunits|Class groups, units and class number formula|classgroup|Bound the class number of a quadratic field again|Compute the class group of ℚ(√−14)
+What does a class number of|1|recall|1=The number of prime ideals is counted.
+What is the rank of the|2|recall|1=The units ±1 of ℤ are believed to be all.
+The number 3 + 2√2 has|1|calculate|The norm is computed with a plus sign, which gives 17.
+Put the steps in order to|2|explain|Finitely many ideals are claimed before a bound for the norm is available.
+Which numbers does the analytic class|2|recall|1=The formula is confused with a count of primes.
+In ℚ(√−5) every ideal class contains|2|apply|The failure of unique factorization is believed not to tell the size of the class group.
+By Dirichlet’s theorem the rank of|2|calculate|The complex embeddings are counted one by one and not in pairs.
+The smallest unit above 1 in|1|calculate|The two parts are squared one by one.
+# local|Local fields, adeles and ideles|localfields|Measure numbers with several absolute values again|Solve x² = −1 in the 5-adic numbers
+What is the 5-adic absolute value|1|calculate|1=The power of 5 is not turned over.
+Which sequence of components, one for|3|apply|1=Denominators are allowed at infinitely many places.
+What does the product formula say|2|recall|1=The statement for a unit at every place is given.
+The 3-adic absolute value of 18|1|calculate|A denominator 27 is believed to make the number small.
+A square root of −1 in|2|calculate|The approximation 2 is believed to be right modulo 25 as well.
+Which of these are ideles of|3|judge|Every adele without zeros is believed to be an idele.
+The rational number −45/7 has the|1|calculate|The sign or the prime 7 is given a small absolute value.

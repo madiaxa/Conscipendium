@@ -1,0 +1,13 @@
+# idea|Energy that tells what happens next
+A mass on a spring has an energy of motion and an energy of position. If you write the first with the <em>momentum</em> p, which is mass times speed, the total is H = p²/(2m) + ½kx². Here m is the mass, k the stiffness of the spring and x the distance from rest.
+The total energy, written with positions and momenta, is the <strong>Hamiltonian</strong>. It is more than a number to be kept constant. Its slopes give the motion. How fast H grows with p is the speed of the mass. How fast H grows with x, with the sign turned round, is the force, and so the rate at which p changes.
+So the state now, together with H, fixes the state a moment later. Repeat that, and you have the whole future.
+In quantum physics the Hamiltonian becomes an operation on the state of the system. The energies that a measurement can give are its <a href="glossary-eigen.html" class="termLink">eigenvalues</a>, and it again governs how the state changes with time.
+# example|A worked example
+Let m = 1 kg and k = 1 N/m. At x = 3 m and p = 4 kg m/s, H = 8 + 4.5 = 12.5 J. The slope with p is p/m = 4 m/s, the speed. The slope with x is kx = 3 N, so p shrinks by 3 kg m/s in each second.
+# try|Follow the arrow
+Each point of the plane is a state of the mass. The curve joins the states of equal energy. Predict whether the arrow points along the curve or across it.
+LAB
+# check|A distinction to remember
+The Hamiltonian must be written with momenta, not with speeds. Only then do its slopes give the motion. It equals the total energy in the usual cases, but not in all. In a rotating frame of reference, for example, the two can differ.
+? A free particle of 2 kg has H = p²/(2m). What do the slopes say at p = 6 kg m/s?|The slope with p is p/m = 3 m/s, so it moves at that speed. H does not depend on x, so no force acts and p stays 6.

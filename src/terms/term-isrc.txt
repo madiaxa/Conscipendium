@@ -1,0 +1,12 @@
+# idea|A number plate for a recording
+Two bands record a song with the same title. One of them has a studio version and a live version. When the radio plays one of the three, who should be paid? A title is not enough to tell. The music business therefore gives each recording a code that no other recording has, the <strong>ISRC</strong>.
+It has twelve characters. Today the first five name the registrant, the next two the year in which the code was assigned, and the last five are a running number. The code is often stored invisibly in the sound file, so that shops and stations can report exactly what was sold or played.
+<figure class="termFig"><svg viewBox="0 0 620 150" role="img" aria-label="The invented code QZ-ABC-26-00017 divided into its parts: registrant, year and number"><rect x="20" y="36" width="200" height="56" rx="6" fill="var(--tint)" stroke="var(--ink)" stroke-width="2"/><text x="120" y="71" text-anchor="middle" font-size="17" fill="var(--ink)">QZABC</text><text x="120" y="122" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">registrant</text><rect x="230" y="36" width="120" height="56" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><text x="290" y="71" text-anchor="middle" font-size="17" fill="var(--ink)">26</text><text x="290" y="122" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">year</text><rect x="360" y="36" width="220" height="56" rx="6" fill="var(--tint)" stroke="var(--ink)" stroke-width="2"/><text x="470" y="71" text-anchor="middle" font-size="17" fill="var(--ink)">00017</text><text x="470" y="122" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">running number</text></svg><figcaption>An invented code. The hyphens are only for reading.</figcaption></figure>
+# example|A worked example
+You release a song on two services and later on an album. If the recording is the same, it keeps the same ISRC, and its plays can be counted together.
+# try|New code or old?
+Decide whether each version needs an ISRC of its own.
+LAB
+# check|A distinction to remember
+The code belongs to the recording and not to the composition. A live version or a remix needs a new one. The composition has its own code, the ISWC.
+? An orchestra and a rock band both record the same composition. How many ISRCs and how many ISWCs are involved?|Two ISRCs, one for each recording, and one ISWC for the composition that they share.

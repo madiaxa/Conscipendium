@@ -1,0 +1,12 @@
+# idea|You cannot surprise yourself
+You have worked on your game for half a year. You know where the key is hidden, because you hid it. You will never again see the game as a newcomer does. So you need other people. You put the unfinished game in front of them, say as little as possible and watch. This is a <strong>playtest</strong>.
+The hard part is keeping quiet. When a tester walks past the door for the third time, you want to point at it. Do not. In the finished game you will not sit beside the player. Every moment in which you would like to help is a note for your list.
+A handful of testers is enough for the large problems. If most of them stumble at the same place, you do not need a hundred more to know.
+# example|A worked example
+Four of five testers walk past the staff lying on the grass. The rule for the staff is correct, but its color is too close to the ground. No amount of reading the code would have shown that.
+# try|How many testers?
+A problem trips up a certain share of players. Predict how many testers you need to see it at least once.
+LAB
+# check|A distinction to remember
+A playtest asks whether the game works for people. Checking whether the program follows its rules is quality assurance, and a program can do part of that work.
+? A tester says, “You should make the hero jump higher.” Should you do it?|Treat it as a hint and not as an order. Find out where the tester got stuck. Perhaps the ledge is too high, or it only <em>looks</em> reachable. People are good at noticing problems and less good at naming the cure.

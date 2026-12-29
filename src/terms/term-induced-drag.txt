@@ -1,0 +1,13 @@
+# idea|The price of holding yourself up
+To stay in the air, an airplane has to push air downward all the time. Moving air costs energy, and the engine has to pay. This cost shows up as a backward pull on the wing, the <strong>induced drag</strong>.
+How large it is depends on how the pushing is done. Think of a person who floats by throwing water down. You can throw much water gently or little water violently. The gentle way costs less energy for the same support. A wing with a long span reaches much air and can move it gently. An airplane that flies fast also meets much air in each second. A slow airplane with short wings has to throw a little air down hard.
+You can see part of the cost at the wingtips. Air slips around the tip from the high pressure below to the low pressure above and leaves a pair of long, spinning trails behind the airplane.
+# example|A worked example
+A wing pushes air downward, and at its tips air curls around from below. The wing then flies in air that sinks slightly, so its lift leans backward a little. For the same weight at half the speed, induced drag is about four times as large.
+# try|Find the cheapest speed
+One kind of drag falls with speed and the other rises. Predict where the sum is smallest: where one of them is zero, or where the two are equal?
+LAB
+The numbers describe an invented small airplane with a weight of 9,000 newtons.
+# check|A distinction to remember
+It behaves in the opposite way to other drag, which grows with speed. The total is smallest at a middle speed. Long, narrow wings have less of it, and that is why gliders have them.
+? Why do many airliners have upturned wingtips?|They hinder the flow around the tips and act somewhat like extra span. This lowers the induced drag without making the airplane too wide for the gates of an airport.

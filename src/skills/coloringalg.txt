@@ -1,0 +1,32 @@
+# exactways|Exact methods and their cost|exact|Compute the cover numbers of a triangle again|Compare the meaning of exponential time with other hard problems > pnp#growth
+Why does breadth-first search settle whether two colors are|1|explain|1=The method is imagined as a search among many colorings.
+A coloring method takes 2ⁿ steps, and your computer handles|2|calculate|1=Speed is believed to multiply the size, as it would for linear time.
+Let i(S) be the number of independent sets inside S, with|2|calculate|The pair of both ends is counted as an independent set, although an edge joins them.
+Match each method for exact coloring with its idea.|2|judge|All exact methods are taken for a trial of every coloring.
+In a Zykov tree for a path with three vertices, the only|3|calculate|The largest leaf is taken for the chromatic number.
+Let u and v be two vertices of G that are not adjacent.|3|explain|The two chromatic numbers are added, as in the count of colorings.
+# quickrules|Greedy orders and quick rules|greedy|Color the crown graph in two orders again|Run Chaitin’s method on a larger graph > coloringalg#uses
+A crown graph has pairs of vertices|2|apply|The greedy method is expected to notice that the graph is bipartite.|Compare with the 2 colors that are enough.
+DSatur has colored the four numbered|1|apply|The number of colored neighbors is counted in place of the number of different colors.
+What does the crown graph with n pairs show about the|2|interpret|1=The good order row by row is taken for the general case.
+Which statement about the greedy coloring method is true|1|recall|2=A useful rule of thumb is taken for a theorem.
+A path has the vertices a, b, c, d in this order. The|2|calculate|The path is bipartite, so every order is believed to give 2 colors.
+Match each quick coloring method with the way it proceeds.|1|recall|DSatur and Welsh–Powell are exchanged because both use degrees.
+An uncolored vertex P has six neighbors with color 1. Q has|2|apply|1=Colored neighbors are counted, not different colors.
+Explain why the greedy method finds an optimal coloring if|3|explain|The argument uses the largest degree, which gives an upper bound but no optimality.
+# distributedways|Coloring in a network|distributed|Step through the ring again|Follow the use of random choices in other methods > randomgraphs
+Identical computers form a ring. They run the same program|2|explain|1=The lack of knowledge is blamed, although the symmetry is the obstacle.
+A station has the label 52, which is 110100 in binary. Its|2|calculate|Places are counted from the left or from 1.
+How often must you take the logarithm to base 2, starting|2|calculate|1=The logarithm itself, 16, is given.
+On a ring each vertex finds the lowest binary place i in|3|explain|Only the case of different places is considered.
+# limits|Hardness and guarantees|hardness|Sort the easy and hard questions in the table again|Read how such proofs are built > pnp#gadgets
+Write 1 if a polynomial method is known, and 0 if the|1|recall|Planar graphs are believed to be easy for every number of colors.
+A paper claims a fast method that colors every graph with|2|judge|1=A weak guarantee is believed to be easy to reach.
+In a graph with a proper 3-coloring, why can you quickly|2|explain|1=Neighbors are believed to be independent, which holds only without triangles.
+Which statements about coloring are known to be true?|3|judge|Hardness is read as a proof of a certain running time.
+# modeling|Turning tasks into colorings|uses|Name vertices, edges and colors for each task in the table again|Bound the number of colors in your own model > coloring#lower
+In register allocation, what does an edge between two|1|interpret|1=An edge is read as agreement in place of conflict.
+Five flights last from 1 to 4, 2 to 5, 3 to 6, 4 to 7 and 5|2|apply|Flights that touch at one moment are counted as overlapping.
+A Sudoku is a coloring problem on 81 cells. How many cells|2|calculate|1=The four cells of the block that also lie in the row or column are counted twice.
+A compiler has k registers and removes values with fewer|3|judge|1=The failure of a sufficient test is read as a proof of the opposite.
+A school has 40 oral exams, and some of them share an|3|design|The plan of a quick method is called optimal without a lower bound.

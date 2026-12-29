@@ -1,0 +1,12 @@
+# idea|Two wires that suffer alike
+A long wire is an unwilling antenna. Motors, lamps and other cables stir up small voltages in it. A weak signal could drown in them. You can wrap the wire in metal, but that is thick and expensive. There is a more elegant way.
+Send the signal through two wires at once, once as it is and once with the opposite sign. The receiver measures only the <em>difference</em>. If a disturbance adds the same voltage to both wires, it cancels out.
+But one wire always lies a little closer to the source of the trouble and picks up more. So you twist the two around each other. Now each is closer for a moment and then farther away, and in the long run both catch the same amount. This is a <strong>twisted pair</strong>. Telephone lines used it from the 1880s on, and network cables contain four of them.
+# example|A worked example
+The wires carry +500 and −500 millivolts. Noise adds 100 to each. They now carry 600 and −400, and the difference is still 1,000.
+# try|Disturb the cable
+Red and blue are the two wires. Predict what the difference looks like when the noise becomes stronger.
+LAB
+# check|A distinction to remember
+The twist does not keep noise out. It makes the noise equal on both wires, and the receiver removes it by taking the difference. If a plug joins wires from two different pairs, the protection is lost.
+? In a network cable, the four pairs are twisted at different rates. Why?|If they all had the same twist, neighboring pairs would lie side by side in the same way along the whole cable and disturb each other. Different rates let this <a href="glossary-crosstalk.html" class="termLink">crosstalk</a> average out.

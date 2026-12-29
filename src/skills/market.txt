@@ -1,0 +1,103 @@
+# shares|Shares and issuers|ownership|Follow the money in a new issue and in a resale again|Follow a share through a split and a new issue > market#events
+Who receives the sale proceeds in|1|recall|1=The company is believed to earn from every trade in its shares.
+A company sells 100,000 new shares|1|calculate|1=A zero is lost in the multiplication.
+There are 500,000 shares outstanding at|1|calculate|1=The number of shares is taken for the value.
+What does a common share give|1|recall|2=A share is confused with a loan.
+What makes a sale a primary|1|recall|1=A sale between investors is taken for a primary offering.
+A company has 200,000 shares at|1|calculate|The number of shares is divided by the price.
+You hold 100 shares at $30|1|calculate|The number of shares changes, but the price is left at $30.
+A company has 1 million shares,|1|calculate|The number of shares you own is believed to fix your part for good.
+# venues|Venues, currencies and hours|venues|Calculate the return in both currencies again|Compare costs at noon and at night > market#session
+A $100 stock rises to $105.|2|calculate|1=The gain in dollars is taken for the gain at home.
+What is the difference between a|1|recall|1=A broker is confused with an exchange.
+What does listing mean?|1|recall|1=Listing is confused with a trade.
+A foreign stock rises 5% in|2|interpret|1=The currency is left out.
+When does the core session of|1|recall|1=The longer hours before and after the session are counted.
+A $100 share costs 150 units|1|calculate|The old exchange rate is used for the sale.
+By day a share is quoted|1|calculate|Only half of the spread is counted, although you buy at one side and sell at the other.
+# auction|Opening auctions|morning|Add up the orders at each price again|Read the book after the auction > market#book
+At one auction price 110 shares|1|interpret|1=The larger side is believed to set the volume.
+What does a simple opening auction|1|recall|1=The auction is believed to look for the highest price.
+At $21 there are 60 shares|1|calculate|1=The larger side is believed to set the volume.
+Two buyers want 60 shares at|2|calculate|1=Only the orders with a limit of exactly $20 are counted.
+Sellers offer 40 shares at $19|1|calculate|Only the orders with a limit of exactly $20 are counted.
+Buy orders: 50 shares up to|2|calculate|Only the orders written at exactly this price are counted.
+# book|The order book|book|Walk a large order through the book again|Ask what happens when the book is empty > flashcrash#book
+A buyer takes 40 shares at|1|calculate|1=The first price is used for all shares.
+The best bid is $20.00 and|1|calculate|3=The middle of the two prices is given.
+Where does a large market order|1|explain|1=A buyer is believed to trade with other buyers.
+What is slippage?|1|recall|1=The difference is believed to be a fee.
+You buy 40 shares at $20.02|2|calculate|3=The two prices are averaged without the number of shares.
+What does the depth of an|1|recall|3=The book is believed to name the traders.
+The best bid is $24.90 and|1|calculate|The spread is given in dollars or taken from the middle.
+You buy 10 shares at $5|1|calculate|The two prices are averaged without the number of shares.
+You send a market order to|1|interpret|The highest bid is chosen, although the order is to buy.
+The book offers 100 shares at|2|calculate|The whole order is priced at the best offer.
+# orders|Order types|orders|Say what each order promises and what it leaves open again|Choose an order for a night session > market#session
+A sell stop triggers at $18|2|interpret|1=The stop price is taken for a guaranteed price.
+Which instruction can accept an immediate|2|recall|1=Two orders that act at once are confused.
+What does a limit order to|1|explain|1=A limit is believed to promise a trade.
+What does a market order favor?|1|recall|1=Speed is confused with certainty about the price.
+What is the weak point of|2|explain|1=The limit is ignored, and the order is believed to sell at any price.
+A trailing stop follows $2 below|1|calculate|1=The trigger is counted from the first price.
+What does “day” on an order|1|recall|3=The duration is confused with the right to change the order.
+A buyer wants 90 shares at|2|apply|3=A partial fill is believed to be impossible.
+Match each instruction with what it|1|recall|A stop order is believed to promise the stop price.
+Which part of an order is|1|apply|A stop is taken for a limit on the price.
+The best bid is $19.90 and|2|interpret|Every limit order is believed to wait in the book.
+# valuation|Accounts and valuation|drivers|Discount near and distant profits again|Explain a price by the growth it assumes > market#value
+What happens to the present value|1|explain|1=A higher required return is believed to raise the value today.
+Profits are higher than last year|2|explain|1=Higher profits are believed to have a fixed effect on the price.
+A bakery sells 10,000 loaves at|1|calculate|1=Revenue is taken for profit.
+A bakery sells 10,000 loaves and|2|calculate|1=The rise in cost is compared with revenue and not with profit.
+What is $105 in one year|1|calculate|1=The rate of 5% that gives $100 is used.
+Interest rates rise and nothing else|2|explain|2=Every payment is believed to lose the same share of its value.
+At 5% a year, a payment|1|calculate|5% of 210 is subtracted and the payment not divided.
+Match each report with its content.|1|recall|The yearly and the quarterly report are exchanged.
+A share will pay a dividend|2|calculate|The dividend is divided by the required return alone.
+Complete the accounts of a company,|1|calculate|Profit is taken for the cash that is left.
+A company earns $80 million and|1|calculate|The price is compared with the profit of the whole company.
+In which statement do you find|2|apply|Every payment is believed to be a cost in the income statement.
+# positions|Owning, borrowing and selling short|positions|Write down what is owned and what is owed again|Find the price that brings a margin call > market#risk
+A short seller sells ten shares|1|calculate|1=The rise is counted as a gain, as for an owner.
+You buy ten shares at $20,|1|calculate|1=The dividends are left out.
+You put up $100, borrow $100|2|calculate|1=The fall of the stock is taken for the loss of one’s own money.
+Why can the loss of a|2|explain|1=The loss is believed to be limited, as it is for an owner.
+Who pays the dividend on borrowed|2|recall|3=The company is believed to pay the same dividend twice.
+You sell 100 borrowed shares at|1|calculate|The gain is given for one share.
+Which costs can a short seller|2|judge|Only the price is believed to cost a short seller money.
+You sell 50 borrowed shares at|2|calculate|The dividend is counted as income, although a short seller has to pay it.
+You buy 100 shares at $50|3|calculate|25% is taken off the price that was paid, which gives $37.50.
+# contracts|Options and futures|contracts|Draw the payoff at three prices again|Copy an option with shares and a loan > economy#pricing
+A $20 call costs $2 per|1|calculate|1=The premium is left out.
+How many shares does a standard|1|recall|1=One contract is believed to cover one share.
+You buy a $20 call for|1|calculate|1=The premium is left out.
+You own a stock at $20|2|calculate|3=The premium is subtracted from the price, although the put protects the rest.
+An index goes from 100 to|3|calculate|1=Twice the daily return is believed to give twice the total return.
+A contract pays $5 for each|1|calculate|1=The two sides of the contract are exchanged.
+You own a call option with|1|calculate|The strike price is chosen, and the premium is forgotten.
+A call and a put both|1|calculate|An option that is not worth using is given a negative payoff.
+A fund holds shares worth $500,000|2|calculate|The value of a contract is taken to be $5,000, the level of the index.
+A share costs $52. A call|3|calculate|The put is believed to be worthless, because the price is above the strike.
+# risk|Risk, growth and fees|risk|Multiply the yearly factors again|Compare two ways to divide money > economy#risk
+An investment of $100 gains 50%|1|calculate|The two percentages are added, which gives $100.
+After a fall of 40% a|1|calculate|The same percentage is believed to lead back.
+The yearly returns of a fund|2|calculate|The distances are averaged with their signs, which gives zero, or without squares, which gives 4.
+You invest $1,000 for 10 years|2|calculate|Interest is added without interest on interest, or the fee is taken only once.
+# indexes|Indexes and efficiency|index|Weight the same two companies in two ways again|Judge a winner that luck could explain > marketing#luck
+Company A has 1 million shares|2|calculate|Both indexes are believed to rise by the average, 5%.
+Suppose that beating the market in|2|calculate|A perfect record is believed to be impossible without skill.
+A magazine shows that the funds|2|judge|A long period is believed to make every comparison fair.
+A friend says, “I beat the|2|judge|A small number of successes is believed to prove a skill.
+# crises|Crashes and rules|crashes|Match each kind of misconduct with its trick again|Follow one crash minute by minute > flashcrash#timeline
+Match each kind of misconduct with|1|apply|Every trade by a manager in the company’s own shares is believed to be illegal.
+U.S. exchanges pause all trading when|1|calculate|The second and third fall are measured from the level of the pause before.
+An index falls by 80%. To|1|calculate|A rise of 80% is believed to be enough.
+A broker in the United States|2|judge|The protection is believed to insure the value of an investment.
+# settlement|Closing and settlement|close|Count business days from the trade again|Net several trades into one delivery > market#close
+With no intervening holiday, when does|1|apply|1=The weekend is counted as business days.
+What does T+1 mean?|1|recall|1=T is believed to stand for the number of trades.
+A firm buys 100 and sells|2|calculate|1=The two amounts are added.
+Why does the closing price matter|2|explain|2=The closing price is believed to be set by a rule and not by an auction.
+Follow a share trade from the|1|recall|The exchange of money is believed to happen at the moment of the trade.
+In one stock and for one|1|calculate|All four trades are added, as if each had to be delivered.

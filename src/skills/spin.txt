@@ -1,0 +1,40 @@
+# algebra|Rotations and commutators|algebra|Turn the book in both orders again|Build representations from commutators > liegroups
+You turn a book by 90° about|2|explain|2=The size of the steps is believed to follow from the order of rotations.
+An angular momentum has the|1|recall|1=Two components are believed to have certain values together.
+A particle has j = 1/2 and|2|explain|1=The average 0 is taken for a possible result.
+The step operator obeys J₊∣j,|1|calculate|The square root is forgotten.
+A particle is in a state with|3|calculate|A zero average is believed to mean that the square is zero as well.|Which values do J² and Jz² have, and how do x and y share the rest?
+# values|Allowed values|ladder|Climb from the lowest to the highest m again|Classify particles by mass and spin > relativity#groups
+The square of an angular momentum|2|calculate|1=j itself is counted, although m also takes negative values and zero.
+Why must the orbital quantum|2|explain|1=The rule is believed to come from the energy.
+An atomic beam splits into|2|calculate|The number of beams is taken for j, or j is squared without adding j.
+The arrow shows an angular|2|design|The arrow is believed to be able to stand upright.
+An angular momentum has j =|2|calculate|The length is taken to be jħ, which would let the arrow stand upright.
+An electron is in a state with|3|calculate|The size of the cap on the sphere is given without the weight cos² θ.|Use u = cos θ as the variable. Equal steps of u are equal areas on the sphere.
+# spinhalf|Spin one-half|halfspin|Turn the spin by 360° again|Give the spin a relativistic equation > dirac
+A spin 1/2 is turned by 360°.|1|recall|1=A full turn is believed to change nothing at all.
+A neutron beam is split, one|2|apply|2=The turn that restores a direction is taken for the turn that restores the state.
+A spin that points up is turned|2|calculate|The full angle is used, which would leave no amplitude for up.
+The Pauli matrices have the|2|calculate|The factor i or its sign is lost, so the order of the two matrices seems not to matter.
+# addition|Adding angular momenta|addition|Combine two spins into a triplet and a singlet again|Use the singlet to test local hidden variables > entanglement
+An electron has l = 2 and spin|1|calculate|1=Every half-integer from ½ upward is listed.
+Two spins 1/2 form a singlet.|2|explain|2=Measuring one spin is believed to say nothing about the other.
+Two angular momenta with j₁|2|calculate|Only the largest value is counted, or the numbers of states are added and not multiplied.
+An electron has l = 1 and spin|3|calculate|j² is used where j(j + 1) belongs.|Square J = L + S and solve for the product.
+# hydrogen|The hydrogen atom|hydrogen|Set n and l and watch the energy again|Correct the levels for relativity > dirac
+What does the term l(l + 1)ħ²/(2mr²)|2|explain|2=The term is believed to split the levels with different m.
+The energy of the ground state|1|calculate|1=The energy is believed to fall as 1/n.
+How many states, counting spin,|1|calculate|1=The two directions of the spin are left out.
+Why do the 2s and the 2p state|3|explain|1=The coincidence is believed to hold for every central force.
+Which combinations of quantum|1|apply|l is believed to be allowed to reach n.
+Choose the lower level so that|2|design|The largest fall is believed to give visible light.
+An electron in hydrogen falls|1|calculate|The difference is taken as 13.6/(3 − 2)² or 13.6 × (1/2 − 1/3).
+The ion He⁺ has one electron|2|calculate|The energy is believed to grow in proportion to the charge.
+The curve shows how likely|2|interpret|The most likely distance is taken for the average.|On which side of the peak does the curve have more weight?
+# spectra|Fine structure, magnetic fields and selection rules|fine|Order the corrections by size again|Work out the rule from the symmetry > qsymmetry
+About how large is the fine|1|recall|2=The fine-structure constant is used without its square.
+Order these splittings of hydrogen|2|recall|Fine and hyperfine structure change places.
+An atom has l = 1 and falls|2|apply|1=A photon is believed to carry no angular momentum.
+A level has l = 1, s = ½ and|2|calculate|The field is believed to split every level into two, one for each spin direction.
+An atom has one electron that|2|apply|Every fall to a lower energy is believed to be allowed.
+The levels 2p with j = 3/2|1|calculate|The splitting is believed to grow with the square of the charge, like the energy.

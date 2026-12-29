@@ -1,0 +1,12 @@
+# idea|Where moving air learns to stand still
+Air is slightly sticky. The layer of molecules that touches a surface does not slide along it at all. The next layer slides past the first and is slowed by it, the one after that is slowed a little less, and so on. After a short distance the air moves as if the surface were not there. The region in between is the <strong>boundary layer</strong>.
+Its importance comes from this rapid change of speed. Layers that slide past each other rub, and that rubbing is the friction drag on an airplane or a ship. The layer is also tired air: it has lost much of its motion. If the air must flow toward higher pressure, as on the back of a wing, the slow layer may stop and turn around. The main flow then breaks away from the surface.
+# example|A worked example
+Dust stays on a fan blade even though the blade moves quickly, because the air that touches the blade moves with it. On the wing of a small airplane, the layer grows from almost nothing at the front to roughly a centimeter or two at the back.
+# try|Climb out of the layer
+The curve gives the speed of the air at each height above a smooth plate, 1 m from its front edge. Predict whether a faster wind makes the layer thicker or thinner.
+LAB
+The estimate holds for a smooth, orderly layer. Farther back, or at higher speed, the layer becomes turbulent and grows faster.
+# check|A distinction to remember
+The layer is thin, but it decides a great deal. It causes friction, and if it runs out of energy it leaves the surface, which can stall a wing. The atmosphere has one too, hundreds of meters deep, where the ground slows the wind.
+? Why are the dimples on a golf ball useful, although they make the surface rougher?|They stir the boundary layer, which mixes faster air into it. With this energy the layer stays attached farther around the back, and the wake behind the ball becomes narrower. The drag falls although the friction rises.

@@ -1,0 +1,13 @@
+# idea|The smallest step on the keyboard
+Play all keys of a piano one after another, white and black. Each step is a <strong>semitone</strong>, the smallest distance between two notes on this instrument. After twelve of them you reach the same note again, one octave higher.
+What is equal about these steps? Not the number of vibrations that are added. The A below middle C vibrates 220 times a second, the A above it 440 times and the next one 880 times. An octave <em>doubles</em> the frequency, wherever it begins. If twelve equal steps are to double it, each must multiply it by the same number. That number is about 1.0595, because 1.0595 multiplied by itself twelve times gives 2.
+Melodies depend on this. If you begin a song on another key, you keep the steps, and everybody recognizes it.
+# example|A worked example
+From C to C sharp is one semitone, and from E to F is also one, because no black key lies between them. In equal temperament, each semitone multiplies the frequency by about 1.0595. Twelve steps multiply it by exactly 2.
+# try|Count the steps
+Predict how much the frequency grows with 7 semitones, a fifth.
+LAB
+The keyboard starts at C for the picture, whatever the frequency.
+# check|A distinction to remember
+Equal steps to the ear are equal ratios and not equal differences in hertz. A low semitone may be 4 Hz wide and a high one 200. Other tunings use slightly different sizes, and some music uses steps that fall between two piano keys.
+? A guitarist presses the string at the twelfth fret. Where on the string is it?|Exactly in the middle. Each fret is one semitone, twelve make an octave, and half the length doubles the frequency.

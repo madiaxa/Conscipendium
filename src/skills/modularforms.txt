@@ -1,0 +1,33 @@
+# halfplane|The upper half-plane and modular forms|upperhalf|Move a point into the fundamental region again|Find the points with extra symmetry
+Which matrix group acts on the|1|recall|1=The condition on the determinant is weakened.
+To which point of the region|2|calculate|1=The point is believed to lie in the region already.
+Why is there no nonzero modular|1|explain|2=That 7 is prime is believed to matter, and not that it is odd.
+Which transformation law does each function|2|apply|The weights are multiplied and not added in products.
+A point of the upper half-plane|2|calculate|The point is moved away from the axis.
+The map τ ↦ −1/τ sends|1|calculate|The minus sign is applied only to the real part of τ.
+A modular form f of weight|2|calculate|iᵏ is believed to be 1 for every even k.
+Explain why a holomorphic modular form|2|explain|The rule under τ ↦ −1/τ is held responsible for the expansion.
+# spaces|Eisenstein series and dimensions|dimension|Compute the dimension for a few weights again|Express a form of weight 20 by E₄ and E₆
+What is the coefficient of q³|1|calculate|2=The sum of the divisors themselves, 4 or 9, is used in place of cubes.
+What is the dimension of the|2|calculate|1=The constant term is not counted as an extra dimension.
+Two modular forms of weight 10|2|explain|1=A cusp form of weight 10 is believed to exist.
+The space of modular forms for|2|calculate|The exceptional case of the weight 14 or 2 is ignored.
+E₄ = 1 + 240q +|2|calculate|The term 240² from the product is forgotten.
+The products E₄ᵃE₆ᵇ with 4a +|1|calculate|The Eisenstein series E₁₂ is counted as a third independent form.
+# hecke|Hecke operators, Δ and L-functions|hecke|Compute coefficients of an eigenform again|Find the Euler factor of an L-function from three coefficients
+Ramanujan’s function has τ(2) = −24|1|calculate|1=The values are added and not multiplied.
+Why is the discriminant form Δ|2|explain|1=Whole coefficients are believed to be the reason.
+Which property of a cusp form|2|recall|3=The shift gives only the Fourier expansion.
+A normalized eigenform of weight 4|2|calculate|The term 3³ is left out.
+Δ = q ∏(1 − qⁿ)²⁴|2|calculate|The factor with n = 2 is forgotten, which gives 276.
+Ramanujan’s function satisfies τ(4) = τ(2)²|2|calculate|τ(4) is computed as τ(2)², which gives 576.
+Match each property of a normalized|3|recall|The Euler product is believed to come from the symmetry of the form.
+Two normalized eigenforms of the same|2|explain|Orthogonality is believed to need different weights.
+# lattices|Theta series and higher level|theta|Count the short vectors of a lattice again|Compare two lattices of dimension 16 with the same theta series
+How many vectors of the smallest|2|recall|1=Only the vectors with entries ±1 are counted, not those with halves.
+In how many ways can 3|2|calculate|1=The signs or the order are not counted.
+Put the steps in order to|2|explain|The dimension of the space of forms is used before the weight is known.
+Jacobi’s theorem: for odd n the|1|calculate|The number of divisors, 3, is used in place of their sum.
+The group Γ₀(p) for a prime|2|recall|The index is believed to be p.
+An even unimodular lattice in dimension|3|calculate|The contribution of Δ to q² is forgotten or has the wrong sign.|Compare the coefficients of q² on both sides.
+Which statement about the points of|2|recall|Different lattices are always believed to give different curves.

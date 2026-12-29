@@ -1,0 +1,27 @@
+# group|Matrices over finite fields|group|Count invertible matrices column by column again|List the conjugacy classes of GL₂ over a field with 4 elements
+How many elements does GL₂(𝔽ₚ) have|1|calculate|The second column is only required to be different from zero.
+The group GL₂ over the field with 3 elements|1|calculate|The nonzero vectors are counted and not the lines.
+GL₃ over the field with 2|2|calculate|The columns are chosen freely, without avoiding the span of the earlier ones.
+Count the conjugacy classes of GL₂(𝔽ₚ)|3|calculate|Pairs of eigenvalues are counted in both orders.|A class without eigenvalues belongs to an irreducible polynomial.
+# induced|Induced representations|borel|Split the functions on the lines of a plane again|Induce a character of a block subgroup of GL₃
+A principal series representation of GL₂(𝔽ₚ)|1|calculate|2=The order of the unipotent subgroup is given and not the index.
+Inducing the trivial character|2|calculate|2=The trivial part is not subtracted from the dimension.
+GL₂(𝔽₅) has [[#6]] irreducible principal series|2|calculate|Pairs of characters are counted in both orders.
+Check that the irreducible representations of|2|calculate|The dimensions are added and not their squares.
+# cuspidal|Cuspidal representations|cusp|Test a representation for fixed vectors again|Calculate the character of a cuspidal representation at every class
+What characterizes a cuspidal|2|recall|1=A condition on characters is confused with one on fixed vectors.
+What is the dimension of a cuspidal|1|recall|1=The dimension of a principal series is given.
+The Weil representation of GL₂-type groups|3|recall|1=The projective line gives induced and not cuspidal pieces.
+Match each family of irreducible|1|recall|The dimensions p + 1 and p − 1 are exchanged.
+Which representations of GL₂(𝔽ₚ) have a nonzero|2|apply|The Steinberg representation is believed to be cuspidal.
+The table shows dimensions of irreducible|1|interpret|The dimension p + 1 is matched with cuspidal representations.
+A cuspidal representation of GL₂(𝔽₃) belongs|3|calculate|The formula for matrices without eigenvalues is also used for scalar matrices with the wrong sign.
+Explain why a representation of GL₂(𝔽ₚ)|3|explain|Any fixed vector of a single element is believed to be enough.
+# labels|Labels and generic representations|labels|Pair the characters of a larger field again|Count the cuspidal representations of GL₄
+Cuspidal representations of GL₂(𝔽ₚ) correspond|2|recall|1=Characters that come from the small field are not excluded.
+How many monic irreducible polynomials|2|calculate|1=The two roots of a polynomial are counted as two polynomials.
+The group GL₂(𝔽₅) has|2|calculate|The four characters with θ = θ⁵ are not removed.
+A generic irreducible representation|2|recall|1=The multiplicity is believed to grow with r.
+Which statements about irreducible representations|2|judge|One-dimensional representations are believed to be generic.
+Cuspidal representations of GL₃(𝔽₂) correspond to|2|calculate|Each character is believed to give its own representation.
+The number of monic irreducible polynomials|2|calculate|The number 27 is divided by 3 without removing the small field.

@@ -1,0 +1,12 @@
+# idea|Which Ana Ruiz?
+A library has two members called Ana Ruiz. One of them has not returned a book. If the note says only “Ana Ruiz,” the wrong person may get a letter. So each member receives a number that nobody else has and that never changes. The note says “member 58,” and there is no doubt.
+In a table of a database, the column with this task is the <strong>primary key</strong>. The database guards two rules: no two rows may have the same value, and the value may not be missing. Other tables can then point to a row by its key. A column that does this is called a <a href="glossary-foreign-key.html" class="termLink">foreign key</a>.
+Sometimes a single column is not enough. A cinema seat is identified by row <em>and</em> number. Then the two columns form the key together.
+# example|A worked example
+Two members are called Ana Ruiz. Their ids are 1 and 58, so a loan that names member 58 can mean only one of them.
+# try|Add some rows
+Predict which of these rows the database will refuse.
+LAB
+# check|A distinction to remember
+A name or an email address makes a poor primary key, because it can be shared or changed.
+? Would the number of a passport be a good primary key for customers?|It is unique, but it changes when the passport is renewed, and some customers have none. A number of your own that carries no meaning is safer.

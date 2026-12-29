@@ -1,0 +1,14 @@
+# idea|Work that forgets the route
+Carry a backpack up a mountain. You may take the steep path or the winding one, but gravity charges the same price for both, because only the difference in height counts. If you return to your starting point, the total is zero: what you paid on the way up came back on the way down. A field of forces that behaves like this is <strong>conservative</strong>.
+Friction is different. Dragging a box over a floor costs more on a longer route, and a round trip never pays you back.
+If the price depends only on the place, you can write a price tag on every place. This function of the position is the <strong>potential</strong>. For gravity it is the height times the weight. The field is then the <a href="glossary-gradient.html" class="termLink">gradient</a> of the potential, up to a sign that depends on the convention.
+# example|A worked example
+Take F = (2x,y). Integrating the first component with respect to x gives x² + g(y). Matching the other component gives g′(y) = y. From (0,0) to (1,2) the potential x² + y²/2 increases by 3 on every route. Reversing the path changes the sign.
+The straight route confirms it. On it x = t and y = 2t with t from 0 to 1. The work is the integral of 2t · 1 + 2t · 2 = 6t, which is 3.
+# try|Three routes, one price
+Compare two fields along the same routes from (0, 0) to (1, 2). Predict which one charges the same for every route.
+LAB
+# check|A distinction to remember
+Vanishing curl is a useful local test. A hole can stop the local potentials from fitting together. Test a loop around each obstruction before inferring global path independence.
+The <em>curl</em> mentioned above measures how much the field turns around a point. A conservative field has none.
+? A field does work 5 along one path from A to B and work 4 along another. Can it be conservative?|No. Going out by the first path and back by the second would give 5 − 4 = 1 for a round trip, and a conservative field gives 0.

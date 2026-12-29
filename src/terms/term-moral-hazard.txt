@@ -1,0 +1,12 @@
+# idea|Careful with your own money
+At a dinner where everyone pays for their own meal, people look at the prices. When the bill will be split evenly among ten, the lobster looks tempting, because you pay only a tenth of it. If all think so, the evening becomes expensive.
+Something similar happens when one side of an agreement makes a decision and the other side bears part of the cost. This is <strong>moral hazard</strong>. An insured driver may park less carefully. A bank that expects to be rescued may lend more boldly. Nobody has to be wicked. People respond to what a decision costs <em>them</em>.
+It needs one more ingredient: the behavior must be hard to observe. If the insurer could see every unlocked door, the contract could simply forbid it. Since it cannot, it lets the customer bear a part of each loss.
+# example|A worked example
+A rental bicycle is fully insured, and the rider no longer bothers to lock it. If the rider paid the first 100 of any loss, locking it would be worthwhile again. Insurance contracts include such a share for this reason.
+# try|How much should the customer bear?
+Locking a bicycle costs the rider trouble worth 4 on a trip. An unlocked bicycle worth 400 is stolen on 2% of trips and a locked one on 0.2%. Predict from which share on the rider will lock it.
+LAB
+# check|A distinction to remember
+The problem appears after an agreement, when behavior changes and is hard to observe. Adverse selection comes earlier. There, people who already know that they are risky are the keenest to sign. The word moral does not accuse anyone. It describes an incentive.
+? A person who knows that they are ill buys insurance. Is this moral hazard?|No, it is adverse selection. The hidden fact existed before the contract. Moral hazard is about what people <em>do</em> after it.

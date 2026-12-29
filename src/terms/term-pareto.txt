@@ -1,0 +1,12 @@
+# idea|A change that nobody objects to
+Two children trade lunches. One hates cheese, the other hates tomatoes. After the swap both are happier, and nobody else is affected. It would be silly not to do it. Such a change, good for at least one and bad for nobody, is a <strong>Pareto improvement</strong>, after the economist Vilfredo Pareto.
+Keep looking for such changes and carry them out. At some point none is left. Whatever you change now, somebody loses. This state is called <em>Pareto efficient</em>.
+The idea is modest on purpose. It does not weigh the gain of one person against the loss of another. That makes it hard to dispute, and it also means that it stays silent on most questions that people argue about.
+# example|A worked example
+Kim has two apples and prefers pears. Lee has two pears and prefers apples. Swapping makes both happier and harms no one. After the swap, neither can gain without the other losing.
+# try|Look for improvements
+Each axis shows how well off one person is. The curve is the limit of what is possible. Predict which moves nobody would object to.
+LAB
+# check|A distinction to remember
+Efficient does not mean fair. If one person owns everything, taking anything away would harm that person, so even this passes the test. Most real decisions help some people and hurt others, and then the idea alone cannot settle them.
+? A new road saves 10,000 drivers an hour a week and makes one family’s garden noisy. Is it a Pareto improvement?|No, because the family loses. If the drivers pay the family enough that it agrees gladly, the road <em>together with</em> the payment is one.

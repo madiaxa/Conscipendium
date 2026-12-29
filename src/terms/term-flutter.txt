@@ -1,0 +1,13 @@
+# idea|A wind that feeds a shake
+Hold a strip of paper in front of your mouth and blow along it. A gentle breath leaves it calm. A stronger one makes it flap by itself, although your breath is perfectly steady.
+Two motions work together. A wing can bend up and down, and it can twist. When it twists, its angle to the wind changes, and so does the lift. If the change of lift comes at just the wrong moment, it pushes the bending further, and the bending brings on the next twist. At low speed the air takes energy out of this exchange. Above a critical speed it puts energy in, and each swing is larger than the last. This is <strong>flutter</strong>.
+Airplanes are kept well below that speed. Designers raise it by making wings stiffer against twisting and by moving weight forward.
+# example|A worked example
+Below a certain speed, a tap on a wing dies away because the air damps it. Above that speed the same tap grows with every swing and can break the wing within seconds.
+# try|Cross the critical speed
+Someone taps the wing at time zero. Predict what the trace looks like exactly at the critical speed.
+LAB
+The growth rate in this model is invented. The change of sign at the critical speed is the real point.
+# check|A distinction to remember
+Flutter is not ordinary resonance. Resonance needs pushes that arrive in the right rhythm from outside. In flutter the steady wind supplies the energy, and the structure sets the rhythm itself.
+? Soldiers break step on a bridge. Is this a precaution against flutter?|No, against resonance. Their steps could match the natural rhythm of the bridge. Flutter needs no rhythm from outside. A steady wind is enough.

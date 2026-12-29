@@ -1,0 +1,86 @@
+# temperature|Temperature and molecules|temperature|Turn Celsius into kelvins and compare again|Count the states of a gas > statmech
+What does the temperature of|1|recall|1=Temperature is confused with the total energy.
+Why is it wrong to say that|1|explain|Ratios are formed with degrees Celsius.
+A metal rail and a wooden bench|1|explain|1=The feeling in the hand is taken for a measurement of temperature.
+What happens to the average|2|apply|2=The energy is believed to follow the Celsius scale.
+A temperature of 27 °C is about|1|calculate|273 is subtracted and not added.
+A closed steel bottle holds|2|calculate|The ratio 177/27 is used, which gives a pressure far too high.|Write both temperatures in kelvins first.
+# amounts|Heat, capacity and mixing|capacity|Mix two amounts of water once more|Store heat in the ground or in a tank > power
+In thermodynamics, what is|1|recall|1=Heat is believed to be stored in a body.
+What did Joule’s experiments|1|interpret|1=Heat is believed to be a substance.
+A spark at 1,000 °C lands on|1|explain|High temperature is believed to mean much energy.
+Equal masses of water and iron|1|explain|3=A large heat capacity is believed to mean fast warming.
+You mix 1 kg of water at 80|2|calculate|1=The two temperatures are averaged without the masses.
+Water has a specific heat capacity|1|calculate|The mass or the change of temperature is left out.
+You have 200 g of water at|2|design|Equal amounts of hot and cold water are chosen without a calculation.
+A weight of 10 kg falls 2.0|2|calculate|Only one fall of the weight is counted, or kilojoules and joules are mixed.
+A piece of metal of 0.50 kg|2|calculate|The same change of temperature is used for the metal and the water.|Set the heat given off by the metal equal to the heat taken up by the water.
+# latent|Melting, boiling and latent heat|latent|Follow the heating curve of ice once more|Look at changes of phase in water > water
+Why does the temperature of|1|explain|2=The water is believed to pass its heat back.
+Why does steam at 100 °C burn|1|explain|Steam and water at the same temperature are believed to hold the same energy.
+Melting ice at 0 °C takes 334|1|calculate|The heat for warming is used, although the temperature stays the same.
+Ice at −10 °C is heated steadily|1|recall|The temperature is believed to rise during melting and boiling.
+A solid is heated at a steady|1|interpret|The rising parts are taken for the change of state.
+You put 100 g of ice at 0 °C|3|calculate|The heat of melting is left out, which gives 20.8 °C.|First check that the water can melt all of the ice.
+# transfer|Ways in which heat travels|transfer-ways|Sort the three ways of heat transfer again|Judge how the Earth keeps its heat > light
+Which form of heat transfer|1|recall|2=Moving matter is believed to be unnecessary for convection.
+How does a wool sweater keep|1|explain|1=Clothing is believed to produce heat.
+Match each example with the|1|apply|Conduction and convection change places.
+Sort each part of a vacuum|2|apply|The vacuum is believed to stop radiation.
+A single pane of glass has|2|calculate|Millimeters are not turned into meters.
+A black plate is heated from|2|calculate|The temperatures in degrees Celsius are divided.
+# firstlaw|The first law|firstlaw|Balance heat, work and internal energy again|Turn heat into motion in an engine > engine
+A gas receives 500 J of heat|1|calculate|1=Work done by the gas is added.
+A refrigerator runs with its|2|judge|1=A refrigerator is believed to cool the whole room.
+Air is compressed quickly in|1|explain|1=Friction is believed to cause the heating.
+Why does moist air cool when|2|explain|1=The cooling is believed to come from contact with cold air.
+A gas is compressed with 400|1|calculate|Heat that is given off is added.
+In which cases does the internal|1|apply|A rise of the internal energy is believed to need heat.
+A gas expands from 2.0 L to|2|calculate|The final volume is used for the change of the volume.
+A gas goes from state 1 to|2|interpret|The shortest path is believed to do the most work, or the work is believed to depend only on the two states.|The work is the area between the path and the axis of the volume.
+# secondlaw|Entropy and the second law|entropy|Divide heat by the absolute temperature again|Find the origin of the second law > statmech
+Which process obeys the first|2|apply|2=A process that breaks the first law is chosen.
+What does the Kelvin statement|2|recall|2=The law is believed to forbid every flow of heat.
+Heat flows from a hot body|2|explain|2=The body that loses heat is believed to gain entropy.
+A cup of tea cools and its|1|explain|Entropy is believed to rise in every single body.
+What characterizes a reversible|1|recall|1=Reversible is confused with adiabatic.
+Sort these by whether they|1|apply|The missing influence from outside is overlooked.
+A large body at 300 K takes|1|calculate|The heat is multiplied by the temperature.
+A body at 500 K gives 1,000|2|calculate|The entropy that the hot body loses is not subtracted.
+In a room at 293 K, 0.500 kg|2|calculate|The same temperature is used for the ice and the room.
+One kilogram of water is heated|3|calculate|The whole heat is divided by the first temperature, which gives 858 J/K.|Each small amount of heat is divided by the temperature at that moment.
+Mark every machine that is|2|judge|A heat pump that delivers more heat than its electricity is believed to be impossible.
+# engines|The limit of heat engines|engine-limit|Work out the largest efficiency once more|Compare real engines with the limit > engine
+What decides the highest possible|1|recall|1=The working gas is believed to set the limit.
+A heat engine works between|1|calculate|1=An engine without friction is believed to turn all heat into work.
+Why must every cyclic heat|2|explain|2=The loss is believed to come only from friction.
+An inventor claims an engine|2|judge|1=Any claim that conserves energy is accepted.
+The highest possible efficiency|1|calculate|The ratio of the temperatures is given for the efficiency.
+An ideal engine takes in 1,000|2|calculate|The largest work is given for the heat that is left.
+Which changes raise the Carnot|1|apply|A larger engine is believed to be more efficient by principle.
+The cold side of a heat engine|2|design|The hot side is set for an efficiency of 40%.
+An engine takes in 1,000 J|3|calculate|The entropy taken from the hot source is forgotten.
+# pumps|Refrigerators and heat pumps|pumps|Compare delivered heat with work again|Plan a power supply with heat pumps > power
+A heat pump has a coefficient|1|calculate|3=The work is added once more to the delivered heat.
+Why does a coefficient of performance|1|explain|1=The motor is believed to create energy.
+When does a heat pump work|1|apply|1=Cold weather is believed to help the pump.
+A resistance heater turns all|1|explain|1=The advantage is believed to lie in a better motor.
+A heat pump uses 2 kWh of electricity|1|calculate|The electricity is subtracted from the heat.
+The highest possible coefficient|2|calculate|The lower temperature is used, which gives the value for cooling.
+A refrigerator removes 300|1|calculate|The work of the motor is left out.
+A power station turns 40% of the|1|calculate|The energy is multiplied by 40%.
+A freezer keeps its inside|2|calculate|The formula for heating is used, which divides by the higher temperature.
+A power station turns 40% of its|2|calculate|Only the two efficiencies of the machines are compared, and the power station is left out.
+# counting|Counting arrangements and local order|counting|List the arrangements of four molecules again|Build all of thermodynamics from counting > statmech
+What does W stand for in Boltzmann’s|1|recall|1=The letter W is read as work.
+Why does Boltzmann’s formula|2|explain|The logarithm is believed to be chosen for the size of the numbers.
+What does statistical mechanics|1|interpret|1=A very unlikely event is believed to be forbidden.
+Water freezes when its surroundings|2|explain|2=The second law is believed to end below the freezing point.
+How can living things build|1|explain|1=Life is believed to stand outside the second law.
+The Earth sends as much energy|2|interpret|1=The Earth is believed to send out more energy than it receives.
+Four labeled molecules can|1|calculate|The order in which the molecules are chosen is counted.
+Ten labeled molecules can each|1|calculate|The two halves are multiplied by the number of molecules, which gives 20.
+Match each statement with the|1|recall|The first and second laws change places.
+Four labeled molecules move|1|calculate|The five cases are believed to be equally likely.
+One mole of an ideal gas spreads|2|calculate|The entropy is believed to stay the same, because no heat flows.
+Someone claims that evolution|2|judge|The second law is believed to forbid any local fall of entropy.

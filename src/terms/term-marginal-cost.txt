@@ -1,0 +1,12 @@
+# idea|What does one more cost?
+A train with empty seats is about to leave. The track, the driver and the power are paid for. What does it cost to take you along? Almost nothing. Now the train is full, and one more passenger needs another car. Suddenly one person costs a fortune.
+The cost of one more is the <strong>marginal cost</strong>. It is not the average cost, which spreads everything over all pieces. The two answer different questions. The average tells you whether the whole business pays. The marginal cost tells you whether to make <em>one more</em>: yes, as long as it brings in more than it adds.
+The two are linked. If the next piece costs less than the average so far, it pulls the average down. If it costs more, it pulls the average up. So the average is at its lowest where the two are equal, just as your average mark stops falling when a new mark equals it.
+# example|A worked example
+A bakery makes 100 loaves for 250 and 101 loaves for 251.20. The marginal cost of the last loaf is 1.20, while the average cost is about 2.49. Selling one more loaf for 2 brings in more than it adds in cost.
+# try|How many loaves?
+A bakery sells each loaf at the price you set. Predict where to stop: where the average cost is lowest, or where the marginal cost reaches the price?
+LAB
+# check|A distinction to remember
+Rent and other costs that stay the same do not affect it. The marginal cost can fall at first and rise later, when the oven is full and workers must stay late. A price that covers only the marginal cost of every loaf may never pay the rent.
+? A copy of a computer program costs nothing to make. Should the price be zero?|The marginal cost is zero, but writing the program was expensive. At a price of zero nobody would recover that cost. This tension runs through software, music and medicine.

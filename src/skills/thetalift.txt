@@ -1,0 +1,26 @@
+# theta|Theta series|kernel|Count the vectors of each length again|Find the theta series of a lattice of rank 4
+The theta series of a positive lattice of even rank|1|recall|1=The rank is taken for the weight.
+Which tool shows how a theta function changes|1|recall|1=Every transformation law is believed to come from residues.
+The forms x² + xy + 6y² and 2x² + xy + 3y² represent|2|calculate|The two vectors ±(1, 0) are counted as one.
+Count the pairs (x, y) of|2|calculate|Only pairs with positive x and y are counted.|Treat y = 0, 1 and −1 separately.
+The theta series of the lattices|1|calculate|The two numbers are multiplied.
+For t > 0 let θ(t)|2|recall|The factor t of a theta series in two variables is given.
+# weil|The Weil representation|weil|Follow a function through a turn and a twist again|Write down the finite Weil representation modulo 5
+In the Weil representation of SL₂(ℝ) on functions|2|recall|1=The matrix is believed to act by a shift of the argument.
+The Weil representation of SL₂(ℝ) on one real|2|recall|2=The sign is believed to come from the choice of real functions.
+Match each element of SL₂(ℝ)|2|recall|The phase and the stretching are exchanged.
+The functions on the remainders modulo|1|calculate|The remainder 0 is left out of the even functions.
+Explain why the even functions form|2|explain|Only one of the three generators is checked.
+# lifts|Dual pairs and theta lifts|pairs|Form a lift from a weighted list again|Find the first nonzero lift in a tower > thetalift#tower
+What is a dual reductive pair|2|recall|2=The dual pair is confused with the Langlands dual group.
+A theta kernel θ(g, h) and a function|2|recall|1=The integral is taken over the wrong variable.
+Which pairs are dual reductive pairs|3|apply|Two symplectic groups are believed to form a pair.
+In a tower of theta lifts to larger|2|recall|2=A lift is believed to give an Eisenstein series in every case.
+A cuspidal form on U(n) is lifted|3|judge|Every nonzero lift is believed to be cuspidal.
+The groups Sp(4) and O(5), acting|1|calculate|The two dimensions are added.
+Three classes have 2 symmetries each.|2|calculate|The division by the number of symmetries is left out.
+# seesaw|The seesaw identity|seesaw|Exchange the two sums of a small table again|Use a seesaw to turn an integral into a finite sum
+What is the single step that proves|1|recall|2=The identity is confused with a functional equation.
+Two dual pairs form a seesaw|2|explain|The inner integral is recognized before the integrals are exchanged.
+A kernel is the table with|1|calculate|The rows are added in place of the columns.
+G₂ is a subgroup of G₁,|3|explain|The larger group is believed to have the larger partner.

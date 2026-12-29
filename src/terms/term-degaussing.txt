@@ -1,0 +1,12 @@
+# idea|Hiding a ship from a compass
+Steel is slightly magnetic. While a ship is built, its hull lies for months in Earth’s magnetic field and takes on some magnetism of its own. A magnetic mine on the sea floor waits for a change in the field above it. The hull announces itself.
+A coil of wire with a current in it is a magnet too, and you can choose its strength and direction. Wrap such coils around the ship and set the current so that their field points against that of the hull. The two nearly cancel below the keel. This treatment is <strong>degaussing</strong>, named after Carl Friedrich Gauss, whose name was also used for a unit of magnetic field.
+The same word is used for erasing magnetic tapes and disks, where a strong, fading field leaves the tiny magnets pointing in all directions.
+# example|A worked example
+A ship’s hull adds 200 units to the field on the sea floor. A current in coils around the hull adds −190. A magnetic mine below notices a change of only 10.
+# try|Set the coil
+The hull adds 200 units. The mine reacts to a change of more than 25. Predict what happens if the current is too strong.
+LAB
+# check|A distinction to remember
+It does not remove the iron or make the hull nonmagnetic for good. The match must be adjusted, because the Earth’s field changes from place to place.
+? A ship sails from Norway to South Africa with fixed currents in its coils. Why is it no longer hidden?|Earth’s field differs in strength and direction there, and part of the magnetism of the hull follows the field around it. The currents must be adjusted on the way.

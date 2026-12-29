@@ -1,0 +1,32 @@
+# cpsystems|Two systems of marital property|systems|Compare the two systems again|Find out which system your own state uses
+Sort these states by their system of marital property.|1|recall|Community property exists only in California.
+Why is property that a couple earned in Ohio not simply “community property” once they move to California?|2|explain|2=Property from another state plays no part in a California divorce.
+A Texas court must divide the community in a way that is “just and right.” A California court must divide it equally. What follows?|2|interpret|1=Every community property state divides equally at divorce.
+# cppresumptions|Community and separate property|presumptions|State the two definitions from memory|Write three facts that would move the date of separation
+During the marriage a spouse owns shares bought before the wedding. The shares pay a dividend of $9,000 this year. Under California law, what is the dividend?|2|apply|1=Everything received during the marriage is community property.
+One spouse says, “It is over,” but the couple keeps sharing a bedroom, takes a holiday together and files joint plans to buy a house. Six months later that spouse receives a bonus. In California, why is the bonus probably community property?|2|apply|2=Spouses can be separated only if they live in different homes.
+A person who honestly believed in a marriage that turns out to be void may be declared a [[putative]] spouse.|1|recall|A void marriage never has any effect on property.
+# cptracing|Mixed money|tracing|Follow the piano example once more|Trace a purchase through two months of a real statement
+An account holds $12,000 of inherited money. Then $5,000 of wages arrive, and the family spends $7,000 on rent and food. If family expenses use community money first, $[[#10000]] of separate money is left.|2|calculate|Family expenses are taken from the inheritance first.
+A husband mixed separate income and salary for 21 years and kept few records. He shows that the family’s total spending was higher than the total salary. Why does this fail to prove that a painting bought in year 5 is separate?|3|judge|1=Mixing separate money with wages turns it into community money at once.
+What is the first step in direct tracing?|1|explain|1=The name on the title proves where the money came from.
+# cptitle|Title and changes by agreement|title|Try the experiment again and change only the title|Draft a one-sentence transmutation and test each word
+During the marriage a spouse uses wages to buy a boat and registers it in the other spouse’s name alone. Nothing is signed. They divorce in California. What is the boat?|2|apply|1=The name on the title decides who owns it at divorce.
+A wife pays $100,000 of inherited money toward a house. The deed names both spouses as joint tenants. At a California divorce the equity is $300,000. How much does each receive?|3|apply|1=A joint deed is a gift of the money that one spouse contributed.
+A couple signs this sentence: “We agree that Dana may name anyone as beneficiary of the investment account.” The account was built from community wages. Dana now claims it as separate property. In four to six sentences, say whether a California court would agree and how the sentence could be improved.|2|judge|Permission to use an asset is the same as giving it away.
+# cpbusinesses|A business that grows during marriage|businesses|Work through the repair shop with both methods|Argue for the other method on the same facts
+A shop was worth $50,000 at the wedding and is worth $200,000 after 10 years. With a return of 7% simple interest, the Pereira method gives a community share of $[[#115000]].|2|calculate|The community receives the whole growth of the business.
+A spouse owns a forest from before the wedding. Timber prices triple. The spouse visits twice a year. Which method fits better, and why?|2|judge|1=Growth during the marriage always belongs mainly to the community.
+In the Van Camp method, why are family expenses subtracted?|2|explain|2=Family expenses belong to the Pereira formula and lower the return on capital.
+# cpspecial|Pensions, injuries, degrees and homes|special|Match each asset with the reason for its rule|Compute the community share of a pension you invent
+A teacher worked 24 years, 8 of them during the marriage and before separation. Under the time rule the community share of the pension is [[#33.3~0.5]]% of the whole, and the former spouse receives [[#16.7~0.5]]% of the whole. Round to one decimal.|2|calculate|The former spouse receives half of the whole pension.
+Match each asset with its treatment at a California divorce.|1|recall|A degree earned during the marriage is divided like a house.
+A house cost $200,000 before the wedding. During the marriage community money reduces the loan principal by $20,000 and pays $60,000 of interest. The value rises by $100,000 during the marriage. What is the community’s share?|2|calculate|3=Interest payments buy a share of the house.
+# cpdebts|Debts and management|debts|Read the creditor table row by row|Compare the creditor rules with those of a neighboring state
+During the marriage one spouse alone signs for a $5,000 personal loan. The spouses live together in California. What can the lender reach?|2|apply|2=A creditor of one spouse can reach only half of the community.
+A spouse gives $20,000 of community savings to a brother and tells nobody. What is the best description in California?|2|apply|1=The power to manage alone includes the power to give away.
+Which of these usually need both spouses in California? Choose all that apply.|1|recall|Every sale of community property needs two signatures.
+# cpending|Division at divorce and at death|ending|List what a will can and cannot give away|Repeat the baker’s case with a death instead of a divorce
+A person dies in California without a will. The couple owned $600,000 of community property. There are two children and no separate property. What does the surviving spouse own afterward?|2|calculate|2=Children always share community property when there is no will.
+A couple moves from New York to California. All savings came from the husband’s salary in New York. The wife dies first. Her will leaves “my half of the savings” to a friend. What does the friend receive from the savings?|3|apply|1=Quasi-community property is the same as community property while both spouses live.
+Sort these debts by who usually bears them after a California divorce.|1|recall|All debts are divided equally at divorce.

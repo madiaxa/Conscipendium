@@ -1,0 +1,12 @@
+# idea|Seeing with the ears
+Light fades in seawater after a few hundred meters at most, and radio waves after far less. Sound, however, travels for hundreds of kilometers, and more than four times as fast as in air. Whales have used this for millions of years. Ships and submarines use it too. Finding things under water by sound is called <strong>sonar</strong>, short for <em>sound navigation and ranging</em>.
+<em>Passive</em> sonar only listens. A ship’s propeller has a sound that experts recognize. <em>Active</em> sonar sends out a pulse, the famous “ping,” and times the echo. Since the sound goes there and back, only half of the time counts.
+With many echoes side by side, a ship can draw a map of the sea floor.
+# example|A worked example
+Sound covers about 1,500 m per second in seawater. An echo that returns after 4 s has traveled 6,000 m, so the object is 3,000 m away.
+# try|Draw the bottom of the sea
+The ship moves and measures the echo time. Predict how the time changes above a mountain.
+LAB
+# check|A distinction to remember
+Listening gives a direction but not directly a distance. Sending a pulse gives the distance and tells everyone nearby where you are.
+? A submarine wants to know how far away a ship is. Why does the captain hesitate to use the active sonar?|The ping can be heard much farther away than its echo is useful. It tells every listener that a submarine is there, and where.

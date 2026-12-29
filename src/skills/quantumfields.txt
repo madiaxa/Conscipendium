@@ -1,0 +1,32 @@
+# oscillators|Fields as oscillators|modes|Count the quanta of the chain again|Let the quanta interact > feynman
+In quantum field theory, why|1|explain|1=Equal particles are believed to come from equal conditions.
+What is the mass of a particle|2|explain|1=The size of the vibration is taken for the mass.
+The real scalar field has the|1|calculate|1=The sign of the mass term is lost in the derivative.
+What does the operator a_p†|1|recall|1=The number is confused with the energy.
+How does the Bose symmetry|2|explain|1=The symmetry is believed to be an extra rule, as in the mechanics of a few particles.
+A free scalar field with mass|1|calculate|The masses are added and the momentum is forgotten.
+A row of coupled masses has|2|calculate|The two terms are added before the root of each is taken, which gives 5.
+A scalar field has the Lagrangian|2|calculate|The number in front of φ² is taken for m².
+# vacuum|Vacuum, causality and propagators|propagator|Move the poles and compare the functions again|Turn the propagator into a force > feynman#exchange
+Two ideal metal plates attract|1|recall|1=The law of a force between charges is carried over.
+For a free field, ⟨0∣φ(x)φ(y)∣0⟩|3|explain|1=A small but nonzero value is believed to allow small signals.
+What does the iε in the Feynman|2|recall|1=The small ε is taken for a physical decay rate.
+A propagator integral over|2|recall|The retarded function is believed to have its poles above the axis.
+Two ideal plates attract with|2|calculate|The pressure is believed to grow in proportion to 1/d.
+Event O lies at the origin|1|interpret|An event at the same time but far away is believed to be affected.
+Two ideal metal plates at the|1|calculate|The fourth power is applied to 50 and not to the power of ten.
+Two measurements of a free|2|apply|Only events at the same time are believed to be independent.
+A particle with the mass 4|2|calculate|The square of the momentum is taken with a plus sign, which gives −7.
+# charges|Antiparticles and statistics|fermions|Quantize the field with the wrong rule again|Follow charge through a diagram > feynman#rules
+What does the conserved charge|1|recall|1=The charge is confused with the number of all quanta.
+What goes wrong if the Dirac|2|explain|1=The rule is believed to decide whether there is spin.
+The spin–statistics theorem|2|recall|3=The theorem is believed to follow without relativity.
+Which rules belong to the operators|2|apply|The exclusion principle is given to the scalar field.
+A complex scalar field with|1|calculate|Antiparticles are believed to have negative energy.
+A Dirac field is limited to|1|calculate|Two particles are allowed in the same state, which gives 10.
+Explain what goes wrong if|3|explain|The exclusion principle is believed to be put in by hand after the quantization.
+# photons|Photons|photons|Remove the unphysical components again|See how a mass adds a polarization > gaugetheory#breaking
+The potential A_μ has four|2|explain|1=The rule 2s + 1 is applied to a particle without mass.
+Why can an isolated excited|2|explain|1=Light is believed to need light that is already there.
+An excited atom emits into|2|calculate|The rate is believed to be proportional to n, so an empty wave would receive no light.
+Four photons of 2.5 eV each|2|calculate|A group of massless particles is believed to have no mass in every case.

@@ -1,0 +1,11 @@
+# idea|A straight line on a turning floor
+Two children sit on opposite sides of a merry-go-round, and one rolls a ball to the other. Seen from a tree above, the ball goes straight, while the children turn away from it. Seen from the merry-go-round, the ball bends to the side as if something pushed it.
+Earth is a slow merry-go-round. It turns once a day, and we turn with it. Winds and ocean currents that travel for hours or days drift sideways compared with the ground. This apparent bend is the <strong>Coriolis effect</strong>. It grows with the speed of the motion and with the latitude: strongest at the poles, zero for level motion at the equator.
+# example|A worked example
+Air flows from high pressure toward low pressure and is turned on the way. Over a day or more, it ends up moving mostly around the low and not into it. That is why storms are wheels on a weather map.
+# try|Two views of one ball
+The ball leaves the center of a disk that turns to the left, like Earth seen from above the North Pole. Predict which way it bends for somebody on the disk.
+LAB
+# check|A distinction to remember
+No push acts on the air. The ground turns underneath it. The effect is small for short times and distances, so it does not decide which way a sink drains. It vanishes for level motion at the equator.
+? A long-range shell flies north from the equator. Why does it land east of its target?|At the equator the ground, and the shell with it, moves east faster than the ground farther north. The shell keeps this extra eastward speed, so it runs ahead of the target. This is a bend to the right.

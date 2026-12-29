@@ -1,0 +1,40 @@
+# glow|Light from hot things|glow|Heat the metal until its color changes again|Read the temperature of stars > stars
+What gives a candle flame its|1|recall|1=The burning gas itself is believed to give the yellow light.
+An object at 1,450 K radiates|1|calculate|1=Every glowing object is believed to be brightest in visible light.
+Why does a hotter filament|2|explain|3=The larger amount of light is believed to come from a larger surface.
+What does luminous efficacy|1|recall|3=Efficacy is confused with the lifetime.
+A piece of metal glows. The|2|interpret|Hotter is believed to mean a longer wave.
+A filament has a temperature|1|calculate|A lamp that looks bright is believed to radiate mostly visible light.
+A filament lamp uses 60 W and|1|calculate|The power is divided by the light.
+The total power that a hot|2|calculate|The power is believed to grow by the same 20% as the temperature.
+# filament|Filament lamps|filament|Compare the lamp with its wiring again|Work with resistance and power > electromagnetism
+Why is nearly all the heat|2|explain|1=The filament is believed to receive more current than the wire.
+What does the argon in a bulb|1|recall|2=The filament is believed to burn in the gas.
+Why do many bulbs fail at the|2|explain|2=The voltage is believed to rise when the lamp is switched on.
+A lamp has a resistance of|1|calculate|The voltage is divided by the resistance without the square.
+The filament of a lamp is 0.58|2|calculate|Length and area change places.
+A lamp for 120 V has a resistance|1|calculate|The current is believed to be the same from the first moment.
+# electronic|Fluorescent tubes and LEDs|led|Turn a band gap into a color again|Learn why crystals have bands > manybody
+What does the coating inside|1|recall|2=The coating is believed to carry the current.
+An LED has a band gap of 2.0|1|calculate|2=The energy is not divided into 1,240.
+How does a common white LED|1|recall|2=The phosphor is believed to glow because it is hot.
+Put these light sources in|1|recall|The filament bulb is believed to be older than gas light.
+Match each lamp with how it|1|recall|The LED is believed to glow because it is hot.
+Mercury vapor emits ultraviolet|2|calculate|One photon in and one photon out are believed to mean that no energy is lost.
+An LED needs 3.0 V and 20 mA.|1|design|The full voltage of the supply is used, which gives 250 Ω.
+A filament lamp and a white|2|explain|An LED is believed to be a filament that needs less heat.
+# screens|Screens|shutter|Mix three colors into one again|See how the eye reads color > color
+Why does an LCD show a dark|2|explain|1=The crystals are believed to make light.
+What do OLED and Micro-LED|1|recall|2=A backlight is believed to be part of every screen.
+A panel needs 6 million LEDs|1|calculate|2=The number of faults is wrong by a power of ten.
+What does an LCD pixel do?|1|recall|1=The pixel is believed to be a lamp.
+Which screen does the description|1|recall|A black LCD pixel is believed to be switched off.
+A screen makes colors from|1|design|Yellow is believed to need a dot of its own.
+A liquid-crystal pixel turned|2|calculate|A fully open pixel is believed to pass all of the light.
+A screen has 1,920 × 1,080|1|calculate|The three colors of each pixel are not counted.
+In a dark room an LCD shows|2|calculate|The light of the room is believed to matter equally little for black and for white.
+# use|Light in use|meaning|Compare the use of light before and after again|Plan the energy for a small town > power
+Lamps become five times as|1|calculate|1=A better lamp is believed to save energy in every case.
+A clinic uses 5 LED lamps of|2|design|The limit on emptying the battery is ignored.
+A street lamp gives 4,000 lumens.|1|calculate|Light toward the sky is believed to cost nothing.
+Which changes reduce the light|2|judge|Efficient lamps are believed to reduce light in the sky by themselves.

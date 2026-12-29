@@ -1,0 +1,11 @@
+# idea|Numbers that cannot be split
+Lay out 12 pebbles as a rectangle: 3 rows of 4, or 2 rows of 6. Now try 7 pebbles. Whatever you do, only a single row works. Numbers like 7, which allow no true rectangle, are <strong>prime numbers</strong>. They have exactly two divisors, 1 and themselves.
+They are the building blocks of all whole numbers. 60 is 2 × 2 × 3 × 5, and nobody will ever find another set of primes that gives 60. Chemists have elements, and mathematicians have primes, except that the primes never run out. Euclid showed this more than 2,000 years ago. Multiply any list of primes and add 1. The result leaves the remainder 1 when divided by any of them, so it must have a prime factor that was missing from the list.
+# example|A worked example
+Every whole number above 1 is a product of primes in exactly one way, apart from the order. For example, 60 = 2 × 2 × 3 × 5. To test whether 97 is prime, try only 2, 3, 5 and 7, because the next prime, 11, multiplied by itself is already more than 97.
+# try|The sieve
+Cross out the multiples of one prime after another. Predict how many rounds you need until only primes are left up to 100.
+LAB
+# check|A distinction to remember
+The number 1 is left out on purpose. If it counted, 6 could be written as 2 × 3 or 1 × 2 × 3, and the single factorization would be lost. The primes never end, although they become rarer.
+? Is 91 prime?|No, 91 = 7 × 13. Test the primes up to the square root, which is about 9.5: 2, 3, 5 and then 7, which works. This number deceives many people.

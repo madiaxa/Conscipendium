@@ -1,0 +1,37 @@
+# entropy|Entropy and temperature|counting|Let the two bodies share their energy again|Give quantum states an entropy > entanglement
+Two large bodies exchange energy|2|explain|1=The entropies themselves are believed to become equal.
+A small system is in contact|2|explain|2=High energy is believed to make a state decay by itself.
+Six coins are thrown. There|1|calculate|A mixed sequence is believed to be more likely than a pure one, one by one.
+One mole of an ideal gas expands|2|calculate|The entropy is believed to stay the same because no heat enters.
+# partition|The Boltzmann factor and the partition function|partition|Change the temperature of the system with few levels again|Continue the sum into imaginary time > pathintegral
+The partition function of a|2|recall|1=The derivative of Z is taken and not that of its logarithm.
+A system has a ground state|2|calculate|The three states with the same energy are counted once.
+Independent magnetic moments with|2|calculate|1=Only the change of the field is considered.
+An impurity in a crystal has|2|calculate|The ratio of the energies is given and not its exponential.
+A system has two states with|2|calculate|The Boltzmann factor is not divided by the partition function.|First write the probability of the upper state.
+A system with the two energies|1|explain|Strong heating is believed to put the system into the upper state for certain.
+# gas|Classical gases and equipartition|gas|Compare the distance of the atoms with their wavelength again|Follow heat through an engine > heat
+When does a gas of atoms with|2|explain|3=Interactions are believed to decide whether a gas is classical.
+Why does the vibration of nitrogen|2|explain|1=The vibration is believed to be stiff and not frozen.
+A nitrogen molecule has a mass|2|calculate|Only one direction is counted, which gives 298 m/s.
+A gas is heated to four times|2|calculate|The wavelength is believed to grow with the temperature, because the atoms move faster.
+Classical equipartition gives|2|calculate|A vibration is counted as one term, although it has kinetic and potential energy.
+# quantum|Quantized vibrations and radiation|photons|Heat the box of light again|Quantize the field in the box > quantumfields
+A quantum harmonic oscillator|2|calculate|1=Only the kinetic energy of the oscillator is counted.
+The temperature of a black|1|calculate|3=The energy is believed to grow as the third power, because space has three dimensions.
+Which statements about thermal|2|apply|The walls are believed to decide the color of the radiation.
+A vibration with the energy|2|calculate|The Boltzmann factor e^(−1) = 0.37 is taken for the average number.
+The thermal radiation of the|1|calculate|The wavelength is believed to shrink in proportion to the temperature.
+# statistics|Fermions and bosons|fermions|Cool the two gases to zero again|Build antisymmetric states by hand > identical
+Why do the conduction electrons|2|explain|1=Metals are believed to have few free electrons.
+What makes an ideal gas of|3|explain|1=Condensation is believed to need an attraction, as in a liquid.
+Are these particles or composites|1|apply|A nucleus or atom is believed to be a fermion because it is made of fermions.
+The solid curve shows how full|2|design|The chemical potential is looked for where the curve begins to fall.
+Five particles without interactions|2|calculate|All particles are put in the lowest level, whatever their kind.|The levels follow the squares of whole numbers.
+An ideal Bose gas in a large|2|calculate|The share is believed to be one half at half the temperature.
+# ising|Magnets and the Ising model|ising|Cool the grid of spins slowly again|Follow the critical point through changes of scale > renormalization
+An infinite chain of Ising|3|explain|1=A chain is believed to behave like a plane at lower temperature.
+In an Ising model on a square|2|calculate|The flip is judged by the number of neighbors and not by the change of the energy.
+Independent magnetic moments in|1|calculate|The magnetization is believed to fall when the material is cooled.
+Ising spins sit on a square|2|calculate|The number of bonds per spin, 2, is used and not the number of neighbors.
+Explain why a long chain of|3|explain|Order is believed to depend only on the strength of the coupling and not on the dimension.

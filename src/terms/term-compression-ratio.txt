@@ -1,0 +1,12 @@
+# idea|How hard the piston squeezes
+In an engine, a piston slides up and down in a closed tube, the cylinder. When it is at the bottom, the space above it is large. When it reaches the top, only a small pocket remains. Divide the large volume by the small one, and you have the <strong>compression ratio</strong>.
+Why squeeze the mixture before burning it? The hot gas pushes the piston down afterward, and it can do useful work only while it expands. A small starting pocket lets the gas expand by a larger factor, so more of its heat becomes motion and less leaves through the exhaust. The limit comes from heat. Squeezing warms the gas, and if it gets too hot, the fuel ignites by itself at the wrong moment. This is <a href="glossary-engine-knock.html" class="termLink">engine knock</a>.
+# example|A worked example
+A piston sweeps 500 cm³ and leaves 50 cm³ above it at the top. The ratio is (500 + 50) / 50 = 11.
+# try|Shrink the pocket
+The piston sweeps 500 cm³. Predict how the ideal efficiency changes when the ratio goes from 6 to 12. Is it doubled as well?
+LAB
+The percentage comes from the ideal <a href="glossary-otto-cycle.html" class="termLink">Otto cycle</a>, 1 − 1 / r<sup>0.4</sup>. Real engines reach clearly less, because heat escapes and parts rub.
+# check|A distinction to remember
+It compares volumes and not pressures. The pressure rises by more than the ratio, because squeezing also heats the gas. A higher ratio gives better efficiency until the fuel begins to knock.
+? A mechanic installs a thicker gasket between the cylinder and its head. What happens to the compression ratio?|The pocket at the top becomes larger while the swept volume stays the same, so the ratio falls.

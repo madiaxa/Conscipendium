@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hallucination · Conscipendium</title>
+<meta name="description" content="A hallucination of an AI model is a statement that sounds sure and is false or invented.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-hallucination.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-hallucination">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Hallucination</h1><div class="timing" data-minutes="5" data-words="338">5 min read · 338 words</div>
+<p class="lead">A hallucination of an AI model is a statement that sounds sure and is false or invented.</p>
+</section>
+<article>
+<section id="idea" data-name="Fluent, confident and wrong"><h2>Fluent, confident and wrong</h2>
+<p>A language model learns from enormous amounts of text which words are likely to follow others. Asked for the capital of France, it writes <em>Paris</em>, because the training text says so again and again. Asked for the author of an obscure pamphlet, it may have seen nothing useful. Yet it still produces the most likely-looking continuation: a name of the right kind, in the right form, with a year. Such an invented or false statement is called a <strong>hallucination</strong>.</p>
+<p>Nothing in the sentence warns you. A true answer and an invented one come from the same process and sound the same. The risk is highest for rare facts, exact numbers, quotations, page references and questions that contain a false assumption. It is lower when the model works from a text that you have given it, though not zero.</p>
+<figure class="termFig"><svg viewBox="0 0 620 180" role="img" aria-label="A chart of trust. General knowledge at the left is mostly right. Rare facts, quotations and exact references at the right need checking"><path d="M30 60L577 60" stroke="var(--red)" stroke-width="4" fill="none"/><path d="M590 60L577 66.5L577 53.5Z" fill="var(--red)"/><text x="30" y="36" text-anchor="start" font-size="17" fill="var(--neg)">often right</text><text x="590" y="36" text-anchor="end" font-size="17" fill="var(--red)">often invented</text><circle cx="90" cy="60" r="7" fill="var(--ink)"/><text x="90" y="104" text-anchor="middle" font-size="17" fill="var(--ink)">well-known</text><text x="90" y="130" text-anchor="middle" font-size="17" fill="var(--ink)">facts</text><circle cx="240" cy="60" r="7" fill="var(--ink)"/><text x="240" y="104" text-anchor="middle" font-size="17" fill="var(--ink)">rare</text><text x="240" y="130" text-anchor="middle" font-size="17" fill="var(--ink)">facts</text><circle cx="385" cy="60" r="7" fill="var(--ink)"/><text x="385" y="104" text-anchor="middle" font-size="17" fill="var(--ink)">exact</text><text x="385" y="130" text-anchor="middle" font-size="17" fill="var(--ink)">figures</text><circle cx="530" cy="60" r="7" fill="var(--ink)"/><text x="530" y="104" text-anchor="middle" font-size="17" fill="var(--ink)">quotes and</text><text x="530" y="130" text-anchor="middle" font-size="17" fill="var(--ink)">references</text><text x="310" y="168" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">the wording is equally confident everywhere</text></svg><figcaption>A rough guide to where checking pays. The order is a rule of thumb and not a measurement.</figcaption></figure>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>You ask for three books about a small village. The model names two real books and a third with a believable title and author that does not exist.</p>
+</section>
+<section id="try" data-name="What needs a check?"><h2>What needs a check?</h2>
+<p>Imagine a model gave each of these answers. Which one would you look up before you used it?</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The model is not lying, because it has no separate record of what is true. It writes what is likely to follow. Fluent wording is therefore no evidence. Look the source up yourself.</p>
+<details><summary><span>You ask the same model, “Are you sure?” and it says yes. How much is this worth?</span></summary><p>Little. The second answer comes from the same process as the first. An outside source, such as the library catalog, is worth far more.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="prompt-ai-models.html#improve">Prompt AI Models</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)" aria-label="Hallucination on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

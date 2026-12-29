@@ -1,0 +1,13 @@
+# idea|Familiar, therefore pleasant
+A new building opens in your street, and you find it ugly. Two years later you would miss it. Nobody has given you a new argument. You have only seen it several hundred times.
+This drift is the <strong>mere-exposure effect</strong>. In a study of 1968, the psychologist Robert Zajonc showed people invented words and unfamiliar signs, some once and some many times. The ones shown more often were judged to mean something better. The effect even appeared with pictures flashed so briefly that people could not say whether they had seen them.
+A common explanation is ease. What we have met before takes less effort to recognize. The ease feels good, and we credit the feeling to the thing itself.
+<figure class="termFig"><svg viewBox="0 0 620 210" role="img" aria-label="A curve that rises quickly with the first repetitions, flattens and later falls a little"><path d="M60 170L590 170" stroke="var(--muted)" stroke-width="2" fill="none"/><path d="M60 170L60 20" stroke="var(--muted)" stroke-width="2" fill="none"/><path d="M60 140C130 60 200 44 290 42C400 42 480 60 580 84" fill="none" stroke="var(--red)" stroke-width="4"/><text x="590" y="198" text-anchor="end" font-size="17" fill="var(--muted)">number of encounters</text><text x="72" y="30" text-anchor="start" font-size="17" fill="var(--ink)">liking</text><text x="130" y="52" text-anchor="middle" font-size="17" fill="var(--neg)">quick rise</text><text x="520" y="50" text-anchor="middle" font-size="17" fill="var(--neg)">boredom</text></svg><figcaption>A typical course. The numbers differ from study to study.</figcaption></figure>
+# example|A worked example
+A song seems plain on the first day. After you have heard it several times in a shop, you may find that you like it.
+# try|Exposure or something else?
+Decide whether mere exposure is the best explanation.
+LAB
+# check|A distinction to remember
+The effect is modest and has limits. Too many repetitions can lead to boredom, and something disliked from the start can become more annoying.
+? You must choose between two job applicants. One of them you have often seen in the building. What should you watch out for?|A warm feeling that comes only from having seen the face. Write down the reasons for each person before you compare them.

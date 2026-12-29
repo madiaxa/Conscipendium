@@ -1,0 +1,11 @@
+# idea|Many conversations, one wire
+Laying a cable across an ocean costs hundreds of millions. Nobody would do it for one conversation. So how can thousands share one cable without turning into a babble?
+You must give each conversation something of its own. It may be a <strong>time</strong>: each gets a tiny turn, one after another, so quickly that nobody notices. It may be a <strong>color</strong>: each travels as light of its own wavelength, and a prism separates them at the far end. Radio stations do this with frequencies. In any case the receiver has to know the rule by which the signals were joined. Joining several signals in such a way is <strong>multiplexing</strong>.
+# example|A worked example
+Eight telephone calls share one fiber. In each eight-thousandth of a second, every call gets one short turn. The receiver sorts the turns back into eight calls.
+# try|Share the line
+Each row shows who uses the line. Predict what each caller loses when more callers join.
+LAB
+# check|A distinction to remember
+The messages can be separated by time, by frequency or color, by code or by direction. Sharing does not create capacity. It divides what is there.
+? In a crowded room you follow one conversation among twenty. Which kind of separation do you use?|Mostly direction and the pitch of the voice. Mobile networks use direction too: several antennas aim different signals at different phones at the same frequency.

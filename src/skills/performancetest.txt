@@ -1,0 +1,27 @@
+# task|Reading the task|task|Read the task memo twice and write down four things|Turn an unusual instruction into a plan
+A task memo asks for “a letter to opposing counsel that proposes a settlement.” Your notes show that your own client’s main witness has moved abroad. What should the letter do with that fact?|2|apply|1=Every document is thought to need an objective tone.
+A memo says, “Do not discuss damages. My partner is writing that part.” The library holds a long case about damages. What is the best use of your time?|2|interpret|2=Everything in the packet is thought to belong in the answer.
+Take four things from the task memo: the reader, the [[form;format]] of the document, its [[purpose;goal]] and its limits.|2|recall|The legal subject is taken for the most important point in the memo.
+# library|Using the library|library|State one rule from several sources|Handle a case that helps and hurts
+The library has a 2009 case that sets a deadline of 60 days and a 2020 statute that sets a deadline of 30 days for the same claim. Which deadline should your memo use?|2|apply|1=A case is thought to outrank a later statute.
+Your state’s highest court has rejected an argument. A court in another state has accepted it. You are writing a brief to a trial court in your state. How should you treat the two decisions?|2|judge|1=An unhelpful case is thought to be best left unmentioned.
+Sort each source by its force in a trial court of the state of Marlow.|2|recall|Every printed opinion is thought to have the same force.
+# file|Reading the file|file|Give each fact a home in the rules|Resolve a conflict between two witnesses
+A client says that she signed a contract on May 2. The contract bears the date May 9. The deadline in the statute runs from signing. How should a memo treat the difference?|2|apply|1=The client’s memory is taken as proven fact.
+A repair shop kept a deposit of $2,000. Its list charges $450 for a door and $700 for a lock and gives no reason for the rest. The unexplained amount is $[[#850]].|3|calculate|The total on the letter is accepted without adding the parts.
+A file contains a report by an engineer who was paid by the other side and a short note that the same engineer wrote on the day of the accident. They differ on the speed of the car. Which is usually more reliable, and why?|2|interpret|2=An expert’s report is thought to be neutral by nature.
+# outline|Building the outline|outline|Start the outline with the questions in the task memo|Place one case under two different points
+Which outline best fits a task that asks, “Is the lease valid, and if so, may our client leave early?”|2|judge|1=The outline follows the order of the library.
+Put the steps in the order that saves most time when the library is of ordinary length.|2|recall|The file is studied closely before the rules are known.
+A memo asks, “Can our client, a school, be made to pay for a broken phone?” The rule says that a school pays only if a teacher took the phone and then failed to use reasonable care. The file says that a teacher took the phone from a student, put it on a window sill, and that it fell when another student opened the window. The sill had a sign: “Do not place objects here.” Write a short outline with one weak point for the school and one argument in its favor.|3|design|An outline is taken for a summary of the story.
+# forms|Forms and tone|forms|Match each reader with a tone and a shape|Rewrite one paragraph for a different reader
+Match each document with its main job.|2|recall|A memo is written like an argument for the client.
+Which heading works best in a persuasive brief for a tenant?|2|judge|1=A heading is thought to be only a label for a topic.
+A letter to a client who is a gardener says, “The statute of limitations has run on your negligence cause of action.” Which rewrite serves this reader best?|2|apply|2=A vague and polite phrase is thought to be kinder than a clear one.
+A brief leaves out a case from the state’s highest court that goes directly against the client. The other side has not cited it. Under a rule such as Rule of Professional Conduct 3.3, what must the lawyer do if the lawyer knows of the case?|2|apply|3=Persuasion is thought to allow silence about controlling law.
+# clock|Using the time|clock|Plan the minutes before you start to read|Rescue an answer that is running late
+You have 90 minutes. You use half for reading and the outline and keep 5 for a last check. That leaves [[#40]] minutes to write. With four points in the outline, each gets [[#10]] minutes.|2|calculate|The time for the last check is forgotten.
+Ten minutes remain. Two of three sections are complete. The third has only a heading. What is the best plan?|2|judge|2=Copying from the library is thought to earn credit.
+A classmate says, “I start to write after 15 minutes so that I never run out of time.” What is the most likely cost in a 90-minute test?|2|interpret|2=An early start is thought to produce a short answer.
+In California’s present exam, how does the performance test count compared with one essay?|2|recall|1=The test is thought to have the weight of one essay.
+How does the national exam used in California from July 2028 differ in its performance tasks?|2|recall|2=The present Uniform Bar form is confused with the new exam.

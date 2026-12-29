@@ -1,0 +1,20 @@
+# state|Choosing a state|state|Compare the two flights|Reconstruct a wheel angle > dynamics#transfer
+What distinguishes two free flights at the same height under identical gravity?|2|apply|Position is taken to determine direction.
+What makes an observable a sufficient state for predicting its own next reading?|1|explain|Precision is confused with completeness.
+With h = 2 + 3t − 5t² in meters, at t = 0.2 s the height is|2|calculate|The acceleration term is treated as linear.
+A cart is driven by a periodic motor. Which extra coordinate can turn the forcing into an autonomous rule?|3|design|A fixed setting is mistaken for the current input.
+# evolution|Forward and backward time|evolution|Check the restart identity|Test a sampling interval > dynamics#clock
+Which property must a time step of a flow defined for all real times possess?|1|explain|Unique futures are taken to guarantee unique pasts.
+For F(x) = 3x + 1 the second iterate of 2 is|2|calculate|Iteration is mistaken for squaring the result.
+On the signed unit interval, how many earlier points can x ↦ x² send to 0.25 in one step?|2|interpret|A negative preimage is overlooked.
+A positive solution of y′ = y² diverges at finite time. What fails there?|3|judge|Finite escape is confused with merging histories.
+# linear|Linear stability and returns|linear|Compare powers with exponentials|Cut a cycle with a section > dynamics#return
+A flow has a single linear rate −2. What happens to a small offset?|1|interpret|A flow rate is used as a map multiplier.
+A return map has multiplier −0.5. After two returns the linear displacement is|2|calculate|The signs are added instead of the factors being multiplied.
+A planar linear flow has eigenvalues 1 and −3. Which portrait fits?|2|apply|The negative sum is taken to guarantee attraction.
+An autonomous periodic orbit has multipliers 1, 0.2 and −0.7. Which behavior follows locally?|3|judge|The tangent multiplier is counted as a transverse disturbance.
+# averages|Invariant distributions|averages|Compute the preimage of a short arc|Relate binary shifts to mixing > chaos#symbols
+Which equality defines invariance of a probability μ under a map F for every measurable A?|1|recall|An invariant measure is confused with fixed individual points.
+For p next = 0.5p + 0.3 the stationary value is|2|calculate|The intercept is treated as the stationary share.
+A uniform circle point is doubled modulo one. What is the probability of landing in the first fifth?|2|interpret|Only one preimage interval is counted.
+A fixed point has a different time average from the uniform ergodic average. What can explain this?|3|judge|Almost every is read as every.

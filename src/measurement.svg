@@ -1,0 +1,47 @@
+<rect x="30" y="30" width="340" height="55" rx="5" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M40 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M48 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M56 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M64 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M72 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M80 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M88 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M96 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M104 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M112 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M120 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M128 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M136 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M144 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M152 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M160 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M168 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M176 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M184 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M192 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M200 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M208 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M216 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M224 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M232 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M240 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M248 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M256 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M264 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M272 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M280 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M288 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M296 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M304 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M312 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M320 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M328 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M336 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M344 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M352 85v-14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M360 85v-30" stroke="var(--ink)" stroke-width="1.5"/>
+<rect x="104" y="112" width="200" height="35" rx="4" fill="var(--tint)" stroke="var(--red)" stroke-width="2"/>
+<path d="M104 90V184M304 90V184" stroke="var(--muted)" stroke-width="2"/>
+<path d="M104 176H304M116 168l-12 8 12 8M292 168l12 8-12 8" stroke="var(--neg)" stroke-width="3"/>
+<path d="M100 101h8m-8 -5v10m8 -10v10" stroke="var(--red)" stroke-width="3"/>
+<path d="M300 101h8m-8 -5v10m8 -10v10" stroke="var(--red)" stroke-width="3"/>

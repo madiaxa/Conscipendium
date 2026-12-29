@@ -1,0 +1,12 @@
+# idea|The push of moving air
+Hold your hand out of a car at 50 km/h, and then at 100. The push is not twice but four times as strong. In the same second, twice as much air arrives, and each bit of it comes twice as fast.
+To put this into a number, take half the density of the air and multiply it by the square of the speed. The result has the unit of a pressure, the pascal, and it is called the <strong>dynamic pressure</strong>. It is the extra pressure at the front of an object, where the air is brought to rest. Engineers write it q. Lift and drag both grow in step with it, so it stands in almost every formula about flight.
+# example|A worked example
+Air of 1.2 kg/m³ at 40 m/s has a dynamic pressure of ½ × 1.2 × 40² = 960 Pa. At 80 m/s it is four times as large, 3,840 Pa.
+# try|Compare the wind with a weight
+Predict how strong a wind must be to press on each square meter like a grown person of 80 kg.
+LAB
+# check|A distinction to remember
+This is not the pressure that a barometer shows. That one is called static pressure and exists in still air too. A gauge that faces the wind feels the sum of both.
+An airplane measures its speed in this way. One opening faces the wind and feels both pressures together. Another at the side feels only the static one. The difference is the dynamic pressure.
+? The air at 12 km height has a quarter of the density at sea level. How much faster must an airplane fly there for the same dynamic pressure?|Twice as fast. A quarter of the density needs four times the square of the speed, and that is twice the speed.

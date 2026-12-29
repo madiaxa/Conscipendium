@@ -1,0 +1,34 @@
+# crosssections|Cross sections and amplitudes|crosssection|Count the particles behind the target again|Compute a cross section from diagrams > feynman
+A target has a cross section|2|explain|3=The cross section is taken for the size of the nucleus.
+The outgoing wave far from|1|recall|1=The amplitude itself is taken for the rate.
+The optical theorem connects|2|explain|1=The theorem is believed to state that most particles go forward.
+A foil contains 6.0 × 10²⁸|2|calculate|The share that is scattered is given and not the share that passes.
+Slow neutrons are scattered|1|calculate|The factor 4π from adding up all directions is replaced by π, as for a disk.
+At the wave number k = 2.0|1|calculate|The equation is solved with k in the wrong place, which gives 0.5 fm.
+# born|The Born approximation|born|Change the range of the potential and watch its transform again|Sum the whole series > feynman
+In the Born approximation,|1|recall|1=The deepest point of the potential is believed to decide alone.
+In which cases is the Born|2|judge|A deep well is believed to be a small disturbance if it is narrow.
+For a screened potential the|2|calculate|The amplitude is not squared, which gives 0.1.
+Charged particles are scattered|2|calculate|The whole angle is inserted in the sine, where sin 180° would be 0.
+# partialwaves|Partial waves|partialwaves|Add one partial wave after another again|Look for poles in the complex plane > complexanalysis
+A repulsive potential has the|2|explain|2=The potential is believed to change the angular momentum, although it is central.
+The largest possible cross|1|calculate|The factor 2ℓ + 1 is replaced by ℓ.
+At k = 1.0 per femtometer only|1|calculate|The sine is not squared.
+You want the cross section|2|recall|The phase shift is believed to be a given property that needs no solution of the equation.
+# slow|Slow collisions|scatteringlength|Deepen the well until the scattering length jumps again|Tune the interaction in a cold gas > manybody#bogoliubov
+A well just fails to bind a|2|interpret|1=A particle that is almost bound is believed to be almost unaffected.
+Match the scattering length|2|recall|The signs of the scattering length for a bound and an almost bound state change places.
+The curve is the wave rψ of|3|design|The scattering length 0 is looked for without any potential only.
+Slow particles meet a hard|1|calculate|The classical area πR² is believed to hold at every speed.
+A proton and a neutron with|2|calculate|The scattering length is not squared.
+# resonances|Resonances and the S-matrix|resonances|Follow the phase shift through the resonance again|Describe unstable particles in field theory > renormalization
+A narrow resonance has the|1|recall|1=The width is taken for the energy of the state.
+How do bound states appear|2|recall|1=Bound states are looked for at real energies above zero.
+The curve shows the phase shift|2|interpret|The steepest and highest part of the phase shift is taken for the largest cross section.
+A resonance without background|2|calculate|Γ is believed to be the distance from the peak to half its height.
+The Δ resonance of the proton|1|calculate|A larger width is believed to mean a longer life.
+# identical|Collisions of identical particles|identical|Exchange the two outgoing particles again|Count states of many identical particles > identical
+Two electrons with parallel|2|apply|1=The sign for bosons is used.
+Why do very cold fermions in|2|explain|1=The missing collisions are blamed on the charge.
+Two equal particles collide|3|calculate|The triplet and the singlet are believed to occur equally often.|Find the average over three triplet states and one singlet state.
+Two very cold fermions in the|1|calculate|The cross section is believed to become constant, as for the s wave.

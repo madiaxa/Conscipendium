@@ -1,0 +1,12 @@
+# idea|Chords are made of singers
+You see a chord as a block of notes. Now imagine that each note is sung by one person. When the next chord comes, each singer must go somewhere. If all jump, it is hard to sing and sounds restless. If each takes the shortest way, some even keep their note, and the music seems to flow. The art of guiding the single parts from chord to chord is <strong>voice leading</strong>.
+From C–E–G to F–A–C you could move everyone up by a fourth. Or you notice that the C belongs to both chords. The first singer stays, the second goes from E to F, a semitone, and the third from G to A. It is the same harmony, and it is much smoother.
+Listeners follow the highest and the lowest voice most easily. Composers therefore take special care with these two.
+# example|A worked example
+From the chord C, E, G to the chord F, A, C, a player could jump upward with the whole hand. Moving more smoothly, C stays, E rises to F and G rises to A. The chords are the same, and the second version flows.
+# try|Find the smooth way
+Go from C major to the next chord in three ways. Predict which arrangement moves the least.
+LAB
+# check|A distinction to remember
+Small steps are a habit and not a law. Many styles avoid certain parallel movements because two voices then sound like one. Rock guitar uses exactly that sound on purpose. Judge the movement by the effect that the music wants.
+? In a four-part hymn, soprano and bass move up together from a pure fifth to the next pure fifth. A teacher marks it. Why?|Two voices in parallel fifths melt together and sound like one. In a style that wants four independent voices, one of them is lost. In rock music the same sound is welcome.

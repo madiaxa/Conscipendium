@@ -1,0 +1,5 @@
+<ellipse cx="200" cy="112" rx="146" ry="87.6" fill="var(--soft)" stroke="var(--neg)" stroke-width="4"/>
+<path d="M28 112H372M200 12V212" stroke="var(--muted)" stroke-dasharray="4 7" stroke-width="1.5"/>
+<path d="M83.2 112L287.6 41.92L316.8 112" stroke="var(--red)" stroke-width="3"/>
+<g fill="var(--ink)"><circle cx="83.2" cy="112" r="6"/><circle cx="316.8" cy="112" r="6"/></g>
+<circle cx="287.6" cy="41.92" r="8" stroke="var(--red)" stroke-width="3" fill="var(--paper)"/>

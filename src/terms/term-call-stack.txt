@@ -1,0 +1,13 @@
+# idea|A pile of unfinished work
+You are reading a letter when the telephone rings. During the call someone knocks at the door. You deal with the door, return to the telephone, and at last to the letter. The task that was interrupted last is finished first.
+Programs work in the same way. A function can call another and has to wait until that one is done. For each unfinished call the computer keeps a small record with the values of that call and the place where it must continue. The records lie on a pile. A call puts a new record on top, and a return takes the top one away. The pile is the <strong>call stack</strong>, and one record is a <strong>stack frame</strong>.
+Because each call has its own record, a function can even call itself without mixing up its values.
+# example|A worked example
+A program calls “bill,” which calls “tax,” which calls “round.” At that moment there are four frames: the main program, bill, tax and round. When round returns, tax continues exactly where it stopped, with its own values untouched.
+When a program crashes, it often prints this pile. Read it from the newest call to the oldest, and it tells you how the program got there.
+# try|Push and return
+The function “count” calls itself with a number that is one smaller, and stops at 0. How many frames lie on the pile at the deepest point if it starts with 3? Decide, then step.
+LAB
+# check|A distinction to remember
+The pile has limited room. A function that calls itself without ever stopping fills it, and the program ends with a <em>stack overflow</em>. This is a matter of calls that are unfinished at the same time. A program can make a million calls one after another and never use more than a few frames.
+? A loop calls the function “tax” 500 times. How many frames for “tax” are on the pile at most?|One. Each call returns before the next begins, so its frame is gone by then.

@@ -1,0 +1,116 @@
+# documents|What a drawing has to say|brief|Write a brief for a small object again|Plan a design from its brief > iterate#brief
+What does the title block|1|recall|2=The title block is taken for a legend of the views.
+Why were traditional blueprints blue?|1|recall|1=The color is believed to come from the ink.
+What does an elevation show?|1|recall|1=An elevation is confused with a plan.
+A note says “1200 from|2|interpret|1=The surface is noticed and not the missing reference.
+Why does a machinist need|2|explain|3=A tolerance is believed to replace the size and not to add to it.
+What does a schedule list?|1|recall|3=A schedule of doors is confused with a schedule of work.
+Match each drawing with what|1|recall|A plan and an elevation are confused.
+A circle on a plan|1|interpret|The mark is read as a fraction or a scale.
+# scale|Scale and sheet sizes|scale|Convert lengths at two scales again|Choose a scale for a map of a neighborhood > blueprint#site
+A 6 m wall is|1|calculate|3=The scale of 1:50 is confused with 1:200.
+A plan is redrawn at|1|interpret|1=The written size is believed to shrink with the drawing.
+A drawing has a scale|1|calculate|2=The number on the paper is multiplied by 10 and not by 100.
+A detail is drawn at|1|interpret|1=The two numbers of the ratio are read in the wrong order.
+A quarter inch stands for|2|calculate|1=The quarter inch is compared with one inch and not with twelve.
+A 50 mm check line|2|calculate|1=The two lengths are divided the wrong way round.
+What is a check line|1|explain|3=The line is taken for a mark that helps to fold the sheet.
+At a scale of 1:20|1|calculate|Meters are not changed into millimeters.
+A wall of 9 m|1|calculate|The larger number in the ratio is believed to give the larger drawing.
+On a 1:50 plan, a|2|calculate|The width of a line on paper is believed to have no size in the building.
+A wall 5 m long|1|calculate|The length is multiplied by 2 for a scale of 1:50, although millimeters need a division by 50.
+An A0 sheet has an|2|calculate|The number 4 is taken for the divisor, although each step halves the area again.
+A plan at 1:50 on|2|calculate|Every length is believed to fall to one quarter, like the area.
+A floor plan of 24|2|design|The scale with the largest number is believed to give the largest drawing.
+A sheet of A4 paper|3|explain|The ratio 1.41 is believed to be a free choice, like that of any other sheet.
+# lines|Line types and hatching|lines|Draw one part with four kinds of line|Read the lines of a section through a joint > joining#pins
+Why do drawings use lines|1|explain|3=The weight of a line is believed to show the order of drawing.
+What does hatching mean in|1|recall|3=Hatching is taken for a finish of the surface.
+Match each line on a|1|recall|Dashed lines and centerlines are confused.
+Three lines of one view|2|recall|The centerline is believed to matter most, because measurements start from it.
+A round hole is drilled|2|interpret|A hidden hole is believed to leave no trace in the front view.
+# projection|Flat and pictorial views|projection|Name the size that each view hides again|Compare parallel rays with the rays of the eye > perspective#box
+In third-angle projection, where is|1|recall|1=First-angle and third-angle projection are confused.
+Why is a perspective view|2|explain|1=Hidden edges are believed to be the problem, although dashed lines could show them.
+A front view shows width|1|interpret|1=The front view is confused with the view from the side.
+How do the rays run|2|recall|1=Orthographic projection is confused with perspective.
+An edge tilts away from|2|interpret|1=A slanted edge is believed to look longer, because it is longer than its height.
+Which two views share the|1|interpret|3=The side view is believed to show the width.
+Which sizes does each view|1|interpret|The side view is believed to show the width.
+In third-angle projection the front|1|recall|First-angle and third-angle projection are confused.
+An edge 50 mm long|2|calculate|A tilted edge is believed to keep its full length in every view.
+A stepped block is shown|3|interpret|The side view is drawn as if the viewer stood on the left of the block.
+Match each kind of picture|1|recall|Every picture that shows three sides is called a perspective.
+A true isometric projection shows|2|calculate|The enlargement is taken as 100 − 82 = 18%, although it is measured from the smaller picture.
+Which statements are true for|2|interpret|An isometric drawing is believed to keep the shape of each face.
+A cabinet is 600 mm|2|calculate|The depth is drawn at the scale of the front, which makes the cabinet look too deep.
+The cube is drawn in|2|interpret|Any line in an isometric drawing is believed to be measurable.
+# room|Plans, levels and elevations|room|Measure one wall and its openings again|Test a room for echoes and resonance > sound#room
+If its corners are square,|2|calculate|1=The two sides are added.
+A 1800 mm window is|2|calculate|1=The edges are taken at the width and at twice the width.
+A north exterior elevation is|3|interpret|1=The directions of the plan are carried over to a view from the other side.
+A room is 6000 by|2|calculate|1=The thickness of the wall is taken away only once.
+A 6000 mm wall has|1|calculate|1=The width of the door is forgotten.
+What is a jamb?|1|recall|1=The jamb is confused with the head of the opening.
+A sill is at +900|1|calculate|1=The two levels are added.
+Why measure the diagonals of|1|explain|1=The diagonal is believed to say something about the walls themselves.
+What does level ±0 usually|1|recall|2=The level is confused with the height above the sea.
+Draw a room from a|2|apply|The sizes are written before anybody has checked that the corners are square.
+A room is 5.7 m|1|calculate|The area of the floor is confused with the length of the walls.
+A 1000 mm window is|2|calculate|The full width is taken to each side of the center.
+A building with one room|2|calculate|The thickness of the wall is taken away only once.
+The plan has north at|3|interpret|The elevation is drawn with east on the right, as in the plan, although the viewer looks south.
+# issue|Changes, models and issue|issue|Trace the move of one door through all sheets|Bring a changed part back into production > iterate#variation
+Door D01 moves 200 mm|1|interpret|1=Moving a door is believed to change the room.
+A window is moved in|2|explain|1=The change is seen as a matter of the file and not of the meaning.
+A door on a 6000|1|calculate|2=The door is moved to the west.
+Why does a drawing carry|1|recall|3=The mark is taken for a note about cost.
+A room is 5000 mm|2|calculate|1=The outer face is given in place of the inner one.
+Which checks belong before a|1|judge|2=A clean sheet without notes is believed to be a finished one.
+A shelf 1600 mm long|2|calculate|2=The full length is laid out from the center to one side.
+A window changes its place.|2|apply|The new version is issued before the other views are corrected.
+One week before work begins,|3|apply|Only the sheet on which the change was made is believed to need a correction.
+A door in a building|2|interpret|A model without contradictions is believed to be an approved design.
+A machine shop receives only|2|apply|Six decimals are believed to state the accuracy that is needed.
+# stairs|Stairs|stairs|Fit the stair to its height again|Measure a stair in your own building and draw it > blueprint#room
+A floor lies 3,060 mm|2|calculate|The stair is believed to have as many goings as risers.
+A stair must climb 2,640|2|calculate|The number 14.7 is rounded down or used as it is.
+Which statements about a straight|2|explain|A higher step is believed to need more depth, although the length of a stride stays the same.
+The upper floor lies 2,800|2|design|More steps are believed to make every stair more comfortable.
+# site|Slopes, contours and ramps|site|Find the slope between two contours again|Survey the height of a tree or a slope > trig#survey
+On a site plan at|2|calculate|The height is divided by the distance on the paper.
+A ramp climbs 600 mm|1|calculate|The slope 1:12 is read as 12%.
+Match each slope with the|2|calculate|A slope of 100% is believed to be a vertical wall.
+The lines are contours of|1|interpret|The highest point is believed to be the steepest.
+The entrance of a library|3|design|The ramp is made steeper until it fits.
+# plate|Holes, datums and tolerance stacks|plate|Add up the limits of two parts again|Follow the variation of a whole batch > factory#accuracy
+Hole centers sit at (15,15),|1|calculate|1=The coordinates of the far holes are read as distances.
+In an ideal three-plane datum|2|recall|3=Each plane is believed to remove the same number of freedoms.
+Widths 40 ± 0.2 and 60 ± 0.3 mm sit side by side. What is their|2|calculate|1=The statistical estimate is taken for the guaranteed limit.
+What does the note 4×|1|recall|1=The number of holes and their diameter are exchanged.
+A hole of 8 mm|1|calculate|1=The diameter is taken away and not the radius.
+What is a datum feature?|1|recall|1=The word datum is confused with a date.
+Widths 40 ± 0.2 and 60 ± 0.3 mm sit side by side. What is the smallest|1|calculate|3=The nominal sizes are added without their tolerances.
+What is the danger of|2|explain|1=The size of the numbers is believed to be the danger.
+Which notes help a machinist|1|apply|The shape alone is believed to be enough to make a part.
+A drawing shows a plate|2|apply|The holes are described by their size, and their place is forgotten.
+Three spacers of 10 ±|3|calculate|The smallest clearance is found from the smallest slot and the smallest stack.
+Three parts lie in a|2|calculate|The two methods are believed to promise the same.
+# fits|Fits between shafts and holes|fits|Compare the smallest hole with the largest shaft again|Find out what holds a pressed joint > joining#pins
+A hole is 8.0 ±|2|calculate|1=The nominal sizes are compared and not the limits.
+A shaft of 20.0 ±|1|calculate|The tolerance is believed to be the whole range and is halved.
+A hole is specified as|1|calculate|The tolerance is subtracted, because a hole is the empty part.
+A hole measures 30.000 to|2|calculate|The largest hole is compared with the largest shaft.
+A hole measures 25.000 to|3|interpret|A shaft above the nominal size is believed to give an interference fit in every case.
+Match each task with the|1|apply|The tightest fit is believed to be the best for every purpose.
+The hole in a bearing|3|design|The middle of the ranges is compared and not the tightest pair.
+# position|Position tolerance|position|Find the distance of an axis from its true place again|Separate error and tolerance in a measurement > measurement#decision
+The center of a hole|2|calculate|The distance from the true place is compared with the diameter of the zone.
+A square zone allows each|3|calculate|The circle is believed to be the one that fits inside the square.
+A hole may measure 8.0|3|calculate|A larger hole is believed to need a tighter position.
+Four holes were measured. The|3|interpret|Each coordinate is judged by itself.
+# notes|Threads, surfaces and parts lists|notes|Read the note of one thread again|Follow a screw into its joint > joining#bolts
+A thread is marked M10|2|calculate|The second number is taken for the depth of the thread or its length.
+Match each note on a|1|recall|A radius and a diameter are confused.
+Six brackets are fastened with|1|calculate|The quantities for one bracket are listed as those of the assembly.
+Which surfaces of a cast|2|judge|The best drawing is believed to ask for a smooth finish everywhere.

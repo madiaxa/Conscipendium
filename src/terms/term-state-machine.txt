@@ -1,0 +1,11 @@
+# idea|One thing at a time
+A traffic light is green, yellow or red. It is never two of them at once, and it does not jump from green to red. You can describe it completely with a small drawing: three circles for the <em>states</em> and arrows for the allowed changes, each labeled with the event that causes it. Such a description is a <strong>state machine</strong>.
+The drawing forces clear thinking. What happens when somebody pushes a locked door? If there is no arrow, nothing happens, and that is an answer too. Programmers use state machines for menus, characters in games, network connections and vending machines. Many errors come from situations that nobody had drawn, such as a phone that is ringing and turned off at the same time.
+# example|A worked example
+A door is open, closed or locked. Pushing a closed door opens it. Pushing a locked door changes nothing. No rule leads from open to locked, so somebody has to close the door first.
+# try|Work the door
+Press the buttons and watch the marker. Predict what “Lock” does when the door is open.
+LAB
+# check|A distinction to remember
+The states exclude each other. If two of them can hold at once, such as being tired and being in the kitchen, they belong to two separate machines.
+? A character in a game can be standing, running or jumping, and also healthy or poisoned. Do you draw one machine with six states?|Better two machines side by side, one with three states and one with two. They change independently. With a third property, one combined machine would double again.

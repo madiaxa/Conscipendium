@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confidence interval · Conscipendium</title>
+<meta name="description" content="A confidence interval is a range of plausible values for something you estimated from a sample. A 95% method produces ranges that contain the true value in about 95 of 100 repeated studies.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-confidence-interval.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-confidence-interval">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#data-science">Data science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Confidence interval</h1><div class="timing" data-minutes="5" data-words="383">5 min read · 383 words</div>
+<p class="lead">A confidence interval is a range of plausible values for something you estimated from a sample. A 95% method produces ranges that contain the true value in about 95 of 100 repeated studies.</p>
+</section>
+<article>
+<section id="idea" data-name="A net that usually catches the fish"><h2>A net that usually catches the fish</h2>
+<p>You ask 400 people a question to learn what millions think. Another 400 people would have given a slightly different answer. So a single number such as 60% claims too much. It is more honest to give a range that allows for the luck of the draw.</p>
+<p>How wide should it be? Choose a method that would catch the true value in most of all possible samples. If it does so in 95 of 100 samples, the range from your one sample is a <strong>95% confidence interval</strong>. The true value is like a fish that stands still, and every sample throws a net. You know that the thrower hits 95 times in 100. You do not know whether this particular throw was one of the 95.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>In a random sample of 400 people, 60% say yes. The typical error of such a percentage is √(0.6 × 0.4 / 400) ≈ 2.4 points. The 95% interval reaches about two of these errors each way, from 55% to 65%.</p>
+<p>With 1,600 people the error halves to 1.2 points, and the interval reaches from about 57.6% to 62.4%. Four times the work gives twice the precision.</p>
+</section>
+<section id="try" data-name="Throw 40 nets"><h2>Throw 40 nets</h2>
+<p>In this invented city, 60% truly say yes. Each line is the interval from one poll. Predict how many of 40 will miss the truth, then draw again.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The 95% describes the method and not this one range. The true value does not jump about. The interval covers only the luck of sampling, so a biased question or a bad list of people can put the truth far outside.</p>
+<details><summary><span>A newspaper asks only its own readers, 100,000 of them, and reports a very narrow interval. What does the interval leave out?</span></summary><p>It covers only chance. The readers may differ from the whole population, and this error stays the same however many of them answer.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="immunology-ii.html#trials">Immunology II</a></li><li><a href="how-we-know-what-we-know.html#design">How We Know What We Know</a></li><li><a href="introduction-to-data-science.html#intervals">Introduction to Data Science</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Confidence_interval" aria-label="Confidence interval on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#data-science">Data science</a><a href="lessons.html#mathematics">Mathematics</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

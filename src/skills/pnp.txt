@@ -1,0 +1,103 @@
+# growth|Search and the growth of running time|growth|Compare growth rates in the experiment again|Estimate the running time of a program from its loops > makelesson
+A list has 20 items. How|1|calculate|1=20 × 20 is computed in place of 20 factors of 2.
+In the subset sum problem, prices|1|explain|1=Checking is confused with finding.
+Why does a telephone book with|1|explain|1=Several names are believed to be read at a time.
+A method takes 2ⁿ steps. You|2|calculate|1=The speed is believed to pass directly to the size.
+A method takes n³ steps. The|1|calculate|1=2 × 3 is computed in place of 2³.
+Which of these grows fastest for|2|interpret|1=The exponent 100 is believed to beat every exponential function with a small base.
+What does O(n²) leave out on|1|recall|1=The exponent is believed to be a constant that may be dropped.
+With 10 items there are [[#1024]]|1|calculate|10² is computed in place of 2¹⁰.
+Order these numbers of steps from|1|interpret|n! is placed below 2ⁿ.
+A method with n² steps takes|1|calculate|The time is multiplied by 3 and not by 9.
+Choose the items that add up|1|apply|A greedy choice of the largest item is not taken back.
+A search doubles with each new|2|calculate|The number of items is multiplied by 32.
+Give the exponent of n in|2|calculate|Loops that follow each other are believed to multiply.
+A search through all orders of|2|calculate|The growth is estimated as (12/10)², as for a polynomial method.
+A computer solves a problem with|2|calculate|The size is believed to grow a thousandfold.
+# classes|Decision problems, P, NP and co-NP|class-np|Name a certificate and its check again|Place a new problem as precisely as you can
+Why is one Sudoku grid not|2|explain|1=The difficulty of a single instance is taken for that of a problem.
+A machine answers the subset sum|3|calculate|1=One question for each possible set is believed to be needed.|First ask whether any set works. Then try to remove one item after another.
+A method for a number N|2|interpret|1=√N is compared with N and not with the length of N.
+What must you show to place|1|recall|1=Quick runs on many instances are taken for a proof.
+A graph cannot be colored with|2|recall|1=Even loops are believed to block two colors.
+Which statement about testing whether a|2|recall|1=Primality is confused with factoring.
+What is Cobham’s thesis?|1|recall|1=The thesis is confused with a theorem.
+What does the N in NP|1|recall|1=NP is read as “not polynomial.”
+What must a verifier do when|2|explain|2=One accepted certificate for a wrong answer is believed to be harmless.
+Why is every problem in P|1|explain|1=NP is believed to contain only hard problems.
+Which question has short, easily checked|2|apply|1=A failed search is believed to be short evidence.
+What would follow if P =|2|explain|1=co-NP is believed to lie outside of P in any case.
+Match each problem with a certificate|1|apply|The prime factors are confused with a proof that a number is prime.
+Which statements about NP are right?|2|judge|NP is believed to contain only problems outside P.
+Which kind of answer is known|2|apply|Three-coloring is believed to have a short proof for “no.”
+Each point is a workshop, and|1|interpret|The odd loop is not followed to its end.
+A machine with one tape needs|2|explain|2=The class P is believed to depend on the machine.
+What was proved in 1983 about|3|recall|2=The result about linear time is taken for a solution of P versus NP.
+Show that the following problem is|2|explain|A method for finding the set is described, although only a quick check is required.
+Match each statement with what would|3|judge|A quick method for factoring is believed to prove P = NP.
+The number 1,000,003 has 7 decimal|2|calculate|Doubling the number of digits is believed to double the work.
+# reductions|Reductions and satisfiability|reductions|Translate an instance by hand again|Reduce three-coloring to satisfiability
+Problem A reduces to problem B|1|explain|3=The direction of the reduction is reversed.
+You want to show that your|2|explain|1=The new problem is translated into the known one, which shows only that it is not harder.
+A graph has 10 vertices, and|1|calculate|1=The size of the independent set is given and not that of its complement.
+How do you write “If D,|1|apply|1=The implication is reversed.
+Why is 2-SAT in P?|2|explain|1=The 2 is believed to count the variables.
+A clause with three different variables|1|calculate|Three false settings are counted, one for each variable.
+“Exactly one of A, B, C|2|calculate|The three clauses for neighboring letters are counted and not all pairs.
+To show that your problem is|1|recall|The direction of the reduction is reversed.
+Set A, B and C so|2|apply|A setting is accepted after the first three clauses.
+Lines join people who know each|2|apply|A group that cannot be extended is taken for the largest one.
+Complete the truth table of (A|1|calculate|A clause is believed to be false as soon as one literal is false.
+A graph has n vertices and|2|design|One clause per edge is believed to be enough for all colors.
+A reduction turns an input of|2|calculate|The growth of the input is overlooked, which gives n³ + n².
+Look at the formula (A ∨|1|calculate|One true clause is believed to make the whole formula true.
+# npcomplete|The Cook–Levin theorem and NP-complete problems|cook-levin|Follow a computation into a formula again|Read a proof that Sudoku on large grids is NP-complete
+What does the Cook–Levin theorem say?|1|recall|1=The theorem is believed to show that satisfiability is hard in the absolute sense.
+Why can the rules of a|3|explain|2=The size of the clauses is linked with the size of the tape.
+Which problem is NP-hard but not|2|recall|1=NP-hard and NP-complete are not distinguished.
+In the reduction from 3-SAT to|2|interpret|1=The lines inside a triangle are described.
+Why does the reduction to subset|3|explain|1=The size of the numbers is believed to matter for correctness.
+Why is ordinary Sudoku with 9|2|explain|3=A property of single grids is named, although only the number of instances counts.
+Which problem is in P?|2|recall|1=The walk over edges is confused with the tour through vertices.
+Ladner proved that NP-intermediate problems exist.|2|recall|1=The assumption is reversed.
+Why do most researchers think that|3|explain|1=Factoring is believed to be known as easy.
+Put the steps in order that|1|recall|The new problem is translated into the known one.
+Sort these problems by what is|1|recall|2-SAT and 3-SAT are believed to be equally hard.
+Which cell of the table is|2|judge|The entry for shortest and longest paths is not questioned.
+The reduction from 3-SAT to independent|2|apply|The size is believed to be the number of variables.
+Show that vertex cover is NP-complete,|2|apply|Membership in NP is left out.
+Somebody shows that every input of|2|judge|A reduction in either direction is believed to show hardness.
+# beyond|Classes beyond NP, chance and logic|beyond-np|Sort problems by their class again|Find a problem that is complete for PSPACE
+What is known for certain about|2|recall|1=The belief that P ≠ NP is taken for a theorem.
+Which of these is easy to|3|recall|1=Deciding and counting are believed to be equally hard.
+What is known about quantum computers|2|recall|1=A quantum computer is believed to read off all branches at once.
+What does Fagin’s theorem say about|3|recall|1=The kind of quantifier is lost.
+Match each class with its description.|1|recall|Time and memory are exchanged.
+Put these classes in order so|2|recall|EXPTIME is placed below PSPACE because time seems scarcer than memory.
+A randomized test calls a composite|2|calculate|The error is divided by the number of runs.
+Grover’s search finds one marked item|2|calculate|The square root is taken of the exponent, or the search is believed to become polynomial.
+“The graph can be colored with|3|explain|Quantifiers over single vertices are believed to be enough.
+# practice|Practical speed and hard problems|coping|Compare an exact and an approximate method again|Solve a scheduling problem with a SAT solver
+What is a galactic method?|1|recall|2=A small exponent is believed to guarantee a quick method.
+Subset sum with n numbers and|3|explain|2=The problem is believed to have lost its hardness.
+A vertex cover is built by|2|recall|3=A guarantee of 2 is confused with a larger factor.
+Which are sensible ways to deal|1|judge|NP-complete problems are believed to be out of reach in every case.
+A knapsack can carry 10 kg.|2|calculate|The greedy choice is believed to be optimal.
+Method A needs 1,000,000 × n|1|calculate|The method with the smaller exponent is believed to be faster for every n.
+Taking both ends of uncovered edges|2|explain|The factor 2 is believed to say nothing about the smallest cover.
+Tasks of 5, 4, 3, 3|2|calculate|The simple rule is believed always to find the best plan.
+# consequences|Cryptography and consequences of an answer|if-equal|Follow Levin’s search again|Describe the world in which one-way functions do not exist
+Why is P ≠ NP not|2|explain|1=The statement is read the other way round.
+What is strange about Levin’s universal|3|explain|1=The search is believed to solve undecidable problems.
+Match each of Impagliazzo’s worlds with|3|recall|Hard problems are believed to yield codes automatically.
+This is Levin’s universal search for|2|interpret|The line that shares out the time is chosen and not the one that checks.
+Suppose that 3-SAT can be solved|3|judge|1=Subexponential time is taken for polynomial time.
+Suppose somebody proves P ≠ NP.|3|judge|The result is believed to make all known codes safe.
+# barriers|History, evidence and barriers|barriers|Match barriers with arguments again|Check a claimed proof against the known barriers
+What does it mean that an|2|recall|1=The word is linked with physics.
+Which barrier depends on the assumption|3|recall|1=All barriers are believed to rest on the same assumption.
+Order these events from the earliest|2|recall|Gödel’s letter of 1956 is placed after Cook’s theorem.
+Match each barrier with the arguments|3|recall|Algebrization is believed to be the same as relativization.
+Choose the part of the report|3|judge|A run on many examples is accepted, and the later claim is blamed.
+Which facts are evidence for P|2|judge|Every hard problem is counted as evidence, even one outside of NP.
+Somebody presents a program that solved|2|judge|A large number of quick runs is believed to prove a polynomial bound.

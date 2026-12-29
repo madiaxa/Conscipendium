@@ -1,0 +1,12 @@
+# idea|Yellow on white is hard to see
+On a medieval battlefield a shield had to be recognized from afar, in dust and rain. A yellow lion on a white field would have been a pale blur. A yellow lion on blue shone. Heralds turned this experience into a rule.
+They divided the colors of a shield, called <em>tinctures</em>, into two groups. The <em>metals</em> are the light ones: gold and silver, painted as yellow and white. The <em>colors</em> are the strong ones: red, blue, black, green and purple. The <strong>rule of tincture</strong> says never to put metal on metal or color on color. One light and one dark always meet, and the picture stands out.
+The old words come from French: <em>or</em> for gold, <em>argent</em> for silver, <em>gules</em> for red, <em>azure</em> for blue, <em>sable</em> for black and <em>vert</em> for green. Many national flags follow the rule without knowing it.
+# example|A worked example
+A yellow star on blue follows the rule. A yellow star on white breaks it, and it is hard to see from far away.
+# try|Paint a shield
+Choose the field and the star. Predict which pairs you can still make out from across the room.
+LAB
+# check|A distinction to remember
+The rule is a tradition about contrast and not a law of vision. A pale blue on a dark blue breaks it and can still be readable. Some respected old arms break it as well.
+? The flag of Germany is black, red and gold. Does it follow the rule?|Not strictly, since black touches red, color beside color. Many heralds accept stripes that lie side by side, because the rule is about one thing lying <em>on</em> another.

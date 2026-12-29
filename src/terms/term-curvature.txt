@@ -1,0 +1,11 @@
+# idea|How sharply does the road bend?
+Drive along a road and hold the steering wheel at a fixed angle. The car goes around in a circle. A small turn of the wheel gives a large circle, and a sharp turn gives a small one. At each moment on any road, there is one circle that fits the bend exactly. If its radius is R, the <strong>curvature</strong> is 1/R. A straight road needs a circle of infinite size, so its curvature is zero.
+Another way to say it: curvature is the change of direction for each meter traveled. On a circle of radius R, a full turn of 2π radians takes 2πR meters, which is 1/R for each meter. The two descriptions agree.
+# example|A worked example
+A circle with a radius of 5 meters has the curvature 1/5, or 0.2 radians of turning for each meter. A road bend of radius 200 meters has 0.005. At the same speed, you feel the first bend much more.
+# try|Fit a circle to a curve
+The red curve is y = x². The circle has the same direction and the same bend at the chosen point. Predict where on the parabola the circle is smallest.
+LAB
+# check|A distinction to remember
+Curvature depends on the path and not on how fast you travel. For surfaces the matter is richer. A cylinder can be rolled out flat without stretching, so its inner curvature is zero although it looks bent. An orange peel cannot.
+? Two cars take the same bend, one at 30 km/h and the other at 60. Which one follows a path with more curvature?|Neither. The path is the same, so its curvature is the same. The faster car needs four times the sideways force, because that force grows with the square of the speed.

@@ -1,0 +1,11 @@
+# idea|Numbers with a direction
+On the number line, multiplying by −1 turns a number around. The number 3 becomes −3, half a turn away. Is there a number that makes only a quarter turn? Multiplying by it twice would make half a turn, which is the same as multiplying by −1. So its square must be −1. No number on the line can do this, because every square there is zero or positive. The quarter turn leaves the line altogether.
+Call this new number <em>i</em> and give it an axis of its own, at right angles to the old one. A point that lies 3 along the first axis and 2 along the second is written 3 + 2i. Such a number is a <strong>complex number</strong>. To add two of them, add the parts. To multiply two of them, multiply their distances from the origin and add their angles.
+# example|A worked example
+Multiply 3 + 2i by i. The result is 3i + 2i² = −2 + 3i. The point (3, 2) moved to (−2, 3), which is a quarter turn around the origin. Multiplying by i twice makes a half turn, and that is why i² = −1.
+# try|Turn and stretch
+The point 3 + 2i is multiplied by a number with the length and the angle that you choose. Predict which setting sends it to exactly the opposite side.
+LAB
+# check|A distinction to remember
+The word imaginary is historical. Rotations, waves and alternating currents are described well by these numbers. They cannot be put in order from small to large in a way that agrees with multiplication, so “greater than” has no meaning for them.
+? What are the square roots of −9?|3i and −3i. Squaring 3i gives 9 × i² = −9. The minus sign in −3i disappears when it is squared, so it works as well.

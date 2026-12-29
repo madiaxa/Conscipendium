@@ -1,0 +1,12 @@
+# idea|Whose nearest is it?
+A town has seven post offices. Everyone uses the closest one. Draw the borders between the areas on a map. Between two offices the border runs exactly halfway, straight and at a right angle to the line between them. Where three areas meet, three offices are equally far away. The map of these areas is a <strong>Voronoi diagram</strong>, named after the mathematician Georgy Voronoy.
+Nature draws them too. When mud dries, when cells press against each other or when crystals grow from scattered seeds, similar patterns appear. A giraffe’s coat resembles one.
+In 1854 the physician John Snow drew the border of the area that was closest to the water pump in Broad Street in London. Most deaths from cholera lay inside. The pump was the source.
+# example|A worked example
+With schools as the points, each cell holds the homes for which that school is the nearest.
+# try|Move a post office
+Move the red point. Predict whether a crowded point gets a large or a small area.
+LAB
+# check|A distinction to remember
+Pick a place on a border. Its distances to the two points on either side must be equal.
+? Where in the town should an eighth post office go so that the longest walk becomes shorter?|To the place that is farthest from all existing ones. Apart from the edge of the town, this is always a corner where three areas meet.

@@ -1,0 +1,12 @@
+# idea|Many small influences
+Drop a hundred balls through a board full of pins. At each pin a ball goes left or right by chance. Few balls go left every time, and few go right every time. Most have a mixture and land near the middle. The heap at the bottom has the shape of a bell.
+The same shape appears wherever many small, independent influences add up: errors of measurement, the weight of loaves, the height of adults of one sex. It is the <strong>normal distribution</strong>. Two numbers describe it completely. The <em>mean</em> says where the middle is. The <a href="glossary-standard-deviation.html" class="termLink">standard deviation</a> says how wide it is.
+For every normal distribution, about 68% of cases lie within one standard deviation of the mean, 95% within two and 99.7% within three.
+# example|A worked example
+Suppose heights have an average of 170 cm and a standard deviation of 8 cm and follow this curve. About 68% of people are between 162 and 178 cm, and about 95% are between 154 and 186.
+# try|How unusual is it?
+Predict how many people in 1,000 are taller than 190 cm.
+LAB
+# check|A distinction to remember
+Many quantities are not normal. Incomes, for example, have a long tail on one side. Treating them as normal makes very large values seem almost impossible when they are only uncommon. The word normal is a name and not a judgment.
+? A bank assumes that daily changes of a price are normal. A drop of ten standard deviations “cannot happen.” It happens. What was wrong?|The assumption. Prices have fatter tails than the bell curve, because the influences are not independent. In a crisis many people sell at once.

@@ -1,0 +1,12 @@
+# idea|The envelope, not the letter
+A postal worker cannot read your sealed letter. The envelope still tells a lot: who wrote to whom, from which town and on what day. Such information <em>about</em> a thing, as opposed to the thing itself, is <strong>metadata</strong>.
+Every library lives on it. Without title, author and shelf number, a million books would be a million books that nobody can find. A digital photograph stores the time, the camera and often the place. A song file stores the artist and the album. A phone company knows who called whom and for how long, without a word of what was said.
+Metadata is tidy, short and easy to compare, and that makes it useful and revealing. One call tells little. The pattern of a whole year can show friendships, illnesses and habits.
+# example|A worked example
+A photograph shows a beach. Its metadata may hold the date, the camera and the exact place where it was taken.
+# try|What do the calls tell?
+Nobody has listened to these calls. Uncover them one by one and notice when you begin to form a story.
+LAB
+# check|A distinction to remember
+Metadata can reveal a great deal. Knowing who called whom, when and for how long may tell more than one overheard sentence. Encryption of a message does not always hide it.
+? You send a friend a photograph of your cat, taken at home. What else might you be sending?|The exact position of your home, the time and the type of your phone. Many apps remove this information before sending, but not all do.

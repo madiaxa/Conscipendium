@@ -1,0 +1,39 @@
+paperstack|Estimate a sealed notebook’s page count from its thickness, allowing for both covers.|Open it and count leaves. Report the error and distinguish leaves from numbered pages.
+publishpaper|Prepare the same abstract for two journals with different word limits.|Mark the question, result and limitation in both. Check that neither version strengthens the claim.
+makelesson|Write a second experiment that exposes a plausible mistaken prediction.|Test both a boundary value and a typical value. Give a reader a way to recover from the mistake.
+rustnet|Replace one hidden layer width and keep the data split fixed.|Compare held-out errors over three seeds and include the parameter counts.
+dataset|Introduce a mislabeled duplicate into a disposable copy.|Catch it before splitting and show the original data stayed intact.
+gentoo|Write a rehearsal for restoring a configuration in a disposable virtual machine.|Compare before and after copies and identify a rollback point before every change.
+conlang|Translate a short scene twice, once as a witness and once as hearsay.|Show which words or endings tell a listener how the speaker knows.
+website|Make every action usable from the keyboard on a narrow screen.|Tab through the whole page in order, activate each control and check that focus stays visible.
+discipline|Plan a smaller version of a habit for a disrupted day.|Try it on two busy days and log whether you returned to the full version.
+publish|Prepare a second release package for an instrumental version of your own piece.|Reconcile credits, file names and version labels across the two packages.
+flute|Invent a four-note phrase and move it into a second register.|Record both slowly and mark any fingering change that disrupts the pulse.
+prompt|Design a prompt for a question with insufficient information.|Try three variations and score whether the reply identifies the missing evidence.
+logo|Reduce your mark to a single ink and a tiny icon.|Check at 16 and 32 pixels. Identify the smallest detail that survives both.
+learntoki|Describe one object without naming it to a partner.|Ask for two guesses. Revise one phrase to exclude the wrong guess.
+workethic|Estimate a week’s work before taking on a second commitment.|Compare promised and actual hours and identify which commitment you would renegotiate.
+bevy|Add a pause state that still accepts a resume command.|Pause during motion. Resume and check for a jump or a doubled entity.
+iced|Add undo for the last change.|After two edits, undo once and compare both the visible field and the model with the first edit.
+business|Model a month with half the expected sales using invented figures.|Separate fixed from variable outlays and reconcile ending cash with your ledger.
+antenna|Draw a second design for twice the original frequency in the same medium.|Compare the calculated wavelengths and label which dimensions scale with them.
+speaker|Compare the same short tone at low volume with two paper cone shapes.|Keep distance and source level fixed. Repeat in reverse order and record any disagreement.
+dynamo|Sketch the output for twice the turning rate with the same coil.|Label the time between peaks and justify the predicted voltage change using changing flux.
+sunclock|Use the dial on another clear day at the same clock time.|Record both shadow positions and explain a possible offset without redrawing the scale.
+survey|Resample a plot using a second grid spacing.|Report detections per sampled area and explain which plants the coarser grid missed.
+rustllm|Compare two context lengths on the same reserved passage.|Report mean loss per predicted token, excluding positions without equal history where necessary.
+kite|Make a scale drawing of two bridle settings.|Mark the pull line in each and predict how the turning tendency changes.
+chase|Use a historical map at home to rehearse cancelling a trip.|Mark two points where uncertainty alone would end the plan. Stop the replay before seeing the outcome.
+buildcar|Prepare a paper inspection record for one assembly.|Trace each specification to a drawing and flag unknown values for qualified review.
+meme|Make two captions for the same original drawing.|Ask readers privately what each implies. Count unintended readings before revising.
+flstudio|Rearrange eight bars of your own material while keeping the sounds fixed.|Export both at matching level and identify the first audible structural difference.
+cube|Solve the last layer from a new orientation.|Record the setup turns separately and check every face after undoing them.
+unitprice|Compare two packages when part of the larger package goes unused.|Calculate the waste fraction at which the cheaper choice changes.
+bread|Compare two loaves with different proofing times.|Keep the recipe fixed and compare height and crumb after cooling.
+mapping|Make a version for a visitor approaching from the opposite direction.|Ask a new reader to trace the route and record the first ambiguous junction.
+argument|Defend the strongest rival to your conclusion.|Name one observation that would favor the rival and one that would favor your claim.
+recall|Compare two sets of prompts after a week without hints.|Match the sets for initial difficulty and report correct answers out of attempts.
+flipbook|Draw a second ending with the same frame count and a softer landing.|Measure the last four gaps and have a viewer identify the softer version without labels.
+ruststream|Disable one optional component and keep the training budget fixed.|Compare the same held-out sequences over repeated seeds and report one case where the change hurts.
+investing|Stress-test a fictional savings schedule with a year of missed deposits.|Keep the return assumption fixed and reconcile the change in contributions separately from growth.
+californiabar|Construct two fictional timelines for completing the steps.|Link each dependency to the relevant official source and mark every date that still needs confirmation.

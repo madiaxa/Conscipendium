@@ -1,0 +1,11 @@
+# idea|A stove that stays warm on its own
+Turn off a gas stove and the flame is gone, though the pan stays hot for a while. A nuclear reactor is different. Stopping the chain reaction ends the splitting of atoms, but the pieces of the atoms split earlier are still there. Most of them are unstable. Each will decay sooner or later and release a little energy. The fuel therefore keeps on <em>producing</em> heat. This is <strong>decay heat</strong>.
+It falls quickly at first, because the most unstable pieces decay within seconds and minutes. What remains decays more and more slowly. So the heat drops to about 7% at once, to around 1% after some hours, and then lingers for years. One percent sounds small. For a large reactor it is tens of megawatts, enough to boil away a swimming pool.
+# example|A worked example
+A reactor that makes 3,000 MW of heat still makes about 200 MW just after it is switched off, and about 15 MW after a day.
+# try|How long must the pumps run?
+The curve uses a common approximation for a reactor that ran for a year at 3,000 MW. Predict the heat after one hour.
+LAB
+# check|A distinction to remember
+You cannot switch it off. You can only carry it away, which is why cooling must work even in an emergency.
+? A reactor shuts down safely, and then the power for its pumps fails. Why is this dangerous although no atoms are being split?|The decay heat continues. Without cooling, the water boils off and the fuel can overheat and melt. This is what happened at Fukushima Daiichi in 2011.

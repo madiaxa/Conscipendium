@@ -1,0 +1,12 @@
+# idea|Symmetries that can change little by little
+A square can be turned by 90 degrees and looks the same. In between it does not. Its symmetries are a handful of separate motions. A circle is different. It may be turned by any angle, however small. Its symmetries form a continuum, and you can slide from one to the next.
+A collection of motions that can be combined and undone is a group. If its elements can also vary smoothly, so that they form a <a href="glossary-smooth-manifold.html" class="termLink">smooth manifold</a>, it is a <strong>Lie group</strong>, named after Sophus Lie, pronounced <em>Lee</em>.
+The smoothness is a great help. You can study motions close to “do nothing,” where everything is almost linear. These tiny motions form the <em>Lie algebra</em>, which can be handled with ordinary linear algebra, and they determine nearly the whole group. Physics is full of Lie groups: rotations, the motions of relativity and the symmetries that order the elementary particles.
+# example|A worked example
+The rotations about a fixed axis form a circle of angles. All rotations of space about a point form a Lie group of dimension 3, because an axis takes two numbers and an angle takes one.
+# try|The order matters
+Turn a book about two different axes. Predict whether the order of the two turns makes a difference for large angles and for small ones.
+LAB
+# check|A distinction to remember
+The symmetries of a square form a group but not a continuous family. You cannot turn a square into itself by a small angle.
+? Do the whole numbers with addition form a Lie group in an interesting way?|Hardly. They are separate points, and there is no smooth path from 1 to 2. Strictly speaking they count as a Lie group of dimension 0, for which calculus has nothing to say. The <em>real</em> numbers with addition are one of dimension 1.

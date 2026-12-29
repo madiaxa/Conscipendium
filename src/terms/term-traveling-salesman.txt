@@ -1,0 +1,12 @@
+# idea|The shortest round trip
+You have errands in ten places and want to be home as soon as possible. In what order do you go? You start with the nearest, then the nearest to that, and at the end you are far from home with a long way back. The nearest next stop is not always the best one.
+The question of the shortest round trip through given points is the <strong>traveling salesman problem</strong>. Drilling machines face it with thousands of holes in a circuit board, and delivery services face it every morning.
+Trying all orders is hopeless. With 10 places there are 181,440 different round trips, and with 20 about 60 million billion. No method is known that is always exact and always fast. But good methods find trips that are within one or two percent of the best, even with thousands of places.
+# example|A worked example
+With 10 towns there are 181,440 different round trips, and a computer can compare them all. With 20 there are about 60 million billion.
+# try|Remove the crossings
+Begin with a careless trip and improve it. Predict whether a shortest trip can ever cross itself.
+LAB
+# check|A distinction to remember
+The version with a yes-or-no answer is NP-complete. Large instances have still been solved exactly, such as one with 85,900 points.
+? Why can a shortest trip in the plane not cross itself?|Replace the two crossing stretches by two sides of the four-sided figure around them. The sides are together shorter than the diagonals, so the trip gets shorter.

@@ -1,0 +1,111 @@
+# meaning|Meanings of randomness|meanings|Compare a real and an invented list of flips again|Judge whether a famous sequence of digits is random
+What is the seed of a|1|recall|3=The seed is confused with the period.
+A person writes down fifty imagined|1|interpret|2=Long runs are believed to be a sign of an invented list.
+How does a pseudo-random number generator|1|recall|1=The output is believed to come from physical noise.
+Which statement about the decimal digits|2|judge|2=Passing tests is confused with a proof of randomness.
+A generator with a 64-bit seed|2|explain|1=The look of the bits is judged and not their shortest description.
+Three generators filled these squares with|1|interpret|A square with clumps is chosen, although chance produces clumps.
+Running a simulation again with the|1|recall|The period is named in place of the seed.
+What is a good reason to|1|explain|1=Repeating a run is believed to make it more accurate.
+The flips HHTHTTTH contain [[#5]] runs.|1|calculate|The changes are counted and not the runs.
+In 101 fair flips the expected|1|calculate|The difference 12 is given without dividing it by the typical deviation.
+Four people wrote down 20 flips.|2|interpret|The list with the longest run is suspected.
+Which meaning of “random” does each|2|explain|The meanings are believed to be the same.
+Somebody says that the digits of|2|judge|Passing tests is believed to imply unpredictability.
+# congruential|Early and linear congruential generators|jumping|Step a small generator by hand again|Predict the next output of an unknown linear congruential generator
+The four-digit middle-square method squares a|1|calculate|1=The first four digits are read.
+Why must every generator with a|1|explain|3=The outputs are believed to grow.
+A linear congruential generator computes next|1|calculate|1=The remainder modulo 16 is not taken.
+A linear congruential generator has multiplier|1|judge|1=A full period is believed to be impossible for so simple a rule.
+What is 17 mod 12?|1|calculate|1=The quotient is given in place of the remainder.
+A deterministic generator stores nothing but|1|explain|1=The squares of the states are counted.
+A linear congruential generator with modulus|3|calculate|2=The full period is believed to hold for each bit.
+A linear congruential generator has a|2|recall|1=The lowest bits are believed to change most and so to be best.
+A generator computes next = (3 × state + 1) mod 10.|1|calculate|13 is given without the remainder modulo 10.
+A generator computes next = (5 × state + c)|2|design|An even increment is chosen, which never changes the parity pattern.
+A generator computes next = (3 × state + 1) mod 100.|2|calculate|The increment is added only once.
+About how many squarings does it|2|calculate|3=Every single step is believed to be necessary.
+A generator computes next = (a × state + c) mod 100.|2|calculate|The quotient 8/1 is taken for the multiplier.|Subtract the two equations.
+The four-digit middle-square method writes the|2|calculate|The leading zero of the eight digits is dropped, which shifts the middle.|Write 3100² with eight digits, including a zero in front.
+A generator computes next = (5 × state + 3) mod 16 and|2|calculate|The full period 16 is believed to hold for the low bits as well.
+A generator computes next = (a × state + c) mod 16.|3|judge|Any odd multiplier is believed to give the full period.
+A generator computes next = (5 × state + 3) mod 16.|3|calculate|A step is believed to be impossible to reverse.
+# registers|Shift registers and mixing|registers|Shift a small register again|Recover the feedback of an unknown register
+What does XOR write where two|1|recall|3=XOR is confused with the maximum.
+A linear-feedback shift register has 7|1|calculate|1=The state with all zeros is counted.
+How many consecutive output bits suffice|3|recall|1=A whole period is believed to be needed.
+Why must a linear-feedback shift register|2|explain|1=The problem is looked for in testing and not in the rule.
+The Mersenne Twister passes most of|3|explain|1=The period is believed to be the only possible weakness.
+What does a good avalanche effect|2|recall|1=Every bit is believed to have to change.
+A generator increases a 64-bit counter|2|explain|3=The seed is believed to change the length of the cycle.
+A 4-bit linear-feedback shift register with|1|calculate|All 16 states are counted.
+A 4-bit register moves its bits|2|apply|The new bit is computed after the shift and not before it.
+In binary, 1011 XOR (1011 shifted|1|calculate|The two rows are added with carries.
+A 3-bit register moves its bits|2|calculate|The new bit is computed after the shift and not before.
+# testing|Statistical tests|testing|Judge the counts of a die again|Plan a test for repeats in a generator
+A die is said to have|2|judge|2=A perfect agreement is believed to be the best sign of chance.
+IBM’s RANDU generator computes next =|3|explain|2=The number 15 is taken for the period.
+A fair die is rolled 600|1|judge|1=Every deviation from 100 is believed to show a fault.
+In the US draft lottery of|1|recall|2=The pattern is explained by the rule of drawing and not by poor mixing.
+You apply 50 independent tests to|1|calculate|1=A perfect generator is believed to pass every test.
+You suspect that a flaw in|2|judge|1=Repeating the same run is believed to test the generator.
+A die is rolled 60 times. A|1|calculate|60 is divided by 60 or by a wrong number of faces.
+A coin shows 60 heads and|1|calculate|The deviations are added without squares, which always gives 0.
+A generator returns one of 1,000,000|1|calculate|Half of the million values is believed to be needed.
+A generator hands out its whole|3|explain|The absence of repeats is believed to be a sign of quality.
+You run 200 independent tests on|1|interpret|One alarm is believed to prove that a generator is bad.
+A die is rolled 60 times. The|2|calculate|The deviations are added without squaring, which always gives 0.
+# shaping|From raw numbers to a chosen distribution|shape|Turn raw numbers into a fair die again|Generate points that are evenly spread in a disk
+A generator returns whole numbers from|1|calculate|1=15 is chosen, which is not a multiple of 6.
+A shuffle of three cards swaps|2|explain|2=The number of paths is believed to be too small.
+Bytes from 0 to 255 are|1|explain|1=The error is believed to remove a whole face.
+Shuffle a row of cards fairly.|2|recall|The random card is chosen from the whole row at each step.
+A program computes ln(u), where u|2|apply|3=The dangerous values are cut off, which changes the distribution.
+Exponential variables are made as −ln(u),|2|calculate|1=The small values are believed to be missing.|Compute −ln of the smallest possible u.
+What does the alias method achieve|2|recall|1=The size of the table is believed not to depend on n.
+Outcomes with the weights 7, 1,|1|calculate|The largest weight is taken for the height.
+Two-digit numbers from 00 to 99|2|calculate|The surplus values are believed to spread evenly over all faces.
+Waiting times with mean M come|2|calculate|The middle value is believed to equal the mean 10.
+People walk past, and you keep|2|calculate|Early people are believed to have a smaller chance because they have to survive longer.
+A bent coin shows heads with|2|calculate|The bit is believed to keep the bias of the coin.
+This program should shuffle a list|2|judge|The end of the loop at 1 is suspected, although the last place needs no exchange.
+Bytes from 0 to 255 should|1|apply|All 256 values are kept, so six numbers come up more often.
+# montecarlo|Simulation and Monte Carlo methods|metropolis|Follow a walk with weights again|Estimate a rare event with a changed distribution
+A Monte Carlo estimate has a|1|calculate|1=The error is divided by 9 and not by 3.
+In the Metropolis algorithm with symmetric|1|calculate|1=The chance of refusing is given.
+Why is the Metropolis algorithm useful|2|explain|1=The total is believed to be estimated along the way.
+A Markov chain Monte Carlo sampler|2|judge|3=A good balance between the regions is taken for granted.
+An event has the chance one|1|recall|1=A longer period is believed to make rare events more frequent.
+In importance sampling, what is the|2|recall|1=The quotient is turned over.
+Of 1,000 random points in a|1|calculate|0.785 is given without the factor 4.
+Put the steps of one Metropolis|1|recall|The state is recorded only after an accepted move.
+Which remedy fits the problem?|2|apply|More runs with the same seed are believed to help in every case.
+A walker takes steps of length|1|calculate|The typical distance is believed to grow in proportion to the number of steps.
+The base-2 sequence that reflects the|2|calculate|The digits are written behind the point without reversing them, which gives 3/4.|Reverse the order of the binary digits.
+An event with the chance 1/1,000|2|calculate|The relative error is computed from all 100,000 cases, which gives 0.3%.
+Two runs of a parallel simulation|2|explain|1=Overlap is looked for within one run and not between the two.
+You start 100 workers of a|2|judge|The time is believed to give each worker its own seed.
+A Monte Carlo estimate has the|1|calculate|A quarter of the error is believed to need only 4 times as many samples.
+# secure|Secure random numbers|attack|Compare an ordinary and a secure generator again|Trace how keys are erased in a secure generator
+Which source of random numbers is|1|judge|1=A long period and a secret seed are believed to make a generator secure.
+From 2006 to 2008, Debian’s version|2|recall|1=The hash function is blamed for the lack of unpredictable input.
+A raffle program seeds its generator|1|calculate|2=The seconds of a day are counted.
+ChaCha20 adds the original input block|3|explain|1=The purpose is believed to be a longer period.
+After each request, a secure generator|3|explain|1=Protection of the past and of the future is confused.
+Two ECDSA signatures for different messages|3|recall|2=The strength of the hash is believed to protect the key.
+In 2012, researchers computed the private|3|explain|1=The exponent is blamed and not the shared prime.
+A noise source gives 0 with|2|calculate|2=The Shannon entropy, 0.5 × 1 + 0.5 × 11 = 6, is given.
+Why is key generation judged by|2|explain|1=The smaller measure is believed to be the larger one.
+Two people toss a coin by|2|explain|1=The length of the hash is believed to depend on the input.
+Which property of a hash function|2|recall|2=A fixed length is believed to prevent two inputs with one hash.
+A physicist needs reproducible random numbers|2|judge|1=A secure generator is believed to be best for every purpose.
+Which source is good enough for|1|apply|A lottery is believed to need only an even distribution.
+Two people who do not trust|1|recall|The hash is sent after the second person has called.
+The most likely output of a|1|calculate|The probability 1/8 is given in place of its logarithm.
+Match each part of a secure|2|recall|The hash function is believed to supply unpredictability.
+A clinic draws 10 of 200|2|design|A good generator is believed to make a draw fair, whoever picks the seed.
+Two RSA keys have n =|2|calculate|Both keys are believed to have to be factored one by one.
+A noise source gives 0.5 bits|1|calculate|The two numbers are multiplied, which gives 128.
+How many bits of security does|2|calculate|The length of the finished key is taken for its security.
+A program seeds its generator with|1|apply|The effort is believed to be 2¹²⁸ because the key has 128 bits.
+A server needs fresh keys after|3|design|New keys are generated from the old state, which the attacker can compute as well.

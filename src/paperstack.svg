@@ -1,0 +1,37 @@
+<rect x="302" y="22" width="55" height="173" rx="3" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M302 30v0h30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 38v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 46v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 54v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 62v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 70v0h30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 78v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 86v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 94v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 102v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 110v0h30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 118v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 126v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 134v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 142v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 150v0h30" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 158v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 166v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 174v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 182v0h14" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M302 190v0h30" stroke="var(--ink)" stroke-width="1.5"/>
+<rect x="40" y="155" width="238" height="40" rx="3" fill="var(--neg)" stroke="none" stroke-width="1"/>
+<rect x="41" y="161" width="229" height="26" rx="5" fill="var(--paper)" stroke="none" stroke-width="1"/>
+<rect x="42" y="147" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="139" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="131" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="123" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="115" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="107" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="99" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="91" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="83" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="42" y="75" width="235" height="8" rx="2" fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5"/>
+<rect x="40" y="65" width="238" height="10" rx="2" fill="var(--red)" stroke="none" stroke-width="1"/>
+<path d="M278 70H302M278 150H302" stroke="var(--red)" stroke-width="3"/>
+<path d="M290 79V140m-5 -55l5 -6 5 6m-10 49l5 6 5 -6" stroke="var(--red)" stroke-width="2"/>

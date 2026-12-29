@@ -1,0 +1,46 @@
+# language|Languages, structures and models|syntax|Change the small model again|Write axioms that force an infinite model > logic#dense
+What turns P(x) into a sentence|1|recall|2=A negation is believed to bind a variable.
+What is the arity of the|1|recall|1=The number of symbols is counted and not the number of places.
+What does a signature list?|1|recall|1=The language is confused with a theory in it.
+The domain of a first-order structure|2|explain|1=A function symbol is confused with a relation symbol.
+The model has three objects. Color|1|interpret|“Some” is believed to exclude or to demand “all.”
+The domain is {1, 2, 3}|2|interpret|∀x∃y is judged by the infinite set of all numbers and not in the given domain.
+In ∀x (P(x, y) → ∃y|2|interpret|Both occurrences of y are believed to be bound by the same quantifier.
+A language has one binary relation|2|calculate|Unordered pairs are counted, although R(a, b) and R(b, a) are separate facts.
+# deduction|Deduction and completeness|deduction|Go through the first-order proof on paper again|Prove a sentence with two alternating quantifiers
+What does semantic completeness of first-order|1|recall|2=Completeness of the proof system is confused with completeness of a theory.
+A valid derivation from true premises|1|recall|1=Soundness is confused with the existence of a procedure.
+“Everyone here speaks French” and “Ada|1|apply|1=A step about “some” is used for a claim about “every.”
+What does compactness say?|2|recall|3=Compactness is stated for proofs and not for models.
+To prove A → B, you|1|recall|The conclusion B is assumed.
+Match each property of a proof|1|recall|Sound and complete change places.
+Derive ∃x Q(x) from ∀x (P(x)|2|apply|The universal premise is specialized before a name for a P is available, so it cannot be matched.
+A theory has arbitrarily large finite|3|explain|One model for each n is believed to be a single infinite model already.
+Resolution combines the clauses ¬P(x) ∨|2|apply|The variable is kept in the result, which would claim Q for every object.
+Can the two terms be made|3|apply|x and f(x) are believed to be equal after a substitution, as if a fixed point were allowed.
+# theories|Complete and incomplete theories|dense|Compare two theories by their models again|Find a complete theory with models of very different size
+Which numbers have another one between|1|recall|1=The gaps between neighboring integers are overlooked.
+Match each meaning of “complete” or|2|recall|Gödel’s completeness and incompleteness theorems are believed to contradict each other.
+A theory says only that there|2|calculate|The two ways to color one of the objects are counted as different, which gives 4.
+The theory of dense linear orders|3|judge|Agreement on all first-order sentences is taken for isomorphism.
+By Cantor’s theorem any two countable|2|recall|The orders are only believed to have the same number of elements.
+# computation|Decision problems and the lambda calculus|decision|Follow the search for a proof again|Reduce the halting problem to a question about programs > pnp#machines
+What would a general decision procedure|2|explain|1=A search that succeeds on valid inputs is taken for a decision procedure.
+A search lists all valid proofs|2|judge|1=An unsuccessful search is taken for a refutation.
+What did the Entscheidungsproblem ask for?|1|recall|3=A question about a method is confused with a search for axioms.
+A search for a proof has|1|judge|1=The absence of a proof is taken for falsity.
+What is the result of applying|1|calculate|3=The argument is believed to be used twice.
+What does (λx. x + 3)|1|calculate|1=The two numbers are written side by side.
+Apply λx. x + x to|1|calculate|Only one x is replaced.
+Which problems can a procedure always|2|recall|First-order logic is believed to be decidable because its proofs can be listed.
+Which claims about arithmetic and logic|2|judge|Listing all proofs is believed to give a decision.
+Set the output for each row|1|interpret|The output is switched off when A is false.
+(λf. λx. f (f x)) (λy.|2|calculate|The inner function is applied only once.
+In the lambda calculus the numeral|1|interpret|The letters f are counted together with the one after the first λ.
+Show that no program H decides|2|explain|D is believed to be the program without an answer, although it is the assumed H that cannot exist.
+# incompleteness|Gödel’s theorems|incompleteness|Read the conditions of the theorem again|Explain why adding the Gödel sentence as an axiom does not help
+What can happen in a consistent,|2|recall|1=Unprovable is confused with refutable.
+What does Gödel’s first theorem say|2|recall|2=Incompleteness is believed to mean that arithmetic is false.
+What can such a theory as|2|recall|3=Simple facts of arithmetic are believed to be out of reach.
+To which theories does Gödel’s first|3|apply|The condition that the axioms can be listed by a program is overlooked.
+Explain the difference between Gödel’s completeness|3|explain|The two theorems are believed to contradict each other.

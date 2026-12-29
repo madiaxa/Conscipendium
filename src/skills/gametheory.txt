@@ -1,0 +1,45 @@
+# payoffs|Payoffs and dominant choices|dominant|Compare the choices of one player again, one choice of the other at a time|Model a conflict from the news as a table of payoffs > gametheory#dominant
+Eight colleagues split a restaurant|2|calculate|2=The person’s own share of the cost is left out.
+What does a payoff in game theory|1|recall|1=A payoff is believed to be money.
+What makes a strategy strictly|1|recall|1=The own result is compared with that of the opponent.
+Two firms each choose a high or|2|interpret|1=The wish to choose the same is seen, but not the gain from choosing otherwise.
+Two suspects each stay silent or|1|calculate|The result that is best for both is taken for the one that both reach.
+Two bakeries in a village decide|1|apply|The payoffs are confused with the possible choices.
+Each cell shows the payoff of the|3|interpret|The larger number in the cell is chosen, although it belongs to the other player.|For each column, use the second number of the pair.
+# equilibrium|Equilibrium and coordination|equilibrium|Find every equilibrium in the table again|Find a rule in daily life that is an equilibrium but serves nobody > gametheory#equilibrium
+What must hold in a Nash equilibrium?|1|recall|2=An equilibrium is believed to give the best total.
+In a two-player game the payoffs,|2|interpret|1=The search stops after the first equilibrium.
+Two hunters choose stag or hare.|2|calculate|1=The threshold is set at one half without a calculation.
+Why can a poor technical standard|2|explain|1=Something that lasts is believed to be the best choice in every case.
+Which statements about Nash equilibria|2|judge|An equilibrium is believed to be good for the players.
+Match each situation with the type|2|apply|Every conflict is taken for a prisoner’s dilemma.
+Two companies choose a standard|2|interpret|Any equilibrium is believed to be the best one for both.
+Two firms make the same product|3|calculate|The best total is taken for the equilibrium.|If the other firm makes q, the best reply is (120 − q) / 2.
+All members of a club use an old|3|design|Better information about the other standard is believed to be enough.
+# mixing|Mixed strategies|mixing|Find the mixture that the keeper cannot exploit again|Record your own choices in a guessing game and look for a pattern > gametheory#mixing
+A penalty kicker scores more often|2|judge|1=A better side is believed to stay better, however often it is used.
+In a mixed-strategy equilibrium|2|explain|2=A mixture is believed to mean equal chances.
+A kicker scores 90% on the left|3|calculate|Both sides are chosen equally often.
+A parking ticket costs $10. Whoever|2|calculate|The fine is compared with the price without the chance of being caught.|At the balance, the average result of parking without a ticket is zero.
+You play A or B, and your opponent|3|calculate|The probabilities follow the own payoffs directly, so the better result is chosen more often.|Let p be the chance of A. Compare the average gain if the opponent plays L with that if the opponent plays R.
+# sequence|Moves in turn and threats|backward|Solve the game with the counters from its end again|Find the point in a negotiation at which a threat loses its force > gametheory#backward
+Two players take 1, 2, 3 or 4 counters|2|calculate|3=The largest move is believed to be the best one.
+A company threatens a price war|2|judge|1=Every threat is believed to be empty.
+Solve a game with alternating moves|2|recall|The first move is judged before the later ones are known.
+A prisoner’s dilemma is played|3|explain|1=Only the last round is believed to be affected.
+Ada and Ben divide $100. Ada proposes.|3|calculate|The money is believed to be divided equally in every round.|Begin with the last round, in which A can keep everything.
+A father says: “If you do not tidy|3|design|A louder or larger threat is believed to be a more credible one.
+# rules|Repetition and the design of rules|design|Change the rules of the lake again|Propose a rule for a shared resource near you and look for ways around it > gametheory#design
+In a repeated prisoner’s dilemma,|3|calculate|1=The chance of the end is given and not the chance of another round.
+A village lake is overfished because|2|judge|1=Knowledge of the problem is believed to change what pays.
+In a repeated game, there is another|2|calculate|The percentage is taken for a number of rounds.
+Does the measure change the payoffs|2|judge|Any punishment is believed to work in the round in which it is announced.
+Ten families share a lake. One|3|calculate|The whole damage is charged to the family in its own calculation.|The family bears only its own part of the damage.
+# auctions|Auctions and real people|auction|Compare the two kinds of auction again|Test the guessing game with friends and compare their numbers with the theory > gametheory#auction
+In a sealed-bid second-price auction|2|calculate|2=The winner is believed to pay the own bid.
+Why do bidders in a sealed-bid|2|explain|3=A lower bid is believed to win more easily.
+In an ultimatum game, one player|2|explain|2=A rejection is believed to force a second offer.
+Three bidders value a picture at|2|calculate|The winner is believed to pay the own bid in both auctions.
+A jar of coins is worth $100, but|3|calculate|The average estimate is believed to decide, although the highest bid wins.|Who wins, and what does this bidder believe?
+Everyone names a number from 0|2|calculate|The others are believed to think exactly one step less far than everyone does.
+A consultant says: “A shared path|3|judge|A model is judged by its mathematics and not by its assumptions.

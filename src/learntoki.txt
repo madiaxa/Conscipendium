@@ -1,0 +1,123 @@
+<p class="lead"><em lang="tok">toki! mi jan Mina. mi kama sona e toki pona.</em> Five weeks from now you could say these sentences to a stranger, understand the reply and keep talking for ten minutes. This tutorial gives you a plan for each day, a trainer for the words and a first conversation to aim for.</p>
+The language itself is explained in <a href="toki-pona-101.html">Toki Pona 101</a>. That lesson teaches what the words and rules are. This page tells you what to do with them and when. You will move between the two, and each step says which part of the lesson to read.
+The plan rests on two findings about memory. In an experiment with foreign vocabulary, students who kept testing themselves on words they already knew remembered them much better a week later. Reading the same words again instead made no difference. Recalling a word from memory in this way is called retrieval practice. The second finding is that practice spread over several days beats the same amount in one sitting. A review of 48 experiments on second languages found a medium to large advantage. So you will do a little every day, and you will always try to remember before you look.
+# ready|Get ready|Day 0
++ choose-aim|Decide what you want to say
+Write one sentence that begins “In five weeks I want to…” Aim at something you can do with another person or a real text. Good aims are to introduce yourself and chat for ten minutes, to read a page of a magazine, or to keep a diary for a week.
+> Your sentence names something that somebody could watch you do. “Know Toki Pona” does not pass. “Tell a stranger about my cat” does.
++ fix-time|Choose the same twenty minutes every day
+Attach the practice to something you already do, such as the first cup of tea. Twenty minutes a day works better than two hours on Sunday. If you know that you tend to drop such plans, set this one up with <a href="build-self-discipline.html">Build Self-Discipline</a> first.
++ open-dictionary|Open the dictionary
+Go to <a href="https://nimi.li/">nimi.li</a> and save it as a bookmark. It is a free dictionary of Toki Pona with recordings. Find <em lang="tok">pona</em>, open the entry and play both speakers.
+Look at the groups into which it sorts words. You will learn the ones marked core and common, 129 in all. Leave the rest for later.
+> You have heard <em lang="tok">pona</em> twice and can say it with a clear last vowel, more like “PO-nah” than “POH-nuh.”
++ learn-sounds|Learn the sounds in one sitting
+Read <a href="toki-pona-101.html#sounds">How does Toki Pona sound?</a> Then record yourself on your phone reading this line slowly.
+```out|Every letter of the alphabet at least once
+jan li moku e kili lon supa. waso suwi en soweli li lape lon tomo.
+```
+Play it back beside the recordings at nimi.li. Correct one thing, usually a vowel, and record it again.
+> You can read any Toki Pona sentence aloud without knowing what it means. From now on, say every word aloud as you learn it.
+# words|Learn five words a day|Every day
++ daily-words|Train the words
+Press the button for five new words once a day. Then work through the cards. Look at the word, say its meaning aloud, and only then show the answer. Be strict. If you hesitated for a long time, press “Not yet.”
+<div class="lab pad" id="ltLab"><h3>Word trainer</h3><div class="bank" id="ltWay"></div><div id="ltCard" class="ltCard" aria-live="polite"></div><div class="panelRow"><button type="button" class="primary" id="ltShow">Show the answer</button><button type="button" class="secondary" id="ltYes">I knew it</button><button type="button" class="secondary" id="ltNo">Not yet</button></div><div id="ltRead" class="valueBox" role="status"></div><div class="panelRow"><button type="button" class="secondary" id="ltMore">Add five new words</button><button type="button" class="secondary" id="ltReset">Start over</button></div><p class="note">The trainer remembers your cards in this browser on this device and sends nothing.</p></div>
+A word you know comes back after 1 day, then after 2, 4, 8 and 16 days. A word you miss comes back in the same session. Spacing out reviews in this way is called spaced repetition, and it puts your time where your memory is weakest.
+The words come in the same order as in the lesson, so the grammar and the vocabulary fit together. Five a day brings you to the last one on day 26. If you miss a day, do the reviews first and add new words only if you still have time.
+> After a week you should see about 20 cards a day, and later about 30. If many more are waiting, add no new words for two days.
++ both-ways|Turn the cards around
+From the second week, spend half of each session going from English to Toki Pona. It is harder, and it is the direction you need for speaking. The English side often fits more than one word. If your answer also makes sense, count it as right.
++ three-sentences|Write three sentences a day
+Use at least one of today’s words in each. Write about what is around you or what happened today. True sentences are easier to remember than invented ones, and you will need them when you talk about yourself.
+```out|One day in Mina’s notebook, in the second week
+mi lukin e soweli walo. I saw a white animal.
+ona li lape mute. It slept a lot.
+soweli ni li suwi mute. That animal was very cute.
+```
+Paste each sentence into the <a href="toki-pona-101.html#reader">sentence reader</a>. It finds a missing <em lang="tok">li</em> or a stray <em lang="tok">pi</em>. It cannot tell you whether the sentence says what you meant, so read it back yourself.
+> At the end of week one you have 21 sentences. Read them aloud. Most should now be easy to understand without the English.
+# grammar|Add the grammar in four parts|Weeks 1 to 4
+Read each part of the lesson when the trainer reaches its words. Do its questions before you open the answers.
++ part-one|Days 1 to 9: say what is so
+Read <a href="toki-pona-101.html#first">basic sentences</a>, <a href="toki-pona-101.html#objects">objects</a> and <a href="toki-pona-101.html#questions">questions</a>. These need words 1 to 42.
+Then walk through your home and point at ten things. For each one say what it is, what it is like and what somebody does with it.
+```out|At the kitchen table
+ni li telo. telo li lete. mi moku e telo.
+ni li pan. pan li pona. sina lukin ala lukin e pan?
+```
+> Without notes, say “I eat fruit,” “The bird sees the fish,” “Are you sleeping?” and “What is this?” The answers are <em lang="tok">mi moku e kili</em>, <em lang="tok">waso li lukin e kala</em>, <em lang="tok">sina lape ala lape?</em> and <em lang="tok">ni li seme?</em>
++ part-two|Days 9 to 16: describe it
+Read <a href="toki-pona-101.html#describe">describing</a> and <a href="toki-pona-101.html#pi">grouping with pi</a>. These need words 43 to 78.
+Choose five people you know and describe each in one sentence, without a name. Then describe the clothes you are wearing.
+> Explain to yourself why “my friend’s house” is <em lang="tok">tomo pi jan pona mi</em> with <em lang="tok">pi</em>, and “my house” is <em lang="tok">tomo mi</em> without it. If you cannot, read the section again.
++ part-three|Days 16 to 22: places, wishes and times
+Read <a href="toki-pona-101.html#places">places</a>, <a href="toki-pona-101.html#preverbs">wanting and being able</a> and <a href="toki-pona-101.html#context">settings</a>. These need words 79 to 107.
+Now your daily sentences can become a diary. Say when, where and why.
+```out|A diary entry
+tenpo suno ni la mi tawa ma tomo. mi wile lukin e lipu sin.
+taso tomo lipu li pini. mi pilin ike lili. mi kama tawa tomo mi li lape.
+
+Today I went to town. I wanted to look at new books.
+But the library was closed. I was a little sad. I came home and slept.
+```
+> Tell the story of yesterday in five sentences. Set the time once, at the beginning.
++ part-four|Days 22 to 26: join it all together
+Read the rest of the lesson, from <a href="toki-pona-101.html#joining">joining ideas</a> to <a href="toki-pona-101.html#conversation">the conversation</a>. These need words 108 to 129.
+> Translate the <a href="toki-pona-101.html#transfer">message at the end of the lesson</a> without a dictionary. If a reader could tell who does what, when and why, you have the grammar.
+# think|Stop translating|From week 3
++ talk-around|Describe what has no word
+Take five objects from a drawer. For each, say what kind of thing it is, what it looks like and what it is for. Then keep only the part that matters most. The section <a href="toki-pona-101.html#around">How do you say what has no word?</a> shows how.
+Do the same with one idea each day, such as homesickness, a deadline or a compromise. Use two or three sentences instead of hunting for a clever phrase.
+> Show a friend your English translation of the description. If they can guess the object, it works.
++ think-aloud|Tell yourself what you are doing
+For five minutes a day, while you cook or walk, say what you do and see. When a word is missing, talk around it at once instead of looking it up. Note the gap and check it later at nimi.li.
+This feels slow and silly in the first days. The aim is to stop building English sentences first.
++ read-listen|Read and listen to other people
+Start with the story in <a href="toki-pona-101.html#conversation">the lesson</a>. Then open <a href="https://liputenpo.org/">lipu tenpo</a>, a magazine written entirely in Toki Pona by its community. Choose a short article and read it twice. The first time, underline nothing and follow the general sense. The second time, look up no more than five words.
+For listening, search a podcast or video service for “toki pona taso,” which means only Toki Pona. Play two minutes, say aloud what you understood, and play them again.
+> You understand the topic and who does what. Missing a third of the details is normal at this stage.
+# speak|Talk to somebody|Weeks 4 and 5
++ write-introduction|Prepare your introduction
+Fill in the boxes. The text below changes with them.
+<div class="lab pad" id="ltMeet"><h3>About you</h3><div class="inputs"><label>Your name <input id="ltName" maxlength="24" autocomplete="off"></label><label>Your country or town <input id="ltPlace" maxlength="24" autocomplete="off"></label></div><p>Something you like</p><div class="bank" id="ltLike"></div><div id="ltFit" class="valueBox" role="status"></div></div>
+```file#ltIntro|Your introduction
+toki! mi jan {{nimi}}. mi kama tan ma {{ma}}.
+mi kama sona e toki pona. mi sona lili.
+{{ijo}} li pona tawa mi.
+seme li pona tawa sina?
+```
+Before you change it, the text says “Hello! I am Mina, and I come from Canada. I am learning Toki Pona. I know a little. I like music. What do you like?” The section on <a href="toki-pona-101.html#names">names</a> shows how to fit yours to the sounds. You may also keep your own spelling.
+> You can say the whole introduction from memory in under 20 seconds.
++ join-community|Go where people speak it
+Two large groups meet on Discord, a chat service. <a href="https://discord.com/servers/kama-sona-969386329513295872">kama sona</a> was set up for learners and has volunteer teachers. <a href="https://discord.com/servers/ma-pona-pi-toki-pona-301377942062366741">ma pona pi toki pona</a> is the largest community, with about 20,000 members in October 2026. Read the rules, look around for a day, then post your introduction.
+If you would rather not join a chat, persuade one friend to follow this plan with you, or write to each other once a day.
+! These are public places full of strangers. Do not post your full name, address, school or workplace. Discord’s own rules require you to be at least 13, and older in some countries.
++ first-conversation|Hold a ten-minute conversation
+Arrange a voice or text chat with one person and agree to use only Toki Pona for ten minutes. Bring four questions. When you are stuck, use one of the last three lines.
+```file|Notes to keep beside you
+sina pilin seme? How are you?
+tenpo suno ni la sina pali e seme? What did you do today?
+soweli seme li pona tawa sina? Which animals do you like?
+sina kama sona e toki pona tan seme? Why are you learning Toki Pona?
+
+mi sona ala. o toki sin. I do not understand. Please say it again.
+o toki lili. mi sona lili. Speak in small pieces. I know a little.
+nimi ni li seme? What does this word mean?
+```
+Afterward, write down three things you wanted to say and could not. Work out how to say them the same day.
+> You kept going for ten minutes, however slowly, and the other person understood most of it. That was the aim of this plan.
+# keep|Keep it|After five weeks
++ keep-alive|Do a little every week
+The trainer now asks for only a few words a day. Keep that up until none are waiting for a week. Add one real use a week, such as a page of <a href="https://liputenpo.org/">lipu tenpo</a>, a diary entry or a chat.
+If you want a new challenge, learn the picture script. Take five characters a day from <a href="toki-pona-101.html#writing">the writing section</a> and use them in your notebook.
++ check-aim|Return to your first sentence
+Do the thing you wrote down. If you can, write the next aim. If you cannot, find out whether words, grammar or courage was missing, and spend a week on that one only.
+# trouble|If you get stuck
+? I know the words on the cards but not in a sentence.|The cards teach one short meaning, and real sentences stretch it. Read more and train less. For each word that surprises you, write down the sentence where you met it.
+? My sentences sound like English with other words.|Look for three signs. Long sentences, chains of descriptions and <em lang="tok">pi</em> in every line. Cut each long sentence in two, and start the second with <em lang="tok">ona</em> or <em lang="tok">ni</em>.
+? I cannot find the right word for something.|There may be none, and that is not a fault in your vocabulary. Ask what about the thing matters now, and say that.
+? Somebody corrected me, and somebody else disagreed.|Speakers differ on a few points, such as how to use <em lang="tok">kepeken</em>. Follow one good course until you are comfortable, and treat the rest as different accents.
+? I have missed a week.|Do the reviews that are waiting, at most 30 a day, and add no new words until they are done. Your cards are still there.
+# sources|Sources and what was tested
+<ul><li><a href="https://nimi.li/">nimi.li</a> and the <a href="https://github.com/lipu-linku/sona">Linku data</a> behind it. The words and their groups.</li><li><a href="https://profiles.wustl.edu/en/publications/the-critical-importance-of-retrieval-for-learning/">Karpicke and Roediger, 2008</a>. The experiment on testing yourself.</li><li><a href="https://ir.lib.uwo.ca/etd/8600/">Kim, 2022</a>. The review of spaced practice in second languages, with 48 experiments and 3,411 learners.</li><li><a href="https://lipu-sona.pona.la/">lipu sona pona</a>. Another free course, if you want the grammar explained a second way.</li><li><a href="https://sona.pona.la/wiki/learn">Recommended learning resources</a> on the wiki sona pona. Videos, card decks and courses in other languages.</li></ul>
+The trainer, the introduction and every example sentence were checked with the programs on this site. The plan as a whole has not been tried out with learners. Five words a day, the five weeks and the review gaps are reasonable choices and not measured best values. Member numbers and links were read on 22 December 2026. Mina is invented.

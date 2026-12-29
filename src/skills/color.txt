@@ -1,0 +1,90 @@
+# light|Light and spectra|light|Shine a lamp through two filters again|Follow the light in a soap film > color#structure
+What does a photon of 450|1|explain|1=A longer wavelength is believed to carry more energy.
+A blue dye is lit only|2|explain|1=A color is believed to belong to the object alone.
+A filter passes 70%|1|calculate|2=The shares are added.
+What does a spectral power|1|recall|1=Power is understood as the range of the light.
+In a vacuum the frequency|1|calculate|1=Wavelength and frequency are believed to grow together.
+Order these colors of light|1|recall|Violet is believed to have the longest wavelength.
+With hc ≈ 1240|1|calculate|The wavelength is multiplied and not used as a divisor.
+Two filters each pass half|1|calculate|Two halves are believed to stop all the light.
+Which of these change the light|1|apply|The lamp is believed not to matter for the color of a wall.
+A soap film 100 nm|3|calculate|The film is treated as if neither reflection were turned upside down.|The first strong reflection is at four times thickness times index.
+Just before a soap film breaks|3|explain|A very thin film is believed to be white.
+An ideal glowing body|2|calculate|A hotter body is believed to peak at a longer wavelength.
+Lighting designers use the mired|1|calculate|The color temperature is divided by one million.
+# eye|Cones, rods and color vision|observer|Match two spectra by eye again|Look at a chart with two kinds of cones > color#deficiency
+How many classes of cones|1|recall|3=Rods are counted as a fourth class.
+What does each cone class|2|explain|1=A cone is believed to measure the whole spectrum.
+Two lights have different spectra|1|recall|1=Colors that belong together on a wheel are called metamers.
+A metameric match works|2|explain|1=Equal looks are believed to mean equal spectra.
+A spectrum is measured in 31|3|calculate|1=The number of responses is given and not the number of hidden changes.
+A shop checks a repaired|2|apply|3=The lamp is believed to change the paint and not the match.
+Two paints look the same|1|recall|The effect is mistaken for simultaneous contrast.
+The three cone classes are named|1|recall|The classes are named after red, green and blue.
+Which statements describe the stimulus|2|interpret|What an observer reports is taken for a measurement.
+Match each receptor|2|recall|The L cone is believed to peak in the red.
+At dusk a red flower|2|explain|The change is blamed on the flower and not on the eye.
+Match each condition with|2|recall|Protanopia and deuteranopia are exchanged.
+Suppose that 8% of X|2|calculate|The share of men is given for women as well.
+A chart shows losses in red|3|design|Only other hues of the same lightness are chosen.
+# spaces|Color spaces and encoding|spaces|Move a color between two gamuts again|Hide the bands in an evening sky > color#bits
+Why is an RGB triplet|2|explain|3=The numbers are believed to change by copying.
+What does an ICC profile|1|recall|1=A profile is believed to improve the device.
+What is the gamut|1|recall|1=The gamut is mistaken for resolution.
+XYZ is (20, 30, 50)|1|calculate|2=The first two values are used without dividing.
+The code #808080|2|calculate|1=Codes are believed to be proportional to light.
+Why are gray levels near black|2|explain|2=The code is explained by electricity and not by vision.
+If x = 0.3 and y = 0.4|1|calculate|The three values are believed to be independent.
+In hex, the largest|1|recall|The largest value is given as 256.
+In sRGB the relative luminance|1|calculate|The two channels are averaged.
+How many levels can one color|1|calculate|The number of bits is multiplied by a fixed number.
+A picture of 4,000|1|calculate|The three channels are left out.
+The horseshoe holds every|1|interpret|A color outside the horseshoe is chosen, although nobody can see one there.
+# appearance|Lightness, chroma and hue|appearance|Turn the hue at a fixed lightness again|Let a neighbor change a color > color#neighbors
+A gray square looks lighter|1|recall|1=The name for matching spectra is used for an effect of the surround.
+What does chroma describe|1|recall|1=Chroma is mistaken for hue.
+HSL gives pure yellow|2|interpret|1=The direction of the difference is reversed.
+A color has a = 3|1|calculate|1=The two coordinates are added.
+You blend from a hue|1|calculate|2=The long way around the circle is taken.
+What is the average hue|2|calculate|1=Angles are averaged like ordinary numbers.
+A color has zero chroma|1|explain|1=An angle of 0° is believed to mean red even for gray.
+Match each word with what|1|recall|Chroma and lightness are used as one word.
+Two colors differ by 2|1|calculate|The three differences are added.
+Turn the hue to the complement|1|apply|A strongly different hue is taken for the opposite one.
+A color has the coordinates|2|calculate|The hue is given as the size of the coordinates.
+Which effect is at work|2|interpret|Every influence of a neighbor is called contrast.
+# combine|Combining colors|combine|Give each color in a palette a role again|Adapt one color family to three media > color#workshop
+What should come first|1|design|2=The wheel is believed to replace a purpose.
+You turn a poster to grayscale|2|interpret|1=Hue is mistaken for lightness.
+What does the 60–30–10|1|recall|1=The numbers are taken for angles.
+Why can two color wheels|2|explain|1=One wheel is believed to be the true one.
+You raise the chroma|2|explain|1=The limit of a color space is mistaken for a limit of resolution.
+Match each scheme with its hues|1|recall|Analogous and complementary are exchanged.
+Build a palette for a slide|1|design|The hues are chosen before the roles.
+Match each design decision|1|apply|The accent is used in many places at once.
+Match each screen primary|1|recall|The pairs of the painter’s wheel are given.
+Three stage lamps can shine|1|design|The rule for paints is applied to lights.
+A poster, a web page|2|design|1=A shared name is believed to keep a family together.
+How can you test whether your|1|judge|3=The designer is believed to be a neutral judge.
+A brochure claims|3|judge|A survey about a color is taken for proof of an effect on buying.
+# legibility|Contrast and accessibility|legibility|Measure the contrast of a pair again|Improve a chart for color vision deficiency > color#deficiency
+Which contrast ratio does WCAG|1|recall|1=The limit for large text is used.
+A pair is calculated at 4.48|2|judge|1=The value is rounded before it is compared.
+What size counts as large|2|recall|2=The limit for regular weight is used for bold text.
+Which channel counts most|1|recall|3=The three channels are believed to count equally.
+Text sits on a translucent|2|apply|1=Only the panel is tested, although the photo shines through.
+Black text on white|1|recall|The limit for large text is given.
+A text has luminance 0.05|2|calculate|The luminances are divided without adding 0.05.
+Pure yellow has a relative|2|calculate|A strong color is believed to have a strong contrast.
+The page is white|2|design|The gray is made much darker than necessary, or lightness is taken for luminance.
+# print|Paint and print|media|Lay two inks over each other again|Calculate a mixture of two paints > color#paint
+Which inks absorb broad|1|recall|1=The primaries of light are taken for those of ink.
+Why do printers add black|1|explain|2=Three inks are believed not to mix at all.
+What does soft-proofing|1|recall|2=The word soft is understood as blurred.
+Where should the final physical|1|apply|2=A bright screen is believed to be the best reference.
+Is the color made by adding|1|recall|Every mixture of colors is believed to get lighter.
+What is the Kubelka–Munk|2|recall|1=Reflection by paint is mistaken for the counting of photons.
+For a thick layer of paint|2|calculate|The square is left out.
+A yellow and a blue paint|3|explain|One rule of mixing is believed to hold for paints and lights.
+In ideal printing inks|1|recall|The mixtures of lights are given.
+Choose the inks that print|1|design|Magenta alone is believed to be red enough.

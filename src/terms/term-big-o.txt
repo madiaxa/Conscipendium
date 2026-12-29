@@ -1,0 +1,13 @@
+# idea|What happens when the problem grows
+You look for a name in a list. Checking each entry takes twice as long when the list is twice as long. Comparing every entry with every other takes four times as long. For ten names nobody cares. For ten million, the first method finishes and the second does not.
+<strong>Big O notation</strong> keeps only this pattern of growth. It throws away constant factors, because they depend on the machine, and smaller terms, because they fade as the input grows. A method that needs 3n² + 500n steps for n items is O(n²), read “big O of n squared.” The letter O stands for the <em>order</em> of growth.
+The exact promise is this: from some size on, the number of steps stays below a fixed multiple of the function in the brackets.
+# example|A worked example
+A method needs 3n² + 500n steps. For n above 500, the second term is smaller than n², so the whole is below 4n². The method is O(n²).
+# try|Race four kinds of growth
+Predict how many steps each method needs when n goes from 10 to 1,000. The computer in this race does a billion steps each second.
+LAB
+# check|A distinction to remember
+The notation gives an upper limit for growth. It does not tell you the time for a particular size, because the hidden multiplier may be large.
+An upper limit may also be generous. A method that takes n steps is O(n²) as well, just as a person who owns 5 euros owns less than 100. Writers usually give the smallest limit they can prove.
+? Method A takes 1,000n steps and method B takes n². Which is faster?|It depends on n. Below 1,000 items B needs fewer steps. Above 1,000 A does, and its lead keeps growing. Big O describes only that second part.

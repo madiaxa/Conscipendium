@@ -1,0 +1,307 @@
+<p class="lead">A parent wants three seats at the Moonlight Puppet Show. Tickets are $8 each. You can write “Three tickets cost $24” on a page. What should happen when the parent changes three to four, erases the number or asks for half a seat?</p>
+<p class="note">Start here even if you have never written a line of code. You need a plain text editor, a browser and a folder where you can save a file. You will finish with a page that checks a visitor’s entry and updates the total immediately. The show and prices are invented. Everything runs on your device. This example estimates a price. It never reserves seats, sends information or takes payment.</p>
+# firstchange|A page that responds|A page you can open
+Try the finished counter here first. Choose four, clear the box, enter one and then press Start over. Watch the sentence as well as the number. Try reaching the button with the Tab key and pressing Enter.
+<div class="lab pad"><div id="dwPreview"><div class="dwBooth"><h3>Moonlight Puppet Show</h3><p>Tickets cost $8 each. Choose 1 to 6.</p><label for="dwTickets">Tickets</label><input id="dwTickets" type="number" min="1" max="6" step="1" value="2" required><p id="dwTotal" role="status">2 tickets cost $16.</p><button id="dwReset" type="button">Start over</button></div></div></div>
+A <strong>dynamic page</strong> can change in response to information. Here the visitor supplies it. The browser already has the rules to calculate a new price. It can update the sentence without leaving the page or contacting a server. A site can also ask a remote computer for new information, such as which seats are still available. The distinction matters when two people want the last seat.
+We will give the browser three kinds of instructions. <strong>HTML</strong> describes what each part is. <strong>CSS</strong> describes how those parts should look in different circumstances. <strong>JavaScript</strong> will read the current quantity, decide what sentence belongs on the page and change it. You will write all three languages in one file. If you lose your place, compare your file with the <a href="#wholefile">complete example</a>.
+# firstfile|Save a page and meet the browser
+Create a folder named <code>moonlight</code>. Open a plain text editor. In TextEdit on a Mac choose Format → Make Plain Text before typing. In Windows Notepad, choose All files in the save dialog if it would otherwise add <code>.txt</code>. Use straight quotes in code. A word processor may turn them into curly marks that JavaScript cannot read as string delimiters.
+Copy the box below into an empty document and save it as <code>index.html</code> in that folder, using UTF-8 if asked for an encoding. If the Copy button selects the code instead, press Command+C on a Mac or Ctrl+C on Windows or Linux. Open the saved file in a browser. You can drag it onto a new browser tab.
+```file#dwtemplate|Start with this whole file · index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonlight tickets</title>
+  <style>
+    /* Styles go here */
+  </style>
+</head>
+<body>
+<main class="booth">
+  <h1>Moonlight Puppet Show</h1>
+  <p>Tickets cost $8 each. Choose 1 to 6.</p>
+  <label for="tickets">Tickets</label>
+  <input id="tickets" type="number" min="1" max="6"
+         step="1" value="2" required>
+  <p id="total" role="status">2 tickets cost $16.</p>
+  <button type="button" id="reset">Start over</button>
+</main>
+<script>
+  // Behavior goes here
+</script>
+</body>
+</html>
+```
+Find the heading. You should see a quantity of 2 and a total of $16. Change the number in the browser. For now the sentence stays put. Change the heading in the editor, save and reload the browser tab. The new words should appear. You have just tested whether you are editing the file the browser actually opened.
+If you see the angle brackets as text, check the complete filename, including hidden extensions. A file called <code>index.html.txt</code> is still a text document. If the browser shows the page but your editor shows a formatted heading, reopen the source in a code editor.
+# pagetree|How the browser finds the number
+An opening <strong>tag</strong> such as <code>&lt;h1&gt;</code> starts an element. The closing tag <code>&lt;/h1&gt;</code> ends it. Between them goes the main heading. A paragraph uses <code>p</code>. An input is a control that carries its starting value in its opening tag and has no closing tag. Indentation helps you see which parts live inside other parts.
+The first line asks for modern HTML behavior. The <code>html</code> element encloses the document and names its language. The <code>head</code> gives the browser information such as the title shown on the tab, the character encoding and a request to use the device width on a phone. The visible page lives in <code>body</code>. The <code>main</code> element marks its main content.
+The browser turns the markup into a tree of objects in memory called the <strong>Document Object Model</strong>, or DOM. The heading and the input both have the same parent, <code>main</code>. A script can ask the browser for one of those objects and change a property. That changes the living page. Your saved source file stays as you wrote it.
+An <strong>attribute</strong> is extra information inside a tag. An <code>id</code> is a unique name within a page. The label’s <code>for="tickets"</code> refers to <code>id="tickets"</code>. Click the word Tickets to focus its input. A <code>class</code> can identify many elements that have something in common. Think of a seat number as an ID and a balcony section as a class.
+The starting <code>value</code> is 2. The number control knows the boundaries from <code>min</code> and <code>max</code>. With a minimum of 1 and a <code>step</code> of 1, the allowed values are whole numbers from 1 to 6. <code>required</code> makes the empty value invalid. Some browsers still let you type a value outside those constraints so you can correct it. We will ask the browser about validity each time the value changes.
+? Can two counters on a page both use the ID tickets?|Give each input a unique ID and point its own label at it. They can share a class for styling. A script asking for the first matching element would otherwise keep finding the first counter.
+# stylebox|Give each instruction an address|Style the page
+Find <code>/* Styles go here */</code> between the style tags. That line is a CSS comment, a note the browser skips. Replace just the comment with this block. Keep the two style tags around it. Save and reload.
+```file#dwcss|Inside the style element · CSS
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 1rem;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #18234a;
+  background: #eaf0ff;
+}
+.booth {
+  display: grid;
+  gap: 1rem;
+  max-width: 26rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: white;
+}
+h1, p { margin: 0; }
+h1 { font-size: 1.6rem; line-height: 1.2; }
+input, button {
+  min-width: 0;
+  width: 100%;
+  padding: 0.7rem;
+  font: inherit;
+  border: 2px solid #233c77;
+  border-radius: 0.5rem;
+}
+button {
+  color: white;
+  background: #233c77;
+  cursor: pointer;
+}
+button:hover { background: #162752; }
+:focus-visible {
+  outline: 3px solid #913305;
+  outline-offset: 3px;
+}
+#total { font-weight: bold; }
+.warning { color: #a12824; }
+@media (prefers-reduced-motion: no-preference) {
+  button { transition: background-color 180ms; }
+}
+```
+You should see a white ticket booth against a pale blue background. Its contents form a column, and the dark button changes shade when a pointer rests over it. The total still waits for JavaScript.
+In <code>p { margin: 0; }</code>, the <strong>selector</strong> before the opening brace chooses paragraphs. The declaration inside names a property, then a colon, a value and a semicolon. The braces group declarations for the same selector. The six digits in <code>#233c77</code> are three hexadecimal pairs that specify amounts of red, green and blue. In a selector, a leading hash has a different job.
+<div class="lab pad"><h3>Choose what a selector finds</h3><p>Predict how many elements the selector finds. Count only elements inside the booth, including its outer box.</p><div id="dwSelectors"></div><div class="valueBox" role="status" id="dwFound"></div></div>
+A dot starts a class selector, so <code>.booth</code> selects the main element with that class. A hash starts an ID selector, so <code>#total</code> selects just the answer. Commas make a list. <code>h1, p</code> selects the heading and both paragraphs. The star matches every element. A colon as in <code>button:hover</code> adds a condition called a pseudo-class.
+## When two rules disagree
+CSS stands for Cascading Style Sheets. The <strong>cascade</strong> resolves competing declarations for each property. Among ordinary rules in this style block, a more specific selector wins. An ID counts more than a class, and a class counts more than an element name. For equally specific selectors, the later declaration wins. Some properties such as text color can pass down from a parent when the child has no color of its own.
+Try adding <code>p { color: purple; }</code> at the bottom of the style block. Then add <code>#total { color: teal; }</code> above it. The answer turns teal because the ID wins. Remove both experiments before continuing. Otherwise the ID color will also outrank our warning class.
+? Why does the warning rule in the supplied code get to change the color even though the total already has an ID rule?|The ID rule sets font weight. The class sets color. The two declarations control different properties, so both can apply.
+# spacing|Make room for a small screen
+Every element occupies a box. Imagine a picture in a frame. The picture is the content. The mat around it is padding. The frame is the border. The space between frames is margin. With <code>box-sizing: border-box</code>, a declared width includes padding and border. That lets a full-width input fit inside its parent.
+<div class="lab pad"><h3>Fit the box into its opening</h3><p class="guide">Will a box declared 240 pixels wide fit the opening under both sizing rules? Decide, then compare them.</p><p>Set a width of 240 pixels in a 260 pixel opening. Compare the two sizing rules, then increase padding.</p><div id="dwSizing"></div><div id="dwSpacing"></div><div class="dwOpening" aria-hidden="true"><div id="dwBox"><span></span></div></div><div class="valueBox" role="status" id="dwSpaceRead"></div></div>
+With 12 pixels of padding and 2 pixels of border on each side, content-box makes a 240 pixel content area take 268 pixels. Border-box takes 240 pixels in all and leaves 212 for content. The lab scales the drawing to fit your screen.
+The unit <code>rem</code> follows the size of the root element’s text. A maximum width of 26 rem leaves room for comfortable reading on large screens. At narrower widths the booth can shrink. The first value in <code>margin: 2rem auto</code> goes above and below. The automatic side margins share unused space and center the booth.
+Grid places the children in successive rows here. The <code>gap</code> property spaces them out. Try changing the gap to <code>2rem</code>, then narrowing the window until the heading wraps. The button should still fit. Set the gap back to 1 rem.
+A <strong>transition</strong> tells the browser to interpolate between values. The button takes 180 milliseconds to change its background color if the reader allows motion. The <code>@media</code> condition checks that preference. Tab to the button and look for the focus outline. A keyboard user needs to know which control will respond even when no pointer is present.
+# findingnodes|Connect JavaScript to the page|Respond to a visitor
+Find <code>// Behavior goes here</code> near the bottom of the file. Two slashes start a JavaScript comment that ends at the end of that line. Replace the comment with the following four lines. All the JavaScript in the next three boxes belongs inside this same pair of script tags, in order.
+```file#dwselect|First · find the three controls and name the price
+const tickets = document.querySelector("#tickets");
+const total = document.querySelector("#total");
+const reset = document.querySelector("#reset");
+const price = 8;
+```
+The browser makes the current document available under the name <code>document</code>. A dot reaches something belonging to that object. Calling <code>querySelector</code> with a CSS selector in parentheses asks for the first match. The quotes make the selector a <strong>string</strong>, a piece of text. If nothing matches, the result is <code>null</code>. By placing the script after the booth we let the browser create those elements before we look for them.
+The word <code>const</code> gives a value a name that cannot be reassigned in this scope. The equals sign here puts the result on the right under the name on the left. The name <code>tickets</code> will keep referring to the same input object. Its contents can still change. The price is a number, written without quotes so arithmetic works as expected.
+Try one temporary line underneath the four lines. Type <code>total.textContent = "The script found me.";</code> and reload. That sentence should replace the price. Delete the temporary line. If nothing changed, solve that problem before continuing.
+# writingrules|Turn a quantity into a sentence
+Add the next block below the price line. A <strong>function</strong> is a named set of instructions you can run again. The braces after <code>render()</code> tell the browser which instructions belong to it. Defining a function stores those instructions for later.
+```file#dwfn|Second · describe one update
+function render() {
+  const count = tickets.valueAsNumber;
+  const valid = tickets.validity.valid;
+  total.classList.toggle("warning", !valid);
+  if (!valid) {
+    total.textContent = "Enter a whole number from 1 to 6.";
+    return;
+  }
+  const word = count === 1 ? "ticket costs" : "tickets cost";
+  total.textContent = count + " " + word + " $" + count * price + ".";
+}
+```
+The control’s <code>value</code> property is text, even for a number input. <code>valueAsNumber</code> asks the browser for a numeric interpretation. A blank field gives the special value <code>NaN</code>, meaning “not a number.” A number can also be outside the permitted range. <code>tickets.validity.valid</code> checks the constraints in the markup and gives a Boolean, either true or false.
+The exclamation mark reverses a Boolean. For an invalid entry, <code>!valid</code> is true. The second argument of <code>classList.toggle</code> tells the browser exactly when the warning class belongs on the total. With that argument, typing two invalid entries in a row keeps the warning on. A toggle with no second argument would switch it off on the second mistake.
+The <code>if</code> block runs when its test is true. It writes an instruction and then <code>return</code> ends this call. That prevents an incorrect total from replacing the warning. On a valid entry the browser skips that block and reaches the price calculation.
+<div class="lab pad"><h3>Step through one call</h3><p>Follow the same four decisions with different input. Which lines does a blank field skip?</p><div id="dwTrace"></div><div class="valueBox" role="status" id="dwResult"></div></div>
+Three equals signs test equality without converting the values to other types. The expression with a question mark chooses the phrase before the colon if the test succeeds and the phrase after it otherwise. With one ticket the sentence needs “ticket costs.” With two it needs “tickets cost.”
+An asterisk means multiplication. Multiplication happens before addition here. When one side of a plus sign is text, JavaScript can join the two values as text. With a count of 3, the product is 24, and the pieces become “3 tickets cost $24.” Setting <code>textContent</code> writes plain text. That is also a useful habit when showing a visitor’s own words, since the browser will display any angle brackets as characters.
+? The input contains 2. What is the difference between adding 1 to its value and adding 1 to its valueAsNumber?|The text <code>"2"</code> joined with 1 becomes <code>"21"</code>. The number 2 plus 1 gives 3. Knowing the type matters even when both values look identical on screen.
+# listening|Events and listeners
+The browser announces an <strong>event</strong> when something happens. A listener is a function registered to respond. Put this last block below the closing brace of the render function, still above the closing script tag.
+```file#dwevents|Third · listen for changes and show the starting price
+tickets.addEventListener("input", render);
+
+function startOver() {
+  tickets.value = "2";
+  render();
+}
+
+reset.addEventListener("click", startOver);
+render();
+```
+The first line says to call <code>render</code> when the visitor edits the quantity. <code>input</code> responds while you type. Waiting for a <code>change</code> event can delay the update until a value is committed. In the listener line, <code>render</code> passes the function itself. At the end, <code>render()</code> with parentheses runs it immediately so the page starts in sync even if the browser restored a previous field value.
+The button has its own function. It sets the value to the text <code>"2"</code> and calls <code>render()</code>. Setting the value from JavaScript does not automatically fire the same input event as typing it. Without that extra call the visitor could see 2 next to a total for 5.
+Save and reload. Try a blank field followed by 4. The warning should disappear, the normal text color should return and the sentence should say “4 tickets cost $32.” The <code>role="status"</code> on the paragraph lets assistive technology announce changes without moving focus away from the input.
+? Why calculate from the field every time instead of adding $8 whenever an event occurs?|A visitor can replace 1 with 6 in one action, decrease a value or clear it. The current field contains the information needed to compute the answer. The number of events does not.
+## Give a button its own memory
+The number field remembers its value. A button does not. Suppose the doorkeeper wants a button that adds one visitor each time. Make a variable with <code>let</code>, because its value will change, and keep it outside the function so that it survives between clicks.
+```file#dwcount|A separate example · count the clicks
+let visitors = 0;
+function admit() {
+  visitors = visitors + 1;
+  document.querySelector("#count").textContent = "Visitors admitted: " + visitors;
+}
+document.querySelector("#admit").addEventListener("click", admit);
+```
+The right side of the assignment computes the next number before the left side stores it.
+<div class="lab pad"><h3>Count the visitors</h3><p class="guide">Press the button twice. What would the second press show if the count began inside the function?</p><div class="run"><button type="button" class="secondary" id="ilAdd">Admit one</button><span role="status" id="ilCount">0 visitors</span></div><details><summary>Why might it get stuck at one?</summary><p>A variable initialized inside admit would start from zero on every click. Here the count lasts until you leave the page. Focus the button with Tab and press Space to test keyboard access.</p></details></div>
+# wholefile|Check the complete page|Test and adapt
+Here is the entire file in one piece. Use it to compare the positions of the style and script tags. If you start again from this box, replace the contents of your file to avoid duplicate IDs and declarations.
+```file#dwfull|Complete index.html · HTML, CSS and JavaScript
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonlight tickets</title>
+  <style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 1rem;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #18234a;
+  background: #eaf0ff;
+}
+.booth {
+  display: grid;
+  gap: 1rem;
+  max-width: 26rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: white;
+}
+h1, p { margin: 0; }
+h1 { font-size: 1.6rem; line-height: 1.2; }
+input, button {
+  min-width: 0;
+  width: 100%;
+  padding: 0.7rem;
+  font: inherit;
+  border: 2px solid #233c77;
+  border-radius: 0.5rem;
+}
+button {
+  color: white;
+  background: #233c77;
+  cursor: pointer;
+}
+button:hover { background: #162752; }
+:focus-visible {
+  outline: 3px solid #913305;
+  outline-offset: 3px;
+}
+#total { font-weight: bold; }
+.warning { color: #a12824; }
+@media (prefers-reduced-motion: no-preference) {
+  button { transition: background-color 180ms; }
+}
+  </style>
+</head>
+<body>
+<main class="booth">
+  <h1>Moonlight Puppet Show</h1>
+  <p>Tickets cost $8 each. Choose 1 to 6.</p>
+  <label for="tickets">Tickets</label>
+  <input id="tickets" type="number" min="1" max="6"
+         step="1" value="2" required>
+  <p id="total" role="status">2 tickets cost $16.</p>
+  <button type="button" id="reset">Start over</button>
+</main>
+<script>
+const tickets = document.querySelector("#tickets");
+const total = document.querySelector("#total");
+const reset = document.querySelector("#reset");
+const price = 8;
+
+function render() {
+  const count = tickets.valueAsNumber;
+  const valid = tickets.validity.valid;
+  total.classList.toggle("warning", !valid);
+  if (!valid) {
+    total.textContent = "Enter a whole number from 1 to 6.";
+    return;
+  }
+  const word = count === 1 ? "ticket costs" : "tickets cost";
+  total.textContent = count + " " + word + " $" + count * price + ".";
+}
+
+tickets.addEventListener("input", render);
+
+function startOver() {
+  tickets.value = "2";
+  render();
+}
+
+reset.addEventListener("click", startOver);
+render();
+</script>
+</body>
+</html>
+```
+# checkingweb|Try to break your own counter
+<div class="tableView" tabindex="0" role="region" aria-label="Checks for the ticket booth"><table><thead><tr><th>Action</th><th>Expected result</th><th>What it checks</th></tr></thead><tbody><tr><td>Open a fresh copy</td><td>2 tickets cost $16.</td><td>Starting state</td></tr><tr><td>Enter 1, then 6</td><td>1 ticket costs $8. Then 6 tickets cost $48.</td><td>Both limits and grammar</td></tr><tr><td>Clear the box, then type 0, 7 or 2.5</td><td>Each invalid value gives an instruction.</td><td>Required, range and step</td></tr><tr><td>Replace 7 with 3</td><td>3 tickets cost $24, in normal ink.</td><td>Recovery from an error</td></tr><tr><td>Tab to Start over and press Enter twice</td><td>2 and $16 both times.</td><td>Keyboard access and reliable reset</td></tr><tr><td>Zoom to 200% and narrow the window</td><td>Words can wrap and the controls stay reachable.</td><td>Layout at large text sizes</td></tr></tbody></table></div>
+Right-click the total and choose Inspect in your browser. The Elements or Inspector panel shows the current DOM. Keep it open while you clear the input. You should see the warning class appear. In the Styles panel, temporarily turn off its color declaration. The sentence still explains the problem. Reloading restores edits you made in the inspector.
+If the number moves and the total never does, open the developer tools Console and reload. Follow the first error to its line. A syntax error means the browser could not read the program. Check matching braces, quotes and parentheses, including the previous line. An error about reading a property of null often means that a selector matched nothing. Compare <code>#tickets</code> with the ID character by character and check the script’s position.
+For a deliberate test, change only <code>"#tickets"</code> in the script to <code>"#ticket"</code>. Reload, inspect the error and restore the missing s. If the arithmetic works but the colors do not, inspect the applied CSS rules instead. A crossed-out declaration can reveal which other rule won.
+# testing|Test cases
+A visitor can buy one to six tickets, so you can try them all. Most programs have too many settings for that. A hall with up to 8 rows of up to 12 seats already has 96. Choose cases that differ in kind.
+<ul><li><strong>Ordinary cases.</strong> One or two values from the middle.</li><li><strong>Boundaries.</strong> The smallest and largest value of each control, and the values next to a point where the behavior changes. If a discount begins at 10 tickets, test 9, 10 and 11.</li><li><strong>Separating cases.</strong> A setting where the right formula and a likely wrong one disagree.</li><li><strong>Bad input.</strong> An empty box, a letter, a negative number, a comma in place of a decimal point.</li></ul>
+Let the computer repeat the boring part. An <strong>assertion</strong> is a line that stays silent when a statement is true and stops the program when it is false.
+```file#dwassert|A separate example · let the computer check
+const total = (rows, each) => rows * each;
+console.assert(total(1, 1) === 1, "smallest case");
+console.assert(total(2, 3) === 6, "adding would give 5");
+console.assert(total(8, 12) === 96, "largest case");
+```
+Work out the expected numbers by hand. If you copy them from the program, the test can only show that the program agrees with itself.
+<div class="lab pad"><h3>Catch four faulty programs</h3><p class="guide">Four versions of the seat counter are hidden here, and each has one bug. Which small set of tests catches all four? Choose the rows and seats.</p><div id="ixBugPick" class="bank"></div><div id="ixBugTable"></div><div class="valueBox" id="ixBugRead" role="status"></div></div>
+? One seat in each row is now reserved. How does the formula change, and which case tests its boundary?|Subtract the reserved seat inside each row before you multiply, as in <code>rows * (each - 1)</code>. Three rows of four leave nine seats. Three rows of one leave none, and that is the boundary. Subtracting one at the end would wrongly leave two.
+# numbers|Rounding errors in JavaScript|Numbers and drawings
+Open the console of your browser and type <code>0.1 + 0.2</code>. It answers <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global%5FObjects/Number/EPSILON">0.30000000000000004</a>. Nothing is broken. A computer stores such numbers with a limited count of binary digits. In binary, one tenth has no exact form, just as one third has none in decimal. The stored values are very close, and the tiny errors show up in the sum.
+Three habits follow.
+<ul><li>Compare with a tolerance and never with an exact equals sign, unless both numbers are whole.</li><li>Calculate with full precision and round only what you show. Rounding early lets errors grow.</li><li>For money, count whole cents.</li></ul>
+Two special values cause silent trouble. Dividing 1 by 0 gives <code>Infinity</code>, and 0 divided by 0 gives <code>NaN</code>, which stands for <em>not a number</em>. NaN spreads. Any sum that contains it becomes NaN, and it is not even equal to itself. Check the input before the calculation, and give the reader a sentence such as “Choose at least one row.”
+# drawing|Turn a number into a place on the screen
+A drawing has its own coordinates. In an SVG, x grows to the right and y grows <em>downward</em>. A graph in a book grows upward. Every plot therefore needs a small translation.
+Suppose a chart is 300 units wide and shows rainfall from 0 to 60 mm. A value of 45 mm lies three quarters of the way, so its x is 300 × 45 / 60 = 225. If the plot begins at x = 50 to leave room for labels, add 50. In general, for a value v between low and high,
+= x = left + width × (v − low) / (high − low)<br>y = bottom − height × (v − low) / (high − low)
+The minus sign in the second line turns the picture the right way up.
+```file#dwscale|A separate example · two scales for a chart
+const X = v => 50 + 300 * (v - 0) / (60 - 0);
+const Y = v => 180 - 150 * (v - 0) / (100 - 0);
+```
+The arrow <code>=&gt;</code> is a short way to write a function. Read the first line as “X of v is 50 plus 300 times …” With these two helpers, a bar for the value 40 begins at <code>Y(40)</code>, which is 180 − 60 = 120, and is 60 units tall.
+<div class="lab pad"><h3>Place the point</h3><p class="guide">Where should the point for 45 mm and 40 sacks appear? Calculate x and y first.</p><div class="grid2" id="ixMapVars"></div><svg class="plot xp" id="ixMap" viewBox="0 0 620 330" role="img" aria-label="Chart with one point and its screen coordinates"></svg><div class="valueBox" id="ixMapRead" role="status"></div></div>
+? A bar chart comes out upside down, with the largest value at the top edge hanging downward. What went wrong?|The author used the value directly as y. Because y grows downward, large values land lower. Subtract the scaled value from the bottom of the plot, and give the bar the scaled value as its height.
+<div class="lab pad"><h3>Place three values</h3><p class="guide">Find the fraction of the range first.</p><div id="dwPractice"></div></div>
+# transfer-review|Make the counter your own
+Change the show and set the price to $9. Find every piece of text that mentions the old price, including the starting sentence for visitors whose script does not run. Test one ticket and six. The results should be $9 and $54. To avoid forgetting a price in a larger site, generate all the price text from one source.
+? The theater now offers a $4 discount on the entire order at four or more seats. With the original $8 price, how would you check the boundary?|Before composing the sentence, set <code>const discount = count &gt;= 4 ? 4 : 0;</code> and <code>const due = count * price - discount;</code>. Use <code>due</code> in place of the multiplication in the last line of render. Explain the offer on the page. Three tickets cost $24 and four cost $28. Five cost $36 because the order gets one discount.
+The current quantity belongs to a page open in one browser. Start over changes that local state. A reload can restore a field through browser behavior, but there is no saved order. To sell real tickets, a server would have to check prices and availability independently and reserve seats consistently when several requests arrive. A visitor can change any calculation in their own browser.
+Try adapting the pattern to a reading-time estimator. Replace tickets with pages, choose a reading speed in pages per hour and divide pages by speed. Decide what should happen at zero before writing the calculation. Keep a labeled input, a visible result and a way back to the start.
+# webreading|Where to go next
+Use the <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model">MDN box model guide</a> for spacing, the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/number">number input reference</a> for constraints and the <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events">introduction to events</a> for the connection between controls and functions. The <a href="https://html.spec.whatwg.org/multipage/the-input-element.html">HTML standard</a> lists the kinds of input that obey a minimum, a maximum and a step. MDN also explains <a href="https://developer.mozilla.org/en-us/docs/css/specificity">which CSS rule wins</a>, how to <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Build_your_own_function">write your own function</a>, what <a href="https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent">textContent</a> does, and how to respect a <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion">request for less motion</a>. Continue with <a href="create-a-personal-website.html">a personal website</a> to learn about publishing, or <a href="contributing.html">Contributing to Conscipendium</a> to turn a responsive page into a lesson.

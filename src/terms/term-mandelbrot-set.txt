@@ -1,0 +1,12 @@
+# idea|A map of what repetition does
+Choose a number c. Start with zero, square it and add c. Square the result and add c again. Go on. For c = 1 you get 0, 1, 2, 5, 26, and the numbers run away. For c = −1 you get 0, −1, 0, −1, forever. Each c has one of two fates: the sequence escapes, or it stays close.
+Now let c be a <a href="glossary-complex-number.html" class="termLink">complex number</a>, a point in a plane, and paint every point black whose sequence stays close. You get the <strong>Mandelbrot set</strong>: a heart-shaped body with a round head and smaller buds. Its edge is endlessly rich. Under magnification appear spirals, sea horses and tiny copies of the whole figure. All of it comes from a rule that fits in one line.
+Once a value in the sequence is farther than 2 from zero, it will certainly escape. That is why a computer can stop early.
+# example|A worked example
+For c = −1 the sequence is 0, −1, 0, −1 and stays bounded, so −1 belongs to the set. For c = 1 it is 0, 1, 2, 5, 26 and escapes.
+# try|Follow one point
+Move c across the picture and watch its sequence. Predict what the sequence does in the large body and in the round head to its left.
+LAB
+# check|A distinction to remember
+Each point is a parameter and not a starting point. A picture with a step limit can only confirm escape.
+? A picture is computed with 50 steps, then with 5,000. Does the black area grow or shrink?|It shrinks. With 50 steps, slow escapers near the edge are still painted black by mistake. More steps expose them.

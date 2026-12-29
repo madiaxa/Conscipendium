@@ -1,0 +1,54 @@
+# goals|Security goals and attackers|jobs|Match each tool with its job again|Name the goals that a messaging app has to meet
+Alice wants Bob to know that|1|recall|1=Secrecy is believed to include protection against changes.
+Where should the secrecy of a|1|recall|1=A hidden method is believed to be safer than a known one.
+What does confidentiality promise?|1|recall|2=Knowing the sender is confused with keeping the content secret.
+Match each tool with the job|1|recall|A message authentication code is believed to convince everybody, although both sides share its key.
+A chat uses sound end-to-end encryption.|2|judge|3=The server is believed to see the text in spite of the encryption between the ends.
+What was the weak point in|2|judge|Every break-in is believed to show that the cipher was broken.
+A sensor in a clinic sends|3|design|Encryption alone is believed to notice changes and repetitions.
+# classical|Classical ciphers and the one-time pad|shift|Break a shift cipher by its letter counts again|Break a Vigenère cipher of known key length
+A substitution alphabet has 26! possible|2|explain|1=The number of keys alone is believed to measure the strength.
+Two messages use the same one-time|2|explain|3=The difference is believed to be readable as it stands.
+How many useful keys does a|1|calculate|1=Shift and general substitution are confused.
+Which three conditions make a one-time|1|recall|1=A short key is believed to be enough if it is secret.
+A Caesar cipher moves every letter|1|apply|The letters are moved back and not forward.
+With a key of 5, the|1|calculate|The number 29 is left as it is, without the remainder modulo 26.
+This text was made with a|1|apply|The text is shifted further forward and not back.
+The message is 1 0 1|1|calculate|XOR is confused with OR, so two ones give a one.
+A Vigenère cipher adds the key|2|calculate|The key is not repeated, so the last letter stays E.
+A one-time pad uses XOR. The|1|calculate|The two rows are combined with AND.
+Explain why a one-time pad cannot|2|explain|The security is attributed to the large number of keys and not to the fact that all messages stay possible.
+# symmetric|Keys, block ciphers and hash functions|block|Change one bit of the input again|Compare two modes for encrypting a disk
+How much harder is it to|1|calculate|1=The difference of the lengths is taken for the factor.
+A picture is encrypted block by|2|explain|1=The key length is blamed, although the mode is the problem.
+Why add a different random salt|2|explain|1=A salt is believed to make weak passwords safe.
+One more bit is added to|1|recall|1=One bit is believed to add one step.
+What must never happen to a|1|recall|1=A nonce is confused with a secret.
+What does authenticated encryption add to|1|recall|3=A nonce or tag is confused with a public key.
+You change one letter of a|1|recall|1=A small change is believed to have a small effect.
+Which statements about a good cryptographic|1|recall|A hash is believed to be a kind of encryption that can be undone.
+A machine tests 2⁴⁰ keys per|2|calculate|The exponents are divided and not subtracted.
+A hash function has an output|2|calculate|Both attacks are believed to take the same effort.
+Encrypt a long message in counter|2|recall|The message blocks are believed to be put into the block cipher directly.
+In counter mode a ciphertext is|3|explain|Encryption is believed to protect against controlled changes.
+# publickey|Public keys and signatures|exchange|Exchange a small secret again|Work through a signature with small numbers
+With prime 23 and base 5, Alice’s|1|calculate|1=5 × 6 = 30 is computed in place of 5⁶.
+What can defeat a plain Diffie–Hellman|2|explain|2=Listening to the public numbers is believed to be enough.
+An RSA public key has n|1|calculate|1=4 × 3 is computed in place of 4³.
+Which key does Alice use to|1|recall|1=The roles from encryption are carried over.
+With prime 23 and base 5, Bob’s|1|calculate|1=5 × 2 is computed in place of 5².
+p = 3 and q =|1|calculate|1=The product pq is given.
+What does a certificate join together?|1|recall|2=A certificate is confused with a checksum.
+Alice and Bob agree on a|1|recall|The private numbers are believed to be sent.
+A tiny RSA lock uses n|2|apply|8 is multiplied by 3, although the private exponent is 7.
+With the prime 23 and base|2|calculate|The two public numbers are multiplied, which gives 14.|Alice computes 19⁶ modulo 23. Start with 19² = 361.
+Build an RSA key from p|3|calculate|The inverse of 3 is taken modulo 55 and not modulo 40.|The private exponent satisfies 3d ≡ 1 (mod 40).
+Send a signed document. Put the|1|recall|The public key is believed to create the signature.
+RSA would be broken by an|2|explain|The factors are believed to be the private exponent itself.
+With the public prime 13 and|2|calculate|The two public numbers are multiplied.
+A signature scheme signs only a|2|apply|The effort for an input with a given hash, 2¹²⁸, is used.
+# future|Quantum computers|quantum|Compare what quantum computers do to each tool again|Plan the change of a system to new public-key methods
+Which part of today’s cryptography would|1|recall|1=Every method is believed to fall alike.
+A quantum search takes the square|2|calculate|2=The square root of 256 is taken and not that of 2²⁵⁶.
+What does a large quantum computer|2|recall|Elliptic curves are believed to be safe because their keys are newer.
+Why do some organizations already replace|2|judge|Post-quantum cryptography is believed to need quantum hardware.

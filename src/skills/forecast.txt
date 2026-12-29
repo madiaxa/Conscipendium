@@ -1,0 +1,71 @@
+# nowcast|Simple forecasts and local signs|first|Compare the two forecasts that cost nothing again|Decide which signs would change a forecast > forecast#capstone
+Which forecast is hard to beat|1|judge|2=A more complicated method is believed to win at every range.
+A front was 100 km away|2|calculate|1=The distance already covered is used and not the distance that is left.
+Which sign shows best that different|2|interpret|1=A change of temperature is trusted, although the Sun and the clouds alone can cause it.
+The wind jumps from southwest to|1|interpret|1=The two kinds of front are confused.
+A forecast that says “tomorrow will|1|recall|The rule is confused with climatology, which uses the average of many years.
+Which front is passing or coming|1|interpret|Every front is believed to bring a sudden storm.
+A band of rain is 90|1|calculate|Half an hour is read as 50 minutes, because 2.5 looks like 2:50.
+# observing|Observations, radar and satellites|radar|Look at what passes under the radar beam again|Combine two satellite channels > forecast#satellite
+Which observation best constrains the vertical|1|recall|2=A pressure reading is believed to contain the whole column of temperatures.
+Why can a radar miss low|2|explain|2=The clouds are believed to swallow the waves.
+A drop is twice as wide|3|calculate|1=The volume of the drop is used, although the echo follows the sixth power of its width.
+A wind blows at a right|2|interpret|1=The radar is believed to see the whole wind.
+A cloud is bright in visible|2|interpret|1=A bright cloud is believed to be a high one.
+A radar echo returns after 0.0006|2|calculate|The way out and back is counted as the distance.
+Match each channel with what it|1|recall|The infrared picture is believed to show how much sunlight a cloud reflects.
+A forecast for the town of|2|apply|The largest gap is chosen without regard to the direction of the wind.
+A radar beam leaves the antenna|2|calculate|Half a degree is believed to be too little to matter.
+A satellite shows the same four|2|interpret|The coldest cloud top is overlooked because another cloud looks brighter.
+# analysis|Starting state and data assimilation|analysis|Blend the forecast with the thermometer again|Explain why Richardson’s start was out of balance > forecast#history
+Combining noisy observations with a prior|1|explain|1=The blend is believed to remove all uncertainty.
+A forecast has an error of|3|calculate|1=The errors are used as weights without being squared.|Weights follow one over the square of the error.
+Why did Richardson’s forecast of 1922|2|explain|1=The failure is blamed on careless arithmetic.
+What is a diagnostic quantity in|1|recall|2=A diagnostic quantity is believed to need its own forecast equation.
+Follow one cycle of a weather|1|recall|The model is believed to start from raw measurements.
+A forecast says 12°C with a|3|calculate|The error of the blend is believed to be the average of the two errors.
+Put the parts of a run|2|recall|The forecaster is believed to write the forecast directly from the observations.
+# model|Transport, grid and small-scale physics|transport|Carry the moisture pulse downwind again|Find out what a flow solver does with pressure > flows#pressure
+Why parameterize small clouds in a|1|explain|2=Every drop of a cloud is believed to be calculated.
+At Courant number one, how does|2|interpret|1=The number is read as a distance of half a cell.
+The cells of a weather model|2|calculate|2=The shorter time step is forgotten.
+Wind moves at 10 m/s over|1|calculate|The fraction is turned upside down.
+An upstream scheme uses the rule:|2|calculate|The pulse is believed to move on without losing its shape.
+A model uses cells of 10|3|calculate|Only the number of cells is counted.
+How does a weather model obtain|2|apply|Every quantity in the output is believed to have its own equation for the future.
+# limits|Predictability and ensembles|uncertainty|Start two almost equal runs again|Say what is still predictable months ahead > forecast#longrange
+Errors double every two days. What|3|interpret|1=Half the error is believed to double the range.
+Half of the ensemble moves a|2|interpret|1=The average of the runs is believed to be the most likely track.
+What can a seasonal outlook honestly|2|judge|1=A long-range outlook is believed to name single days.
+What is the main weakness of|2|judge|1=The weakness is looked for in the computing time.
+A center runs its model 50|2|judge|Averaging the runs is believed to give the exact weather.
+An error that doubles every 2|1|calculate|The factor 2 is multiplied by the number of doublings.
+Match each range with its best|1|apply|One method is believed to be the best for every range.
+A small error of 0.1°C doubles|2|calculate|The error is believed to grow by the same amount each day.
+In 50 ensemble runs, 35 bring|1|calculate|The number of runs is given as a percentage.
+A model learned from 40 years|3|judge|A better average score is taken for proof of better warnings.
+# local|Forecasts for one place|point|Read again what a model cell hides about your street|Follow one forecast from the first sign to the school day > forecast#snowcase
+A village lies 500 m higher|2|apply|1=The sign of the correction is reversed.
+Rain has a chance of 20%|2|calculate|2=The two chances are simply added.
+Which parts make a forecast possible|1|judge|A vague statement is believed to be safer and therefore better.
+Prepare or act at once?|1|apply|A watch is believed to be the stronger of the two messages.
+What does the cone on a|2|interpret|1=The width of the cone is taken for the size of the storm.
+Rain has a chance of 30%|2|calculate|The two chances of rain are added and taken from 100%.
+Write a warning of two or|2|design|A warning is believed to be complete when it describes the weather.
+# verification|Verification and reliability|verification|Verify the forecast desk again|Explain why a sharp forecast can be punished twice > forecast#place
+A calibrated event forecast repeatedly gives|1|interpret|1=A probability is believed to promise exact numbers in every group of ten.
+Only a yes threshold changes. Which|3|explain|1=The Brier score is believed to depend on the decision made from the forecast.
+A forecaster says 90% on many|1|interpret|1=Too high a probability is called timid.
+Why can a blurred forecast score|2|explain|1=The amount of rain and not its place is believed to decide the score.
+On ten similar days a forecast|1|interpret|A forecast of 70% is believed to be right whenever it rains.
+The Brier score of one forecast|2|calculate|The difference is not squared.
+In 100 days, rain was forecast|2|calculate|The hits are divided by the number of forecasts and not by the number of rainy days.|First find how many days had rain.
+One forecaster gives the average chance|3|judge|Calibration alone is believed to make a forecast good.
+# decisions|Decisions and floods|decision|Find the turning point between cost and loss again|Advise two customers who have the same weather > forecast#dispatch
+Protection costs 12 and prevents 30|1|calculate|2=The cost and the damage are not divided.
+Covering a field costs 20 and|1|calculate|3=The difference between loss and cost is taken.
+Why can the same storm cause|2|explain|1=Only the amount of rain is believed to decide about a flood.
+Protection costs 10 each time and|1|calculate|A chance below 50% is believed to make protection unnecessary.
+A grower can protect a crop|2|calculate|Protection is believed to pay only when frost is more likely than not.
+30 mm of rain falls on|2|calculate|All of the rain is believed to reach the river.
+Which conditions raise the peak of|1|apply|The peak is believed to depend on the storm alone.

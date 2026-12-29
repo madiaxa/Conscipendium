@@ -1,0 +1,12 @@
+# idea|Pack it up so that it fits through the door
+A wardrobe does not fit through the door. You take it apart, number the boards, carry them out one after another and put it together again in the new home. Data has the same problem. In a running program, a hero is a net of values scattered through memory and linked by addresses. A file or a cable accepts only bytes in a row.
+<strong>Serialization</strong> takes the net apart and writes it down in a row in such a way that it can be rebuilt. The way back is called <em>deserialization</em>. Addresses cannot be written down, because on another computer, or tomorrow, they mean nothing. So links have to be expressed otherwise, for instance by names or numbers.
+Common formats are JSON, which people can read, and compact binary formats, which are smaller and faster.
+# example|A worked example
+A hero with 13 health at column 11 and row 6 becomes the text {"hp": 13, "column": 11, "row": 6}. The game writes it to a file and rebuilds the hero from it tomorrow.
+# try|Take a hero apart
+Change the hero and look at the text and the size. Predict which format grows when a number gets more digits.
+LAB
+# check|A distinction to remember
+It is not encryption. Many formats can be read and changed by anyone, so a program should check what it reads. It also needs a version number once the shape of the data changes.
+? A new version of the game gives heroes a color. What happens when it reads an old save file?|The color is missing. The program must fill in a sensible default instead of failing. A version number in the file tells it which fields to expect.

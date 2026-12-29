@@ -1,0 +1,105 @@
+# basics|Values, types and control flow|values|Run the small programs with your own numbers|Write a program that reads and checks input > rust#faults
+What does cargo check do?|1|recall|1=Checking the source is confused with running the tests.
+Where does a Rust program start?|1|recall|2=The settings file is taken for the start of the program.
+What does the exclamation mark|1|recall|3=The mark is believed to say something about the result.
+What does Cargo do?|1|recall|2=The build tool is confused with an editor.
+A program contains let minutes|1|interpret|1=Variables are believed to be changeable, as in most languages.
+What does let x = x * 2; do when|2|interpret|1=The new value is believed to overwrite the old one.
+How do you allow a value to change?|1|recall|1=The keyword of another language is used.
+What type does `2.5` have by default?|1|recall|3=The smaller floating-point type is taken for the default.
+What is the difference between|2|recall|2=Tuples and arrays are exchanged.
+What does 250_u8.checked_add(10)|2|apply|1=The checked method is believed to wrap around.
+What does `if minutes >= 120 {|1|interpret|1=The branch for the true condition is chosen.
+From 120 minutes on, a program|1|calculate|1=The discount is left out.
+A function promises a u32, but|2|explain|1=A value without the word return is believed to be an error.
+You write `let` again with a name|1|recall|Shadowing is confused with changing a mutable variable.
+A `u8` counts from 0 to 255. On|2|calculate|Wrapping and stopping at the limit are exchanged.
+The range `1..5` holds [[#4]] numbers,|1|calculate|The upper end of `..` is counted as well.
+A `u8` has 8 binary digits, so|1|calculate|The number of patterns, 256, is taken for the largest value.
+Is it an integer type or not?|1|recall|The type `usize` is not recognized as a number, or `char` is counted as one.
+A Rust program runs `let x = 5;|2|interpret|The inner value is believed to survive the end of the block.|Each `let` makes a new variable. Ask which one is visible at each print.
+What do these Rust expressions|1|calculate|The division of whole numbers is believed to round or to give a fraction.
+The Rust compiler refuses this program. Choose the line that|2|interpret|The smaller number type is believed to be widened automatically.
+In Rust, `let mut n = 1; while|1|calculate|The loop is believed to stop before the value passes the limit.
+# ownership|Ownership|owner|Follow the text from owner to owner again|Trace partial moves out of a struct > advrust#places
+After let a = String::from("bell");|1|interpret|1=Assigning is believed to share the text, as in many languages.
+Why can you still use a number|1|explain|1=Numbers are believed to live on the heap.
+When is a value cleaned up?|1|recall|2=Memory is believed to need a call that frees it.
+Which type is copied and not moved|1|recall|1=A text is believed to be copied because it looks like a simple value.
+A function takes a job in different|1|interpret|A plain parameter is believed to lend the value.
+A text changes its owner. Put the|1|interpret|The memory is believed to be freed when the first owner loses the text.
+The compiler refuses this program. Choose the line at|2|interpret|The use of the copy is taken for the mistake.
+A Rust variable of the given type|2|apply|Everything that is handed to a function is believed to move.|A type is Copy if copying its bits gives a second, independent value.
+The Rust compiler refuses this program. Choose the line at|2|interpret|The loop is believed to borrow the list.
+A Rust block makes `a`, `b` and|3|interpret|Values are believed to be dropped in the order in which they were made.|The call of `drop` comes first. The others follow at the end of the block.
+# borrowing|Borrowing and slices|lend|Try the two kinds of references in the experiment again|Explain when a loan really ends > rustc#borrows
+Which references to one value may|1|recall|1=One reader is believed to be harmless beside a writer.
+A reference to the first item of|2|explain|1=The rule is believed to fix the length of the list.
+What does `&mut` lend?|1|recall|2=Lending is confused with giving away.
+A function only reads a text. Which|2|judge|2=A reference to a String is believed to be the most general type.
+What does `&week[1..4]` hold when|1|interpret|1=The upper end of the range is included.
+The compiler refuses this program. Choose the line that|2|interpret|Reading the first item is taken for the mistake.
+A Rust program owns `let mut list|2|judge|Two references are believed to conflict even if their uses do not overlap.
+The Rust compiler refuses this program, because a reference|2|interpret|The mistake is looked for where the reference is used and not where it is made.
+In Rust, `&"harbor"[1..4]` is the|2|calculate|The length of a text is believed to count its letters.
+A Rust function is declared as|2|design|The function takes the list away from its caller, although it only reads it.
+# modeling|Structs, enums and matching|choice|Turn the arms of the match on and off again|Model a state machine whose wrong states cannot be written down > rust#practice
+What does a method with the parameter|2|explain|2=A method is believed to borrow the value in every case.
+What does a struct give to each|1|recall|3=Parts of a struct are believed to need lifetimes of their own.
+What does the type Option express?|1|recall|1=An optional value is taken for a setting.
+What does `None` say in an `Option<u8>`?|1|recall|1=A missing value is taken for zero.
+A match on Option<u8> has the arms|2|explain|1=The guard is believed to be the mistake itself.
+Why must a `match` cover every|1|explain|3=Every arm is believed to run.
+The value is an `Option<u8>`. Turn|2|apply|An arm with a condition is counted as covering its cases.
+Match the first parameter of a|1|recall|The method that consumes the value is confused with the one that changes it.
+The Rust expression `match n {|2|interpret|A later arm that also fits is chosen.
+A Rust struct for an order has|3|design|Several independent flags are kept, although only some combinations make sense.
+# collections|Collections and iterators|chains|Send the list through the chain again|Write an iterator of your own > advrust#callables
+A Vec of numbers has length 4 and|2|explain|1=A full list is believed to refuse new items.
+What does `queue.pop()` return|1|recall|2=An empty list is believed to stop the program.
+A chain ends with map(double) and|2|interpret|1=The chain is believed to change the list in place.
+What does `iter()` make?|1|recall|1=An iterator is taken for a copy of the list.
+The list starts as `["tandem"]`.|1|interpret|An insert at place 0 is believed to replace the first item.
+The items 25, 90, 40, 15 and 60|1|calculate|The value 40 is left out, although the filter includes it.
+The list is 25, 90, 40, 15, 60.|2|apply|The filter is believed to run over the whole list before `take` counts.
+In Rust, `square` gives the square|2|calculate|The filter is applied to the numbers and not to their squares.
+In a Rust chain over the items|3|interpret|Each stage is believed to finish the whole list before the next one starts.
+Match each task with the Rust iterator|1|recall|Reducing a list to one value is confused with keeping some of its items.
+A Rust program counts letters with|2|calculate|Inserting a key again is believed to reset its count.
+A Rust Vec starts as `[10, 20,|2|interpret|The later places are believed to stay the same after a removal.
+# errors|Error handling|faults|Follow a wrong input through the program again|Design the errors of a small library > rust#practice
+In a function that returns a Result,|2|explain|2=The question mark is believed to stop the program.
+What does `"ninety".parse::<u32>()`|1|recall|2=A failed conversion is believed to give zero.
+Should the program panic, or return|2|judge|Every error is believed to deserve a panic.
+A Rust function holds `Ok(a.parse::<i32>()?|2|interpret|The first conversion is believed to be skipped when the second fails.
+When does an ordinary Rust program|2|judge|All problems of a program are believed to be found when it is compiled.
+In Rust, `"12".parse::<i32>().unwrap_or(7)`|1|calculate|The replacement is used even if the conversion works.
+# generics|Traits, generics and lifetimes|traits|Compare the two ways to use a trait again|Work out which copies of a generic function are built > rustc#mono
+A list must hold circles and squares|2|apply|1=One generic parameter is believed to hold several types at once.
+What does the bound in `T: PartialOrd`|1|recall|1=A bound on comparison is taken for one on numbers.
+What does the lifetime in fn longer<'a>(a:|2|explain|1=An annotation is believed to lengthen a life.
+What does a lifetime describe?|1|recall|1=A lifetime is taken for the running time of the program.
+The Rust compiler refuses this generic|2|interpret|The missing bound is not noticed, because the function would work for numbers.
+Which implementations may you write|3|judge|Any trait is believed to be allowed for any type.|At least one of the two, the trait or the type, has to be your own.
+The Rust compiler refuses this function.|2|interpret|The annotation is believed to cover every reference in the function.
+Match each trait that Rust can|2|recall|Copying and cloning are taken for the same thing.
+# sharing|Smart pointers and threads|threads|Follow the two threads step by step again|Publish data with an atomic flag > advrust#atomics
+What happens to a value in an Rc|1|interpret|1=The first owner to go is believed to take the value along.
+Why does a struct that contains|2|explain|3=The box is believed to delete the value after use.
+Why must the closure given to thread::spawn|2|explain|2=The word move is believed to change the speed.
+What does a mutex guarantee?|1|recall|1=A lock is believed to fix the order of the threads.
+Which of these faults can still|2|judge|2=A deadlock is confused with a data race.
+Match each need with the type that|2|recall|`Rc` and `Arc` are exchanged.
+Which faults does safe Rust rule|2|judge|A deadlock is counted among the faults that the compiler finds.
+A text is held by `Rc` values.|1|calculate|The first owner is not counted.
+Two threads each add 1 to a counter|2|interpret|The step in which the old value is read is taken for the loss.
+A Rust program runs `let a = Rc::new(5);|2|calculate|A clone is believed to copy the value and to start a new count.
+A tree in Rust stores its children|3|interpret|The rules for references are believed to be given up inside a `RefCell`.
+The Rust compiler refuses this program, because a type|2|apply|Any shared pointer is believed to be allowed in a second thread.
+Four Rust threads each add 1 to|1|calculate|Some additions are believed to be lost in spite of the lock.
+Two Rust threads use the locks|3|judge|A program without data races is believed to be free of every fault of timing.
+# projects|Crates, modules and tests|crates|Look at the parts of the example project again|Read what the compiler does with a crate > rustc#route
+What does the edition in `Cargo.toml`|2|recall|3=The edition is confused with the system on which the program runs.
+Everything in a module is private|1|recall|Everything in a module is believed to be public.
+Match each name from a Rust project|1|recall|The file with wishes is confused with the file that records the exact versions.
+You have written `fn average(values:|2|design|A test is believed to need only a normal case.

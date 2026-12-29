@@ -1,0 +1,51 @@
+# rules|Rules and consequences|ripple|Follow one change through several steps again|Look for the gap in a known power > worlds#flaws
+Why can readers accept a dragon|2|explain|1=Belief is thought to depend on likeness to our own world.
+What gives a reader the impression|1|recall|1=Completeness is believed to need a description of everything.
+What does inner consistency mean|1|recall|1=Consistent is mistaken for realistic.
+You have added one strange|1|apply|1=More strange facts are believed to make a world richer.
+Crystals can store a spoken|2|interpret|1=The invention itself is taken for one of its effects.
+A world has cheap flying|2|apply|A late effect on society is put before its cause.
+In an invented city, any two|3|design|Only direct effects on travel are listed.
+Why does a power need limits|1|explain|2=Limits are believed to serve the reader’s memory.
+When may a magical power|2|judge|2=The strongest power is believed to be the most satisfying.
+In a fantasy story, salt|2|apply|A cost is mistaken for a weakness.
+Invent a power for a character|2|design|The limit is so mild that it never causes a scene.
+The heroes could have solved|2|judge|1=An explanation after the end is believed to be enough.
+In your story a wizard|3|judge|The repair is added after the event, where it looks like an excuse.
+# land|Land, weather and sky|land|Move the wind across the mountains again|Give a planet another year > worlds#sky
+Damp wind blows from the west|2|interpret|1=The rainy side is taken for the dry side.
+Which river on a fantasy map|2|interpret|2=A river that ends in a lake is believed to be impossible.
+How do rivers usually behave|1|recall|1=Rivers are believed to branch on their way down like trees.
+Damp wind meets a mountain|1|recall|The dry side is confused with the side of the wind.
+Trace the water from the sea|1|explain|Rain is believed to fall after the air has crossed the range.
+Which features on an invented|2|judge|Joining streams are believed to be an error.
+Damp wind blows from the left|1|interpret|The desert is drawn on the slope that faces the wind.
+A world has no axial tilt|1|explain|1=The tilt is mistaken for the turning of the planet.
+How far can you see|2|calculate|3=The square root is left out or replaced by a third.
+A person’s eyes are 1.7 m|2|calculate|The height is put into the rule without the square root.
+On an invented planet a year|2|calculate|Only the days are compared, and their length is ignored.
+A lookout wants to see|2|design|Twice the height is believed to give twice the distance.
+# supply|Distance and food|distance|Send news across a kingdom again|Feed a town from its own fields > worlds#bread
+News takes three weeks|2|explain|1=A ruler is believed to decide everywhere without delay.
+A message has to travel|1|calculate|The miles are divided by the days of a week.
+A revolt breaks out|2|calculate|The way of the messenger is forgotten.
+A caravan covers 30 km|2|calculate|The day of arrival is counted as a night on the road.
+Why did most people before|2|explain|1=The small towns are explained by a ban and not by the harvest.
+A person eats 500|1|calculate|1=Three zeros are lost in the multiplication.
+A town has 6,000|3|calculate|Every acre around the town is believed to be a field.|Find the pounds first, then the farmed acres.
+# society|People, names and history|people|Let three people judge one law again|Test a chronology for contradictions > worlds#past
+What makes an invented society|1|judge|1=A people is believed to need one common character.
+Why ask several people|1|explain|2=Disagreement is believed to need a villain.
+In an invented harbor town|2|design|The opponents of the law are described as simply bad.
+A map shows Orrun|2|interpret|1=Repeated endings are believed to be a lack of ideas.
+An atlas shows two regions|1|apply|The names are sorted by their first letters.
+What is odd about 3,000|1|judge|1=A long history is believed to need even more years.
+Your notes say|2|calculate|The age at the crowning is taken away from the year of death.
+The story takes place in the year 412|2|interpret|The note with the largest number is chosen without working out the birth.
+# telling|Telling and keeping records|telling|Bring a fact in through an action again|Start a world bible > worlds#record
+What is an information dump|1|recall|1=Any extra material in a book is called an information dump.
+In your world nobody may|2|design|A character explains the rule to somebody who knows it already.
+Which part is an explanation|1|interpret|A quiet action is taken for an explanation.
+What does canon mean|1|recall|1=Private plans are believed to bind the author.
+What is worldbuilder’s disease|1|recall|1=The disease is mistaken for a lack of planning.
+Match each term with its meaning|1|recall|The world bible is mistaken for what readers have seen.

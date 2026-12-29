@@ -1,0 +1,38 @@
+# metric|Lengths and areas from a metric|metric|Measure a path with a given metric again|Compare two metrics on the same disk
+In the half-plane with the metric (dx² + dy²)/y², how long|2|calculate|2=The ordinary length e² − 1 is given.
+In the half-plane with the metric (dx² + dy²)/y², the straight|1|calculate|The ordinary length 6 is given.
+In the half-plane with the metric (dx² + dy²)/y², the region|2|calculate|The element of area is taken to be dx dy/y, and the area seems infinite.|The element of area is the root of the determinant of the metric.
+On the unit sphere the metric|1|calculate|The formula 2πr of the flat plane is used.
+# geodesics|Connections and geodesics|geodesics|Follow Clairaut’s relation along a geodesic again|Find the geodesics of a cone
+Which two properties single out the Levi-Civita|1|recall|1=The connection is believed to be flat.
+An arrow is carried in parallel around a triangle|2|calculate|1=An arrow that is never turned is believed to return unchanged.
+Which curves are the geodesics of a round|1|recall|2=Circles of latitude are believed to be straight because they look level.
+On a surface of revolution, a geodesic|3|apply|2=The cosine is used in place of the sine of the angle to the meridian.
+The half-plane has the metric (dx² + dy²)/y². Which curve|2|interpret|The straight segment on the paper is taken for the shortest path.
+In the half-plane model of the hyperbolic plane, half circles|2|design|The center is placed below the middle of the segment from P to Q.
+In the half-plane model of the hyperbolic plane, the|2|calculate|The center is placed halfway between the two values of x.|The center has the same distance on paper from both points.
+The flat plane has the metric|2|calculate|The symbols are believed to vanish because the plane has no curvature.
+Explain why a geodesic that starts|3|explain|The set is believed to contain the geodesic only if it is a plane.
+# curvature|Curvature|curvature|Read the curvature from the size of small circles again|Find the sectional curvatures of a product
+Which surface in space has Gaussian curvature 0|1|judge|2=A saddle is believed to have curvature 0 because it bends up and down.
+How does the gap between two geodesics|2|recall|1=The formula for positive curvature is used.
+Sort these surfaces by the sign|1|apply|A cylinder is believed to be curved because it looks round.
+The surface z = x² +|2|calculate|The coefficients 1 and 3 are taken for the curvatures.
+A surface has the metric dr²|2|calculate|The minus sign in the formula is dropped.|Write the second derivative as a multiple of f.
+On a sphere of radius 2,|2|calculate|The distance π of the unit sphere is given.
+The unit sphere S⁴ has sectional|2|calculate|The vector itself is counted as a direction, which gives 4.
+# global|From curvature to global shape|global|Add up the curvature of a closed surface again|Use a lower bound for the curvature to bound the diameter
+What does the theorem of Hopf and Rinow|1|recall|3=Shortest geodesics are believed to be unique.
+Which Riemannian manifolds are complete|2|judge|A bounded piece of the plane is believed to be complete.
+A closed orientable surface has total Gaussian|2|calculate|1=The Euler characteristic −4 is halved without the 2 of the sphere.
+A geodesic triangle in the hyperbolic plane|1|calculate|The sum of the angles is given and not the missing part.
+A geodesic triangle on the unit sphere has two|2|design|The area is believed to equal the full sum of the angles.
+A regular hyperbolic octagon with K|3|calculate|The sum for a flat octagon is taken to be 8π.|A flat octagon has the angle sum 6π.
+A complete Riemannian manifold M of|3|explain|The bound is applied to M alone, which does not limit the number of loops.
+# spaces|Symmetric spaces and the Laplacian|laplacian|List the lowest eigenvalues on a sphere again|Compare the spectra of two flat tori
+What characterizes a Riemannian symmetric space|2|recall|2=Symmetric is confused with constant curvature.
+What are the eigenvalues of −Δ on a circle|1|recall|1=The wave numbers are given without being squared.
+On the unit sphere S² the|1|calculate|The eigenvalue l² of the circle is used.
+The hyperbolic plane has the Laplacian|2|calculate|The factor y² is left out, so yˢ does not seem to be an eigenfunction.
+On the flat torus ℝ²/(2πℤ)² the|2|calculate|Only positive m and n are counted.|In how many ways is 5 a sum of two squares, with signs and order?
+Match each symmetric space with a|2|apply|Spaces with the same dimension are exchanged without a look at the stabilizer.

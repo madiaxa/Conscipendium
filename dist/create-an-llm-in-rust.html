@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create an LLM in Rust · Conscipendium</title>
+<meta name="description" content="Write a small language model with only the Rust standard library, train it on a book and let it write.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/rustllm.js"></script><meta name="dateCreated" content="2026-12-25"><meta name="dateModified" content="2026-12-25T16:08:46Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="rustllm">
+<a href="#overview" class="skip">Skip to tutorial</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html#tutorials"><i data-icon="book"></i>All tutorials</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#tutorials">Tutorials</a><i data-icon="right"></i><a class="subjectLink" href="lessons.html#computer-science">Computer science</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save tutorial" title="Save tutorial"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share tutorial" title="Share tutorial"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Create an LLM in Rust</h1><div class="timing" data-minutes="60" data-words="7627">One or two evenings, with 5 to 20 minutes of training · 21 steps · 7,627 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="22" y="58" width="62" height="34" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/><rect x="92" y="58" width="50" height="34" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/><rect x="150" y="58" width="74" height="34" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/><rect x="232" y="58" width="50" height="34" rx="6" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/><path d="M34 75H72M104 75H130M162 75H212M244 75H270" stroke="var(--muted)" stroke-width="5"/><path d="M318 56C290 14 210 14 187 54M318 56C296 28 270 30 257 54M318 56C270 -10 90 -4 53 54" stroke="var(--neg)" stroke-width="2.5"/><rect x="292" y="58" width="58" height="34" rx="6" fill="var(--node)" stroke="var(--red)" stroke-width="3.5" stroke-dasharray="7 5"/><path d="M321 96V122" stroke="var(--red)" stroke-width="3"/><path d="M92 206H374" stroke="var(--ink)" stroke-width="3"/><rect x="110" y="188" width="36" height="17" fill="var(--soft)" stroke="var(--muted)" stroke-width="2"/><rect x="164" y="172" width="36" height="33" fill="var(--soft)" stroke="var(--muted)" stroke-width="2"/><rect x="218" y="194" width="36" height="11" fill="var(--soft)" stroke="var(--muted)" stroke-width="2"/><rect x="303" y="128" width="36" height="77" fill="var(--red)"/>
+</svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#computers-and-code">Computers and Code</a> / A language model · One page</span><a href="paths.html#rustllm">Show on its path</a><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav><details class="pathPrep"><summary>Background and review</summary><p><strong>Assumed knowledge</strong> · <a href="introduction-to-rust.html">Introduction to Rust</a></p><p><strong>Review a section</strong> · <a href="introduction-to-rust.html#slices">How do you look at part of a list?</a> · <a href="introduction-to-rust.html#chains">How do you work through a list without counting?</a> · <a href="introduction-to-rust.html#faults">What if something goes wrong?</a> · <a href="neural-networks.html#backprop">Backpropagation</a></p></details>
+<p class="lead">Type the start of a sentence, and a machine goes on writing. It has no grammar book and no list of facts. It has a pile of numbers and one habit: it guesses which piece of text comes next. In this tutorial you will write such a machine in Rust, train it on a book on your own computer and read what it writes.</p>
+<p class="note">You need functions, slices, <a class="termLink" title="Glossary · Closure" href="glossary-closure.html">closures</a> and Result from <a href="introduction-to-rust.html">Introduction to Rust</a>. The idea of a <a class="termLink" title="Glossary · Gradient" href="glossary-gradient.html">gradient</a> is recalled where you need it, and <a href="neural-networks.html">Neural Networks</a> teaches it from the beginning. The program uses only the standard library, so nothing is hidden in a package.</p>
+<div class="lab pad"><h3>Let a finished model write</h3><p class="guide">This small model was trained by the program below, on plays by Shakespeare. Give it a beginning. Will it answer a modern question, or turn it into a play?</p><label class="field">Beginning <input id="llmPrompt" type="text" style="flex:1 1 230px" maxlength="80" value="My lord, the king" autocomplete="off"></label><div id="llmHeatBox"></div><div class="run"><button type="button" class="primary" id="llmWrite">Write 60 pieces</button><button type="button" class="secondary" id="llmReset">Start again</button></div><div class="valueBox" id="llmText" role="status" style="white-space:pre-wrap"></div><p class="note">It has 167,936 numbers and runs in this page. Nothing you type leaves your device. The model you will build is more than five times as large.</p></div>
+<p>The machine that writes in a chat window is called a <strong><a class="termLink" title="Glossary · Language model" href="glossary-language-model.html">large language model</a></strong>, or LLM. Yours will have the same main parts. It will be large only by the standards of a laptop, with about 0.9 million adjustable numbers. The first GPT had 117 million, as <a href="gpt-1.html">the case study of GPT-1</a> tells. Your model will learn spelling, the layout of a play and a feeling for phrases. It will not learn facts, and it cannot answer questions. <a href="#beyond">What a large model adds</a> explains what would have to change.</p>
+<div class="facts"><div><strong>You will finish with</strong><p>A program of about 500 lines that learns from a text file and writes new text in its style.</p></div><div><strong>Have ready</strong><ul><li>A computer with 4 GB of free memory</li><li>Rust 1.85 or later</li><li>An editor and a terminal</li><li>A text of about a million characters, or the one used here</li></ul></div></div><div class="stepBar" id="stepBar"><span id="stepCount" role="status">21 steps</span><div class="stepTrackBar"><i id="stepFill"></i></div><a id="stepNext" href="#overview">Start</a><button type="button" id="stepClear">Clear ticks</button></div></section>
+<article>
+<section id="plan" data-name="How a guess becomes a sentence" data-group="Before you build"><h2>How a guess becomes a sentence</h2>
+<h3 class="step" id="step-follow-guess"><span class="stepNo"></span>Follow one guess from end to end</h3><label class="stepDone"><input type="checkbox" data-step="follow-guess" aria-label="Done · Follow one guess from end to end"> Done</label>
+<p>Read the words “the cat sat on the” and stop. You expect some words more than others. A language model does the same with numbers. It gives every piece of text it knows a share of 100%, draws one piece according to those shares and adds it to the text. Then it reads the longer text and guesses again.</p>
+<p>Training uses the same guess. The program hides the next piece of a real book, asks the model for its shares and looks up the share that the right piece received. If the share was small, the program changes the model’s numbers a little so that it would have been larger. It does that three million times.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="The parts of the program"><table><thead><tr><th>Part</th><th>What it does</th><th>Listing</th></tr></thead><tbody><tr><th>Tokenizer</th><td>Cuts text into pieces and gives each a number</td><td>2</td></tr><tr><th>Tape</th><td>Calculates, and remembers every step so that it can go backward</td><td>3, 4 and 6</td></tr><tr><th>Attention</th><td>Lets each place in the text look at earlier places</td><td>5</td></tr><tr><th>Model</th><td>Puts the parts in order</td><td>7</td></tr><tr><th>Training</th><td>Measures the error and corrects the numbers</td><td>8 and 9</td></tr><tr><th>Writer and file</th><td>Draws new text, and keeps the model on disk</td><td>10 and 11</td></tr></tbody></table></div>
+<div class="callout expect"><strong>Check</strong><p>You can say in one sentence what the model is asked to do. It gives each possible next piece a share, and everything else follows from that.</p></div>
+<h3 class="step" id="step-choose-size"><span class="stepNo"></span>Choose the size of your model</h3><label class="stepDone"><input type="checkbox" data-step="choose-size" aria-label="Done · Choose the size of your model"> Done</label>
+<p>Four settings decide how much the model can hold and how long you wait. The <strong>context</strong> is the number of pieces it can look back on. The <strong>width</strong> is the count of numbers that describe one piece while the model thinks about it. <strong>Blocks</strong> are rounds of thinking, one after another. The <strong>vocabulary</strong> is the number of different pieces, 512 on this page.</p>
+<p>Predict what doubling the width does to the size of the model. Then move that slider first.</p>
+<div class="lab pad"><h3>Size and waiting time</h3><div id="llmSize"></div><div class="valueBox" id="llmSizeRead" role="status"></div><p class="note">The time is scaled from one measured run of 3,000 steps, which took 334 seconds on four processor cores of a rented computer. Yours may be three times faster or slower.</p></div>
+<p>Doubling the width makes most of the matrices four times as large, because they have the width on both sides. Doubling the blocks only doubles them.</p>
+<div class="callout expect"><strong>Check</strong><p>Keep a width of 128, 4 blocks and a context of 64 for the first run. The box shows 925,696 numbers for them.</p></div>
+</section>
+<section id="setup" data-name="A project and a book" data-group="Prepare"><h2>A project and a book</h2>
+<h3 class="step" id="step-make-project"><span class="stepNo"></span>Create the project</h3><label class="stepDone"><input type="checkbox" data-step="make-project" aria-label="Done · Create the project"> Done</label>
+<p>If Rust is not on your computer yet, install it with <a href="https://rustup.rs/">rustup</a>. Then make an empty project.</p>
+<figure class="cmd sh"><figcaption><span>In a terminal, in the folder where you keep your projects</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo new --bin --edition 2024 tinylm
+cd tinylm</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Type <code>cargo run</code>. The starter program prints “Hello, world!”</p></div>
+<h3 class="step" id="step-get-book"><span class="stepNo"></span>Choose a book</h3><label class="stepDone"><input type="checkbox" data-step="get-book" aria-label="Done · Choose a book"> Done</label>
+<p>The model learns from one plain text file and will sound like it. This page uses 1.1 million characters of Shakespeare that <a href="https://github.com/karpathy/char-rnn">Andrej Karpathy</a> collected for a famous small experiment. Shakespeare died in 1616, so his plays are free to use.</p>
+<figure class="evidence" style="max-width:360px"><a href="assets/images/rustllm-folio.jpg"><img src="assets/images/rustllm-folio.jpg" width="960" height="1547" loading="lazy" alt="An old title page reads Mr. William Shakespeares Comedies, Histories and Tragedies above an engraved portrait of a man with a high forehead and a wide stiff collar."></a><figcaption>Title page of the first collected edition of the plays, London, 1623. The file for this program holds a later text with modern spelling. Portrait by Martin Droeshout, copy in the British Library, <a href="https://commons.wikimedia.org/wiki/File:Title_Page_-_Shakespeare_First_Folio_(1623),_title_page_-_BL.jpg">Wikimedia Commons</a>. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, reduced in size.</figcaption></figure>
+<figure class="cmd sh"><figcaption><span>In the folder tinylm</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>curl -o book.txt https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt</code></pre></figure>
+<p>You can use another text of about a million characters or more, in any language. Use your own writing, or a book whose <a href="copyright.html#duration">copyright has ended</a>. A model this small can repeat whole phrases from its book, so do not train it on private messages and then share it.</p>
+<div class="callout expect"><strong>Check</strong><p>The file book.txt is about 1.1 MB and begins with “First Citizen:”</p></div>
+<h3 class="step" id="step-first-listing"><span class="stepNo"></span>Write the settings</h3><label class="stepDone"><input type="checkbox" data-step="first-listing" aria-label="Done · Write the settings"> Done</label>
+<p>All the code goes into <code>src/main.rs</code>. Put each listing above the starter’s <code>main</code> function and leave that function at the bottom until <a href="#step-save-model">listing 11</a> replaces it. That way the program compiles after every step.</p>
+<p>The second half of this listing makes random numbers. It mixes the bits of a counter with shifts, and the same first number always gives the same sequence. <code>unit</code> returns a number from 0 up to 1. <code>bell</code> adds twelve of them, which gives numbers that cluster around zero.</p>
+<figure class="cmd file" id="listing-1"><figcaption><span>Listing 1 · src/main.rs · settings and chance</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use std::{env, error::Error, fs, thread, time::Instant};
+
+const VOCAB: usize = 512; // different tokens
+const CTX: usize = 64; // tokens the model can look back on
+const DIM: usize = 128; // numbers that describe one token
+const HEADS: usize = 4; // searches that run side by side
+const LAYERS: usize = 4; // blocks, one after another
+
+struct Rng(u64);
+impl Rng {
+    fn unit(&amp;mut self) -&gt; f32 {
+        self.0 ^= self.0 &lt;&lt; 13;
+        self.0 ^= self.0 &gt;&gt; 7;
+        self.0 ^= self.0 &lt;&lt; 17;
+        (self.0 &gt;&gt; 40) as f32 / 16_777_216.0
+    }
+    fn index(&amp;mut self, n: usize) -&gt; usize {
+        (self.unit() * n as f32) as usize
+    }
+    fn bell(&amp;mut self) -&gt; f32 {
+        (0..12).map(|_| self.unit()).sum::&lt;f32&gt;() - 6.0
+    }
+}</code></pre></figure>
+<div class="callout warn"><strong>Careful</strong><p>These random numbers are for experiments only. Never use them for passwords or keys.</p></div>
+<div class="callout expect"><strong>Check</strong><p>Run <code>cargo check</code>. It warns about code that is never used, because nothing calls it yet. It shows no errors.</p></div>
+</section>
+<section id="tokens" data-name="Text cut into pieces" data-group="Build the machine"><h2>Text cut into pieces</h2>
+<h3 class="step" id="step-write-tokenizer"><span class="stepNo"></span>Learn the pieces from the book</h3><label class="stepDone"><input type="checkbox" data-step="write-tokenizer" aria-label="Done · Learn the pieces from the book"> Done</label>
+<p>A model calculates, so it needs numbers in place of letters. A computer already stores text as bytes, numbers from 0 to 255. English letters take one byte each, and the letter é takes two. Feeding in single bytes would work, but the model would spend its short context on spelling.</p>
+<p>So the program looks for the pair of neighbors that is most common in the book, gives that pair a new number and replaces it everywhere. Then it looks again. In our book the first pair is the letter e with the space after it. The next is <em>th</em>. After 256 rounds some pieces are whole words, such as <em>know</em>. A piece with a number is called a <strong>token</strong>, and the method is <strong>byte pair encoding</strong>. <a href="https://aclanthology.org/P16-1162/">Sennrich, Haddow and Birch (2016)</a> took it from data compression to translation programs, and it is now the usual method of large language models.</p>
+<p>Predict how many pieces the word “kingdom” needs with all 256 rounds. Then set the rounds to zero and raise them slowly.</p>
+<div class="lab pad"><h3>Cut a sentence into tokens</h3><label class="field" style="margin:10px 0">Text <input id="llmCutText" type="text" style="flex:1 1 230px" maxlength="90" value="The king and the queen of this kingdom" autocomplete="off"></label><div id="llmCutVars"></div><div class="valueBox" id="llmCut" role="status"></div><p class="note">These are the real pairs that the program learned from the book. A dot marks a space. The word queen is less common there than king.</p></div>
+<figure class="cmd file" id="listing-2"><figcaption><span>Listing 2 · src/main.rs · tokenizer</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>type Pair = (u16, u16);
+
+fn merge(ids: &amp;[u16], pair: Pair, new: u16) -&gt; Vec&lt;u16&gt; {
+    let mut out = Vec::with_capacity(ids.len());
+    let mut i = 0;
+    while i &lt; ids.len() {
+        if i + 1 &lt; ids.len() &amp;&amp; (ids[i], ids[i + 1]) == pair {
+            out.push(new);
+            i += 2;
+        } else {
+            out.push(ids[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+fn learn_merges(text: &amp;[u8]) -&gt; Vec&lt;Pair&gt; {
+    let mut ids: Vec&lt;u16&gt; = text.iter().map(|&amp;b| b as u16).collect();
+    let mut merges = Vec::new();
+    for new in 256..VOCAB {
+        let mut counts = vec![0u32; VOCAB * VOCAB];
+        for w in ids.windows(2) {
+            counts[w[0] as usize * VOCAB + w[1] as usize] += 1;
+        }
+        let best = (0..counts.len()).max_by_key(|&amp;i| counts[i]).unwrap();
+        let pair = ((best / VOCAB) as u16, (best % VOCAB) as u16);
+        ids = merge(&amp;ids, pair, new as u16);
+        merges.push(pair);
+    }
+    merges
+}
+
+fn encode(text: &amp;[u8], merges: &amp;[Pair]) -&gt; Vec&lt;u16&gt; {
+    let mut ids: Vec&lt;u16&gt; = text.iter().map(|&amp;b| b as u16).collect();
+    for (i, &amp;pair) in merges.iter().enumerate() {
+        ids = merge(&amp;ids, pair, (256 + i) as u16);
+    }
+    ids
+}
+
+fn spell(id: u16, merges: &amp;[Pair]) -&gt; Vec&lt;u8&gt; {
+    if id &lt; 256 {
+        return vec![id as u8];
+    }
+    let (a, b) = merges[id as usize - 256];
+    [spell(a, merges), spell(b, merges)].concat()
+}
+
+fn decode(ids: &amp;[u16], merges: &amp;[Pair]) -&gt; String {
+    let bytes: Vec&lt;u8&gt; = ids.iter().flat_map(|&amp;id| spell(id, merges)).collect();
+    String::from_utf8_lossy(&amp;bytes).into_owned()
+}</code></pre></figure>
+<code>learn_merges</code> counts all pairs in one large table, with one place for each possible pair. <code>encode</code> repeats the learned replacements in the same order on any text. <code>spell</code> goes the other way. It splits a token into its two halves, and those into theirs, until only bytes are left.
+<div class="callout expect"><strong>Check</strong><p>Run <code>cargo check</code> again. There are still no errors, and <a href="#step-run-tests">a test further down</a> makes sure that cutting and joining gives back the same text.</p></div>
+<details><summary><span>The model never sees letters. Why might it struggle to say how many times the letter e stands in a word?</span></summary><p>It receives only the number of each piece. Nothing in the number 256 shows that this piece holds an e. It would have to learn the spelling of every piece from other clues in the text.</p></details>
+</section>
+<section id="tape" data-name="A calculation that remembers its way"><h2>A calculation that remembers its way</h2>
+<h3 class="step" id="step-write-tape"><span class="stepNo"></span>Set up the tape</h3><label class="stepDone"><input type="checkbox" data-step="write-tape" aria-label="Done · Set up the tape"> Done</label>
+<p>You will ask one question about every one of the 925,696 numbers: if this one grew a little, would the error grow or shrink, and how fast? The answer for one number is its <strong>gradient</strong>. Trying each number separately would take days. The chain rule gives all the answers in one trip backward through the calculation, if the program knows which steps it took.</p>
+<p>So every step is written onto a list, which we call the <strong>tape</strong>. An entry holds its result, the number of columns in it and the kind of step that made it. The entries refer to each other by their position in the list. There are only six kinds of steps, besides the starting numbers, which are called leaves.</p>
+<figure class="cmd file" id="listing-3"><figcaption><span>Listing 3 · src/main.rs · the tape and its helpers</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>enum Op {
+    Leaf,
+    Pick(usize, Vec&lt;usize&gt;),
+    Mul(usize, usize),
+    Add(usize, usize),
+    Relu(usize),
+    Norm(usize),
+    Attend([usize; 3], Vec&lt;f32&gt;),
+}
+
+struct Node {
+    cols: usize,
+    v: Vec&lt;f32&gt;,
+    op: Op,
+}
+
+struct Tape {
+    nodes: Vec&lt;Node&gt;,
+    grads: Vec&lt;Vec&lt;f32&gt;&gt;,
+}
+
+fn dot(a: &amp;[f32], b: &amp;[f32]) -&gt; f32 {
+    let mut lanes = [0.0; 8];
+    let (x, y) = (a.chunks_exact(8), b.chunks_exact(8));
+    let rest: f32 = x.remainder().iter().zip(y.remainder()).map(|(p, q)| p * q).sum();
+    for (p, q) in x.zip(y) {
+        for i in 0..8 {
+            lanes[i] += p[i] * q[i];
+        }
+    }
+    lanes.iter().sum::&lt;f32&gt;() + rest
+}
+
+fn add_scaled(to: &amp;mut [f32], from: &amp;[f32], by: f32) {
+    for (t, f) in to.iter_mut().zip(from) {
+        *t += by * f;
+    }
+}
+
+fn softmax(z: &amp;mut [f32]) {
+    let top = z.iter().copied().fold(f32::NEG_INFINITY, f32::max);
+    let mut sum = 0.0;
+    for v in z.iter_mut() {
+        *v = (*v - top).exp();
+        sum += *v;
+    }
+    for v in z {
+        *v /= sum;
+    }
+}</code></pre></figure>
+<code>dot</code> multiplies two rows number by number and adds the products. It keeps eight running sums, because the processor can then do eight multiplications at once. <code>softmax</code> turns any row of scores into shares that are positive and add up to one. A score that is larger by one gets 2.7 times the share.
+<div class="callout expect"><strong>Check</strong><p>Work one <a class="termLink" title="Glossary · Softmax" href="glossary-softmax.html">softmax</a> by hand. Two equal scores give one half each. Now raise one of them by a very large amount. Its share goes toward 1 and never passes it.</p></div>
+<h3 class="step" id="step-write-steps"><span class="stepNo"></span>Write the simple steps</h3><label class="stepDone"><input type="checkbox" data-step="write-steps" aria-label="Done · Write the simple steps"> Done</label>
+<ul><li><strong>pick</strong> takes rows from a table. This is how the number of a token becomes a row of 128 values.</li><li><strong>mul</strong> multiplies by a matrix. Each output is a weighted sum of all inputs, and the weights are what the model learns.</li><li><strong>add</strong> adds two tables of the same size.</li><li><strong>relu</strong> replaces negative values by zero. Without such a bend, any number of matrices in a row would do no more than a single one.</li><li><strong>norm</strong> divides a row by its typical size, so that values neither explode nor fade on their way through many blocks. This short form is called <a href="https://arxiv.org/pdf/1910.07467">RMSNorm (Zhang and Sennrich, 2019)</a>. The original also learns a factor for each column, which we leave out.</li></ul>
+<figure class="cmd file" id="listing-4"><figcaption><span>Listing 4 · src/main.rs · five simple steps</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>impl Tape {
+    fn push(&amp;mut self, cols: usize, v: Vec&lt;f32&gt;, op: Op) -&gt; usize {
+        self.grads.push(vec![0.0; v.len()]);
+        self.nodes.push(Node { cols, v, op });
+        self.nodes.len() - 1
+    }
+    fn pick(&amp;mut self, table: usize, rows: Vec&lt;usize&gt;) -&gt; usize {
+        let t = &amp;self.nodes[table];
+        let v = rows.iter().flat_map(|r| &amp;t.v[r * t.cols..(r + 1) * t.cols]).copied().collect();
+        self.push(t.cols, v, Op::Pick(table, rows))
+    }
+    fn mul(&amp;mut self, a: usize, b: usize) -&gt; usize {
+        let (x, w) = (&amp;self.nodes[a], &amp;self.nodes[b]);
+        let mut v = vec![0.0; x.v.len() / x.cols * w.cols];
+        for (row, out) in x.v.chunks(x.cols).zip(v.chunks_mut(w.cols)) {
+            for (&amp;s, line) in row.iter().zip(w.v.chunks(w.cols)) {
+                add_scaled(out, line, s);
+            }
+        }
+        self.push(w.cols, v, Op::Mul(a, b))
+    }
+    fn add(&amp;mut self, a: usize, b: usize) -&gt; usize {
+        let v = self.nodes[a].v.iter().zip(&amp;self.nodes[b].v).map(|(x, y)| x + y).collect();
+        self.push(self.nodes[a].cols, v, Op::Add(a, b))
+    }
+    fn relu(&amp;mut self, a: usize) -&gt; usize {
+        let v = self.nodes[a].v.iter().map(|x| x.max(0.0)).collect();
+        self.push(self.nodes[a].cols, v, Op::Relu(a))
+    }
+    fn norm(&amp;mut self, a: usize) -&gt; usize {
+        let cols = self.nodes[a].cols;
+        let mut v = self.nodes[a].v.clone();
+        for row in v.chunks_mut(cols) {
+            let size = rms(row);
+            row.iter_mut().for_each(|x| *x /= size);
+        }
+        self.push(cols, v, Op::Norm(a))
+    }
+}
+
+fn rms(row: &amp;[f32]) -&gt; f32 {
+    (dot(row, row) / row.len() as f32 + 1e-6).sqrt()
+}</code></pre></figure>
+<p>In <code>mul</code>, look at the order of the loops. The program runs along whole rows of the matrix, and neighbors in a row are neighbors in memory. Running down the columns would give the same result several times more slowly.</p>
+<div class="callout expect"><strong>Check</strong><p>The code compiles. If the <a class="termLink" title="Glossary · Compiler" href="glossary-compiler.html">compiler</a> says that a value is borrowed, check that <code>push</code> stands outside the block that reads <code>self.nodes</code>.</p></div>
+</section>
+<section id="attention" data-name="Attention"><h2>Attention</h2>
+<h3 class="step" id="step-write-attention"><span class="stepNo"></span>Let every place look back</h3><label class="stepDone"><input type="checkbox" data-step="write-attention" aria-label="Done · Let every place look back"> Done</label>
+<p>“Romeo drew his sword and gave it to …” To guess what follows, the place at the end needs to know what <em>it</em> is and who stands nearby. So far, each place knows only its own token. In <strong>attention</strong> it collects information from the places before it.</p>
+<p>Each place makes three short rows of numbers out of what it holds. The <strong>query</strong> says what it is looking for. The <strong>key</strong> says what it offers to others. The <strong>value</strong> is what it hands over if somebody asks. The program compares the query of one place with the key of each earlier place, using <code>dot</code>. A good match gives a high score. Softmax turns the scores into shares, and the place receives a mixture of the values in those shares.</p>
+<ul><li>A place may look at itself and at earlier places, never at later ones. Otherwise the model could read the answer in training and would learn nothing. In the listing, the slice that ends at <code>t + 1</code> takes care of it.</li><li>Four searches run side by side, each on its own quarter of the numbers. They are called <strong>heads</strong>. One may follow the speaker of a line while another watches the last few letters.</li><li>Dividing by the root of the length keeps the scores moderate. With very large scores, softmax would give everything to one place and learning would stall.</li></ul>
+<p>This design comes from <a href="https://arxiv.org/abs/1706.03762">Vaswani and others (2017)</a>, who called a network built on it a <strong>transformer</strong>. The T in GPT stands for it.</p>
+<figure class="cmd file" id="listing-5"><figcaption><span>Listing 5 · src/main.rs · attention</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>impl Tape {
+    fn attend(&amp;mut self, q: usize, k: usize, v: usize) -&gt; usize {
+        let (qs, ks, vs) = (&amp;self.nodes[q].v, &amp;self.nodes[k].v, &amp;self.nodes[v].v);
+        let (n, d) = (qs.len() / DIM, DIM / HEADS);
+        let mut out = vec![0.0; n * DIM];
+        let mut shares = vec![0.0; HEADS * n * n];
+        for h in 0..HEADS {
+            let part = |t: usize| t * DIM + h * d..t * DIM + (h + 1) * d;
+            for t in 0..n {
+                let start = (h * n + t) * n;
+                let p = &amp;mut shares[start..start + t + 1];
+                for (s, score) in p.iter_mut().enumerate() {
+                    *score = dot(&amp;qs[part(t)], &amp;ks[part(s)]) / (d as f32).sqrt();
+                }
+                softmax(p);
+                for (s, &amp;share) in p.iter().enumerate() {
+                    add_scaled(&amp;mut out[part(t)], &amp;vs[part(s)], share);
+                }
+            }
+        }
+        self.push(DIM, out, Op::Attend([q, k, v], shares))
+    }
+}</code></pre></figure>
+<p>Now look inside the finished small model. Before you change the head, guess which earlier pieces the last one will look at.</p>
+<div class="lab pad"><h3>See what the last place looks at</h3><div class="grid2" id="llmLookVars"></div><div class="valueBox" id="llmLook" role="status"></div><p class="note">The frame around a piece is thicker the more attention it gets, and its share stands below it. The model has two blocks with four heads each. Shares show where information comes from. They do not explain on their own why the model made a guess.</p></div>
+<details><summary><span>A context of 64 tokens needs 64 rows of shares, one for each place. What happens to that work when the context doubles?</span></summary><p>There are twice as many places, and each can look at up to twice as many earlier ones. So the comparisons grow about four times. This is one reason why long contexts are expensive.</p></details>
+</section>
+<section id="learn" data-name="The way back and the model"><h2>The way back and the model</h2>
+<h3 class="step" id="step-write-backward"><span class="stepNo"></span>Find the gradient of every number</h3><label class="stepDone"><input type="checkbox" data-step="write-backward" aria-label="Done · Find the gradient of every number"> Done</label>
+<p>First, <code>loss</code> measures how wrong the model was. It takes the share p of the right token and computes −ln p, called the <strong>loss</strong>. A share of 1 costs nothing. A share of one half costs 0.69. A model that knows nothing gives each of the 512 tokens the same share, and then the loss is ln 512, which is 6.24. Remember that number, because your training will start with it.</p>
+<p>The gradient of the loss with respect to the scores is short: the share the model gave, minus one for the right token and minus zero for all others. From there, <code>backward</code> reads the tape from its end to its beginning. Each step takes the gradient of its result and hands the matching part to its inputs.</p>
+<ul><li>An <strong>add</strong> passes the same gradient to both inputs.</li><li>A <strong>relu</strong> passes it on where the value was positive and stops it elsewhere.</li><li>A <strong>mul</strong> sends each input the gradient times the matrix, and sends the matrix the gradient times the input.</li><li><strong>Attention</strong> credits the values by their shares. It also changes the scores. Looking at a place should become more likely if that place pulled the result in a better direction than the average place did.</li></ul>
+<figure class="cmd file" id="listing-6"><figcaption><span>Listing 6 · src/main.rs · the way back</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>impl Tape {
+    // Average surprise in one passage. It also starts the backward pass.
+    fn loss(&amp;mut self, scores: usize, next: &amp;[u16]) -&gt; f32 {
+        let mut total = 0.0;
+        let n = next.len() as f32;
+        let rows = self.nodes[scores].v.chunks(VOCAB);
+        for ((z, g), &amp;right) in rows.zip(self.grads[scores].chunks_mut(VOCAB)).zip(next) {
+            g.copy_from_slice(z);
+            softmax(g);
+            total -= g[right as usize].max(1e-30).ln();
+            g[right as usize] -= 1.0;
+            g.iter_mut().for_each(|x| *x /= n);
+        }
+        total / n
+    }
+
+    fn backward(&amp;mut self) {
+        let (nodes, grads) = (&amp;self.nodes, &amp;mut self.grads);
+        for (i, node) in nodes.iter().enumerate().rev() {
+            if matches!(node.op, Op::Leaf) {
+                continue;
+            }
+            let g = std::mem::take(&amp;mut grads[i]);
+            let cols = node.cols;
+            match &amp;node.op {
+                Op::Leaf =&gt; {}
+                Op::Pick(table, rows) =&gt; {
+                    for (r, line) in rows.iter().zip(g.chunks(cols)) {
+                        add_scaled(&amp;mut grads[*table][r * cols..(r + 1) * cols], line, 1.0);
+                    }
+                }
+                Op::Add(a, b) =&gt; {
+                    add_scaled(&amp;mut grads[*a], &amp;g, 1.0);
+                    add_scaled(&amp;mut grads[*b], &amp;g, 1.0);
+                }
+                Op::Relu(a) =&gt; {
+                    for ((d, x), g) in grads[*a].iter_mut().zip(&amp;nodes[*a].v).zip(&amp;g) {
+                        if *x &gt; 0.0 {
+                            *d += g;
+                        }
+                    }
+                }
+                Op::Norm(a) =&gt; {
+                    let rows = nodes[*a].v.chunks(cols).zip(node.v.chunks(cols));
+                    let slopes = grads[*a].chunks_mut(cols).zip(g.chunks(cols));
+                    for ((x, y), (d, g)) in rows.zip(slopes) {
+                        let size = rms(x);
+                        add_scaled(d, g, 1.0 / size);
+                        add_scaled(d, y, -dot(y, g) / cols as f32 / size);
+                    }
+                }
+                Op::Mul(a, b) =&gt; {
+                    let (x, w) = (&amp;nodes[*a], &amp;nodes[*b]);
+                    for (r, line) in g.chunks(cols).enumerate() {
+                        for j in 0..x.cols {
+                            let (at, span) = (r * x.cols + j, j * cols..(j + 1) * cols);
+                            grads[*a][at] += dot(line, &amp;w.v[span.clone()]);
+                            add_scaled(&amp;mut grads[*b][span], line, x.v[at]);
+                        }
+                    }
+                }
+                Op::Attend([q, k, v], shares) =&gt; {
+                    let (n, d) = (g.len() / DIM, DIM / HEADS);
+                    let scale = 1.0 / (d as f32).sqrt();
+                    for h in 0..HEADS {
+                        let part = |t: usize| t * DIM + h * d..t * DIM + (h + 1) * d;
+                        for t in 0..n {
+                            let p = &amp;shares[(h * n + t) * n..][..t + 1];
+                            let pull: Vec&lt;f32&gt; =
+                                (0..=t).map(|s| dot(&amp;g[part(t)], &amp;nodes[*v].v[part(s)])).collect();
+                            let mean = dot(p, &amp;pull);
+                            for s in 0..=t {
+                                add_scaled(&amp;mut grads[*v][part(s)], &amp;g[part(t)], p[s]);
+                                let e = p[s] * (pull[s] - mean) * scale;
+                                add_scaled(&amp;mut grads[*q][part(t)], &amp;nodes[*k].v[part(s)], e);
+                                add_scaled(&amp;mut grads[*k][part(s)], &amp;nodes[*q].v[part(t)], e);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}</code></pre></figure>
+<p>You do not have to trust this listing. <a href="#step-run-tests">The tests</a> move each matrix a tiny distance and compare the real change of the loss with the calculated one.</p>
+<div class="callout expect"><strong>Check</strong><p>The code compiles, and every kind of step in <code>enum Op</code> has a branch in <code>backward</code>. The compiler refuses to continue if you forget one.</p></div>
+<h3 class="step" id="step-write-model"><span class="stepNo"></span>Put the parts together</h3><label class="stepDone"><input type="checkbox" data-step="write-model" aria-label="Done · Put the parts together"> Done</label>
+<p>A token alone does not say where it stands, so the model has two tables. One holds a row for each token and the other a row for each place. Their sum enters the first block.</p>
+<p>Every block does two things. Attention gathers information from other places. Then two matrices with a relu between them work on each place by itself, with four times the width in the middle. In both cases the result is <em>added</em> to what was there. The original stays available, and the gradient has a short way back. At the end one more matrix gives a score to each of the 512 tokens.</p>
+<figure class="cmd file" id="listing-7"><figcaption><span>Listing 7 · src/main.rs · the model</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>struct Model {
+    merges: Vec&lt;Pair&gt;,
+    w: Vec&lt;Vec&lt;f32&gt;&gt;,
+}
+
+// Columns of every matrix, in order: tokens, places, six for each block, scores.
+fn shapes() -&gt; Vec&lt;(usize, usize)&gt; {
+    let mut all = vec![(VOCAB, DIM), (CTX, DIM)];
+    for _ in 0..LAYERS {
+        all.extend([(DIM, DIM); 4]);
+        all.extend([(DIM, 4 * DIM), (4 * DIM, DIM)]);
+    }
+    all.push((DIM, VOCAB));
+    all
+}
+
+impl Model {
+    fn new(merges: Vec&lt;Pair&gt;, rng: &amp;mut Rng) -&gt; Self {
+        let size = 1.0 / (DIM as f32).sqrt();
+        let last = shapes().len() - 1;
+        let w = shapes().into_iter().enumerate().map(|(i, (rows, cols))| {
+            let quiet = i == last || (i &gt;= 2 &amp;&amp; matches!((i - 2) % 6, 3 | 5));
+            (0..rows * cols).map(|_| if quiet { 0.0 } else { size * rng.bell() }).collect()
+        });
+        Model { w: w.collect(), merges }
+    }
+
+    fn tape(&amp;self) -&gt; Tape {
+        let mut tape = Tape { nodes: vec![], grads: vec![] };
+        for (w, (_, cols)) in self.w.iter().zip(shapes()) {
+            tape.push(cols, w.clone(), Op::Leaf);
+        }
+        tape
+    }
+}
+
+fn forward(t: &amp;mut Tape, ids: &amp;[u16]) -&gt; usize {
+    let tokens = t.pick(0, ids.iter().map(|&amp;i| i as usize).collect());
+    let places = t.pick(1, (0..ids.len()).collect());
+    let mut x = t.add(tokens, places);
+    for block in 0..LAYERS {
+        let w = 2 + 6 * block;
+        let y = t.norm(x);
+        let (q, k, v) = (t.mul(y, w), t.mul(y, w + 1), t.mul(y, w + 2));
+        let seen = t.attend(q, k, v);
+        let seen = t.mul(seen, w + 3);
+        x = t.add(x, seen);
+        let y = t.norm(x);
+        let wide = t.mul(y, w + 4);
+        let bent = t.relu(wide);
+        let thought = t.mul(bent, w + 5);
+        x = t.add(x, thought);
+    }
+    let y = t.norm(x);
+    t.mul(y, 2 + 6 * LAYERS)
+}</code></pre></figure>
+<p>The matrices that write into the sum start at zero. At first, then, every block does nothing and all scores are equal. The other matrices start with small random numbers, since equal ones would all learn the same thing.</p>
+<div class="callout expect"><strong>Check</strong><p>Count the numbers for a width of 128. The token table and the scores have 65,536 each and the places 8,192. Every block has 196,608, and there are four. Together that is 925,696.</p></div>
+</section>
+<section id="train" data-name="Training" data-group="Teach it"><h2>Training</h2>
+<h3 class="step" id="step-write-study"><span class="stepNo"></span>Read several passages at once</h3><label class="stepDone"><input type="checkbox" data-step="write-study" aria-label="Done · Read several passages at once"> Done</label>
+<p>One passage gives a poor hint about the whole book, so the program reads 16 passages before each correction and takes the average. The passages do not depend on each other, so each processor core can work on some of them. <code>thread::scope</code> guarantees that all threads finish before the function returns, so they may borrow the model without copying it.</p>
+<figure class="cmd file" id="listing-8"><figcaption><span>Listing 8 · src/main.rs · loss and gradients of a batch</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>const BATCH: usize = 16; // passages read before each correction
+const RATE: f32 = 2e-3; // size of the largest corrections
+
+// Loss and gradients, averaged over the passages that begin at these places.
+fn study(model: &amp;Model, text: &amp;[u16], starts: &amp;[usize]) -&gt; (f32, Vec&lt;Vec&lt;f32&gt;&gt;) {
+    let workers = thread::available_parallelism().map_or(1, |n| n.get()).min(starts.len());
+    let share = starts.len().div_ceil(workers);
+    let parts: Vec&lt;(f32, Vec&lt;Vec&lt;f32&gt;&gt;)&gt; = thread::scope(|scope| {
+        let jobs: Vec&lt;_&gt; = starts
+            .chunks(share)
+            .map(|mine| {
+                scope.spawn(move || {
+                    let mut tape = model.tape();
+                    let mut sum = 0.0;
+                    for &amp;s in mine {
+                        let scores = forward(&amp;mut tape, &amp;text[s..s + CTX]);
+                        sum += tape.loss(scores, &amp;text[s + 1..s + CTX + 1]);
+                    }
+                    tape.backward();
+                    tape.grads.truncate(model.w.len());
+                    (sum, tape.grads)
+                })
+            })
+            .collect();
+        jobs.into_iter().map(|j| j.join().unwrap()).collect()
+    });
+    let n = starts.len() as f32;
+    let mut total = 0.0;
+    let mut grads: Vec&lt;Vec&lt;f32&gt;&gt; = model.w.iter().map(|w| vec![0.0; w.len()]).collect();
+    for (loss, part) in parts {
+        total += loss / n;
+        for (to, from) in grads.iter_mut().zip(&amp;part) {
+            add_scaled(to, from, 1.0 / n);
+        }
+    }
+    (total, grads)
+}
+
+fn check(model: &amp;Model, text: &amp;[u16]) -&gt; f32 {
+    let mut sum = 0.0;
+    for i in 0..40 {
+        let s = i * (text.len() - CTX - 1) / 40;
+        let mut tape = model.tape();
+        let scores = forward(&amp;mut tape, &amp;text[s..s + CTX]);
+        sum += tape.loss(scores, &amp;text[s + 1..s + CTX + 1]);
+    }
+    sum / 40.0
+}</code></pre></figure>
+<code>check</code> measures the loss on 40 passages and changes nothing. We will use it on a part of the book that the model never trains on.
+<div class="callout expect"><strong>Check</strong><p>The code compiles. If the compiler says that something does not live long enough, compare the two uses of <code>move</code> with the listing.</p></div>
+<h3 class="step" id="step-write-training"><span class="stepNo"></span>Correct the numbers</h3><label class="stepDone"><input type="checkbox" data-step="write-training" aria-label="Done · Correct the numbers"> Done</label>
+<p>The simplest rule would be to move each number against its gradient. The rule here, called <strong>Adam</strong>, adds two memories for each number. One holds the average direction of recent gradients, so that chance errors cancel. The other holds their typical size, so that a number with small gradients still moves at a useful pace. The corrections by <code>a</code> and <code>b</code> make up for the fact that both memories start at zero. <a href="https://arxiv.org/pdf/1412.6980">Kingma and Ba (2014)</a> give the full method. We forget old sizes a little faster than they suggest, with 0.99 in place of 0.999.</p>
+<p>The <strong>rate</strong> decides how large a correction may be. It grows during the first 100 steps, while the memories fill, and then sinks slowly to a tenth.</p>
+<figure class="cmd file" id="listing-9"><figcaption><span>Listing 9 · src/main.rs · training</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn train(model: &amp;mut Model, text: &amp;[u16], steps: usize, rng: &amp;mut Rng) {
+    let (book, held_out) = text.split_at(text.len() * 9 / 10);
+    let zeros: Vec&lt;Vec&lt;f32&gt;&gt; = model.w.iter().map(|w| vec![0.0; w.len()]).collect();
+    let (mut drift, mut spread) = (zeros.clone(), zeros);
+    let clock = Instant::now();
+    let mut recent = 0.0;
+    for step in 1..=steps {
+        let starts: Vec&lt;usize&gt; = (0..BATCH).map(|_| rng.index(book.len() - CTX - 1)).collect();
+        let (loss, grads) = study(model, book, &amp;starts);
+        recent = if step == 1 { loss } else { 0.95 * recent + 0.05 * loss };
+        let warm = (step as f32 / 100.0).min(1.0);
+        let done = step as f32 / steps as f32;
+        let rate = RATE * warm * (0.55 + 0.45 * (done * std::f32::consts::PI).cos());
+        let (a, b) = (1.0 - 0.9f32.powi(step as i32), 1.0 - 0.99f32.powi(step as i32));
+        for (i, g) in grads.iter().enumerate() {
+            for j in 0..g.len() {
+                drift[i][j] = 0.9 * drift[i][j] + 0.1 * g[j];
+                spread[i][j] = 0.99 * spread[i][j] + 0.01 * g[j] * g[j];
+                model.w[i][j] -= rate * drift[i][j] / a / ((spread[i][j] / b).sqrt() + 1e-8);
+            }
+        }
+        if step == 1 || step % 250 == 0 || step == steps {
+            let time = clock.elapsed().as_secs();
+            let fresh = check(model, held_out);
+            println!(&quot;step {step:5}  book {recent:.3}  held out {fresh:.3}  {time} s&quot;);
+        }
+    }
+}</code></pre></figure>
+<p>The first line splits the book. The model studies 90% of it. The last tenth is <strong>held out</strong>. A student who has seen the exam in advance proves nothing, and the same is true of a model.</p>
+<div class="callout expect"><strong>Check</strong><p>The code compiles, and you can say why the last tenth is kept back.</p></div>
+</section>
+<section id="write" data-name="Writing and saving"><h2>Writing and saving</h2>
+<h3 class="step" id="step-write-writer"><span class="stepNo"></span>Draw the next token</h3><label class="stepDone"><input type="checkbox" data-step="write-writer" aria-label="Done · Draw the next token"> Done</label>
+<p>The model reads at most the last 64 tokens, and only the scores of the last place matter. Before softmax, the scores are divided by a number that is usually called the <strong>temperature</strong>. The program calls it <code>heat</code>. Below 1 it stretches the differences, so the favorite wins more often. Above 1 it shrinks them, so unlikely tokens get a chance.</p>
+<p>Look at the shares after “My lord, the king”. Which will change more when you lower the temperature, the share of the first token or that of the eighth?</p>
+<div class="lab pad"><h3>Change the temperature</h3><div id="llmHeatVars"></div><div id="llmBars"></div><div class="valueBox" id="llmBarsRead" role="status"></div></div>
+<figure class="cmd file" id="listing-10"><figcaption><span>Listing 10 · src/main.rs · the writer</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn write(model: &amp;Model, prompt: &amp;str, count: usize, heat: f32, rng: &amp;mut Rng) -&gt; String {
+    let mut ids = encode(prompt.as_bytes(), &amp;model.merges);
+    for _ in 0..count {
+        let mut tape = model.tape();
+        let scores = forward(&amp;mut tape, &amp;ids[ids.len().saturating_sub(CTX)..]);
+        let all = &amp;tape.nodes[scores].v;
+        let mut p: Vec&lt;f32&gt; = all[all.len() - VOCAB..].iter().map(|z| z / heat).collect();
+        softmax(&amp;mut p);
+        let mut left = rng.unit();
+        let next = p.iter().position(|share| {
+            left -= share;
+            left &lt; 0.0
+        });
+        ids.push(next.unwrap_or(VOCAB - 1) as u16);
+    }
+    decode(&amp;ids, &amp;model.merges)
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>The code compiles. The program draws a number between 0 and 1 and walks along the shares until it is used up. A token with a share of 30% is chosen in 30 of 100 cases.</p></div>
+<h3 class="step" id="step-save-model"><span class="stepNo"></span>Save, load and start</h3><label class="stepDone"><input type="checkbox" data-step="save-model" aria-label="Done · Save, load and start"> Done</label>
+<p>The file <code>model.bin</code> holds the five settings, the 256 pairs and all the numbers. <code>load</code> refuses a file with other settings, since its numbers would land in the wrong places. Now delete the starter’s <code>main</code> function and put this listing in its place.</p>
+<div class="callout warn"><strong>Careful</strong><p>Each training run replaces model.bin in the folder where you start it. Copy a model that you like to another name first.</p></div>
+<figure class="cmd file" id="listing-11"><figcaption><span>Listing 11 · src/main.rs · file and commands</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn save(model: &amp;Model, path: &amp;str) -&gt; std::io::Result&lt;()&gt; {
+    let mut bytes = Vec::new();
+    for size in [VOCAB, CTX, DIM, HEADS, LAYERS] {
+        bytes.extend((size as u32).to_le_bytes());
+    }
+    for (a, b) in &amp;model.merges {
+        bytes.extend(a.to_le_bytes());
+        bytes.extend(b.to_le_bytes());
+    }
+    for x in model.w.iter().flatten() {
+        bytes.extend(x.to_le_bytes());
+    }
+    fs::write(path, bytes)
+}
+
+fn load(path: &amp;str) -&gt; Result&lt;Model, Box&lt;dyn Error&gt;&gt; {
+    let bytes = fs::read(path)?;
+    let numbers: usize = shapes().iter().map(|(r, c)| r * c).sum();
+    let sizes = [VOCAB, CTX, DIM, HEADS, LAYERS].map(|s| (s as u32).to_le_bytes()).concat();
+    if !bytes.starts_with(&amp;sizes) || bytes.len() != 20 + 4 * (VOCAB - 256) + 4 * numbers {
+        return Err(&quot;model.bin was made with other settings. Train again.&quot;.into());
+    }
+    let (merges, weights) = bytes[20..].split_at(4 * (VOCAB - 256));
+    let short = |b: &amp;[u8]| u16::from_le_bytes([b[0], b[1]]);
+    let merges = merges.chunks(4).map(|b| (short(b), short(&amp;b[2..]))).collect();
+    let mut all = weights.chunks(4).map(|b| f32::from_le_bytes([b[0], b[1], b[2], b[3]]));
+    let w = shapes().iter().map(|(r, c)| all.by_ref().take(r * c).collect()).collect();
+    Ok(Model { merges, w })
+}
+
+fn main() -&gt; Result&lt;(), Box&lt;dyn Error&gt;&gt; {
+    let args: Vec&lt;String&gt; = env::args().skip(1).collect();
+    let args: Vec&lt;&amp;str&gt; = args.iter().map(String::as_str).collect();
+    match args[..] {
+        [&quot;train&quot;, path, steps] =&gt; {
+            let text = fs::read(path)?;
+            let mut rng = Rng(2027);
+            let mut model = Model::new(learn_merges(&amp;text), &amp;mut rng);
+            let ids = encode(&amp;text, &amp;model.merges);
+            if ids.len() &lt; 20 * CTX {
+                return Err(&quot;This text is too short. Use a whole book.&quot;.into());
+            }
+            let numbers: usize = model.w.iter().map(Vec::len).sum();
+            println!(&quot;{} bytes became {} tokens.&quot;, text.len(), ids.len());
+            println!(&quot;The model has {numbers} numbers.&quot;);
+            train(&amp;mut model, &amp;ids, steps.parse()?, &amp;mut rng);
+            save(&amp;model, &quot;model.bin&quot;)?;
+        }
+        [&quot;write&quot;, prompt, heat] if !prompt.is_empty() =&gt; {
+            let heat = heat.parse::&lt;f32&gt;()?.max(0.01);
+            let seed = std::time::UNIX_EPOCH.elapsed()?.as_nanos() as u64 | 1;
+            println!(&quot;{}&quot;, write(&amp;load(&quot;model.bin&quot;)?, prompt, 200, heat, &amp;mut Rng(seed)));
+        }
+        _ =&gt; println!(&quot;Use: train book.txt 3000   or   write \&quot;To be\&quot; 0.8&quot;),
+    }
+    Ok(())
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Run <code>cargo run --release</code>. It prints a line that begins with “Use:”</p></div>
+<h3 class="step" id="step-run-tests"><span class="stepNo"></span>Test it before you wait</h3><label class="stepDone"><input type="checkbox" data-step="run-tests" aria-label="Done · Test it before you wait"> Done</label>
+<p>A wrong sign in a gradient does not crash. The model only learns badly, and you would look for the fault for hours. So test the parts first. Put this listing at the very end of the file.</p>
+<figure class="cmd file" id="listing-12"><figcaption><span>Listing 12 · src/main.rs · tests</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn text_survives() {
+        let text = &quot;the cat and the hat, and thé end &quot;.repeat(40);
+        let merges = learn_merges(text.as_bytes());
+        let ids = encode(text.as_bytes(), &amp;merges);
+        assert!(ids.len() &lt; text.len() / 2);
+        assert_eq!(decode(&amp;ids, &amp;merges), text);
+    }
+
+    #[test]
+    fn no_peeking() {
+        let mut model = Model::new(vec![], &amp;mut Rng(5));
+        model.w.iter_mut().flatten().for_each(|x| *x += 0.01);
+        let scores = |ids: &amp;[u16]| {
+            let mut tape = model.tape();
+            let out = forward(&amp;mut tape, ids);
+            tape.nodes[out].v[..3 * VOCAB].to_vec()
+        };
+        assert_eq!(scores(&amp;[1, 2, 3, 4]), scores(&amp;[1, 2, 3, 400]));
+    }
+
+    #[test]
+    fn slopes_agree() {
+        let mut rng = Rng(9);
+        let mut model = Model::new(vec![], &amp;mut rng);
+        model.w.iter_mut().flatten().for_each(|x| *x = 0.12 * rng.bell());
+        let text: Vec&lt;u16&gt; = (0..CTX + 1).map(|_| rng.index(VOCAB) as u16).collect();
+        let (_, grads) = study(&amp;model, &amp;text, &amp;[0]);
+        for (i, g) in grads.iter().enumerate() {
+            // Move the whole matrix a little along its own gradient.
+            let long = dot(g, g).sqrt();
+            let start = model.w[i].clone();
+            let mut at = |step: f32| {
+                model.w[i] = start.clone();
+                add_scaled(&amp;mut model.w[i], g, step / long);
+                study(&amp;model, &amp;text, &amp;[0]).0
+            };
+            let slope = (at(0.02) - at(-0.02)) / 0.04;
+            model.w[i] = start;
+            assert!((slope / long - 1.0).abs() &lt; 0.03, &quot;matrix {i}: {slope} and {long}&quot;);
+        }
+    }
+}</code></pre></figure>
+<ul><li><code>text_survives</code> cuts a text into tokens and joins them again.</li><li><code>no_peeking</code> changes the last token and makes sure that the scores of earlier places stay the same.</li><li><code>slopes_agree</code> moves every matrix a little forward and back and compares the change of the loss with the gradient. It allows a difference of 3%, because the numbers have only about seven digits.</li></ul>
+<figure class="cmd sh"><figcaption><span>In the folder tinylm</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo test --release</code></pre></figure>
+<figure class="cmd out"><figcaption><span>The end of the output</span></figcaption><pre tabindex="0"><code>test tests::no_peeking ... ok
+test tests::text_survives ... ok
+test tests::slopes_agree ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>All three tests pass. If <code>slopes_agree</code> names a matrix, compare the branch of <code>backward</code> that feeds it with the listing. Matrix 0 is the token table and 1 the places. The first block has 2 to 7.</p></div>
+</section>
+<section id="first" data-name="The first run"><h2>The first run</h2>
+<h3 class="step" id="step-train-model"><span class="stepNo"></span>Train the model</h3><label class="stepDone"><input type="checkbox" data-step="train-model" aria-label="Done · Train the model"> Done</label>
+<p>The word <code>--release</code> lets the compiler optimize. Without it the same run takes many times as long. The two hyphens after it separate Cargo’s options from yours.</p>
+<figure class="cmd sh"><figcaption><span>In the folder tinylm</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo run --release -- train book.txt 3000</code></pre></figure>
+<figure class="cmd out"><figcaption><span>Some lines from the run for this page</span></figcaption><pre tabindex="0"><code>1115394 bytes became 568210 tokens.
+The model has 925696 numbers.
+step     1  book 6.238  held out 6.238  0 s
+step   250  book 4.446  held out 4.467  26 s
+step  1000  book 3.541  held out 3.846  105 s
+step  2000  book 3.080  held out 3.470  226 s
+step  3000  book 2.889  held out 3.383  334 s</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>The first line shows 6.238, the loss of a model that knows nothing. After 250 steps both numbers are well below 5. If the loss rises or shows NaN, stop with Ctrl+C and go to <a href="#faults">Find a fault</a>.</p></div>
+<h3 class="step" id="step-read-curve"><span class="stepNo"></span>Read the two numbers</h3><label class="stepDone"><input type="checkbox" data-step="read-curve" aria-label="Done · Read the two numbers"> Done</label>
+<p>What does a loss of 3.383 mean? Undo the <a class="termLink" title="Glossary · Logarithm" href="glossary-logarithm.html">logarithm</a>. The model gives the right token a typical share of about 1 in 29, since e<sup>3.383</sup> is 29. Before training it was 1 in 512.</p>
+<p>Now compare both columns. Up to step 250 they are equal. After that the book’s loss falls faster than the held-out loss. What happens in the gap between them?</p>
+<div class="lab pad"><h3>Two recorded runs</h3><p class="guide">The small model trained four times as long as the large one. Which will do better on text it has not seen?</p><div class="bank" id="llmRun" role="group" aria-label="Recorded run"></div><svg class="plot xp" id="llmLoss" viewBox="0 0 620 340" role="img" aria-label="Loss on the book and on held-out text against training steps"></svg><div class="valueBox" id="llmLossRead" role="status"></div></div>
+<p>The small model wins, with 3.25 against 3.38, because it had more practice. It also has the wider gap. That gap is what a model has learned about this copy of the book and not about the language in it. Such learning by heart is called <strong><a class="termLink" title="Glossary · Overfitting" href="glossary-overfitting.html">overfitting</a></strong>. A little of it is normal. If the held-out loss starts to rise, further steps make the model worse at new text.</p>
+<div class="callout expect"><strong>Check</strong><p>Write down your last held-out loss. You need it when you change something.</p></div>
+<h3 class="step" id="step-let-it-write"><span class="stepNo"></span>Let it write</h3><label class="stepDone"><input type="checkbox" data-step="let-it-write" aria-label="Done · Let it write"> Done</label>
+<figure class="cmd sh"><figcaption><span>In the folder tinylm</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo run --release -- write &quot;ROMEO:&quot; 0.5</code></pre></figure>
+<figure class="cmd out"><figcaption><span>Part of one answer. Yours will differ, because each run draws other tokens.</span></figcaption><pre tabindex="0"><code>ROMEO: let us gracious well thou
+As would cannot too to-capent and honour.
+
+POMPEY:
+And, I&#x27;ll come with your leave me so well.
+
+PRINCE:
+You speak, my lord, my lord.</code></pre></figure>
+<p>Nobody told the program that a play has speakers, that their names stand in capitals or that a colon follows. It found all of that by guessing the next token. Try temperatures of 0.8 and 1.2 as well. After only 40 steps the same model wrote lines such as “omct and t W: OThfaon,” so you can hear what training did.</p>
+<div class="callout expect"><strong>Check</strong><p>The text has names in capitals, line breaks and mostly real words. The sense breaks off after a few words, and that is all this size can do.</p></div>
+</section>
+<section id="change" data-name="Make it yours" data-group="Go further"><h2>Make it yours</h2>
+<h3 class="step" id="step-own-text"><span class="stepNo"></span>Train it on another text</h3><label class="stepDone"><input type="checkbox" data-step="own-text" aria-label="Done · Train it on another text"> Done</label>
+<p>Save the old model under another name. Put your text into a plain text file and train again with its name. The <a class="termLink" title="Glossary · Tokenizer" href="glossary-tokenizer.html">tokenizer</a> learns new pairs by itself, so French or Swahili work as well as English. With a shorter text, take fewer steps and watch the held-out loss.</p>
+<div class="callout expect"><strong>Check</strong><p>The pieces and the style belong to the new text. If you see symbols such as �, the model has written half of a letter that takes two bytes. More training makes that rare.</p></div>
+<h3 class="step" id="step-grow-model"><span class="stepNo"></span>Change one setting at a time</h3><label class="stepDone"><input type="checkbox" data-step="grow-model" aria-label="Done · Change one setting at a time"> Done</label>
+<div class="tableView" tabindex="0" role="region" aria-label="Changes to try"><table><thead><tr><th>Change</th><th>What to expect</th></tr></thead><tbody><tr><th>BATCH from 16 to 32</th><td>Steadier corrections, twice the time per step</td></tr><tr><th>CTX from 64 to 128</th><td>The model can follow a longer passage, and each step takes more than twice as long</td></tr><tr><th>DIM from 128 to 192</th><td>More room, but the model also learns the book by heart sooner, so the held-out loss may not improve. HEADS must divide DIM without a remainder.</td></tr><tr><th>VOCAB from 512 to 1024</th><td>Longer pieces, so the context covers more text. The loss starts at ln 1024, or 6.93, so you cannot compare it with a run of 512.</td></tr></tbody></table></div>
+<p>Change one setting, train for the same number of steps and compare the held-out loss with the one you wrote down. If you change several at once, you will not know which one helped.</p>
+<div class="callout expect"><strong>Check</strong><p>You have a small table with the setting, the time and the held-out loss of each run.</p></div>
+</section>
+<section id="beyond" data-name="What a large model adds"><h2>What a large model adds</h2>
+<p>Your program has the skeleton of a large model. Four things separate them.</p>
+<ul><li><strong>Size and text.</strong> <a href="https://arxiv.org/pdf/2203.15556">Hoffmann and others (2022)</a> trained a model of 70 billion numbers on 1.4 trillion tokens, about 20 tokens for each number. They found that the text should grow in step with the model. Yours saw about 3 million tokens for 0.9 million numbers, and they were the same half million six times over.</li><li><strong>Hardware.</strong> Matrices are multiplied on graphics processors, which handle thousands of rows at once. Projects such as <a href="https://github.com/huggingface/candle">Candle</a> and <a href="https://docs.rs/crate/burn/0.22.1">Burn</a> let a Rust program use them.</li><li><strong>Memory while writing.</strong> Your writer calculates all 64 places again for each new token. Large programs keep the keys and values of earlier places, which is known as a key-value cache.</li><li><strong>A second training.</strong> A model that has only read continues text. To answer questions, it is trained further on conversations and on people’s judgments of its answers. <a href="prompt-ai-models.html">Prompt AI Models</a> shows how to work with such a model.</li></ul>
+<p>None of this turns a guess into knowledge. A fluent sentence and a true one can get the same share, in a model of any size. That is why you should check what a language model tells you.</p>
+</section>
+<section id="faults" data-name="Find a fault"><h2>Find a fault</h2>
+<details><summary><span>The program is extremely slow.</span></summary><p>Look for <code>--release</code> in your command. Without it, the loops run without optimization. Close other heavy programs as well, since training uses all processor cores.</p></details>
+<details><summary><span>The first loss is not 6.238.</span></summary><p>It must be the logarithm of VOCAB, as long as the last matrix starts at zero. Check <code>quiet</code> in listing 7. If you changed VOCAB, calculate the new value.</p></details>
+<details><summary><span>The loss turns into NaN or rises steadily.</span></summary><p>NaN means “not a number”, and it spreads to everything it touches. Run the tests. If they pass, divide RATE by two.</p></details>
+<details><summary><span>The held-out loss rises while the loss on the book falls.</span></summary><p>The model is learning the book by heart. Use fewer steps, a longer text or a smaller model.</p></details>
+<details><summary><span>The program says that model.bin was made with other settings.</span></summary><p>You changed one of the five numbers at the top after training. Change it back or train again.</p></details>
+<details><summary><span>The compiler reports that main is defined twice.</span></summary><p>The starter’s <code>main</code> is still in the file. Delete it and keep the one from listing 11.</p></details>
+</section>
+<section id="sources" data-name="Sources and what was tested"><h2>Sources and what was tested</h2>
+<p>All twelve listings were joined and run on 25 December 2026 with Rust 1.97.0, edition 2024, on Linux with four processor cores. The file compiled after each listing, the three tests passed, and <code>cargo clippy</code> had no remarks. The numbers and samples above come from that run. The program was not tried on Windows or on a Mac. Runs with the same settings can differ in the last digits when the number of cores differs, because sums are then added in another order.</p>
+<p>The design is common knowledge in the field. The code was written for this page, and no expert has reviewed it. Karpathy’s <a href="https://github.com/karpathy/nanoGPT">nanoGPT</a>, written in Python, is a good next program to read.</p>
+<ul><li>Attention, heads and the division by the root: <a href="https://arxiv.org/abs/1706.03762">Vaswani and others (2017), “Attention Is All You Need”</a>.</li><li>Byte pair encoding for language: <a href="https://aclanthology.org/P16-1162/">Sennrich, Haddow and Birch (2016)</a>.</li><li>RMSNorm: <a href="https://arxiv.org/pdf/1910.07467">Zhang and Sennrich (2019)</a>.</li><li>Adam, with its corrections and usual settings: <a href="https://arxiv.org/pdf/1412.6980">Kingma and Ba (2014), Algorithm 1</a>.</li><li>Text in proportion to size: <a href="https://arxiv.org/pdf/2203.15556">Hoffmann and others (2022)</a>.</li><li>The text file: <a href="https://github.com/karpathy/char-rnn">Karpathy, char-rnn</a>.</li><li>Threads that borrow: <a href="https://doc.rust-lang.org/std/thread/fn.scope.html">the Rust standard library on thread::scope</a>.</li><li>Title page of 1623: Martin Droeshout, British Library, <a href="https://commons.wikimedia.org/wiki/File:Title_Page_-_Shakespeare_First_Folio_(1623),_title_page_-_BL.jpg">Wikimedia Commons</a>, CC0.</li></ul>
+</section>
+<aside class="fieldwork" id="extension"><h3>Extension challenge</h3><p>Compare two context lengths on the same reserved passage.</p><p><b>Check your work</b> Report mean loss per predicted token, excluding positions without equal history where necessary.</p></aside></article><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="lead"><a href="neural-networks.html" data-stop="neural"><small>Another path · Data and Decisions</small><strong>Neural Networks</strong><span>Train a network from scratch, route tokens through a mixture of experts, follow a memory through time and see how models store weights, draw, listen and speak.</span><em>3 hr 40 min</em></a></li><li class="lead"><a href="optimizing-neural-networks.html" data-stop="optnet"><small>Another path · Data and Decisions</small><strong>Optimizing Neural Networks</strong><span>Compare active weights, recurrent memory and attention in language models. Test what a change saves, what it costs and how much of a gain survives.</span><em>1 hr 55 min</em></a></li><li class="near"><a href="make-a-gui-with-iced-and-rust.html" data-stop="iced"><small>Another branch · An app in a window</small><strong>Make a GUI with Iced and Rust</strong><span>Write a checklist with buttons and boxes, and see how a click changes what a program remembers.</span><em>An evening</em></a></li></ul><p><a href="introduction-to-rust.html">← Back to Introduction to Rust</a><a href="paths.html#computers-and-code">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/build-ai-in-rust">Build AI in Rust</a></div></nav><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-closure.html">Closure</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Closure_(computer_programming)" aria-label="Closure on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-gradient.html">Gradient</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Gradient" aria-label="Gradient on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-language-model.html">Language model</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Language_model" aria-label="Language model on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-softmax.html">Softmax</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Softmax_function" aria-label="Softmax on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-compiler.html">Compiler</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Compiler" aria-label="Compiler on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-logarithm.html">Logarithm</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Logarithm" aria-label="Logarithm on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-overfitting.html">Overfitting</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Overfitting" aria-label="Overfitting on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-tokenizer.html">Tokenizer</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Byte-pair_encoding" aria-label="Tokenizer on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related pages"><div><strong>See also</strong><span><a href="introduction-to-rust.html">Introduction to Rust</a><a href="linguistics-i.html">Mathematical and Computational Linguistics I</a><a href="optimizing-neural-networks.html">Optimizing Neural Networks</a><a href="make-a-neural-network-from-scratch-in-rust.html">Make a Neural Network from Scratch in Rust</a><a href="prompt-ai-models.html">Prompt AI Models</a><a href="making-a-conscipendium-style-neural-network-in-rust.html">Make a Conscipendium-Style Neural Network in Rust</a><a href="gpt-1.html">GPT-1</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a><a href="lessons.html#linguistics">Linguistics</a><a href="lessons.html#data-science">Data science</a></span></div></nav><footer class="row"><a href="lessons.html#tutorials">All tutorials</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save tutorial</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-25T16:08:46Z">25 December 2026 at 16:08:46 UTC</time>.<br>Created on <time datetime="2026-12-25">25 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

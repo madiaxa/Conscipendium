@@ -1,0 +1,33 @@
+# bits|Bits and patterns|bit|Set the bits of a few numbers again|Find out how many bits a real file format uses > storage#holes
+What must a long-term memory have|2|explain|1=Memory is believed to need a steady supply of power.
+How many different patterns can|1|calculate|1=The number of places is doubled and not used as an exponent.
+One byte has [[#8]] bits, so it|1|calculate|The number of patterns is given as 8 × 2.
+Turn on the bits that store the|1|calculate|The switches are read from the wrong end.
+A cell stores 3 bits. How many|1|calculate|1=The number of bits is given and not the number of patterns.
+A code must tell 100 different|2|calculate|The pattern with no holes is forgotten, or the exponent is rounded down.
+# magnetic|Magnetic recording and disks|disk|Turn the disk in the experiment again|Estimate how long a real disk needs for your photographs > storage#disk
+In non-return-to-zero inverted|2|recall|1=The direction itself is believed to be the value of the bit.
+A disk turns 7,200 times a minute.|2|calculate|1=A whole turn is given and not half of one.
+What does the laser do in a HAMR|3|explain|2=The laser is believed to erase the disk by melting it.
+A disk turns 6,000 times a minute.|1|calculate|The turns in a minute are taken for turns in a second.
+A disk turns counterclockwise as|2|interpret|The nearest block is chosen without a look at the direction of travel.
+A track is written with the rule|2|calculate|The bit is read as the direction and not as a change.|A 1 reverses the direction, and a 0 leaves it as it is.
+A hard disk needs 12 ms to reach|2|calculate|The transfer is counted, and the wait before each piece is forgotten.
+# optical|Optical storage|pits|Compare the spots of the three discs again|Judge a claim about glass that lasts for ages > storage#glass
+Why could Blu-ray hold more than|2|explain|3=The larger capacity is explained by a larger disc.
+What are the five numbers in 5D|2|recall|1=The word dimension is taken for a direction in space.
+How does each medium hold a bit?|1|recall|Tape is taken for an optical or an electric medium.
+The width of a light spot is proportional|3|calculate|The ratio of the wavelengths alone is used, without the cone of light.|Divide the wavelength by the numerical aperture for each disc.
+# flash|Flash memory and drives|flash|Fill the cell with charge again|Predict how long a drive will last > storage#nvme
+How does a flash cell remember|1|recall|1=The memory is believed to need a supply of its own.
+Why does an SSD write a changed|2|explain|3=The old address is believed to be lost.
+Which statement is right?|1|recall|3=Commands, material and shape are taken for one thing.
+An SSD changes a few bytes in a|2|recall|The old block is erased before the pages still in use are saved.
+The cells of an SSD can take 600|2|calculate|The amount that the user writes is taken for the amount that the flash receives.|Work out first how much the flash cells receive each day.
+A flash cell is made to store 4|2|explain|More bits in a cell are believed to have no price.
+# errors|Errors and lasting storage|errors|Damage the square of bits again|Plan storage for a hundred years > storage#commission
+One data bit flips in a square|1|interpret|2=The damaged bit is believed to be visible by itself.
+A checking bit is added so that|1|interpret|The parity bit is believed to tell which bit has changed.
+Three drives hold data and their|2|calculate|The bits are added with a carry.|Look at each place separately. The number of ones in it must be even.
+In a Hamming code, check bits stand|3|calculate|Only one of the failed checks is used.|Add the numbers of the checks that fail.
+An archive wants to keep 20 TB|3|judge|The medium with the longest promised life is believed to settle the matter.

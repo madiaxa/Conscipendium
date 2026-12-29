@@ -1,0 +1,127 @@
+<p class="lead">Two people at a repair shop are equally skilled. When one says “Friday,” the customer writes it down and stops thinking about it. When the other says “Friday,” somebody makes a note to call on Thursday. This tutorial helps you become the first one, and shows you where to stop so that it does not cost you your health.</p>
+A <strong>work ethic</strong> is the habit of doing your work so that other people can rely on it, including when nobody is checking. It has three parts. You keep your word, you take care over the result, and you put effort where it matters. None of the three is the same as long hours. Someone who stays until nine and misses every deadline has the hours and not the ethic.
+The word can also be used to judge people, as if those who are ill, exhausted or out of work lacked character. This page does not use it that way. What you will practice here is a set of actions, and your worth does not depend on them.
+If your difficulty is getting yourself to start at all, begin with <a href="build-self-discipline.html">Build Self-Discipline</a>. That tutorial is about a promise you make to yourself. This one is about work that others depend on, whether it is a job, a course, a team or a household. The examples follow Dario, an invented apprentice in a bicycle workshop.
+To plan and track a larger project with several people, continue with <a href="organization-and-execution.html">Organization and Execution</a>.
+# standard|Find out what good work means here|Week 1
++ ask-standard|Ask one person who depends on your work
+Choose somebody who receives what you do, such as a manager, a customer, a teammate or a teacher. Ask two questions and write down the answers.
+```out|What to ask
+When something from me is really good, what is good about it?
+What one thing could I do that would make your day easier?
+```
+People often work hard at something nobody needs. Dario polishes every frame before he returns a bike. His manager Nadia tells him that customers barely notice, and that what she needs is a phone call when a repair will be late.
+> You have at least one sentence that surprised you, or a clear confirmation. If the answer was “You are doing fine,” ask for the last time something was not fine.
++ log-promises|Write down every promise for five working days
+Change nothing yet. A promise is anything that lets another person plan, and it counts even if you said it lightly. “I will send it tonight” is one. So is “I will be there at eight.”
+```out|Two days from Dario’s list
+Monday. Told Nadia I would order brake cables today. Done at 17:50.
+Monday. Told a customer “about an hour.” Took two and a half.
+Tuesday. Said I would sweep up before closing. Forgot.
+Tuesday. Said I would be in at 8:00. Came at 8:10.
+```
+> Count them. Most people make far more promises than they thought. Notice which kind you break most, such as times, small favors or things said in passing.
+# reliable|Keep your word|Weeks 1 and 2
++ keep-ledger|Put all promises in one place
+From now on, write each promise down at the moment you make it. Note what, for whom and by when. Paper works. So does the list below.
+<div class="lab pad" id="weBook"><h3>Promise list</h3><div class="inputs"><label>What I said I would do <input id="weWhat" maxlength="90" autocomplete="off"></label><label>For whom <input id="weWhom" maxlength="40" autocomplete="off"></label><label>By when <input id="weBy" maxlength="40" autocomplete="off"></label></div><button type="button" class="primary" id="weAdd">Add this promise</button><div id="weRows"></div><div id="weRead" class="valueBox" role="status"></div><button type="button" class="secondary" id="weClear">Remove finished promises</button><p class="note">The list stays in this browser on this device. Leave out private details about other people.</p></div>
+Look at it when you start work and again before you stop. When something is finished, mark how it went. “Moved with notice” means that you told the person before the time ran out. “Late, no warning” means that they had to find out.
++ promise-less|Pause before you say yes
+Most broken promises were too many or too vague at the start. Before you agree, ask yourself three things. Do I know what finished looks like? When will I actually do it? What will wait because of it?
+If you cannot answer, do not refuse and do not agree. Say when you will know.
+```file|Three honest answers
+Yes. You will have it by Thursday at noon.
+I can do that by Thursday if the invoices wait until Friday. Which matters more?
+I need to check two things first. I will tell you by four o’clock today.
+```
+> For one week, every yes you give includes a day or a time that you chose.
++ estimate-honestly|Measure how wrong your guesses are
+People tend to expect a job to take less time than it does, even when similar jobs ran late before. This is called the planning fallacy. In one study, 33 students guessed on average that they would finish their thesis in about 34 days. It took them more than 55.
+The cure is to look at your own record. Before each of the next six jobs, write down your guess in minutes. Afterward, write the real time beside it.
+<div class="lab pad" id="weGuess"><h3>Your correction</h3><p>One job on each line, first the guess and then the real time. These are Dario’s numbers. Replace them with yours.</p><label>Guess and real time (minutes) <textarea id="wePairs" rows="6" spellcheck="false">60 150&#10;30 40&#10;45 60&#10;20 30&#10;90 120&#10;15 15</textarea></label><div id="weNew"></div><div id="weGuessRead" class="valueBox" role="status"></div></div>
+The same study found something useful about how to look back. Remembering past projects was not enough to correct the guesses. It helped only when people also thought through how the present job would go if it followed the usual pattern. So ask, “What delayed me last time, and what will delay me in the same way now?”
+> Your next promise uses the corrected number. It will feel too long when you say it.
++ warn-early|Give bad news early
+You will still run late sometimes. The harm depends mostly on when the other person learns of it. On Wednesday they can change their plans. On Friday at noon they cannot. So the rule is to speak when you first doubt the date, not when you are certain to miss it.
+Fill in the boxes for a case of your own.
+<div class="lab pad" id="weWarn"><h3>A message that gives notice</h3><div class="inputs"><label>To <input id="wfWho" maxlength="40"></label><label>What it is about <input id="wfJob" maxlength="90"></label><label>What I promised <input id="wfDate" maxlength="50"></label><label>What has happened <input id="wfSnag" maxlength="110"></label><label>What I can do <input id="wfPlan" maxlength="110"></label><label>What helps until then <input id="wfHelp" maxlength="110"></label></div></div>
+```file#weWarnCard|Notice of a delay
+{{who}}, this is about {{job}}.
+I promised it for {{date}}. That is now at risk, because {{snag}}.
+{{plan}}. {{help}}.
+Does that work for you, or should I put something else aside?
+```
+It names the promise, gives one reason and offers a choice. It contains no long apology, because the reader first needs to know what to do.
+> The person can answer in one line without having to ask you anything.
++ arrive-ready|Be ready at the start
+Being on time means being able to begin at that time. Work backward from the start. Dario’s shift begins at eight. He needs five minutes to change and ten in case the bus is late, so he aims to arrive at a quarter to.
+Prepare the first task before you leave the day before. Put out the tools, open the file or write one line that says what to do first.
+> For five days in a row, you did something useful in the first five minutes.
+# quality|Take care over the result|Weeks 2 and 3
++ define-done|Write down what finished means
+Choose the task you do most often. List three to six things that must be true before you call it finished. Each must be something another person could check.
+```out|Dario’s list for a brake repair
+Both levers stop the wheel with two fingers.
+No cable end is loose.
+I rode it once around the block.
+The bill lists every part.
+The customer knows it is ready.
+```
+The last line is the one that is most often forgotten. Work is not finished while the person waiting for it does not know.
+> Give the list to a colleague. If the two of you check the same piece of work, you should agree about whether it is finished.
++ do-hardest|Give the hardest task your first hour
+Decide the evening before which task is important and likely to be put off. Do it first, before messages. Put your phone in another room or a bag, and work on that one thing for 25 to 50 minutes. <a href="the-attention-model.html">The Attention Model</a> explains why switching back and forth costs more than it seems to.
+If your job consists of interruptions, protect one half hour a day and tell people when it ends.
++ set-target|Set a target that is specific and slightly hard
+“Do my best” gives you no way to tell whether you did. Decades of studies have found that people perform better with a specific and difficult goal than when they are told to do their best. The advantage is largest for simple tasks and about half as large for complicated ones. Feedback along the way makes it work better.
+Choose one target for two weeks, such as “No repair comes back with the same fault” or “Every report has its sources checked before I send it.”
+If you are still learning the job, aim at learning instead of output. “Find three ways to true a wheel and note which is quickest” suits a beginner better than “True ten wheels a day,” which pushes you to hurry through what you cannot do yet.
+! A target can be reached by cheating, hurrying or neglecting something nobody measures. Ask what somebody could damage in order to reach yours, and add that to your list of what finished means.
++ check-cold|Check your work after a break
+Finish early enough to put the work aside, even for ten minutes. Then go through your list as if somebody else had done the job. Read a text aloud. Test a repair the way a customer would use it.
+Then improve one thing that nobody asked for and that takes under five minutes. Stop there. More polish is often a way to avoid the next task.
+> You found something. If you find nothing three times in a row, ask another person to look.
++ meet-user|Find out who your work is for
+Effort is easier to give when you know where it goes. In a small field experiment at a university call center, one group of fundraisers spent five minutes with a student whose scholarship came from such calls. Over the following month, their weekly donations rose from an average of $186 to $503. Do not expect a jump of that size. The point is that a short meeting can change what the work means to the person doing it.
+Talk to somebody who uses what you make. Watch them use it if you can. Ask what they do next with it.
+> You can finish the sentence “If I do this badly, the person who notices is …” with a real person.
+# honest|Handle mistakes and unfinished work|Week 3
++ own-mistake|Say what you did wrong
+Say it first, before somebody finds it. In two studies with 755 people who judged written apologies, accepting responsibility mattered most, and offering to repair the damage came second. Asking to be forgiven mattered least.
+<div class="lab pad" id="weOwn"><h3>Say it in four parts</h3><div class="inputs"><label>What I did <input id="wfDid" maxlength="110"></label><label>What it caused <input id="wfHarm" maxlength="110"></label><label>How I am repairing it <input id="wfFix" maxlength="110"></label><label>What I will do differently <input id="wfNext" maxlength="110"></label></div></div>
+```file#weOwnCard|Owning a mistake
+{{did}}. That was my mistake.
+Because of it, {{harm}}.
+{{fix}}.
+{{next}}.
+```
+Leave out “but.” An explanation can help later, if somebody asks for it. Describe the change as an action, since “I will be more careful” cannot be checked.
+! If the mistake could hurt somebody, or if it concerns money, private data or the law, tell the responsible person at once, in the way your workplace requires. Do not repair it quietly first.
++ close-loose|Finish it, move it, hand it over or drop it
+List everything you have started and not finished. Give each item one of four answers.
+<ol><li><strong>Finish.</strong> Give it a day this week.</li><li><strong>Move.</strong> Agree on a new date with the person who is waiting.</li><li><strong>Hand over.</strong> Pass it on with a note that says what is done, what is left and where everything is.</li><li><strong>Drop.</strong> Tell the person that you will not do it, so that they can stop waiting.</li></ol>
+Dropping something openly is honest work. Letting it fade is not.
+> Nobody is waiting for something from you that you have secretly given up.
+# last|Make it last|From week 4
++ review-week|Review the week in fifteen minutes
+Do this at the same time each week, with your promise list in front of you. Write down three numbers. How many promises did you keep, how many did you move with notice, and how many surprised somebody? The last number is the one to bring down.
+Then ask which kind of promise broke and change one thing about how you make that kind. Dario finds that all his surprises begin with “about an hour,” so he stops saying it and gives a time of day.
+> After four weeks, fewer people should be asking you when something will be ready. That is a better sign than praise.
++ value-effort|Notice effort as well as results
+At the end of the day, write one line about something hard that you did not avoid, even if it went badly. When people in one set of experiments were paid for effort and not for success, they later chose slightly harder problems with no pay. A larger test of the idea found only limited and mixed support. So treat this as a cheap habit that may help and not as a proven method.
++ protect-rest|Decide when you stop
+Set a time at which work ends, and keep it as you would keep a promise to a customer. The World Health Organization and the International Labour Organization estimated that people who work 55 hours a week or more have about a 35% higher risk of stroke than those who work 35 to 40. Tired people also make more mistakes, and mistakes take time to repair.
+Being reachable at midnight is not part of a work ethic. If your work regularly does not fit into the hours you are paid for, the plan is wrong or the load is too large. Show your list to the person who sets the load and ask what should go.
++ know-limits|Know what you do not owe
+An employer may expect agreed hours, honest effort and respect. You may expect pay for all hours worked, safe conditions and rest. A good work ethic does not require you to work without pay, to work while ill or injured, to hide a danger or to break the law because somebody asked.
+Rules differ between countries. A union, a labor inspectorate or a legal advice center can tell you what applies to you.
+! If a workplace punishes you for reporting a danger or for taking the rest you are entitled to, more effort on your side will not repair it. Get advice, and keep dated notes.
+# trouble|If you get stuck
+? I keep my promises, and people give me more and more work.|Reliability attracts requests. Answer with your list. “I have these five things until Friday. Which one should wait?” That is honest and leaves the choice with the person who asks.
+? My colleagues do much less than I do.|You control your own standard and not theirs. If their work holds yours up, describe the effect to them or to whoever is responsible. “I could not start until two because the parts were not sorted” can be acted on. “Some people here are lazy” cannot.
+? I do not care about this job.|You can still keep your word in it, and the habit goes with you when you leave. Choose one part that teaches you something. If nothing does, put some of the energy into finding other work.
+? I spend so long making things perfect that they are late.|Go back to your list of what finished means and stop when every line is true. A good result on the agreed day is worth more to most people than a better one a week later.
+? I used to work well, and now I cannot.|A sudden or lasting drop is seldom a question of ethics. It can come from exhaustion, depression, illness, grief or a workplace that wears people down. Talk to a doctor or somebody you trust before you ask more of yourself.
+# sources|Sources and what they can tell you
+<ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6859351">Wilmot and Ones, 2019</a>. A review of 92 earlier reviews on conscientiousness, the tendency to be careful and dependable. It went with better results at work, on average with a correlation of 0.20, and less strongly in complex jobs.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7923371">Stieger and colleagues, 2021</a>. People who wanted to become more conscientious and used an app for three months rated themselves higher afterward. Friends and family noticed a smaller change.</li><li><a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf">Buehler, Griffin and Ross, 1994</a>. The planning studies.</li><li><a href="https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&amp;%20Latham%20(2002).pdf">Locke and Latham, 2002</a>. A summary of research on goals by the authors of the theory.</li><li><a href="https://knowledge.wharton.upenn.edu/article/putting-a-face-to-a-name-the-art-of-motivating-employees/">Wharton on Adam Grant’s field experiments</a>. The call center.</li><li><a href="https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/">Ohio State University on Lewicki, Polin and Lount, 2016</a>. Apologies. The participants read about an invented job applicant and did not receive a real apology.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8812552">Clay and colleagues, 2022</a>, and <a href="https://www.nature.com/articles/s41562-024-01842-7">Lin and colleagues, 2024</a>. Rewarding effort.</li><li><a href="https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo">World Health Organization, 2021</a>. Long working hours.</li></ul>
+These studies show averages, often from students, short periods or a single workplace. They support some of the steps and not the plan as a whole, which has not been tested as a program. The promise list, the four answers for unfinished work, the messages and the weekly questions are practical advice. The sources were read on 22 December 2026. This page is not legal or medical advice.

@@ -1,0 +1,43 @@
+# basics|Colorings, classes and chromatic number|colorings|Color three small graphs by hand again|Turn a timetable into a graph and find its chromatic number > coloringalg#uses
+Joined vertices need different colors, and only|1|interpret|A vertex with many neighbors is chosen, although their colors repeat.
+A graph is k-partite. What does this say about colorings?|1|recall|3=The number of parts is confused with a clique of that size.
+An odd cycle with 9 vertices gets two more vertices. Each|2|calculate|1=The edge between the two added vertices is ignored.
+The line graph of the star with 7 edges is a complete graph|2|apply|The center of the star is counted as a vertex of the line graph.
+Match each object with the graph whose vertex colorings|1|interpret|The line graph and the dual graph are exchanged.
+# polynomial|Chromatic polynomials|polynomial|Work the square by deletion and contraction again|Read the chromatic polynomial out of the Tutte polynomial > algebraicgraph#tutte
+A cycle with n vertices is colored|2|calculate|The colorings of a path are counted, so the last edge is ignored.|Try 3 colors and count for different lengths.
+In how many ways can the vertices of a cycle with 6|2|calculate|1=The cycle is treated as a path, so the last edge is forgotten.
+The chromatic polynomial of a simple graph begins k⁸ − 13k⁷|2|recall|1=The second coefficient is confused with the third, in which triangles occur.
+A connected graph with 4 vertices has the chromatic|2|calculate|The factor (k − 2) is squared, and this is overlooked when counting edges.
+Count the proper colorings of each graph with 4 colors.|3|calculate|The number of colorings is believed to depend only on the number of vertices.
+Let e be an edge of a graph G with ends u and v. Prove that|3|explain|The colorings of G / e are taken for colorings in which u and v differ.
+A path has three vertices. Colorings that differ only by|2|calculate|The number of colorings is halved, although some of them do not change when the path is turned.
+# bounds|Bounds for the chromatic number|lower|Compare the bounds for the Petersen graph and the prism again|Improve Hoffman’s bound with weights on the edges
+Which connected graphs have a chromatic number of Δ + 1,|1|recall|1=Equal degrees are believed to be enough, although the cube needs only 2 colors.
+A graph has 21 vertices, and no independent set has more|2|calculate|1=A bound from below is read as a bound from above.
+A graph has the adjacency eigenvalues 4, 1, −1 and −2, some|2|calculate|The second largest eigenvalue is used in place of the smallest.
+Five committees sit in a ring, and neighbors cannot meet at|2|calculate|The fractional number is believed to equal the clique number 2.
+Put these numbers for a graph G in order, from the smallest|3|judge|The Lovász number is placed below the clique number.
+Prove that a graph with m edges and chromatic number χ|3|explain|The inequality is derived from a clique, although the graph need not contain one.
+# structure|Triangle-free and perfect graphs|large|Build the graph with 11 vertices again|Find a graph with large girth by chance > randomgraphs
+Is there a graph without triangles that needs 100 colors?|1|recall|1=A large chromatic number is believed to force a large clique.
+Mycielski’s construction is applied to the Petersen graph,|2|calculate|The edges of the twins are counted once, not twice.
+Which of these graphs are perfect?|2|apply|The complement of an odd cycle is believed to be perfect because it has large cliques.
+Why does the definition of a perfect graph ask for χ = ω in|2|explain|1=The definition is taken for a remark about sizes, with no thought of examples that cheat.
+Intervals on a line are the vertices of a graph, and two|3|explain|Overlap with J is believed to imply overlap with one another in every order.
+# edges|Edges, faces and flows|edges|Follow the exchange along a path of two colors again|Color the faces of a map on a doughnut > graphsurfaces
+A league has 9 teams, and each pair plays once. A team|2|calculate|1=The largest degree is taken for the answer, which works only for an even number of teams.
+What are the possible values of the chromatic index of a|1|recall|3=The bound of the greedy method, 2Δ − 1, is taken for a value that is reached.
+Sort these graphs by whether their chromatic index equals|2|apply|The class is believed to depend on Δ being odd or even.
+The faces of a plane graph are colored with the numbers 0|2|explain|2=A condition that is needed only for two colors is applied to all k.
+A cubic plane graph without bridges has its faces colored|3|explain|Only the difference from 00 is shown, and the edges at a vertex are not compared.
+# rules|Orientations and other rules|directions|Give each vertex the length of its longest path again|Color a graph whose vertices have different lists
+The edges of a graph are directed so that no directed path|2|recall|1=The direction of the inequality is reversed.
+Every finite subgraph of an infinite graph can be colored|3|explain|1=The local colorings are believed not to fit together.
+Two vertices have the lists {1, 2} and {3, 4}. Four more|2|apply|3=The four vertices are believed to have a free choice each.
+In a signed graph a positive edge forbids equal colors at|2|apply|Equal colors are believed to be forbidden on every edge.
+# open|Theorems with a history and open problems|history|Sort the open problems by what is known again|Read the current state of one of them in a survey
+Put these events in the history of the four color theorem|1|recall|Kempe’s proof is believed to have been refuted at once.
+In the proof of the four color theorem, what does it mean|2|explain|1=Unavoidable is confused with reducible.
+What was known by 2018 about the number of colors for the|1|recall|1=The problem is confused with the coloring of maps.
+Sort these statements by their state at the end of 2026.|2|judge|Hadwiger’s conjecture is believed to be settled in full by the four color theorem.

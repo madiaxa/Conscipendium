@@ -1,0 +1,13 @@
+# idea|Changing the description, not the world
+The height of a mountain is counted from sea level. You could count from the bottom of the sea instead. Every height would change, but no climber would notice, because effort depends on differences of height only.
+Electricity has the same freedom. The <a href="glossary-voltage.html" class="termLink">voltage</a> of a point has no meaning by itself. The full theory of electricity and magnetism goes further. It uses two potentials, the electric φ and the magnetic <em>vector potential</em> A. The electric field comes from the slope of φ in space and from the change of A in time. You may take something from the one and give it to the other, by a different amount at each place and each moment. The fields stay exactly the same.
+Such a change of the description that leaves everything measurable alone is a <strong>gauge transformation</strong>.
+In quantum physics the wave of a charged particle has a phase, which a gauge transformation shifts from place to place. The demand that this must not matter leads to the electromagnetic field itself.
+# example|A worked example
+An electric field of 5 volts per meter points along x. You can describe it by φ = −5x and A = 0. You can also use φ = 0 and A = −5t. The field is the slope of φ and the rate of change of A, both with the sign turned round. The first gives 5 + 0 and the second 0 + 5.
+# try|Move the field from one potential to the other
+Add ax to φ and subtract at from A. Predict which of the three bars moves and which one stays.
+LAB
+# check|A distinction to remember
+A gauge transformation is not a movement of anything. A rotation carries a system to another state. A gauge transformation gives the same state another name.
+? Someone reports that the vector potential at a point is 3 units. Has something been measured?|No. Another gauge gives another value at the same point. Fields can be measured, and so can the sum of A along a closed loop.

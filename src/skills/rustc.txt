@@ -1,0 +1,44 @@
+# front|Lexing, parsing and macros|tokens|Cut the line into tokens again|Follow a procedural macro through the build > rustc#expansion
+A Rust lexer turns the end of `Vec<Vec<u8>>`|2|explain|1=The lexer is believed to know which names are generic.
+A `macro_rules!` macro in Rust|2|explain|1=A macro is believed to paste plain text, so that names collide.
+Why does rustc have to compile|2|explain|1=The macro is believed to carry type information.
+A Rust program contains `for x|2|explain|1=A number is believed to be an iterator that lacks an import.
+Put the forms that a Rust function|2|recall|MIR is placed before the THIR from which it is built.
+Match each mistake in a Rust program|2|apply|A use after a move is blamed on the type checker.
+The Rust line `let n: u8 = a <<|1|interpret|Comments and spaces are counted as tokens of the grammar, or an operator of two characters is cut in two.
+# types|Type inference and traits|inference|Follow the unknown types again|Predict where the compiler asks for an annotation > rustc#inference
+In Rust, nothing in a function|1|recall|2=The compiler is believed to look for the smallest type that fits.
+A generic Rust function `fn max<T>(a:|2|judge|1=The one call that exists is believed to be enough.
+In Rust, `let mut v = Vec::new();|2|interpret|The type is believed to be fixed in the line in which the variable is declared.
+A Rust match on a `u8` has the|3|interpret|A value above the largest covered number is overlooked.
+A Rust program declares `const|2|calculate|The array length is believed to be worked out while the program runs.
+# borrowcheck|MIR and the borrow check|borrows|Follow the loan through the graph again|Explain which line of an error message shows the later use > advrust#loans
+Why does rustc check borrows on|2|explain|1=MIR is confused with machine code.
+A Rust function has both a type|2|explain|2=The compiler is believed to stop at the first error.
+In a control-flow graph, a straight|1|recall|A block is confused with the text between two braces.
+A Rust function has a vector `v:|3|interpret|A loop is believed to be checked for a single round only.
+rustc refuses this function with|2|interpret|The line that uses the reference later is chosen and not the line that conflicts with the loan.
+A shared loan of `days` is held|3|interpret|The loan is believed to last until the end of the function.|Look for the last use of first on each path.
+A Rust function consists of `let|2|interpret|The block of a condition is believed to have one successor.
+# building|Incremental and generic builds|queries|Change one function and watch the queries again|Find out what makes a build slow > rustc#time
+In red-green incremental compilation,|3|explain|1=Every query downstream is believed to run again.
+A Rust program calls a generic|1|calculate|2=The calls are counted and not the types.
+A Rust program calls `show` with|2|calculate|A trait object is believed to be copied for each type as well.
+In rustc’s incremental compilation,|3|interpret|A new body is believed to change what other functions see.
+You want a shorter wait while you|2|judge|Checking without producing code is believed to save nothing.
+# llvm|LLVM IR and optimization|llvmir|Read the loop in LLVM IR again|Show the optimizer that an index is in range > rustc#optimize
+What does a `phi` instruction in|2|recall|3=A choice between values is confused with a call through a pointer.
+rustc usually marks a `&mut u32`|3|explain|1=A pointer without aliases is believed to point at a constant.
+A Rust function reads `items[0]`,|3|explain|2=Slicing is believed to be free of checks.
+In Rust, `fn wait(flag: &bool)|3|judge|1=The speed of the program is blamed and not the broken promise.
+Does LLVM learn about this property|3|judge|Lifetimes are believed to reach LLVM.
+This LLVM IR adds up a list of|2|interpret|The addition is taken for the place where two values meet.
+A Rust function `fn area(w: u32)|2|calculate|The function is called at run time although all its inputs are known.
+# machine|Machine code and linking|bytes|Encode one instruction by hand again|Resolve a relocation in a real object file > rustc#objects
+A Rust program declares a function|1|apply|1=The type checker is believed to look for the code of outside functions.
+A new version of a self-hosting|3|explain|1=The new source is confused with the machine code of the compiler itself.
+On x86-64, a register-to-register|3|interpret|The fields of the byte are read in the wrong order.
+An x86-64 short jump consists of|3|calculate|The distance is counted from the first byte of the jump.
+A relocation of the kind `R_X86_64_PC32`|2|calculate|The addend is left out, or the two addresses change places.
+This x86-64 code is written in|3|interpret|The comparison is taken for the instruction that makes the choice.
+Stage 0 is a compiler from an earlier|2|apply|The compiler built by the older version is taken for the final one.

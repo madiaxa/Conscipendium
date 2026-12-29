@@ -1,0 +1,107 @@
+# nucleus|Nuclei and radioactive decay|nucleus|Count protons and neutrons through a decay again|Measure ages with decay > timekeeping
+Two atoms have the same number|1|recall|1=The element is believed to depend on the number of neutrons.
+What does the number 238 in|1|recall|3=The mass number is taken for the number of neutrons.
+What holds the protons together|1|recall|1=Gravity is believed to be strong enough inside a nucleus.
+A radioactive sample has 800|1|calculate|The sample is believed to lose the same number of atoms in each half-life.
+Match each kind of radiation|1|recall|Gamma radiation is believed to be stopped as easily as beta radiation.
+Carbon-14 has 6 protons and|1|calculate|The mass number is given for the number of neutrons.
+Uranium-238 has 92 protons.|2|calculate|A beta decay is believed to lower the number of protons.
+Iodine-131 has a half-life|2|calculate|The half-life is multiplied by 10 or by 5.|How many times must you halve to reach one tenth?
+A piece of charcoal has 25%|1|calculate|Four half-lives are counted, because a quarter is left.
+One microgram of iodine-131|2|calculate|The number of atoms is divided by the half-life without the factor ln 2.
+# binding|Binding energy|binding|Turn missing mass into energy again|Follow the fuel of the stars > stars
+Why does joining two very light|2|explain|1=The energy is believed to come from lost particles.
+Helium is lighter than the|1|explain|1=The missing mass is believed to be an error of the scale.
+Which nuclei are bound most|1|recall|2=The heaviest nuclei are believed to be bound most tightly.
+The curve shows how tightly|2|interpret|The peak of the curve is believed to mark the best fuel.
+A hydrogen atom has the mass|2|calculate|The energy of the whole nucleus is given for one nucleon.
+The atoms of deuterium, tritium|2|calculate|The neutron is left out of the products.
+In a nucleus with 236 nucleons|1|calculate|The gain of one nucleon is taken for the energy of the fission.
+One fission of uranium-235|2|calculate|The powers of ten are added wrongly.
+# fission|Fission and the chain reaction|chain|Count neutrons through one generation again|Compare the growth with other processes > odes
+Where does most of the energy|2|recall|3=The part that escapes is believed to be the largest.
+Uranium-235 absorbs a neutron|1|calculate|3=The neutron that starts the fission is not counted.
+What does fissile mean?|1|recall|2=Fissile is believed to mean heavy.
+In a reactor k stays at exactly|1|interpret|1=A chain reaction is believed to grow in every case.
+k is 0.95. What happens to|1|interpret|2=A value just below 1 is believed to be steady.
+What is the critical mass?|1|recall|2=The critical mass is taken for the mass of a reactor.
+What happens to the chain reaction?|1|interpret|A value slightly above 1 is believed to be steady.
+A fission of uranium-235 by|1|calculate|The first neutron is not counted.
+With k = 2 and one first fission,|1|calculate|The number is multiplied by 10 and not doubled ten times.
+A neutron splits plutonium-239,|1|calculate|The first neutron is not counted.
+Of 100 neutrons born in a core,|2|calculate|The number of new neutrons for each fission is taken for k.
+A bare ball of fissile metal|2|apply|Only the mass is believed to matter, and not the shape or the density.
+# slow|Slow neutrons and enrichment|slow|Slow a neutron down by collisions again|Study elastic collisions > motion
+Why is water a good moderator?|2|explain|1=A dense material is believed to slow neutrons because they cannot enter.
+What does a moderator do?|1|recall|1=Slowing and absorbing are confused.
+What does enrichment raise?|1|recall|1=The share of the wrong isotope is believed to rise.
+Why can heavy water run a reactor|2|explain|3=The fuel is believed to be in the water.
+In a head-on elastic collision|1|calculate|A heavy nucleus is believed to stop a neutron more effectively.
+In collisions with hydrogen,|2|calculate|The energy is believed to fall by the same amount in each collision.
+Natural uranium contains 0.711%|3|design|The uranium-235 that stays in the depleted part is forgotten, which gives 5.63 kg.|The uranium-235 that enters must equal the sum in the fuel and in the depleted part.
+# control|Control of a reactor|delayed|Compare prompt and delayed neutrons again|Learn how feedback keeps a system steady > robotics
+Why do the few delayed neutrons|2|explain|1=The few delayed neutrons are believed to carry much energy.
+What share of the neutrons|1|recall|2=The decimal point is misplaced.
+What is a scram?|1|recall|2=The word is taken for a quick start.
+Which state must a power reactor|2|recall|2=Critical is believed to mean dangerous.
+An experienced operator sees|2|interpret|2=The rising count is overlooked.
+Why does a new core contain|2|explain|3=The extra fuel is believed to serve as a shield.
+Each fission frees neutrons,|1|design|A steady power is believed to need more than one new fission.
+In a reactor 99.35% of the|2|calculate|The two times are averaged without their shares.
+A reactor has k = 1.001, and|2|calculate|The growth is added and not multiplied, which gives 1.6.
+A neutron source feeds a core|1|calculate|A core below critical is believed to have no steady number of neutrons.
+In many reactors, water both|2|explain|Losing water is believed to raise the power in every type of reactor.
+# afterheat|Decay heat and safety|afterheat|Follow the heat after a shutdown again|Compare the risks in numbers > inference
+The chain reaction in a power|1|explain|1=The fuel is believed to burn chemically.
+A reactor of 3,400 MW is shut|2|recall|1=A reactor is believed to be cold once it is shut down.
+Why can nobody switch off decay|1|explain|2=The heat is believed to be only stored in the water.
+What melted much of the fuel|1|recall|1=A power reactor is believed to be able to explode like a bomb.
+What do Three Mile Island and|1|recall|1=The fire at Chernobyl is carried over to other accidents.
+What is passive safety?|1|recall|3=Passive is believed to mean switched off.
+Which advantage of a very small|2|explain|2=A small core is believed to waste fewer neutrons.
+Why is decay heat easier to|2|explain|1=Small reactors are believed to have no decay heat.
+One day after shutdown the|1|calculate|The heat after a day is believed to be too small to matter.
+Match each accident with its|1|recall|All three accidents are believed to be uncontrolled chain reactions.
+A small source gives a dose|1|calculate|The rate is believed to fall in proportion to the distance.
+A layer of 1.2 cm of lead halves|1|calculate|The thickness is multiplied by 500 or by 1,000.
+# plant|Power plants|plant|Follow the energy from fuel to grid again|Balance supply and demand > power
+What does the steam do in a|1|recall|1=The steam is believed to act as the moderator.
+Why does the water in the core|1|explain|1=Water that does not boil is believed to be cold.
+Why is zirconium used around|1|explain|2=The metal is believed to be part of the fuel.
+Follow the energy in a pressurized|1|recall|The two circuits of water are confused.
+Follow the energy in a power|1|recall|The two circuits of water are confused.
+A town uses 3 MW on average.|1|calculate|1=The power is multiplied by the days and not by the hours of a year.
+A reactor produces 3,400 MW|1|calculate|The heat of the reactor is taken for its electric power.
+One tonne of fuel in a modern|2|calculate|The electric power is used in place of the heat.
+Two reactor cores have the|1|calculate|Surface and volume are believed to grow by the same factor.
+A harbor town needs up to 4.5|1|design|The reserve for service is forgotten.
+# breed|Breeding and waste|breed|Follow a neutron capture and two beta decays again|Track dangerous substances in water > water
+What does thorium-232 need|1|recall|1=Thorium is believed to need only heat.
+What does uranium-238 become|1|recall|3=The chains of uranium and thorium are confused.
+What does fertile mean?|1|recall|1=Fertile and fissile are confused.
+A radioactive isotope has a|1|interpret|1=A long half-life is believed to mean strong radiation.
+Which substance is more radioactive|1|interpret|1=A long half-life is believed to mean strong radiation.
+After five half-lives, 1/[[#32]]|1|calculate|The number of half-lives is taken for the divisor.
+Put the steps from thorium|1|recall|Thorium is believed to split at once after the capture.
+In a reactor, 100 atoms of|3|calculate|Only the first round of new fuel is counted, which gives 160.|Each round is 60% of the one before it.
+Cesium-137 has a half-life|1|calculate|One thousandth is believed to need a thousand half-lives.
+One waste contains cesium-137|2|judge|The longest half-life is believed to mean the greatest danger.
+# fusion|Conditions for fusion|barrier|Compare the speed of nuclei with their repulsion again|Look at fusion in the Sun > stars
+Why must fusion fuel be so|1|explain|2=The heat is believed to change the mass.
+Why must a fusion fuel be so|1|explain|3=Hot nuclei are believed to lose their charge.
+Why is tritium rare in nature?|1|explain|1=The gas is believed to escape because it is light.
+Why must a deuterium–tritium|1|explain|1=Tritium is believed to be abundant.
+Does it describe fission or|1|recall|The two processes are exchanged.
+Which process needs which condition?|1|recall|The two processes are exchanged.
+Which three quantities make|1|recall|1=Quantities of electricity are confused with those of a plasma.
+Which three quantities form|1|recall|3=Quantities of electricity are confused with those of a plasma.
+The electric energy of two|2|calculate|The average energy of the nuclei is believed to exceed the barrier.
+A plasma of deuterium and tritium|1|calculate|Density and temperature are believed to be sufficient without the time.
+A fusion power plant produces|2|calculate|The mass of the fuel is believed to be negligible for the supply.
+# confinement|Confinement and fusion gain|magnets|Divide fusion power by heating power again|Learn how magnetic fields bend a path > electromagnetism
+In 2022 a laser experiment|1|judge|1=Fusion energy is believed to appear as electricity.
+A machine gives 500 MW of fusion|1|calculate|1=The powers are subtracted and not divided.
+What holds the fuel together|1|recall|1=Every fusion machine is believed to use magnets.
+A tokamak produces 500 MW of|2|calculate|All of the fusion power is believed to heat the plasma.
+A deuterium nucleus has the|2|calculate|The powers of ten are handled wrongly, or meters are given for millimeters.
+In a laser experiment 2.05|1|calculate|The gain of the target is taken for the gain of the whole plant.

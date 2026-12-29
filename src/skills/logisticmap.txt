@@ -1,0 +1,20 @@
+# rule|Constructing the logistic map|rule|Rescale the count by capacity|Find the fixed points > logisticmap#fixed
+In x next = rx(1 − x) with x a habitat fraction, what represents free space?|1|interpret|The growth factor is confused with unused habitat.
+A logistic map has r = 3.2 and x = 0.8. The next fraction is|2|calculate|Growth is applied without crowding.
+For how large a nonnegative rate r does rx(1 − x) still keep every unit-interval input in that interval?|2|apply|Loss of stability is confused with escape.
+An Euler approximation alternates around carrying capacity while the exact continuous growth law rises monotonically. What should be tested first?|3|judge|An artifact of discretization is taken as a physical cycle.
+# two|Cycles and multipliers|two|Remove fixed roots from the second iterate|Measure parameter intervals > logisticmap#scale
+Why remove fixed points when solving F²(x) = x for period two?|1|explain|Any two-step return is assigned least period two.
+For a logistic map at r = 2.8 the nonzero fixed point has multiplier 2 − r =|2|calculate|The multiplier at zero is used at the other fixed point.
+What does the attracting logistic pair do at r = 1 + √6 as r increases?|2|interpret|Existence and attraction are treated as identical.
+Which test gives a superstable logistic cycle?|3|apply|An average of slopes replaces their product.
+# windows|Reading a bifurcation diagram|windows|Inspect several late triples|Challenge a claim about windows > logisticmap#transfer
+What does one vertical column of a sampled logistic bifurcation diagram collect?|1|recall|The parameter axis is read as time.
+Successive parameter gaps are 0.0946 and 0.020317. The earlier gap divided by the later one is about|2|calculate|The spatial and parameter scaling factors are interchanged.
+What suggests intermittency near the birth of a period-three window?|2|interpret|A temporary near-return is treated as a lasting cycle.
+For a continuous interval map, what does existence of a point of least period three guarantee?|3|judge|An existence statement is mistaken for a typical outcome.
+# exact|Exact orbits and distributions|exact|Double the angle and identify reflections|Model extra memory > logisticmap#extensions
+At r = 4 what happens to the angle t in x = sin²(πt) per step?|1|interpret|State growth is confused with angle addition.
+For x next = 4x(1 − x) and x initially 0.5, the second iterate is|2|calculate|The maximum output is treated as a fixed point.
+For x = sin²(πt), what is the least logistic period at rate four from t = 1/3?|2|apply|Different angle labels are assumed to be distinct states.
+Under uniform angle t on the unit interval, what fraction of sin²(πt) values are at most one quarter?|3|judge|Uniform angles are assumed to give uniform heights.

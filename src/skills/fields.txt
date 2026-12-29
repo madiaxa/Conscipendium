@@ -1,0 +1,42 @@
+# integration|Integration beyond the first course|improper|Compare the two halves of the improper integral again|Integrate limits of functions > measuretheory
+In integration by parts for|1|apply|1=The exponential is chosen, although differentiation does not change it.
+Which method suits each integral|1|apply|Substitution is tried without a factor that is the derivative of the inner function.
+Which integral over [1, ∞)|2|judge|1=Functions that tend to zero are believed to have a finite integral.
+Symmetric cancellation of 1/x across|2|judge|1=Cancellation by symmetry is accepted as a value.
+The integral of x e^(−2x)|2|calculate|The upper limit is replaced by a large number and not by a limit.|Integrate by parts, or use the factorial integral.
+A solid over [−1,1] has|2|apply|1=The shape of the sections is believed not to matter if the side or radius is the same.
+The curve y = (2/3)|3|calculate|The slope is added to 1 without being squared.|The length element is √(1 + y′²) dx.
+# series|Infinite and power series|power|Add the squares until little is missing again|Learn when a series of functions keeps continuity > realanalysis
+What is the sum 1|1|calculate|1=Only the first two terms are added.
+A geometric series starts at|1|calculate|The first term is multiplied by the ratio and not divided by 1 minus the ratio.
+Each square adds half of|2|calculate|The added part is compared with 1/50 and not the missing part.
+What is the interval of|3|calculate|3=The two endpoints are not tested one by one.
+Using the terms up to|3|calculate|The terms are integrated without the new denominators.|Replace e^(−x²) by its series and integrate term by term.
+For y′ = y(2 −|1|interpret|1=The unstable rest value 0 is chosen.
+# curves|Curves and motion|paths|Follow the point along its path again|Measure how a surface bends > geometry
+A position is (3t, 4t).|1|calculate|1=The two components are added.
+A particle moves along (t²,|2|calculate|The size of the velocity is differentiated instead of the vector.|Differentiate each coordinate twice.
+The curve r = 2|2|calculate|The area is found as the integral of r and not of r²/2.|Use half the integral of r² over the angle.
+The curve x = t²|2|calculate|dy/dx is taken as dy/dt alone.|Divide dy/dt by dx/dt.
+# derivative|The derivative as a matrix|derivative|Move one input at a time and watch the outputs again|Read curvature from second derivatives > surface#constrained
+For a map from ℝⁿ|2|interpret|1=Rows and columns of the Jacobian change places.
+Complete the Jacobian matrix of|2|calculate|The partial derivatives are placed in columns by output.|The first row belongs to the first output.
+Let z = x²y with|2|calculate|Only one of the two ways in which t acts is counted.|Add one product for each of the variables x and y.
+A function has f(1, 2)|2|calculate|The change is computed with only one partial derivative.|Add the change caused by x and the change caused by y.
+The map x = u|3|calculate|The scale factor is taken from one of the two derivatives only.|Find the determinant of the Jacobian.
+# extremes|Extremes and the Hessian|optimization|Sort the stationary points by their eigenvalues again|Handle a boundary with a multiplier > surface#constrained
+At an interior stationary point|2|interpret|3=Eigenvalues of different signs are believed to leave the question open.
+For f(x, y) = x³|2|calculate|The mixed derivative is not squared in the determinant.|Compute f_xx f_yy − f_xy².
+Each function has a stationary|2|interpret|The sign of one second derivative is believed to decide alone.
+The second-derivative test gives no|3|explain|A zero determinant is believed to mean that there is no extreme.
+# multiple|Multiple integrals|volume|Cut the region into slices again|Choose spherical coordinates for a cone > surface#spherical
+What is the mass of|2|calculate|2=The density is integrated without the factor 2 of y.
+In polar coordinates the small|1|calculate|The factor r is left out.
+The integral of e^(−x² −|3|calculate|The factor r is forgotten in the area element.|Use polar coordinates and substitute u = r².
+The region between y =|2|calculate|The mass is not divided out.|Divide the integral of x by the area.
+# vectors|Vector calculus|lines|Follow the paths through the field again|Write all these theorems as one > manifolds
+A particle is pushed by|2|interpret|The longest path is believed to have the most work.
+Which statements about Green’s theorem|2|judge|The theorem is believed to hold around a point where the field is undefined.
+The integral of y dx|2|calculate|The field is multiplied by the length of the path and not by its direction.|Write x = t, y = t² and dy = 2t dt.
+The field F = (2x,|2|calculate|The volume is forgotten, and the divergence alone is given.|Use the divergence theorem.
+The counterclockwise integral of (x|2|calculate|The partial derivatives are added and not subtracted.|Green’s theorem uses Q_x − P_y.

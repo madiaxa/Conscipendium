@@ -1,0 +1,84 @@
+# units|Units and layers|perceptron|Change the weights and the bias of the perceptron again|Say why one line cannot solve XOR and two can > neural#layers
+Weights are (2, −1), inputs are (3, 4)|1|calculate|1=The bias is left out of the sum.|Multiply each weight by its input first.
+The lamp should light only when both|2|design|A bias that is too small lets one switch alone light the lamp.
+A small network computes OR(x, y)|2|calculate|1=The second unit is ignored, although both units give one.
+One straight line cannot separate|2|interpret|A region on the wrong side of only one line is chosen.
+# activations|Activation functions|activations|Compare the curves of the activation functions again|Explain how a skipped layer keeps gradients large > neural#residual
+What does stacking only affine layers|2|explain|1=More layers seem to make a model more powerful even without a bend between them.
+The ReLU function turns|1|recall|ReLU is mistaken for the absolute value, so −3 becomes 3.
+Let s stand for the sigmoid|3|calculate|The slope is given as s alone, without the factor 1 − s.
+The slope of the sigmoid function|2|calculate|The largest value of the function, 1, is taken for its largest slope.
+Which activation functions saturate|2|interpret|Every curved or bent function is believed to saturate.
+Complete the table. The leaky ReLU|1|calculate|The leaky ReLU is also applied to positive inputs.
+Why can a deep network with sigmoid|3|explain|The slow start is blamed on the learning rate alone.
+# forward|Forward propagation|forward|Follow one input through the network by hand again|Try an unfamiliar architecture > neural#architectures
+A hidden layer has two ReLU units. The inputs|2|calculate|The activation function is forgotten, so −2 is passed on.|Work out z for each unit before you apply ReLU.
+Two hidden units return 3 and 0|1|calculate|The bias of the output unit is left out.
+A layer turns 4 inputs into 3 outputs|2|calculate|Rows and columns change places, or the biases are not counted.
+A network with one hidden layer turns|1|recall|The activation function is applied before the weighted sum.
+A batch of 32 inputs with 10 features|2|calculate|The batch size is believed to change inside the network.
+A unit applies the sigmoid function|1|calculate|A weighted sum of 0 is believed to give an output of 0.
+A unit has one input x, the weight w|2|calculate|Only the product w x is squared, and the bias is added afterward.
+Somebody says that every forward pass|2|explain|Calculating an output is confused with learning from it.
+# loss|Loss functions|loss|Compare the two losses for the same prediction again|Choose a loss for labels that depend on each other > classify#sequences
+The predictions are 3 and 5|1|calculate|The errors are added without being squared, or the sum is not divided.
+A classifier gives the right class|2|calculate|The loss is given as 1 minus the probability.
+Match each task with a loss|2|apply|One softmax is used for tags that can be true together.
+The cross-entropy loss of one example is −ln p, where p is|1|calculate|The probability itself is taken for the loss.
+# backprop|Backpropagation|backprop|Go through the chain rule experiment again|Find the gradient of a shared filter weight > neural#architectures
+Which calculus rule lets gradients|1|recall|3=A layer is seen as a product of functions and not as a function inside a function.
+Let z = w x, a = z²|3|calculate|The local derivative is given without the factor from the layers behind it.|Start with a. Each row needs the row above it.
+For the loss L = (w x − y)²|2|calculate|The inner derivative x is forgotten.
+A value feeds two branches|2|calculate|The contributions of two paths are multiplied and not added.
+A network computes hidden sums|2|recall|The derivatives are listed in the order of the forward pass.
+The weighted sum of a ReLU unit is −1.5|2|calculate|The gradient is passed on although the unit is switched off.
+To test a gradient, somebody measures|2|calculate|The change of the loss is not divided by the change of the weight.
+A program could find each derivative|3|explain|Backpropagation is believed to estimate the gradient where the other method is exact.
+# optimization|Gradient descent|optimization|Move the learning rate in the bowl again|Compare two optimizers fairly > optnet#steps
+A scalar parameter is 2|1|calculate|1=The step goes along the gradient and so uphill.
+A weight is 5, its gradient is −2|2|calculate|The minus sign of the gradient is dropped, so the weight goes down.
+The ball starts at 0 and takes|2|design|A larger learning rate is believed to be faster in every case.
+Put one round of training in order|1|recall|The weights are changed before the gradients are known.
+Gradient descent with the learning rate r|2|calculate|The gradient of w² is taken to be w² itself.
+# generalization|Generalization|generalization|Investigate overfitting in the experiment|Judge a gain that could be luck > optnet#evidence
+Match each set of data with its job|1|recall|The test set is used to choose settings.
+After 10, 20, 30 and 40 rounds|2|interpret|The round with the lowest training loss is chosen.
+Sort each measure by the problem|2|apply|A larger network is believed to cure every error.
+People make about 2% errors|3|judge|A high validation error is called overfitting without a look at the training error.
+Dropout with a rate of 0.2|1|calculate|The rate is taken for the share of units that stay.
+A model names 99% of its training|3|judge|The high training accuracy is taken for proof that the model has learned the task.
+# architectures|Networks for images and sequences|architectures|Slide the filter over the pixels again|Compare recurrent designs > optnet#recurrent-designs
+One filter weight multiplies 2 and 5|3|calculate|1=A sign is lost when the two contributions are added.
+Which idea belongs to which kind|1|recall|Sharing weights is mistaken for a mark of transformers alone.
+With stride 1 and no padding a width|2|calculate|The filter is allowed to run over the edge, which gives 9 starts.
+A scalar memory obeys h = 0.5|2|calculate|1=The inputs are added without halving the earlier state.
+An LSTM cell starts at 0.8|2|calculate|The minus sign of the new content is lost.
+What does a residual block y = x|1|explain|1=A branch that produces zero is believed to erase the signal.
+A diffusion model mixes an image with noise by x = √ā x₀ +|2|calculate|The image and the noise are multiplied by ā and 1 − ā without taking square roots.
+A noisy value was mixed by x = √ā x₀ + √(1 − ā) ε with ā =|3|calculate|The estimated noise is subtracted without its factor.|Write down the mixing formula and solve it for the clean value.
+Put one training step of a diffusion model in order.|2|recall|The network is believed to see the clean image when it makes its estimate.
+# attention|Attention|attention|Work through the three weights of one query again|Compare full and sparse attention > optnet#lookback
+An attention calculation combines|1|calculate|1=The plain average of the two values is taken.
+For predicting the next token|2|explain|2=The mask is confused with a treatment of positions.
+A query is (1, 0, 1, 2) and a key is (2, 3, 0, 1). Their|2|calculate|The dot product is divided by the length 4 and not by its square root.
+In a text of 5 tokens, each token may attend to itself and|2|calculate|A token is not counted among those that it may read.
+# experts|Mixture of experts|experts|Route the tokens in the experiment again|Work out what routing saves > optnet#experts
+A layer has 6 experts of 5 million|2|calculate|1=All six experts are counted, although only two run.
+A router keeps one expert|3|explain|3=The share is believed to depend on the number of experts.
+Four experts receive 7, 3, 2 and 0|2|calculate|1=Free places elsewhere are believed to take the surplus without rerouting.
+Two selected experts return 2 and 8|1|calculate|The two outputs are averaged without their shares.
+# storage|Storing and running a model|model-files|Calculate the size of a stored model again|Work out the size of a recurrent state > optnet#recurrent-designs
+A model has 2 billion weights|1|calculate|3=Four bytes are counted for each weight, as in 32-bit numbers.
+What do the first 8 bytes|2|recall|3=The first number is taken for the size of the file.
+Why can an untrusted pickle|2|explain|1=The danger is looked for in the numbers and not in the instructions.
+A group of weights has a largest|2|calculate|1=The largest mark is taken for the size of one step.
+Why do practical formats give each|3|explain|1=Smaller groups are believed to keep the full precision.
+Weights take 20 GB and memory|2|calculate|2=The division is turned upside down.
+A prompt has 500 tokens|3|calculate|2=Reading the prompt is not counted as work.
+A handheld guide stores a language model with 4 billion|2|apply|Bits are taken for bytes.
+# speech|Speech and sound|speech-numbers|Change the frame length in the spectrogram again|Plan a talking device > neural#voice-guide
+A longer frame separates|2|explain|1=A longer frame is believed to lose low tones.
+A CTC model outputs the row|2|apply|1=Equal letters are merged even across a blank.|Merge repeats first and remove the blanks afterward.
+A reference has 10 words|2|calculate|1=Extra words are not counted as errors.
+What does a vocoder do|1|recall|3=The vocoder is confused with the part that recognizes speech.
+Computing 12 seconds of speech|1|calculate|1=The length of the speech is divided by the computing time.

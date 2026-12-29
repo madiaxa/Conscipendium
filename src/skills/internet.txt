@@ -1,0 +1,72 @@
+# addresses|Addresses and routing|address|Match addresses with blocks again|Divide a block of addresses among four offices > internet#address
+An address matches 10.0.0.0/8 and|2|apply|1=The larger block is believed to win.
+How many addresses are in a /30|1|calculate|1=The length of the prefix is read as the number of addresses.
+In 2021 Facebook’s servers ran|2|explain|3=A broken cable is suspected behind every outage.
+How does a relay reach a phone|3|apply|1=The private address of a home network is believed to be reachable from outside.
+An IPv4 address has 32 bits. In|1|calculate|The number of fixed bits is used as the exponent.
+Every number is the cost of a link.|2|calculate|The path with the fewest stops is chosen.
+The address 192.168.10.77/26 lies|3|calculate|The network is believed to begin at the address itself.|A /26 leaves 6 bits, so blocks begin at multiples of 64.
+A router knows 10.0.0.0/8 through|2|apply|The first entry that fits is used and not the most exact one.
+A router reaches neighbor B at|2|calculate|The nearest neighbor is chosen without the rest of the way.
+A laptop with a private address|3|interpret|The home router is believed to send packets to the outside with the private address.
+# transport|TCP and delivery|tcp|Lose a packet and watch the sender again|Work out the window for a fast link across an ocean > internet#cable
+Two packets of a file arrive in|1|recall|3=The size of a packet is believed to show its place.
+Who repairs a lost packet in an|2|explain|3=The network is believed to repair its own losses.
+A window of 125 KB is sent per|2|calculate|1=Bytes and bits are not converted.
+What does a sender do when packets|2|explain|3=A lost packet is believed to end the connection.
+What does a TCP acknowledgment|3|judge|1=A receipt from the transport layer is taken for one from the reader.
+One read contains half a message.|2|apply|1=One read is believed to deliver exactly one message.
+A computer received these packets,|1|interpret|The late packet 3 is believed to be lost.
+A client opens a TCP connection|1|recall|The client is believed to send data before the server has answered.
+A TCP segment carries 500 bytes,|2|calculate|The acknowledgment is believed to name the last byte that arrived.
+A TCP connection in slow start|3|calculate|The window is believed to grow by one segment in each round.|Write down the window of each round and add them.
+A link carries 100 Mbit/s, and|3|calculate|Bits and bytes are mixed.|Multiply the rate by the round-trip time and divide by 8.
+# delay|Bandwidth and delay|cable|Shorten the way to the server again|Predict the loading time of a page from its round trips > internet#page
+A server is 3,000 km away by fiber|1|calculate|1=Only the way there is counted.
+A small page from another continent|2|judge|1=More bandwidth is believed to make every page faster.
+What limits you most, bandwidth|1|apply|A video call is believed to be limited by bandwidth alone.
+The parts of a connection manage|1|calculate|The speeds of the parts are averaged or added.
+At 8 megabits per second a 5 MB|2|calculate|Bytes and bits are not converted.
+A packet of 1,500 bytes is sent|2|calculate|Only one of the two times is counted.|Work out the time to push the packet into the line and the time to travel.
+A family changes from 100 Mbit/s|3|explain|The larger number on the contract is believed to shorten every wait.
+# names|Names, pages and faults|names|Follow the lookup of a name again|Find a fault with only three tests > internet#broken
+A site has moved, but some people|2|explain|1=The browser is blamed for the old answer.
+You get a page that says 404. What|1|interpret|1=Every error page is taken for a broken connection.
+Sites fail by name, but a known|2|interpret|1=The cable is suspected although one address answers.
+You open a web page for the first|2|recall|The page is requested before the keys are agreed.
+Match each abbreviation with its|1|recall|TCP and IP are given the same job.
+A resolver with an empty memory|2|recall|The root server is believed to know every address.
+Match each HTTP status code with|1|recall|Errors of the client and errors of the server are exchanged.
+The address behind a name is already|3|calculate|The page is believed to arrive in a single round trip.|Count the trips before the request can be sent.
+No website opens on your laptop.|2|apply|Every test is believed to check the whole path at once.
+# cables|Ethernet and cables|cabletypes|Choose the cable for the three rooms again|Plan the wiring of an office > internet#cabletypes
+Why are the two wires of a pair|2|explain|1=The twist is believed to improve the copper.
+A pair carries +500 and −500 mV.|2|calculate|1=The noise is added to the difference.
+A link between two gigabit devices|2|interpret|2=A better cable is suspected of being the fault.
+What does equipment that follows|2|recall|3=The length of the cable is believed to decide.
+Your contract gives 300 Mbit/s|2|judge|1=The category of the cable is believed to raise the speed of the contract.
+You need 10 Gbit/s over 80 m of|2|apply|1=Cat 6 is believed to keep its speed over the full 100 m.
+What does S/FTP on a cable tell|2|recall|1=The letters are believed to describe the length.
+Why is fiber a good choice between|2|explain|1=Fiber is believed to carry power as copper does.
+Put these layers of an S/FTP cable|1|recall|The foil of the pairs is placed outside the braid.
+Which kind of cable suits the place?|1|apply|Solid wires are chosen for a cable that is often bent.
+Which of these cables carry 10|2|recall|Cat 6 is believed to reach 90 m at this speed.
+A cable must carry 100 Mbit/s but|2|recall|All four pairs are believed to be needed at every speed.
+You plan a cable of 70 m in a wall|2|interpret|The limit of 55 m is overlooked.
+# messaging|Messaging systems|receipt|Send a message through the outbox again|Design a chat for people who are often offline > internet#commission
+A chat app shows a sent message|2|judge|2=A sent message is taken for one that has been read.
+How can a server avoid committing|3|design|3=The order of the two steps is changed, although a crash can still fall between them.
+Why reuse the original transaction|2|explain|2=The identifier is taken for a receipt.
+What should a phone do after a|2|design|1=A missed alert is taken to mean that nothing happened.
+Why expire typing events quickly?|2|explain|1=The rule is confused with protection against duplicates.
+Why can a picture bubble appear|2|explain|2=A small picture is taken for proof of the whole file.
+What best reveals a small group|2|judge|The average is believed to show rare slow cases.
+A chat app keeps outgoing messages|2|recall|The receipt is believed to come before the message is stored.
+A device has a continuous history|1|apply|The newest event is processed although one is missing.
+Nine people each use three devices.|2|calculate|The sending device is counted as well.
+A phone sends “pay 20 dollars”|3|design|A repeated request is believed to be harmless in every case.
+# privacy|Encryption|private|Look at what an outsider can see again|Compare transport encryption with end-to-end encryption > internet#private
+Why can a relay often route an|2|explain|1=A relay is believed to need the content in order to deliver it.
+A chat app sends its messages through|1|recall|TLS and TCP are given the same job.
+You open a page on a website with|2|interpret|Encryption is believed to hide who is talking to whom.
+A chat service uses TLS between|3|judge|A lock in the browser is believed to protect a message from the service itself.

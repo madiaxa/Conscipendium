@@ -1,0 +1,33 @@
+# closed|Affine and projective varieties|projective|Pass between affine and projective coordinates again|Find the points at infinity of a cubic surface
+Which property of the coordinate ring|2|recall|1=A field would mean that the set is a single point.
+Which subsets of the affine line|1|recall|1=The usual topology of the plane is used.
+Where do the parallel lines y|1|apply|1=The two coordinates of the direction are exchanged.
+The curve y² = x³ +|2|calculate|The multiplicity of the zero X³ = 0 is counted as 1.
+The set of points of ℂ³|1|calculate|Both equations are believed to describe one curve.
+Explain why any two nonempty open|2|explain|Small open discs around different points are believed to be open sets here.
+The hyperbola xy = 1 has|1|calculate|The curve is believed to have no points at infinity because it is closed in the plane.
+# intersect|Intersections and maps|bezout|Count intersections with multiplicity again|Count the common tangents of two conics
+How many points do a curve|1|calculate|1=The degrees are added.
+What is the intersection multiplicity of|1|calculate|2=The points are counted without multiplicity.
+The line y = c meets|1|calculate|A line that misses the parabola in the real plane is chosen.
+Which conditions does the count mn|2|judge|Bézout’s theorem is believed to need smooth curves.
+When are two varieties birational?|2|recall|2=Isomorphic is confused with birational.
+The curve y² = x³ is|1|calculate|The coordinates are exchanged.
+The circles x² + y² =|3|calculate|Each point is counted once, which contradicts the total 4.
+All circles in the plane pass|2|explain|The missing two points are believed always to have complex coordinates in the ordinary plane.
+# curves|Smoothness, divisors and Riemann–Roch|riemannroch|Use degree and genus in Riemann–Roch again|Embed a curve of genus 2 in projective space
+Which curve is singular at the|2|calculate|2=An inflection point is taken for a singular point.
+What is the degree of the|1|recall|3=The degree of the canonical divisor is given.
+A smooth projective curve has genus|2|calculate|2=The correction by the genus is forgotten.
+A smooth plane curve of degree|2|calculate|The genus is taken to be the degree minus 1.
+The curve y² = x³ −|2|calculate|Only the derivative with respect to y is set to 0.
+On the projective line the function|1|calculate|Infinity is forgotten, so that the degree is −3.
+On a curve of genus 1,|2|calculate|The formula for genus 0, degree + 1, is used.
+# modern|Sheaves, schemes and finite fields|schemes|Look at points with tangent directions again|Compute the zeta function of the projective plane over a finite field
+How does a scheme record that|2|interpret|1=Multiplicity is believed to be two separate points.
+Match each scheme with its description.|2|recall|The double point and the two separate points are exchanged.
+A smooth projective curve of genus|2|calculate|1=The bound 2g√q is left out.
+Which rules define sheaves on the|3|judge|Only the rule about restriction is tested, and not the gluing.
+The projective plane over the field|1|calculate|The points at infinity are forgotten, which gives 16.
+Count the points of the projective|2|calculate|The common point of the two lines is counted twice.
+The spectrum of ℤ[i] lies over|2|apply|The prime 2 is believed to split, because 2 = (1 + i)(1 − i).

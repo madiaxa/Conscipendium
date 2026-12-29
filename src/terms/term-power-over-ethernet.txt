@@ -1,0 +1,13 @@
+# idea|One cable for two jobs
+A camera is to hang under the roof of a barn. It needs a network and electricity. The network cable is quickly laid. A power socket under the roof means calling an electrician. Why not send the power through the network cable? It contains copper wires after all.
+<strong>Power over Ethernet</strong> does this. The switch at one end feeds a direct voltage of about 48 volts into the pairs of wires, and the device at the other end takes it out. Data and power do not disturb each other, because the data is a rapidly changing difference <em>between</em> the two wires of a pair, and the supply is steady and the same on both.
+First comes a greeting. The switch sends a small, harmless test voltage and looks for a certain resistance. Only a device that shows it gets the full voltage.
+# example|A worked example
+A camera under a roof needs 10 watts. One Ethernet cable from a suitable switch brings it both the network and the power, so no socket is needed there.
+# try|How much arrives?
+A part of the power warms the cable. Predict how the loss changes when the device needs twice as much power.
+LAB
+Simplified: all power flows through one pair out and one pair back of a common cable.
+# check|A distinction to remember
+Equipment that follows the standard tests the device before it sends power. Passive PoE adapters skip this test and can damage a device that expects no power.
+? You plug an ordinary laptop into a port with Power over Ethernet. Will it be damaged?|Not by equipment that follows the standard. The laptop does not show the agreed resistance, so the switch sends only data. Simple adapters that apply voltage without asking can do harm.

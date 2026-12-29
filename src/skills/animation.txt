@@ -1,0 +1,33 @@
+# timing|Frames and timing|illusion|Count frames and drawings again|Fit an action to a beat of music > rhythm#tempo
+A film runs at 24 frames a second and is drawn|1|calculate|1=The frames are counted and not the drawings.
+A film runs at 24 frames a second. How many|1|calculate|On twos is understood as two drawings for each frame.
+At 24 frames a second, holding|1|calculate|The number is doubled and not halved.
+Music plays at 120 beats|2|calculate|1=The frames of a second are given for one beat.
+What does an exposure sheet record|1|recall|3=The sheet is mistaken for a script.
+The figure should open its mouth|2|interpret|The action column is changed, although the word already stands on the right frame.
+# spacing|Spacing and weight|spacing|Space the drawings of a rolling ball again|Show two different weights > animation#brief
+Drawings of a ball sit close|1|interpret|1=Wide gaps are believed to mean slow movement.
+Which change alters timing|2|explain|1=Timing and spacing are used as one word.
+Where on a bouncing ball|2|apply|1=The ball is believed to be slowest near the ground.
+You stretch a falling ball|2|calculate|2=Only the height is changed, so the ball seems to grow.
+A ball falls from rest|2|calculate|The gaps between the drawings are believed to be equal.|The distance grows with the square of the time.
+A rubber ball falls|1|calculate|The second bounce is calculated from the first height again.
+Seven drawings of a rolling|1|design|The drawings are crowded at the start.
+The ball has just hit|2|design|The width is changed by the same number of points as the height.
+Two sacks of the same|3|design|Weight is shown only by the size or color of the sack.
+# acting|Keys, principles and overlap|keys|Plan an action from its key drawings again|Bring a coat to rest > animation#overlap
+What does a breakdown drawing decide|2|explain|2=The breakdown is mistaken for a plan of the whole film.
+A character crouches|1|recall|2=The preparation is taken for a second action.
+A dog stops running|2|apply|1=All parts of the body are believed to stop on one frame.
+Match each principle|1|recall|Overlap is mistaken for anticipation.
+The drawings that tell|1|recall|The names of keys and inbetweens are exchanged.
+A character in a long coat|3|design|The coat stops together with the body.
+# walk|Walks and backgrounds|walk|Build one step from four poses again|Move several layers behind a figure > animation#sheet
+During a normal walk|2|recall|1=The body is believed to be lowest when the legs pass.
+A figure walks on the spot while|2|explain|3=The number of drawings is blamed for the skating.
+Put the four poses|1|recall|The up pose is put directly after contact.
+A character takes one step|1|calculate|The frames of one second are taken for one step.
+A figure walks on the spot, and its|2|calculate|The background is moved by a whole step on every frame.
+A hurried character takes|1|design|More frames are believed to make a step faster.
+Which effect may be dangerous|1|recall|3=Any change of brightness is believed to be equally dangerous.
+Which practice looks after|1|judge|A fast loop that starts by itself is thought to be harmless.

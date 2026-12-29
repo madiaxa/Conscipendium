@@ -1,0 +1,11 @@
+# idea|Many vibrations in one note
+Pluck a guitar string. It swings as a whole, and at the same time it swings in two halves, three thirds, four quarters and so on. The halves are half as long and swing twice as fast. The thirds swing three times as fast. So one string produces a whole family of frequencies at once: f, 2f, 3f, 4f. Each member of this family is a <strong>harmonic</strong>. The lowest, f, is the <em>fundamental</em>, and it usually gives the note its name.
+Your ear does not hear a chord. It fuses the family into a single note and hears the mixture as color. A flute has weak upper harmonics and sounds soft. A violin has strong ones and sounds bright. That is how you can tell them apart when they play the same note.
+# example|A worked example
+A string that sounds at 110 Hz also vibrates at 220 Hz, 330 Hz and 440 Hz. You hear one note, and the mixture gives it its color.
+# try|Mix a tone
+Add harmonics to a fundamental of 110 Hz. Predict whether the added ones change how often the wave repeats.
+LAB
+# check|A distinction to remember
+The first harmonic is the fundamental itself, so the second harmonic is the first overtone. Drums and bells also have higher frequencies, but most of those are not whole-number multiples.
+? You touch a vibrating string lightly at its exact middle. Which harmonics survive?|Those that have a still point in the middle: the second, fourth, sixth and so on. The note jumps up an octave. Players call the result a flageolet tone or simply “a harmonic.”

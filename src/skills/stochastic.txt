@@ -1,0 +1,33 @@
+# foundations|Probability spaces and random variables|variables|Bound the tail with the mean again|See probability as a measure > measuretheory
+A number is drawn from|2|calculate|2=The probability for one digit is given.
+X has a finite expected|2|apply|1=A bound that needs the variance is used.
+Events have the probabilities 1/n|3|judge|1=The sum of the probabilities is used without independence.
+A random variable has mean|2|calculate|Markov’s inequality is used, although the variance is known.|How many standard deviations is 20 from the mean?
+Two fair coins are tossed.|2|calculate|Pairs of events are tested, but not all three together.|Compare P(A and B and C) with the product.
+# limits|Convergence and limit theorems|clt|Add more small contributions again|Compare modes of convergence in function spaces > functional#weak
+Which kind of convergence follows|2|recall|1=The strongest kind is confused with the weakest one.
+A roulette player bets n|1|recall|1=The deviation is believed to grow as fast as the number of bets.
+For which distribution do averages|2|recall|1=A long tail alone is believed to prevent averages from settling.
+Match each statement with its|1|recall|The law of large numbers is confused with the central limit theorem.
+A fair coin is tossed|2|calculate|The standard deviation of one toss is used for the sum.|Find the mean and the standard deviation of the number of heads.
+Describe random variables on [0,|3|explain|Convergence in probability is believed to say something about each single run.
+# conditioning|Conditional expectation|conditioning|Average over the outcomes that look alike again|Update a belief with evidence > inference
+A fair die shows X.|1|calculate|1=The mean of all six faces is given.
+E[Y²] is finite. Among all|2|recall|1=The information G is not used.
+Four outcomes are equally likely.|1|calculate|The average is taken over all four outcomes.
+A shop has on average|2|calculate|The mean number of customers is multiplied by nothing or the two means are added.|Find the mean for a fixed number of customers first.
+A fair coin decides between|3|calculate|Only the variation inside the groups is counted.|Add the mean of the conditional variances and the variance of the conditional means.
+# martingales|Martingales and stopping|stopping|Choose the start of the fair game again|Find when two groups can be compared fairly while data arrive
+Sₙ is a sum of independent steps ±1|2|judge|3=Every process built from a fair game is believed to be fair.
+A player with a limited|3|judge|2=A gain that is likely is believed to be certain.
+A fair game with steps ±1 starts at 0|2|calculate|The two distances are exchanged.
+A coin is tossed again|2|judge|A time that needs knowledge of the future is accepted.
+A fair game with steps ±1 starts at the|2|design|The start is chosen at a quarter of the way from the top.
+Sₙ is a sum of independent steps +1|2|calculate|The mean of eˣ is believed to be 1 because the mean of X is 0.|Find c so that the expected factor of one step is 1.
+# brownian|Brownian motion and Itô calculus|ito|Take the limit of the rough sums again|Solve the heat equation with random paths > pdes#heat
+Which statement holds for almost|2|recall|1=Rough points are believed to be rare exceptions.
+What is ∫ B dB|2|calculate|1=The rule of ordinary calculus is used.
+u is harmonic in a|3|explain|2=One long path is believed to be enough.
+For a standard Brownian motion|2|calculate|The two values are treated as independent.|Write B₅ as B₂ plus an independent increment.
+By Itô’s formula d(B³) =|3|calculate|The second-order term of Itô’s formula is left out.|Use d f(B) = f′ dB + ½ f″ dt.
+A price follows dS =|3|calculate|The correction −σ²/2 is left out.|Apply Itô’s formula to the logarithm.

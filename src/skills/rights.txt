@@ -1,0 +1,86 @@
+# scope|Scope of copyright|bundle|Decide what is protected and what is free again|Judge what a program contributes to a work > rights#machines
+A teacher buys a book of|1|interpret|1=Owning a copy is confused with owning the rights.
+When does copyright generally begin in|1|recall|1=Registration is believed to create the right.
+What does “original” mean in copyright|1|recall|1=Original is taken to mean new to the whole world.
+A composer sends you the only|2|apply|1=Holding the only copy is believed to give the right to publish.
+Which act raises a question about|1|apply|2=Selling a used copy is believed to need permission.
+Does a modern U.S. work need|1|recall|1=The © sign is believed to be a condition of protection.
+Which kind of protection fits best?|1|apply|Copyright and patent are confused for a technical invention.
+Which of these can copyright protect?|1|judge|Ideas and facts are believed to belong to whoever writes them down first.
+Does the act use the object|2|apply|Passing on a copy is confused with making one.
+Which statements agree with the position|2|judge|Any use of a program is believed to remove all protection.
+# economics|Economics of exclusive rights|society|Compare income today with income in 70 years again|Follow the income of one song > rights#song
+What does it mean that a|1|explain|3=The word is read as “without rivals.”
+At 5% a year, what is|1|calculate|1=The interest is added and not divided out.
+A payment of 100 arrives in|2|calculate|3=Interest is believed to raise the value of a distant payment.
+What is an orphan work?|1|recall|1=The word orphan is read as a missing title.
+Each of 40 searches for an|2|calculate|1=The chance of one success is given for all 40.
+What is the usual economic argument|1|explain|1=Exclusive rights are believed to lower prices.
+Match each word with its meaning.|1|recall|A right to refuse is confused with a work that can be used by many.
+At a yearly return of 5%,|1|calculate|The interest is given without the amount itself.
+A film uses a recorded song.|2|apply|One permission from the singer is believed to cover everything.
+A song is streamed one million|2|calculate|The band’s share is taken from the whole income, which gives $1,000.
+# fairuse|Fair use|exceptions|Weigh the four factors on one case again|Compare decisions of courts > rights#courts
+How many factors does U.S. fair|1|recall|3=The number is guessed, because the factors are thought of as a long list of permitted uses.
+A blogger adds the label “for|1|judge|1=An educational purpose is believed to be enough.
+Which use harms the fourth factor|2|apply|2=Damage to a reputation is confused with replacing a sale.
+You quote only one page, and|2|explain|1=A fixed safe amount is believed to exist.
+Which source gives a user more|2|apply|1=Unpublished works are believed to be less protected.
+The law of the United States|1|recall|The rule is confused with the public domain.
+Match each fair use factor with|2|apply|The purpose of the use and the nature of the work are exchanged.
+The factor about lost sales is|1|recall|The factor is believed to ask whether the user earns money.
+A teacher in the United States|3|judge|The educational purpose is believed to end the discussion.
+# commons|Public domain and Creative Commons|commons|Read the building blocks of a license again|Blend two works with different licenses > rights#mixing
+What is the public domain?|1|recall|1=Being online is believed to mean being free.
+What does CC0 do?|2|recall|1=The zero is read as a price.
+Can a work be in the|2|interpret|1=One worldwide public domain is believed to exist.
+You offer a work under CC0.|2|apply|1=A dedication to the public is believed to allow fees or lawsuits later.
+Which of these does a rich|1|explain|2=Free works are believed to bring license fees.
+Which statements about the public domain|2|judge|Whatever can be downloaded is believed to be in the public domain.
+A photo has the license CC|2|apply|NC is believed to forbid changes.
+Match each element of a Creative|1|recall|SA is read as “share always” and not as a rule for adaptations.
+Two works are blended into one|3|apply|All Creative Commons licenses are believed to fit together.
+A photograph under CC BY and|2|apply|The more permissive license is believed to win.
+You publish a cropped photograph under|1|apply|Naming the website where the picture was found is believed to be enough.
+# duration|Duration of copyright|duration|Find the right starting event for each kind of work again|Date one novel in three countries > rights#borders
+When do U.S. copyright terms generally|1|recall|1=The term is believed to end on a personal date.
+An author writes a novel in|1|calculate|3=The 95 years from publication are used for the work of a named author.
+A work made for hire is|3|calculate|2=The later of the two dates is chosen.
+An author sells the rights to|2|judge|1=A sale is believed to start a new term.
+When did an ordinary U.S. book|2|calculate|2=One year too many is added, although the term includes the end of 2025.
+A company logo is printed on|2|judge|3=A logo is believed to prove who the legal author is.
+In the European Union a novel|1|recall|The American term of 95 years is used.
+A U.S. book first published in|1|calculate|The first free year is given as the last protected one.
+A country protects works for 70|2|interpret|The oldest publication is believed to be free first.
+Give the last year of protection|2|calculate|One rule is used for all three works.
+# borders|International protection and enforcement|borders|Apply the rule of the shorter term again|Follow a complaint from the notice to the court > rights#enforcement
+Which rules follow from the Berne|2|recall|One world copyright is believed to exist.
+An author from country X died|2|calculate|The longer term of country Y is used.
+A drawing appears on a website|2|recall|The hosting service is believed to judge the case before it removes anything.
+Match each remedy with what it|1|recall|Every award of money is believed to need proof of the loss.
+U.S. law allows statutory damages from|2|calculate|Each copy is counted, which gives $225,000.
+# patents|Patents|patents|Mark filing, grant and end on one line again|Compare the bargain of a patent with that of a license > rights#licenses
+From which date is the ordinary|1|recall|1=The term is believed to begin with the first sale.
+A patent is filed in 2014|1|calculate|1=The term is counted from the grant.
+How long does a U.S. design|2|recall|1=The rule for utility patents is used.
+What does a patent ask the|1|explain|2=A patent is believed to require a working product on the market.
+What happens to an invention when|2|judge|2=An expired patent is believed to be renewable.
+Follow an ordinary invention through the|1|recall|The patent is believed to be granted before anyone examines it.
+# licenses|Open source licenses|licenses|Match each license with its duty again|Audit a program that mixes licenses > rights#release
+You modify an MIT library and|1|apply|1=The duty of the GPL is applied to the MIT license.
+What does Apache 2.0 state that|2|recall|2=Apache 2.0 is believed to be a copyleft license.
+What does the AGPL add to|2|recall|2=The stricter license is believed to forbid use on servers.
+“GPL-3.0-only” and “GPL-3.0-or-later” differ in what?|2|interpret|1=The word “only” is believed to limit sales.
+Someone sells a GPLv3 program and|1|judge|1=Free software is believed to mean free of charge.
+A program combines MIT code with|3|apply|1=The permissive license is believed to cover the whole.
+Match each license with its best-known|1|recall|The GPL and the AGPL are exchanged.
+Is the license permissive or copyleft?|2|recall|The Apache license is believed to be copyleft because it is long.
+You change a program under GPLv3|2|apply|The license is believed to demand that every change be sent back to the authors.
+# audit|Release audit|release|List every part of a small project again|Trace rights in a file-sharing case > napster#lesson
+What belongs in each row of|1|apply|3=The audit is believed to be about costs and not about permissions.
+A 1930 song appears in an|2|apply|1=The oldest layer is believed to decide for all others.
+You can find no license for|1|judge|1=Silence is believed to be permission.
+Why save the license text with|2|explain|3=Saving the text is believed to be enough to comply with it.
+You want to publish a program|2|design|The program’s own license is chosen before its parts are known.
+Which items belong in the audit|1|apply|Only code is believed to need a license.
+You want to publish a podcast|3|design|One permission is believed to cover the whole episode.

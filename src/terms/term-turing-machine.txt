@@ -1,0 +1,12 @@
+# idea|The simplest thing that can compute
+Imagine a very patient person with an endless strip of squared paper, a pencil and an eraser. They look at one square at a time. They know a short list of rules such as: <em>If you are in mood A and see a 1, write 0, take a step to the right and stay in mood A.</em> They understand nothing and only follow the rules. Which problems can such a person solve?
+Alan Turing asked this in 1936, before there were electronic computers. His answer was: every problem for which there is a step-by-step method at all. The imaginary device is the <strong>Turing machine</strong>. As far as anybody knows, no computer can solve a problem that it cannot, however fast it may be.
+He also showed that some questions are beyond it. No machine can decide, for every program, whether that program will ever stop.
+# example|A worked example
+One rule could say that if the head reads 1 in state A, it writes 0, moves right and stays in A. Another says that if it reads a blank, it stops. Together they turn every 1 in a row into 0.
+# try|Watch it add 1
+The machine adds 1 to a binary number. It starts at the right end. Predict what it does with a 1.
+LAB
+# check|A distinction to remember
+Nobody builds one for practical work, because it is very slow. Its value is in proofs. If no Turing machine can solve a problem, no ordinary program can either, however fast the computer is.
+? Somebody builds a new kind of computer that is a billion times faster. Does the list of unsolvable problems get shorter?|No. The proof does not depend on time. An unsolvable problem has no method that always ends with the right answer, at any speed.

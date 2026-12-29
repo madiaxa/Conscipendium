@@ -1,0 +1,12 @@
+# idea|Measuring speed against sound
+When something moves through air, it pushes the air aside, and the news of the push spreads at the speed of sound. At low speed the news runs ahead, and the air has time to make way. An object faster than sound arrives before its news. The air is taken by surprise and piles up in a thin, violent layer called a shock wave.
+So the bare speed matters less than its comparison with sound. The <strong>Mach number</strong> is that comparison: speed divided by the speed of sound in the air around. It is named after Ernst Mach, who photographed the waves around bullets in the 1880s.
+Sound is slower in cold air. High up, where it is cold, an airplane reaches Mach 1 at a lower speed than near the ground.
+# example|A worked example
+At sea level on a mild day sound travels at about 340 meters per second. At 11 km it travels at about 295, because the air is colder. An airliner at 250 meters per second is at Mach 0.74 near the ground and at Mach 0.85 at that height.
+# try|Outrun your own sound
+The object sends out a sound in all directions at regular moments. Predict the shape of the pattern below, at and above Mach 1.
+LAB
+# check|A distinction to remember
+The same Mach number is a different speed at a different temperature. Air can pass Mach 1 above a wing while the airplane itself is slower, since the air speeds up over the curve. Shock waves therefore begin before the airplane reaches Mach 1.
+? A supersonic airplane passes over you. Do you hear the boom once, at the moment when it breaks the sound barrier?|No. The cone travels along with the airplane during the whole supersonic flight. Everybody under its path hears the boom when the cone sweeps over them.

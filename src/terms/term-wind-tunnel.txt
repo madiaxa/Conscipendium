@@ -1,0 +1,11 @@
+# idea|Hold the airplane still and move the air
+Walking at 10 km/h through calm air feels just like standing still in a wind of 10 km/h. The air only cares about the difference. So nobody has to fly to find out how air flows around a wing. You fix a model to a balance and blow air past it. Such a channel with a large fan is a <strong>wind tunnel</strong>. The Wright brothers built one in 1901 from a wooden box, tested some 200 small wings and learned that the published tables were not reliable.
+The difficulty is size. Air flows around a small model as it does around the large original only if the <a href="glossary-reynolds-number.html" class="termLink">Reynolds number</a> is the same. A model at one tenth of the size would need ten times the wind, which would be faster than sound. Engineers use pressure or cold to make the air denser, or they correct the results.
+# example|A worked example
+For low speeds, a model at one fifth of full size needs about five times the wind speed to give the same Reynolds number in the same air. That is often impractical, so engineers may use cold or compressed air or correct the result.
+# try|Match the model
+The original flies at 60 m/s. Predict how fast the wind must be for a model at one quarter of the size.
+LAB
+# check|A distinction to remember
+Air moving past a fixed model gives the same forces as a model moving through still air. The walls, the supports and a floor that does not move can still disturb the result.
+? A car is tested in a tunnel with a normal, fixed floor. What is different on a real road?|On the road, the ground moves past the car together with the still air. Over a fixed floor a slow layer of air builds up. Good tunnels for cars have a moving belt as a floor.

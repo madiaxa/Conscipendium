@@ -1,0 +1,52 @@
+# strassen|Fast matrix multiplication|seven|Count the seven products again|Compare constants with exponents in real programs > numerical
+A method multiplies 2 ×|2|calculate|1=The number of products is divided by the block size.
+Why can Strassen’s identities for|2|explain|2=Blocks of equal size are believed to commute.
+Strassen’s recursion multiplies two 8|2|calculate|The seven products are counted once and not in every level.
+Why is the exponent of|2|explain|1=The bound is believed to come from the number of factors.
+A method multiplies n ×|2|judge|1=The smaller exponent is believed to win at every size.
+Put these upper bounds on|2|recall|Strassen’s exponent is believed to be the best one known.
+A method multiplies 3 by|2|calculate|The exponent is found as 23/3.|Solve 3 to the power w = 23.
+Strassen’s recursion is stopped at|3|calculate|The additions are ignored in the recursion.|Use T(n) = 7 T(n/2) for each halving, down to size 64.
+For the matrices A with|2|calculate|All seven products are added.|Add the two diagonal entries of each matrix first.
+# rank|Tensor rank and border rank|rank|Watch the border rank fall below the rank again|Relate rank to entanglement of three systems > entanglement
+In the tensor Σ aᵢⱼ|2|calculate|1=The entries of one matrix are counted.
+What does the rank of|2|explain|3=Additions are believed to be counted by the rank.
+The tensor a⊗a⊗b + a⊗b⊗a|3|judge|1=Rank and border rank are believed to agree in every case.
+Which statement about tensors of|3|judge|3=The limit of tensors of rank 2 is believed to have rank 2, as it would for matrices.
+Match each quantity with its|2|recall|Rank and subrank are exchanged.
+Two complex numbers (a +|2|calculate|Four products are believed to be necessary.|Find three products from which ac − bd and ad + bc can be formed.
+A tensor has rank 3,|3|explain|Closeness of tensors is believed to mean closeness of rank.
+Which statements hold for the|3|judge|Properties of matrix rank are carried over to tensors of order three.
+# compare|Comparing tensors and spectral points|compare|Restrict one tensor to another again|Look for invariants that decide a comparison > categories
+T is obtained from S|2|explain|1=A linear map is believed to be able to raise the rank.
+What are the ranks of|2|calculate|2=The number of nonzero coefficients is given.
+Which list of laws defines|3|recall|1=The laws for sums and products are exchanged.
+F is a spectral point with|3|interpret|1=A spectral point is believed to bound the rank from above.
+A rule F on tensors|3|judge|Additivity is believed to hold for ordinary sums.
+F is a spectral point in|3|calculate|The laws for direct sum and tensor product are exchanged.|Use additivity for ⊕ and multiplicativity for ⊗.
+The 2 by 2 by|2|calculate|The rank of one flattening is given for all of them.|Group the slots and count independent rows.
+# perimeter|Convex hulls and half the perimeter|perimeter|Move the fourth point inside the triangle again|Find widths of a shape from its projections > geometry
+One bit is shared exactly|3|apply|2=Each link is believed to need a full bit.
+What is half the perimeter|2|calculate|2=The whole perimeter is given.
+What does Cauchy’s formula say|2|recall|1=The width is believed to follow from the area.
+In a triangle with sides|1|calculate|The length of the shortest connection is confused with half the perimeter.
+Three points A, B and|1|interpret|A point outside the triangle is believed to keep the hull the same.
+If x + y ≥|3|calculate|Each link is given a full bit.|Add the three conditions x + y ≥ 1, y + z ≥ 1 and z + x ≥ 1.
+A square with sides of|2|calculate|The average is taken over the four sides.|Use Cauchy’s formula: mean width equals perimeter over π.
+# errors|Two sizes of an error|twoerrors|Make the error small in both senses again|Work with numbers that are close in the p-adic sense > slopes
+A whole number is divisible|2|judge|3=The number 2²⁰ is believed to be below one million.
+The r × r identity|3|judge|1=The large multiples are believed to be able to cancel the ones of the identity.
+A whole number n is|2|calculate|A multiple is believed to be small because it is zero modulo the number.|List the multiples of 125 near 0.
+Explain why a whole number|2|explain|Divisibility and size are believed to be the same kind of smallness.
+# places|Absolute values and the product formula|places|Look at one number from every place again|Use every place at once in an integral > harmonic
+What is the 2-adic absolute|1|calculate|1=The power of 2 is given and not its reciprocal.
+A nonzero fraction has the|2|apply|2=The product over the primes alone is believed to be 1.
+What is the field trace|2|calculate|1=The conjugates are multiplied and not added.
+What is the logarithmic height,|2|calculate|1=The height is taken from the numerator.
+The 3-adic absolute value of 5/18|2|calculate|The sign of the exponent is lost, which gives 1/9.
+Which numbers have a 2-adic|2|judge|A fraction with 16 in the denominator is believed to be small.
+Which number is a period|2|recall|1=Real numbers are all believed to be periods.
+For x = 12/5 the|2|calculate|The usual absolute value is left out of the product.|Factor numerator and denominator.
+In ℚ(√2) the number 3|2|calculate|The norm is taken as the square of the number.|Multiply the number by its conjugate.
+The kernel of a proof|2|judge|1=The kernel is believed to check whether the statement means what people think.
+The 3-adic absolute value of 4|2|calculate|The two absolute values are added, or the larger one is taken without a reason.|Add the numbers first, then count the factors of 3.

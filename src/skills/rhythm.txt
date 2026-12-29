@@ -1,0 +1,40 @@
+# beat|Beat, tempo and note values|tempo|Tap at several tempos and calculate the gaps again|Find where a beat stops being felt > rhythm#body
+You clap at an even pace|1|recall|2=The rhythm of the notes is mistaken for the beat.
+At 150 beats per minute|1|calculate|1=The number of beats per second is given.
+Notes sound once every 4|2|explain|Any regular sound is believed to create a beat.
+At 90 beats per minute|1|calculate|The answer is given in minutes, or one beat is counted as one second.
+At b beats per minute|2|calculate|The fraction is turned upside down.
+You count 12 beats|1|calculate|The beats per second are given as the tempo.
+A bar of 4/4 contains a dotted|1|calculate|The dot is not counted, so four eighths remain.
+A quarter note lasts one beat|1|calculate|The dot is believed to double the note.
+# meter|Meter and syncopation|meter|Move the accents within a bar again|Follow a long uneven cycle > rhythm#cycles
+Two bars both contain six|2|explain|1=A different grouping is mistaken for a different speed.
+A drummer plays only|3|explain|3=Syncopation is believed to belong to melodies.
+Match each term with its meaning|1|recall|Rhythm and meter are used as one word.
+Match each kind of dance|2|apply|Every bar with six eighths is believed to have three beats.
+Take a plain pattern|3|design|All strokes are moved off the beat, so nothing marks it any more.
+The eight switches are the eighth notes of a 4/4|1|apply|The second and the fourth beat are mistaken for off-beats.
+# even|Even patterns and cycles|even|Spread the strokes around the circle again|Combine two patterns of different length > rhythm#cross
+Three strokes are to be|2|calculate|2=The gaps are made equal although they do not fill the cycle.
+Sixteen steps contain five|2|calculate|1=The numbers of long and short gaps are exchanged.
+Eight steps contain five|2|calculate|The gaps are believed to be equal.|The gaps add up to the number of steps.
+A cycle has eight steps|2|design|The gaps are 3, 2 and 3, so the shortest one is not at the end.
+A pattern of 5 steps repeats|1|calculate|1=The two lengths are added.
+A pattern of 7 sixteenth|2|calculate|The number of repetitions of the pattern is given in place of the bars.
+A bar is grouped as 3|1|calculate|The four groups are counted as four eighth notes.
+# cross|Cross-rhythms|cross|Tap three against four slowly again|Compare the meeting points of 4 and 6 > rhythm#cycles
+One hand plays 4 even strokes in the time|3|calculate|1=The strokes that coincide are counted twice.
+Two drummers play 5 against 7|2|calculate|1=The smaller number is believed to be the number of meetings.
+One hand plays 3 even strokes|1|calculate|The two numbers are added.
+One hand plays 4 even strokes in 2.4|1|calculate|The gaps are assigned to the wrong hands.
+A cycle has 12 equal steps|2|apply|The strokes are placed four steps apart, like those of the first hand.
+# groove|Swing and playing together|swing|Change the swing ratio at two tempos again|Design a rhythm for walking people > rhythm#transfer
+At 120 beats per minute, eighth notes swing|2|calculate|2=The length of the short note is given.
+At 100 beats per minute, eighth notes swing|2|calculate|The beat is divided into three parts and not into four.
+The bar is one beat|1|design|The ratio 2 to 1 is set as 75% and 25%.
+People tap along with|2|explain|1=The early taps are explained by sharp hearing.
+Two musicians hear each other|2|explain|1=Musicians are believed to speed up when they wait.
+Two musicians stand 17 m|1|calculate|The delay is counted for the way there and back.
+A rhythmic feature appears|3|judge|1=What is common is believed to be inherited.
+Learn a hard two-hand|1|design|The final tempo is tried first.
+Someone claims that people who tap|3|design|Only the average speed of the taps is measured.

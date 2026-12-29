@@ -1,0 +1,119 @@
+# knowledge|Knowledge and reasons|knowledge|Ask again whether a true belief was lucky|Judge how a source has worked before > knowing#trust
+In Russell’s example, a person reads|2|interpret|1=The stopped clock is believed to be always wrong.
+A library compares its borrowers’ exam|2|interpret|3=A statement that is true by its wording is believed to need the records.
+A clock stopped exactly twelve hours|1|apply|1=Luck is believed to make the belief false.
+What is a belief?|1|recall|1=Beliefs are believed to be only what has been proven.
+What does epistemology study?|1|recall|1=An example of the lesson is taken for the subject.
+A register confirms a count of|2|interpret|1=A correct sum is believed to show a complete list.
+Eighty of 100 borrowers passed, and|1|calculate|2=The number who passed is given again.
+What does an empiricist stress?|1|recall|1=The empiricist is confused with the rationalist.
+Which claim can reason settle without|1|apply|3=A particular fact is believed to follow from reason.
+Is the belief lucky or well|1|judge|A true belief is believed to be a well-supported one.
+Every reason can be asked for|2|recall|Coherence is believed to be enough to show truth.
+Descartes imagined that a demon deceives|2|judge|A possible doubt is believed to destroy every claim to knowledge.
+Describe a case, without clocks, in|3|design|The case contains a false belief or a belief without a reason.
+# arguments|Forms of argument|arguments|Keep the form of an argument and change its topic again|Prove a claim about every case > proofs#induction
+Five lamps blink together. Suggesting a|1|apply|1=A likely explanation is believed to be proven.
+A valid deduction has a false|2|interpret|2=One false conclusion is believed to make every premise false.
+Every overdue lamp costs a fee, and lamp 8 is|1|apply|3=A statement about the future is read into a rule about fees.
+Every overdue lamp costs a fee, and lamp 8 had|1|judge|3=An implication is believed to work in both directions.
+18 of 20 random lamps work,|1|recall|1=A rule about most cases is believed to be a deduction.
+What is abduction?|1|recall|1=An explanation is believed to be a proof.
+An argument is valid and all|2|recall|2=Every conclusion is believed to be uncertain.
+What kind of reasoning is it?|2|apply|Abduction and induction are exchanged, because both are uncertain.
+From a random sample of 50|1|calculate|The number of working lamps is given in place of the share.
+“If it is a rose, it|1|judge|An implication is believed to work in both directions.
+The rule is “If a lamp|2|recall|The names of the valid and the invalid forms are exchanged.
+One step of this reasoning does|1|judge|A plausible conclusion is believed to follow.
+# minds|Biases in judgment|minds|Look for the case that could break the rule again|Compare with tricks of perception > mind#illusions
+The rule says: if a letter|2|apply|The red stamp is turned over, although it could only agree with the rule.
+In a town, 20% of the|1|calculate|A more detailed description is believed to be more probable.
+Match each habit of thought with|1|apply|Every mistake in judgment is called confirmation bias.
+A teacher fears that they grade|1|design|Knowing about a bias is believed to remove it.
+# induction|Induction and simplicity|induction|Find two rules that fit the same data again|See overfitting in a trained model > datasci#prediction
+Why is past predictive success alone|2|explain|1=Induction is believed to be contradictory and not unsupported.
+A lamp worked for 100 nights.|2|interpret|1=The simplest rule is believed to be the only one that fits.
+What is circular in “induction works|2|explain|1=The defense is believed to fail because of its style.
+Whose name is linked most closely|1|recall|1=The name of a famous scientist is chosen for a problem of philosophy.
+The formula n² + n +|2|calculate|Forty confirmations are believed to prove a general claim.
+Three curves were fitted to ten|2|interpret|The curve that passes through every point is believed to predict best.
+Is the measurement valid, reliable or|1|judge|A result that repeats is believed to be correct.
+A city pays its bus drivers|2|design|A number that rises is believed to show that the goal is being reached.
+# risk|Testable claims|risk|Say what would count against a claim again|Test a forecast by its record > forecast#verification
+A prediction derived from a model|2|interpret|1=The theory is believed to be the only thing that can fail.
+What did Popper ask of a|1|recall|3=Agreement among experts is believed to make a claim scientific.
+Which claim takes the greatest risk?|1|interpret|3=A claim that is almost certainly true is believed to take a risk.
+A rule says 80% pass. Five|2|judge|1=A rare event is believed to be impossible.
+A forecast fails. What may be|1|interpret|1=The theory is believed to be the only thing that can fail.
+One sentence of this advertisement could|1|judge|A sentence that sounds scientific is believed to be testable.
+“Plants grow better when you talk|2|design|The claim is made broader so that it cannot fail.
+A prediction failed. Does the reply|2|judge|Every defense of a theory after a failure is believed to be unscientific.
+# update|Updating with evidence|update|Count the true and the false alarms again|Use odds and likelihood ratios > probability#bayes
+A fault has prior probability 10%.|2|calculate|1=The detection rate is taken for the probability of a fault.
+A warning is equally probable with|2|explain|1=Evidence that tells nothing is believed to make both cases equally likely.
+100 of 1,000 switches are faulty.|2|calculate|1=The detection rate is taken for the probability of a fault.
+What is a prior probability?|1|recall|1=The prior is confused with the posterior.
+A warning is four times as|2|calculate|2=The ratio is added and not multiplied.
+Which mistake reads “80% of faults|1|recall|1=The mistake is believed to be one of calculation.
+A light goes on for 90%|2|interpret|1=A high detection rate is believed to be enough.
+A fault is present in 1|1|calculate|The perfect detection rate is taken for the answer.
+A fault has odds of 1|1|calculate|Odds of 1 to 4 are read as 1 in 4.
+You test 1,000 machines, and 10|2|interpret|A false alarm rate of 10% is believed to be low enough.
+Of 1,000 parts, 1% are faulty.|2|calculate|A test that is right 90% of the time is believed to be right in 90% of its reports.
+The odds of a fault are|3|calculate|The two ratios are added, which gives 8 to 9.
+# cause|Causes and associations|cause|Draw the arrows between the variables again|Adjust for a common cause > datasci#correlation
+Using a study lamp and passing|3|interpret|1=Selecting people is believed to be the same as assigning them.
+A reading lamp changes reading time,|3|explain|2=Holding a variable fixed is believed to be always an improvement.
+Passing rates are 80% with a|1|calculate|1=Percentage points are confused with percent.
+What does a causal question ask?|1|recall|3=Precision is confused with cause.
+Regular students borrow lamps more often|2|apply|2=A step after the cause is confused with a common cause.
+A study lamp and passing an|2|apply|1=A common effect is confused with a common cause.
+Students who use a lamp pass|2|interpret|A link through reading time is believed to mean that the lamp does not help.
+Of the students in a course,|1|calculate|The two rates are averaged without their weights.
+Ice cream sales and swimming accidents|1|interpret|One of the two effects is taken for the cause of the other.
+Regular and irregular students chose for|2|calculate|The difference between the totals is believed to be the effect of the lamp.
+Match each role with its example.|2|recall|Every third variable is believed to be a confounder.
+# design|Designing a study|design|Plan who gets what by chance again|Work out how large a sample must be > datasci#experiments
+In the usage of the U.S.|2|recall|1=Running the same calculation again is believed to be a replication.
+What does random assignment do?|2|explain|1=Assignment by chance is believed to make groups exactly equal.
+The sample grows ten times. What|2|calculate|1=The error is believed to shrink in step with the sample.
+A 95% interval for the effect|2|interpret|1=The middle of the interval is believed to be certain.
+What does a 95% confidence procedure|3|recall|1=The probability is believed to describe a moving truth.
+Plan a study that could prove|2|design|The data are collected before a failure has been defined.
+A single pass has probability 0.5.|2|calculate|The variance is confused with its root, 0.5.
+Lamps have no effect at all.|2|calculate|A difference in a large sample is believed to show an effect.
+With 25 students a pass rate|2|calculate|Twice the sample is believed to give half the error.
+By lot, 100 students are offered|1|calculate|Only the students who used the lamp are believed to count.
+A school wants to know whether|3|design|One school before and after the change is believed to be a sufficient comparison.
+# chance|Chance findings|chance|Count true and false discoveries again|Work with many tests at once > datasci#tests
+A laboratory tests 10 useless treatments,|2|calculate|The chance of a false success is believed to stay at 5%.
+A field tests 1,000 ideas, of|2|calculate|Five percent of the published results are believed to be false.
+A field’s tests confirm 45% of|3|interpret|Half of the tested ideas are believed to be false as soon as half of the results are.
+Which practices make false discoveries in|1|judge|Only fraud is believed to produce false results.
+What does a p-value of 0.03|2|interpret|The p-value is taken for the probability that the finding is wrong.
+# rivals|Separating rival explanations|rivals|Look for a case in which two explanations differ again|Write a verdict with its uncertainty > knowing#verdict
+In a study of reading, a|2|design|1=More repetitions are believed to separate two causes that always occur together.
+In a trial, students with neither|2|calculate|1=The difference in the other group is given.
+Two explanations predict the same result.|1|design|1=Repeating the same trial is believed to separate the explanations.
+In a museum 45 of 50|1|interpret|1=A difference between self-chosen groups is believed to be an effect.
+Put the steps toward a careful|1|apply|The verdict comes before the search for other explanations.
+Match each study with what made|2|recall|A discovery is believed to be accepted only when its mechanism is known.
+A plant on the windowsill droops.|1|design|An observation that fits the favorite explanation is believed to support it over its rival.
+A sensor reports 75% of attentive|2|calculate|The 75% are taken for the probability that a reported visitor is attentive.
+Of 50 patients who took a|2|judge|A high share of recoveries is believed to show an effect without a comparison.
+# trust|Trust and the cost of errors|trust|Ask who a source is and what others say about it again|Find the threshold for action > decisions#risk
+You cannot judge the content of|1|judge|Confidence and good design are believed to be signs of knowledge.
+A website that you do not|1|apply|Careful reading of the page itself is believed to be the best check.
+Is the error a false positive|1|apply|A false positive is believed to be the less harmful error in every case.
+An unnecessary repair costs $100, and|3|calculate|Acting is believed to make sense only when a failure is more likely than not.
+Two doctors agree that a patient|2|explain|One of the two is believed to have misjudged the probability.
+# change|Change and limits of knowledge|change|Separate a puzzle from a change of framework again|Follow such a change in geology > plates#stripes
+Which change best illustrates a shift|1|interpret|1=A corrected mistake is believed to be a revolution.
+A proof assumes independent errors. Two|2|interpret|3=A proof with an unsuitable premise is believed to contain a wrong step.
+What did Thomas Kuhn call the|1|recall|2=The framework is confused with a premise of an argument.
+What is an anomaly?|1|recall|1=Every unsolved problem is believed to be an anomaly.
+Why is the sum of two|1|explain|1=Many examples are believed to be a proof.
+When does a mathematical result apply|1|explain|1=A proven result is believed to fit every situation.
+Is it work within a framework|1|apply|Important work is believed to be always revolutionary.
+A theorem gives the chance that|2|apply|A proven formula is believed to hold whatever the situation.
+A magazine asks its readers whether|2|judge|A very large sample is believed to be representative.

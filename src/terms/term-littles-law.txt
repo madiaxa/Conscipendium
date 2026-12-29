@@ -1,0 +1,13 @@
+# idea|Count the people without counting them
+A café has 30 new guests an hour. Each stays 12 minutes, a fifth of an hour. How many are inside on average? In the time that one guest stays, six others arrive. So at any moment you will typically find six.
+This is all there is to <strong>Little’s law</strong>, named after John Little, who proved it in 1961:
+= average number inside = arrivals per hour × average time inside
+What makes it so useful is how little it asks. It does not matter whether the guests come evenly or in groups, whether some stay five minutes and others an hour, or in what order they are served. It works for patients in a hospital, cars on a bridge and messages in a computer. If you know two of the numbers, you have the third.
+# example|A worked example
+A café serves 30 guests an hour, and each stays 0.2 hours. On average 30 × 0.2 = 6 guests are inside.
+# try|Two known, one wanted
+Predict what happens to the number inside if everybody stays twice as long.
+LAB
+# check|A distinction to remember
+The law holds for averages over a long time in a steady system. It does not say how the number varies from minute to minute. If work arrives faster than it leaves, there is no steady average.
+? A web shop has 240 unfinished orders and completes 80 a day. A customer orders today. When will the order be ready?|After about 240 / 80 = 3 days. The law turns a count that is easy to see into a waiting time that is hard to measure.

@@ -1,0 +1,26 @@
+# setup|The pattern and the moisture|pattern|Follow the south wind from the Gulf again|Compare it with an outbreak in Brazil > tornado2025#air
+On the evening of 10 December|1|explain|1=Local sunshine is believed to supply the moisture in December.
+Air spreads out at the height|2|interpret|1=Air that spreads out aloft is believed to press on the ground.
+Which facts helped to bring warm,|2|apply|Cold air and snow elsewhere are believed to bring the moisture.
+Match each ingredient of the tornado|2|recall|All ingredients are believed to come from one place.
+The outbreak of 10 December 2021|1|calculate|The hours are subtracted and not added.
+# lid|Lid and instability|lid|Break the lid again and watch the clouds|Read the same signs on a sounding > weather#sounding
+How can a lid of warm|2|explain|1=The lid is believed to act by cooling the ground.
+A parcel cools by 6 °C|2|calculate|2=The parcel is believed to keep the same difference at every height.
+A parcel is 2°C warmer than|2|calculate|Only the first difference is counted.
+Put the role of a lid|2|explain|A lid is believed only to prevent storms.
+# rotation|Shear, helicity and rotation|turning|Sweep the hodograph again|Follow the storm as its surroundings change > tornado2021#storm
+Why can the wind 1 km|2|explain|3=The ground itself is believed to become smoother at night.
+The motion of a storm lies|3|interpret|1=Any strong wind is believed to give helicity.
+On 10 December 2021 one supercell produced a|2|recall|1=The storm is believed to have strengthened through more energy and not through more turning.
+The wind is 5 m/s from|2|calculate|The two speeds are subtracted without regard to their directions.|Subtract the parts from the south and from the west separately.
+The hodograph shows the wind at|3|interpret|The longest arrow of wind is taken for a sign of helicity, without a look at the area.
+# track|Storm tracks, damage and forecasts|storm|Ride with the storm again|Survey a path and give it a rating > tornado2025#survey
+One supercell passes over a region.|2|interpret|1=One tornado is believed to have jumped.
+Why do storms along a strong|1|explain|1=Lines of storms are believed to need air without shear.
+Every building in a village fails|2|judge|1=A destroyed building is believed to measure the exact wind.
+On 10 December 2021 one supercell produced violent|2|recall|The second tornado is believed to be the first one, which had weakened for a time.
+A storm moves at 20 m/s|1|calculate|The hours are not turned into seconds.
+A map gives a 15% chance|2|interpret|15% is believed to be a low number that can be ignored.
+A tornado warning is issued at|1|calculate|The minutes are treated as hours.
+A newspaper writes, “Climate change caused|3|judge|An unusual event is taken either for proof of climate change or for proof that it plays no part.

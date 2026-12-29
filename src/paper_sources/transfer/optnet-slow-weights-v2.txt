@@ -1,0 +1,18 @@
+# Count the updates before counting returns
+## A one-step correction
+The optimizer changes the model before the program tests step in (0, 10, 25, 50, 100, 299). Its six observations therefore follow updates 1, 11, 26, 51, 101 and 300. No record exists at update 25. The first two visits introduce tasks A and B. Only visits 3 through 6 return to a task already seen.
+## Speed and cost on the same scale
+Subtract plain training accuracy from slow-partner accuracy within each seed. The means and sample SDs below use percentage points and five paired runs. The label B means the original digit shifted by five, wrapping around at ten.
+|Visit      Role                 Update 26            Update 300
+|1  A       First exposure       −3.75 ± 0.98        −10.16 ± 1.14
+|2  B       First exposure       +6.43 ± 2.81        −10.77 ± 1.44
+|3  A       First return        +30.91 ± 6.15         −9.29 ± 1.42
+|4  B       Second return       +14.11 ± 5.95        −10.67 ± 2.29
+|5  A       Third return        +11.74 ± 5.78         −9.13 ± 1.14
+|6  B       Fourth return        −1.34 ± 7.39        −10.66 ± 0.58
+## A mechanism that could mislead
+A gain on visit 2 cannot be memory of training on B. One possibility is that the slow partner keeps the visible model from committing fully to the preceding labels. That would make the opposite labels easier to learn and lower the final score. Reducing the learning rate by a factor of four is only one control for this effect.
+The extra copy also costs one scalar per learned parameter. Starting each switch with a less accurate but more adaptable model might still pay when switches are frequent. It may cost more than it saves for long visits.
+## A comparison that could distinguish the mechanisms
+Tested for a transient gain. In a new sequence sometimes return to an old label map and sometimes introduce a fresh permutation. Match end accuracy on validation data, measure accuracy immediately before each switch, then score every update. If the advantage is as large on a new permutation, the claim of specific recall loses support.
+~Run python3 -B optnet_review.py. Look for visit and step in optnet-review.json. These are the six archived visits, without interpolation or extra training.

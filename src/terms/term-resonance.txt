@@ -1,0 +1,12 @@
+# idea|Small pushes at the right moment
+A child on a swing does not need a strong push. A light one is enough if it comes at the right moment of each swing. Every push adds a little energy, and after a minute the child flies high. The same pushes at the wrong rhythm would work against the motion half of the time.
+Many things have a rhythm in which they swing by themselves when struck: a glass, a bridge, a string, the air in a bottle. This rhythm is the <em>natural frequency</em>. If a force repeats at that frequency, the motion builds up until friction takes away as much energy as each push brings. This is <strong>resonance</strong>.
+We use it when we tune a radio, which answers strongly to one frequency only. We fear it in buildings, bridges and machines.
+# example|A worked example
+A swing needs 3 seconds for each full trip. A gentle push every 3 seconds adds a little energy each time, and the swing goes higher. The same push every 2 seconds sometimes helps and sometimes hinders, and the motion stays small.
+# try|Shake a tower
+The tower swings by itself once every two seconds, 0.5 Hz. Predict how the motion depends on the rhythm of the shaking.
+LAB
+# check|A distinction to remember
+The force need not be strong. The timing matters. The motion does not grow forever, because friction takes away more energy as it becomes larger. Adding friction, called damping, is a common way to protect a building.
+? Soldiers are told to break step on a footbridge. Why?|If their common rhythm matches the natural frequency of the bridge, the small force of each step adds up. Without a common rhythm the steps cancel out most of the time.

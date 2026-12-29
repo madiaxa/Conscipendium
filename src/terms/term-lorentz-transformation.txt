@@ -1,0 +1,14 @@
+# idea|A dictionary between two observers
+You stand on a platform while a train passes at a steady speed. A spark flashes. You note where and when. A passenger notes where and when as well. How do you turn your two numbers into the passenger’s?
+Everyday experience says that the times agree and only the places differ. Yet light has the same speed for both of you, and measurements have confirmed it. That is possible only if the times differ too.
+The rule that does justice to light is the <strong>Lorentz transformation</strong>. For a train with the speed v it says
+= t′ = γ(t − vx/c²) and x′ = γ(x − vt)
+Here c is the speed of light and γ = 1/√(1 − v²/c²), a number that is 1 at rest and grows without limit toward the speed of light. The new time contains the place x. So two events at the same time but in different places for you do not happen at the same time on the train.
+# example|A worked example
+Two lamps 300 m apart flash at the same moment on the platform. The train moves at 0.6c toward the second lamp, so γ = 1.25. Light needs 1.00 microsecond for 300 m. On the train the second lamp flashes 1.25 × 0.6 × 1.00 = 0.75 microseconds before the first.
+# try|When does the second lamp flash?
+Predict whether the difference grows in proportion to the speed.
+LAB
+# check|A distinction to remember
+This has nothing to do with the time that light needs to reach the eye. Both observers have already allowed for that. What they agree on is the combination (ct)² − x², which has the same value for both. If it is positive, they also agree on which event came first.
+? On the platform one lamp flashes twice at the same place, 1 microsecond apart. What does the train at 0.6c say?|Here x is 0 for both flashes, so t′ = γt = 1.25 microseconds. The moving lamp appears slowed.

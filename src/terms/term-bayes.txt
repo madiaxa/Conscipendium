@@ -1,0 +1,14 @@
+# idea|Changing your mind by the right amount
+New evidence should move a belief, but how far? Two questions settle it. How plausible was the idea before? And how much better does the idea explain the evidence than its rivals do? A strong clue for a wild idea may still leave it unlikely, and a weak clue for a plausible one may be enough.
+<strong>Bayes’ theorem</strong> turns this into arithmetic. Imagine many cases. Keep only those in which the evidence appeared, and ask in what share of them the idea is true. In symbols, with | read as <em>given that</em>:
+= P(idea | evidence) = P(evidence | idea) × P(idea) / P(evidence)
+The number P(idea), from before, is called the <em>prior</em>. The number on the left, from after, is the <em>posterior</em>. When a second piece of evidence arrives, the posterior of the first step becomes the prior of the next.
+# example|A worked example
+A disease affects 1 person in 100. A test finds 90% of the cases and wrongly alarms 9% of healthy people. Among 1,000 people, 9 of the 10 sick ones and about 89 of the 990 healthy ones test positive. A positive result therefore means a chance of 9 / 98, or about 9%.
+Suppose the person takes a second, independent test, and it is positive as well. The prior is now 9%. Among 1,000 such people, 81 of the 90 sick ones and 82 of the 910 healthy ones test positive. The chance rises to 81 / 163, or about 50%.
+# try|Count the people behind a test
+Each setting describes 1,000 people. Predict which matters more for the answer: a test that finds more cases, or a test with fewer false alarms.
+LAB
+# check|A distinction to remember
+The chance of a positive test in a sick person is 90%. The chance of sickness after a positive test is 9%. Confusing these two is the most common mistake. The starting rate makes the difference.
+? A detective says that the fingerprints would match an innocent person only once in a million, so the suspect is guilty with a chance of 999,999 in a million. What is missing?|The prior. If the print was compared with a file of five million people, about five innocent matches are expected. The rarity of a match and the chance of guilt after a match are different numbers.

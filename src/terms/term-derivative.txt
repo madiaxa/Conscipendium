@@ -1,0 +1,11 @@
+# idea|The slope at a single point
+Your car’s speedometer shows 70 km/h, although you have not driven an hour. What does the number mean? Take the distance covered in the next second and divide it by one second. Then try a tenth of a second, and a hundredth. The results settle on one value. That value is the speed at this moment.
+The same idea works for any quantity that changes. Take a small step, see how much the quantity changes, divide the change by the step, and let the step shrink. The value that the quotient approaches is the <strong>derivative</strong>. On a graph, the quotient is the slope of a line through two points of the curve. As the points move together, the line becomes the <em>tangent</em>, which touches the curve and has the same direction.
+# example|A worked example
+A ball has fallen 5t² meters after t seconds. Between t = 2 and t = 2.01 it falls from 20 to 20.2005 meters, or 20.05 meters per second on average. Smaller intervals approach 20, which is the derivative 10t at t = 2.
+# try|Bring the points together
+The curve is the falling ball, 5t². Predict the slope that the line approaches at t = 2 as the step shrinks.
+LAB
+# check|A distinction to remember
+A derivative of zero does not always mark a highest or lowest point. The curve y = x³ is level at 0 and keeps rising on both sides. A curve with a sharp corner has no derivative there. In finance, the same word means a contract whose value depends on something else.
+? The temperature is rising, but more and more slowly. What are the signs of its first and second derivative?|The first derivative is positive, because the temperature rises. The second derivative, the rate of change of that rate, is negative, because the rise is slowing.

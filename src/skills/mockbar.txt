@@ -1,0 +1,25 @@
+# setting|Real conditions|conditions|Set up a room, a bag and a start time|Rehearse a change from laptop to paper > mockbar#conditions
+A student wants to know whether they can last through a whole exam. Which practice shows it best?|2|judge|1=The number of tasks is believed to be the only thing that matters.
+A friend offers to pick unseen past questions for your practice exam. Why is that better than picking them yourself?|2|apply|1=Past questions are believed to predict the next exam.
+Sort the items by the rule for the July 2026 exam in California.|1|judge|A device is believed to be allowed if it is silent.
+A laptop fails in the middle of a written session, and the rules give no extra time. What preparation helps most?|2|judge|2=Speed on the keyboard is believed to replace a plan for a failure.
+# clock|The written day by the clock|dayone|Write three clock times before the first essay|Divide 90 minutes when two answers are still open > mockbar#dayone
+A session of 180 minutes has three essays of equal value. A student spends 80 minutes on the first. How many minutes remain for each of the other two, if they share the time equally? [[#50]]|2|calculate|The planned hour is believed to remain for each later essay.
+Twenty minutes remain in a session. One essay has not been started, and another could be polished. The marks begin at 40 for a real attempt. What is the best use of the time?|2|judge|1=One excellent answer is believed to balance an empty one.
+A performance test counts as much as two essays. Ninety minutes remain for one performance test and one essay. If the time follows the marks, how is it divided?|2|apply|1=Each task is given the same time in spite of different weights.
+# pace|Pace and tiredness|daytwo|Mark checkpoints for 60 and 120 minutes|Separate chance from a real drop in two groups > mockbar#daytwo
+A session has 100 questions in 180 minutes. At an even pace, how many questions should be finished after 90 minutes? [[#50]]|2|calculate|The first questions are believed to deserve more time.
+In both sessions of a practice exam a student has 38 of 50 right at the start and 27 of 50 at the end. The student finished early each time, and the subjects were mixed. What is the most likely cause?|3|interpret|3=Every difference in a practice test is believed to be chance.
+A student has 34 of 50 right in one group and 32 of 50 in another equally hard one. What follows?|2|judge|1=Small differences are believed to need a cause.
+No points are taken off for wrong answers on the MBE. What should a student do with a question that they cannot solve?|1|recall|1=A penalty for guessing is assumed.
+# grade|Marks, ranges and scales|marking|Give each answer a low and a high mark|Explain why a raw score has no fixed meaning > mockbar#marking
+Five essays are marked 60, 65, 55, 70 and 60. A performance test is marked 65 and counts double. What is the written total? [[#440]]|2|calculate|The performance test is counted once.
+In an invented exam the average written total is 420 with a standard deviation of 30. The multiple-choice scores average 1,400 with a standard deviation of 150. A student’s written total is 450. What is the written score on the multiple-choice scale? [[#1550]]|3|calculate|The raw difference of 30 points is added directly to the other average.
+Why can no table tell you in advance how many right answers a scaled MBE score will need?|2|explain|1=A fixed passing percentage is believed to exist and to be hidden.
+You mark your own practice essay. Which order is fairest?|2|judge|1=The writer’s intentions are believed to count as part of the answer.
+# choose|Decisions after the result|decide|Write three repairs with a day and a test|Compare a later sitting with three weeks of repairs > mockbar#decide
+A practice result has a range from 1,340 to 1,425, and 1,390 passes. What does it show?|2|judge|1=The best end of a range is taken as the forecast.
+Sort each note by whether it is a repair that can be tested.|2|interpret|A strong intention is believed to be a plan.
+Four repairs would each take ten hours, and there is time for one. Which should come first?|3|judge|2=Gains are compared without their weights.
+A student’s practice total lies slightly below the line. The performance test had no conclusion, and the last third of the multiple-choice day was poor although time remained. Three weeks are left. In five or six sentences, propose repairs and explain your order.|2|explain|Every poor result is believed to call for more reading.
+A student with a job has one free weekend before an exam in five weeks. How should a full practice exam and the repairs be arranged?|2|apply|1=The best score is believed to be the purpose of a practice exam.

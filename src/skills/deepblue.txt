@@ -1,0 +1,18 @@
+# tree|Search trees and pruning|tree|Search the small tree in another order again|Find the best move in a tree with three levels by hand > deepblue#tree
+In a game tree you have a move|2|apply|1=The refuted move is confused with the one that is already safe.
+What does alpha-beta pruning change|1|recall|1=Skipped branches are believed to make the result less exact.
+You have two moves. The replies|1|calculate|The best reply for oneself is chosen, although the opponent decides.
+You choose a move, and then your|2|calculate|The largest number in the tree is believed to be reachable.
+A program looks at the replies|3|calculate|The search is believed to stop as soon as one reply is worse than the reply before.|Compare each reply with the value of the first move.
+# speed|Speed and depth|speed|Turn speed into depth again|Estimate how deep a program on your own computer could search > deepblue#speed
+Every position has 30 moves, and|2|calculate|1=The speed is divided by the number of moves, although each ply multiplies the work.
+Which order of moves lets alpha-beta|2|explain|3=The order is believed to matter only for the result.
+Match each change with its effect|2|calculate|The depth is believed to grow in proportion to the speed.
+A program examines 100 million|3|calculate|The number of positions is divided by the number of moves.|Write down the powers of 30: 30⁵ ≈ 24 million, and so on.
+# verdict|Results, estimates and minds|resign|Look again at what the program can and cannot prove|Read a report about a success of artificial intelligence and separate the result from its interpretation > deepblue#unsettled
+A chess program reports an advantage|1|interpret|1=A number from a deep search is taken for a proof.
+A computer makes a strange move|2|judge|1=The mistake is looked for in the calculation and not in its interpretation.
+A program judges a chess position|2|judge|A result is believed to be certain because no line was skipped by chance.
+Garry Kasparov played two matches|1|recall|The match of 1996 and the rematch of 1997 are taken for one.
+A win counts one point and a draw|1|calculate|Draws are not counted.
+After 1997 many people said: “A|3|judge|One victory is taken for proof of understanding or of lasting superiority.

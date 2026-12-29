@@ -1,0 +1,38 @@
+# exchange|Exchange symmetry|exchange|Exchange the two particles in the experiment again|See why spin and statistics belong together > quantumfields
+The state of two equal particles|1|recall|1=The signs for bosons and fermions are exchanged.
+A helium-3 atom has 2 protons,|1|apply|1=Only the protons and the electrons are counted.
+Two bosons without any force|2|calculate|1=Particles without forces are believed to be independent of each other.
+Two electrons sit in atoms|2|explain|3=The symmetry is believed to be a force inside atoms.
+Are these bosons or fermions?|1|apply|A composite of fermions is believed to be a fermion always.
+Two equal photons reach a half-silvered|2|explain|2=Photons are believed to choose their ways one by one.
+One of two photons now arrives|2|calculate|1=The pairing is believed to happen even when the photons do not overlap in time.
+Two equal nuclei with spin|2|calculate|The nine states are believed to split evenly, or the pairs of equal states are forgotten.
+# exclusion|The exclusion principle and two electrons|pauli|Fill the levels with electrons again|Follow the electrons of a many-body system > manybody
+What does the exclusion principle|1|explain|1=An orbital is confused with a one-particle state that includes the spin.
+In excited helium the triplet|3|explain|1=The magnetic force between the spins is believed to make the difference.
+Two electrons sit in different|1|calculate|The splitting is believed to be K and not 2K.
+Two electrons share one p shell,|3|apply|Only the spins are believed to need opposite directions, so all triplets are rejected.|Which values of L are symmetric? The largest one always is.
+An atom’s shell with n = 3|1|calculate|The two spin directions are left out.
+# determinants|Determinants and mean fields|slater|Exchange two columns of the determinant again|Go beyond one determinant > manybody
+In a Slater determinant you|1|explain|1=Two equal states are believed to add their energies.
+What does the best single determinant|2|explain|1=The determinant is believed to miss the exclusion principle, which it contains.
+A Slater determinant for 3|1|calculate|The factor 1/6 is given without the square root.
+Even without any repulsion,|3|explain|The hole is believed to be an effect of the electric repulsion.
+# secondquantization|Occupation numbers and operators|operators|Add and remove particles in the experiment again|Create particles at every place in space > quantumfields
+Two bosons are spread over|1|calculate|1=The bosons are counted as if they had names.
+A boson level holds 3 particles.|1|calculate|1=The factor √n of the step down is used for the step up.
+For fermions, how does c₁†c₂†|2|recall|1=The order of fermion operators is believed not to matter.
+Two particles are spread over|2|calculate|The states with two bosons in one level are forgotten.
+Match each operator with what|2|interpret|The operator on the right is believed to act last.
+Three fermions are spread over|2|calculate|The number 6³ = 216 of ways for particles with names is divided by 6 in both cases.
+For one fermion level, c†c|2|calculate|The two orders are believed to give the same result.
+Four fermion levels are in|3|calculate|The minus signs from the exchanges are left out or counted once.
+# gases|Quantum gases|fermigas|Fill the box with fermions again|Cool a gas of bosons > statmech#bosons
+You squeeze a metal’s free|2|calculate|1=The energy is believed to grow in proportion to the density.
+When does an ideal gas of bosons|2|explain|3=Condensation is believed to need an attraction.
+A fermion level lies exactly|1|recall|3=The occupation at the chemical potential is believed to depend on the temperature.
+Seven electrons, the filled|1|interpret|Each level is believed to hold a single electron.
+The curve shows how full levels|1|interpret|The energy where the curve begins to fall is chosen.
+Copper has 8.49 × 10²⁸ conduction|2|calculate|The two spin directions are left out, which changes 3π² to 6π².
+Rubidium atoms of mass 1.44|2|calculate|h is used for ħ, which gives a temperature about 40 times too high.
+A level lies above the chemical|1|calculate|The signs +1 and −1 are exchanged.

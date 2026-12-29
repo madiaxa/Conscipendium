@@ -1,0 +1,106 @@
+# numbers|Complex numbers and the plane|plane|Place a few points on the plane and add them again|Describe rotations of the plane with complex numbers > trig
+What is i²?|1|recall|1=The square of every number is believed to be positive.
+What is i³?|1|calculate|1=The minus sign from i² is dropped.
+What is i¹⁰⁰?|1|calculate|1=The exponent is reduced modulo 2 and not modulo 4.|The powers repeat after four steps.
+What is the imaginary part of|1|recall|1=The imaginary part is believed to include the letter i.
+The powers of i repeat after|1|recall|The powers are believed to alternate between two values only.
+What is the absolute value of|1|calculate|1=The two parts are added and not combined with the theorem of Pythagoras.
+What is (3 + 4i) +|1|calculate|1=The sign of the second imaginary part is ignored.
+How many points of the integer|3|calculate|1=Only the points on the axes are counted.|Look for whole a and b with a² + b² = 25, and count all signs and orders.
+The absolute value of 5 +|1|calculate|The square root is forgotten, which gives 169.
+Place the point at 3 −|1|apply|The sign of the imaginary part is overlooked, so the point lands above the axis.
+Fill in the value of each|2|calculate|A negative exponent is treated as if it were positive, so i⁻¹ becomes i.|Divide each exponent by 4 and keep the remainder.
+The points 1 + 2i and|2|calculate|The absolute values of the two numbers are subtracted, although the distance is the absolute value of the difference.
+The numbers 1 + i, 4|1|calculate|The parts of the numbers themselves are used and not their differences.
+i⁵⁰ = [[#-1]], and i⁻¹ =|1|calculate|i⁻¹ is believed to be −1 or i.
+# products|Products, conjugates and quotients|conjugate|Turn an arrow by multiplying it again|Find all cube roots of 1 in the plane
+What is (2 + 3i)(4 −|1|calculate|3=The product of the two imaginary parts loses its sign, so −3i² is left out.
+What does multiplying by i do|1|explain|3=A quarter turn is confused with the half turn that belongs to −1.
+z has length 2 and w|1|recall|1=Lengths are added, although only angles add.
+z has the angle 30° and|1|recall|1=Angles are multiplied, although only lengths multiply.
+What is (1 + i)²?|1|calculate|3=The term i² is counted as 0, so the real part 1 stays.
+(1 + 2i)(3 + i) =|1|calculate|The real part is given as 3, without the contribution −2 from the imaginary parts.
+Multiplying by i turns the plane.|2|interpret|Multiplying by i is believed to reflect the arrow.
+What is 3 + 4i multiplied|1|calculate|1=The two squares are subtracted, because i² is counted twice.
+What is the conjugate of 2|1|recall|1=The signs of both parts are changed.
+What is 1/(1 + i)?|2|calculate|1=The division by the norm 2 is forgotten.|Multiply numerator and denominator by 1 − i.
+What is 5 divided by 2|2|calculate|2=The numerator is multiplied by the conjugate, but nothing is divided by 5.
+(3 + 2i)(3 − 2i) =|1|calculate|The squares are subtracted, which gives 5.
+(4 + 7i)/(1 − 2i) =|2|calculate|The numerator is multiplied by the denominator itself and not by its conjugate.
+(1 + i)⁸ = [[#16]].|2|calculate|The binomial theorem is replaced by 1⁸ + i⁸, which gives 2.|Square first, then square again.
+For real numbers a, b, c|2|calculate|The real part is given as ac + bd because i² = −1 is not applied.
+Prove that the absolute value of|2|explain|One example is taken for a proof of the general statement.
+Turning the point 3 + i|1|apply|The two parts are only exchanged, without a change of sign.
+The equation z² − 4z +|2|calculate|The root of −36 is not halved, which gives 6.
+# grid|Gaussian integers, norms and units|norm|Test divisibility with norms again|Study a grid with only two units > numberfields#integers
+Which number is a Gaussian integer?|1|recall|1=One whole part is believed to be enough.
+Under which operation can two Gaussian|1|explain|2=The product is believed to leave the grid because lengths multiply.
+What is the norm of 2|1|calculate|3=The norm is confused with the absolute value.
+What is the norm of 4|1|calculate|1=The two parts are added without being squared.
+Norms multiply. What is the norm|2|calculate|1=The norms are added and not multiplied.
+Does 1 + i divide 2|2|calculate|2=Divisibility by 1 + i is believed to hold for every Gaussian integer.
+How many units do the Gaussian|1|recall|1=The units of the ordinary integers are taken for the complete list.
+Can 2 + 3i divide 5|2|calculate|3=The right quotient is guessed up to a sign and not multiplied out.
+The norm of 2 + i|2|judge|1=A necessary condition on norms is taken for a sufficient one.|Try the division itself.
+Which list holds all the units?|1|recall|2=1 + i is counted as a unit although its norm is 2.
+Which number is an associate of|2|calculate|1=The conjugate is confused with an associate.
+What is (3 + 5i)/(1 +|2|calculate|2=The two parts of the quotient change places.
+For Gaussian integers, a proper factor|2|calculate|The parts 11 and 7 are used for the divisor test in place of the norm.
+Which of these numbers does 2|2|calculate|A number is rejected because its parts are not multiples of 2 and 1.
+Explain why the units among the|2|explain|Every number of absolute value 1 is called a unit, even if it is not on the grid.
+The marked point is 3 +|2|calculate|Multiplying by i three times is confused with a reflection.
+Is the number of Gaussian integers|2|apply|9 is excluded because it is a multiple of 3.
+# division|Division with remainder and common divisors|remainder|Round an exact quotient to the nearest grid point again|Compare the Euclidean algorithm for polynomials > rings#polynomials
+What does division with remainder in|2|recall|3=The size is compared by real parts and not by norms.
+In division with remainder of Gaussian|1|recall|1=The rule for ordinary positive integers is carried over.
+The exact quotient is 3.677 +|1|calculate|1=Both parts are rounded down.
+The norm of the remainder is|2|calculate|Each part is off by at most ½, and the larger bound 1 is given for the norm.
+Why must the Euclidean algorithm stop?|2|explain|3=The remainders are believed to grow.
+When are two Gaussian integers coprime?|1|recall|1=Coprime is confused with a property of each number alone.
+Find a greatest common divisor of|1|recall|The last remainder, zero, is taken for the greatest common divisor.
+Divide 11 + 8i by 3|2|calculate|The quotient is rounded down to 3, which leaves a remainder of a larger norm.|Multiply by the conjugate of the divisor first.
+A greatest common divisor of 7|3|calculate|The greatest common divisor of the norms, 25, is taken for the norm of the greatest common divisor.
+Run the Euclidean algorithm on 4|2|apply|The step with remainder zero is believed to deliver the result, and not the last remainder before it.
+The cross shows the exact quotient|2|interpret|The quotient is rounded down in both parts.
+Exactly [[#5]] Gaussian integers are enough|3|calculate|The absolute value √5 or the sum 2 + 1 is taken for the number of classes.
+# primes|Gaussian primes and factorization|classify|Sort primes by their remainder modulo 4 again|See how primes behave in other number rings > numberfields#splitting
+What does it mean for a|2|recall|1=Prime is believed to mean the same as an ordinary prime.
+Gaussian factorization into primes is unique|1|recall|1=Units are forgotten, so i · 3 and 3 seem to be different factorizations.
+What happens to the ordinary prime|1|apply|1=Every odd prime is believed to split like 5.
+Which factorization shows that 5 is|1|calculate|1=The square of 1 + 2i is taken for the product with the conjugate.
+A Gaussian integer has the norm|2|explain|2=The splitting of the ordinary prime 13 is confused with that of a number of norm 13.
+Among the numbers a + b√−5,|2|interpret|1=6 is called prime because its factors look unusual.
+What makes unique factorization work for|2|explain|3=The absence of zero divisors is believed to be enough.
+Which ordinary primes stay prime among|1|recall|1=The two remainders change places.
+What is special about the prime|2|explain|1=2 is believed to stay prime because it is the smallest prime.
+Is 4 + 5i a Gaussian|2|calculate|1=A part of the number is tested in place of its norm.
+Does the ordinary prime split into|1|apply|Primes are sorted by size or parity and not by their remainder modulo 4.
+13 = (3 + 2i)([[3 −|1|calculate|The factor is repeated, although the conjugate is needed.
+Which numbers are Gaussian primes?|2|apply|Every ordinary prime is believed to be a Gaussian prime.
+Which marked point of the grid|2|interpret|The ordinary prime 2 is taken for a Gaussian prime.
+Both a and b are odd.|2|explain|1=Two odd parts are linked with 3 and not with an even norm.
+The norm of a Gaussian integer|3|explain|1=The rule for 5, where one factor is enough, is carried over to 3.
+Which symmetry has the map of|1|interpret|3=The symmetries from units and from the conjugate are not combined.
+Why does the map of the|2|explain|2=The norm 2a² is believed to be odd.
+Sort these Gaussian integers.|2|apply|A number on an axis is judged by its norm, so 11 with norm 121 is called composite.
+Factor each number into Gaussian primes|3|calculate|An inert prime q is counted twice because its norm is q².|Factor the norm. A prime 3 modulo 4 always comes as a square there.
+Show that an ordinary prime p|3|explain|Only one attempted factorization is ruled out, not every possible one.
+For the prime p = 13,|3|apply|A solution of x² ≡ −1 is not connected with a factor of p.|13 divides (5 + i)(5 − i).
+The number 5 has the factorizations|2|calculate|The two products are taken for a failure of unique factorization.
+Turn on exactly the ordinary primes|2|apply|The prime 2 is counted as split, although its two factors are associates.
+The number 2 is, up to|2|calculate|1 + i and 1 − i are counted as two essentially different primes.
+# squares|Sums of two squares|squares|Test a few numbers with their prime factorization again|Count representations with a modular form > modularforms#theta
+Which of these numbers is a|2|apply|1=The rule is applied to the number 21 and not to its primes 3 and 7.
+Why is 21 not a sum|2|explain|1=The parity of the number is believed to decide.
+Which is 45 as a sum|1|calculate|1=Two numbers with the right sum are chosen without checking that both are squares.
+In how many ways is 25|2|calculate|1=Only the ways with a zero are counted.
+29 is a sum of two|1|calculate|The square 4 is written into the factor in place of its root.
+What is the average value of|3|interpret|3=The area of a circle with diameter 1 is used in place of the unit disk.
+In the Euler product of the|3|explain|1=The factor of a split prime is chosen for an inert one.
+Count the ways to write each|2|calculate|Each pair is counted once, without signs and order.
+Which of these numbers are sums|2|apply|A number is rejected as soon as a prime like 3 or 7 divides it.
+From 5 = 1² + 2²|2|calculate|The change to the conjugate is believed to give the same two squares.
+The number of ways to write|3|calculate|The divisors are counted without their signs, which gives 24 ways.|List the six divisors and their remainders modulo 4.
+In the disk of radius 10|2|calculate|The circumference 2πr is used in place of the area.
+Show that a number that leaves|1|explain|A few examples, such as 3, 7 and 11, are taken for a proof.
+There are 4 Gaussian integers of|2|calculate|Each norm is counted once.

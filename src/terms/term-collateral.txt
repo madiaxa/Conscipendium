@@ -1,0 +1,12 @@
+# idea|A promise with something behind it
+You ask a stranger to lend you money. The stranger wonders what happens if you do not pay it back. One answer is to put something valuable at stake. You agree that the lender may take and sell it if you fail to pay. The thing you pledge is <strong>collateral</strong>.
+It changes the lender’s risk in two ways. If the loan fails, part of the money comes back through the sale. And a borrower who could lose the thing has a stronger reason to pay. For both reasons a loan with collateral usually costs less interest than one without. A house loan is the most familiar case. The bank’s claim on the house is called a <em>mortgage</em>.
+# example|A worked example
+A baker borrows 8,000 for an oven and pledges the oven. If payments stop, the lender may sell it under the terms of the loan. A sale that brings 5,000 covers part of the debt.
+The remaining 3,000 does not vanish. Depending on the contract and the law, the baker may still owe it.
+# try|How much is the lender protected?
+The baker stops paying. Predict the lender’s loss if the oven has lost half its value and a tenth of the loan had been repaid.
+LAB
+# check|A distinction to remember
+The borrower usually keeps and uses the item while paying. A pledge lowers the lender’s loss but does not remove it, since the item can lose value. Many loans have no collateral, and the lender then relies on the borrower’s income and record.
+? A bank accepts shares as collateral for a loan of 100 and asks for shares worth 150. Why so many?|Shares can lose value quickly, and they would be sold just when things go badly. The extra 50 is a cushion, so that the sale still covers the loan after a fall of up to a third.

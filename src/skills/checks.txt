@@ -1,0 +1,31 @@
+# institutions|Institutions and accountability|roles|Ask of each power who can question it again|Trace who can remove the person who inspects > checks#erosion
+Which change most directly concerns the|2|interpret|1=A change of people is taken for a change of the rules of power.
+Which is a horizontal check?|1|interpret|1=Voters holding leaders to account are taken for one institution checking another.
+Which part of the state mainly|1|recall|Making a law and carrying it out are confused.
+A minister gives an unlawful order.|1|interpret|Exposing an order is believed to cancel it.
+# systems|Systems of government|systems|Compare who can end a government in each system again|Follow a deadlock through each system > checks#cases
+Under Germany’s constructive no-confidence rule, what|1|recall|1=A majority against the chancellor is believed to be enough.
+Match each system with how its|1|recall|A prime minister is believed to be elected directly by the voters.
+Can parliament remove the head of|2|apply|Impeachment is believed to be the same as a vote of no confidence.
+A chancellor can be removed only|2|apply|A majority against somebody is taken for a majority for somebody else.
+# thresholds|Thresholds and vetoes|votes|Name the group that is counted before you calculate again|Ask whom silence favors under each rule > checks#emergency
+How many yes votes meet a|1|calculate|1=The number is rounded down.
+An emergency order continues until repeal.|2|interpret|1=Doing nothing is believed to end the order.
+A veto falls only if two|2|calculate|1=The size of the majority is given and not that of the group that can block it.
+A chamber has 120 members, and|2|calculate|Exactly one third, 40 members, is believed to be enough to block.
+A chamber has 90 members, and|2|calculate|Exactly one third, 30 members, is believed to be enough to block.
+A chamber has 120 members. 105|2|calculate|All three rules are believed to count the same people.
+# rights|Representation and rights|rights|Look for a narrower measure that would do again|Test a restriction from both sides > checks#seminar
+How can 51 percent of votes|2|explain|2=A majority in every district is believed to be impossible with 51 percent.
+Which question tests the need for|2|judge|3=An earlier use is believed to justify the measure.
+Five districts have 100 voters each.|1|calculate|The share of seats is believed to follow the share of votes.
+Many courts test a restriction of|2|recall|The weighing is done first, before anyone asks whether a milder measure exists.
+After a riot in one square,|3|judge|A legitimate aim is believed to justify every measure that serves it.
+# enforcement|Emergencies and working safeguards|emergency|Follow an order from its start to its end again|Find a safeguard that exists only on paper > checks#audit-trail
+The first effective court order comes|1|interpret|3=A later judgment is believed to repair what was missed.
+What did the Youngstown decision reject?|2|recall|2=The judgment is believed to forbid every emergency power.
+An investigator has protected tenure but|2|judge|1=Protection from dismissal is believed to protect the work as well.
+All filed appeals were timely. What|3|judge|1=Data on filed cases are believed to describe people who never filed.
+Which rules make an emergency power|2|design|A power that ends when its holder says so is believed to be limited.
+An order is issued on day|1|calculate|The day of the first judgment is taken for the day on which it has effect.
+Which signs show that a check|2|judge|Open conflict between institutions is taken for a sign that checks have failed.

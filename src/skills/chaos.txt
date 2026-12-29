@@ -1,0 +1,20 @@
+# horizon|Estimating a forecast horizon|horizon|Multiply the local growth factors|Check an observed exponent > chaos#evidence
+What does a positive Lyapunov exponent describe along a typical expanding direction?|1|explain|The linear approximation is extended beyond saturation.
+If error doubles each tick, reducing the initial error by a factor of 1024 buys|2|calculate|The gain in forecast time is treated as proportional to precision.
+Two local slope magnitudes 4 and 0.1 repeat forever. What happens to a small linearized error every two steps?|2|apply|Absolute slopes are averaged before taking logarithms.
+A fixed point has derivative 4. What does this alone establish?|3|judge|An exceptional orbit is treated as representative.
+# definitions|Distinguishing definitions|definitions|Compare rotation and expansion|Construct a mixing example > chaos#symbols
+Which property requires a periodic point in every nonempty open patch?|1|recall|Dense orbits and dense periodic points are interchanged.
+Which behavior distinguishes topological mixing from mere transitivity?|2|interpret|One visit is assumed to guarantee every later visit.
+Why does irrational rotation lack sensitivity on a circle?|2|apply|Aperiodicity is mistaken for instability.
+Why is doubling on the whole real line a poor example of transitive chaos?|3|judge|Expansion alone is assumed to imply transitivity.
+# symbols|Symbolic dynamics|symbols|Shift a binary block|Examine a linear shift > chaos#dimensions
+What does doubling modulo one do to a nonterminating binary fraction with a unique expansion?|1|interpret|A shift of place value is confused with a change of bit values.
+There are|2|calculate|The choices are added instead of multiplied.
+Which binary tail makes a point periodic from the first digit under the left shift?|2|apply|Eventual repetition is confused with repetition from the start.
+How can periodic binary sequences be dense yet have zero probability under fair independent digits?|3|judge|Density is confused with probability one.
+# evidence|Testing evidence for chaos|evidence|Check competing explanations|Compare different forecast goals > chaos#transfer
+Why use delayed copies of a scalar measurement?|1|explain|A measured value is mistaken for a complete state.
+A small volume contracts while one axis expands. What must the other directions do together in principal stretch coordinates?|2|interpret|Contraction of volume is equated with contraction in every direction.
+At growth rate ln 2 per hour, an error of 0.002 first reaches 0.032 after|2|calculate|The difference in errors is used in place of their ratio.
+Which comparison best tests a claim of useful short-range prediction on a noisy record?|3|design|An attractive fit to known data is mistaken for predictive skill.

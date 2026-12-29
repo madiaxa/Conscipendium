@@ -1,0 +1,26 @@
+# complexes|Complexes and thresholds|cloud|Raise the threshold on the ring again|Decide when sensors cover the center > tda#nerve
+At what edge threshold does a unit|2|calculate|1=The diagonals are believed to close the loop, although they fill it.
+For a unit square at pairwise|3|calculate|2=Four points are believed to give four triangles, whatever the threshold.
+Points lie around a circle. Let|1|recall|The filling of the ring is believed to come before its closing.
+Points are joined when they are|2|design|The threshold is raised until every point is joined with every other.
+Three disks have their centers at the corners of an|2|calculate|The first contact in pairs is taken for a point that all three disks share.
+The complete simplicial complex on 6 points has|2|calculate|Only the edges are counted, although every nonempty set of points is a simplex.
+Mapper sorts hikers at 30, 90, 95 and 150 m into the|2|apply|Two groups are joined because they are near each other, although they share no hiker.
+# homology|Loops and pieces|chains|Turn the boundary into a matrix again|Compute a barcode by hand > tda#reduction
+A triangle has three edges|1|interpret|1=A drawn triangle is believed to be filled.
+What does the Betti number|1|recall|1=The first number is taken for the count of pieces.
+A circle has one connected piece|1|recall|The inside of the circle is counted as part of it.
+Two columns of a boundary matrix over the field with two|2|calculate|A row in both columns stays in the sum, although 1 + 1 = 0 in this field.
+Four points lie on a line at 0, 1, 3 and 7. Edges enter in|2|calculate|The positions of the points are given in place of the gaps between them.
+In a cell model of the projective plane, the boundary of|3|calculate|The Betti numbers are thought to be the same over every field.
+# barcodes|Barcodes and diagrams|module|Follow one class from birth to death again|Judge whether a bar is evidence > tda#inference
+A bar spans [1, 4)|1|interpret|1=The end of the bar is believed to belong to it.
+What is the maximum-norm distance|2|calculate|1=The whole length of the bar is given and not half of it.
+What is the largest endpoint shift|2|calculate|1=Only one end is moved.
+Match each picture with what|1|recall|The diagram is believed to hold more information than the barcode.
+Three bars run from birth to death|2|judge|An early birth is taken for a sign of importance, and not a long life.
+In this persistence diagram a point|2|interpret|The point farthest to the right is chosen, and not the one farthest from the diagonal.
+A barcode consists of the intervals [1, 4), [2, 3) and [2,|2|calculate|A bar is still counted at the stage where it ends.
+The bar [2, 8) becomes a tent with the height max(0, min(t|2|calculate|The whole length of the bar is taken for the height of the tent.
+Every value of a height function is wrong by at most 0.2. A|3|interpret|Only one end of the bar is moved by the error.
+A family of complexes grows in two settings, written (u,|2|apply|A gain in one coordinate is thought to make up for a loss in the other.

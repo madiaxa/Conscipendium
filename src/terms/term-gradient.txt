@@ -1,0 +1,12 @@
+# idea|The steepest way up
+You stand on a foggy hillside and want to climb as fast as possible. With your foot you test the slope toward the east and then toward the north. These two numbers are enough. If the ground rises 2 units for each unit eastward and 3 for each unit northward, the steepest way up lies between the two directions and closer to north.
+Write the two slopes as an arrow, (2, 3). This arrow is the <strong>gradient</strong>. It points toward the steepest ascent, and its length tells how steep that ascent is. The slope in any other direction is smaller, and at a right angle to the arrow it is zero, so you walk along the hillside without climbing.
+The same works for a quantity with a thousand variables, such as the error of a neural network. The gradient is then a list of a thousand slopes.
+# example|A worked example
+On a hill with height x² + 3y, the slopes at the point (1, 0) are 2 in the x direction and 3 in the y direction. The gradient is (2, 3). Walking that way climbs √13 ≈ 3.6 units of height for each unit of distance.
+# try|Turn on the spot
+You are at a point with the slopes 2 and 3. Choose a direction and predict where you climb fastest, not at all and downhill.
+LAB
+# check|A distinction to remember
+The gradient lies flat on the map and does not point up into the air. Walking at a right angle to it keeps your height the same for a moment, which is why it crosses contour lines squarely. Where it is zero, the ground is level in every direction.
+? At some point the gradient of a temperature map is (0, 0). Are you at the warmest place?|Perhaps. You could also be at the coldest place, or on a pass that is warmest in one direction and coldest in the other. The gradient alone cannot tell.

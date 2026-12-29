@@ -1,0 +1,41 @@
+# storing|Storing pictures and shapes|rasterdata|Count the bytes of a small picture again|Follow a scene file from buffer to triangle > rendering#graphicsreading
+Which change quadruples|1|explain|1=One doubled side is believed to be enough.
+Why can two equally sized|2|explain|1=The file size is believed to depend on the dimensions alone.
+A 12 by 8 image|1|calculate|The pixels are counted, but the four bytes are left out.
+An uncompressed picture|1|calculate|The three bytes per pixel are forgotten.
+With 24 records of 32|2|calculate|The indices are counted with the size of a record.
+A cube is stored as triangles|2|calculate|Eight corners are believed to be enough, although their normals differ.|Count the corners of each face separately.
+A mesh stores the same position|3|explain|1=Repeated positions are taken for an error in the file.
+What tells a triangle renderer|1|recall|3=The renderer is believed to know shapes by name.
+Two wheels share geometry|2|explain|1=Shared geometry is believed to force the same placement.
+In a typical scene file|2|apply|The placement of an object is looked for in its mesh.
+# curves|Vector paths|vectorpaths|Move halfway along a quadratic curve again|Join two cubic curves smoothly > curves#bezier
+A quadratic curve misses|1|explain|1=A curve is believed to pass through all its points.
+What remains available|1|explain|1=A vector file is believed to store very many pixels.
+A quadratic Bézier curve runs|2|calculate|The control point itself is given.
+Match the information to its use|1|recall|Texture coordinates are mistaken for positions in space.
+# transforms|Transforms and the camera|flatmoves|Change the order of two edits again|Put a camera behind a moving object > rendering#cameramath
+Which coordinate distinguishes|2|explain|3=The length of the arrow is believed to be stored in the last place.
+A quarter turn counterclockwise|2|calculate|The order of two edits is believed not to matter.
+A matrix with the rows|2|calculate|The last column is left out, so the point is only enlarged.
+At fixed focal length a point|1|calculate|3=The offset is believed to fall with the square of the depth.
+A triangle crosses the near|2|explain|1=The whole triangle is given up, which tears holes into near surfaces.
+Follow a local point|2|recall|The division by w is put before clipping.
+A camera looks along|1|recall|The depth is multiplied and not divided.
+A pinhole camera has|1|calculate|The depth is subtracted from the coordinates.
+A camera has a focal length|2|design|A point that is farther away is believed to move outward.
+# fragments|Triangles and visibility|fragments|Compute the three weights of a sample again|Speed up the search for a hit > rendering#surfacecolor
+A projected triangle gives|1|interpret|3=A small negative weight is believed to lie on the edge.
+Which attribute calculation avoids|3|explain|1=Values are believed to change evenly across the screen.
+A sample inside a triangle|2|calculate|The three values are averaged with equal weights.
+A depth buffer lets|3|explain|The buffer is believed to sort the triangles.
+Each square of the grid|2|apply|Every pixel that the triangle touches is turned on.
+Why can a ray tracer reject|2|explain|1=The rejection is looked for in the data of the triangles and not in space.
+# shading|Light, blending and edges|surfacecolor|Turn a surface toward the light again|Compare the mixing rules of an image editor > photocraft#blend
+What is a mipmap useful for|2|recall|2=A smaller copy of a texture is mistaken for a change of the mesh.
+A matte surface has|1|calculate|The two components of the light direction are added.
+A texture of 256|2|calculate|The original is not counted.
+Why can two half-transparent|2|explain|1=Mixing is believed not to depend on the order.
+A foreground with the value 1|1|calculate|The opacity is applied to the background.
+A pixel on an edge|1|calculate|A pixel is believed to be either inside or outside.
+Which change targets stair|1|apply|3=The edge is believed to be a problem of the texture.

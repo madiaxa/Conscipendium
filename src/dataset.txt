@@ -1,0 +1,503 @@
+<p class="lead">A network can score 97% on its own exam and still fail the first stranger who uses it. The cause is usually the dataset. In this tutorial you will collect drawings, check them, divide them fairly and train a network that is tested on people it has never met.</p>
+The project is small enough to finish in an afternoon. The network will look at a rough drawing and say whether it is a circle, a square or a triangle. Every step carries over to photographs, sound and text, and a table near the end shows how.
+You need to be able to install a program, save a text file and type a command. You do not need to know how a network learns. For that, read <a href="neural-networks.html">Neural Networks</a> before or after. If you have nobody to draw for you today, download the practice drawings in the second section and collect your own later.
+# plan|Decide what the network must do|Before you collect
++ write-question|Write the question in one sentence
+Open a blank text file called <code>README.txt</code>. Write who will use the network, what they will give it and what answer they expect. For this project, write the following.
+```file|README.txt
+Question: a person draws one shape with a mouse or finger.
+Is it a circle, a square or a triangle?
+Must work for: people whose drawings were never used in training.
+Will not cover: other shapes, two shapes at once, photographs.
+```
+The third line matters most. It says who the network has to work for, and that decides how you will test it. The last line stops you from promising too much. Shown a star, this network will still answer circle, square or triangle, because those are its only answers.
++ write-labels|Write the rules for each label
+A <strong>label</strong> is the correct answer attached to an example. Two people should give the same drawing the same label. Add these rules to the file, then try to think of a drawing they fail to settle.
+```file|README.txt, continued
+circle    one closed curve with no corners. Ovals count.
+square    four corners. Uneven sides and tilted squares count.
+triangle  three corners. Any proportions count.
+Leave out a drawing if two of these fit equally well.
+```
+> Ask someone else to read the rules and say which label a stretched oval gets. If they hesitate, the rule needs another sentence.
++ ask-permission|Ask permission and use codes in place of names
+Tell each person what you are collecting, what it is for, who will see it and how to have their drawings removed. Give each person a code such as P1. If you need a list that connects codes to names, keep it in a different file and never share it with the drawings.
+Faces, voices, medical details and messages can identify people even without a name. They call for written consent and often for legal advice. Pictures copied from the web have owners. Look for a license that allows your use, and record where each file came from.
+# collect|Collect and check the drawings|Build the dataset
++ draw-examples|Draw the first set
+Enter a person code. Draw the shape you are asked for and choose Keep. The small picture shows what the network will receive, a grid of 16 by 16 squares with an ink level from 0 to 9 in each. The shape changes after every drawing, so nobody makes thirty circles in a row while getting tired or careless.
+<div class="lab pad" id="dsLab"><h3>Drawing pad</h3><label class="pick">Person code <input id="dsPerson" maxlength="6" value="P1" autocomplete="off"></label><div id="dsLabels" class="bank" role="group" aria-label="Shape to draw"></div><div class="panelRow"><svg id="dsPad" viewBox="0 0 320 320" role="img" aria-label="Drawing area. Draw with a mouse, a pen or a finger."></svg><div id="dsSmall" aria-label="The drawing as the network receives it" role="img"></div></div><div class="panelRow"><button class="primary" id="dsKeep">Keep</button><button class="secondary" id="dsClear">Clear</button><button class="secondary" id="dsUndo">Remove last kept</button></div><div id="dsRead" class="valueBox" role="status"></div><div id="dsRecent" class="panelRow" aria-hidden="true"></div><div id="dsTable" class="scrollx"></div><div class="panelRow"><button class="primary" id="dsSave">Download raw.csv</button><button class="secondary" id="dsPractice">Download practice raw.csv</button><button class="secondary" id="dsEmpty">Delete everything</button></div><p class="note">Drawings stay in this browser on this device until you delete them. Clearing the browser’s data removes them, so download often. Drawing needs a mouse, pen or finger. The practice file needs none of these.</p></div>
+> You should see your code in the table with a count under each shape.
++ find-people|Collect from at least eight people
+Ask each person for ten of each shape, on two different days if you can. Eight people give you 240 drawings. Look for variety on purpose. Include someone who draws small, someone left-handed, a child, a person using a phone and a person using a mouse. A hundred more drawings from you would teach the network your habits. Ten from somebody new would teach it more.
+Collect each label under the same conditions. If all the circles came from a phone and all the squares from a mouse, a network could learn to recognize the device and ignore the shape.
+If you are using a second device, download its file as well and name it <code>raw-2.csv</code>. The scripts read every file whose name begins with raw and ends with .csv. Give every person a different code on every device.
++ check-blind|Have somebody else check the labels
+Pass the screen to a second person. They see one drawing at a time without its label and say what it is. Disagreement points to a slip of the hand, a careless drawing or a rule that needs work.
+<div class="lab pad"><h3>Blind check</h3><button class="secondary" id="dsStart">Show a drawing</button><div id="dsBlind" class="panelRow"></div><div id="dsAnswer" class="bank" role="group" aria-label="What is this drawing?"></div><div id="dsBlindRead" class="valueBox" role="status">The answers are saved in the check column of your file.</div></div>
+> Expect agreement above 95% for shapes. If it is lower, look for a pattern before you collect more. A label that people cannot agree on is one a network cannot learn.
++ save-raw|Save the raw file and leave it alone
+Choose Download raw.csv. If you have no drawings of your own, choose Download practice raw.csv. The practice drawings were made by a program that imitates ten people with different habits. Several faults were planted in them for you to find.
+Each line of the file is one drawing. The columns hold an id, the label, the person, the session, the result of the blind check and the 256 ink levels. A letter x comes before the ink levels to stop software from reading them as one enormous number.
+! Do not correct the raw file by hand, and do not save it from a spreadsheet program. The scripts below write corrected copies. Keeping the original means every correction can be traced and undone.
+# computer|Prepare the computer
+Choose your system. The commands on this page will change to match.
+<div class="lab pad"><h3>Your computer</h3><div id="dsSystem" class="bank" role="group" aria-label="Operating system"></div></div>
++ install-python|Install Python
+Open a terminal. <span data-when="os:unix">On a Mac it is an app called Terminal.</span><span data-when="os:windows"> On Windows open the app called Terminal or PowerShell.</span> Ask for the version.
+<div data-when="os:unix">
+```sh|In a terminal on macOS or Linux
+python3 --version
+```
+</div>
+<div data-when="os:windows">
+```sh|In PowerShell on Windows
+py --version
+```
+</div>
+> You need Python 3.11 or newer. If the command is missing or the number is lower, install the current release from <a href="https://www.python.org/downloads/">python.org</a>, close the terminal and open it again.
+On a Mac, current releases of PyTorch need Apple silicon and macOS 14 or later. On an older Intel Mac, use a different computer or a hosted notebook for the training steps.
++ make-folder|Make a folder with its own packages
+A <strong>virtual environment</strong> is a private set of Python packages for one project. Create one, turn it on and install PyTorch, the library that will train the network. The download is a few hundred megabytes, and on Linux it can be several gigabytes.
+<div data-when="os:unix">
+```sh|In a terminal on macOS or Linux
+mkdir -p ~/shapes
+cd ~/shapes
+python3 -m venv env
+source env/bin/activate
+python -m pip install torch numpy
+```
+</div>
+<div data-when="os:windows">
+```sh|In PowerShell on Windows
+mkdir ~/shapes
+cd ~/shapes
+py -m venv env
+env\Scripts\Activate.ps1
+python -m pip install torch numpy
+```
+If PowerShell refuses to run the activation script, enter <code>Set-ExecutionPolicy -Scope Process RemoteSigned</code>, which allows it in this window only, and try again.
+</div>
+```sh|In the same terminal
+python -c "import torch; print(torch.rand(2))"
+```
+> You should see two random numbers inside <code>tensor([ ])</code>. The word (env) at the start of the prompt shows that the environment is on. Each time you open a new terminal, return to the folder and run the activation line again.
++ add-files|Put the data and the first script in the folder
+Move <code>raw.csv</code> and <code>README.txt</code> into the <code>shapes</code> folder in your home folder. In a plain text editor, create <code>drawings.py</code> beside them. The other scripts use it to read the files.
+```file|drawings.py
+"""Read the drawing files. The other three scripts import this one."""
+import csv
+
+LABELS = ["circle", "square", "triangle"]
+SIZE = 16
+
+
+def read(path):
+    with open(path, newline="", encoding="utf8") as f:
+        return list(csv.DictReader(f))
+
+
+def write(path, rows, fields):
+    with open(path, "w", newline="", encoding="utf8") as f:
+        out = csv.DictWriter(f, fields)
+        out.writeheader()
+        out.writerows(rows)
+
+
+def ink(row):
+    """Turn x0012... into 256 whole numbers from 0 to 9."""
+    text = row["pixels"]
+    if len(text) != SIZE * SIZE + 1 or text[0] != "x" or not text[1:].isdecimal():
+        raise ValueError("damaged pixels")
+    return [int(c) for c in text[1:]]
+```
+# audit|Find the faults|Make the dataset trustworthy
++ write-audit|Write the audit
+This script applies the same rules to every drawing and gives a reason for each one it removes. It looks for unknown labels, blank paper, repeated drawings and one drawing filed under two labels. Repeats deserve special care. If a copy of a training drawing also sat in the test, the network could pass by memory.
+```file|audit.py
+"""Check every raw*.csv file. Write clean.csv and removed.csv."""
+from collections import Counter, defaultdict
+from pathlib import Path
+from drawings import LABELS, ink, read, write
+
+rows = [r for path in sorted(Path(".").glob("raw*.csv")) for r in read(path)]
+if not rows:
+    raise SystemExit("Put raw.csv in this folder first.")
+drop = {}
+if Path("drop.txt").exists():
+    for line in Path("drop.txt").read_text(encoding="utf8").splitlines():
+        if line.strip():
+            name, _, reason = line.strip().partition(" ")
+            drop[name] = "dropped by hand: " + reason
+
+labels_of = defaultdict(set)
+for r in rows:
+    labels_of[r["pixels"]].add(r["label"])
+
+clean, removed, seen, ids = [], [], set(), set()
+for r in rows:
+    why = drop.get(r["id"], "")
+    if not why and r["label"] not in LABELS:
+        why = "unknown label " + r["label"]
+    if not why and not r["person"]:
+        why = "no person code"
+    if not why:
+        try:
+            if sum(ink(r)) < 60:
+                why = "almost no ink"
+        except ValueError as error:
+            why = str(error)
+    if not why and len(labels_of[r["pixels"]]) > 1:
+        why = "same drawing, two labels"
+    if not why and (r["pixels"] in seen or r["id"] in ids):
+        why = "repeat"
+    if why:
+        removed.append({"id": r["id"], "why": why})
+    else:
+        seen.add(r["pixels"])
+        ids.add(r["id"])
+        clean.append(r)
+
+write("clean.csv", clean, list(rows[0]))
+write("removed.csv", removed, ["id", "why"])
+
+print(len(rows), "read,", len(clean), "kept,", len(removed), "removed")
+for r in removed:
+    print("  removed", r["id"], "·", r["why"])
+print("\nDrawings kept for each person")
+count = Counter((r["person"], r["label"]) for r in clean)
+print("person".ljust(10), *(k.rjust(9) for k in LABELS))
+for person in sorted({r["person"] for r in clean}):
+    print(person.ljust(10), *(str(count[person, k]).rjust(9) for k in LABELS))
+unsure = [r["id"] for r in clean if r["check"] in ("different", "unclear")]
+print("\nLook at these again:", ", ".join(unsure) or "none")
+```
++ run-audit|Run it and read every line
+```sh|In the shapes folder
+python audit.py
+```
+```out|Result with the practice drawings, before any correction by hand
+483 read, 475 kept, 8 removed
+  removed S01-1-tr2 · unknown label triangles
+  removed S02-1-sq5 · same drawing, two labels
+  removed S02-2-tr3 · unknown label Triangle
+  removed S03-2-tr5 · almost no ink
+  removed S05-1-ci8 · repeat
+  removed S07-1-sq6 · almost no ink
+  removed S07-2-tr2b · repeat
+  removed S10-2-again · same drawing, two labels
+
+Drawings kept for each person
+person        circle    square  triangle
+S01               16        16        15
+S02               16        15        15
+S03               17        16        14
+S04               16        16        16
+S05               16        16        16
+S06               16        16        16
+S07               17        14        16
+S08               16        16        16
+S09               16        16        16
+S10               16        16        16
+
+Look at these again: S03-1-tr4, S07-2-sq2
+```
+> The number kept and the number removed should add up to the number read. In the table, look for a person or a shape with far fewer drawings than the rest.
+Two labels were misspelled. The script removes them. You could also correct them, but then write down that you did. A rule such as “treat Triangle as triangle” belongs in the script, where the next person can see it.
++ decide-doubts|Settle the doubtful drawings by hand
+The last line lists drawings the blind checker questioned. Paste their ids below and look at them. For your own drawings, go back to the rules in README.txt. In the practice file, both are plainly not circles, although the label says so. No rule about ink or spelling could have found that. Create a file called <code>drop.txt</code> with one id and one reason on each line, then run the audit again.
+<div class="lab pad"><h3>Look at drawings by id</h3><div class="panelRow"><label class="field">Your raw files <input type="file" id="dsFile" accept=".csv" multiple></label></div><label class="field">Ids <input id="dsIds" value="S03-1-tr4, S07-2-sq2"></label><div class="panelRow"><button class="secondary" id="dsFind">Show them</button></div><div id="dsFound" class="panelRow"></div><div id="dsLookRead" class="valueBox" role="status">The file is read on this device and is not uploaded.</div></div>
+```file|drop.txt, for the practice drawings
+S03-1-tr4 labeled circle, is a triangle
+S07-2-sq2 labeled circle, is a square
+```
+> The practice set now keeps 473 drawings, and the last line says none.
+! Remove a drawing because its label is wrong or because it breaks your written rules. Do not remove it only because it looks difficult. People will make difficult drawings, and a dataset without them hides the problem.
+# split|Divide the drawings by person
++ understand-split|Decide what must stay together
+You need three groups. The network learns from the <strong>training</strong> drawings. You use the <strong>validation</strong> drawings to make choices, such as when to stop. The <strong>test</strong> drawings are opened once, at the end, to estimate how the finished network will do.
+The tempting method is to shuffle all the drawings and cut the pile in three. Then every person appears in all three groups, and the network can recognize a familiar hand. We tried it with the practice drawings. Shuffled one drawing at a time, the network scored 97%. Tested on people it had never seen, the same kind of network scored between 55% and 71%, depending on the run. Only the second result answers the question in README.txt.
+So whole people move together. In another project the thing that must stay together might be a patient, a camera, a city or a week.
++ run-split|Write and run the split
+```file|split.py
+"""Give each person to one part: train, validation or test."""
+import random
+from pathlib import Path
+from drawings import read, write
+
+rows = read("clean.csv")
+people = sorted({r["person"] for r in rows})
+old = {r["person"]: r["part"] for r in read("split.csv")} if Path("split.csv").exists() else {}
+
+if old:
+    # People who arrive later may join training. The test people never change.
+    part = {p: old.get(p, "train") for p in people}
+else:
+    if len(people) < 5:
+        raise SystemExit("Collect from at least 5 people before splitting.")
+    random.Random(7).shuffle(people)
+    n = max(1, round(len(people) * 0.2))
+    part = {p: "test" if i < n else "validation" if i < 2 * n else "train"
+            for i, p in enumerate(people)}
+
+write("split.csv", [{"person": p, "part": part[p]} for p in sorted(part)], ["person", "part"])
+for name in ("train", "validation", "test"):
+    members = sorted(p for p in part if part[p] == name)
+    total = sum(part[r["person"]] == name for r in rows)
+    print(name.ljust(11), str(total).rjust(4), "drawings from", ", ".join(members))
+```
+```sh|In the shapes folder
+python split.py
+```
+```out|Result with the practice drawings
+train        283 drawings from S01, S03, S06, S07, S08, S10
+validation    94 drawings from S02, S05
+test          96 drawings from S04, S09
+```
+> No code should appear on two lines. The script saves its decision in <code>split.csv</code>. If you add people later, they join training and the test group stays as it was.
+If you are the only person drawing, you can still practice. Give each day its own code, such as D1 to D8. Your test will then tell you how well the network reads your drawings on a new day. It will say nothing about other people.
+# train|Train the network|Train and improve
++ write-train|Write the training script
+The network slides small pattern detectors over the drawing, shrinks the result twice and combines what is left into three scores. The highest score is its answer. Four details protect the result.
+<ul><li>The average ink and its spread come from the training drawings alone. Measuring them on all the drawings would let a little of the test leak into training.</li><li>Before the real run, a trial network must memorize twelve drawings. If it fails, the labels or the code are broken, and a longer run will not help.</li><li>Each training drawing is moved by up to two squares every time it is used. A shifted triangle is still a triangle, so this adds variety without adding false labels. Mirroring would also be safe here. It would not be safe for letters, because b would become d.</li><li>Training stops when 20 rounds pass without a better validation result, and the best round is kept.</li></ul>
+```file|train.py
+"""Train on the training people. Choose the best epoch with the validation people."""
+import copy
+import torch
+from torch import nn
+from drawings import LABELS, SIZE, ink, read
+
+torch.manual_seed(7)
+
+
+def load(part):
+    belongs = {r["person"]: r["part"] for r in read("split.csv")}
+    rows = [r for r in read("clean.csv") if belongs[r["person"]] == part]
+    x = torch.tensor([ink(r) for r in rows], dtype=torch.float32)
+    y = torch.tensor([LABELS.index(r["label"]) for r in rows])
+    return x.view(-1, 1, SIZE, SIZE), y, rows
+
+
+def network():
+    return nn.Sequential(
+        nn.Conv2d(1, 8, 3, padding=1), nn.ReLU(), nn.MaxPool2d(2),    # 16 to 8
+        nn.Conv2d(8, 16, 3, padding=1), nn.ReLU(), nn.MaxPool2d(2),   # 8 to 4
+        nn.Flatten(), nn.Linear(16 * 4 * 4, len(LABELS)))
+
+
+def shift(x):
+    """Slide each drawing up to two squares. Fill the gap with blank paper."""
+    wide = nn.functional.pad(x, (2, 2, 2, 2))
+    moved = []
+    for image in wide:
+        a, b = torch.randint(0, 5, (2,)).tolist()
+        moved.append(image[:, a:a + SIZE, b:b + SIZE])
+    return torch.stack(moved)
+
+
+def score(model, x, y):
+    model.eval()
+    with torch.no_grad():
+        z = model(x)
+    return nn.functional.cross_entropy(z, y).item(), (z.argmax(1) == y).float().mean().item()
+
+
+def report(model, x, y, rows):
+    model.eval()
+    with torch.no_grad():
+        guess = model(x).argmax(1)
+    print("\ndrawn as".ljust(11), *(("said " + k).rjust(14) for k in LABELS))
+    for i, name in enumerate(LABELS):
+        print(name.ljust(10), *(str(((y == i) & (guess == j)).sum().item()).rjust(14)
+                                for j in range(len(LABELS))))
+    print()
+    for person in sorted({r["person"] for r in rows}):
+        marks = [bool(g == t) for r, g, t in zip(rows, guess, y) if r["person"] == person]
+        print(person, f"{sum(marks)} of {len(marks)} right")
+    wrong = [f"{r['id']} ({LABELS[g]})" for r, g, t in zip(rows, guess, y) if g != t]
+    print("\nWrong:", ", ".join(wrong) or "none")
+
+
+def main():
+    raw, y, _ = load("train")
+    raw_val, y_val, rows_val = load("validation")
+    mean, std = raw.mean().item(), raw.std().item()
+    scale = lambda t: (t - mean) / std
+
+    # Can the network memorize a dozen drawings? If it cannot, something is broken.
+    few = torch.randperm(len(raw))[:12]
+    trial = network()
+    step = torch.optim.Adam(trial.parameters(), lr=0.01)
+    for _ in range(200):
+        step.zero_grad()
+        nn.functional.cross_entropy(trial(scale(raw[few])), y[few]).backward()
+        step.step()
+    print(f"Memory test      {score(trial, scale(raw[few]), y[few])[1]:.0%} of 12 drawings")
+
+    common = y.bincount(minlength=len(LABELS)).argmax()
+    print(f"Always guessing  {(y_val == common).float().mean():.0%} by answering {LABELS[common]}\n")
+
+    model = network()
+    step = torch.optim.Adam(model.parameters(), lr=0.001)
+    best, best_loss, waited = None, float("inf"), 0
+    for epoch in range(1, 201):
+        model.train()
+        for batch in torch.randperm(len(raw)).split(32):
+            step.zero_grad()
+            loss = nn.functional.cross_entropy(model(scale(shift(raw[batch]))), y[batch])
+            loss.backward()
+            step.step()
+        train_loss, train_right = score(model, scale(raw), y)
+        val_loss, val_right = score(model, scale(raw_val), y_val)
+        if epoch == 1 or epoch % 10 == 0:
+            print(f"epoch {epoch:3}   train {train_loss:.3f} {train_right:4.0%}   "
+                  f"validation {val_loss:.3f} {val_right:4.0%}")
+        if val_loss < best_loss:
+            best, best_loss, waited = copy.deepcopy(model.state_dict()), val_loss, 0
+            best_epoch, best_right = epoch, val_right
+        else:
+            waited += 1
+            if waited == 20:
+                break
+    torch.save({"weights": best, "mean": mean, "std": std}, "model.pt")
+    print(f"\nKept epoch {best_epoch}. Validation {best_right:.0%} right, loss {best_loss:.3f}")
+    model.load_state_dict(best)
+    report(model, scale(raw_val), y_val, rows_val)
+
+
+if __name__ == "__main__":
+    main()
+```
++ run-train|Run it
+An <strong>epoch</strong> is one pass through the training drawings. The <strong>loss</strong> is a penalty that grows when the network is confident and wrong. The <a href="neural-networks.html#loss">loss section</a> of the lesson shows how it is calculated.
+```sh|In the shapes folder
+python train.py
+```
+```out|Result with the practice drawings, shortened
+Memory test      100% of 12 drawings
+Always guessing  34% by answering circle
+
+epoch   1   train 1.070  44%   validation 1.056  44%
+epoch  10   train 0.670  70%   validation 0.836  53%
+epoch  20   train 0.392  87%   validation 0.841  67%
+epoch  30   train 0.238  92%   validation 0.875  71%
+
+Kept epoch 16. Validation 63% right, loss 0.814
+
+drawn as      said circle    said square  said triangle
+circle                 26              6              0
+square                 11             14              6
+triangle                2             10             19
+
+S02 21 of 46 right
+S05 38 of 48 right
+
+Wrong: S02-1-sq1 (circle), S02-1-sq2 (circle), S02-1-sq3 (circle), S02-1-sq4 (circle), …
+```
+> The memory test should reach 100%, and the validation score should beat always guessing. Your numbers can differ a little from these, because different computers round differently.
++ read-errors|Read the errors before changing anything
+Look at the two loss columns. The training loss keeps falling while the validation loss levels off and then climbs. The network is learning its six training people ever more closely, and that no longer helps with anybody else. This is <strong>overfitting</strong>.
+Now look at the table. Each row is what was drawn and each column is what the network said. Many squares were called circles. Then look at the people. One was read correctly 38 times out of 48, the other only 21 out of 46. Paste the list of wrong ids into <a href="#dsIds">the box that shows drawings by id</a>. The person with the poor score draws large, thin shapes that lean to the left. Nobody in the training group leans that far.
++ add-variety|Collect what is missing
+You could enlarge the network or train for longer. The errors point somewhere else. Six people are too few to show the ways a square can look. Collect from more people, especially any who resemble the ones it fails on, and save the file as <code>raw-more.csv</code> in the same folder. For the practice project, download twenty more imitation people here.
+<div class="panelRow"><button class="secondary" id="dsMore">Download practice raw-more.csv</button></div>
+```sh|In the shapes folder
+python audit.py
+python split.py
+python train.py
+```
+```out|Result with twenty more practice people, shortened
+Memory test      100% of 12 drawings
+Always guessing  34% by answering circle
+
+epoch   1   train 0.889  61%   validation 0.882  65%
+epoch  10   train 0.239  92%   validation 0.415  87%
+epoch  20   train 0.171  94%   validation 0.359  87%
+epoch  30   train 0.157  94%   validation 0.347  85%
+epoch  50   train 0.107  97%   validation 0.201  91%
+epoch 100   train 0.049  99%   validation 0.083  98%
+epoch 150   train 0.034  99%   validation 0.070  98%
+
+Kept epoch 143. Validation 99% right, loss 0.036
+
+drawn as      said circle    said square  said triangle
+circle                 32              0              0
+square                  1             30              0
+triangle                0              0             31
+
+S02 45 of 46 right
+S05 48 of 48 right
+
+Wrong: S02-2-sq8 (circle)
+```
+> Compare the validation line with the one you had. In our run it rose from 63% to 99%. The network and its settings did not change. Only the training people did.
+If your score stays low, look at the errors again. Repeat this step as often as you need. The validation people are there for that purpose.
++ test-once|Open the test once
+When you have finished making choices, write the final script and run it.
+```file|test.py
+"""Open the test people once, after every other decision is made."""
+import torch
+from train import load, network, report
+
+saved = torch.load("model.pt")
+model = network()
+model.load_state_dict(saved["weights"])
+x, y, rows = load("test")
+x = (x - saved["mean"]) / saved["std"]
+model.eval()
+with torch.no_grad():
+    right = (model(x).argmax(1) == y).sum().item()
+print(f"{right} of {len(y)} right, {right / len(y):.0%}")
+report(model, x, y, rows)
+```
+```sh|In the shapes folder
+python test.py
+```
+```out|Result with the practice drawings
+96 of 96 right, 100%
+
+drawn as      said circle    said square  said triangle
+circle                 32              0              0
+square                  0             32              0
+triangle                0              0             32
+
+S04 48 of 48 right
+S09 48 of 48 right
+
+Wrong: none
+```
+Report this number, whatever it is. Also report how many people it rests on. Two test people are very few, and a third with an unusual hand could lower the score a great deal. The practice drawings are also tidier than real ones, so a perfect score here is no promise about real people.
+! If the test result makes you go back and change the network, those people have become validation people. Collect a new test group before you quote another number.
+# record|Write down what you made|Finish
++ write-datasheet|Complete the README
+Somebody will ask about this dataset in a year, and it may be you. Add the answers to README.txt.
+```file|README.txt, continued
+Collected: dates, devices, who asked, what people were told.
+Contents: number of drawings and people, for each label.
+Removed: how many and why. See removed.csv and drop.txt.
+Split: by person. See split.csv.
+Result: test score, number of test people, date.
+Known gaps: for example, nobody under 12 and no left-handed people.
+Permission: what others may do with the drawings.
+Version: 1
+```
++ freeze-version|Keep a copy that cannot drift
+Copy the raw files, the scripts, the README, <code>drop.txt</code>, <code>split.csv</code> and <code>model.pt</code> into a folder called <code>shapes-v1</code>. Do not edit that copy. When you change anything, make a version 2 and say what changed.
+```sh|In the shapes folder, to record the exact package versions
+python -m pip freeze > requirements.txt
+```
+> Give the folder to a friend, or open it on another computer. If the scripts run and the result is close to yours, the dataset is ready to share.
+# adapt|Use the same steps on other data
+<div class="tableView" tabindex="0"><table><tr><th>Step</th><th>Photographs</th><th>Sound</th><th>Text</th></tr><tr><td>Keep together when splitting</td><td>One place, object or camera session</td><td>One speaker and one recording device</td><td>One author or one conversation</td></tr><tr><td>Hidden shortcut to look for</td><td>Background, lighting, a watermark</td><td>Room echo or microphone hiss</td><td>A signature, a date, the length</td></tr><tr><td>Repeats that are easy to miss</td><td>Neighboring video frames, resized copies</td><td>The same clip trimmed differently</td><td>Quoted replies and copied articles</td></tr><tr><td>Changes that usually keep the label</td><td>Small crops, slight brightness changes</td><td>Small shifts in time, quiet background noise</td><td>Few are safe. Check each by reading.</td></tr><tr><td>Starting point for the network</td><td>One already trained on many photographs</td><td>One already trained on speech or sound</td><td>One already trained on text</td></tr></table></div>
+A network trained on a large general collection has already learned useful patterns. Adjusting it with your examples is called fine-tuning, and it usually needs far less data than starting from nothing. The audit, the split by group and the single test stay the same.
+When one label is rare, a high score can mean very little. If 2 of 100 parts are cracked, a network that always answers “fine” scores 98% and finds no cracks. Report how many of the cracked parts it found, and how many of its alarms were real.
+# trouble|If something goes wrong
+? Python says “No module named torch”.|The environment is off, or PyTorch was installed somewhere else. Go to the shapes folder, run the activation line again and check that (env) appears. Then repeat the install line.
+? The audit says “damaged pixels” for every drawing.|The file was probably opened and saved by a spreadsheet program. Download it again and move it straight to the folder.
+? The memory test stays near 33%.|The network cannot connect drawings to labels. Check that the order of LABELS has not changed between scripts and that you copied train.py completely.
+? Validation is far better than you expected.|Be suspicious. Look for one person with two codes, repeated drawings, or a clue that gives the label away. Every drawing from a phone carrying the same label is one example.
+? Validation jumps up and down between rounds.|The validation group is small. With 30 drawings, a single one moves the score by more than three points. Collect from more people before you compare small differences.
+# sources|Sources and next steps
+<ul><li><a href="https://pytorch.org/get-started/locally/">PyTorch · Start locally</a>. Supported systems and install commands. Checked on 22 December 2026.</li><li><a href="https://arxiv.org/abs/1803.09010">Gebru and colleagues · Datasheets for Datasets</a>. The questions a dataset’s README should answer.</li><li><a href="https://doi.org/10.1016/j.patter.2023.100804">Kapoor and Narayanan · Leakage and the reproducibility crisis in machine-learning-based science</a>. How test information slips into training in published research.</li></ul>
+The practice drawings are generated by a program and imitate no real person. The results on this page come from running these scripts with PyTorch 2.16 on 22 December 2026.
+Continue with <a href="neural-networks.html#generalization">how a network generalizes</a>, or see what <a href="introduction-to-data-science.html#sampling">samples can and cannot tell you</a>.

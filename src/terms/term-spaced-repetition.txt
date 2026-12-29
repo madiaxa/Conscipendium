@@ -1,0 +1,13 @@
+# idea|Water the plant before it dries out
+You learn twenty words on Monday evening until you know them all. On Friday most are gone. Had you spread the same time over several days, more would have stayed. This has been known since Hermann Ebbinghaus tested his own memory with nonsense syllables in 1885.
+Memory fades, quickly at first and then more slowly. Each successful recall makes it fade more slowly than before. So the next review can wait longer: a day, then three, then a week, then a month. <strong>Spaced repetition</strong> uses such growing gaps. The best moment is when you can only just remember, because recalling should take a little effort.
+Programs with flash cards calculate a gap for every single card. Easy ones disappear for months, and difficult ones come back tomorrow.
+# example|A worked example
+You learn a word on Monday and recall it on Tuesday, Thursday and the following Monday. Four short reviews spread over a week usually last longer than four in one evening.
+# try|Place the reviews
+Four reviews within a month. Predict which plan leaves the most on day 60.
+LAB
+The curve is a simplified model and not a measurement.
+# check|A distinction to remember
+The best gap depends on how long you need to remember. No single timetable is right for everybody. A missed item goes back to a short gap.
+? You recall a card without any effort for the fifth time this week. What should you do with it?|Send it far into the future. Easy reviews in quick succession cost time that a difficult card could use.

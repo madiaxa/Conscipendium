@@ -1,0 +1,13 @@
+# idea|A fair comparison between valley and summit
+Which air is warmer, 5 °C at a height of 2 km or 20 °C on the beach? The question is unfair. Air that sinks is squeezed by the greater pressure below, and squeezing warms it, just as a bicycle pump grows warm. Dry air gains almost 10 °C for every kilometer on the way down. So bring the mountain air down in your mind before you compare. It arrives at about 25 °C and turns out to be the warmer one.
+The temperature after this imagined trip is the <strong>potential temperature</strong>. It belongs to the air itself. As long as a parcel of dry air neither gains nor loses heat, its potential temperature stays the same however much it rises or sinks.
+That makes it a test for stability. If the potential temperature rises with height, air that is pushed up finds warmer surroundings and falls back.
+# example|A worked example
+Dry air at 2,000 meters measures 5 °C. Bringing it down to sea level squeezes it and warms it by almost 10 degrees for each kilometer, to about 25 °C. Compared fairly, it is warmer than surface air at 20 °C.
+# try|Push a parcel up
+Set the temperature of the surroundings at 1 km. Predict whether a parcel lifted from the ground goes on rising.
+LAB
+For simplicity the pressure at the ground is taken as the standard pressure.
+# check|A distinction to remember
+It allows a comparison of air at different heights. If it rises with height, a lifted parcel is colder than its surroundings and sinks back, so the air is stable. Condensing water releases heat and changes the value, so clouds need an extended version.
+? A warm, dry wind called <em>foehn</em> comes down from the Alps. Why is it warm although it comes from the cold heights?|Sinking squeezes and warms it. If it also dropped rain on the other side, the condensing water added heat, so its potential temperature is higher than before the climb.

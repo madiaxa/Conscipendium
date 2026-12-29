@@ -1,0 +1,12 @@
+# idea|Two possibilities in one state
+Light can swing up and down or left and right as it travels. A polarizing filter, like the ones in some sunglasses, lets one of these directions pass and stops the other. Now take light that swings along the diagonal. The diagonal can be built from equal parts of up–down and left–right, just as a step to the northeast is a step north and a step east.
+Such light also comes in single portions, the photons. A photon with the diagonal direction holds both parts at once. This is a <strong>quantum superposition</strong>: a state made by adding other states, each with its own size and its own sign or phase. Ask such a photon whether it is up–down, and the answer is yes or no, each half of the time. Ask it whether it is diagonal, and the answer is always yes.
+The second question is the important one. It shows that the photon was not secretly up–down or left–right.
+# example|A worked example
+Send 1,000 diagonal photons at an ideal diagonal filter, and all 1,000 pass. Now take 500 photons that are up–down and 500 that are left–right, shuffled. Each has an even chance at the diagonal filter, so about 500 pass. At an upright filter both groups give the same result, about 500.
+# try|Tell a superposition from a shuffle
+Predict first. At which angles of the filter do the two groups of photons behave alike?
+LAB
+# check|A distinction to remember
+A superposition is not a lack of knowledge. A coin under a cup shows heads or tails, and we do not know which. For a coin no question exists that would reveal the difference between “one of the two” and “both parts together.” For a photon such a question exists, and the filter asks it.
+? Diagonal photons first pass an upright filter and then a diagonal one. How many of 1,000 get through both?|About 250. Half of them pass the upright filter. Those are now up–down and no longer diagonal, so again half of them pass the second filter. The first measurement changed the state.

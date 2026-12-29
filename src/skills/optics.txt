@@ -1,0 +1,73 @@
+# waves|Waves, photons and brightness|signal|Turn a wavelength into a frequency again|Treat light as photons > amplitudes
+At equal power, which source|2|calculate|1=Shorter waves are believed to carry more photons for the same power.
+A compact isotropic source|1|calculate|1=The light is believed to fall in proportion to the distance.
+What is the frequency of light|1|calculate|2=The number of the wavelength is taken for the frequency.
+Which range of wavelengths|1|recall|1=The size of the unit is confused.
+A lamp is moved from 2 m to|1|calculate|1=The light is believed to fall in proportion to the distance.
+A source gives 0.080 W/m² at|1|calculate|The light is believed to fall in proportion to the distance.
+A laser pointer emits 5.0 mW|2|calculate|The energy of a photon is believed to depend on the power of the laser.
+A small lamp emits 60 W of|1|calculate|The area of a circle is used and not that of a sphere.
+Sunlight brings 800 W to each|1|calculate|The sine of the angle is used, which gives 693 W.|What does the panel receive at 0° and at 90° to the normal?
+# surface|Reflection and refraction|boundary|Trace a ray through glass once more|Find the path of least time > motion
+A 600 nm vacuum wave enters|1|calculate|1=The frequency is believed to change with the speed.
+A ray travels from glass of|2|calculate|1=A ray is believed to leave the glass at every angle.
+A ray runs 20° above the surface|1|calculate|1=The angle to the surface is taken for the angle of incidence.
+How fast is light in glass|1|calculate|2=The speed is multiplied by the index.
+What share of light is reflected|2|calculate|2=Clear glass is believed to reflect nothing.
+Light goes from water into|1|apply|1=A ray is believed to leave the water at every angle.
+A ray strikes a flat mirror|1|calculate|The angle to the surface is given.
+Light goes from air into glass|2|calculate|The angle itself is divided by the index.
+A ray in air strikes water|1|calculate|The angle itself is divided by the index, which gives 30.1°.
+Light travels in water of index|2|calculate|The angle is calculated with sin θ = 1.33, which has no solution.
+Diamond has the index 2.42.|2|calculate|The ratio is not squared.
+A coin lies under 2.0 m of|2|calculate|The water is believed to look deeper than it is.
+Light in air strikes glass|2|calculate|The critical angle of 41.8° is given.
+# lens|Images of lenses|image|Move the object toward the lens again|Compare with the lens of the eye > light
+A 40 mm positive thin lens|1|calculate|3=The object distance and the focal length are subtracted.
+What happens to rays from one|1|recall|2=Rays from the focal point are treated as if they came from far away.
+What is the difference between|1|recall|1=Virtual is believed to mean small.
+An object is 150 mm from a|1|calculate|1=The focal length is subtracted from the object distance.
+A magnifying glass has f =|2|apply|1=The object is believed to stand outside the focal length.
+A converging lens has a focal|1|apply|The focal length is not compared with the distance.
+An object is 100 mm from a|1|calculate|The image is believed to lie at the focal point.
+A lens has a focal length of|2|design|The screen is put at the focal point.
+A magnifying glass has a focal|2|calculate|The minus sign is taken for an error and a real image is assumed.
+A camera lens with f = 50 mm|2|calculate|Meters and millimeters are mixed.
+A diverging lens has the focal|2|calculate|The minus sign of the focal length is left out, so that no image seems to form.
+Two thin converging lenses|1|calculate|The focal lengths are added.
+A ray runs parallel to the|1|apply|The ray is believed to cross the axis at twice the focal length.
+# interference|Interference and diffraction|phase|Add two waves with a path difference again|Send single particles through two slits > amplitudes
+Slit spacing doubles at fixed|2|calculate|1=The bands are believed to follow the distance of the slits.
+A Michelson mirror moves 250|1|calculate|2=The way back to the beam splitter is forgotten.
+Two equal waves arrive in step.|1|calculate|1=The intensities are added and not the amplitudes.
+Light of 600 nm passes slits|1|calculate|1=The powers of ten are handled wrongly.
+How does an antireflection|1|explain|2=The layer is believed to absorb the light.
+Two waves arrive exactly half|1|recall|Two waves are believed always to give more light than one.
+Do the waves add or cancel?|1|apply|One and a half wavelengths are believed to add up, because the difference is large.
+A lens gets a layer of index|2|design|The wavelength in air is used, which gives 138 nm.
+A grating has 600 lines for|2|calculate|The number of lines is used for the distance between them.
+Two equally strong waves arrive|2|calculate|The brightness is believed to be either 0, 2 or 4.
+# resolution|Openings and resolution|resolution|Compare two openings again|Judge the limits of an instrument > measurement
+What does doubling an ideal|1|recall|2=A larger opening is believed to spread the light more.
+Which change lets a telescope|1|apply|1=The length of the tube is believed to decide.
+You change a lens from f/4|2|calculate|2=The f-number is believed to be proportional to the light.
+Two lamps are 12 mm apart at|1|calculate|3=The powers of ten are handled wrongly.
+A telescope with an opening|2|calculate|A large magnification is believed to show any detail.
+Two small lamps are 12 mm apart|2|design|The focal length is believed to decide, and not the opening.|Set the angle between the lamps equal to 1.22 λ/D.
+A photographer closes the opening|3|explain|A smaller opening is believed to make every part of the picture sharper.
+# absorption|Filters and polarized light|matter|Follow light through two filters again|Measure concentrations in chemistry > matter
+An ideal 45° sheet is placed|3|calculate|2=A sheet between crossed polarizers is believed to change nothing.
+A solution passes 20% of the|1|calculate|1=The transmitted share is divided by 2.
+A filter reflects 8 of 100|1|calculate|1=The reflected part is added to the transmitted part.
+One layer passes 80%. How much|1|calculate|1=The loss of 20% is subtracted for each layer.
+An absorbance of 2 means that|1|calculate|1=The absorbance is read as a percentage.
+Match what you see with what|1|apply|Refraction and diffraction change places.
+Unpolarized light passes a|2|calculate|The cosine is not squared.
+A dye has the molar absorption|2|calculate|An absorbance of 0.60 is read as 60% absorbed light.
+# detector|Detectors and noise|detector|Compare the signal with its noise again|Average noisy readings > measurement
+With independent photon arrivals|2|calculate|1=The noise is believed to stay the same.
+1,000 photons hit a pixel,|1|calculate|3=The electrons that are lost are counted.
+What is the shot noise of 10,000|1|calculate|1=The noise is believed to equal the signal.
+A signal of 400 electrons with|1|calculate|The number of electrons is given for the ratio.
+A pixel collects 900 electrons|2|calculate|The noise of the sky is left out, which gives 28.5.
+One exposure has a signal-to-noise|1|calculate|Four exposures are believed to be enough.

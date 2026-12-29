@@ -1,0 +1,14 @@
+# idea|The same promise read backward
+A sign says: “If the light is on, the shop is open.” You arrive and find the door locked. What do you know about the light? It must be off. If it were on, the shop would be open. You have turned the rule around without any new information. “If the shop is not open, the light is not on” is the <strong>contrapositive</strong>.
+Written in general, the rule “if A, then B” forbids exactly one situation: A true and B false. The contrapositive “if not B, then not A” forbids that same situation. Two rules that forbid the same thing say the same thing.
+The rule turned around in the other way, “if B, then A,” is called the <em>converse</em>. It forbids a different situation, so it is a different claim.
+<figure class="termFig"><svg viewBox="0 0 620 230" role="img" aria-label="A small circle A inside a large circle B. A point outside B is also outside A, while a point in B may lie inside or outside A"><circle cx="240" cy="115" r="100" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><circle cx="210" cy="125" r="48" fill="var(--tint)" stroke="var(--red)" stroke-width="2"/><text x="210" y="131" text-anchor="middle" font-size="17" fill="var(--red)">A</text><text x="296" y="62" text-anchor="middle" font-size="17" fill="var(--ink)">B</text><circle cx="480" cy="100" r="7" fill="var(--neg)"/><text x="480" y="134" text-anchor="middle" font-size="17" fill="var(--neg)">not B,</text><text x="480" y="160" text-anchor="middle" font-size="17" fill="var(--neg)">so not A</text><circle cx="300" cy="140" r="7" fill="var(--ink)"/><text x="300" y="166" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">B, not A</text></svg><figcaption>“If A, then B” means that A lies inside B. Whatever is outside B is outside A as well.</figcaption></figure>
+# example|A worked example
+“If it rained, the street is wet” has the contrapositive “if the street is not wet, it did not rain.” Whoever accepts the first must accept the second.
+Mathematicians use it to choose the easier direction. To prove “if n² is even, then n is even,” prove instead “if n is odd, then n² is odd.” An odd n is 2k + 1, and its square 4k² + 4k + 1 is odd. The first statement is proved as well.
+# try|Which statement says the same?
+The rule is: “If an animal is a dog, it is a mammal.”
+LAB
+# check|A distinction to remember
+Do not confuse it with the converse, “if the street is wet, it rained.” A street cleaner also makes a street wet. Swapping the two parts changes the claim, and denying both while keeping the order changes it as well. Only doing both keeps it.
+? “If you studied, you passed.” Lee did not pass. What follows, and what follows if Lee did not study?|If Lee did not pass, Lee did not study, by the contrapositive. If Lee did not study, nothing follows. The rule says nothing about people who did not study.

@@ -1,0 +1,12 @@
+# idea|The border between two fates
+Take a rule such as “square the number and add c,” and repeat it. Some starting points run away to infinity. Others stay close forever. Between the two kinds lies a border, and on this border nothing is settled. As close as you like to any of its points, there are starts that escape and starts that behave quite differently. This border is the <strong>Julia set</strong> of the rule.
+For c = 0 the border is a perfect circle. Change c a little, and the circle becomes a crinkled curve with details at every scale. Change it more, and the curve breaks into dust. The computer finds the picture by trying: it follows each point of the screen for some steps and colors it according to whether it has escaped.
+The <em>calm</em> points away from the border form the <a href="glossary-fatou-set.html" class="termLink">Fatou set</a>. The <a href="glossary-mandelbrot-set.html" class="termLink">Mandelbrot set</a> is a map of all values of c, and it shows for which of them the Julia set hangs together.
+# example|A worked example
+For z ↦ z² the Julia set is the unit circle. The rule doubles angles there, so the distance between neighbors on the circle doubles at each step.
+# try|Bend the circle
+The dark area holds the points that stay close. Its edge is the Julia set. Predict what happens to the circle at a small value of c, and when the area disappears.
+LAB
+# check|A distinction to remember
+The filled Julia set also contains the bounded regions inside. The Julia set is only its boundary.
+? You start exactly on the Julia set of z² at the point 1. Where do you go?|Nowhere. 1² = 1. Points of the Julia set stay in the set forever. What makes the place special is that the tiniest step away leads somewhere else.

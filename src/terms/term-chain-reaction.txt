@@ -1,0 +1,12 @@
+# idea|One event that starts the next
+Stand a row of dominoes on end and tip the first. Each one knocks over the next. If each domino knocked over two, the number falling would double at every step. Splitting atoms can behave like this. A neutron splits a uranium nucleus, and the nucleus releases two or three new neutrons. If some of these split further nuclei, the process feeds itself. This is a <strong>chain reaction</strong>.
+What counts is how many of the new neutrons cause another split. This average is the <em>multiplication factor</em> k. If k is above 1, each generation is larger than the last. If k is below 1, the reaction dies out. If k is exactly 1, it runs steadily. The other neutrons escape or are absorbed by something else.
+# example|A worked example
+If 100 fissions lead to 105 in the next generation, the reaction grows by 5% each time. After 15 generations it has about doubled.
+The calculation is 1.05¹⁵ ≈ 2.08. In a reactor the generations can follow each other in far less than a second, so even a small excess above 1 matters.
+# try|Turn the factor
+Begin with 100 fissions. Predict how different 1.05 and 1.10 look after 20 generations.
+LAB
+# check|A distinction to remember
+A chain reaction does not have to grow. In a power reactor that runs steadily, each fission causes exactly one more on average.
+? A control rod absorbs neutrons. What does pushing it into the reactor do to k?|It lowers k, because fewer neutrons are left to cause fissions. While k stays below 1 the power falls. To hold the new, lower power, the operators bring k back to exactly 1.

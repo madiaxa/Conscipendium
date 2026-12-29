@@ -1,0 +1,101 @@
+# barriers|Barriers and resident microbes|walls|Go through the walls, the chemicals and the resident microbes again|Compare the calm defense of the gut with the skin > immune#linings
+What must a virus do to|1|recall|1=A virus is believed to live and divide like a bacterium.
+What does lysozyme in tears do|1|recall|1=The enzyme is believed to work by drying.
+Why can a course of antibiotics|2|explain|3=Antibiotics are believed to change the body and not its microbes.
+How does withholding iron protect the|2|explain|1=Iron is believed to feed viruses.
+Which antibody class is the main|1|recall|2=The antibody of the blood and the one of the mucus are confused.
+Is this barrier mechanical, chemical or|1|apply|A chemical defense is believed to need living helpers.
+The gut meets foreign proteins from|3|explain|The gut is believed to have no immune cells, because it does not react.
+# cells|Cells and organs|cells|Read the blood count again|Trace one cell from the marrow to a lymph node > immune#organs
+Where do all white blood cells|1|recall|3=All white blood cells are believed to be born in the thymus.
+A patient’s neutrophil count is 300|2|judge|3=Red blood cells are believed to show whether the defense works.
+A blood count shows far too|2|apply|1=The kind of white blood cell is believed to say nothing about the cause.
+What happens in a lymph node?|1|recall|1=The lymph node is confused with the bone marrow.
+Why does the loss of the|2|explain|1=The spleen is believed to be the only source of antibodies.
+Match each cell with its work.|1|recall|Mast cells are believed to swallow bacteria.
+A blood count per microliter is|2|interpret|The lowest number in the table is chosen without its normal range.
+A patient has 4,000 white blood|1|calculate|The percentage alone is judged, without the total.
+Is it a place where lymphocytes|1|recall|The spleen is believed to produce the lymphocytes of adults.
+A bacterium that grips the bladder|1|calculate|The number of hours is taken for the number of doublings.
+# innate|Alarm and inflammation|inflammation|Follow a neutrophil from the blood to the wound again|Match each warning sign with its sensor > immune#alarm
+Why is an inflamed finger red|1|explain|1=The color is believed to come from the bacteria.
+Which feature makes a good warning|2|judge|1=A sign that changes often is believed to be easier to notice.
+A sprained ankle swells although no|1|explain|2=Every inflammation is believed to need a microbe.
+How do ibuprofen and aspirin lower|2|explain|1=The medicines are believed to kill the cause of the fever.
+A patient’s blood is full of|2|interpret|1=A shortage of cells is assumed, although the blood is full of them.
+A neutrophil in the blood reaches|2|recall|The cell is believed to stop before it rolls.
+Match each sensor with what it|2|recall|One sensor is believed to recognize one species of microbe.
+Is this sign caused by wider|1|explain|Swelling is believed to consist only of dead cells.
+A patient has a fever of|2|explain|Fever is believed to be damage done by the microbe.
+# innateweapons|Phagocytes, complement and interferon|eaters|Find the smallest useful army again|Compare what complement does on two surfaces > immune#complement
+In chronic granulomatous disease neutrophils swallow|3|interpret|1=The failure is looked for in the gripping, although the microbes are swallowed.
+Bacteria grow at a rate proportional|3|interpret|1=The first number of bacteria is believed to decide the outcome.|Compare the two rates for each bacterium.
+What is an opsonin?|1|recall|1=An opsonin is confused with the pore made by complement.
+Why does complement spare your own|2|explain|1=Complement is believed to land only on microbes.
+A medicine blocks the complement step|3|apply|2=Every defect is believed to raise the risk of every infection.
+What do interferons tell neighboring cells|1|recall|2=Interferon is confused with the act of a killer cell.
+What makes a natural killer cell|2|explain|3=Natural killer cells are believed to look for MHC class I in order to attack it.
+Put the steps of phagocytosis in|1|recall|The bubble is believed to kill the microbe before it merges with lysosomes.
+Which of these can start or|2|recall|Complement is believed to act only by making holes.
+Bacteria grow by 0.8% per minute.|2|calculate|The rate of killing is believed to be independent of the number of neutrophils.
+Bacteria grow by 1.2% per minute.|2|calculate|The number of bacteria is believed to be needed for the answer.
+Put the interferon defense against a|2|explain|Interferon is believed to attack the virus itself.
+Match each start of complement with|2|recall|Complement is believed to need antibodies in every case.
+# recognition|Receptors and antigen display|windows|Choose the right window for each protein again|Explain why transplants meet resistance > immune2#transplant
+How does the body get receptors|1|explain|1=Receptors are believed to be made to measure after the infection.
+Two identical twins grow up together.|2|explain|1=Identical genes are believed to give identical receptors.
+Which cells show fragments of their|1|recall|1=Only specialized cells are believed to show what they contain.
+What is cross-presentation?|3|recall|3=Every handover between immune cells is called cross-presentation.
+Is this part of the innate|1|apply|Fever and other general reactions are believed to be adaptive.
+Which class of MHC molecules usually|2|apply|The kind of microbe and not the place of the protein is believed to decide the class.
+A receptor has two chains. For|2|calculate|The numbers of pieces are added.
+Complete the comparison of the two|1|recall|Killer T cells are believed to read class II.
+T cells recognize short linear pieces|3|apply|Every antibody target is believed to be a continuous stretch of the chain.
+# army|Activation and memory|army|Race the infection again with fewer matching cells|Calculate how long borrowed protection lasts > immune#memory
+One matching cell doubles 12 times.|1|calculate|1=The cells are doubled only once and multiplied by twelve.
+Why is a second infection often|1|explain|1=The microbe is believed to have changed and not the body.
+A T cell finds a matching|2|explain|1=A match alone is believed to be enough for an attack.
+Why does passive immunity fade after|2|explain|2=Borrowed antibodies are believed to teach the body.
+A small scratch has healed after|1|judge|1=Antibodies are believed to act within hours of a first contact.
+A new virus infects you. Put|1|recall|Antibodies are believed to appear before the lymphocytes multiply.
+What does a naive T cell|2|recall|A fragment on its own is believed to be enough.
+A newborn starts with 8 times|2|calculate|The level is believed to fall by the same amount in each period.
+Is this active or passive immunity?|1|apply|Antibodies from outside are believed to leave memory.
+A matching cell divides, and every|1|calculate|The number of cells is believed to grow by a fixed amount in each round.
+From 100 matching cells, one division|2|calculate|The number of days is taken for the number of divisions.
+A splinter carries bacteria into a|1|apply|All defenders are believed to start at the same moment.
+Protective antibodies must stay above 0.1|2|calculate|The level is believed to fall along a straight line.
+# weapons|B cells, T cells and antibodies|weapons|Send the right defense against each invader again|Watch how binding becomes tighter over the weeks > immune#antibodies
+Which defender deals with a cell|1|apply|1=Antibodies are believed to enter infected cells.
+What makes the loss of helper|2|explain|1=Helper T cells are believed to do the killing themselves.
+Which type of helper T cell|2|apply|1=The two kinds of helper response change places.
+How does the body get rid|2|apply|1=Killer cells are believed to be able to attack anything.
+A B cell switches from IgM|2|interpret|1=The switch is believed to change what the antibody binds.
+Why do antibodies bind more tightly|2|explain|1=The single antibody is believed to improve with age.
+A free antibody has a concentration|2|calculate|2=A concentration equal to K is believed to cover everything.
+Match each defender with its work.|1|recall|Helper T cells are believed to destroy infected cells.
+Match each antibody class with what|1|recall|IgM and IgG change places.
+Free antibody has a concentration of|2|calculate|The ratio 30 to 10 is given as the share.
+This is an antibody. Which part|1|interpret|The macrophage is believed to hold the tips, which bind the target.
+Free antibody binds targets with K|2|design|The curve is believed to rise in proportion to the concentration.
+How does the antibody help here?|2|apply|Antibodies are believed to destroy microbes directly.
+Name the defender that is most|2|apply|One kind of defender is believed to fit every invader.
+A B cell improves its antibodies|2|explain|The antigen is believed to shape the antibody directly.
+# self|Tolerance and escape|self|Go through the ways in which tolerance is built again|Follow the brakes on T cells in detail > immune2#brakes
+What do regulatory T cells do?|1|recall|2=Regulatory cells are believed to produce the antibodies.
+What happens in the thymus to|1|recall|2=Dangerous cells are believed to be sent away and not removed.
+Why is the flu vaccine renewed|1|explain|1=Memory is believed to last for only one season.
+Why do antibiotics not help against|1|explain|3=Antibiotics are believed to need a fever.
+Match each pathogen with its way|2|recall|All microbes are believed to escape in the same way.
+Does this strengthen or weaken a|3|apply|A single T cell that fits the body is believed to cause disease at once.
+Influenza needs a new vaccine nearly|3|explain|The memory for influenza is believed to fade faster because the vaccine is poor.
+# vaccine|Vaccines and herd immunity|vaccine|Protect the school again with fewer vaccinated children|Judge the results of a vaccine trial > immune2#trials
+A disease has R₀ = 4|1|calculate|1=The share that may remain unprotected is given.
+A vaccine protects 90% and 80%|1|calculate|1=The coverage is not taken into account.
+Why are the sugars in a|3|explain|2=The protein is believed to preserve the sugar.
+Everyone around you is vaccinated against|2|judge|2=Every disease with a vaccine is believed to spread between people.
+One infected person infects 5 others|1|calculate|1/R₀ is given and not the rest.
+Each square is a person. One|2|design|Everyone is believed to need protection before the spread stops.
+Measles has R₀ = 15 in|3|calculate|The share that must be immune is given as the share to be vaccinated.|First find the share that must be immune.
+Each infected person would infect 6|1|calculate|Half immunity is believed to stop half of all outbreaks.
+A parent writes, “Half of the|3|judge|The share of vaccinated people among the cases is read as the risk of the vaccinated.

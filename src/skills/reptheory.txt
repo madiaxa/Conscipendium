@@ -1,0 +1,34 @@
+# foundations|Representations and invariant subspaces|matrices|Check that matrices form a representation again|Decompose the permutation representation of S₃
+What is a representation of a|1|recall|1=The group elements are confused with basis vectors.
+When is a nonzero representation irreducible?|1|recall|3=Irreducible representations are confused with simple groups.
+Over which field does the averaging|2|apply|1=Only division by 6 in characteristic 0 is thought to be safe, so any field but ℂ is suspected.
+A representation of ℤ/4 on ℂ²|1|calculate|The rotation is believed to have no eigenvalues, although the field is ℂ.
+S₃ permutes the coordinates of ℂ³.|1|apply|Each coordinate axis is believed to be invariant.
+A group ℤ acts on ℂ²|3|explain|Every representation of every group over ℂ is believed to split.
+# schurlemma|Schur’s lemma|schur|Go through the proof with an eigenvalue again|Find the maps between two reducible representations
+Two irreducible complex representations of a|2|recall|1=The case of two isomorphic representations is remembered.
+What are the irreducible complex representations|1|recall|1=The dimension is confused with the number of representations.
+Put the steps in order to|2|explain|The kernel of T, and not of T − λ, is considered.
+Let U and W be irreducible|2|calculate|The number of all pairs of pieces, 6, is counted.
+# chartheory|Characters and orthogonality|orthogonality|Decompose a character with inner products again|Decompose the tensor square of a representation
+A permutation matrix represents a permutation|1|calculate|1=The objects that move are counted.
+The character χ of a complex|2|interpret|3=The norm for one piece taken three times would be 9.
+The group S₃ has classes of|2|calculate|The sizes of the classes are left out of the sum.
+Match each construction with the character|2|recall|The tensor product and the direct sum are exchanged.
+A rotation of three-dimensional space acts|2|calculate|The angle with cos θ = 1/2 is chosen, with the wrong sign.
+The irreducible character χ of S₃|1|calculate|The values are doubled and not squared.
+S₃ has classes of sizes 1,|2|calculate|The three reflections are counted once.
+Which of these are characters of|2|judge|Any two whole numbers are believed to give a character.
+# regulartables|Regular representation and character tables|tables|Count the dimensions with their squares again|Build the character table of the dihedral group of order 8
+A group of order 20 has|1|calculate|2=The dimensions, and not their squares, are added up.
+How many irreducible complex representations does|2|recall|3=The number of partitions is confused with 4 + 3 + 2 + 1.
+Which number cannot be the dimension|2|apply|The divisors of 60 are not used.
+Which statements hold for every finite|2|recall|The squares are left out in the sum of dimensions.
+A group has 8 elements and|3|calculate|The solution a = 8 and b = 0 is given, which belongs to abelian groups.
+Complete the character table of the|2|calculate|The number of fixed points itself is written down.|Start from the number of fixed points of the action on four points.
+Which facts can be read from|3|judge|The table is believed to determine the group.
+# applied|Induction and uses|induced|Work out an induced dimension again|Predict the infrared lines of ammonia
+A subgroup H of a finite|1|calculate|1=The index and the dimension are added.
+The trivial representation of a subgroup|2|calculate|The dimension is taken to be the order of the subgroup.
+Three equal masses are joined in|3|apply|Every independent vibration is believed to have its own pitch.
+Is the representation always a sum|2|judge|Only the field ℂ is believed to allow a splitting.

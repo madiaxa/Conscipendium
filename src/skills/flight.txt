@@ -1,0 +1,52 @@
+# air|Forces, air and airspeed|air|Change the height and watch the density again|Explain why warm air costs an airplane height > weather#column
+Match each force on an|1|recall|Lift is believed to point straight up in every attitude.
+An airplane keeps the same|2|explain|2=The needle is believed to show how fast the airplane really moves.
+Air with a density of|1|calculate|The pressure is believed to grow in proportion to the speed.
+An airspeed indicator shows 50|2|calculate|The speed is divided by the ratio of the densities, without the square root.
+At a high airfield the|2|calculate|The temperature is entered in degrees Celsius.
+# lift|Lift and wing sections|lift|Test the four explanations of lift again|Follow the lift of a sail or a kite > kite#fly
+A wing pushes air downward.|1|recall|3=Lift is explained by the pressure and volume of a trapped gas.
+Tilt the wing until its|2|interpret|The angle is measured from the horizon and not from the oncoming air.
+Where above this wing would|2|interpret|The air is believed to be fastest where it meets the wing first.
+A wing of 16 m²|1|calculate|The dynamic pressure is taken for the pressure difference between the two sides.
+An airplane flies level at|2|explain|The lift is believed to be halved in level flight.
+Somebody says that the air|3|explain|The path above the wing is longer, so the air is believed to have to go faster.
+A model airplane has one fourth of the length of the|3|calculate|The speed is scaled in the same proportion as the length.|Compare the weight with the wing area first.
+# stall|Boundary layer and stall|stall|Raise the angle of attack until the flow separates again|Practice the stall in a turn > aircraft#maneuvers
+What directly causes a wing|1|recall|1=A stall of the wing is confused with an engine that stops.
+What does a turbulent boundary|2|recall|1=Friction is taken for the only property that matters.
+A wing stalls at 40|2|calculate|The speed is multiplied by the load factor itself.
+You feel the first signs|1|recall|Full power is added first while the wing stays at too large an angle.
+Which statements about the stall|2|judge|A stall is believed to belong to slow flight with a raised nose alone.
+The curve shows the lift|2|interpret|The point where the lift is zero, or the steep part of the curve, is taken for the stall.
+# drag|Drag and gliding|polar|Move the speed along the drag curve again|Trace the drag of a fighter > mustang#drag
+How does induced drag change|2|calculate|1=The drag is believed to fall in proportion to the span.
+At the speed for the|2|explain|2=The two factors in the drag formula are confused with the drags themselves.
+Drag from friction and shape|2|interpret|The slowest flight is believed to need the least thrust.
+A wing has an aspect|2|calculate|The lift coefficient is not squared.
+The engine of an airplane|1|calculate|The distance is believed to depend on the weight.
+# performance|Thrust, power and climb|performance|Compare the power needed with the power available again|Work out the power of a rotor > flight#rotor
+What sets the steady rate|2|explain|2=Climbing is believed to depend on the lowest possible speed.
+A propeller moves a large|2|explain|1=The energy lost is looked for in the heat of the air.
+A runway is short, hot|1|apply|3=Two effects that both lengthen the run are believed to cancel.
+An engine gives 120 kW,|2|calculate|The whole power of the engine is used for the climb.
+An airplane flies at 60|2|calculate|The square of the difference is used and not the difference of the squares.
+A helicopter of 6,000 N|2|calculate|A hovering machine is believed to need no power, because its height does not change.
+A piece of a propeller blade moves around at 250 m/s while|2|calculate|The two speeds are exchanged in the ratio.
+# turning|Turns and load factor|turning|Bank the airplane and watch the load factor again|Find the corner speed of an agile airplane > reuse#turn-fast
+An airplane makes a level|1|calculate|1=The value for a bank of 45° is given.
+A wing stalls at 25|2|calculate|1=The stall speed is multiplied by the load factor and not by its root.
+An airplane flies a level|3|calculate|The load factor is used for the sideways pull instead of the tangent of the bank.
+An airplane stalls at 50|3|design|The margin of 10 knots is believed to stay the same in a turn.|How large may the load factor be at 60 knots? It grows with the square of the speed.
+# stability|Stability and control|balance|Move the center of gravity back again|Hold an unstable airplane with a computer > reuse#unstable
+Where must the center of|2|recall|1=A balance point far back is believed to steady the airplane, as on an arrow with a heavy tail.
+An airplane slowly rises and|2|recall|1=The slow exchange of height and speed is confused with a swing from side to side.
+Which changes make an airplane|2|design|Weight at the tail is believed to steady the airplane.
+Match each motion of an|2|recall|Every slow motion is called a phugoid.
+Match each control with the|1|recall|The rudder is believed to make an airplane turn like a boat.
+# highspeed|High-speed flow|fast|Raise the Mach number in the flow again|Slow the air inside a ramjet > reuse#breathe
+Why does sweeping the wing|2|explain|2=Dense air is believed to be the reason for sweep.
+Where the speed of sound|1|calculate|The Mach number is taken for a fixed speed.
+Air at 220 K meets|2|calculate|The factor is applied to degrees Celsius.
+A wing is swept by|2|calculate|The sine is used, which gives the part along the wing.
+Does it happen below or|2|recall|A narrowing channel is believed to speed up every flow.

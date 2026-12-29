@@ -1,0 +1,12 @@
+# idea|From a drawing back to a sound
+A <a href="glossary-spectrogram.html" class="termLink">spectrogram</a> shows a sound as a picture: time from left to right, pitch from bottom to top. It is much easier for a program to draw such a picture of a sentence than to calculate the 24,000 single values that a loudspeaker needs each second. But nobody can hear a picture. The part that turns it back into a wave is the <strong>vocoder</strong>.
+The task is harder than it looks. The picture says how strong each pitch is, but not at which point of its swing each vibration begins. This information, the <em>phase</em>, is lost. The vocoder must invent phases that fit together. If it does so badly, the voice sounds metallic. Today neural networks do the work that formulas used to do.
+The word is older. In the 1930s Homer Dudley at Bell Labs built the first <em>voice coder</em> to send speech over thin lines. Musicians later discovered it as an instrument.
+# example|A worked example
+A speech model describes one hundredth of a second with 80 numbers. At 24,000 samples per second, the vocoder has to produce 240 samples for that moment and make them join smoothly with those before and after.
+# try|The same picture, different waves
+Four overtones always have the same strength. Only their starting points change. Predict whether the wave stays the same.
+LAB
+# check|A distinction to remember
+The spectrogram leaves out details of the wave, so the vocoder fills them in and several results can be right. The older meaning of the word is a device that sends speech in compressed form. Musicians also use it for an effect that makes an instrument seem to talk.
+? A program for speech has two parts: one writes a spectrogram, the other is a vocoder. The words are clear, but the voice hums unpleasantly. Where do you look first?|At the vocoder. The words are decided by the spectrogram, and the fine quality of the sound depends mostly on the last step.

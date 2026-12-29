@@ -1,0 +1,58 @@
+# frames|Following the air and conserving it|frame|Watch the boat from the bridge and from the water again|Explain why rising air must converge below > flows#systems
+A fixed station records temperature as|1|recall|1=The two viewpoints are confused because both of them watch moving air.
+A steady incompressible flow enters a|1|calculate|3=The speed is believed to follow the square of the area.
+Does the observer follow the air|1|apply|Every observer who watches moving air is said to follow it.
+Water fills this pipe and nothing|2|calculate|A narrow part is believed to slow the water, as an obstacle would.
+A balloon drifts east with the|3|calculate|The change is given for the balloon, which travels with its air.|How far does the air move in one hour?
+Air flows into a box near|3|calculate|The difference of the two speeds is given as the rising speed, without the shape of the box.|Compare the area of a wall with the area of the roof.
+# forces|Forces on moving air|momentum|Send wind through the gap again|Find the balance around a curved low > flows#rotation
+What does the pressure gradient force|1|recall|1=The final wind along the isobars is mistaken for the push of the pressure.
+What does a small Rossby number|2|interpret|3=The Rossby number is confused with the Mach number.
+Match each number with the comparison|1|recall|The three numbers are remembered as speeds and not as ratios.
+Does the turning of the Earth|1|judge|The rotation of the Earth is believed to turn the water in a bathtub.
+The pressure falls by 4 hPa|2|calculate|Hectopascals are used as if they were pascals.|Convert to pascals and meters first.
+The Rossby number is U/(f L).|2|calculate|A faster flow is believed to feel the rotation of the Earth more strongly.
+Air with a kinematic viscosity of|2|calculate|The viscosity is multiplied and not divided.
+# turbulence|Turbulence and the lowest kilometer|turbulence|Go down the ladder of eddies again|Compare the wind at the ground by day and by night > tornado2021#turning
+Where does the energy of large|1|recall|1=The energy of an eddy is believed to return to the pressure.
+Why can surface wind cross isobars|2|explain|1=The pressure force is believed to change its direction near the ground.
+Air near the ground flows into|2|explain|The pressure force alone is believed to explain the inflow, without friction.
+Put the reasons why wind turbines|2|explain|Tall towers are believed to help because the air is thinner there.
+In neutral air the wind grows|3|calculate|The speed is believed to grow in proportion to the height.|Divide each height by 0.1 m before you take the logarithm.
+# solver|Solving the flow on a grid|pressure|Let the pressure settle step by step again|Judge the cost of a finer grid > forecast#grid
+Why do many solvers for incompressible|2|explain|1=Good bookkeeping at the walls is believed to replace the pressure.
+How does a semi-Lagrangian scheme carry|2|explain|1=Each cell is believed to throw its smoke forward.
+What is the task of the|1|recall|2=The pressure step is mistaken for a speed limit.
+Why does an iterative solver repeat|2|explain|2=Repeating is believed to remove rounding errors.
+Why are new flow solvers often|1|explain|1=The test is believed to be popular because the flow is common in nature.
+A solver with a fixed Courant|2|calculate|1=The shorter time step is forgotten.
+A solver for incompressible flow starts|2|recall|The pressure is believed to be found at the beginning of the step, before the pushes.
+Which observations support that a simulator|1|judge|A realistic picture is taken for proof of a correct calculation.
+A grid has cells 50 m|2|calculate|The step is chosen so that air crosses a full cell, although the limit is half a cell.
+In one step a cell takes|1|calculate|Only the flow from left to right is balanced.
+A simulated chimney smoke looks convincing.|3|design|A convincing picture is believed to need no further test.
+# balance|Balanced wind and rotation|rotation|Read the pressure map again and find the wind|Estimate the wind on a curved path > flows#transfer
+Which forces balance in ideal geostrophic|1|recall|2=Friction is believed to belong to the ideal balance.
+Why is the west wind stronger|2|explain|3=Rain below is believed to slow the wind near the ground.
+In the northern hemisphere the Coriolis|1|recall|The two hemispheres are confused.
+In the middle latitudes of the|2|explain|The west wind is believed to grow only because friction becomes weaker.
+The circles are lines of equal|2|interpret|The air is believed to blow straight into the low, even without friction.
+The pressure gradient force is 0.002|1|calculate|The two numbers are multiplied.
+The Coriolis parameter is 2Ω sin|2|calculate|The cosine is used, which would make the effect largest at the equator.
+What controls this wind most?|2|apply|Every wind is believed to blow along the isobars.
+The wind above the friction layer|3|calculate|The spacing of the isobars is made wider for a stronger wind.
+# spin|Spin and waves|spin|Stretch the rotating column again|Explain why the jet stream bends > flows#waves
+A resting column at fixed northern|2|calculate|1=The column is believed to spin more slowly when it becomes thinner and taller.
+A shallow-water layer becomes four times|2|calculate|1=The speed is believed to grow in proportion to the depth.
+A ring of air rotates at|2|calculate|The speed is believed to stay the same while the circle becomes smaller.
+A tsunami has a wavelength much|2|calculate|The square root is forgotten.
+Air in the westerlies of the|3|explain|1=The spin is believed to grow together with the Coriolis parameter.
+# systems|Weather systems and storms|systems|Follow the life of a low again|Diagnose an outbreak of tornadoes > tornado2021#pattern
+Low-level inflow exceeds upper export in|2|interpret|1=Rising air is believed to lower the pressure in every case.
+What usually lies between a warm|1|recall|1=The cold air behind the cold front is placed ahead of it.
+Where does a hurricane get its|1|explain|1=A hurricane is taken for a large low of the middle latitudes, which lives on temperature contrasts.
+What lets a thunderstorm live for|2|explain|1=Heat alone is believed to keep a storm alive.
+Why does the wind blow from|1|explain|3=The air over the warm land is believed to be the heavier one.
+Which changes would weaken a hurricane?|2|apply|Land is believed to weaken a hurricane through friction alone.
+Which kind of storm does each|2|interpret|A supercell is believed to be simply a larger ordinary storm.
+Put the development of a sea|3|explain|Air is believed to be sucked in at the ground before anything happens aloft.

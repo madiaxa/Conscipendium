@@ -1,0 +1,13 @@
+# idea|Two thirds that should be one
+Sing a pure major third above C. You get an E whose frequency is 5/4 of the C, that is, 1.25 times as high. Now reach E on another road: go up four pure fifths, C–G–D–A–E, and come down two octaves. Each fifth multiplies by 3/2, and each octave down divides by 2. The result is 81/64, about 1.266.
+Both roads consist only of pure steps, and still the two E’s do not agree. The second one is higher by a factor of 81/80. This small gap is the <strong>syntonic comma</strong>. It is about a fifth of a semitone, small but clearly audible when both notes sound together.
+It is not a mistake of the singers. No power of 3/2 can ever equal 5/4 times a power of 2, because 3 and 5 are different <a href="glossary-prime.html" class="termLink">primes</a>. Every keyboard must therefore choose where to hide the comma.
+# example|A worked example
+Go up four pure fifths from C, through G, D and A to E, and come down two octaves. The ratio is 81/64 ≈ 1.2656. The pure third is 5/4 = 1.25. Dividing one by the other gives 81/80.
+# try|Narrow the fifths
+Make each of the four fifths a little smaller. Predict at which amount the third at the end is pure.
+LAB
+A cent is a hundredth of a semitone.
+# check|A distinction to remember
+A tuning with a limited number of notes cannot make every fifth and every third pure. Meantone tuning hides the comma by making each fifth a quarter of it narrower. The slightly larger Pythagorean comma is a different gap, between twelve fifths and seven octaves.
+? A choir sings without instruments, tunes every chord purely and ends slightly lower than it began. Did it sing badly?|Perhaps it sang too well. In some sequences of chords, pure tuning shifts the pitch by one comma each time round. The singers must cheat a little to stay in place.

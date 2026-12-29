@@ -1,0 +1,12 @@
+# idea|A parking garage for numbers
+What is the square root of 4? It is 2, but also −2. You can agree to take the positive one. With <a href="glossary-complex-number.html" class="termLink">complex numbers</a> this agreement breaks down. Start at 1 with the root 1, and walk once around 0. Follow the root carefully, so that it never jumps. When you are back at 1, the root has become −1. After a second round it is 1 again.
+Bernhard Riemann had a brilliant idea in 1851. Do not blame the root. Change the ground on which you walk. Build a parking garage with two levels, joined so that one round takes you to the other level and a second round brings you back. On this surface each place has exactly one root.
+Such a surface, on which one can calculate with complex numbers near every point, is a <strong>Riemann surface</strong>. Many functions with several values have a natural one of their own.
+# example|A worked example
+The square root of a complex number has two values. On a surface with two sheets over the plane, joined at 0, it has a single value at every point.
+# try|Walk around zero
+The left picture shows your number, the right one its root. Predict where the root is after one full round.
+LAB
+# check|A distinction to remember
+As a complex object it has dimension 1, so mathematicians also call it a curve. As a real surface it has dimension 2.
+? How many levels does the garage for the cube root need?|Three. Each round turns the root by a third of a full turn, so only after three rounds is it back.

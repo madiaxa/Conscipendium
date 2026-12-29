@@ -1,0 +1,37 @@
+<rect x="32.0" y="35" width="81.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="117.0" y="35" width="81.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="202.0" y="35" width="81.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="287.0" y="35" width="81.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="32" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="66" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="100" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="134" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="168" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="202" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="236" y="97" width="30" height="40" rx="4" fill="var(--neg)" stroke="var(--line)" stroke-width="1"/>
+<rect x="270" y="97" width="30" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="304" y="97" width="30" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="338" y="97" width="30" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="32.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="49.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="66.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="83.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="100.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="117.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="134.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="151.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="168.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="185.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="202.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="219.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="236.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="253.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="270.0" y="159" width="13.0" height="40" rx="4" fill="var(--red)" stroke="var(--line)" stroke-width="1"/>
+<rect x="287.0" y="159" width="13.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="304.0" y="159" width="13.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="321.0" y="159" width="13.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="338.0" y="159" width="13.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<rect x="355.0" y="159" width="13.0" height="40" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1"/>
+<path d="M285 80V90m0 52v11" stroke="var(--red)" stroke-width="2"/>
+<path d="M268 141V153" stroke="var(--neg)" stroke-width="2"/>
+<path d="M269 207h14m-14 -4v8m14 -8v8" stroke="var(--ink)" stroke-width="2"/>

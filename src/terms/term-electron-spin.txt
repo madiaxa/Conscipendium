@@ -1,0 +1,12 @@
+# idea|A tiny magnet with two answers
+Every electron is a tiny magnet. It is as if a charged ball were turning on its axis, and this picture gave the property its name, <strong>electron spin</strong>. The picture is wrong in one respect. Nothing in the electron is known to turn, and the spin never slows down or speeds up. It belongs to the electron like its charge.
+The strangest part appears when you measure it. Choose any direction and ask how strongly the little magnet points along it. A compass needle could give every value between fully along and fully against. An electron gives only two answers, fully along or fully against. They are called up and down.
+Before the measurement the spin may have been prepared along another direction. Then the result is a matter of chance, and the angle between the two directions sets the odds.
+# example|A worked example
+Prepare electrons with their spin straight up. Measure along a direction tilted by 60°. The chance of “along” is the squared cosine of half the angle: cos² 30° = 0.75. So of 1,000 electrons, about 750 answer “along” and 250 “against.” The average is 0.75 − 0.25 = 0.5, which is cos 60°, the value a compass needle would give each time.
+# try|Tilt the question
+Predict the odds at 90° and at 180°. Then look for the angle at which nine out of ten say “along.”
+LAB
+# check|A distinction to remember
+Up and down are not two kinds of electrons. The same electron that answered “up” gives an even chance for left and right, and after that measurement it has no fixed answer to the first question any more.
+? An electron has just answered “right.” You measure it again along the vertical. What are the chances?|One half for up and one half for down, because the vertical is at 90° to the direction in which the spin was found.

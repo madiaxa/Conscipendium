@@ -1,0 +1,12 @@
+# idea|Better in every group and worse overall
+Two hospitals treat the same disease. The first cures more of the mild cases <em>and</em> more of the severe cases. Yet in the overall statistics it looks far worse. There is no trick and no error in the arithmetic. How can this be?
+The first hospital receives mostly severe cases, perhaps because it is known to be good. Severe cases often end badly everywhere. In the total, the hospital is punished for its difficult patients. When a pattern in every group turns around in the total, we speak of <strong>Simpson’s paradox</strong>, after Edward Simpson, who wrote about it in 1951.
+It arises when the groups are of unequal size <em>and</em> differ in difficulty. The total then compares mixtures and not hospitals.
+# example|A worked example
+Clinic A cures 9 of 10 mild cases and 30 of 100 severe ones. Clinic B cures 80 of 100 mild and 2 of 10 severe. A is better in both groups, with 90% against 80% and 30% against 20%. In total, A cures 39 of 110 and B cures 82 of 110.
+# try|Turn the result around
+Both clinics have 110 patients. Clinic A is better in both groups. Predict at which mixture it loses in the total.
+LAB
+# check|A distinction to remember
+Neither view is always the right one. Here clinic A receives the difficult patients, so the comparison inside each group is fair. Deciding which table to trust needs knowledge of how the data came about.
+? A company pays women less than men on average, but in every department women earn slightly more. Which table is right?|Both are, and they answer different questions. The second says that pay within a department is even. The first points to something else: women work more often in departments with low pay, and one should ask why.

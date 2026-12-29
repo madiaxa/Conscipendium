@@ -1,0 +1,12 @@
+# idea|Please open this for me
+In a bank you do not walk into the vault. You fill in a slip and hand it over at the counter. The clerk checks your identity, looks whether the request is allowed, fetches the money and gives it to you. You stay on your side the whole time.
+An ordinary program stands at such a counter. It may calculate as it likes, but it cannot touch the disk, the network or other programs. To read a file, it hands a request to the <a href="glossary-kernel.html" class="termLink">kernel</a>. That is a <strong>system call</strong>. A special instruction switches the processor to its privileged mode and jumps to a fixed place in the kernel, not to one that the program could choose. When the work is done, the processor switches back.
+A Linux system knows some hundreds of such requests: open, read, write, start a program and so on.
+# example|A worked example
+To read a file, a program puts the number of the request and its details in agreed places and runs a special instruction. The kernel checks the request, does the work and hands back a result.
+# try|Hand over fewer slips
+A program writes a file of a million bytes. Each call costs a fixed time besides the copying. Predict what happens if it writes one byte at a time.
+LAB
+# check|A distinction to remember
+It looks like calling a function, but control passes to a more privileged part of the system. The kernel must distrust every detail it receives.
+? Does calculating the square root of a number need a system call?|No. The processor can do it directly in ordinary mode. Only what touches shared or protected things needs the kernel.

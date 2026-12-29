@@ -1,0 +1,16 @@
+# messages|Messages between programs|translation|Match the messages with beliefs again|Test whether a strange string carries meaning > neuralese#unsettled
+In the 2017 paper “Translating|1|recall|1=The messages are taken for a language that people designed.
+Andreas, Dragan and Klein (2017)|3|explain|2=Equal wording is taken for equal meaning.
+After a message a listener believes that a truck comes by|3|calculate|The two beliefs are subtracted without weighting by the listener’s probabilities.|Calculate one term for each road and add the two terms.
+Two programs have learned to send each other lists of|2|design|A message is translated by looking for words in it.
+# hidden|Reasoning in vectors|hidden|Compare a chosen token with a hidden state again|Weigh a loop inside a network > optnet#recurrent
+A language model reasons by feeding|2|explain|1=Leaving out the token is believed to leave out the forward pass.
+A transformer language model reasons|2|explain|1=The network itself is believed to shrink.
+A model’s vocabulary has 65,536|2|calculate|The number of tokens is given in place of its logarithm.
+Sort these by what the model passes|2|judge|Text that is hard to read is taken for a hidden vector.
+# notes|Notes that people can check|readers|Compare the note with its paraphrase again|Weigh the evidence on faithful notes > neuralese#lesson
+A note is rewritten with rare|2|explain|Fewer characters are believed to mean fewer tokens.
+Researchers fine-tune one copy|3|judge|2=A readable note is taken for a true account of the cause.
+A model’s chain of thought is fluent|2|judge|1=A text that reads well is believed to be complete.
+A model writes a string that nobody|3|judge|The look of a string is taken for evidence of its use.
+A natural language autoencoder|2|recall|The comparison is believed to come before the vector is rebuilt.

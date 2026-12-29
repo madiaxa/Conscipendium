@@ -1,0 +1,54 @@
+# bits|Bits and surprise|surprise|Follow the questions down to one box again|Measure the surprise of a forecast > weather
+A key lies in one|1|calculate|3=The boxes are asked about one by one.
+Two independent choices have 8|1|calculate|1=The numbers of results are added.
+Two independent events have probabilities|1|calculate|3=The probabilities are combined by adding their denominators.
+Why does information theory define|2|explain|2=A likely event is believed to carry more information.
+Order these events from the|2|interpret|A six on one die is believed to be more surprising than three heads.
+An event with probability 1/32|1|calculate|The number of questions is given for the information.|Use log₂(1/p).
+A random code of four|2|calculate|Each digit is counted as one bit.|Take the logarithm of the number of equally likely codes.
+Match each event with its|1|calculate|The surprise is believed to grow in proportion to the number of possibilities.
+# entropy|Entropy|entropy|Change the probabilities and watch the entropy again|Compare it with the entropy of a gas > statmech
+Which source has the largest|1|judge|3=Unequal probabilities are believed to give more surprise on average.
+What is the entropy of|1|calculate|1=The value for three equally likely symbols is given.
+A source sends A with|1|calculate|The four surprisals are averaged without their probabilities.
+A first choice has entropy|2|calculate|1=The two entropies are added without the weight 25%.
+A coin with P(heads) =|3|interpret|3=Heads and tails are believed to balance in every long sequence.
+A biased coin shows heads|2|calculate|Only the term of the likely symbol is counted.|Add −p log₂ p for both results.
+A source has the entropy|2|calculate|The number of all sequences is given.|About 2 to the power nH sequences are typical.
+Set the chance of heads|2|interpret|The coin with the most uncertain result is chosen.
+A machine sends “off” with|3|calculate|The entropy of the second stage is added in full.|Multiply the entropy of the second stage by how often it happens.
+# coding|Source coding|coding|Choose the lengths of the words again|Predict text to compress it > language
+Why can no binary prefix|2|judge|1=Different lengths are believed to be a problem in themselves.
+A source gives one symbol|2|explain|3=A code word is believed to be needed for every single symbol.
+Why can no lossless program|2|explain|3=Lossless compression is confused with lossy compression.
+Which sets of words are|2|judge|A code is checked for different words only.
+Three messages have the probabilities|2|design|All words are given the same length.
+A code is designed for|2|recall|1=The whole cost is confused with the extra cost.
+A subject guesses each character|3|explain|3=Each number is believed to name one particular letter.
+Four symbols have the probabilities|2|calculate|The two rarest symbols are not joined first.|Join the two smallest probabilities again and again.
+A binary prefix code has|2|calculate|The word lengths are added and not the powers of one half.|Use Kraft’s inequality.
+A fair coin is encoded|3|calculate|The divergence is calculated with p and q exchanged.|Average log₂(p/q) with the true probabilities p.
+# mutual|Mutual information|together|Compare a copy with an independent toss again|Follow information through a quantum system > entanglement
+Rain falls on 10% of|3|judge|2=A high accuracy is believed to mean much information.
+X has an entropy of|1|calculate|1=The two entropies are added.
+A program sharpens a blurred|3|explain|2=A larger program is believed to add information about the scene.
+X is one toss of|2|calculate|A copy that is wrong 10% of the time is believed to keep 0.9 bits.
+A coin X is fair.|2|interpret|A copy that is always wrong is believed to say nothing.
+X and Y take the|2|calculate|The joint probabilities are added over the wrong index.|Add each row and each column first.
+X is a fair bit.|3|calculate|The information is averaged over the results without their probabilities.|Find how uncertain X is after each value of Y.
+# channels|Noisy channels|noise|Send digits through the noisy line again|Fight noise in quantum memory > openquantum
+A binary line flips each|1|recall|1=Half of the digits are right, so half of the capacity is believed to remain.
+A binary line flips 1%|2|explain|The loss is explained by the design of one code.
+A line sends 200 binary|2|calculate|The rate is multiplied by 0.89, the share of correct digits.
+A binary channel flips each|2|interpret|A channel that always flips is believed to be useless.
+A noisy channel has a|2|recall|1=The theorem is believed to promise codes without any error.
+A channel can carry 2|2|apply|The number of symbols is compared with the capacity, not their entropy.
+A sensor sends one of|2|calculate|The entropy is taken as 2 bits because there are four states.
+A line with a bandwidth|3|calculate|The factor for the bandwidth is left out, or the ratio is used in decibels.|Use C = B log₂(1 + S/N).
+Repeating every digit many times|3|explain|Lower error is believed to require a rate that falls to zero.
+# codes|Error-correcting codes and physics|codes|Flip a digit and let the code repair it again|Build codes over finite fields > fieldalgebras
+Hamming’s (7,4) code repairs any|3|apply|2=The decoder is believed to repair at least one of the two errors.
+What can the Shannon entropy|1|recall|1=Information is confused with truth.
+What does Landauer’s principle say|2|recall|3=The bound is taken for the exact amount in every process.
+A code has the minimum|2|calculate|The minimum distance itself is given as the number of repairs.|Balls around the words must not overlap.
+Each digit is sent three|2|calculate|The probability of an error in one digit is given.|The majority is wrong if two or three digits are flipped.

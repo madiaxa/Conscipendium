@@ -1,0 +1,105 @@
+# scale|What life is and how large cells are|scale|Grow the cell again and compare surface and volume|Explain why large cells need transport > cell#skeleton
+A salt crystal grows and repeats|1|judge|1=Order alone is believed to make something alive.
+A cell builds order inside itself.|3|explain|2=Living things are believed to create their own energy.
+A ball-shaped cell doubles its diameter.|2|calculate|2=The surface is given without the volume.
+A protein diffuses across a small|2|calculate|1=The time is believed to grow in proportion to the distance.
+A ball-shaped cell has a diameter|1|calculate|The ratio is turned upside down.
+A bacterium 1 μm wide is|2|calculate|The surface of the cell is compared and not the surface for each unit of volume.
+Compare cubes. Surface and volume follow|2|calculate|Surface and volume are believed to grow at the same rate.
+In a microscope picture, a cell|1|calculate|The length in the picture is multiplied by the magnification.
+# molecules|Molecules and membranes|molecules|Match each family of molecules to its job again|Explain which substances can cross a bare membrane > cell#membranes
+Why does oil gather in drops|2|explain|2=Oil molecules are believed to attract each other with strong bonds.
+One liquid has a pH of|1|calculate|1=The difference of the pH values is read as a factor.
+What holds a lipid bilayer together?|2|explain|1=The lipids are believed to be joined by chemical bonds.
+Which of these crosses a membrane|1|apply|2=Small size is believed to be enough, although a charge holds an ion back.
+Sort these by how they behave|1|apply|A phospholipid is believed to be oily in all of its parts.
+The drawing shows a piece of|1|interpret|The heads are believed to be oily because they face outward.
+Match each large molecule with its|1|recall|The building blocks of proteins and nucleic acids are confused.
+How does this substance cross a|2|apply|Hormones are all believed to be stopped at the membrane.
+# transport|Transport across membranes|transport|Put red blood cells into salt water again|Charge a membrane with a single ion > mind#voltage
+What separates active transport from facilitated|1|recall|1=Every transport protein is believed to use energy.
+Red blood cells are placed in|1|apply|1=The direction of osmosis is reversed.
+Only potassium channels are open, and|3|interpret|1=A cell with many positive ions inside is believed to be positive, although some of them leave.
+Why does a drink against severe|2|explain|1=Sugar is believed to kill the germs.
+Match each way through a membrane|1|recall|Channels are believed to pump.
+An ion with one positive charge|2|calculate|The sign is lost.
+Red blood cells hold 290 mOsm/L|1|apply|A solution without any particles is believed to be the gentlest.
+A cell with an internal concentration|1|apply|Water is believed to move to the side with more water.
+The sodium–potassium pump moves 3 sodium|2|calculate|The pump is believed to exchange equal numbers of ions.
+# enzymes|Energy and enzymes|enzymes|Load the enzyme again until it is full|Tell two kinds of inhibitor apart by their data > cell#enzymes
+A reaction needs +25 kJ per|1|calculate|1=The sign of the ATP value is lost.
+Why does ATP yield more energy|3|explain|1=The energy is believed to sit in one strong bond.
+What does an enzyme change?|1|explain|1=An enzyme is believed to change the energy that a reaction releases.
+An enzyme has a top rate|1|calculate|1=K<sub>m</sub> is believed to be the concentration at the top rate.
+A drug’s effect on an enzyme|2|interpret|1=Any inhibitor is believed to be overcome by more substrate.
+This enzyme makes 80 molecules per|1|apply|The concentration at which the enzyme is full is chosen.
+An enzyme follows v = V[S]/(K|2|calculate|The rate is believed to grow in proportion to the substrate.
+Which kind of inhibitor gives these|3|interpret|Every inhibitor is believed to lower the top rate.
+A reaction needs +14 kJ per|1|calculate|A negative total is believed to mean that the reaction is impossible.
+The curves show the rate of|2|interpret|The inhibitor that changes the start of the curve is believed to lower its end as well.
+# metabolism|Respiration and photosynthesis|respiration|Keep the books for one glucose again|Diagnose a yeast culture that lacks ATP > cell#commission
+What is the oxygen you breathe|2|recall|1=Breathed oxygen is believed to come out as carbon dioxide.
+Fermentation yields no ATP beyond glycolysis.|2|explain|1=Fermentation is believed to give extra ATP.
+A substance makes the inner mitochondrial|3|interpret|1=A leak is believed to slow the use of oxygen.
+Where does the oxygen released by|1|recall|1=The oxygen is believed to come from carbon dioxide.
+Where does most of the dry|1|explain|1=A tree is believed to be built from soil.
+Yeast uses more oxygen than usual,|3|interpret|1=A blocked chain would use less oxygen and not more.
+Put the breakdown of glucose with|1|recall|Most ATP is believed to appear in glycolysis.
+Without oxygen, a yeast cell gains|1|recall|Glycolysis is believed to need oxygen.
+The drug blocks the last protein|3|interpret|Only the blocked step is believed to stop, and the steps before it to go on.
+Count the ATP from one glucose|2|calculate|Only the ATP that is made directly is counted.
+Does it belong to the light|1|recall|The Calvin cycle is believed to run through the night without light.
+A plant stands in bright light|3|design|More light is believed to increase photosynthesis without end.
+# expression|DNA, genes and proteins|expression|Run the gene again and change single letters|Predict what a broken switch does > cell#regulation
+One strand reads 5′ ATGC 3′.|1|apply|2=The partner is read in its own direction, although the question asks for position by position.
+After one round of copying, what|1|recall|1=The new double strand is believed to be made of new material only.
+Why are the words of the|2|explain|3=The three letters are confused with a number of strands.
+Which change in a gene is|2|judge|2=Every change in the letters is believed to be equally harmful.
+What did Anfinsen’s experiment with an|2|interpret|1=One helper protein is believed to be necessary for all folding.
+Why do a nerve cell and|1|explain|1=Cells are believed to lose the genes that they do not need.
+A bacterium has a broken lactose|3|interpret|1=A broken repressor is believed to keep the genes off.
+Put the steps from gene to|1|recall|Introns are believed to be removed in the cytosol.
+A message has 360 bases from|1|calculate|The number of bases is multiplied by three.
+When are the lactose genes of|2|apply|Lactose alone is believed to be enough.
+Tap the codon that ends the|1|apply|The letters are read in the wrong groups of three.
+The template strand of a gene|2|apply|The letter T is written into the RNA.
+In a piece of double-stranded DNA,|2|calculate|All 70% that remain are given to G.
+A copying fork in human cells|2|calculate|Only one of the two forks is counted.
+Put the steps of one cycle|1|recall|The enzyme is believed to separate the strands.
+A single mutation replaces an oily|3|explain|Only changes in the active site are believed to matter.
+# compartments|Organelles, traffic and the skeleton|organelles|Walk through the animal cell again|Send a protein to the wrong address and predict the result > cell#traffic
+What do all prokaryotes lack?|1|recall|2=Prokaryotes are believed to be without ribosomes, because they have no organelles with membranes.
+A cell exports large amounts of|2|apply|1=The two kinds of endoplasmic reticulum are confused.
+A mutation removes the signal sequence|2|interpret|1=A hormone is believed to find its way without an address.
+Why do nerve cells need motor|2|explain|1=Diffusion is believed to be impossible in cells.
+Which observation supports the idea that|2|judge|1=Mitochondria are believed to exist in every living cell.
+Match each organelle with its work.|1|recall|Lysosomes and the Golgi apparatus are confused.
+A digestive enzyme is made and|2|recall|The Golgi apparatus is believed to come before the endoplasmic reticulum.
+A poison leaves cells able to|3|interpret|A finding that concerns the making of all proteins is chosen.
+In which cells do you find|1|recall|Plants are believed to have chloroplasts in place of mitochondria.
+A motor protein carries a vesicle|2|calculate|Centimeters are converted to micrometers with a factor of a thousand.
+# signals|Signals and tissues|signals|Pass the signal on again and count the copies|Draw a pattern with one signal > cell#tissues
+Adrenaline reaches two cells, and only|1|explain|2=A hormone is believed to be used up by the first cell it meets.
+What does a second messenger do?|1|recall|1=The second messenger is confused with a hormone.
+A morphogen source becomes weaker. What|2|interpret|1=A weaker source is believed to send its signal farther.
+The signal comes from the left|2|design|The threshold is believed to rise when more cells should be red.
+One active receptor switches on 10|1|calculate|The numbers are added.
+Adrenaline makes a liver cell release|2|recall|The hormone is believed to enter the cell and act directly.
+# division|Division, meiosis and cancer|division|Step through mitosis again and stop at each stage|Follow the chromosomes that make every egg different > cell#meiosis
+One chromosome is not attached to|2|explain|1=The other chromosomes are believed to separate without waiting.
+How much DNA does a cell|1|recall|1=DNA is believed to double during mitosis itself.
+A species has 5 pairs of|1|calculate|1=The number of single chromosomes is given.
+How does apoptosis differ from necrosis?|1|recall|1=Apoptosis is believed to happen only after damage from outside.
+Why does the risk of many|2|explain|1=Old cells are believed to divide faster.
+Put the stages of mitosis in|1|recall|The nuclei are believed to form before the sisters separate.
+Does it belong to mitosis or|1|recall|Growth of the body is believed to use meiosis.
+Which kind of gene is it?|2|apply|One damaged copy is believed to be enough for every cancer gene.
+A human body cell has 46|3|calculate|Copying is believed to double the number of chromosomes.
+In a growing tissue, 40 of|2|calculate|The number of dividing cells is taken for minutes.
+A medicine stops all fast dividing|3|explain|The medicine is believed to recognize cancer cells.
+# origins|Origins and methods|origins|Copy without a proofreader again|Judge what a missing effect of a deleted gene shows > cell#tools
+What did Miller’s experiment with sparks|2|judge|1=The experiment is believed to have made living cells.
+A gene is deleted in yeast|3|judge|1=A gene without a visible effect is believed to have no function.
+Which facts support the origin of|2|recall|Everything that surrounds itself with two membranes is believed to have a nucleus.
+Match each question with the best|2|apply|An electron microscope is believed to be the best tool for every question, also in living cells.
+A molecule of 200 letters is|3|calculate|An error rate of 1% is believed to leave 99% of the copies perfect.

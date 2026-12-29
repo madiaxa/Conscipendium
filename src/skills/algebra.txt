@@ -1,0 +1,87 @@
+# models|Linear models|fareterms|Read the parts of the fare formula again|Fit a line to more than two receipts > relationships
+A taxi charges a fixed|2|explain|A doubled distance is believed to double the whole price, fee included.|Write the fare for one leg, then for both legs in one booking.
+In a fare of b|1|interpret|1=The units of a rate are turned upside down.
+When one tariff stays fixed|2|recall|A letter is taken for a variable even if its value stays fixed.
+A ride costs $9 at|2|calculate|The price of one ride is divided by its distance, although it contains the fee.|Compare the two rides. The fee is the same in both.
+A $4 fee and $1.50|1|calculate|The fee is multiplied by the distance as well.
+A fare has the form|2|explain|Any two receipts are believed to fix two unknowns, even if they say the same thing.
+Three adults and two children|3|calculate|The two prices are found from one equation alone.|Multiply one equation so that one unknown drops out when you subtract.
+A phone plan costs C|2|explain|The starting value is described as an amount for each unit.
+# equations|Expressions and equations|rearrange|Solve the fare equation step by step again|Solve an equation with fractions of unknowns > fieldalgebras
+Which equality holds for every|1|apply|1=The factor in front of the parentheses reaches only the first term.
+Which root disappears if you|2|explain|1=The root that survives is confused with the one that is lost.|Which value of x makes the division impossible?
+Which extra solution arises when|2|calculate|Squaring is believed to keep exactly the same solutions.
+Solve 8 + 3x =|1|apply|The division comes first and is applied to only one of the two terms.
+In 4(x + 2) −|2|calculate|The 4 is multiplied by x but not by 2.
+The solution of 5(x −|2|calculate|The sign of the constant is lost when the parentheses are opened.|Multiply out both sides before you collect terms.
+Solve A = p +|2|apply|Only one of the terms is divided by the factor.|Bring every term with r to one side.
+# inequalities|Inequalities|farebounds|Work out the longest affordable ride again|Combine a budget with a second condition > decisions
+Which transformation of −3d ≥|2|apply|1=The direction of the inequality stays the same after a division by a negative number.
+A budget equals the booking|1|interpret|3=A distance of zero is not counted as a solution.
+A ticket costs $9 regardless|2|interpret|1=A budget is believed to limit distance even if the price does not depend on it.
+With $27 available, a $5|2|calculate|The quotient is rounded to the nearest whole number instead of down.
+Select the values satisfying 2|1|apply|The value that makes 5 + 2d equal to 15 is accepted.
+All real x with abs(2x|3|calculate|Only the positive case of the absolute value is solved.|The distance between x and 4 must be at most 3 after you divide by 2.
+# functions|Functions and inverses|mapsinputs|Check which inputs the fare function accepts again|Find the domain of a composed function > sets
+A capped fare repeats for|2|explain|1=A repeated output is believed to stop a rule from being a function.
+Two routes of equal distance|2|design|3=Averaging is believed to turn two outputs for one input into a function.
+A company serves distances from|1|calculate|1=The domain is given instead of the range.
+A $6 fee plus mileage|2|calculate|1=The whole fee is given, not the surcharge on it.
+For f(x) = 4x +|2|calculate|The two functions are applied in the wrong order.|Begin with the inner function.
+Match each description with its|1|recall|The codomain is confused with the values that are really reached.
+The function f(x) = 3x|2|calculate|The inverse is taken to be the reciprocal of the function.|Write y = 3x − 5 and solve for x.
+# graphs|Graphs of lines|faregraph|Read the slope and the intercept from the graph again|Find the region that satisfies two inequalities > decisions
+A graph of price against|1|interpret|2=The intercept is confused with the slope.
+Two distinct fare lines have|1|explain|Lines with the same steepness are believed to be the same line.
+Which observation rules out a|2|explain|1=A repeated output is confused with two outputs for one input.
+The lines y = 8|2|calculate|The value of x is found and then used in no equation to get y.
+The price of a taxi|2|interpret|The line is fitted to one observation and only comes close to the other.
+The line through (−2, 9)|2|calculate|The change in x is divided by the change in y.|First find how much y changes for one step of x.
+# proportion|Proportion|proportionalcost|Compare the constant ratios in the table again|Work with percentages that follow each other > ratios#change
+Which table pattern supports direct|1|recall|1=A constant product is a mark of inverse proportion.
+A group splits a fixed|1|explain|1=More people are believed to make each share larger.
+A $96 fixed bill costs|1|calculate|The bill is multiplied by the number of people.
+Choose the one price that|2|interpret|The largest price is chosen without dividing by the distance.
+# polynomials|Quadratics and polynomials|quadratictrip|Find the best price in the revenue model again|Relate roots to factors in a wider setting > rings
+Which expression is a polynomial|1|recall|1=A negative power of x is accepted in a polynomial.
+What feature of 50 −|2|explain|1=The sign in front of the square is overlooked.
+A quadratic is sampled every|2|calculate|The last difference is repeated or halved instead of lowered by 4.
+The revenue from a ticket|2|judge|A solution of the equation is believed to be a solution of the real problem.
+For x² − 7x +|1|calculate|The signs of the roots are taken from the factors, which gives −3 and −4.
+A nonzero polynomial of degree|2|recall|A polynomial is believed to have exactly as many real roots as its degree.
+Which cuts maximize revenue among|2|judge|The peak at 3.5 is rounded up, and the equal value at 3 is missed.
+Completing the square gives x²|2|calculate|Half of the coefficient is subtracted but its square is not taken off again.|Half of −10 belongs inside the square.
+The equation 2x² + kx|3|calculate|The minus sign inside the square root is lost.|The two roots are equal when b² − 4ac is zero.
+# exponentials|Exponential change and logarithms|expfares|Compare adding with multiplying in the experiment again|Follow a decay that settles above zero > heat
+What distinguishes an exponential sequence|1|recall|1=A constant difference is confused with a constant ratio.
+A 20% rise is followed|2|calculate|1=Equal percentages up and down are believed to cancel.|Follow a price of 100 through both changes.
+Which calculation gives the real|2|apply|1=The quotient of the logarithms is turned upside down.
+Which logarithm identity holds for|1|recall|1=The logarithm is spread over a sum.
+If 3 raised to x|1|recall|The logarithm is given as 81 divided by 3.
+Starting at 500, a 10%|1|calculate|The second 10% is taken from the starting value again.
+The solution of 4ˣ ×|2|calculate|The exponents are multiplied where they should be added.|Write 4 and 8 as powers of 2.
+A drug in the blood|3|calculate|The amount is believed to fall by the same number of grams in each period.|How many times must 80 be halved to reach 5?
+# testing|Testing a model|checkingmodels|Compare the fresh receipt with the prediction again|Compare two models on data kept aside > datasci
+Which observation is the strongest|2|judge|3=A better fit to data already used is taken for a test.
+A meter reads 51 when|1|calculate|The model value is subtracted in the wrong direction.
+Classify these estimates using observations|1|recall|Every estimate from a fitted line is called an extrapolation.
+An instrument reports 66, 34,|3|apply|The readings themselves are halved, without the background.|Subtract the same unknown background from each reading first.
+A straight line fits the|3|judge|Agreement with the data used for fitting is taken for proof.
+# counting|Counting and factorials|arrangements|Count the orders of the stops again|Count selections in which order does not matter > discrete
+Why is there one ordering|2|explain|3=Zero things are believed to have zero orders.
+A courier visits five distinct|1|calculate|The five choices are multiplied as 5 × 5 instead of getting smaller.
+The ratio 9! divided by|1|calculate|The factorials are divided as if 9!/7! were (9/7)!.
+A committee of 3 people|2|calculate|Every order of the same three people is counted as a new committee.|Count ordered choices first, then divide by the orders of three people.
+The letters of LEVEL can|2|calculate|The two equal letters are treated as different.|Count the orders as if all letters were different, then correct for the repeated one.
+# gamma|The Gamma function|gammaintegral|Work out Gamma at one half and three halves again|See Gamma in the functional equation of zeta > zeta
+What is the shift connecting|1|recall|2=The shift by one is overlooked.
+Γ(6) equals [[#120]], while 6!|1|calculate|Γ(6) is given as 6!.
+Given Γ(1/2) = √π, the|2|calculate|The recurrence is applied once instead of twice.|Go from 1/2 to 3/2 and then to 5/2.
+The coefficient of √π in|2|calculate|The recurrence is multiplied where it should be divided.
+Why can Γ(−1/2) have a|3|explain|1=The integral is believed to converge for negative inputs too.
+Find the one input of|2|interpret|Every negative input is believed to be a pole.
+# continuation|Analytic continuation|analyticsteps|Follow the geometric series beyond its disk again|Continue a function around a hole > riemannsurfaces
+Why does agreement on every|3|explain|Agreement at infinitely many points is believed to be enough in every case.
+Which statements describe the geometric|2|judge|The continued value is taken for the limit of the partial sums.
+Find the first invalid claim|3|judge|The value of the formula is taken for the sum of the series.
+For z = 1/4 the|2|calculate|The formula for the sum is used with the wrong sign of z.|For which z does the series converge, and to what?

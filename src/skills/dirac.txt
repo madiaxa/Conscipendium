@@ -1,0 +1,35 @@
+# waves|Natural units and the first wave equation|kleingordon|Turn a mass into a length again|Quantize the same equation as a field > quantumfields
+In units with ħ = c = 1 a particle|1|calculate|1=The inverse is formed with ħc in the denominator.
+Why can the conserved density|2|explain|1=The density is believed to be complex like the wave.
+In units with ħ = c = 1, the|1|calculate|The factor 2π of the ordinary Compton wavelength is included.
+In units with ħ = c = 1, a|2|calculate|The conversion factor is used once and not squared.
+A plane wave of a field with|1|calculate|The negative root is thrown away before the theory allows it.
+# matrices|Dirac matrices|squareroot|Square the first-order equation again|Multiply matrices as a Clifford algebra > liegroups
+Why must the matrices of the|2|explain|1=The four components are believed to belong to the four directions of spacetime.
+The gamma matrices obey γ^μγ^ν|1|calculate|1=The sign of the metric is overlooked.
+Match each expression built|2|recall|The matrix γ⁵ is believed to leave the behavior under a mirror unchanged.
+In units with c = 1, the matrix|2|calculate|A matrix with four rows is believed to have four different eigenvalues.
+With the signature (+, −, −,|2|calculate|The squares are added with the same sign, which gives 34.
+# spinors|Spinors, helicity and solutions|spinors|Boost the spinor and compare its halves again|Give the two halves different charges > gaugetheory#matter
+A Dirac spinor is rotated by|1|recall|1=A spinor is believed to behave like a vector.
+What does the mass term do|2|explain|1=The mass is believed to act on each half separately.
+A particle with spin ½ and|2|interpret|Helicity and chirality are believed to be the same at every speed.
+An electron with positive helicity|1|calculate|An electron with positive helicity is believed to be purely right-handed.
+The spinor u of a particle|2|recall|Both products are believed to be the same number.
+# atoms|Magnetic moment and hydrogen|hydrogen|Raise the charge of the nucleus again|Add the corrections of quantized fields > renormalization#moment
+What does the Dirac equation|1|recall|3=The measured value is taken for the prediction of the equation.
+On which quantum numbers do|2|recall|2=The dependence on l is carried over from the parts of the calculation.
+How does the fine-structure|2|calculate|1=The splitting is believed to grow like the binding energy.
+In a field of 1.0 T, the two|1|calculate|g = 1 is used, as for the motion around the nucleus.
+For a point-like nucleus of|2|calculate|The total energy of 379 keV is taken for the binding energy.
+In hydrogen, the levels 2p|2|calculate|α² is used, as for the binding energy itself.
+# antiparticles|Barriers, holes and antiparticles|holes|Raise the step until the wave comes through again|Remove the filled sea > quantumfields#fermions
+An electron of energy E meets|2|interpret|3=A wave is believed to pass every high step.
+Why does a one-particle theory|2|explain|1=The confinement is believed to break the speed limit.
+Which observation shows that|3|judge|1=Annihilation is believed to contradict the sea, which explains it.
+An electron with energy −E,|2|apply|A missing negative energy is believed to be a negative energy.
+A Dirac particle has the energy|2|design|The step is believed to need only the height E − m.
+A particle with E = 2m meets|2|calculate|The step is believed to block every particle with less energy.
+A packet that contains only|1|calculate|The share is believed to approach 1 for large momentum.
+A photon can make an electron|1|calculate|Only the mass of the new positron is counted.
+The Dirac equation began as|3|explain|The solutions with negative energy are believed to be a mathematical error that can be dropped.

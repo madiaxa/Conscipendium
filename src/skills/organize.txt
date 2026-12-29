@@ -1,0 +1,42 @@
+# capture|Collecting and sorting tasks|sort|Sort the raw list again|Empty your own head onto one page and sort it > organize#start
+What makes a list outside your|2|explain|1=Many details are believed to create trust.
+“New shelves” has stood on your|2|apply|1=Every entry is believed to be a date.
+You keep putting off a task because|1|apply|1=Pressure is believed to replace a clear first step.
+A person keeps a calendar, a list|1|apply|A project is written on the list of actions.
+Can you begin this at once, or|2|judge|A verb is believed to be enough, even if the step is still a whole project.
+Sort tasks by two questions, whether|3|apply|Urgent and important are taken for the same thing.
+# breakdown|Goals and breakdown|divide|Cut the move of the library into pieces again|Draw the breakdown of a party for forty guests > organize#divide
+A library puts its catalog in order.|2|judge|3=A date without a test is taken for a definition.
+What does the 100 percent rule|2|recall|1=The rule is read as a demand for perfect work.
+A summer party is divided into|3|interpret|A doubled entry is believed to be a harmless precaution.|Compare every part with the others and with the result.
+A club wants to “modernize its|3|design|The result is described with words such as “good” or “ready”.
+# schedule|Dependencies and estimates|order|Find the critical path of the library again|Estimate a project from three similar ones > organize#estimate
+Painting is not on the critical|2|interpret|1=Every delay is believed to move the end date.
+Why do honest estimates of typical|2|explain|2=A mistake in adding is suspected.
+Five tasks took 2, 3, 3, 4 and|2|judge|The average is believed to be kept four times out of five.
+Task A takes 3 days. B takes 5|3|calculate|All durations are added, although some tasks run side by side.|Work out the earliest end of each task. D has to wait for the later of B and C.
+In a project the chain A, B, D|2|calculate|The time saved on any task is believed to shorten the project.
+A project needs five tasks to be|3|calculate|A good chance for each part is believed to be a good chance for the whole.|Multiply the chances.
+You plan to paint three rooms in|2|explain|The own plan is trusted more than earlier experience.
+# flow|Priorities and the week|few|Finish the three projects in turn again|Plan next week with room for surprises > organize#week
+Which order gives the smallest|2|recall|3=Difficult tasks are believed to clear the way for the others.
+Ten requests are open and two are|2|calculate|3=The two numbers are added.
+Why should part of a week stay|2|explain|1=Free time is believed to appear by itself.
+You finish 4 tasks a week and have|1|calculate|The number of tasks is multiplied by the weekly rate.
+Choose the tasks for a two-hour|2|apply|The task with the greatest value is chosen without a look at its hours.
+Three tasks take 1, 3 and 8 hours.|3|calculate|The time a task takes is confused with the time until it is finished.|For each order, write down when each task ends, and take the average of these times.
+A working week has 40 hours. Meetings|2|calculate|The whole working time is believed to be free for tasks.
+Three projects need 10 working|2|calculate|Working in turns is believed to finish everything sooner.|On which day does each project end if the days are given out in turn, 1, 2, 3, 1, 2, 3 and so on?
+# memory|Reminders, checklists and records|remind|Set the three kinds of reminders again|Write a checklist for a task at which you once forgot something > organize#lists
+A reminder has been dismissed every|2|interpret|2=A dismissed reminder is taken for a finished task.
+What belongs on a good checklist?|2|judge|1=A complete list is believed to be the safest.
+Which part of a decision is most|1|recall|1=The result is believed to explain itself.
+Which trigger suits the reminder|2|apply|A clock is believed to be the right trigger for everything.
+A weekly review keeps a list trustworthy.|2|recall|The review is believed to be the time for doing the tasks.
+# files|Files and backups|files|Name the six files again|Restore one file from your own backup > organize#copies
+Why does 2026-05-12 sort better|1|explain|1=The number of characters is believed to matter.
+Which file has the best reason|1|judge|1=Everything that was once important is believed to be worth keeping.
+A folder is synchronized with the|2|explain|1=A cloud is believed to hold only one copy.
+Files are named with the date as|1|interpret|The months are compared before the years.
+The 3-2-1 rule asks for [[#3]]|1|recall|The number of copies and the number of places are exchanged.
+A photographer keeps all pictures|3|judge|A copy is believed to be a backup, wherever it lies.

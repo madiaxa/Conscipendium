@@ -1,0 +1,33 @@
+# quasiparticles|Quasiparticles and propagators|quasiparticles|Put one more electron into the filled sea again|Read particles from propagators in field theory > quantumfields
+Why do electrons near the Fermi|2|explain|1=The repulsion is believed to disappear in a metal.
+The spectral function of an|1|interpret|1=The area of the peak is taken for its position.
+Which excitations have a counterpart|2|apply|Sound and spin waves are believed to be ordinary particles in motion.
+An electron in a metal at zero|1|calculate|The lifetime is believed to grow in proportion to 1/ξ.
+A propagator is 1/(ω − ξ −|2|calculate|The self-energy at ω = 0 is inserted, which changes nothing.|Bring the propagator into the form Z/(ω − E).
+# fields|Mean fields and screening|screening|Put the impurity into the electron gas again|Find mean fields in a magnet > statmech#ising
+A mean-field calculation replaces|1|recall|1=The averages are believed to be neglected and not the deviations.
+A positive impurity is put|1|recall|1=The potential of a charge is believed to be the same in a metal and in vacuum.
+Two operators have the averages|1|calculate|The constant is left out, so the average is counted twice.
+Aluminum has 1.81 × 10²⁹ free|2|calculate|The square root is forgotten, or h is used for ħ.
+# hubbard|Strong repulsion and numerical methods|hubbard|Raise the repulsion until the electrons stop again|Measure entanglement in a chain > entanglement#schmidt
+A lattice has one electron|2|explain|1=A band that is half full is believed to conduct always.
+Why can matrix product states|2|explain|1=The space itself is believed to be small.
+Electrons hop with t = 0.3|1|calculate|The hopping is not squared.
+Two electrons with opposite|1|calculate|The energy is believed to be positive because the electrons repel each other.
+Each site of a lattice can|2|calculate|The possibilities of the sites are added and not multiplied.
+The state of 40 spins ½ needs|1|calculate|The memory is believed to grow in proportion to the number of spins.
+# condensates|Condensates and order|bogoliubov|Raise the flow until excitations appear again|Follow broken symmetry into particle physics > gaugetheory
+Why is an ideal Bose condensate|2|explain|1=The missing superfluidity is believed to come from a missing condensate.
+A continuous symmetry is broken|2|recall|1=A broken symmetry is believed to open a gap.
+Match each state of matter|2|recall|An average of one operator is used for the superconductor, which has pairs.
+The solid curve is the energy|3|design|The line is allowed to cross the curve because it starts below it.
+An excitation of a condensate|2|calculate|The energy is believed to start as k², like that of a free particle.
+Mark every system in which|3|apply|Every broken symmetry is believed to have such excitations.|Which symmetries are continuous? Where does a long-range force act?
+# superconductors|Superconductors|bcs|Follow the gap with the temperature again|Compare with fields that give particles mass > gaugetheory
+What makes it possible that|2|explain|1=The heavy ions are believed to hold the pair together.
+Two different superconductors|1|calculate|2=The gap is believed to grow with the square of the critical temperature.
+The curve shows how the gap|1|interpret|The place where the gap begins to fall is chosen.
+Two electrons above a filled|1|calculate|The binding energy is believed to be λ times the vibration energy.
+Niobium becomes superconducting|1|calculate|Only one Δ is counted for a pair.
+An excitation of a superconductor|1|calculate|ξ and Δ are added.
+The binding energy of a Cooper|3|explain|A small effect is believed to be always within reach of perturbation theory.

@@ -1,0 +1,21 @@
+# blending|Blending layers|blend|Mix two layers by hand again|Blend two panes of glass > rendering#finalpixel
+Black at 50% opacity|2|calculate|1=The mixture of light is given, although the program mixes stored values.
+The blend mode multiply|1|apply|1=White is believed to cover the picture below.
+A new editor mixes light|2|explain|1=A change of the picture is mistaken for a change of the file.
+Two layers have the values|2|calculate|Screen is believed to be the sum of the two values.
+An upper layer with the value|1|recall|The opacity is applied to the lower layer.
+A black layer covers white|1|design|The opacity is set to the share of white that should remain.
+# testing|Measuring how good a program is|chain|Multiply the steps of a job again|Judge a claim of compatibility > photocraft#measure
+A program has all 600|2|judge|1=A thing that exists is believed to work.
+A program can open and save|2|explain|3=Storing a file and drawing it are believed to need the same knowledge.
+A job has ten steps|2|calculate|1=The whole job is believed to be as reliable as one step.
+A project finished 80%|3|explain|1=The delay is blamed on the people.
+A job has 2 independent|1|calculate|The two failures of 20% are taken away from 100%.
+Put these claims about|2|judge|One test is believed to show more than a whole job.
+A program draws 133|1|calculate|The files that fail are counted.
+A job has n independent|1|recall|The probability is multiplied by the number of steps.
+A job has 10 independent|3|calculate|Each step is believed to need the reliability of the whole job.|Look for the number whose tenth power is 0.9.
+A company says that its|3|judge|The percentage is accepted without asking what was counted.
+A job has five independent|2|design|75% is believed to be enough for each step.
+One team writes down how|2|explain|3=One procedure is believed to settle every kind of right.
+Match each part of a program|2|recall|Copyright is believed to protect every part of a program.

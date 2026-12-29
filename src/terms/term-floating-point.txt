@@ -1,0 +1,11 @@
+# idea|A fixed number of digits, placed anywhere
+Try to write the size of an atom and the distance to the Sun on the same small label with room for four digits. You can do it if you write the digits and then say where the point goes: 1.000 × 10⁻¹⁰ meters and 1.496 × 10¹¹ meters. The point “floats” to where it is needed.
+Computers do the same in base two. A <strong>floating-point number</strong> has a sign, a fixed number of digits and a power of two. The common 64-bit form keeps about 16 decimal digits. This gives an enormous range and one lasting problem: everything beyond the last digit is lost. One tenth, for instance, has endless digits in base two, as one third has in base ten, so even 0.1 is stored slightly wrong.
+# example|A worked example
+In base ten with three digits, 1,234,567 becomes 1.23 × 10⁶. The size survives and the later digits are lost. In a program, 0.1 + 0.2 gives 0.30000000000000004, because 0.1 has no exact form in base two.
+# try|Count the gaps
+Each mark is a number that this tiny format can store. It keeps only a few binary digits. Predict where the marks lie closest together.
+LAB
+# check|A distinction to remember
+The gaps between neighboring numbers grow with the size of the number. Adding 1 to a very large value may change nothing. Compare two results by asking whether they are close enough, and avoid asking whether they are equal.
+? A cash register adds 0.10 ten times and asks whether the sum equals 1.00. Why might it say no, and what is the usual cure?|Each 0.10 carries a tiny error, and the sum ends at 0.9999999999999999. Shops count in whole cents, because whole numbers are stored exactly.

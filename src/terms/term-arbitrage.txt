@@ -1,0 +1,12 @@
+# idea|One thing with two prices
+If the same thing sells for less here than there, somebody can buy here and sell there. When both deals happen at the same moment, nothing is left to chance and no money has to be tied up. The difference between the prices is a free gain, and taking it is called <strong>arbitrage</strong>.
+Such gains destroy themselves. Every purchase in the cheap market pushes its price up a little, and every sale in the dear market pushes its price down. Traders stop only when the gap has shrunk to the cost of the trade. That is why economists expect the same thing to have nearly the same price everywhere, once transport, taxes and fees are counted.
+# example|A worked example
+An ounce of silver costs 30 in one market and 31 in another. Someone who buys in the first and sells in the second at the same moment gains 1. Many people doing this raise the lower price and lower the higher one until the gap closes.
+Three currencies can hide a gap that no pair shows. Suppose 1 euro buys 1.10 dollars, 1 dollar buys 0.80 pounds and 1 pound buys 1.15 euros. Going around once gives 1.10 × 0.80 × 1.15 = 1.012. Each 1,000 euros comes back as 1,012.
+# try|Close the gap
+Traders buy silver where it costs 30 and sell where it costs 31. Each round of trades moves both prices by 0.05. Predict where trading stops if a round trip costs 0.40 an ounce.
+LAB
+# check|A distinction to remember
+The gain must survive fees, delays and the chance that one of the two deals fails. Buying something because you expect its price to rise is not arbitrage, since you can lose. Theories of prices often begin by assuming that no such gain remains.
+? You buy concert tickets for 50 and hope to sell them for 80 next month. Is this arbitrage?|No. The sale has not happened yet, and the concert may be canceled or the demand may fall. You are paid for taking a risk. Arbitrage needs both prices to be fixed at the same moment.

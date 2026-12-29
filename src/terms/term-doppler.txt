@@ -1,0 +1,11 @@
+# idea|Running into the waves
+Stand in the sea and count the waves that hit you. Walk toward them and you meet more in a minute. Walk away and you meet fewer. The waves themselves have not changed.
+Something similar happens when the source moves. A siren that comes toward you sends each new wave from a little closer, so the waves in front of it are squeezed together. More of them reach your ear each second, and you hear a higher pitch. Behind the siren the waves are stretched, and the pitch is lower. This change is the <strong>Doppler effect</strong>. It happens with sound, water waves and light. Police use it to measure the speed of cars, and astronomers use it to see that distant galaxies are moving away.
+# example|A worked example
+A siren of 700 Hz comes toward you at 25 meters per second. Sound travels at 343. You hear 700 × 343 / (343 − 25) ≈ 755 Hz. After it has passed, you hear 700 × 343 / (343 + 25) ≈ 652.
+# try|Drive the siren
+The circles are wave crests sent at equal times. Predict what happens to the crests in front when the source nears the speed of sound.
+LAB
+# check|A distinction to remember
+The pitch is higher but steady while the siren comes straight at you. What you hear sliding is the change as it passes. The siren itself never changes. Loudness is a separate matter and depends on the distance.
+? You drive beside the ambulance at the same speed. What pitch do you hear?|The true 700 Hz. The distance between you does not change, so each wave takes as long to reach you as the one before.

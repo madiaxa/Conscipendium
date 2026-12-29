@@ -1,0 +1,13 @@
+# idea|Imitate a curve from one point
+You stand at one point of a winding road at night. You know your position. With only that, your best guess is that the road stays where it is. If you also know its direction, you can guess a straight line. If you know how strongly it bends, you can do better still. Each further piece of local knowledge lets you guess farther ahead.
+A <strong>Taylor series</strong> does this for functions. It uses the value at one point, the slope, the change of the slope, the change of that and so on, and builds a polynomial from them. Every term matches one more <a href="glossary-derivative.html" class="termLink">derivative</a>. Near the point the copy is almost perfect. For the sine around 0 it begins
+= sin x ≈ x − x³/6 + x⁵/120 − …
+Polynomials need only adding and multiplying, so machines like them. The Maclaurin series is the special case around 0.
+# example|A worked example
+Near 0, the sine of x is close to x − x³/6. At x = 0.5 this gives 0.5 − 0.0208 = 0.4792, while the sine is 0.4794. The single term x would give 0.5.
+# try|Add terms
+Predict how far from the center the copy of the sine follows with 1, 3 and 6 terms.
+LAB
+# check|A distinction to remember
+The copy is good near the chosen point and can be useless far away. For some functions, adding terms never helps beyond a certain distance. For 1/(1 − x) around 0, that distance is 1.
+? For small angles physicists write sin x ≈ x. How large is the error at 0.1, about 6°?|About x³/6 = 0.00017, less than two parts in a thousand. This is the first term that was left out.

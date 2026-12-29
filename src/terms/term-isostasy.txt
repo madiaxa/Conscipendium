@@ -1,0 +1,11 @@
+# idea|Mountains that float
+Load a boat and it sinks deeper. Unload it and it rises. Earth’s crust rests on hotter, denser rock that is solid but gives way over thousands of years. So the crust floats too, very slowly. Where it is thick, as under a mountain range, it reaches high above and also far below, like an iceberg. This balance between weight and buoyancy is <strong>isostasy</strong>.
+A thicker crust needs a deeper root because the root must push away enough dense rock to carry the weight above. With crust of 2.8 tonnes for each cubic meter and rock below of 3.3, each kilometer of mountain needs a root of about 2.8 / (3.3 − 2.8) ≈ 5.6 kilometers.
+# example|A worked example
+A block of ice in water shows about a tenth of its height above the surface. If you cut off the top, the rest rises. When rivers wear a mountain down, its root rises in the same way, so the summit loses less height than the rock that was removed.
+# try|Wear down a mountain
+Rivers remove rock from the top. Predict how much lower the summit is after 1 km of rock has gone.
+LAB
+# check|A distinction to remember
+The rock below is solid. It gives way very slowly, over thousands of years. Scandinavia is still rising today because a thick sheet of ice melted there about 10,000 years ago. A strong plate can also hold up a small load without sinking.
+? A large ice sheet melts from a continent. What happens to an old beach on its coast over the next thousands of years?|The land rises, now that the weight has gone, and lifts the beach above the sea. In Sweden, old shorelines stand far up on hillsides.

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meteorology and Fluid Dynamics II · Conscipendium</title>
+<meta name="description" content="Follow the wind from pressure to storms, and stir the air in a fluid dynamics simulator whose code is explained line by line.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/flows.js"></script><meta name="dateCreated" content="2026-12-13"><meta name="dateModified" content="2026-12-23T07:46:55Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="flows">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#atmosphere">Earth science</a><i data-icon="right"></i><span>Rotating fluids</span></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save lesson" title="Save lesson"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Meteorology and Fluid Dynamics II</h1><div class="timing" data-minutes="115" data-words="14893">1 hr 55 min read · 14,893 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="33" ry="22" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="53" ry="32" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="73" ry="42" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="93" ry="52" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="113" ry="62" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="133" ry="72" stroke="var(--neg)" stroke-width="1.6"/><ellipse cx="200" cy="112" transform="rotate(-16 200 112)" rx="153" ry="82" stroke="var(--neg)" stroke-width="1.6"/><text x="200" y="121" font-family="Georgia,serif" text-anchor="middle" fill="var(--red)" font-size="32">L</text><path d="M110 154Q178 209 304 126m-15 1 15 -1 -6 16M294 54Q223 19 106 90m8 -15 -8 15 17 1" stroke="var(--red)" stroke-width="3" /></svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#life-and-earth">Life and Earth</a> / Weather and wind · Page 2 of 3</span><a href="paths.html#flows">Show on its path</a><span class="pathStudy">Study time with the experiments: about 3 hr 5 min</span><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav><details class="pathPrep"><summary>Background and review</summary><p><strong>Assumed knowledge</strong> · <a href="calculus.html">The Essence of Calculus I</a> · <a href="basics-of-trigonometry.html">The Basics of Trigonometry</a></p></details>
+<p class="lead">On a weather map the pressure is lowest at the center of a storm. Air is pushed from high pressure toward low pressure, so you might expect the wind to blow straight to the center. It blows around the center instead. What turns it, and why does the storm not fill up at once?</p>
+<p>By the end you will be able to estimate the wind from a pressure map, say where air must rise, and explain why the wind near the ground differs from the wind above. You will also run a fluid dynamics simulator on this page. It solves the equations of the lesson for a small sheet of air, and Session 3 shows how it was built, line by line, so that you can build it again and change it.</p>
+<p>The lesson has seven sessions, listed in the contents. Most readers will want to spread them over a couple of weeks.</p>
+<p class="note"><strong>Before you start.</strong> This is Part II of Meteorology and Fluid Dynamics. It uses pressure, density, temperature and stability from <a href="atmospheric-physics.html">Part I</a>. You need algebra, sines and cosines, and the idea of a rate of change. <a href="calculus.html#several">Partial derivatives</a> and <a href="vector-spaces.html">vectors</a> are explained briefly where they appear. You do not need to know how to program. The code in Session 3 is explained in words, and you can skip the listings without losing the thread. All practice maps, storms and towns are invented.</p>
+</section>
+<article>
+<section id="frame" data-name="Two ways to follow air" data-group="Session 1 · Describe a flow"><h2>Two ways to follow air</h2>
+<p>Stand on a bridge with a thermometer in the river. A friend drifts downstream in a boat with a second thermometer. Over an hour your reading falls by 2 degrees, and your friend’s does not change at all. Neither instrument is broken. Colder water has arrived at the bridge from upstream, while the water around the boat has kept its temperature.</p>
+<p>The two observers use the two standard ways to describe a fluid. The bridge gives an <strong>Eulerian</strong> description, which watches fixed places. The boat gives a <strong>Lagrangian</strong> description, which follows one piece of fluid. A weather station is a bridge. A balloon drifting with the wind is close to a boat.</p>
+<h3>Turn one into the other</h3>
+<p>We need names for the directions. Let x point east, y north and z up. The wind has a part along each direction, called u, v and w, in meters per second. A wind with u = −5 m/s blows toward the west.</p>
+<p>Suppose the air is warmer in the west. The temperature T falls by 3 K for every 100 km you go east, and the air moves east at 10 m/s. In one second, the air that reaches you comes from 10 m farther west, where it is warmer by 10 × 3/100,000 = 0.0003 K. So your station warms by 0.0003 K every second, or 1.08 K every hour, although no piece of air has warmed.</p>
+<p>This effect is called <strong>advection</strong>, which means carrying a property along with the flow. The rate at the station from this cause is minus the wind speed times the change of temperature with distance.</p>
+<div class="eq">rate at the station = −u ∂T/∂x</div>
+<p>The symbol ∂T/∂x is a partial <a class="termLink" title="Glossary · Derivative" href="glossary-derivative.html">derivative</a>. It means how much T changes for each meter east when the time and the other directions stay fixed. Here it is −0.00003 K/m, and the two minus signs give warming.</p>
+<p>Air can also really warm, for example in sunshine. The full statement adds the two. The rate of change that you would feel in the boat, written DT/Dt, is the rate at the station plus the part that came from moving through different places.</p>
+<div class="eq">DT/Dt = ∂T/∂t + u ∂T/∂x + v ∂T/∂y + w ∂T/∂z</div>
+<p>DT/Dt is called the <strong>material derivative</strong>, because it follows the material. If nothing heats or cools the air, it is zero, and then everything the station sees is advection.</p>
+<p>In the laboratory, a river flows from left to right past a bridge. The Sun may warm all of the water at a steady rate. Before you move anything, decide what the bridge will read if the water ahead is colder upstream and the Sun warms it at the same time. Can the two cancel?</p>
+<div class="lab pad" id="experiment-the-bridge-and-the-boat"><h3>The bridge and the boat</h3><div class="grid2" id="flBoatVars"></div><svg class="plot" id="flBoat" viewBox="0 0 620 340" role="img" aria-label="Temperature recorded at the bridge and in the boat over three hours"></svg><div class="valueBox" id="flBoatRead" role="status"></div></div>
+<p>They can. Set the Sun to 0.5 K per hour, the current to 1 m/s and the change along the river to 0.14 K per km. The water around the boat warms by half a degree every hour, and the bridge reads almost the same all afternoon.</p>
+<h3>Which way is a west wind?</h3>
+<p>Meteorologists name a wind for the direction it comes <em>from</em>. A west wind blows toward the east, so its u is positive. The habit is old and practical, because what matters to a farmer is where the air has been. Check the convention whenever you turn a report into numbers.</p>
+<h3>Lines that show a flow</h3>
+<p>A <strong>streamline</strong> is a curve that points along the wind everywhere at one moment. A <strong>path line</strong> is the route that one piece of air really takes. If the flow is <strong>steady</strong>, which means that it does not change at any fixed place, the two are the same. If the flow changes, they differ. Smoke from a chimney on a gusty day shows neither. It joins all the pieces that have passed the chimney, and is called a <strong>streak line</strong>.</p>
+<p>A steady flow can still speed up. In a river that narrows, the speed at each place stays the same all day, and yet the boat goes faster as it enters the narrow part.</p>
+<details><summary><span>A station reports that it became 4 degrees colder in an hour. A colleague concludes that the air lost heat. What else could have happened?</span></summary><p>Colder air may have arrived. To decide, look at stations upwind. If the air there was already 4 degrees colder, advection explains the change and no heat was lost. If the whole region cooled together, as on a clear evening, the air or the ground did lose heat.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/frames">Practice · Following the air and conserving it</a></nav></section>
+<section id="continuity" data-name="Air cannot pile up for long"><h2>Air cannot pile up for long</h2>
+<p>Imagine a room with two open windows. Air enters through one at 12 kg each second and leaves through the other at 12 kg each second. The room holds as much air as before. If 15 kg left each second, the room would lose 3 kg each second and its pressure would soon fall, until something changed the flow.</p>
+<p>This is bookkeeping of mass, and it has a name, <strong>continuity</strong>. The mass that crosses an opening each second is density times area times speed.</p>
+<div class="eq">mass each second = ρ × A × speed</div>
+<p>At a density ρ of 1.2 kg/m³, a wind of 5 m/s through an opening of 2 m² carries 12 kg each second.</p>
+<h3>The rule at one point</h3>
+<p>Shrink the room to a small box fixed in space. Compare what leaves through its east side with what enters through its west side, and do the same for north and south, and for top and bottom. The net outflow for each cubic meter is called the divergence of the mass flow. The density in the box falls at the same rate.</p>
+<div class="eq">∂ρ/∂t = −[ ∂(ρu)/∂x + ∂(ρv)/∂y + ∂(ρw)/∂z ]</div>
+<p>A shorter way to write the bracket is ∇·(ρU), read as <em>del dot rho U</em>, where U stands for the whole wind with its three parts.</p>
+<p>At wind speeds far below the speed of sound, air behaves almost as if it could not be squeezed. Any small excess escapes as a pressure wave long before the wind can build it up. Over a shallow layer we can then treat the density as constant, and the rule becomes very simple. The three rates of spreading must add up to zero.</p>
+<div class="eq">∂u/∂x + ∂v/∂y + ∂w/∂z = 0</div>
+<p>A flow that obeys this rule is called <strong>incompressible</strong>. It is the second of the two equations that our simulator solves.</p>
+<h3>Why air rises over a low</h3>
+<p>The first two terms of the rule are the <strong>horizontal divergence</strong>. If it is negative, air flows together from the sides, which is called <strong>convergence</strong>. The third term must then be positive, so w must grow with height. At the ground w is zero, because air does not flow into the soil. So above a region of convergence near the ground, the air must rise.</p>
+<p>Take a layer 1 km deep where the winds converge at a rate of 2 × 10⁻⁵ per second. The upward speed at the top of the layer is</p>
+<div class="eq">w = 2 × 10⁻⁵ × 1,000 m = 0.02 m/s</div>
+<p>Two centimeters a second is far too slow to feel. In ten hours it lifts the air by 720 m, which is often enough to form a cloud deck the size of a country. <a href="atmospheric-physics.html#firstlaw">Part I</a> explains why rising air cools.</p>
+<p>High in the atmosphere there is another lid. At the tropopause, very stable air stops most rising motion. So the air that came in below must spread out above. Predict what happens to w halfway up if the outflow above is as strong as the inflow below.</p>
+<div class="lab pad" id="experiment-inflow-below-outflow-above"><h3>Inflow below, outflow above</h3><div class="grid2" id="flTopVars"></div><svg class="plot" id="flTop" viewBox="0 0 620 340" role="img" aria-label="Upward speed at each height for inflow below and outflow above"></svg><div class="valueBox" id="flTopRead" role="status"></div><p class="note">The model treats the density as constant and the ground as level.</p></div>
+<p>The strongest rising motion lies where inflow changes to outflow, somewhere in the middle. If the inflow is stronger than the outflow, air collects in the column, and the pressure at the ground rises. If the outflow above wins, the column loses mass, and the pressure at the ground falls. A low on the map can deepen only while more air leaves at the top than arrives at the bottom.</p>
+<details><summary><span>Air converges in the lower half of a 2 km column and spreads out at the same rate in the upper half. Sketch the upward speed.</span></summary><p>It grows in a straight line from zero at the ground to its largest value at 1 km, and falls in a straight line back to zero at 2 km. No mass collects, because inflow and outflow are equal.</p></details>
+<details><summary><span>Water flows in a pipe that narrows to one third of its area. What happens to its speed, and why does the argument fail for a gas at high speed?</span></summary><p>The speed becomes three times as large, because the same volume must pass each second. A gas near the speed of sound changes its density by a large amount, so volume is not conserved, only mass is.</p></details>
+</section>
+<section id="momentum" data-name="What pushes the air?"><h2>What pushes the air?</h2>
+<p>Continuity says which flows are possible. To find which one happens, we need forces. Newton’s second law says that force divided by mass is acceleration. For one kilogram of air there are four forces that matter.</p>
+<h3>Pressure</h3>
+<p>Take a small box of air. If the pressure on its west side is higher than on its east side, it is pushed east. A pressure that is equal on both sides pushes nothing, however high it is. So only differences count. The acceleration is the pressure change for each meter, divided by the density, and it points from high to low.</p>
+<div class="eq">acceleration = −(1/ρ) ∂p/∂x</div>
+<p>On a map with a drop of 6 hPa in 500 km, the acceleration is 600 Pa / 500,000 m / 1.2 kg/m³ = 0.001 m/s². This is one ten-thousandth of gravity. Acting for three hours without opposition, it would still give a wind of about 11 m/s.</p>
+<h3>Gravity</h3>
+<p>Gravity pulls down at 9.81 m/s². On most days it is balanced almost perfectly by the pressure decrease with height. That balance is the <a href="atmospheric-physics.html#column">hydrostatic balance</a> of Part I. What is left over drives rising and sinking. If a parcel is warmer than its surroundings by ΔT, the leftover upward acceleration is close to g ΔT/T, and it is called <strong>buoyancy</strong>.</p>
+<h3>Friction inside the air</h3>
+<p>Two neighboring layers of air that move at different speeds drag on each other, because molecules wander between them and bring their speed along. This is <strong>viscosity</strong>. Its effect is to even out differences in speed, just as heat conduction evens out differences in temperature. The strength is given by the <strong>kinematic viscosity</strong> ν, the Greek letter nu. For air it is 1.5 × 10⁻⁵ m²/s.</p>
+<p>The acceleration is ν times the curvature of the speed. If a piece of air is slower than the average of its neighbors, it speeds up. If it is faster, it slows down. The symbol ∇²u is a measure of that difference from the neighbors.</p>
+<h3>The turning of the Earth</h3>
+<p>We stand on a planet that turns once a day and measure the wind against the ground. Anything that moves freely over the turning ground seems to us to curve. In the northern hemisphere it curves to the right. We account for this with the <strong><a class="termLink" title="Glossary · Coriolis effect" href="glossary-coriolis.html">Coriolis</a> acceleration</strong>. Session 4 is about it. For a gust in the garden it is far too small to matter.</p>
+<h3>All of them together</h3>
+<p>Add the four, and use the material derivative for the acceleration, because Newton’s law applies to a piece of air and not to a place.</p>
+<div class="eq">DU/Dt = −(1/ρ)∇p + buoyancy + ν∇²U + Coriolis</div>
+<p>This is the <strong><a class="termLink" title="Glossary · Navier–Stokes equations" href="glossary-navier-stokes.html">Navier–Stokes equation</a></strong>, named after Claude-Louis Navier and George Gabriel Stokes, who worked on it in the first half of the 19th century. The symbol ∇p, read <em>grad p</em>, collects the pressure changes in the three directions. Together with continuity it describes the wind around a post, the smoke of a candle and the <a class="termLink" title="Glossary · Jet stream" href="glossary-jet-stream.html">jet stream</a>.</p>
+<p>The left side hides the difficulty. DU/Dt contains the terms u ∂u/∂x and so on, in which the wind carries itself. Because the unknown is multiplied by itself, small causes can grow into large effects, and there is no general formula for the answer. In most cases the only way forward is to calculate step by step, which is what Session 3 does.</p>
+<h3>A shortcut for steady flow</h3>
+<p>Suppose the flow is steady and friction is small. Follow a piece of air along a streamline and add up the work done by pressure and gravity. You get <strong>Bernoulli’s equation</strong>. <a href="learn-to-fly-i.html#meter">Learn to Fly I</a> derives it step by step.</p>
+<div class="eq">p + ½ρV² + ρgz = constant along the streamline</div>
+<p>Air that enters a region of lower pressure speeds up. Where a flow has to squeeze through a gap, continuity makes it faster, and Bernoulli says that the pressure in the gap must be lower. In the laboratory, wind crosses a mountain pass that narrows. Decide first whether doubling the wind doubles the pressure drop.</p>
+<div class="lab pad" id="experiment-wind-in-a-gap"><h3>Wind in a gap</h3><div class="grid2" id="flGapVars"></div><svg class="plot" id="flGap" viewBox="0 0 620 230" role="img" aria-label="Streamlines through a gap between two hills"></svg><div class="valueBox" id="flGapRead" role="status"></div></div>
+<p>Doubling the wind makes the pressure drop four times as large, because the speed is squared. The shortcut fails where friction or mixing is strong, and between different streamlines that began with different energy. You cannot use it to compare the inside of a storm with the calm air beside it.</p>
+<details><summary><span>Wind blows at 20 m/s over a flat roof, and the air under the roof is still. Bernoulli’s equation suggests a pressure difference of ½ × 1.2 × 20² = 240 Pa. What does that mean for a roof of 100 m²?</span></summary><p>A lifting force of about 24,000 N, the weight of more than two tons. The estimate is rough, because the air under the roof did not come from the same streamline and the flow separates at the edge. Measured suctions near roof edges are often larger. It does explain why roofs are tied down.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/forces">Practice · Forces on moving air</a></nav></section>
+<section id="scales" data-name="Which effects can you ignore?"><h2>Which effects can you ignore?</h2>
+<p>An honest calculation of a teacup would include the turning of the Earth. Nobody includes it, because it changes nothing you could notice. To decide what to leave out, compare the sizes of the terms.</p>
+<p>Let U be a typical speed and L a typical distance over which the speed changes. A piece of air needs a time L/U to cross that distance, and its speed changes by about U on the way. So its acceleration is about U divided by L/U, which is U²/L. Compare every other effect with this.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Numbers that compare two effects"><table><thead><tr><th>Name</th><th>Formula</th><th>What it compares</th><th>What a small value means</th></tr></thead><tbody><tr><td>Reynolds number, Re</td><td>U L / ν</td><td>Motion with viscosity</td><td>Sticky, smooth flow</td></tr><tr><td>Rossby number, Ro</td><td>U / (f L)</td><td>Motion with the turning of the Earth</td><td>The turning controls the wind</td></tr><tr><td>Mach number</td><td>U / speed of sound</td><td>Motion with the speed of pressure waves</td><td>Air behaves as if it could not be squeezed</td></tr><tr><td>Froude number, Fr</td><td>U / (N H)</td><td>Motion with stable layering</td><td>Air goes around a hill and not over it</td></tr></tbody></table></div>
+<p>Here f is the Coriolis parameter, about 10⁻⁴ per second in the middle latitudes. N is the rate at which displaced air swings in a stable layer, from <a href="atmospheric-physics.html#stability">Part I</a>, and H is the height of the hill.</p>
+<p>All four are pure numbers without units. That makes them powerful. Two flows of the same shape with the same <a class="termLink" title="Glossary · Reynolds number" href="glossary-reynolds-number.html">Reynolds number</a> look the same, even if one is a <a class="termLink" title="Glossary · Wind tunnel" href="glossary-wind-tunnel.html">wind tunnel</a> model and the other a skyscraper, as long as the other numbers do not matter. Wind tunnels depend on this.</p>
+<p>Before you use the laboratory, guess which has the larger Reynolds number, a swimming whale or an airliner.</p>
+<div class="lab pad" id="experiment-size-up-a-flow"><h3>Size up a flow</h3><div class="bank" id="flScalePick"></div><div class="grid2" id="flScaleVars"></div><div class="valueBox" id="flScaleRead" role="status"></div></div>
+<p>The whale and the airliner are in the same range, around 10⁸, because water has a kinematic viscosity about 15 times smaller than air. At the other end, a bacterium lives at 10⁻⁵. For it, water is like cold honey. If it stops moving its tail, it stops in less than the width of an atom.</p>
+<p>Look at the Rossby number too. For a weather system 1,000 km wide with winds of 10 m/s it is 0.1, so the turning of the Earth dominates. For a tornado it is about 1,000. A tornado can turn either way as far as the Earth is concerned. Most turn counterclockwise in the northern hemisphere because of the storms that produce them. For your bathtub it is about 10,000, and the drain does not care about the hemisphere.</p>
+<details><summary><span>A dust devil is 20 m wide with winds of 15 m/s. Does it need the Coriolis effect?</span></summary><p>Its Rossby number is 15 / (0.0001 × 20) = 7,500, so the turning of the Earth is negligible. Dust devils are seen turning in both directions about equally often.</p></details>
+<details><summary><span>A model car at one fifth of full size is tested in the same air. How fast must the tunnel blow to match the Reynolds number of a car at 30 m/s?</span></summary><p>Five times as fast, 150 m/s, because U × L must stay the same. That is nearly half the speed of sound, so the <a class="termLink" title="Glossary · Mach number" href="glossary-mach.html">Mach number</a> no longer matches. Engineers often accept a lower Reynolds number and correct for it, or use a larger model.</p></details>
+</section>
+<section id="turbulence" data-name="Smooth flow and rough flow"><h2>Smooth flow and rough flow</h2>
+<p>Open a tap slightly. The water comes out as a clear, smooth thread. Open it further and the thread turns cloudy and uneven. In 1883 Osborne Reynolds sent a thin line of dye through a glass pipe and saw the same change. At low speed the dye stayed a straight line. Above a certain speed it broke up and filled the pipe.</p>
+<p>The smooth kind is <strong><a class="termLink" title="Glossary · Laminar flow" href="glossary-laminar-flow.html">laminar</a></strong> flow. The rough kind is <strong>turbulent</strong>. In a pipe the change usually comes when the Reynolds number, taken with the width of the pipe, passes about 2,000 to 4,000. Below this, viscosity smooths every disturbance faster than it can grow. Above it, disturbances feed on the flow and win.</p>
+<h3>Big whirls and little whirls</h3>
+<p>A turbulent wind contains eddies of many sizes. Large ones break up into smaller ones, and those into smaller ones again. The energy passes down the line almost without loss. Only when the eddies are very small does viscosity catch them and turn their motion into heat. Lewis Fry Richardson, whom you will meet again in Part III, put it in a rhyme in 1922.</p>
+<blockquote><p>Big whirls have little whirls that feed on their velocity, and little whirls have lesser whirls and so on to viscosity.</p></blockquote>
+<p>How small is the smallest? Andrey Kolmogorov answered this in 1941. Energy enters at the large end at the rate ε, about U³/L for each kilogram of air. The smallest eddies know only this rate and the viscosity. There is only one way to combine the two into a length.</p>
+<div class="eq">smallest eddy = (ν³ / ε)<sup>1/4</sup></div>
+<p>For a wind of 10 m/s with eddies of 1 km, ε is about 1 W/kg if you use the formula as it stands. Real values are smaller, near 0.01 W/kg. With 0.01 W/kg, the smallest eddy is about 0.8 mm.</p>
+<div class="lab pad" id="experiment-down-the-ladder-of-eddies"><h3>Down the ladder of eddies</h3><div class="grid2" id="flEddyVars"></div><div class="valueBox" id="flEddyRead" role="status"></div></div>
+<p>The numbers explain why nobody can calculate the weather exactly. To follow every eddy between 1 km and 1 mm you would need a million points in each direction. That is 10¹⁸ points for a single cubic kilometer. Every practical calculation must stop at some size and estimate the effect of everything smaller. Our simulator stops at one cell of its grid, and a weather model stops at a few kilometers.</p>
+<p>Turbulence is not only a nuisance. It mixes heat, moisture and smoke thousands of times faster than molecules could. Without it, the morning Sun would warm only the lowest few meters of the air.</p>
+<details><summary><span>Honey flows from a spoon in a smooth thread 5 mm thick at 0.1 m/s. Its kinematic viscosity is about 0.005 m²/s. Could it become turbulent if it fell a little faster?</span></summary><p>Its Reynolds number is 0.1 × 0.005 / 0.005 = 0.1. It would need to be more than ten thousand times larger. The folds and coils you see at the bottom are caused by bending, not by turbulence.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/turbulence">Practice · Turbulence and the lowest kilometer</a></nav></section>
+<section id="simulator" data-name="A fluid dynamics simulator" data-group="Session 2 · Experiment"><h2>A fluid dynamics simulator</h2>
+<p>You now know the two rules of an incompressible flow. Air does not pile up, and its speed changes because of pressure, buoyancy and friction. The laboratory below applies these rules to a sheet of air, thousands of times over, while you watch. It is not a film. Nothing about the swirls was drawn or stored in advance.</p>
+<p>Choose an experiment and press <strong>Start the air</strong>. Dark and light bands are smoke that shows where the air has gone. You can drag across the picture with a mouse or a finger to blow on the air, warm it, or build walls in its way. With a keyboard, move to the picture, use the arrow keys to move the cross, and press the space bar to use the tool. Holding Shift while you move draws a line.</p>
+<div class="lab pad" id="flLab"><h3>Fluid dynamics simulator</h3><div class="bank" id="flScene"></div><canvas id="flScreen" width="960" height="400" tabindex="0" role="img" aria-label="Moving picture of the simulated air. The text below the buttons describes its state."></canvas><div class="run"><button class="primary" id="flGo">Start the air</button><button class="secondary" id="flStep">One step</button><button class="secondary" id="flReset">Start again</button></div><p class="guide" id="flHint"></p><div class="grid2" id="flVars"></div><p class="note">Show</p><div class="bank" id="flView"></div><p class="note">When you drag across the picture</p><div class="bank" id="flTool"></div><div class="valueBox" id="flRead" role="status"></div><svg class="plot" id="flTrace" viewBox="0 0 620 340" role="img" aria-label="Upward speed of the air at the marked point over time"></svg><details><summary>Detail, arrows and pressure correction</summary><div class="bank" id="flDetail"></div><p><label><input type="checkbox" id="flArrows"> Draw arrows for the wind</label></p><div id="flMore"></div></details><p class="note">The air moves in two dimensions only, as if the picture were a thin slice of something very long. Real eddies also stretch into the third dimension. Everything is calculated on your device, and nothing is sent.</p></div>
+<p>The colors depend on the view. In the pressure, warmth, spin and up-and-down views, red means higher, warmer, counterclockwise or upward. Blue means the opposite. In the smoke and speed views, a stronger color means more. The small ring marks the place whose upward speed is drawn in the chart.</p>
+</section>
+<section id="experiments" data-name="Six experiments to try"><h2>Six experiments to try</h2>
+<p>Write down a prediction before each one. A wrong prediction is the most useful kind, because it shows you which idea to look at again.</p>
+<h3>1. When does a wake begin to swing?</h3>
+<p>Choose the round post and set the Reynolds number to 30. After about ten seconds of simulated time, the flow settles. Two still eddies sit behind the post, one above the other, and the chart goes flat. Now try 60, 100 and 200.</p>
+<p>Somewhere between 30 and 60 the wake begins to sway, although the wind that arrives is perfectly steady. Eddies leave the post in turn, one from the top and one from the bottom. This pattern is a <strong>Kármán vortex street</strong>, after Theodore von Kármán. In wide tunnels it begins at a Reynolds number of about 47. Satellites photograph the same pattern in the clouds behind islands, hundreds of kilometers long.</p>
+<p>The text under the picture gives the thickness of the post divided by the wind speed and the period of one swing. This is the <strong>Strouhal number</strong>. It stays near 0.2 over a wide range of speeds, so the wind makes a wire hum at a pitch that rises with the wind. An engineer who builds a chimney must make sure that this rhythm does not match the rhythm at which the chimney likes to sway.</p>
+<details><summary><span>Wind blows at 10 m/s past a cable 2 cm thick. With a Strouhal number of 0.2, what pitch does it hum?</span></summary><p>The frequency is 0.2 × 10 / 0.02 = 100 swings per second, a low hum near the G at the bottom of the bass staff. In a stronger wind the pitch rises in proportion.</p></details>
+<h3>2. Where does the lift of a wing come from?</h3>
+<p>Choose the wing and look at the pressure view. Red on the underside pushes up, and blue on top pulls up. Raise the angle in steps of 4 degrees and note the lift. At small angles it grows steadily. At a larger angle the air no longer follows the top, large eddies roll off, and the lift swings wildly. That is the stall of <a href="learn-to-fly-i.html#stall">Learn to Fly I</a>.</p>
+<p>The Reynolds number here is about 1,000, like the wing of a dragonfly. A real airplane wing works at several million. Its thinner <a class="termLink" title="Glossary · Boundary layer" href="glossary-boundary-layer.html">boundary layer</a> holds on to larger angles and has much less drag. So trust the pattern in the simulator, and do not trust its numbers for an airplane.</p>
+<h3>3. Waves where two winds meet</h3>
+<p>Choose the two streams. The upper one is faster. At the boundary, small ripples grow, steepen and roll up. This is the <strong>Kelvin–Helmholtz instability</strong>. A bump in the boundary narrows the path of the air above it. That air speeds up, its pressure falls, and the bump is pulled higher.</p>
+<p>Now set the lower stream to 1 m/s. With no difference in speed there is no energy to feed the ripples. Then go back to 0.35 and raise the viscosity. The rolls appear later, and then not at all. Clear-air turbulence, the kind that shakes airplanes without any cloud to warn of it, often comes from this instability near the jet stream.</p>
+<h3>4. How does warm ground heat a deep layer?</h3>
+<p>Choose the warm ground. This picture is 2.4 km wide and 1 km high. Watch the first minutes. A thin warm layer forms and nothing seems to happen, until the layer breaks into plumes. Each plume carries warm air to the top, and cool air sinks in the wide spaces between. Glider pilots look for these plumes and call them thermals.</p>
+<p>Try to answer from the chart how long one parcel needs to rise and sink again. With a temperature excess of 3 K, the speeds reach several meters per second, as on a sunny summer day.</p>
+<h3>5. The gust front of a storm</h3>
+<p>Choose the cold pool. A block of cold air 400 m deep stands at the left, as if rain had just cooled it. It collapses and runs along the ground, with a raised head at the front. The warm air ahead is lifted over the head.</p>
+<p>How does the speed depend on the temperature difference? Run it with 3 K and with 12 K and compare. Four times the difference gives twice the speed. The speed is proportional to √(g′d), where d is the depth of the cold air and g′ = g ΔT/T is its reduced gravity, the part of gravity that is not carried by the surrounding air. In the simulator the front moves at about half of √(g′d). You will meet this formula again in Session 6.</p>
+<h3>6. Waves behind a hill</h3>
+<p>Choose the hill. This picture is 24 km wide and 10 km high, the wind is 10 m/s, and the air is stable, so its <a class="termLink" title="Glossary · Potential temperature" href="glossary-potential-temperature.html">potential temperature</a> rises by 4 K for each kilometer. Air that is pushed up by the hill finds itself colder than its new surroundings and sinks. It overshoots, finds itself warmer, and rises again. Red and blue patches show where it moves up and down.</p>
+<p>Each patch stays in place while the air streams through it. If there is enough moisture, a lens-shaped cloud stands still on every crest. Compare the distance between two red patches with 2πU/N, which the text calculates. The picture gives a somewhat larger value for the horizontal distance, because its waves are tilted and are reflected by the lid at the top. Now reduce the layering to zero. The air closes behind the hill and nothing swings.</p>
+<details><summary><span>In which of the six experiments would the picture look different in water of the same Reynolds number?</span></summary><p>In none, as long as you scale the time and choose the same Reynolds number and, for the last three, the same ratio of buoyancy to motion. That is what the pure numbers in the last session are for.</p></details>
+</section>
+<section id="build" data-name="How the simulator was built" data-group="Session 3 · Build it yourself"><h2>How the simulator was built</h2>
+<p>Calculating a flow cell by cell is called <a class="termLink" title="Glossary · Computational fluid dynamics" href="glossary-cfd.html">computational fluid dynamics</a>, or CFD. Engineers use it for airplanes, pumps and heart valves. Our simulator is a small example, written in JavaScript, the language that runs in every web browser. The part that calculates the flow has about 150 lines, and a small page around it needs another 60. It uses no libraries. This session goes through all of it. If you never program, read the explanations and skip the gray boxes. Each box is the code that runs in the laboratory above, inserted into this page by the program that builds the site, so the explanation and the machine cannot differ.</p>
+<p>The method is a mixture of three published ideas. Francis Harlow and Eddie Welch at Los Alamos described the arrangement of the grid in 1965. Jos Stam showed in 1999 how to carry the flow so that the calculation never blows up, for use in films and games. Andrew Selle and others sharpened that step in 2008. The links are at the end of the lesson.</p>
+<p>The plan follows the equation of motion. In each short step of time, do these things in order.</p>
+<ol><li><strong>Walls.</strong> Set the air at every wall to the speed of the wall.</li><li><strong>Carry.</strong> Let the wind carry speed, smoke and warmth. This is the term U·∇U hidden in DU/Dt.</li><li><strong>Push.</strong> Add buoyancy.</li><li><strong>Rub.</strong> Apply viscosity.</li><li><strong>Pressure.</strong> Find the pressure that stops air from piling up, and apply its push.</li></ol>
+<p>Splitting one equation into parts that are solved one after the other is not exact. The error becomes smaller as the time step becomes shorter, so the method is safe when each step is short.</p>
+<h3>The grid</h3>
+<p>A computer cannot store the wind at every point. We divide the sheet into square cells, 64 rows by about 154 columns in the medium setting, and store a few numbers for each.</p>
+<p>The natural choice would be to store everything at the center of the cell. That leads to a famous trap. The pressure push on a cell would depend on its two neighbors and not on the cell itself, and a chessboard pattern of high and low pressure would push nothing at all. It could grow without the calculation noticing.</p>
+<p>Harlow and Welch avoided this by storing the speeds on the <em>sides</em> of the cells. The horizontal speed u belongs to the left side of a cell, and the vertical speed v to its bottom side. Pressure, smoke and warmth stay in the center. Now the pressure difference between two neighbors acts exactly on the side between them. The amount of air that enters or leaves a cell can be read directly from its four sides.</p>
+<svg class="plot" id="flGrid" viewBox="0 0 620 250" role="img" aria-label="Two neighboring cells. Pressure is stored in the centers, u on the vertical sides and v on the horizontal sides"></svg>
+<p>Each cell also has a kind. It is air, a wall, a plate or an opening. A plate is a wall that keeps its own smoke and temperature, such as heated ground or the fan at the entrance. An opening lets air leave.</p>
+<details><summary>Listing 1. The grid</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the grid"><code id="flCode-grid">// A flow of air on a grid of square cells. Every part can be run without a web page.
+const WALL = 0, PLATE = 1, AIR = 2, OPEN = 3   // A PLATE is a wall that keeps its own smoke and warmth.
+
+function makeFluid(nx, ny, h) {
+  const row = () =&gt; new Float32Array(nx * ny)
+  return {
+    nx, ny, h,                                 // cells across, cells up, width of one cell
+    kind: new Uint8Array(nx * ny).fill(AIR),
+    u: row(), v: row(),                        // speed through the left side and the bottom side of each cell
+    p: row(),                                  // pressure divided by density
+    smoke: row(), warm: row(),                 // carried along with the air
+    wallU: row(), wallV: row(),                // speed of the wall cells
+    was: row(), there: row(),                  // scratch space
+    viscosity: 0, lift: 0, layering: 0,
+    sweeps: 40, leftover: 0
+  }
+}</code></pre></details>
+<p>A picture has two directions, but the memory of a computer is one long row. Column i and row j are found at position c = i + j × nx. The neighbor above is therefore nx places further on.</p>
+<h3>Walls</h3>
+<p>Air cannot flow through a wall. Viscosity also makes the air that touches a wall move with it. Both are covered by one rule. All four sides of a wall cell get the speed of the wall.</p>
+<p>This rule does more work than you might expect. The fan at the left is a wall cell that moves to the right at the speed of the wind. The floor and the ceiling of the wind tunnel are walls that glide along with the wind, so they do not slow it down. The post is a group of wall cells with speed zero.</p>
+<details><summary>Listing 2. Walls</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the walls"><code id="flCode-walls">// The air at a wall moves with the wall.
+function holdWalls(f) {
+  const { nx, ny, kind, u, v, smoke, warm } = f
+  for (let j = 0; j &lt; ny; j++) for (let i = 0; i &lt; nx; i++) {
+    const c = i + j * nx
+    if (kind[c] &gt; PLATE) continue
+    u[c] = f.wallU[c]; if (i &lt; nx - 1) u[c + 1] = f.wallU[c]
+    v[c] = f.wallV[c]; if (j &lt; ny - 1) v[c + nx] = f.wallV[c]
+    if (kind[c] === PLATE) continue
+    // An ordinary wall copies smoke and warmth from the air beside it, so it neither adds nor removes any.
+    let n = 0, s = 0, w = 0
+    for (const d of [i &amp;&amp; c - 1, i &lt; nx - 1 &amp;&amp; c + 1, j &amp;&amp; c - nx, j &lt; ny - 1 &amp;&amp; c + nx])
+      if (d &amp;&amp; kind[d] &gt; PLATE) { n++; s += smoke[d]; w += warm[d] }
+    if (n) { smoke[c] = s / n; warm[c] = w / n }
+  }
+}</code></pre></details>
+</section>
+<section id="moving" data-name="Carry the air along"><h2>Carry the air along</h2>
+<p>How do you move smoke through a grid? The obvious way is to take the smoke in each cell and push it to where the wind takes it. It lands between cells, some cells get too much and others get nothing.</p>
+<p>Stam turned the question around. Stand at a cell and ask where the air that is here now was a moment ago. Go back along the wind for one time step. You arrive somewhere between four cells. Mix their values according to how close each one is, and that is the new value here.</p>
+<div class="eq">new value at x = old value at (x − u Δt)</div>
+<p>A mix of old values can never be larger than the largest of them or smaller than the smallest. So nothing can grow without limit, however long the time step is. This is what makes the method stable. It is called <strong>semi-Lagrangian</strong>, because for one step it follows a piece of air, as the boat does, and then returns to the fixed grid.</p>
+<h3>The price, and how to lower it</h3>
+<p>Mixing blurs. After a few hundred steps, sharp bands of smoke would turn into fog, and the same happens to the eddies. The blur acts like extra viscosity that nobody asked for.</p>
+<p>Selle and his colleagues used an old trick against it. Carry the values forward. Then carry the result backward by the same step. If the method were perfect, you would have the old values again. You do not, and the difference tells you how large the error of going there and back is. Half of it is the error of going there, so subtract half.</p>
+<p>The correction can overshoot next to a sharp edge and produce values that did not exist before, such as negative smoke. So the last line keeps the result between the smallest and the largest of the four old values.</p>
+<details><summary>Listing 3. Carry</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the carrying step"><code id="flCode-carry">// Read a quantity between grid points, as a mix of the four nearest values.
+function look(q, nx, ny, x, y) {
+  x = Math.max(0, Math.min(nx - 1.001, x)); y = Math.max(0, Math.min(ny - 1.001, y))
+  const i = Math.floor(x), j = Math.floor(y), a = x - i, b = y - j, c = i + j * nx
+  return (1 - b) * ((1 - a) * q[c] + a * q[c + 1]) + b * ((1 - a) * q[c + nx] + a * q[c + nx + 1])
+}
+
+// Move one quantity with the wind. side is 0 for cell centers, 1 for left sides, 2 for bottom sides.
+function carry(f, q, side, dt, U, V) {
+  const { nx, ny, kind, was, there } = f, k = dt / f.h
+  was.set(q); there.set(q)
+  const each = work =&gt; {
+    for (let j = 1; j &lt; ny - 1; j++) for (let i = 1; i &lt; nx; i++) {
+      const c = i + j * nx
+      if (kind[c] &lt; AIR || (side === 1 &amp;&amp; kind[c - 1] &lt; AIR) || (side === 2 &amp;&amp; kind[c - nx] &lt; AIR)) continue
+      const r = i &lt; nx - 1 ? c + 1 : c          // the last column has no right-hand neighbor
+      const a = side === 1 ? U[c] : side === 2 ? (U[c] + U[r] + U[c - nx] + U[r - nx]) / 4 : (U[c] + U[r]) / 2
+      const b = side === 2 ? V[c] : side === 1 ? (V[c] + V[c - 1] + V[c + nx] + V[c + nx - 1]) / 4 : (V[c] + V[c + nx]) / 2
+      work(c, i, j, a * k, b * k)
+    }
+  }
+  // First guess: what was upstream a moment ago is here now.
+  each((c, i, j, a, b) =&gt; { there[c] = look(was, nx, ny, i - a, j - b) })
+  // Carry the guess back. It should return the old value. Half of the miss corrects the guess.
+  each((c, i, j, a, b) =&gt; {
+    const guess = there[c] + (was[c] - look(there, nx, ny, i + a, j + b)) / 2
+    const x = Math.max(0, Math.min(nx - 1.001, i - a)), y = Math.max(0, Math.min(ny - 1.001, j - b))
+    const d = Math.floor(x) + Math.floor(y) * nx, A = was[d], B = was[d + 1], C = was[d + nx], D = was[d + nx + 1]
+    q[c] = Math.max(Math.min(A, B, C, D), Math.min(Math.max(A, B, C, D), guess))
+  })
+}</code></pre></details>
+<p>The speeds are carried by the same function as the smoke. The only difference is the place at which each is stored, so the wind at that place is the average of its nearest stored values. The function is called with a copy of the wind from before the step, because the wind must not change while it is carrying itself.</p>
+<details><summary><span>The wind is 1 m/s, the cells are 1 cm wide and the time step is 0.025 s. From where does a cell get its new value?</span></summary><p>From 2.5 cells upwind. The value is half of that in the second cell and half of that in the third. The number 2.5 is the <a class="termLink" title="Glossary · Courant number" href="glossary-courant-number.html">Courant number</a>. Part III shows a method that fails when it is larger than one. This method does not fail, but it becomes less accurate, so the simulator keeps the number at 0.8 or less.</p></details>
+<h3>Push and rub</h3>
+<p>Two short steps follow. Warm air gets an upward push of g ΔT/T for each second. The program stores warmth as the difference from the surroundings, so a cold parcel has a negative warmth and is pushed down.</p>
+<p>In the hill experiment the surroundings themselves get warmer with height. A parcel that rises by one meter arrives among air that is warmer by the layering. Compared with its new neighbors, it has become colder by that amount. The first line of the loop does this.</p>
+<details><summary>Listing 4. Push</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the buoyancy step"><code id="flCode-push">// Warm air is pushed up. In layered air, rising brings a parcel among warmer neighbors.
+function push(f, dt) {
+  const { nx, ny, kind, v, warm } = f
+  if (!f.lift) return
+  for (let c = nx; c &lt; nx * (ny - 1); c++) if (kind[c] === AIR) {
+    if (f.layering) warm[c] -= dt * f.layering * (v[c] + v[c + nx]) / 2
+    if (kind[c - nx] === AIR) v[c] += dt * f.lift * (warm[c] + warm[c - nx]) / 2
+  }
+}</code></pre></details>
+<p>Viscosity compares each value with its four neighbors and moves it toward them.</p>
+<div class="eq">change = (ν Δt / h²) × (sum of the four neighbors − 4 × own value)</div>
+<p>Here h is the width of a cell. If the factor in front is larger than one quarter, the cell moves past the average of its neighbors and the error grows in every step. The program therefore divides the step into parts until the factor is at most 0.2.</p>
+<details><summary>Listing 5. Rub</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the viscosity step"><code id="flCode-rub">// Viscosity shares speed between neighbors. Warmth spreads in the same way.
+function rub(f, dt) {
+  if (!f.viscosity) return
+  const { nx, ny, h, kind, was } = f, parts = Math.ceil(dt * f.viscosity / (h * h) / .2), k = dt * f.viscosity / (h * h) / parts
+  const speed = (q, wall, back) =&gt; {            // back is the step to the other cell that shares the side
+    was.set(q)
+    const from = (c, d) =&gt; {
+      if (d &lt; 0 || d &gt;= nx * ny) return 0
+      const one = kind[d] &lt; AIR, two = kind[d - back] &lt; AIR
+      if (!one &amp;&amp; !two) return was[d] - was[c]
+      if (one &amp;&amp; two) return 2 * (wall[d] - was[c])   // the wall is only half a cell away
+      return was[d] - was[c]
+    }
+    for (let j = 1; j &lt; ny - 1; j++) for (let i = 1; i &lt; nx - 1; i++) {
+      const c = i + j * nx
+      if (kind[c] &gt;= AIR &amp;&amp; kind[c - back] &gt;= AIR) q[c] += k * (from(c, c - 1) + from(c, c + 1) + from(c, c - nx) + from(c, c + nx))
+    }
+  }
+  const heat = q =&gt; {
+    was.set(q)
+    const from = (c, d) =&gt; kind[d] === WALL ? 0 : (kind[d] === PLATE ? 2 : 1) * (was[d] - was[c])
+    for (let c = nx; c &lt; nx * (ny - 1); c++) if (kind[c] === AIR) q[c] += k * (from(c, c - 1) + from(c, c + 1) + from(c, c - nx) + from(c, c + nx))
+  }
+  for (let n = 0; n &lt; parts; n++) { speed(f.u, f.wallU, 1); speed(f.v, f.wallV, nx); if (f.lift) heat(f.warm) }
+}</code></pre></details>
+</section>
+<section id="pressure" data-name="Find the pressure"><h2>Find the pressure</h2>
+<p>After these steps the speeds obey Newton’s law without pressure, and they break the rule of continuity. In some cells more air enters than leaves. In others it is the reverse. In front of the post, for example, air runs into a wall and has nowhere to go.</p>
+<p>In nature the pressure in front of the post rises at once and pushes the air aside. We ask which pressure would do exactly that. For each cell, count what flows out through its four sides. The pressure in the cell changes each of these flows. High pressure pushes air out through every side that is not a wall.</p>
+<p>Let D be the net outflow, the sum of the speeds outward through the four sides. Let n be the number of sides that are open to other air. A little algebra gives the pressure that brings the outflow to zero, if the neighbors stay as they are.</p>
+<div class="eq">p = ( sum of the pressures of the open neighbors − D h/Δt ) / n</div>
+<p>But the neighbors do not stay as they are. Each of them needs a new pressure as well, and its value depends on ours. We have about ten thousand equations with ten thousand unknowns.</p>
+<p>The solution is patience. Go through all cells and give each the pressure it wants. Then go through them again. After every round the misfit is smaller, and it spreads out toward the walls and the exit, where it disappears. This method is called <strong>relaxation</strong>. Two tricks make it much faster.</p>
+<ul><li><strong>Go too far.</strong> If a cell wants to go from 2 to 3, move it to 3.9. The neighbors are about to move in the same direction, so the exaggeration is usually right. The factor 1.9 was found by trying. At 2 or above the calculation fails.</li><li><strong>Remember.</strong> The pressure changes little between two steps. Begin with the pressure from the last step and not with zero.</li></ul>
+<p>The laboratory shows a row of 41 cells between two closed ends. In each step, a fan takes air out of cell 14 and blows it into cell 28. The pressure has to rise at the second place and fall at the first, until the air between them is pushed back as fast as the fan moves it. Predict how many rounds you need without the first trick, and then turn it on.</p>
+<div class="lab pad" id="experiment-settle-the-pressure"><h3>Settle the pressure</h3><div class="grid2" id="flRelaxVars"></div><svg class="plot" id="flRelax" viewBox="0 0 620 340" role="img" aria-label="Pressure in a row of cells after the chosen number of rounds, with the exact answer"></svg><div class="valueBox" id="flRelaxRead" role="status"></div></div>
+<p>With a factor of 1, information moves by about one cell in each round, and the misfit fades very slowly. With 1.85, sixty rounds are enough. The best factor depends on the size of the grid.</p>
+<p>When the pressure is found, its differences are subtracted from the speeds. Pressure in this program is the real pressure divided by the density, so no density appears.</p>
+<details><summary>Listing 6. Pressure</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the pressure step"><code id="flCode-pressure">// Find the pressure that stops air from piling up, then let it push.
+function balance(f, dt) {
+  const { nx, ny, h, kind, u, v, p, there } = f, k = h / dt
+  const gas = c =&gt; kind[c] &gt;= AIR ? 1 : 0, cells = []
+  // Take the cells like the squares of a chessboard, one color first and then the other.
+  for (const color of [0, 1]) for (let c = nx; c &lt; nx * (ny - 1); c++) if (kind[c] === AIR &amp;&amp; (c % nx + Math.floor(c / nx)) % 2 === color) {
+    there[c] = k * (u[c + 1] - u[c] + v[c + nx] - v[c])   // net outflow
+    const W = gas(c - 1), E = gas(c + 1), S = gas(c - nx), N = gas(c + nx)
+    if (W + E + S + N) cells.push(c, W, E, S, N)
+  }
+  const list = Int32Array.from(cells)
+  for (let n = 0; n &lt; f.sweeps; n++) for (let m = 0; m &lt; list.length; m += 5) {
+    const c = list[m], W = list[m + 1], E = list[m + 2], S = list[m + 3], N = list[m + 4]
+    const wanted = (W * p[c - 1] + E * p[c + 1] + S * p[c - nx] + N * p[c + nx] - there[c]) / (W + E + S + N)
+    p[c] += 1.9 * (wanted - p[c])            // step a little past the wanted value, which settles sooner
+  }
+  for (let c = nx; c &lt; nx * (ny - 1); c++) if (kind[c] &gt;= AIR) {
+    if (c % nx &amp;&amp; kind[c - 1] &gt;= AIR) u[c] -= (p[c] - p[c - 1]) / k
+    if (kind[c - nx] &gt;= AIR) v[c] -= (p[c] - p[c - nx]) / k
+  }
+  f.leftover = 0
+  for (let m = 0; m &lt; list.length; m += 5) {
+    const c = list[m]
+    f.leftover = Math.max(f.leftover, Math.abs(u[c + 1] - u[c] + v[c + nx] - v[c]) / h)
+  }
+}</code></pre></details>
+<p>Forty rounds do not remove the misfit completely. The largest remainder is shown as <em>leak</em> under the picture. It is the share by which the air in the worst cell would shrink or grow in the time the wind needs to cross the height of the picture. Open the panel <strong>Detail, arrows and pressure correction</strong>, reduce the rounds to 2 and restart the round post. The leak grows, and the air arrives at the post without being warned.</p>
+<h3>One step of time</h3>
+<p>Now the parts are put together. The order matters. The carrying step should always use a wind that obeys continuity, so it comes first, right after the pressure step of the round before.</p>
+<details><summary>Listing 7. One step</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of one time step"><code id="flCode-step">function fastest(f) {
+  let m = 1e-6
+  for (let c = 0; c &lt; f.u.length; c++) m = Math.max(m, Math.abs(f.u[c]), Math.abs(f.v[c]))
+  return m
+}
+function step(f, dt) {
+  holdWalls(f)
+  const U = f.u.slice(), V = f.v.slice()        // the wind that does the carrying
+  carry(f, f.u, 1, dt, U, V); carry(f, f.v, 2, dt, U, V)
+  carry(f, f.smoke, 0, dt, U, V)
+  if (f.lift) carry(f, f.warm, 0, dt, U, V)
+  push(f, dt)
+  rub(f, dt)
+  holdWalls(f)
+  balance(f, dt)
+}</code></pre></details>
+<p>How long may a step be? The simulator finds the fastest air on the grid and chooses the time in which it crosses 0.8 of a cell. With cells of 1.6 cm and air at 1.4 m/s, a step is 0.009 s.</p>
+<details><summary><span>Why is the pressure solved for in every step, while speed, smoke and warmth are carried forward from the last step?</span></summary><p>Speed, smoke and warmth have equations that say how they change in time. For an incompressible flow there is no such equation for pressure. It has whatever value keeps the air from piling up at this moment. Part III calls such a quantity diagnostic.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/solver">Practice · Solving the flow on a grid</a></nav></section>
+<section id="screen" data-name="Put it on a screen"><h2>Put it on a screen</h2>
+<p>Everything so far works without a picture. The last two listings build a complete web page around it. The first one sets up a tunnel with a post. It marks the cells of the fan, the gliding floor and ceiling, the exit and the post, and it sets the viscosity from the Reynolds number.</p>
+<details><summary>Listing 8. The tunnel</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the wind tunnel"><code id="flCode-scene">// A wind tunnel, 2.4 m long and 1 m high, with a round post 0.15 m thick.
+function tunnel(up, reynolds) {
+  const ny = up + 2, nx = Math.round(2.4 * up) + 2, h = 1 / up, post = .15, wind = 1
+  const f = makeFluid(nx, ny, h)
+  f.viscosity = wind * post / reynolds
+  for (let j = 0; j &lt; ny; j++) for (let i = 0; i &lt; nx; i++) {
+    const c = i + j * nx, x = (i - .5) * h, y = (j - .5) * h
+    f.u[c] = wind
+    if (i === 0) {                                          // the fan
+      f.kind[c] = PLATE; f.wallU[c] = wind
+      f.smoke[c] = j % 6 &lt; 3 ? 1 : 0
+    } else if (j === 0 || j === ny - 1) {                   // floor and ceiling glide along with the wind
+      f.kind[c] = WALL; f.wallU[c] = wind
+    } else if (i === nx - 1) f.kind[c] = OPEN               // the way out
+    else if (Math.hypot(x - .5, y - .49) &lt; post / 2) f.kind[c] = WALL
+  }
+  return f
+}</code></pre></details>
+<p>The second one draws. A web page can contain a <strong>canvas</strong>, an area in which a program can set the color of every point. We make a small picture with one point for each cell and let the browser stretch it to full size, which also smooths it. The browser calls the function named frame about 60 times a second. Each time, the program takes two steps and draws.</p>
+<details><summary>Listing 9. The screen</summary><pre class="labTrace" tabindex="0" role="region" aria-label="Source of the drawing program"><code id="flCode-screen">const screen = document.querySelector('canvas'), pen = screen.getContext('2d')
+const f = tunnel(64, 150), small = document.createElement('canvas')
+small.width = f.nx; small.height = f.ny
+const ink = small.getContext('2d'), image = ink.createImageData(f.nx, f.ny)
+
+function draw() {
+  for (let j = 0; j &lt; f.ny; j++) for (let i = 0; i &lt; f.nx; i++) {
+    const c = i + j * f.nx, at = 4 * (i + (f.ny - 1 - j) * f.nx)   // the screen counts rows from the top
+    const shade = f.kind[c] === WALL ? 60 : 255 - 190 * f.smoke[c]
+    image.data[at] = image.data[at + 1] = image.data[at + 2] = shade
+    image.data[at + 3] = 255
+  }
+  ink.putImageData(image, 0, 0)
+  pen.drawImage(small, 0, 0, screen.width, screen.height)
+}
+
+// Drag to blow on the air.
+let last = null
+screen.onpointerup = screen.onpointerleave = () =&gt; { last = null }
+screen.onpointermove = e =&gt; {
+  if (!e.buttons) return
+  const box = screen.getBoundingClientRect()
+  const x = (e.clientX - box.left) / box.width * f.nx, y = (1 - (e.clientY - box.top) / box.height) * f.ny
+  if (last) for (let j = 1; j &lt; f.ny - 1; j++) for (let i = 2; i &lt; f.nx - 1; i++) {
+    const near = Math.exp(-((i - x) ** 2 + (j - y) ** 2) / 20), c = i + j * f.nx
+    f.u[c] += near * (x - last[0]) * .3; f.v[c] += near * (y - last[1]) * .3
+    f.smoke[c] = Math.min(1, f.smoke[c] + near)
+  }
+  last = [x, y]
+}
+
+function frame() {
+  for (let n = 0; n &lt; 2; n++) step(f, Math.min(.01, .8 * f.h / fastest(f)))
+  draw()
+  requestAnimationFrame(frame)
+}
+frame()</code></pre></details>
+<p>You can have all nine listings as one finished web page. It works without a connection.</p>
+<div class="lab pad" id="experiment-take-the-wind-tunnel-with-you"><h3>Take the wind tunnel with you</h3><button class="primary" id="flSave">Save wind-tunnel.html</button><div class="valueBox" id="flSaveRead" role="status">The file is made on your device from the listings above.</div></div>
+<p>Open the file in a browser to run it. Open the same file in a text editor to change it, save, and load the page again. Here are changes to begin with, from easy to hard.</p>
+<ol><li>In the line <code>const f = tunnel(64, 150)</code>, change 150 to 40, and then to 400.</li><li>In Listing 8, change <code>j % 6 &lt; 3</code> to <code>j % 12 &lt; 2</code> to get thin lines of smoke.</li><li>Replace the test for the post with <code>Math.abs(x - .5) &lt; .04 &amp;&amp; Math.abs(y - .49) &lt; .12</code>. What do you expect behind a flat plate?</li><li>Add a second post behind the first and find the distance at which it swings most.</li><li>Color the picture by spin. In the middle of four cells, spin is the change of v from left to right minus the change of u from bottom to top, both divided by h.</li></ol>
+<details><summary><span>You make the grid twice as fine in both directions. How much longer does the same second of simulated time take?</span></summary><p>About eight times as long, and in practice somewhat longer. There are four times as many cells, and each step may last only half as long, because the air must not cross more than 0.8 of a cell. The pressure also needs more rounds. In three dimensions the factor would be at least 16. This cost governs weather models too, as Part III explains.</p></details>
+</section>
+<section id="trust" data-name="Can you trust it?"><h2>Can you trust it?</h2>
+<p>A picture that swirls convincingly can still be wrong. Films use solvers like this one, and nobody checks them against measurements. Before we learn from a simulator, we should test it on problems whose answers are known.</p>
+<h3>Test 1. A box with a sliding lid</h3>
+<p>The standard test is a square box of air whose lid slides at a constant speed and drags the air around. Urmila Ghia, Kirti Ghia and C. T. Shin published very fine calculations of it in 1982, and hundreds of programs have been compared with their table. We ran our code at a Reynolds number of 100, with 64 by 64 cells, until the flow was steady. The table compares the horizontal speed along the middle of the box, as a fraction of the speed of the lid.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Comparison with the published values"><table><thead><tr><th>Height in the box</th><th>Published, 1982</th><th>This simulator</th></tr></thead><tbody><tr><td>0.977</td><td>0.841</td><td>0.844</td></tr><tr><td>0.852</td><td>0.232</td><td>0.233</td></tr><tr><td>0.617</td><td>−0.136</td><td>−0.139</td></tr><tr><td>0.453</td><td>−0.211</td><td>−0.210</td></tr><tr><td>0.281</td><td>−0.157</td><td>−0.156</td></tr><tr><td>0.102</td><td>−0.064</td><td>−0.064</td></tr></tbody></table></div>
+<p>The largest difference at the ten heights we compared is 0.003 of the speed of the lid.</p>
+<h3>Test 2. The rhythm of the wake</h3>
+<p>At a Reynolds number of 100, other calculations for a post in a very wide stream give a Strouhal number between 0.16 and 0.17. Our tunnel gives 0.18 with 64 rows. The post fills 15% of the tunnel, so the air has to hurry past it, and that raises the rhythm. With a post of 8% of the height, and 96 rows, the value falls to 0.16. At a Reynolds number of 30 the wake stays still, as it should.</p>
+<p>The drag is a weaker point. The published <a class="termLink" title="Glossary · Drag coefficient" href="glossary-drag-coefficient.html">drag coefficient</a> in a wide stream is about 1.3 to 1.5. The laboratory gives about 1.9 at 64 rows and 1.7 at 96. The narrow tunnel explains a part. The rest comes from the post itself, which is only about ten cells thick and has steps where it should be round.</p>
+<h3>What it leaves out</h3>
+<ul><li><strong>The third dimension.</strong> In two dimensions, small eddies merge into larger ones. In real turbulence, large ones break up. So the simulator cannot show the full ladder of eddies, and its pictures at high Reynolds numbers are too orderly.</li><li><strong>Small eddies.</strong> Anything smaller than a cell is lost. The mixing step adds some viscosity of its own. Above a Reynolds number of about 1,000 in the medium setting, turning the viscosity further down changes little.</li><li><strong>Sound and squeezing.</strong> The air cannot be compressed, so there are no sound waves and no shock waves.</li><li><strong>Water.</strong> No vapor condenses. A real plume over warm ground gets new energy when its cloud forms.</li><li><strong>The turning Earth.</strong> You may have missed a button for it. In a flat sheet of incompressible air it would change nothing you can see. The Coriolis push there can be balanced completely by pressure. It matters when air can also converge and rise, which is the subject of the next session.</li></ul>
+<details><summary><span>A friend uses the simulator to choose the best shape for a bicycle helmet. What do you tell them?</span></summary><p>The simulator shows how air separates behind a blunt shape and why a long tail helps. It cannot rank real helmets. A helmet is three-dimensional, its Reynolds number is near 100,000, and the simulator’s drag is off by tens of percent even for a round post. Use it to get ideas, and a wind tunnel to decide.</p></details>
+</section>
+<section id="rotation" data-name="Wind on a turning planet" data-group="Session 4 · The turning Earth"><h2>Wind on a turning planet</h2>
+<p>The simulator had everything except the turning of the Earth. This session adds it. You will need two results from Session 1. Air accelerates from high toward low pressure, and for a weather system 1,000 km wide the turning of the Earth is larger than most other effects.</p>
+<h3>Why moving air seems to turn</h3>
+<p>Imagine a merry-go-round that turns counterclockwise, like the Earth seen from above the North Pole. You stand at the center and roll a ball to a friend at the edge. Seen from the ground, the ball rolls straight. While it is on its way your friend moves to the left. Seen from the merry-go-round, the ball curves to the right and misses.</p>
+<p>We live on such a merry-go-round. A second effect helps. Air that moves east over the ground circles the axis of the Earth faster than the ground does, and is flung outward a little more strongly, which again pushes it to the right. The two together give a sideways acceleration for motion in any direction.</p>
+<div class="eq">Coriolis acceleration = f × speed</div>
+<div class="eq">f = 2Ω sin φ</div>
+<p>Ω is the turning rate of the Earth, 7.292 × 10⁻⁵ radians per second, and φ, the Greek letter phi, is the latitude. At 45° north, f is 1.03 × 10⁻⁴ per second. At the equator it is zero. South of the equator it is negative, and the acceleration points to the left.</p>
+<p>The Coriolis acceleration is always at right angles to the motion. It changes the direction of the wind and never its speed. It cannot start a wind.</p>
+<p>With no other force, air that has been set in motion would travel in circles. Predict whether faster air makes the circle in less time.</p>
+<div class="lab pad" id="experiment-motion-with-nothing-but-the-turn"><h3>Motion with nothing but the turn</h3><div class="grid2" id="flInertiaVars"></div><svg class="plot" id="flInertia" viewBox="0 0 620 330" role="img" aria-label="Circular path of a drifting object on the turning Earth"></svg><div class="valueBox" id="flInertiaRead" role="status"></div></div>
+<p>Fast air makes a larger circle in the same time. Buoys in the ocean draw such loops after a storm has passed.</p>
+<h3>The balance that rules the map</h3>
+<p>Put a parcel at rest where the pressure is lower in the north. At first it moves north. As it gains speed, the turn bends it to the right, toward the east. It keeps bending until the Coriolis acceleration points south and cancels the push of the pressure. Then the parcel moves due east at a steady speed, with low pressure on its left. This is the <strong><a class="termLink" title="Glossary · Geostrophic wind" href="glossary-geostrophic-wind.html">geostrophic wind</a></strong>.</p>
+<div class="eq">f V = (1/ρ) × (pressure change for each meter)</div>
+<p>So the wind blows <em>along</em> the lines of equal pressure, called <strong>isobars</strong>. Stand with your back to the wind in the northern hemisphere, and the low is on your left. Christophorus Buys Ballot published this rule in 1857. In the southern hemisphere the low is on your right.</p>
+<p>Work out an example. The pressure drops by 6 hPa over 500 km toward the north, at 45° north. The push is 600 / 500,000 / 1.2 = 0.001 m/s². Divide by f = 0.000103 to get 9.7 m/s toward the east. If the isobars are twice as close, the wind is twice as strong.</p>
+<p>Predict what happens to the direction when you move the same map to 45° south, and why the formula cannot be used at the equator.</p>
+<div class="lab pad" id="experiment-read-a-pressure-map"><h3>Read a pressure map</h3><div class="grid2" id="windVars"></div><svg class="plot" id="windMap" viewBox="0 0 560 245" role="img" aria-label="Isobars with east-west wind and northward pressure-gradient force"></svg><div id="windRead" role="status" class="valueBox"></div><p class="guide">Pressure drops toward the north. Density is 1.2 kg/m³. Move across the equator. Near zero latitude the assumed balance breaks down. The laboratory stops the estimate within 10° of the equator.</p></div>
+<p>High above the ground, meteorologists draw maps at a fixed pressure, such as 500 hPa, and show how high that pressure lies. A slope of this surface does the same job as a pressure difference, and the density drops out.</p>
+<div class="eq">f V = g × (height change for each meter)</div>
+<p>Real air never sits exactly in this balance. If it is disturbed, it swings around the geostrophic wind once in every inertial period, about 17 hours in the middle latitudes, while waves carry the difference away.</p>
+<h3>Around a curve</h3>
+<p>Air that circles a low is constantly turning, and turning needs an acceleration toward the center of V²/R, where R is the radius. Around a low, pressure pushes inward and the Coriolis acceleration pushes outward. A part of the pressure push must be left over to bend the path. So less is available to balance the Coriolis acceleration, and the wind is slower than the geostrophic value.</p>
+<div class="eq">(1/ρ) ∂p/∂r = f V + V² / R</div>
+<p>Around a high, the signs change. Pressure pushes outward, the Coriolis acceleration pushes inward and has to win. So the wind is faster than the geostrophic value for the same spacing of isobars. There is a limit. If the pressure slope near a high is too steep, no speed V solves the equation. This is why the centers of highs are broad and calm, while lows can have steep, windy centers.</p>
+<div class="lab pad" id="experiment-wind-on-a-curved-path"><h3>Wind on a curved path</h3><div class="bank" id="flCurvePick"></div><div class="grid2" id="flCurveVars"></div><svg class="plot" id="flCurve" viewBox="0 0 620 340" role="img" aria-label="Wind speed against pressure slope for straight and curved flow"></svg><div class="valueBox" id="flCurveRead" role="status"></div></div>
+<details><summary><span>A circular low has a geostrophic wind of 20 m/s, a radius of 500 km and f = 10⁻⁴ per second. Find the real wind.</span></summary><p>The pressure push is fV = 0.002 m/s². Solve V²/500,000 + 0.0001V = 0.002, or V² + 50V − 1,000 = 0. The positive answer is 15.3 m/s. Almost a quarter of the straight-line estimate is missing, without any friction.</p></details>
+<details><summary><span>You face the wind in Australia. Where is the low?</span></summary><p>In the southern hemisphere the low is on your right when your back is to the wind. You are facing the wind, so it is on your left.</p></details>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/balance">Practice · Balanced wind and rotation</a></nav></section>
+<section id="shear" data-name="Why the wind grows with height"><h2>Why the wind grows with height</h2>
+<p>Airliners from New York to London arrive earlier than those that go back. At their height, about 10 km, a strong west wind blows on most days. Why is it so much stronger than at the ground?</p>
+<p>Part I showed that a warm column of air is thicker than a cold one. Between the ground and the level of 500 hPa, the warm air in the south stands taller than the cold air in the north. So even if the pressure at the ground is the same everywhere, the 500 hPa surface slopes down toward the north. The higher you go, the steeper the slope, because more and more of the difference is stacked below you. A steeper slope means a stronger geostrophic wind.</p>
+<p>For the layer between the pressures p₁ below and p₂ above, the wind increases by this amount.</p>
+<div class="eq">increase = (R / f) × ln(p₁/p₂) × (temperature change for each meter, across the wind)</div>
+<p>This difference is called the <strong>thermal wind</strong>. It is not a wind that blows anywhere. It is the wind above minus the wind below. It follows the same rule as Buys Ballot’s, with cold air in place of low pressure. With the thermal wind at your back, the cold air is on your left in the northern hemisphere.</p>
+<p>Suppose the layer between 850 and 500 hPa becomes 6 K colder over 1,000 km toward the north, and f is 10⁻⁴. The increase is 287/0.0001 × ln(1.7) × 0.000006 = 9.1 m/s toward the east.</p>
+<div class="lab pad" id="experiment-stack-the-temperature-difference"><h3>Stack the temperature difference</h3><div class="grid2" id="flThermalVars"></div><svg class="plot" id="flThermal" viewBox="0 0 620 340" role="img" aria-label="West wind increasing with height up to the tropopause and decreasing above"></svg><div class="valueBox" id="flThermalRead" role="status"></div></div>
+<p>The wind increases up to the tropopause. Above it the temperature difference reverses, because the stratosphere is warmer over high latitudes in much of the year, and the wind weakens again. So the strongest wind lies just below the tropopause. This narrow band is the <strong>jet stream</strong>. It sits above the place where the ground temperature changes most, and it is strongest in winter, when that contrast is largest.</p>
+<p>A useful trick follows from the same formula. If the wind turns clockwise with height, a pattern called <strong>veering</strong>, the wind is bringing warmer air. If it turns counterclockwise, called <strong>backing</strong>, colder air is arriving. In the southern hemisphere it is the other way around. You can sometimes see it from the ground by watching clouds at two levels.</p>
+<details><summary><span>The wind at 1 km comes from the south and at 3 km from the west, in the northern hemisphere. Is warmer or colder air arriving?</span></summary><p>From south to west is clockwise, because the compass runs from south at 180° to west at 270°. The wind veers, so warmer air is arriving. Steady rain ahead of a warm front would fit.</p></details>
+</section>
+<section id="boundary" data-name="The air near the ground"><h2>The air near the ground</h2>
+<p>In the lowest kilometer, the ground slows the wind. This region is the <strong>boundary layer</strong>, a giant relative of the thin layer on a wing. Molecular viscosity would affect only a few meters. The rest is the work of turbulent eddies, which carry slow air up and fast air down.</p>
+<h3>Friction lets the wind cross the lines</h3>
+<p>A slower wind has a weaker Coriolis acceleration, but the push of the pressure is as strong as before. The balance is lost, and the wind turns toward low pressure until friction, Coriolis and pressure add up to zero. Over the sea the angle is usually 10° to 20°, and over rough land 30° or more.</p>
+<p>Take a simple friction that grows in proportion to the wind, with a rate r. Then the angle θ between wind and isobars follows from</p>
+<div class="eq">tan θ = r / f</div>
+<div class="eq">V = V<sub>g</sub> cos θ</div>
+<p>where V<sub>g</sub> is the geostrophic wind.</p>
+<div class="lab pad" id="experiment-three-forces-near-the-ground"><h3>Three forces near the ground</h3><div class="grid2" id="flDragVars"></div><svg class="plot" id="flDrag" viewBox="0 0 620 320" role="img" aria-label="Pressure, Coriolis and friction arrows in balance on a parcel of air"></svg><div class="valueBox" id="flDragRead" role="status"></div></div>
+<p>Now the question from the top of the page has an answer. The wind circles the low because of the turning Earth. Friction makes it leak inward near the ground. The inflow converges, the air rises, and clouds form. In a high, the air near the ground leaks outward, air sinks to replace it, and the sky clears. A low does not fill at once because the leak is slow and because air may leave even faster at the top.</p>
+<h3>How fast is it at the height of a roof?</h3>
+<p>Weather services measure wind at a height of 10 m. Closer to the ground it is weaker, and higher up it is stronger. When the layering of the air does not matter, the average wind grows with the <a class="termLink" title="Glossary · Logarithm" href="glossary-logarithm.html">logarithm</a> of the height.</p>
+<div class="eq">V(z) = (u<sub>*</sub> / 0.4) × ln(z / z₀)</div>
+<p>The <strong>roughness length</strong> z₀ describes the surface. It is about 0.0002 m for calm water, 0.03 m for short grass, 0.1 m for fields with hedges and 1 m for a town. The <strong>friction velocity</strong> u<sub>*</sub> measures the drag of the ground. It is the square root of the drag force on each square meter divided by the density.</p>
+<p>If you know the wind at one height, you do not need u<sub>*</sub>. Divide the formula for two heights and it cancels.</p>
+<div class="eq">V₂ / V₁ = ln(z₂/z₀) / ln(z₁/z₀)</div>
+<div class="lab pad" id="experiment-wind-at-another-height"><h3>Wind at another height</h3><div class="bank" id="flLogPick"></div><div class="grid2" id="flLogVars"></div><svg class="plot" id="flLog" viewBox="0 0 620 340" role="img" aria-label="Average wind against height over the chosen surface"></svg><div class="valueBox" id="flLogRead" role="status"></div></div>
+<p>The energy of the wind that crosses each square meter in a second is ½ρV³. A wind that is 1.3 times as fast carries 2.2 times the power. This is why wind turbines stand on tall towers.</p>
+<p>The formula fails when the air is strongly layered. On a clear night the lowest air cools and stops mixing. The wind at the ground dies down, while a few hundred meters up the air slides along freely and speeds up. After sunrise the mixing returns, and the wind at the ground becomes gusty within an hour or two.</p>
+<h3>Averages hide a transport</h3>
+<p>Eddies carry heat even when the average wind has no upward part. Suppose rising air is on average 0.5 K warmer than sinking air, and both move at 1 m/s. As much air goes up as down. Yet the upward stream carries more warmth than the downward stream brings back, and the net effect is a flow of heat. A model that knows only averages must estimate this transport from other quantities. You will see in Part III how that is done.</p>
+<details><summary><span>An airport reports 6 m/s at 10 m over short grass. What would you expect at 100 m in neutral air?</span></summary><p>With z₀ = 0.03 m, the ratio is ln(3,333) / ln(333) = 8.11 / 5.81 = 1.40. So about 8.4 m/s.</p></details>
+</section>
+<section id="spin" data-name="Spin that is not lost" data-group="Session 5 · Spin and waves"><h2>Spin that is not lost</h2>
+<p>You can now find the wind from the pressure at one moment. To see how a map changes, follow a quantity that the air carries with it for a long time. That quantity is spin.</p>
+<h3>Measure spin</h3>
+<p>Drop a small paddle wheel with a vertical axis into a flow. If it turns, the flow has <strong><a class="termLink" title="Glossary · Vorticity" href="glossary-vorticity.html">vorticity</a></strong>, written ζ and read <em>zeta</em>. For a rigid turntable, the vorticity is twice the rate of turning. In general it is</p>
+<div class="eq">ζ = ∂v/∂x − ∂u/∂y</div>
+<p>Counterclockwise spin is positive. A flow does not need to curve to have spin. In a straight river that is slower near the bank, the wheel turns too, because one side is pushed harder than the other. The spin view of the simulator shows this quantity for its upright sheet.</p>
+<p>A second measure, <strong>circulation</strong>, adds up the speed along a closed loop. It equals the total vorticity inside the loop.</p>
+<p>Air at rest on the turning Earth already spins, because the ground beneath it does. Its spin around the local vertical is exactly f. The sum ζ + f is the <strong>absolute vorticity</strong>.</p>
+<h3>The skater</h3>
+<p>A skater who pulls in the arms spins faster. A column of air does the same. If it is stretched taller, it must become thinner, because its volume stays the same, and it spins faster. For a layer of thickness h, with no friction and no heating,</p>
+<div class="eq">(ζ + f) / h stays the same for each column</div>
+<p>This ratio is the <strong>potential vorticity</strong>. It combines continuity with the law of motion. The derivation is short. Convergence at the rate c makes the absolute vorticity grow by the fraction c each second, because the spin is gathered into a smaller area. It makes the thickness grow by the same fraction. So the ratio does not change.</p>
+<p>At 45° north, start with ζ = 0 and stretch a column from 1,000 to 1,500 m. The absolute vorticity grows by half, from 1.03 to 1.55 × 10⁻⁴. The Earth’s part f is still 1.03, so ζ is now 0.52 × 10⁻⁴ per second, counterclockwise. Predict the result if the column is squashed to half its height.</p>
+<div class="lab pad" id="experiment-stretch-a-rotating-column"><h3>Stretch a rotating column</h3><div id="spinVars"></div><div id="spinRead" role="status" class="valueBox"></div><p class="guide">Start from rest relative to Earth at 45° N in a 1,000 m layer. Change thickness and destination latitude separately.</p></div>
+<p>This explains a pattern on many weather maps. West winds that cross the Rocky Mountains are squashed on the way up and stretched again on the way down. Stretching gives counterclockwise spin, so lows tend to form on the plains east of the mountains, for example in Colorado and Alberta.</p>
+<p>For the real, layered atmosphere there is a more general form named after Hans Ertel. It uses the distance between two surfaces of potential temperature in place of the thickness h. Heating and friction can change it, and clouds do so all the time.</p>
+<details><summary><span>A column moves from 45° north to 60° north without changing its thickness. Which way does it begin to turn?</span></summary><p>The absolute vorticity must stay the same. The Earth’s part f grows from 1.03 to 1.26 × 10⁻⁴. So ζ must fall to −0.23 × 10⁻⁴, which is clockwise.</p></details>
+<p class="caseHere"><a href="tornado-outbreak-december-2021.html"><b>Case study · The Tornado Outbreak of December 10–11, 2021</b> <span>How a wide, slow rotation became a violent tornado</span></a></p><nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/spin">Practice · Spin and waves</a><a href="tornado-outbreak-december-2021.html">Case · The Tornado Outbreak of December 10–11, 2021</a></nav></section>
+<section id="waves" data-name="Waves in the air"><h2>Waves in the air</h2>
+<p>Every wave needs something that pulls back a disturbance. The atmosphere has three such effects, and each makes its own kind of wave.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Three kinds of waves in the atmosphere"><table><thead><tr><th>Wave</th><th>What pulls back</th><th>Typical speed</th><th>Where you meet it</th></tr></thead><tbody><tr><td>Sound wave</td><td>Squeezed air expands</td><td>340 m/s</td><td>Hearing, thunder</td></tr><tr><td>Gravity wave</td><td>Heavy fluid sinks back</td><td>10 to 300 m/s</td><td>Sea waves, clouds behind mountains</td></tr><tr><td>Rossby wave</td><td>Spin changes with latitude</td><td>A few m/s, westward through the air</td><td>The bends of the jet stream</td></tr></tbody></table></div>
+<h3>Long waves on water</h3>
+<p>The simplest gravity wave runs on a layer of water much shallower than the wave is long. Let H be the depth, η (eta) the height of the bump and u the speed of the water. The slope of the surface pushes the water, and converging water raises the surface.</p>
+<div class="eq">∂u/∂t = −g ∂η/∂x</div>
+<div class="eq">∂η/∂t = −H ∂u/∂x</div>
+<p>Put the first into the rate of change of the second. The result says that the acceleration of η is gH times its curvature. That is the equation of a wave with speed c.</p>
+<div class="eq">c = √(g H)</div>
+<p>In the open ocean, 4,000 m deep, this gives 198 m/s, the speed of an airliner. A tsunami is such a wave, because it is hundreds of kilometers long. Predict what happens to its height as it slows down near the coast.</p>
+<div class="lab pad" id="experiment-send-a-long-wave-ashore"><h3>Send a long wave ashore</h3><div class="grid2" id="flSeaVars"></div><svg class="plot" id="flSea" viewBox="0 0 620 340" role="img" aria-label="Height of a long wave as the water becomes shallower"></svg><div class="valueBox" id="flSeaRead" role="status"></div><p class="note">The height follows Green’s law for a gentle slope without breaking. It does not predict how far a real tsunami runs inland. If officials order you to leave the coast, go at once.</p></div>
+<p>The wave slows, and the water behind catches up. The flow of energy, which is proportional to the speed times the square of the height, must stay the same. So the height grows as the depth falls, with the power one quarter.</p>
+<p>On the turning Earth, long gravity waves feel the Coriolis effect when they last longer than a few hours. The distance they travel before the turn stops them from spreading is √(gH)/f, the <strong>deformation radius</strong>. Disturbances wider than this settle into a balanced, turning wind. Narrower ones leave as waves.</p>
+<h3>The bends of the jet stream</h3>
+<p>On a map of the 500 hPa level, the west wind runs in long bends around the globe, usually four to six of them. They are Rossby waves, explained by Carl-Gustaf Rossby in 1939.</p>
+<p>Follow a column that is pushed north. The Earth’s spin f grows, so its own spin must become clockwise, as in the last question. Clockwise flow around the column pulls air from the north down on its east side and pushes air from the south up on its west side. On the west side, the air is carried north, and it develops the same clockwise spin. So the pattern moves west through the air. Meanwhile the west wind carries everything east.</p>
+<div class="eq">speed over the ground = U − β L² / (4π²)</div>
+<p>U is the average west wind, L the wavelength and β (beta) the increase of f for each meter north, about 1.6 × 10⁻¹¹ at 45°. Short waves move east with the wind. Very long ones stand still or move back west. Find the wavelength that stands still in a wind of 15 m/s.</p>
+<div class="lab pad" id="experiment-where-do-the-bends-go"><h3>Where do the bends go?</h3><div class="grid2" id="flRossbyVars"></div><svg class="plot" id="flRossby" viewBox="0 0 620 340" role="img" aria-label="Speed of a planetary wave over the ground against its wavelength"></svg><div class="valueBox" id="flRossbyRead" role="status"></div></div>
+<p>A wave that stands still keeps the same weather in the same place. Under a stationary northward bend, a <strong>ridge</strong>, it stays dry and warm for days or weeks. Under a southward bend, a <strong>trough</strong>, it stays cool and wet. Many heat waves and floods begin this way.</p>
+<details><summary>Where does the formula come from?</summary><p>Write f as f₀ + βy, where y is the distance north. In a layer of constant thickness, the absolute vorticity of a column does not change, so Dζ/Dt = −βv. In a west wind U, a small wave carries the pattern along, and the material derivative is ∂ζ/∂t + U ∂ζ/∂x. Try a northward wind v = cos(k(x − ct)) that does not depend on y. Then ζ = ∂v/∂x = −k sin(k(x − ct)). Put both in. The left side is −k² (U − c) cos(k(x − ct)), and the right side is −β cos(k(x − ct)). So k²(U − c) = β, and c = U − β/k². With k = 2π/L this is the formula above.</p></details>
+<details><summary><span>A map shows waves 4,000 km long in a west wind of 20 m/s. How far do they move in a day?</span></summary><p>βL²/(4π²) is 1.6 × 10⁻¹¹ × 1.6 × 10¹³ / 39.5 = 6.5 m/s. The waves move east at 13.5 m/s, which is about 1,170 km in a day. A place under a ridge today may be under a trough two days later.</p></details>
+<p class="caseHere"><a href="kamchatka-earthquake-2025.html"><b>Case study · The 2025 Kamchatka Earthquake</b> <span>How the depth of the ocean sets the arrival time</span></a></p><nav class="studyLinks" aria-label="Practice and explore"><a href="kamchatka-earthquake-2025.html">Case · The 2025 Kamchatka Earthquake</a></nav></section>
+<section id="systems" data-name="Weather systems of the middle latitudes" data-group="Session 6 · Weather systems"><h2>Weather systems of the middle latitudes</h2>
+<p>You have the tools now. Convergence makes air rise, balance sets the wind, temperature contrasts set the wind aloft, and stretching creates spin. This session puts them together into the systems you see in a forecast.</p>
+<h3>The big picture</h3>
+<p>The tropics receive more energy from the Sun than they send back to space, and the polar regions less. Air and ocean carry the difference.</p>
+<p>Near the equator, warm moist air rises in tall thunderstorms. It spreads toward the poles at a height of 10 to 15 km. The turning Earth bends it, so it cannot go all the way. It sinks near 30° north and south, where the great deserts are, and flows back near the ground as the <strong>trade winds</strong>. This loop is the <strong>Hadley circulation</strong>.</p>
+<p>Beyond 30° a simple loop does not work. There the contrast between warm and cold air is sharp, the west wind grows with height, and the flow breaks up into large eddies. These eddies are the highs and lows of the middle latitudes. They take warm air toward the poles and cold air toward the equator, side by side.</p>
+<p>In summer the continents become warmer than the oceans. The rising air over land draws in moist air from the sea. In southern Asia this change of the wind with the season is the <strong>monsoon</strong>, on which the food of more than a billion people depends.</p>
+<h3>The life of a low</h3>
+<ol><li><strong>A front.</strong> Warm and cold air lie side by side. The jet stream blows above.</li><li><strong>A wave.</strong> A trough aloft approaches. Ahead of it, air spreads out at the height of the jet, the column below loses mass, and the pressure at the ground begins to fall.</li><li><strong>Growth.</strong> The young low turns counterclockwise. East of it, warm air moves north and rises over the cold air. This is a <strong>warm front</strong>, with wide, steady rain. West of it, cold air pushes south under the warm air. This is a <strong>cold front</strong>, with a narrow band of showers, a sharp change of wind and clearing skies behind.</li><li><strong>Feeding.</strong> Warm air rises and cold air sinks. The center of mass of the air moves down, and the energy that is released drives the wind. The upper trough stays to the west of the surface low, and each strengthens the other.</li><li><strong>Old age.</strong> The cold air catches up with the warm air and lifts it off the ground. This is an <strong>occlusion</strong>. The low is now cold throughout, it stands straight up, and friction wears it down.</li></ol>
+<p>The whole life takes about three to seven days. The growth in step 4 is called <strong>baroclinic instability</strong>. Jule Charney and Eric Eady explained it independently in the 1940s, using the equations of this lesson.</p>
+<h3>Where the air rises near a jet</h3>
+<p>Air that enters a fast stretch of the jet has to speed up. The push for that comes from a small wind component across the isobars, toward low pressure. In the northern hemisphere, with a jet toward the east, this is toward the north. The extra air leaves the south side of the entrance, so there the air aloft spreads out and air rises from below. At the exit the air slows down, the component points south, and air spreads out on the north side.</p>
+<p>Test your picture of all this. For each situation, decide whether the air rises or sinks at the marked place.</p>
+<div class="lab pad" id="experiment-up-or-down"><h3>Up or down?</h3><p id="flAskAsk"></p><div class="bank" id="flAskPick"></div><div class="valueBox" id="flAskRead" role="status"></div><button class="secondary" id="flAskNext">Next situation</button></div>
+<h3>Diagnose a map by hand</h3>
+<p>Draw north at the top. At 45° north the 500 hPa surface falls from 5,700 to 5,580 m over 600 km toward the north. At 850 hPa the fall over the same distance is 48 m. A station below reports thickening cloud, falling pressure and a wind that turns from east to southeast. Estimate the two winds, the temperature contrast of the layer and a likely weather system. Say what you would check next.</p>
+<details><summary><span>Compare the winds and the temperatures.</span></summary><p>With f = 1.03 × 10⁻⁴, the winds are 9.81 × 120 / 600,000 / f = 19.0 m/s and 7.6 m/s, both toward the east. The layer becomes 72 m thinner over 600 km. From Part I, its thickness is 287 T ln(1.7)/9.81 = 15.5 m for each kelvin. So the air is 4.6 K colder over 600 km, or 7.7 K over 1,000 km. An approaching warm front fits the cloud and the wind. Check temperatures and <a class="termLink" title="Glossary · Dew point" href="glossary-dew-point.html">dew points</a> at several stations around, and the pattern aloft.</p></details>
+<details><summary><span>Why might the surface wind point in a different direction from both?</span></summary><p>Friction turns it toward low pressure. The pressure pattern at the ground can also differ from the patterns above. Hills and coasts bend the wind too.</p></details>
+<p class="caseHere"><a href="tornado-outbreak-december-2021.html"><b>Case study · The Tornado Outbreak of December 10–11, 2021</b> <span>How a trough and a low drew Gulf air to Kentucky in December</span></a></p><p class="caseHere"><a href="tornado-outbreak-november-2025.html"><b>Case study · Tornado Outbreak of November 7, 2025</b> <span>How a deepening low drew warm air from the north</span></a></p><nav class="studyLinks" aria-label="Practice and explore"><a href="tests.html#practice/flows/systems">Practice · Weather systems and storms</a><a href="tornado-outbreak-december-2021.html">Case · The Tornado Outbreak of December 10–11, 2021</a><a href="tornado-outbreak-november-2025.html">Case · Tornado Outbreak of November 7, 2025</a></nav></section>
+<section id="tropical" data-name="Hurricanes"><h2>Hurricanes</h2>
+<p>A low of the middle latitudes lives on the contrast between warm and cold air. A <strong>tropical cyclone</strong>, called a hurricane in the Atlantic and a typhoon in the western Pacific, needs no contrast. It lives on warm sea water.</p>
+<p>Follow the energy. Wind over a warm sea evaporates water. The moist air spirals inward near the surface and rises in a ring of thunderstorms around the center, the <strong>eyewall</strong>. There the vapor condenses and warms the air. The warm column is light, so the pressure at its base falls. Lower pressure means stronger wind, and stronger wind evaporates more water. The loop closes.</p>
+<p>Several conditions must be met before the loop can start.</p>
+<ul><li>Sea water of about 26.5 °C or more, to a depth of tens of meters. A thin warm layer is soon stirred up and cooled by the storm itself.</li><li>A disturbance that already exists. The storm does not begin from calm air.</li><li>Moist air up to a height of about 5 km, so that dry air does not weaken the thunderstorms.</li><li>Enough turning. Within about 5° of the equator, f is so small that hurricanes are very rare.</li><li>Little change of wind with height. A strong change blows the warm column away from the center.</li></ul>
+<p>For the winds near the center, the turning of the Earth matters little, and the pressure push balances the curve alone. A common formula for the pressure at the distance r from the center, published by Greg Holland in 1980, is</p>
+<div class="eq">p(r) = p<sub>center</sub> + Δp × exp(−(R/r)<sup>B</sup>)</div>
+<p>Δp is the deficit at the center, R the radius of the strongest wind, and B a number near 1.5 that sets the sharpness. Put its slope into the balance on a curved path, and you get the wind at every distance. Before you try, guess whether a storm with twice the pressure deficit has twice the wind.</p>
+<div class="lab pad" id="experiment-wind-in-a-hurricane"><h3>Wind in a hurricane</h3><div class="grid2" id="flStormVars"></div><svg class="plot" id="flStorm" viewBox="0 0 620 340" role="img" aria-label="Wind speed against distance from the center of a hurricane"></svg><div class="valueBox" id="flStormRead" role="status"></div></div>
+<p>The strongest wind grows with the square root of the deficit. In the center there is almost no wind. Air sinks gently in the <strong>eye</strong>, and the sky can clear. People who leave their shelter during this calm are caught by the second half of the storm, which blows from the opposite direction.</p>
+<p>Wind is not the deadliest part. The storm pushes sea water ahead of it. On a shallow coast this <strong>storm surge</strong> can raise the sea by several meters. Heavy rain floods valleys far inland. When the storm reaches land it loses its supply of water vapor and weakens within a day or two.</p>
+<details><summary><span>A forecaster says that a storm “will strengthen because the sea is 29 °C.” What else would you ask?</span></summary><p>How deep is the warm layer? How much does the wind change between 1 and 10 km? Is there dry air nearby? Is the storm about to cross land or its own cold wake? Warm water is needed, but it is not enough.</p></details>
+</section>
+<section id="storms" data-name="Thunderstorms and tornadoes"><h2>Thunderstorms and tornadoes</h2>
+<p>A thunderstorm needs three things. Moisture near the ground, a steep fall of temperature with height, and something that lifts the first air. Part I explains the first two. This section adds the wind.</p>
+<h3>One cell</h3>
+<p>In weak wind, a storm destroys itself. The first half hour is all updraft. Then rain and hail grow heavy and fall through the same column, dragging air down. Below the cloud some of the rain evaporates and chills the air. The cold air hits the ground and spreads out, as in the cold pool of the simulator. It cuts off the supply of warm air, and after about an hour the storm is over.</p>
+<h3>Storms that last</h3>
+<p>If the wind changes strongly with height, the storm leans over. The rain falls beside the updraft and not into it. The gust front lifts new warm air on one side, where a new cell grows. Such storms form lines hundreds of kilometers long that can last all night.</p>
+<p>The most dangerous kind is the <strong>supercell</strong>, a single storm whose updraft turns. Its spin comes from the change of wind with height. Imagine a roller of air lying on its side, turned by the faster wind above. The updraft lifts the middle of the roller and stands it on end. The spin is then around a vertical axis. The rising air stretches it, and you know from the skater what follows.</p>
+<h3>Tornadoes</h3>
+<p>About a quarter of supercells or fewer produce a tornado. The spin aloft does not simply reach down. Near the ground, air in the cool outflow of the storm acquires spin of its own. If this air is not too cold, the updraft can lift and stretch it. A column 1 km wide that shrinks to 100 m turns 100 times as fast.</p>
+<p>Suppose the air has a vorticity of 0.01 per second in a circle of 1 km across. The circulation, vorticity times area, is 0.01 × π × 500² = 7,850 m²/s. Shrink the circle to 50 m radius and keep the circulation. The wind around it is 7,850 / (2π × 50) = 25 m/s. Starting with a vorticity three times as large gives 75 m/s, which is enough to destroy a wooden house.</p>
+<details><summary><span>Why can forecasters say that tornadoes are likely in a region today, but not which town will be hit?</span></summary><p>The ingredients, such as moisture, layering and the change of wind with height, are spread over hundreds of kilometers, and balloons and models can measure them. The tornado itself depends on details of a few hundred meters near the ground, such as the temperature of one storm’s outflow. Those are not measured. <a class="termLink" title="Glossary · Radar" href="glossary-radar.html">Radar</a> can see the rotation when it has begun, which gives a warning of minutes.</p></details>
+<p class="caseHere"><a href="tornado-outbreak-december-2021.html"><b>Case study · The Tornado Outbreak of December 10–11, 2021</b> <span>How changing wind let one storm turn and last for eleven hours</span></a></p><p class="caseHere"><a href="tornado-outbreak-november-2025.html"><b>Case study · Tornado Outbreak of November 7, 2025</b> <span>How heat, moisture and changing wind made long-lived storms</span></a></p><nav class="studyLinks" aria-label="Practice and explore"><a href="tornado-outbreak-december-2021.html">Case · The Tornado Outbreak of December 10–11, 2021</a><a href="tornado-outbreak-november-2025.html">Case · Tornado Outbreak of November 7, 2025</a><a href="topics.html#weather-balloon">Try · Lift a parcel of air</a></nav></section>
+<section id="local" data-name="Winds with an address"><h2>Winds with an address</h2>
+<p>Many places have a wind of their own. Most come from a temperature difference over a few kilometers, and the turning of the Earth has little time to act.</p>
+<p><strong>Sea breeze.</strong> On a sunny day the land warms by many degrees and the sea by almost none. The warm air over land expands upward, a little air flows out toward the sea at the top, and the pressure over land falls slightly. Near the ground, cool sea air moves in. Its front is a cold pool. With 5 K of difference and a depth of 500 m, √(g′d) is 9 m/s, and half of it is 4.5 m/s. That is a typical sea breeze. At night the land cools below the sea and a weaker breeze blows out.</p>
+<p><strong>Valley and slope winds.</strong> Slopes in the sun warm the air next to them. It is warmer than the air at the same height over the middle of the valley, so it rises along the slope. After sunset the slopes cool, and cold air drains down and collects at the bottom. This is why frost strikes gardens in hollows first.</p>
+<p><strong>Winds from cold heights.</strong> Air that is chilled on a high ice sheet or plateau can pour down with great force. On the coast of Antarctica such <strong>katabatic</strong> winds blow at 20 m/s or more for much of the year.</p>
+<p><strong>Gap winds.</strong> If cold air collects on one side of a mountain range, it streams through every gap toward the low pressure on the other side.</p>
+<p><strong>Foehn.</strong> Air that comes down behind a mountain is often warm and dry. <a href="atmospheric-physics.html#ridge">Part I</a> follows the heat.</p>
+<p>Before you move the sliders, guess how much faster the sea breeze becomes when the temperature difference doubles.</p>
+<div class="lab pad" id="experiment-the-front-of-the-sea-breeze"><h3>The front of the sea breeze</h3><div class="grid2" id="flBreezeVars"></div><div class="valueBox" id="flBreezeRead" role="status"></div></div>
+<details><summary><span>A town lies 40 km inland. The sea breeze starts at the coast at 11:00 with a front that moves at 4 m/s. When does the town cool down?</span></summary><p>40,000 / 4 = 10,000 s, which is 2 hours and 47 minutes. The front arrives at about 13:50, if nothing slows it. Winds from the land can hold it back or stop it.</p></details>
+</section>
+<section id="jet" data-name="Laboratory · A jet and a front"><h2>Laboratory · A jet and a front</h2>
+<p>Two calculations show how small departures from balance make weather. Both use the northern hemisphere.</p>
+<h3>Small speeds, large effects</h3>
+<p>On a map with constant f, the geostrophic wind neither converges nor diverges. You can check this from its definition. The two terms ∂u/∂x and ∂v/∂y contain the same mixed derivative of the pressure with opposite signs. So all rising motion on such a map comes from the part of the wind that is <em>not</em> geostrophic. That part may be only 2 or 3 m/s in a jet of 50 m/s, and yet it decides where it rains.</p>
+<p>Its size follows from the acceleration of the air. In an eastward jet that gets faster toward the east,</p>
+<div class="eq">eastward acceleration = f × (northward part that is out of balance)</div>
+<p>Air that enters a jet at 30 m/s and leaves its fastest part at 60 m/s, 1,500 km farther on, spends about 1,500,000 / 45 = 33,000 s on the way. It accelerates at 30 / 33,000 = 0.0009 m/s². With f = 0.0001, the unbalanced part is 9 m/s toward the north. Strong jets have strong effects.</p>
+<h3>How a front becomes sharp</h3>
+<p>Take a wind that squeezes the air from west and east and lets it escape to the north and south.</p>
+<div class="eq">u = −a x &emsp; v = a y</div>
+<p>The temperature rises evenly toward the east at first. Every piece of air keeps its temperature. A piece that starts at x₀ is at x₀ exp(−at) after the time t, so all distances from west to east shrink by the same factor. The same change of temperature is squeezed into a shorter distance, and the <a class="termLink" title="Glossary · Gradient" href="glossary-gradient.html">gradient</a> grows as exp(at). A front can sharpen from hundreds of kilometers to tens in a day or two, without any heating or cooling.</p>
+<div class="lab pad" id="experiment-check-each-balance"><h3>Check each balance</h3><div id="motionExam"></div></div>
+<details><summary><span>When does a small unbalanced wind matter more than a large balanced one?</span></summary><p>When you ask about rising air. The balanced wind only carries air around and does not make it converge. For the question “from which direction does the wind blow?”, the large part decides.</p></details>
+</section>
+<section id="column-test" data-name="A rising column with rising pressure"><h2>A rising column with rising pressure</h2>
+<p>Many people learn that rising air means falling pressure. Test this on an example.</p>
+<p>Around a broad low, inflow near the ground adds 18 kg of air to every square meter in an hour. The winds above export 12 kg in the same hour. Between the two layers, air rises. Ignore rain. Does the pressure at the ground fall? How much more export would it take to change your answer?</p>
+<details><summary><span>Draw a box around the whole column.</span></summary><p>The rising air moves mass from the lower part of the box to the upper part and changes nothing in the total. The column gains 18 − 12 = 6 kg per square meter. Its weight grows by 6 × 9.81 = 58.9 Pa, so the pressure rises by about 0.6 hPa in the hour. The export would have to grow by 6 kg to hold the pressure steady, and by more than that to lower it. A tall cloud with a strong updraft does not prove that a low is deepening.</p></details>
+</section>
+<section id="drill" data-name="Practice with numbers" data-group="Session 7 · Use it"><h2>Practice with numbers</h2>
+<p>These problems use ideas from the whole lesson. If one stops you, return to its section before you open the solution. Use f = 0.000103 per second at 45° and g = 9.81 m/s².</p>
+<div class="lab pad" id="experiment-ten-calculations"><h3>Ten calculations</h3><div id="flPractice"></div></div>
+<h3>Explain it aloud</h3>
+<p>Answer each of these in two or three sentences before opening it.</p>
+<details><summary><span>A child asks why the wind does not blow straight into the storm. What do you say?</span></summary><p>The storm does pull the air in. But the Earth turns under the air while it travels, and that makes it swing to the side until it runs around the storm. Near the ground, trees and houses slow it, and then a little of it does get in.</p></details>
+<details><summary><span>Why is there no simple formula for the weather?</span></summary><p>The wind carries itself along, so the unknown appears multiplied by itself in the equation. Small differences can grow, and eddies of all sizes affect each other. We can only calculate step by step, on a grid that misses the smallest eddies.</p></details>
+<details><summary><span>What does the pressure do in the simulator?</span></summary><p>It takes whatever value keeps air from piling up. It is not carried along with the wind. In every step the program searches for the one pattern of pressure that makes inflow equal outflow in every cell.</p></details>
+<details><summary><span>Two maps show the same spacing of isobars, one at 30° and one at 60°. Which has more wind?</span></summary><p>The one at 30°. The Coriolis parameter there is smaller, 0.73 against 1.26 × 10⁻⁴, so a faster wind is needed to balance the same push. In a straight flow the ratio is 1.7.</p></details>
+</section>
+<section id="transfer" data-name="Transfer problem · The evening ferry"><h2>Transfer problem · The evening ferry</h2>
+<p>A ferry crosses a strait at 60° north. Its captain may sail only while the average wind at sea is below 17 m/s. It is noon, and the next departure is at 18:00.</p>
+<p>A low lies to the west and is coming closer. Two weather stations stand 400 km apart on a line from west to east. At noon the western one reports 992 hPa and the eastern one 1,008 hPa. The pressure is falling by 2.0 hPa each hour in the west and by 0.5 hPa each hour in the east. The isobars curve around the low with a radius of about 500 km. The density is 1.25 kg/m³. Over the sea, the wind near the surface is about 70% of the wind above the friction layer. A harbor worker looks at the flag and says, “It is only 13 m/s, that is fine.” What do you advise?</p>
+<details><summary><span>Start with the direction and the straight-line estimate at noon.</span></summary><p>At 60° north f is 1.26 × 10⁻⁴. The drop is 1,600 Pa in 400 km, so the push is 1,600 / 400,000 / 1.25 = 0.0032 m/s². Without curvature the wind would be 0.0032 / 0.000126 = 25 m/s. The low is to the west and must be on the left of the wind, so the wind blows toward the north. It is a south wind.</p></details>
+<details><summary><span>Now include the curve and the sea surface.</span></summary><p>Solve V²/500,000 + 0.000126 V = 0.0032. The positive answer is 19.4 m/s. Near the surface 70% of it remains, about 13.6 m/s, turned a little toward the low. The harbor worker’s flag agrees with your calculation. That makes your method credible for the evening.</p></details>
+<details><summary><span>What about 18:00?</span></summary><p>The difference between the stations grows by 1.5 hPa each hour. After six hours it is 16 + 9 = 25 hPa. The push is 2,500 / 400,000 / 1.25 = 0.0050 m/s². With the curve, V is 27.6 m/s, and near the surface 19 m/s. That is above the limit.</p></details>
+<details><summary><span>So what do you advise?</span></summary><p>Do not plan on 18:00. The limit of 17 m/s at the surface corresponds to 24.3 m/s above, a push of 0.00425 m/s² and a difference of 21 hPa. That is reached after about three and a half hours, near 15:30. If the ferry can leave at 13:00 and the crossing takes less than two hours, it may arrive in time. Watch the two stations every hour, because the pressure may begin to fall faster. Gusts will be stronger than the average. The trap in this problem is to judge the evening by the flag at noon.</p></details>
+<p>Next comes <a href="weather-prediction.html">Part III</a>. There you put these equations on a grid that covers the whole Earth, feed it with observations, and find out how far ahead it can see.</p>
+</section>
+<section id="transfer-review" data-name="One last question"><h2>One last question</h2>
+<details><summary><span>Why might a fast wind fail to blow directly toward low pressure?</span></summary><p>On a rotating Earth the Coriolis effect can balance much of the pressure gradient force.</p></details>
+</section>
+<section id="sources" data-name="Sources and further study"><h2>Sources and further study</h2>
+<p>The maps, the ferry and the practice storms are invented. The laboratories solve the equations printed beside them with constant density unless they say otherwise.</p>
+<p><strong>The simulator.</strong> The staggered grid comes from Francis Harlow and J. Eddie Welch, <a href="https://doi.org/10.1063/1.1761178">Numerical calculation of time-dependent viscous incompressible flow</a>, 1965. The carrying step comes from Jos Stam, <a href="https://pages.cs.wisc.edu/~chaol/data/cs777/stam-stable_fluids.pdf">Stable Fluids</a>, 1999, and its correction from Andrew Selle and others, <a href="https://doi.org/10.1007/s10915-007-9166-4">An unconditionally stable MacCormack method</a>, 2008. The test values are from Ghia, Ghia and Shin, <a href="https://doi.org/10.1016/0021-9991(82)90058-4">High-Re solutions for incompressible flow</a>, 1982. The published values for the post are collected in a table of this <a href="https://arxiv.org/pdf/1901.08766">comparison of methods</a>. The code was written for this page and tested in December 2026.</p>
+<p><strong>The atmosphere.</strong> Roland Stull’s free textbook <a href="https://www.eoas.ubc.ca/books/Practical_Meteorology/">Practical Meteorology</a> covers every topic of Sessions 4 to 6 with worked examples. The <a href="https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/">MIT course on atmospheric dynamics</a> develops the equations and the theory of waves. NOAA’s <a href="https://www.noaa.gov/jetstream">JetStream</a> is an online school of weather with many pictures. The standard university textbook is James Holton and Gregory Hakim, <em>An Introduction to Dynamic Meteorology</em>.</p>
+<p>For safety, follow the warnings of your national weather service. Nothing on this page is a forecast.</p>
+</section>
+</article><nav class="caseLinks" aria-label="Case studies"><h2>See it at work</h2><ul><li><a href="kamchatka-earthquake-2025.html"><small>Case study · 29 to 30 July 2025 (UTC)</small><strong>The 2025 Kamchatka Earthquake</strong><span>Was it a mistake to warn a whole ocean of waves that were mostly a meter high?</span></a></li><li><a href="tornado-outbreak-december-2021.html"><small>Case study · 10 to 11 December 2021</small><strong>The Tornado Outbreak of December 10–11, 2021</strong><span>How could a December night feed one storm for eleven hours?</span></a></li><li><a href="tornado-outbreak-november-2025.html"><small>Case study · 7 November 2025</small><strong>Tornado Outbreak of November 7, 2025</strong><span>Why did the rating of one tornado rise from F2 to F4 after it was gone?</span></a></li></ul></nav><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="playNext" aria-label="Simulations"><b>Try it yourself</b> <a href="topics.html#climate-dial">A climate in one number</a> <a href="topics.html#weather-balloon">Lift a parcel of air</a></nav><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="next"><a href="weather-prediction.html" data-stop="forecast"><small>Next on this branch</small><strong>Meteorology and Fluid Dynamics III</strong><em>3 hr</em></a></li></ul><p><a href="atmospheric-physics.html">← Back to Meteorology and Fluid Dynamics I</a><a href="paths.html#life-and-earth">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/weather-path">Weather</a><a href="paths.html#path/climate-path">Climate Change</a><a href="paths.html#path/fluid-dynamics">Fluid Dynamics</a></div></nav><a class="testLink" href="tests.html#flows">Test your understanding · Meteorology and climate →</a><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-derivative.html">Derivative</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Derivative" aria-label="Derivative on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-coriolis.html">Coriolis effect</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Coriolis_force" aria-label="Coriolis effect on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-navier-stokes.html">Navier–Stokes equations</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations" aria-label="Navier–Stokes equations on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-jet-stream.html">Jet stream</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Jet_stream" aria-label="Jet stream on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-reynolds-number.html">Reynolds number</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Reynolds_number" aria-label="Reynolds number on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-wind-tunnel.html">Wind tunnel</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Wind_tunnel" aria-label="Wind tunnel on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-mach.html">Mach number</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Mach_number" aria-label="Mach number on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-laminar-flow.html">Laminar flow</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Laminar_flow" aria-label="Laminar flow on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-boundary-layer.html">Boundary layer</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Boundary_layer" aria-label="Boundary layer on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-potential-temperature.html">Potential temperature</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Potential_temperature" aria-label="Potential temperature on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-cfd.html">Computational fluid dynamics</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Computational_fluid_dynamics" aria-label="Computational fluid dynamics on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-courant-number.html">Courant number</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition" aria-label="Courant number on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-drag-coefficient.html">Drag coefficient</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Drag_coefficient" aria-label="Drag coefficient on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-geostrophic-wind.html">Geostrophic wind</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Geostrophic_wind" aria-label="Geostrophic wind on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-logarithm.html">Logarithm</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Logarithm" aria-label="Logarithm on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-vorticity.html">Vorticity</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Vorticity" aria-label="Vorticity on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-dew-point.html">Dew point</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Dew_point" aria-label="Dew point on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-radar.html">Radar</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Radar" aria-label="Radar on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-gradient.html">Gradient</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Gradient" aria-label="Gradient on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="climate-and-the-earth-system.html">Climate and the Earth System</a><a href="damage-assessment.html">Damage Assessment</a><a href="plate-tectonics.html">Plate Tectonics, Earthquakes and Geography</a><a href="calculus.html">The Essence of Calculus I</a><a href="calculus-ii.html">The Essence of Calculus II</a><a href="calculus-iii.html">The Essence of Calculus III</a><a href="analyzing-fractals.html">Analyzing Fractals</a><a href="atmospheric-physics.html">Meteorology and Fluid Dynamics I</a><a href="weather-prediction.html">Meteorology and Fluid Dynamics III</a><a href="vector-spaces.html">Vectors, Matrices and Hilbert Spaces</a><a href="learn-to-fly-i.html">Learn to Fly I</a><a href="learn-to-fly-ii.html">Learn to Fly II</a><a href="ordinary-differential-equations.html">Ordinary Differential Equations</a><a href="partial-differential-equations.html">Partial Differential Equations</a><a href="numerical-analysis.html">Numerical Analysis</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#atmosphere">Earth science</a><a href="lessons.html#engineering">Engineering</a><a href="lessons.html#physics">Physics and chemistry</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save lesson</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-23T07:46:55Z">23 December 2026 at 07:46:55 UTC</time>.<br>Created on <time datetime="2026-12-13">13 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

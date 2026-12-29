@@ -1,0 +1,96 @@
+# machine|Programs, memory and loops|loop|Step through the counting loop again|Prove that a loop of your own is right > compiler#invariant
+A program runs a = b and then b|1|interpret|1=The two assignments are believed to swap the values.
+Which statement about an assignment|1|explain|1=The sign = is read as a statement of equality.
+A memory cell holds the bit pattern|2|explain|1=The memory is believed to know what its patterns mean.
+How many binary digits does one|1|recall|2=The digits of a whole byte are counted.
+A register holds an unsigned byte|2|calculate|1=The sum is worked out without the carry that falls away.|Adding 255 in eight bits has the same effect as a small subtraction.
+A loop subtracts 2 from an unsigned|2|interpret|3=The limit of signed numbers is mistaken for the cause.
+Arithmetic wraps around in an unsigned|1|calculate|2=The full sum is expected, although a byte cannot hold it.
+A machine program adds the numbers|2|design|The addition comes before the test, so the loop runs once for n = 0.
+A program runs `t = a`, `a = b`|2|calculate|The new value of a is used although the old one is still needed.
+The hexadecimal number 2C is [[#44]]|1|calculate|The two hexadecimal digits are added instead of being given their places.
+# invariants|Loop invariants|invariant|Follow the invariant of the multiplication again|Find an invariant for a faster multiplication > compiler#cost
+What is a loop invariant?|2|recall|1=An invariant is taken for a variable that never changes.
+A proof shows that a certain statement|2|explain|2=A proof is believed to need the smallest number of rounds.
+A program multiplies a by b by|2|interpret|The starting value b is written where the falling counter belongs.
+A loop reads a list from the front.|3|design|The statement is checked for one round only and not tied to the variables.|Compare the sum before each round with the numbers already read.
+A loop finds the largest element|2|apply|Any true statement is accepted, although it does not help to prove the result.
+# assembly|Assembly and jumps|assembler|Number the words of the assembler program again|Lay out a loop with two exits > compiler#beyond
+Why do many assemblers read a program|2|explain|1=The second reading is taken for a spelling check.
+A relative jump at word 6 counts|2|calculate|1=The distance is counted from the jump itself.
+A jump at word 1 must reach word|2|calculate|1=The distance is counted from the jump itself.
+A 16-bit machine word starts with|2|interpret|1=Source and destination change places.
+An assembler numbers words from|1|calculate|The labels are counted as words of their own.
+Lay out the code for a choice with|2|design|The jump over the then part is forgotten, so both parts run.
+Machine words are numbered from|3|calculate|A backward distance is given without its sign.|The jump counts from the word after it.
+# syntax|Scanning and parsing|grammar|Build the tree for an expression again|Write an expression in postfix order > compiler#postfix
+A language reserves the keyword|2|apply|1=The keyword is recognized before the longest match is complete.
+What is a token?|1|recall|3=A comment is taken for a token, although a scanner usually drops it.
+What is the root of the syntax|1|interpret|1=The operation that is done first is placed at the top.
+Which operation is at the top of|1|interpret|1=The parentheses are ignored.
+Which statements about the tree|1|interpret|The top of the tree is taken for the first step of the calculation.
+The scanner cuts the text into|1|interpret|A keyword is taken for a name because it consists of letters.
+In the tree for `(1 + 2) * 3`,|1|interpret|The top of the tree is visited first.
+In postfix notation every operator|2|calculate|The operators are written in the order of the text and not after their operands.
+Turn (a + b) * c − d into postfix|3|calculate|The operators are applied from left to right, whatever their rank.
+A scanner accepts a number if it|3|apply|Only the first characters are followed, although the final state decides.|Follow the text one character at a time.
+A grammar has the single rule:|2|design|The grammar is changed so that only one pair of parentheses fits.
+# checking|Names and types|meaning|Check the names of a small program again|Design a clear error message > compiler#messages
+Why reject let a = a + 1 when a|2|explain|3=Using a name on both sides is believed to be the mistake.
+At which stage does the compiler|2|apply|A missing bracket is blamed on the scanner, although it reads only single tokens.
+In a language with fixed types,|1|interpret|The name of the variable is believed to decide its type.
+In a language with nested blocks,|2|interpret|A name inside a block is believed to change the variable of the same name outside.
+A compiler reports only “syntax|2|judge|A message is believed to be good because it uses the correct technical term.
+# generation|Generating code|target|Generate the code for a sum again|Give registers to values that are needed at once > compiler#registers
+A simple code generator leaves|2|explain|3=The order is believed to matter for printing and not for the register.
+Follow a program through the compiler.|1|recall|Names are checked before the tree exists.
+Which of these ends a basic block?|2|recall|3=Every single instruction is taken for a block of its own.
+Values a and b are both live at|2|explain|3=Both values are sent to memory, although a second register would do.
+A backward analysis computes the|3|explain|2=Names are believed to change during the analysis.
+What does the function x₃ = φ(x₁,|3|interpret|3=The function φ is taken for a comparison.
+After the program `a = 2`, `b =|3|calculate|A variable is counted as live where it is only written.|Start with the last line and go up. A value is live if it is read later before it is written again.
+In a stretch of code, a and b are|2|apply|Every variable is given a register of its own.
+# optimize|Optimization|optimization|Fold the constants of an expression again|Judge which rewriting of a loop is allowed > compiler#passes
+A program reads input from a sensor|2|explain|3=Overflow is given as the reason, although the value is simply unknown.
+What must every optimization keep?|1|explain|1=An optimization is believed to keep the length of the program.
+Replacing `6 * 7` with `42` before|1|recall|Folding constants is confused with deleting unused code.
+A compiler replaces `x * 0 + 2|2|apply|A product with zero is left in the program although its value is known.
+A compiler must keep what a program|3|judge|A rewriting that holds in mathematics is believed to hold for machine numbers and for calls.|Think of division by zero, of side effects and of rounding.
+A loop runs 1,000 times, and k|2|interpret|An expression is moved out of the loop although it changes in every round.
+# functions|Calls, frames and arrays|calls|Follow the stack of a recursive call again|Explain a stack overflow attack and its defenses > compiler#arrays
+What does a calling convention|2|recall|2=A rule for calls is confused with the layout of a source file.
+A calling convention says that|2|apply|1=The function is believed to restore every register.
+Why does every call of a recursive|2|explain|1=A function is believed to have one fixed place for its variables.
+An array starts at address 400,|1|calculate|2=The first element is counted as number 1.
+A program in a language without|3|explain|2=The harm is limited to a crash.
+A compiler places a random value|2|explain|1=The check is believed to notice wrong reading as well as writing.
+In a call that passes its arguments|2|recall|The caller is believed to make room for the variables of the function.
+An array a has 5 elements, counted|1|apply|The number of elements is taken for the last index.
+This program should find the largest|1|interpret|The limit in the condition is read as the number of elements.
+The function `f(n)` returns 1 if|2|calculate|Only the calls that return a result at once are counted.|Write down the chain of calls until n is 0.
+A table with 10 rows and 20 columns|2|calculate|The row number is multiplied by the number of rows and not by the length of a row.
+# memory|Heap memory|heap|Free the objects of the heap experiment again|Compare counting references with tracing them > compiler#heap
+Two objects point at each other,|2|apply|1=Every collector is believed to work by counting.
+A heap has 60 free bytes in pieces|2|interpret|1=Free memory in pieces is mistaken for memory that was never given back.
+Match each fault of memory management|1|recall|A leak and a use after free are exchanged.
+A mark-and-sweep collector starts|3|interpret|An object is believed to survive because something points at it, even if that object cannot be reached itself.
+An object is created with one reference.|1|calculate|An object is believed to be freed as soon as one name lets go of it.
+# linking|Linking|linking|Join the object files again|Read the relocation entries of a real file > rustc#objects
+Every file of a program compiles|1|interpret|2=An error of the linker is mistaken for one in the text of a single file.
+What does a relocation entry in|2|recall|1=The entry is taken for a note about files.
+Who does the work?|1|recall|Compiler and assembler are given the same task.
+A linker places the code of file|2|calculate|The address inside its own file is used without the place at which the file was put.
+# cost|Cost and testing|cost|Count the steps of the recursive program again|Test a compiler against a second one > compiler#trust
+A function computes Fibonacci numbers|3|calculate|3=Growth that multiplies at each step is confused with doubling when n doubles.
+A program compares every pair in|1|calculate|1=The number of pairs is believed to grow like the list.
+A compiler and an interpreter for|3|judge|3=A fault in only one of the two programs is chosen, although it would show as a difference.
+A run of 1,000 steps starts in|2|calculate|2=One run through the middle is believed to be all that halving gives.
+Random programs are compiled and|2|judge|1=The compiler is blamed, although the second program may be wrong.
+Repair a fault with method. Put|1|apply|The program is changed before the cause is known.
+A binary search in a sorted list|2|calculate|The number of steps is believed to be half the length of the list.
+A function should return the position|2|design|A test with ordinary values is believed to be enough.
+# kinds|Compilers and interpreters|kinds|Compare the three ways to run a program again|Follow a real compiler through its stages > rustc#route
+Match each way to run a program|2|recall|Every translation in advance is believed to run on every machine.
+An interpreter needs 5 ms for each|3|calculate|The time for compiling is forgotten.
+What speaks for an interpreter|2|judge|The faster result is believed to be the only thing that counts.
+A new language has no compiler|2|explain|The first compiler is believed to need a compiler for its own language from the start.

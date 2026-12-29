@@ -1,0 +1,75 @@
+# argument|Premises, implication and logical form|arrows|Go through the truth table of an implication again|Translate a legal rule into an implication and its contrapositive
+What is a premise?|1|recall|1=The premise is confused with the conclusion.
+What is the difference between an|1|recall|3=The two words are exchanged.
+When is “P implies Q” false?|1|recall|1=A false premise is believed to make the implication false.
+What is ¬(¬P) in classical logic?|1|recall|1=Two negations are believed to strengthen each other.
+What is the contrapositive of P|1|recall|1=The converse is taken for the contrapositive.
+From P and P implies Q,|1|apply|2=An implication is read as an equivalence.
+From “if it is divisible by|1|recall|1=Every step from one case to another is called induction.
+“If it rains, the street is|1|recall|Converse and contrapositive are confused.
+A formula with 3 letters has|1|calculate|The number of rows is taken to be 2 × 3.
+“If the lamp is on, then|2|interpret|A row with the lamp off is believed to refute the claim.
+Complete the truth table. Write T|1|calculate|The implication is called false whenever P is false.
+Start with “If n is divisible|2|apply|The negation is written as another implication.
+You know P ∨ Q and|2|apply|The more convenient part of a disjunction is simply assumed.
+# derivation|Derivations, axioms and soundness|builder|Build the identity proof line by line again|Show that a set of rules is sound
+What is a tautology?|1|recall|2=The word is linked with length or complexity.
+What is an axiom schema?|1|recall|3=A schema is confused with a list of results.
+What is a derivation?|1|recall|2=A semantic check by a table is confused with a formal proof.
+What does soundness promise?|1|recall|1=Soundness is confused with completeness.
+What is a lemma?|1|recall|3=An auxiliary result is believed not to need a full proof.
+What does it mean that a|1|recall|1=Consistent is believed to mean powerful.
+Which sign belongs to which idea?|2|recall|The sign for provability is confused with the sign for truth in all models.
+The schema A → (B →|2|apply|Only single letters are believed to be allowed in place of B.
+Derive P → P from the|3|apply|The goal is taken for an axiom because it looks obvious.|Start with the instance of S that ends in P → P.
+Turn on the formulas that are|2|interpret|Affirming the conclusion, ((P → Q) ∧ Q) → P, is believed to be valid.
+# quantifiers|Equality, quantifiers and counterexamples|quantifiers|Negate a few statements with quantifiers again|Negate the definition of a limit > realanalysis
+What refutes a universal statement about|1|recall|2=Not finding a proof is taken for a refutation.
+Which number shows that “every integer|1|apply|1=An example that agrees with the claim is chosen.
+Which equality law gives a =|1|recall|1=The names of the three laws are confused.
+a = b, and b is|1|recall|3=An equality is treated like an implication.
+What is the negation of “every|1|apply|1=The negation of “all” is believed to be “none.”
+How do you prove “there is|1|recall|1=All cases are checked where one example is enough.
+What settles the claim, one case|2|apply|The rules for proving and for refuting are exchanged.
+Which Lean type keeps an actual|3|recall|2=An existence statement in Prop is believed to hold a number that a program can use.
+Given a Lean witness k for|2|calculate|1=The new factor 3 is copied as the witness.
+The claim “n² + n +|2|calculate|A long run of confirmed cases is taken for a proof.
+Which statements about the integers are|2|judge|“For every x there is a y” is read as if one y served every x.
+Every even number from 4 to|1|explain|A majority of cases is believed to decide.
+# induction|Induction and arithmetic|induction|Find the missing domino again|Prove a formula for a sum of squares > discrete#recurrences
+Why does the inductive step alone|1|explain|2=The step is believed to assume the claim for all numbers.
+With a + S(b) = S(a + b),|1|calculate|1=The successor is moved to the wrong side and one is lost.
+How is 3 written with S|1|recall|3=One S too few is written.
+What may you assume in the|1|recall|2=The next case, which is the goal, is assumed.
+A proof has a good step|2|explain|1=The step alone is believed to prove every case.
+Prove a claim for every natural|1|recall|The step is carried out for one chosen number and not for an arbitrary one.
+With a + S(b) = S(a + b) and|1|calculate|Each S is counted once, and the zeros are counted as well.
+One line of this ladder of|1|interpret|A further step is added, although the first domino is missing.
+A recursive traversal changes an accumulator|3|explain|1=The special starting value is believed to make the proof easier.
+In the step for 1 +|2|calculate|The last term 2k − 1 is added a second time.
+Prove by induction that 1 +|2|explain|The formula for k + 1 is written down as the start of its own proof.
+Addition satisfies a + 0 =|2|apply|0 + n = n is believed to be one of the two defining rules.
+This argument claims that in every|3|judge|The base case or the assumption is blamed, although the step fails only from 1 to 2.|Try the step with exactly two horses.
+# strategy|Choosing and checking a proof|strategy|Match claims with plans of proof again|Find a second proof for a theorem you know
+You want to prove “if n²|2|judge|3=The converse is proved in place of the claim.
+What must a proof by cases|1|recall|1=Exactly two cases are believed to be required.
+In the proof about √2, what|1|recall|1=The claim itself is assumed.
+Which plan of proof fits each|2|apply|One example is believed to prove a claim about all numbers.
+Prove that √2 is irrational. Put|2|explain|The condition of lowest terms is not used, so no contradiction appears.
+This “proof” that 1 = 2|2|judge|An allowed step is blamed, and the division by zero is overlooked.
+To adapt the proof about √2|2|apply|The number 9 is cancelled completely.
+Prove that the product of two|1|explain|The same letter is used for both numbers, which proves only the case m = n.
+“Theorem: If n² is a multiple|2|judge|A few confirming examples are taken for a proof.
+# lean|Proofs in Lean|leanstart|Replay the first Lean file again|Write and check a small library of lemmas
+What does Lean establish by checking|2|explain|1=A well-formed statement is believed to be a proved one.
+At a goal R, what happens|2|apply|2=The goal is believed to be solved as soon as a function fits.
+Which Lean command reports the axioms|2|recall|2=`#check` shows the statement and not its axioms.
+A belt carries at most 80|2|judge|1=A second proof of the same fact is believed to add the missing one.
+Match each goal or hypothesis in|2|recall|A disjunction is believed to need proofs of both parts.
+Addition on `Nat` is defined by|3|apply|Every true equation is believed to follow from computation.
+In Lean 4, `h : a|2|recall|An equation is applied like an implication.
+A function copies each entry of|1|calculate|The whole list is believed to be appended to itself, which gives the same length but another order.
+An inductive proposition has the rules|2|apply|The rule is believed to be usable from any number.
+A theorem has been proved from|2|apply|A theorem with the sign + is believed to be about numbers only.
+A Lean proof stops with an|2|apply|A file without red errors is taken for a finished proof even if it contains `sorry`.
+What do you have to trust|3|judge|Every program that took part in finding the proof is believed to need trust.

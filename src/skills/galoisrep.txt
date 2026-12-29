@@ -1,0 +1,22 @@
+# artin|Permutations and Frobenius elements|permutations|Turn a permutation of roots into a trace again|Find the character of a representation of S₄ from root counts
+The three roots of an irreducible cubic|1|calculate|1=The fixed vector (1, 1, 1) is not removed from the count.
+A polynomial of degree 5 has whole coefficients|2|interpret|3=The number of fixed roots is not compared with the number of roots modulo p.
+Why do the traces at almost all primes|3|explain|2=A single trace is believed to determine a matrix.
+A cubic has Galois group S₃. Match|1|calculate|The number of roots itself is taken for the trace.
+A cubic polynomial has Galois group S₃. The|2|calculate|Each number of roots is believed to be equally frequent.
+A polynomial of degree 4 has|2|calculate|The three double exchanges are left out.|Count permutations by their fixed points.
+Modulo 5 the polynomial x³ −|2|calculate|The value −1 is not changed to a remainder, so a root is missed.
+# curves|Elliptic curves|curve|Get a trace from a count of points again|Compare the representations modulo two different primes
+The Tate module of an elliptic curve|1|recall|2=Points of infinite order are confused with torsion points.
+An elliptic curve over ℚ with good reduction at 7|1|calculate|1=The number of points is given and not the trace.
+An elliptic curve over ℚ has a rational point of order 5|2|apply|Hasse’s bound is believed to leave only one multiple of 5.
+An elliptic curve over ℚ has a rational point of order 3|3|judge|The trace and not the number of points is tested for divisibility by 3.
+An elliptic curve has good reduction|3|calculate|The trace over the larger field is taken to be 2².|Frobenius over the larger field is the square.
+The points P of a complex|1|calculate|Only one direction of the torus is counted, which gives 9.
+A family of representations of one|3|explain|The matrices themselves are believed to be equal.
+# forms|Representations of modular forms|forms|Read trace and determinant from a form again|Explain the congruence of Δ modulo 23
+For primes p ≠ 23, the number of roots|2|recall|2=The form is believed to have half-integral weight, as theta series of one variable do.
+Why does one pass to limits of traces|3|explain|1=ℓ-adic traces are believed to be whole numbers in every case.
+Prove that τ(p) ≡ 1 + p¹¹ modulo 691|3|explain|The constant term is not examined.
+The form Δ of weight 12|2|calculate|The exponent 12, the weight itself, is used.
+An eigenform of weight 6 with|1|calculate|3⁶ is given, with the weight as exponent.

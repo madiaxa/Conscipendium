@@ -1,0 +1,12 @@
+# idea|Letters made of time
+A telegraph wire can do only one thing: carry a current or not. How do you send a letter through it? You use time. A short signal is a <em>dot</em>, a long one a <em>dash</em>. E is a single dot, T a single dash, A is dot dash. This is <strong>Morse code</strong>, developed for the American telegraph from the late 1830s on by Samuel Morse and Alfred Vail.
+The code is cleverly unequal. Frequent letters get short signals. Vail is said to have counted the types in a printer’s shop to find out which letters are used most. A century later information theory showed why this saves time.
+Silence matters just as much. Between the signals of one letter there is a pause of one dot, between letters three and between words seven.
+# example|A worked example
+SOS is three short, three long and three short signals, sent without the usual gaps between letters. A dash is three times as long as a dot.
+# try|Write in Morse
+Type a word. Predict which takes longer to send, TEE or QUIZ.
+LAB
+# check|A distinction to remember
+Morse code is not made of two signs alone. The lengths of the silences also carry information.
+? You receive dot dot dot dash without pauses that you could trust. Which messages are possible?|V, but also EEET, IA, ST and others. Without the pauses the code cannot be read with certainty.

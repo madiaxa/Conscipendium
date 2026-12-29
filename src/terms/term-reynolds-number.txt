@@ -1,0 +1,13 @@
+# idea|Honey and water, whales and bacteria
+Stir honey and stop. The honey stops at once. Stir water and stop. The water goes on turning. In honey, friction rules. In water, it is momentum. But the liquid is not everything. For a bacterium, water is as thick as honey is for you. Size and speed matter as well.
+One number sums it up, the <strong>Reynolds number</strong>. Multiply density, speed and size, and divide by the viscosity, the stickiness of the fluid:
+= Re = density × speed × size / viscosity
+A small value means that friction smooths out every disturbance. A large one means that disturbances grow into eddies. The number has no unit. This brings its best use: two flows of the same shape with the same Reynolds number look alike, whatever their size. So engineers can test small models. Osborne Reynolds showed the change from smooth to turbulent flow in 1883 with a thread of dye in a glass pipe.
+# example|A worked example
+For water in a pipe 0.02 m wide at 0.05 m per second, with a viscosity over density of 0.000001 m² per second, it is 0.05 × 0.02 / 0.000001 = 1,000. The flow is smooth. At 0.5 m per second it is 10,000, and the flow is turbulent.
+# try|From a bacterium to a whale
+Predict how many powers of ten lie between the smallest and the largest swimmer.
+LAB
+# check|A distinction to remember
+It has no unit, so a small model and a large ship can be compared. The flow looks alike when the numbers match. The value at which flow becomes turbulent is not universal. About 2,300 applies to round pipes and not to wings.
+? A model ship is one tenth as long as the real one and is tested in the same water. How fast must it move for an equal Reynolds number?|Ten times as fast, which is rarely possible. Engineers match other quantities, such as the waves, and correct the friction by calculation.

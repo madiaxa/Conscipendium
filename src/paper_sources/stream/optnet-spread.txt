@@ -1,0 +1,31 @@
+# Can one expert warn another?
+## Summary   /   Did not hold up
+When one task suddenly reverses, should the whole output layer learn faster? Sharing an error signal raised early accuracy on a second, also reversed task by 2.60 percentage points over local adaptation. The effect varied widely. Only eight of twelve runs improved and even the shared model averaged just 33.51% correct.
+## From a chemical signal to a learning rule
+A synapse can be active while another signal changes how much that activity alters its strength [1]. Diffusion across simulated networks [2] and learned control of plasticity [3] precede this test. We isolate the value of a warning from an adjacent specialist while holding its predictions and past updates fixed at the start of the comparison. There is no simulated tissue, physical distance or learned release mechanism here.
+Each task has a row of 20 weights. Both add a third shared row to their prediction. For task j, after each labeled case, move its trace m by one fifth of the distance to the absolute probability error. The idle trace stays fixed. Before the next case, mix the two traces. All active connections use the same gain when s = ½.
+|u = (1 - s) m[j] + s m[1-j]       gain = 1 + 4 max(0, u - 0.35)
+|specialist rate = 0.18 gain       shared rate = 0.4 specialist rate
+A high gain amplifies the ordinary supervised gradient. An idle specialist receives no gradient. Its trace can still affect the other specialist for many steps.
+## A warning before the switch
+Draw two independent triples uniformly from the cube [−1, 1]³. For difference (x,y,z), predict the sign of x+y−z or x−y+z according to a supplied task ID. In each of two slots a cue perfectly identifies the real reading among three distractors. Hide the background stamp. Normalize the difference plus six winning rectified features as in the companion study Putting the pieces together.
+Train on 800 alternating clean cases from zero. Invert task 0 for twelve more examples. All 812 updates use rate 0.18 and maintain traces. Clone the resulting network for each comparison.
+---
+# What did the warning buy?
+## Procedure and controls
+Score task 1 immediately before each of 48 fresh updates. Either invert its rule too or leave it alone. Keep both rules matched across arms within each condition. Use paired logistic gradients, identical copies, no anchoring, replay or loss discounting. The local arm sets s to zero. The fixed arms ignore the traces. A hindsight control uses the broadcast arm’s mean rate for that seed and condition throughout the 48 steps.
+|                           Both change         Only task 0 changes
+|Arm                     Correct % (SD)   Rate     Correct % (SD)   Rate
+|Layer broadcast          33.51 (7.87)   .419      98.96 (1.40)   .257
+|Local trace              30.90 (6.87)   .367      98.96 (1.40)   .180
+|Fixed                    5.03 (3.49)   .180      98.96 (1.40)   .180
+|Double                  23.78 (6.25)   .360      98.44 (1.80)   .360
+|Mean matched            31.25 (7.54)   .419      98.96 (1.40)   .257
+## Interpretation
+The primary comparison required a mean advantage of two points and nine strict wins on twelve paired seeds, 1000–1011. Broadcast minus local was +2.60 ± 4.18 points (sample SD), with two ties and two losses. Against the hindsight control the gain was +2.26 ± 2.87 with nine wins. Rates are nominal. Gradients evolve differently even when sums of rates agree.
+The warning stays high because task 0 stops receiving updates. A larger early step could explain the benefit. The shared weights also carry information between tasks in every arm. A useful follow-up would shuffle the warning times, decay idle traces and test delayed switches against a tuned schedule on fresh seeds. Equal performance would remove the reason to transmit error across the layer.
+## Reproduction and prior work
+~Run spread in optnet_trials.rs with optnet_stream.rs. All arms together took about 9 ms on one Apple silicon CPU run. See optnet-trials.csv and optnet_summary.py. Web, PubMed and arXiv checked 25 December 2026 for neuromodulation and plasticity.
+~[1] Frémaux & Gerstner, 2016. Three-factor learning rules. PubMed 26834568.
+~[2] Velez & Clune, 2017. Diffusion-based neuromodulation. arXiv 1705.07241.
+~[3] Miconi et al., 2020. Backpropamine. arXiv 2002.10585.

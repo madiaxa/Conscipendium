@@ -1,0 +1,34 @@
+# holomorphic|Complex differentiability|equations|Compare the two directions of approach again|Turn local conditions into a surface > riemannsurfaces
+Which function is differentiable at|2|judge|2=A formula with the conjugate is believed to be differentiable because it is smooth.
+u = x² − y²|2|calculate|1=The sign of one Cauchy–Riemann equation is changed.
+Which functions of z =|2|judge|The conjugate is accepted, because its two parts are smooth.
+The function (ax + 2y)|2|calculate|The conditions are used with equal signs in both equations.|u_x = v_y and u_y = −v_x must both hold.
+For f(z) = z³ the|2|calculate|The real and imaginary parts are differentiated one at a time.|Use the ordinary rules for z³.
+Which region cannot be mapped|3|judge|2=A slit is believed to spoil the mapping theorem.
+Match each map with what|2|apply|A map is judged by one boundary point only.
+# series|Power series and singularities|laurent|Sort the three kinds of trouble again|Continue a series beyond its disk > riemannsurfaces
+What is the radius of|2|calculate|3=The radius is believed to be infinite, because cos z has no singularity.
+What kind of singularity has|2|calculate|1=The zero of the numerator is not compared with that of the denominator.
+Match each function with its|2|interpret|The order of a pole is read from the denominator alone.
+Two holomorphic functions on a|2|judge|1=Agreement at points near 0 is believed to say something about 0 alone.
+In the region abs(z) >|2|calculate|The geometric series is used in the region where it diverges.|For abs(z) > 1 expand in powers of 1/z.
+The Taylor series of 1/(z²|2|calculate|Only real singular points are considered.|Measure the distance from the center to the nearest singular point.
+# cauchy|Cauchy’s theorem and formula|formula|Read the center from the rim again|Use the boundary values of harmonic functions > pdes#laplace
+What is ∫ z̄ dz|2|calculate|1=The conjugate is treated as a holomorphic function.
+f is holomorphic in the plane|2|explain|1=The hole at 0 is ignored.
+f is holomorphic on a|1|apply|2=The value is divided by the radius.
+f is holomorphic in the whole|3|apply|1=Polynomials are believed to avoid a disk.
+The integral of e^(2z)/z³ once|2|calculate|The factor 1/2! from the formula for the second derivative is left out.|The third power in the denominator belongs to the second derivative.
+The function sin z is|3|explain|Bounded on the real axis is taken for bounded on the plane.
+# residues|Residues|residues|Move the circle around the poles again|Sum a series with residues > zeta
+What is the integral of|2|calculate|1=The residue 1/(2i) is taken to be 1.
+The function (z + 1)/(z(z|2|calculate|The double pole is treated as a simple one.
+A function has poles with|2|apply|Every pole is believed to contribute, whether it lies inside or outside.
+The integral of 1/(x² + 4)|2|calculate|Both poles are counted, and their residues cancel.|Close the path in the upper half-plane. Only one of the poles 2i and −2i lies there.
+The integral of 1/(x² + 1)²|3|calculate|The pole of order two is evaluated without a derivative.|At i write the function as g(z)/(z − i)² and find g′(i).
+The integral of cos x/(x²|3|calculate|The exponential is replaced by the cosine before the path is closed.|Integrate e^(iz)/(z² + 1) and take the real part.
+# zeros|Counting zeros and values|argument|Count the turns around the marked value again|Count zeros in the critical strip > zeta
+A polynomial maps the unit|2|interpret|1=The number of turns is taken for the degree.
+The curve is the image|2|interpret|The turns around 0 are counted, not the turns around w.
+A nonconstant function is meromorphic|2|explain|3=A third period is believed to be necessary.
+The polynomial z⁷ + 5z³|3|calculate|The largest coefficient is compared without looking at its power.|On the circle abs(z) = 1 compare 5z³ with the rest.

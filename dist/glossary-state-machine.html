@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State machine · Conscipendium</title>
+<meta name="description" content="A state machine is a description of something that is always in exactly one of several states. Fixed rules say which event moves it from one state to another.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-state-machine.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-state-machine">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>State machine</h1><div class="timing" data-minutes="5" data-words="313">5 min read · 313 words</div>
+<p class="lead">A state machine is a description of something that is always in exactly one of several states. Fixed rules say which event moves it from one state to another.</p>
+</section>
+<article>
+<section id="idea" data-name="One thing at a time"><h2>One thing at a time</h2>
+<p>A traffic light is green, yellow or red. It is never two of them at once, and it does not jump from green to red. You can describe it completely with a small drawing: three circles for the <em>states</em> and arrows for the allowed changes, each labeled with the event that causes it. Such a description is a <strong>state machine</strong>.</p>
+<p>The drawing forces clear thinking. What happens when somebody pushes a locked door? If there is no arrow, nothing happens, and that is an answer too. Programmers use state machines for menus, characters in games, network connections and vending machines. Many errors come from situations that nobody had drawn, such as a phone that is ringing and turned off at the same time.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A door is open, closed or locked. Pushing a closed door opens it. Pushing a locked door changes nothing. No rule leads from open to locked, so somebody has to close the door first.</p>
+</section>
+<section id="try" data-name="Work the door"><h2>Work the door</h2>
+<p>Press the buttons and watch the marker. Predict what “Lock” does when the door is open.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The states exclude each other. If two of them can hold at once, such as being tired and being in the kitchen, they belong to two separate machines.</p>
+<details><summary><span>A character in a game can be standing, running or jumping, and also healthy or poisoned. Do you draw one machine with six states?</span></summary><p>Better two machines side by side, one with three states and one with two. They change independently. With a third property, one combined machine would double again.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="creating-a-video-game.html#screens">Creating a Video Game</a></li><li><a href="robotics.html#planner">Robotics and its Muse</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Finite-state_machine" aria-label="State machine on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

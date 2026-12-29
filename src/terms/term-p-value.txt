@@ -1,0 +1,12 @@
+# idea|Could it be luck?
+A friend claims to taste whether the milk or the tea was poured first. You serve eight cups, four of each kind, in random order. All eight are judged correctly. Impressive? First ask how often pure guessing would do as well. There are 70 ways to choose four cups of eight, and only one is fully right. So luck alone succeeds once in 70 times, or 1.4%.
+This number is a <strong>p-value</strong>: the chance of a result at least as striking as yours if nothing but luck were at work. A small one means that luck explains the result poorly. The test with the tea goes back to the statistician Ronald Fisher, who described it in 1935.
+What counts as small is a convention. Many fields use 5%. That is a habit and not a law of nature.
+# example|A worked example
+You toss a coin ten times and see nine heads. A fair coin gives nine or ten of the same side with probability 22 / 1,024 ≈ 0.021. That is the two-sided p-value. The result would be unusual for a fair coin.
+# try|Test a coin
+Predict how many heads in 20 tosses would make you doubt that a coin is fair.
+LAB
+# check|A distinction to remember
+A p-value is not the probability that chance is the explanation. It also says nothing about the size of an effect. If you test twenty harmless foods, one of them will often show a value below 0.05 by luck.
+? A study reports p = 0.03. A newspaper writes “97% certain that the drug works.” What is wrong?|The p-value assumes that the drug does nothing and asks how surprising the data would be. It does not give the chance that the drug works. For that you would also need to know how plausible it was before the study.

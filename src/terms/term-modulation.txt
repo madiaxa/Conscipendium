@@ -1,0 +1,11 @@
+# idea|A message riding on a wave
+You want to send a melody by radio. The melody consists of slow vibrations, a few hundred a second, and antennas for such slow waves would have to be hundreds of kilometers long. A fast wave travels easily, but a steady fast wave says nothing. It is like a hum that never changes.
+The solution is to let the fast wave carry the slow one. You change some property of the fast wave, the <em>carrier</em>, in step with the message. This is <strong>modulation</strong>. If you change its strength, you get AM, amplitude modulation. If you change its frequency, you get FM. Digital radio links often change the <em>phase</em>, the point at which the wave stands in its swing. The receiver watches the property and reads the message back. That step is called <em>demodulation</em>.
+# example|A worked example
+In frequency modulation a louder sound moves the carrier farther from its middle frequency. At 100 MHz the wave may swing between 99.925 and 100.075 MHz.
+# try|Write a message on a wave
+Predict how the picture looks when the message changes the strength, the frequency or the phase.
+LAB
+# check|A distinction to remember
+In music, modulation means a change of key, which is a different idea with the same name.
+? A lighthouse flashes in a pattern of its own. Is this modulation?|Yes, in its simplest form. The strength of the light is switched between two values, and the pattern tells sailors which lighthouse it is.

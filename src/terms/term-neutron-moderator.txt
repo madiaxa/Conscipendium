@@ -1,0 +1,11 @@
+# idea|Slow neutrons hit better
+A neutron that flies out of a split nucleus races at about 20,000 km/s. At this speed it usually rushes past the next uranium-235 nucleus or bounces off. A slow neutron is far more likely to be captured and to cause a split. So, against all intuition, slowing the neutrons keeps the chain reaction going.
+How do you slow something so small? Let it bump into things. A billiard ball that hits a wall comes back almost as fast. If it hits another ball, it can pass on all its speed. The best partner has the same mass. For a neutron that is hydrogen, and water is full of it. A material for this purpose is a <strong>moderator</strong>. Besides ordinary water, heavy water and graphite are used.
+# example|A worked example
+A neutron strikes a hydrogen nucleus of nearly the same mass and loses half its energy on average. About 18 such collisions take it from fission speed to the speed of warm matter.
+# try|Bump by bump
+Predict how many more collisions a neutron needs in graphite than in ordinary water.
+LAB
+# check|A distinction to remember
+A moderator does not slow the chain reaction. It usually makes the reaction possible. Control rods, which absorb neutrons, slow it.
+? Ordinary water slows neutrons best. Why do some reactors use expensive heavy water?|Ordinary hydrogen also swallows some neutrons. Heavy water swallows very few, so a reactor can run on natural uranium that has not been enriched.

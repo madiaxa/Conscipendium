@@ -1,0 +1,13 @@
+# idea|Covering a shape with smaller and smaller pieces
+How many small coins do you need to cover a line? Halve the size of the coins, and you need twice as many. For a square you need four times as many, because 4 = 2². For a solid block filled with small balls it is eight, 2³. The exponent is the dimension: 1, 2, 3.
+Now take a shape made by removing the middle third of a line, then the middle third of each remaining piece, and so on forever. Shrink the pieces that cover it to a third of their size. You need only twice as many, not three times. The exponent s must satisfy 3ˢ = 2, which gives s ≈ 0.63. The shape is more than scattered points and less than a line.
+The <strong>Hausdorff dimension</strong> makes this idea precise for every set. Cover the set with pieces of any small sizes, raise each diameter to the power s and add up. For large s the total can be made as close to zero as you like. For small s it grows without limit. The dimension is the value of s at which this changes.
+# example|A worked example
+A unit interval can be covered by n pieces of length 1/n. The sum n^(1−s) tends to zero above s = 1. Below 1, any cover with diameters at most δ has sum of diameters at least 1, hence s-cost at least δ^(s−1). That bound tends to infinity.
+# try|Find the exponent that balances
+The cover has pieces of a third of the size at each step. Predict at which s the total stays at 1 when the steps go on.
+LAB
+# check|A distinction to remember
+One clever cover shows only that the dimension is not larger than some value. To show that it is not smaller, you must prove that <em>no</em> fine cover can do better. That is usually the hard part.
+A dimension that is not a whole number is typical of fractals, but it is not required. The border of the Mandelbrot set has dimension 2 and is no solid area.
+? A coastline needs 2.4 times as many pieces when the pieces are half as long. Estimate its dimension.|Solve 2ˢ = 2.4. The exponent is log 2.4 / log 2 ≈ 1.26, between a smooth line and a surface.

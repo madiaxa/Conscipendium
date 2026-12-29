@@ -1,0 +1,39 @@
+# position|Position and paths|schedule|Give a point another timetable again|Describe the ride on a Ferris wheel > curves#commission
+A point has x = 1 + 3t|1|calculate|1=The starting place is left out.
+Two paths cross at a point|2|explain|1=A crossing of drawn lines is taken for a meeting in time.
+A point moves as x = t² and y = 2t|1|calculate|t² is taken for 2t.
+A point moves as x = 2 + 3t|2|calculate|x is set to 0 and not y.
+Eliminating t from x = t²|2|interpret|1=The origin is believed to be missing, although t = 0 reaches it.
+For x = t + 1 and y = t²|2|calculate|The shift is given the wrong sign, as (x + 1)².
+Match each curve with the motion|1|recall|The cycloid is taken for a row of half circles.
+# circles|Circles and turning motion|circle|Send a point around the circle at another speed again|Leave the plane with a helix > curves#beyond
+What does x = cos 2t|2|interpret|1=The factor in the angle is taken for the radius.
+x = 3 cos t and y = 2 sin t|1|interpret|1=Every curve of sine and cosine is believed to be a circle.
+A point moves as x = 5 cos t|1|interpret|The start is placed at the top.
+A circle has the radius r|2|recall|The center is multiplied by the radius.
+A point runs around the circle|1|apply|π is taken for a full turn.
+The path x = cos t|1|interpret|3=The curve is believed to widen as it rises.
+A point climbs a helix|3|calculate|The two parts of the speed are added as numbers.
+A Ferris wheel has its center|3|design|The height is described as if the cabin started at the side.|Find the height at the start and after half a turn first.
+# velocity|Velocity and length|velocity|Watch the two parts of the velocity again|Measure a path that has no formula > curves#length
+A path has x′ = 3 and y′|1|calculate|1=The two parts are added with their signs.
+At one moment x′ = 0|2|interpret|2=A zero in one part is believed to destroy the tangent.
+At one moment x′ = 6|1|calculate|The two rates are added.
+For x = t² and y = t³|2|calculate|The quotient is turned upside down.
+You retrace a circular track|2|explain|2=Distance traveled is mistaken for displacement.
+A point follows this curve|1|interpret|The lowest point of the drawing is chosen.
+A point moves as x = 3t and y = 4t|1|calculate|The speed is given in place of the length.
+A path is measured with straight|3|design|Many more chords than necessary are used.
+# rolling|Rolling and swinging|cycloid|Roll the wheel and watch the light again|Design a curve with a chosen number of points > curves#gears
+A wheel rolls without slipping|3|explain|1=Every point of the wheel is believed to move like the hub.
+A wheel of radius 40|2|calculate|2=The number of circumferences is taken for the number of trips.
+When does the curve x = sin|2|explain|1=Different whole numbers are believed never to fit together.
+A wheel with a radius of 0.3|2|calculate|The light is believed to travel as far as the hub.
+A toothed wheel with 36|2|calculate|The numbers are divided, and the remainder is ignored.
+A point moves as x = sin(t + φ)|2|interpret|A phase of 90° is believed to turn the line by 90°.
+A point swings twice|2|design|The right side is believed to be touched once for every upward swing.
+# bezier|Bézier curves|bezier|Pull the handles of one curve again|Read a vector drawing > rendering#vectorpaths
+Two cubic Bézier pieces|2|explain|1=Equal spacing is mistaken for equal direction.
+Which statements about a cubic|2|recall|The curve is believed to pass through all four points.
+A quadratic Bézier curve has|2|calculate|The last step is left out, and Q is taken for the curve.
+Move the handle P₁|1|design|The handle is put where the curve should pass.

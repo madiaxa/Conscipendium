@@ -1,0 +1,13 @@
+# idea|Broken by a load that was not too heavy
+A part of a machine has carried its load a million times. Then it snaps, under the very same load. How can the millionth time be different from the first?
+Because the part remembers. At a scratch, a hole or a tiny flaw, the stress is higher than elsewhere, and with each cycle the metal there gives way by an unnoticeable amount. A crack opens. Each repetition drives it a little further, often by less than a thousandth of a millimeter. The rest of the metal still holds. One day too little is left, and it breaks at once. This is <strong>metal fatigue</strong>.
+Engineers test it by loading many samples until they break. The result is a curve that shows how many cycles a part survives at each stress. A small reduction in stress can multiply the life by ten.
+# example|A worked example
+Bend a paper clip once and it survives. Bend it back and forth twenty times and it snaps. An airplane cabin is stretched a little on every flight, so its age is counted in flights as well as in years.
+# try|Load it again and again
+Predict how the life changes if the stress is lowered by a fifth.
+LAB
+The curves are typical shapes with rounded numbers and not data for a certain alloy.
+# check|A distinction to remember
+Fatigue gives little outward warning. Cracks like to begin at holes, scratches and sharp corners, and smooth shapes delay them. Steel may last almost without limit under small enough loads. Aluminum keeps collecting damage.
+? The first jet airliner had almost square window openings, and later ones have rounded windows. What has this to do with fatigue?|Stress crowds at sharp corners, and cracks begin there. In 1954 investigators traced the loss of Comet airliners to fatigue cracks that began at openings in the cabin. Rounded shapes spread the stress.

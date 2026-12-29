@@ -1,0 +1,35 @@
+# relevance|Relevance|relevance|State the two parts of the test for relevance again|Argue a close case under Rule 403 from both sides
+A federal court asks whether an item of evidence is relevant. Which standard applies?|1|recall|1=Relevance is confused with sufficiency.
+A judge weighs a photograph under Rule 403. When may the judge exclude it?|2|explain|2=The two sides of the balance are thought to have equal weight.
+A man is charged with having a gun after a felony conviction. He offers to admit that he has such a conviction. The prosecutor wants the jury to hear that it was for a violent assault. Argue whether a federal court should allow the details.|3|judge|Unfair prejudice is thought to mean any harm to a party.
+One item is proper against one defendant and improper against another. On request the judge must give the jury a [[limiting]] instruction.|2|apply|Evidence is thought to be good for every purpose once it is admitted.
+# character|Character|character|Find the purpose in three character problems again|Compare a victim’s character in federal and California court
+In a civil suit over a car crash, the plaintiff offers a neighbor’s opinion that the defendant is a reckless driver, to show recklessness on that day. What result in federal court?|2|apply|1=A proper form is thought to cure a forbidden purpose.
+A defendant is charged with assault in federal court. Sort the evidence by whether the prosecution may offer it first, before the defense has offered any character evidence.|2|apply|All evidence that makes the defendant look bad is thought to be character evidence.
+A defendant charged with selling stolen phones says that the phones seemed honest. The prosecutor offers two earlier sales of stolen goods from the same supplier. What is the best ground for admission in federal court?|3|judge|2=Other acts are thought to come in because they show character.
+Which of these describe a habit for the purposes of evidence? Choose all that apply.|2|explain|A general trait is thought to be a habit.
+# policy|Policy exclusions|policy|Read the table of forbidden and allowed purposes again|Change the purpose of one item in the experiment
+After a customer trips on a mat, a shop removes it. The customer sues for negligence. The shop admits that it owned and controlled the floor. The customer offers the removal to show control. What result in federal court?|2|apply|1=An allowed purpose is thought to be open even when nobody disputes it.
+Right after a fall and before any claim, a shop owner tells the injured person: “I will pay your doctor. I should have fixed that light.” Which part may prove liability in federal court?|3|apply|3=The rule on medical offers is thought to protect every statement made with them.
+Match each item with a purpose for which federal rules allow it.|2|recall|Each policy rule is thought to keep the item out for every purpose.
+# witnesses|Questioning witnesses|witnesses|Reread the section on direct and cross-examination|Compare two ways to help a witness who forgets
+A witness on direct examination forgets a date. The lawyer shows the witness a diary page, and the witness then remembers. What may the other side do in federal court?|1|recall|1=Anything used to refresh memory is thought to be offered as evidence.
+Sort these by whether a juror may testify about them after a verdict in federal court.|2|apply|Any unfairness in the jury room is thought to be open to proof.
+A witness says, “My brother told me that the gate was open.” The witness never saw the gate. The question was whether the gate was open. Which objection, apart from hearsay, fits best?|2|apply|1=Every faulty question is thought to be leading.
+# impeachment|Impeachment|impeachment|Work through the three questions on convictions again|Decide which attacks may use a document
+A defendant on trial for robbery in federal court testifies. The prosecutor offers a four-year-old felony conviction for assault. What test applies?|3|apply|2=The ordinary balance is thought to protect an accused enough.
+In a federal trial a witness has a misdemeanor conviction for fraud from two years ago. What must the court do?|2|apply|1=Only felonies are thought to count for impeachment.
+A witness denies on cross-examination that they are engaged to the plaintiff. May the lawyer call the wedding planner in federal court?|3|judge|1=The limit on dishonest acts is thought to apply to every attack.
+In federal court, a conviction faces a much stricter test if more than [[#10]] years have passed since the conviction or the release, whichever is later.|2|recall|The limit is counted from the crime.
+# experts|Opinion evidence|experts|Go through the four conditions for an expert again|Test an opinion that rests on inadmissible reports
+Who must show what before an expert testifies in federal court?|2|explain|1=An expert is thought to be reliable until the opponent proves otherwise.
+Sort the opinions by whether an ordinary witness may give them.|2|apply|Ordinary witnesses are thought to be barred from every opinion.
+In a federal criminal trial an expert is asked about a driver whose car held hidden drugs. Which statement is barred?|3|apply|2=Any statement that bears on knowledge is thought to be barred.
+# documents|Documents and objects|documents|Compare proof of an event with proof of a writing’s content|Authenticate a message without its phone
+A tenant testifies, “I paid the rent on the first of May.” The landlord objects that a receipt exists. What result in federal court?|2|apply|1=The best evidence rule is thought to demand the strongest proof of every fact.
+What must a party show to authenticate a text message in federal court?|2|explain|2=One fixed form of proof is thought to be required.
+Match each federal rule with its effect.|1|recall|Every chart shown at trial is thought to be evidence.
+# california|California evidence|california|Reread the four steps for a California criminal case|Rule on one item in a civil and in a criminal case
+In a California civil trial a lawyer wants to ask a witness about a lie on a job application, only to show an untruthful character. There was no conviction. What result?|2|apply|1=The federal rule on dishonest acts is thought to apply. // 2=The provision is thought to reach civil cases.
+Which rules still limit evidence in a California criminal case after the truth-in-evidence provision? Choose all that apply.|3|judge|The provision is thought to remove every rule of exclusion.
+A California criminal defendant offers evidence that the alleged victim is a violent person. What may the prosecution now show about the defendant?|2|apply|1=Attacking a victim is thought to open the defendant’s whole character.

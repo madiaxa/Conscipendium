@@ -1,0 +1,35 @@
+# homology|Chains and homology|homology|Find the cycles and boundaries of a small complex again|Calculate the homology of a complex with torsion > algtopology#torsion
+Why does the boundary of a boundary vanish|2|explain|2=An empty boundary is confused with a boundary whose own boundary is zero.
+What does the group H₀ of a space|1|recall|1=H₀ is confused with H₁.
+A connected graph has 6 corners and 10|1|calculate|The number of corners is subtracted without adding 1 for the single piece.
+Four graphs are drawn. Which one|2|interpret|Edges are counted and not independent loops.
+The chain groups of a complex|2|calculate|The rank of the outgoing map is subtracted, and the rank of the incoming one is left out.|Every 0-chain is a cycle.
+A 1-cycle c is given in|2|explain|A cycle is believed to be zero as soon as it is closed.
+Two triangles abc and acd share the edge ac|1|apply|The shared edge is counted as part of the boundary.
+# maps|Torsion and maps|maps|Find the degree of a reflection again|Calculate the degree of a map between tori
+What is H₁ of the projective plane with coefficients|2|calculate|3=The torsion of the group over ℤ is carried over to ℚ.
+How are the fundamental group and H₁|1|recall|3=The commutative quotient is confused with the center.
+The antipodal map x ↦ −x on the sphere S²|2|calculate|1=The antipodal map is believed to be a rotation in every dimension.
+Why has every continuous vector field on S²|3|explain|2=The fundamental group is blamed, although it is trivial.
+The circle is wrapped around itself|1|calculate|The sign that stands for the direction is dropped.
+The matrix with rows (2, 1)|2|calculate|The trace, which belongs to H₁, is taken for the degree.
+# cells|Exact sequences and cells|cells|Write the boundary maps of a projective space again|Calculate the homology of a lens space
+In an exact sequence 0 → A → B → C|1|recall|1=Kernel and quotient are exchanged.
+Complex projective space ℂP² has one cell|2|apply|1=Homology is expected only in the lowest and the highest dimension.
+Match each closed surface with its first homology|2|calculate|The torsion of the Klein bottle is left out.
+In the exact sequence 0 →|2|calculate|The rule for sequences with three terms is used, so D is ignored.|Write the dimension of the image at each arrow.
+Real projective space ℝP³ has one|3|calculate|A cell in dimension 2 is believed to give a class in H₂ in every case.
+A cell complex has one cell|3|calculate|The letters are counted without their signs, which gives 3a + 2b.|Add up the exponents of each letter.
+# euler|The Euler characteristic|euler|Count the cells of a closed surface again|Find all surfaces that a given surface can cover
+What is the Euler characteristic of a closed orientable|1|calculate|1=The number of handles is doubled, and the 2 of the sphere is forgotten.
+A closed surface is a covering of degree 3|2|calculate|2=The degree is added and not multiplied.
+Which of these spaces have Euler characteristic 0|2|judge|The Möbius band is left out because it has a rim.
+A connected closed surface covers the|2|calculate|The genus is multiplied by the number of sheets.|Multiply the Euler characteristic and not the genus.
+A closed surface is made of|1|calculate|The three numbers are added without the minus sign for edges.
+# cohomology|Cohomology, products and duality|cohomology|Pull a cochain back along a map again|Tell two spaces with equal homology groups apart > algtopology#cup
+In which direction does a continuous map|1|recall|1=Cohomology is believed to follow the direction of the map.
+S² ∨ S¹ ∨ S¹ and the torus have the same|2|explain|3=Two spaces with equal homology groups are believed to differ in H².
+A closed connected oriented manifold of dimension 6|1|apply|1=The middle dimension is chosen.
+A closed simply connected 4-manifold has|2|calculate|The Euler characteristic is taken for b₂.|Which Betti numbers are fixed by the assumptions?
+The Klein bottle has H₁ =|3|apply|Homology and cohomology groups of the same degree are believed to be equal.|Torsion moves up by one degree.
+S² ∨ S⁴ and ℂP² have|3|explain|Equal homology groups are believed to make two spaces equivalent.

@@ -1,0 +1,11 @@
+# idea|Chords without a wobble
+Two strings that vibrate 200 and 300 times a second meet in step every hundredth of a second. The ear hears a calm, blended sound. If the second string is a little off, at 301, the two drift in and out of step, and the sound beats slowly. Pure intervals are those whose frequencies form a ratio of small whole numbers: 2 to 1 for the octave, 3 to 2 for the fifth, 5 to 4 for the major third. Tuning by such ratios is <strong>just intonation</strong>.
+Singers and string players drift toward these ratios by ear. A piano cannot, because each key has one fixed pitch for all chords. Its usual tuning makes every semitone equal. The fifths come out almost pure, but the major thirds are noticeably wide.
+# example|A worked example
+A chord with the frequencies 400, 500 and 600 Hz has the ratios 4 to 5 to 6. Many of the overtones of its notes fall exactly on each other, and the chord sounds smooth and still.
+# try|Count the beats
+A major third stands above 400 Hz. Predict how fast it beats when it is tuned as on a piano.
+LAB
+# check|A distinction to remember
+Such a tuning fits one key. If you build every chord purely, the same written note needs slightly different pitches in different chords, and a choir that follows them can drift away from its starting pitch. A piano cannot adjust while it plays.
+? Go up four pure fifths from C and down two octaves. You arrive at a third above C. Is it the pure third?|No. Four fifths give (3/2)⁴ / 4 = 81/64 ≈ 1.266, and the pure third is 5/4 = 1.25. The small gap is the <a href="glossary-syntonic-comma.html" class="termLink">syntonic comma</a>, and it is the reason why no fixed tuning can make everything pure.

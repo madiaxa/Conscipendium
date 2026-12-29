@@ -1,0 +1,14 @@
+# idea|You cannot unlearn
+Try to look at a word in your own language and see only shapes. You cannot. The meaning arrives before you can stop it. Knowledge works like this in general. Once you understand something, you cannot easily recall how it looked before you did. So you overestimate how much others understand. This is the <strong>curse of knowledge</strong>.
+Experts skip steps because the steps no longer feel like steps. They use words without noticing that these are technical words. When a listener looks puzzled, they repeat the same sentence more slowly.
+In a well-known experiment from 1990, Elizabeth Newton asked people to tap famous songs. The tappers expected about half of the listeners to recognize the song. Only about 1 in 40 did.
+<figure class="termFig"><svg viewBox="0 0 620 150" role="img" aria-label="Two bars: tappers expected 50 percent of songs to be recognized, and listeners recognized 2.5 percent"><text x="200" y="46" text-anchor="end" font-size="17" fill="var(--ink)">expected</text><rect x="214" y="24" width="370" height="34" rx="0" fill="var(--neg)"/><text x="570" y="47" text-anchor="end" font-size="17" fill="var(--paper)">50%</text><text x="200" y="106" text-anchor="end" font-size="17" fill="var(--ink)">recognized</text><rect x="214" y="84" width="18.5" height="34" rx="0" fill="var(--red)"/><text x="244" y="107" text-anchor="start" font-size="17" fill="var(--red)">2.5%</text></svg><figcaption>What the tappers expected and what happened.</figcaption></figure>
+# example|A worked example
+Tap the rhythm of a famous song on a table and ask a friend to name it. You hear the melody in your head. Your friend hears only knocks.
+In writing it looks like this. “Initialize the repo and push to origin” is a complete instruction for a programmer. A beginner meets three unknown words and does not even know that the sentence tells them to upload a folder.
+# try|Find the hidden step
+Each instruction was written by an expert. Decide what a newcomer is most likely to miss.
+LAB
+# check|A distinction to remember
+Being warned about it does not remove it. Give your text to someone new to the subject and watch where they stop.
+? You have written instructions and find them perfectly clear. What is this worth as evidence?|Very little, because you are the one person who does not need them. One trial with somebody new tells you more than ten readings of your own.

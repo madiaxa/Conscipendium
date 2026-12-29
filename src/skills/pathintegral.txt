@@ -1,0 +1,33 @@
+# paths|The sum over paths|slices|Cut the time into more slices again|Sum over whole fields > quantumfields#propagator
+In the path integral, how does|1|recall|1=The weights of statistical mechanics are carried over to real time.
+A propagator over the time|2|recall|1=The probabilities are joined and not the amplitudes.
+Put the steps of the derivation|2|recall|The energies are split before the time is cut into short slices.
+In a time slice of length ε,|2|explain|1=The paths are believed to be smooth, with a velocity at each moment.
+A particle goes from a source|1|calculate|The holes are added, which gives 5 ways.
+The paths that matter for a|2|calculate|The step is believed to shrink in proportion to the time.
+# classical|The classical limit|phases|Move the detour until the arrows cancel again|Derive the classical equations from the action > lagrangian
+Why do the paths near a classical|2|explain|1=Amplitudes of the classical path are believed to be larger in size.
+For a free particle, how does|2|calculate|1=The phase is believed to be linear in the size of the detour.
+Arrows stand for paths with|2|calculate|The arrows are believed to be opposite after a full turn.
+A free particle of mass m has|2|calculate|The action is taken for the phase without dividing by ħ.
+Every path contributes an arrow|3|explain|The ball is believed to try out the paths and to choose the best one.
+# quadratic|Exact propagators and windings|quadratic|Follow the oscillator beyond half a period again|Describe the flux as a connection > geometricphase#aharonovbohm
+For which systems does the|2|recall|3=A potential that vanishes far away is believed to make the paths simple.
+A harmonic oscillator moves|3|explain|1=The classical path is believed to have the least action always.
+Electrons pass on both sides|2|explain|2=Without a force nothing is believed to change.
+A free particle with the mass|2|calculate|The kinetic energy is given without multiplying it by the time.|Each half takes half the time. How fast is the sideways motion?
+A flux of one quarter of h/e|1|calculate|The flux is believed to change the size of the arrows.
+# imaginary|Imaginary time and heat|imaginary|Close the paths into loops again|Run a model of heat with random samples > statmech
+Which replacement turns the|2|recall|1=The factor −i is left out.
+In the path integral for the|2|recall|2=The trace is forgotten, which joins the ends of each path.
+Which statements belong to|2|apply|Cancellation is believed to happen in imaginary time as well.
+For a harmonic oscillator,|2|calculate|The lowest energy ½ħω is left out of the sum.
+For an oscillator in contact|2|calculate|The argument is taken to be ½ or 2.
+# tunneling|Tunneling and correlations|tunneling|Compare the wells and their splitting again|Pair fields with Wick’s theorem > feynman#wick
+How does the splitting of the|2|recall|2=The probability is taken where the amplitude belongs.
+A particle has a double well|2|apply|A constant added to the potential is believed to change the splitting.
+A path integral contains the|2|recall|2=The order of writing is believed to set the order of the operators.
+For a Gaussian variable with|2|calculate|Only one pairing is counted.
+A particle moves in the double|2|calculate|The integral of V is taken and not that of its root, which gives 16/15.
+The splitting of the lowest|2|calculate|The exponent is believed to be 2S₀, as for a probability.
+Two Gaussian variables x and|2|calculate|The average of the product is believed to be the product of the averages.

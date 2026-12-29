@@ -1,0 +1,12 @@
+# idea|A tiny paddle wheel
+Throw a small paddle wheel into a river and let it drift. Two things can happen to it. It is carried along, and it may <em>spin</em>. The spin tells something about the water right there and not about the way that the river takes. If the water on the left of the wheel is faster than on the right, the wheel turns, even in a perfectly straight river.
+How fast the fluid spins at each place is its <strong>vorticity</strong>. It is twice the rate at which the little wheel turns.
+The surprise comes in a whirl. In the drain of a bathtub the water circles faster the closer it is to the center. A wheel placed there travels in a circle but hardly turns around itself. The curve of its path and the difference in speed cancel out. Only in the core of the whirl does it spin.
+# example|A worked example
+Put a tiny paddle wheel into a river near the bank. The water in the middle runs faster than at the edge, so the wheel turns, although the river runs straight.
+# try|Drop the wheel in
+Follow the cross on the wheel through the three flows. Predict in which it keeps its direction.
+LAB
+# check|A distinction to remember
+Moving in a circle is not enough. In some vortices the fluid circles the center while each small piece keeps its direction, so the vorticity is zero except at the center.
+? Weather maps show the vorticity of the wind. Why does it interest forecasters more than the wind itself?|It marks the places where the air tends to spin, and there lows form and grow. A band of strong wind with no change to the side has none.

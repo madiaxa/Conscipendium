@@ -1,0 +1,12 @@
+# idea|A net that usually catches the fish
+You ask 400 people a question to learn what millions think. Another 400 people would have given a slightly different answer. So a single number such as 60% claims too much. It is more honest to give a range that allows for the luck of the draw.
+How wide should it be? Choose a method that would catch the true value in most of all possible samples. If it does so in 95 of 100 samples, the range from your one sample is a <strong>95% confidence interval</strong>. The true value is like a fish that stands still, and every sample throws a net. You know that the thrower hits 95 times in 100. You do not know whether this particular throw was one of the 95.
+# example|A worked example
+In a random sample of 400 people, 60% say yes. The typical error of such a percentage is √(0.6 × 0.4 / 400) ≈ 2.4 points. The 95% interval reaches about two of these errors each way, from 55% to 65%.
+With 1,600 people the error halves to 1.2 points, and the interval reaches from about 57.6% to 62.4%. Four times the work gives twice the precision.
+# try|Throw 40 nets
+In this invented city, 60% truly say yes. Each line is the interval from one poll. Predict how many of 40 will miss the truth, then draw again.
+LAB
+# check|A distinction to remember
+The 95% describes the method and not this one range. The true value does not jump about. The interval covers only the luck of sampling, so a biased question or a bad list of people can put the truth far outside.
+? A newspaper asks only its own readers, 100,000 of them, and reports a very narrow interval. What does the interval leave out?|It covers only chance. The readers may differ from the whole population, and this error stays the same however many of them answer.

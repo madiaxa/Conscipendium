@@ -1,0 +1,11 @@
+# idea|Guess, look, correct
+You walk through your home in the dark. You count steps to know where you are, and now and then you touch a wall. Counting drifts, because your steps are not equal. Touching is reliable but rare and rough. You use both: you predict from your steps and correct when you feel something.
+A <strong>Kalman filter</strong> does this with numbers. It keeps an estimate and also a measure of its own uncertainty. Each round has two halves. <em>Predict</em>: move the estimate forward with a model, and let the uncertainty grow a little. <em>Update</em>: take a measurement and move the estimate toward it. How far depends on who is more certain. Then the uncertainty shrinks. Rudolf Kalman published the method in 1960, and it soon helped to steer spacecraft to the Moon. Phones use it to follow your position.
+# example|A worked example
+A model predicts that a ship is at 100 km with a typical error of 2. A radar says 106 with a typical error of 4. The weights follow the squares, 4 and 16, so the prediction counts four times as much. The estimate is (4 × 100 + 106) / 5 = 101.2 km.
+# try|Follow a ship
+The dots are radar readings, the dashed line is the true course and the solid line is the filter. Predict what happens if you tell the filter that the radar is nearly perfect.
+LAB
+# check|A distinction to remember
+The estimate is more certain than either source alone. Its typical error here is about 1.8 km. This holds only if the stated errors are honest. A filter that trusts a wrong model too much will ignore good measurements.
+? The GPS of a car fails in a tunnel. What does the filter do, and what happens to its certainty?|It goes on predicting from speed and direction, without any correction. The uncertainty grows with each second. At the exit, the first good reading therefore moves the estimate strongly.

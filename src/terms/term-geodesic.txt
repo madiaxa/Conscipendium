@@ -1,0 +1,12 @@
+# idea|Going straight on a curved world
+Walk straight ahead without ever turning left or right. On a plain you draw a straight line. On Earth, a globe, you will come back to your starting point after 40,000 km. You did not turn, and yet your path is a circle, because the surface itself is curved. A path that goes as straight as its surface allows is a <strong>geodesic</strong>.
+Over short distances geodesics are also the shortest paths. Stretch a rubber band between two pins on a globe, and it settles along one. This explains why a flight from Madrid to New York heads northwest at first, although both cities have nearly the same latitude. On a flat map the route looks like a detour. On the globe it is straight.
+Einstein’s theory of gravity uses the idea in four dimensions. A falling apple and a circling planet follow geodesics in curved <a href="glossary-4-manifold.html" class="termLink">space and time</a>.
+# example|A worked example
+On a globe the geodesics are the great circles. The shortest flight from Madrid to New York, which have almost the same latitude, leads north of both cities.
+# try|Two routes between two cities
+Both cities lie at the same latitude. Predict how much the great circle saves near the equator and far in the north.
+LAB
+# check|A distinction to remember
+A geodesic need not be the shortest path overall. The long way around a great circle is a geodesic too.
+? You stretch a string between two points on a cylinder, such as a can. What does its path look like if you unroll the label?|A straight line. Unrolling changes no distances along the surface, so geodesics of the cylinder become straight lines on the flat sheet.

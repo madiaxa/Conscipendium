@@ -1,0 +1,28 @@
+# models|Random graph models|models|Compare the two classical models again|Choose a model for a network with hubs > randomgraphs#othermodels
+What is the difference between the random|1|recall|2=The roles of the two models are exchanged.
+In G(5, 1/3) each of the pairs|1|calculate|The number of vertices is used in place of the number of pairs.
+Which rule produces a degree|1|recall|1=Growth alone is believed to be enough.
+Match each random graph model|2|apply|A fixed degree is confused with a fixed expected degree.
+A stochastic block model has two groups|2|calculate|The vertex itself is counted as its own neighbor.
+# evolution|Thresholds and the giant component|giant|Raise the average degree through 1 again|Take vertices away until the network breaks > randomgraphs#percolation
+The expected number of copies|3|judge|1=A large mean is believed to make the event likely.
+In G(n, p) with p = 6/n|2|calculate|Ordered triples are counted.|There are about n³/6 triples.
+Let the edge probability p of G(n, p)|2|recall|The giant component is confused with connection.
+In G(n, c/n) with a constant c|2|recall|1=Several components are believed to share the vertices.
+In G(n, c/n) with c > 1|2|calculate|The share is believed to be c − 1.|Solve the equation for c.
+Sort the statements about G(n, c/n)|2|interpret|An average degree above 1 is believed to connect the graph.
+A network is well described by|2|apply|The share that remains is given instead of the share that fails.
+# connection|Connection and long cycles|connected|Run the race to connection again|Find the exact step for a Hamilton cycle > randomgraphs#hamilton
+G(n, p) is just below the threshold|2|explain|1=The graph is believed to break in the middle.
+For p = (log n + 2)/n|2|calculate|The expected number is taken for the probability.|The number of isolated vertices is nearly Poisson.
+Explain why isolated vertices decide|3|explain|Only one direction is shown, that isolated vertices prevent connection.
+In the random graph process, edges|2|recall|1=Connection is believed to be enough.
+# method|Chance as a tool|method|Go through the party of 100 people again|Use random graphs to bound Ramsey numbers > extremal#ramsey
+For G(n, 1/2) with large n|2|recall|1=The greedy rule is believed to be nearly optimal.
+A random graph on 3 vertices has|2|calculate|Only colorings with three different colors are counted.
+A calculation shows that a random|2|judge|3=The average is taken for a probability.
+Color each edge of the complete graph|2|calculate|Only one of the two colors is counted.
+Two countably infinite graphs are drawn|3|explain|2=Finite intuition about density is applied to an infinite graph.
+The Rado graph has the vertices|2|calculate|Digits are read from the left.|Write the number as a sum of powers of 2.
+What does Wilson’s algorithm|2|recall|1=The method of Aldous and Broder is described.
+Match each random tree with its rule|1|recall|The uniform and the minimal spanning tree are believed to be the same.

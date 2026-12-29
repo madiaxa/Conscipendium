@@ -1,0 +1,37 @@
+# call|The call of the question|call|Read three calls again and list the task, the people and the limits|Predict the issues from the call alone > baressay#transfer
+What is the call of a bar exam essay question?|1|recall|1=The start of the story is believed to state the question.
+A call reads, “Assume that the search was unlawful. Which statements must be excluded?” Which discussion earns nothing?|2|interpret|2=Everything connected with the topic is believed to earn credit.
+A call asks, “What arguments can the tenant make, and are they likely to succeed?” Which plan fits best?|2|judge|3=The second half of the call is overlooked.
+A California essay question does not mention which law to apply. Which law should the answer use?|1|apply|1=A California exam is believed to test California law by default.
+# spot|Facts that raise issues|spotting|Sort the numbered sentences again without looking at the feedback|Write a short fact pattern in which each sentence raises one issue
+What turns a fact in an exam problem into a legal issue?|2|explain|2=Memorable facts are believed to be the important ones.
+A contract problem says that a seller was sixteen years old when she signed. A classmate calls this “just background.” Which rule could use the fact?|2|apply|2=A personal detail is taken for decoration.
+In a negligence problem, a driver “glanced at the baby crying in the back seat” before a crash. How should an answer use the fact?|3|judge|1=Each fact is believed to belong to one side.
+A problem says, “The shop’s floor had been mopped five minutes before the customer slipped. A yellow sign stood behind the counter.” Write one sentence for the customer and one for the shop that each use these facts.|2|design|Facts are repeated without saying what they show.
+A call asks only whether a landlord breached the lease. Which facts can help to answer it?|2|interpret|Every fact about the people involved is believed to matter.
+# rule|A usable rule|rules|Rewrite a vague rule with numbered elements|Write the rules of a new subject from memory, then check them
+Which is the most useful form for a rule in an exam answer?|1|recall|2=A longer or more learned statement is believed to earn more.
+Facts show that a person signed because a business partner threatened to burn down her shop. Which rule statement serves the answer best?|2|judge|3=A list of doctrines is taken for a rule that can be applied.
+Put the sentences of a rule statement in the most useful order.|2|apply|Exceptions are stated before the rule they limit.
+During an essay you forget one element of a rule. What is the best response?|3|judge|2=An imperfect rule is believed to be worse than silence.
+# apply|Joining rules to facts|application|Sort six sentences into rules, facts, conclusions and application again|Rewrite a paragraph of your own so that every element has a reason
+In a legal essay, joining each element of a rule to a fact and giving the reason is called [[application;analysis;applying the rule]].|1|recall|Restating the facts is taken for analysis.
+Which sentence applies a rule to a fact?|2|interpret|1=A conclusion in legal words is taken for reasoning.
+An answer says, “Because the defendant acted unreasonably, he breached his duty of care.” What is wrong with it?|2|judge|1=The word “because” is believed to make a sentence an argument.
+Match each sentence with its role in a block on one issue.|2|apply|Rules and conclusions are mixed up because both sound general.
+Rule: a finder must return lost property if she can identify the owner with reasonable effort. Facts: Lena found a phone with a cracked screen. The lock screen showed the name of a nearby school. She kept the phone. Write a complete block on whether Lena broke the rule.|3|design|A conclusion is given without the fact that supports it.
+# both|Arguments on both sides|bothsides|Describe one event broadly and narrowly again|Find a fact that serves both sides in a new problem > baressay#transfer
+A rule covers “the same kind of danger” as an earlier event. How do opposing lawyers usually argue about it?|2|explain|1=Every legal dispute is believed to be about what happened.
+An essay gives a strong argument for each side of a close issue and ends there. What is missing?|2|judge|1=Balance is believed to forbid a conclusion.
+Two answers on a close issue reach opposite conclusions. Both apply the right rule to the right facts and answer the other side. How should their scores compare?|3|judge|1=Every essay question is believed to have one correct result.
+How should an essay arrange two sides of the same issue?|2|apply|1=Treating the sides separately is believed to be clearer, though it repeats every rule.
+# clock|Working on the clock|hour|Divide 30 minutes again for four issues|Write a timed answer and record what each step took > baressay#transfer
+An essay lasts 30 minutes. You spend 5 minutes on the call and facts, 4 on an outline and 3 on a final check. [[#18]] minutes remain for writing.|1|calculate|The final check is not subtracted.
+You write 25 words per minute and have 20 minutes of writing time for four equal issues. You can write about [[#125]] words on each.|2|calculate|The total is not divided among the issues.
+Ten minutes remain in an hour-long essay. One issue is finished, one is half finished and one is blank. What should the writer do first?|2|judge|3=Completing the current point is believed to matter more than covering every issue.
+Why does an outline usually save time in a legal essay?|2|explain|2=Planning is believed to be time taken away from the answer.
+# grade|Grading your own work|grading|Grade the printed paragraph against the checklist again|Rewrite your weakest block from memory
+Why should you write the list of issues before you reread your own practice essay?|2|explain|2=Rereading is believed to reveal omissions.
+An answer names four of four issues, states four correct rules and earns a low score. What is the most likely reason?|2|interpret|3=Correct law is believed to be enough.
+Between which marks does the State Bar of California grade an essay that attempts to answer the question?|1|recall|2=The scale is confused with those of other exams.
+You graded a practice essay and found one weak block. Which next step teaches most?|2|judge|2=Reading a good answer is believed to transfer the skill of writing one.

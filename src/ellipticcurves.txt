@@ -1,0 +1,114 @@
+<p class="lead">Stack cannonballs in a pyramid with a square base, with 1 ball on top, 4 below it, then 9, and so on. With n layers there are 1² + 2² + … + n² balls. Can you take the pyramid apart and lay all the balls out as one square on the ground? With one ball you can. For two layers there are 5, for three 14, for four 30, and none is a square. You could go on by trial. But there is another way, which uses only a ruler and the two solutions that nobody would count as solutions.</p>
+<p class="note">You need curves, points at infinity and genus from <a href="algebraic-geometry.html">Algebraic Geometry</a>, and p-adic numbers and Frobenius elements from <a href="algebraic-number-theory.html">Algebraic Number Theory</a>. <a href="cryptography.html">Cryptography</a> uses elliptic curves over finite fields.</p>
+After this lesson you will be able to add points on a cubic, to explain why finitely many points produce all rational ones, and to say what is still unknown about their number.
+# chords|New points from old ones|Chords and tangents
+The sum of the first n squares is n(n + 1)(2n + 1)/6. So we look for whole numbers with
+= 6y² = x(x + 1)(2x + 1)
+This is a cubic curve. It has some points that are easy to see. There are (0, 0), the empty pyramid, and (1, 1), a single ball. There are also (−1, 0), (−1/2, 0) and (1, −1), which mean nothing for cannonballs.
+A line meets a cubic in three points. If two of them have rational coordinates, so does the third, because the three roots of a cubic equation with rational coefficients have a rational sum. So <strong>every line through two rational points gives a third</strong>, unless it is vertical.
+Take the line through (0, 0) and (1, 1), which is y = x. Substitute it, and 2x³ − 3x² + x = 0. The roots are 0, 1 and 1/2. The new point is (1/2, 1/2).
+<div class="lab pad"><h3>Hunt for a pyramid with a ruler</h3><p class="guide">Choose two points from the list. If they are the same, the tangent is used. Find a chord that leads to a whole number x larger than 1.</p><div id="ecHunt"></div><div class="controls"><button type="button" id="ecHuntAdd" class="primary">Add the new point to the list</button> <button type="button" id="ecHuntNew" class="secondary">Start again</button></div><svg id="ecHuntPlot" class="plot xp" viewBox="0 0 620 340" role="img" aria-label="The cannonball curve with the chosen line"></svg><div id="ecHuntRead" class="valueBox" role="status"></div></div>
+The line through (1/2, 1/2) and (1, −1) is y = 2 − 3x. For any line y = mx + b, the three values of x add up to 3m² − 3/2. Here that is 51/2. Two of them are 1/2 and 1. So the third is 24, and y = −70. Turn the sign around.
+= 1² + 2² + … + 24² = 4900 = 70²
+A pyramid of 24 layers gives a square of side 70. Édouard Lucas asked in 1875 for a proof that no other pyramid works, and G. N. Watson completed one in 1918.
+? Why does the vertical line through (1, 1) and (1, −1) not give a third point in the plane?|It meets the curve once more at infinity, at the point [0 : 1 : 0], where all vertical lines meet.
+# grouplaw|The group law
+An <strong>elliptic curve</strong> over a field K is a smooth projective curve of genus 1 together with a point O that has coordinates in K. By the <a href="algebraic-geometry.html#riemannroch">Riemann–Roch theorem</a> it can be written as a cubic with O as its only point at infinity. If 2 and 3 are not 0 in K, the equation can be brought to the form
+= y² = x³ + ax + b with 4a³ + 27b² ≠ 0
+The condition says that x³ + ax + b has no double root, so that the curve is smooth.
+Define addition by one rule. <strong>Three points on a line have the sum O.</strong> So −P is the reflection of P in the x-axis. To add P and Q, find the third point of the line through them, and reflect it. For P = Q use the tangent.
+= λ = (y₂ − y₁)/(x₂ − x₁), or λ = (3x₁² + a)/(2y₁) if P = Q
+= x₃ = λ² − x₁ − x₂ and y₃ = λ(x₁ − x₃) − y₁
+The result is a commutative group. All laws are easy except (P + Q) + R = P + (Q + R). One proof uses divisors. The map that sends P to the class of the divisor P − O is a bijection from the curve to the Picard group of degree 0, and three points on a line have the sum of classes 0. So the addition of points is the addition of classes, which is associative.
+If the curve is defined over K, the points with coordinates in K form a group E(K), since the formulas use only the four operations of arithmetic.
+? On y² = x³ + 17, add (−2, 3) and (−1, 4).|λ = 1, so x₃ = 1 + 2 + 1 = 4, and y₃ = 1 × (−2 − 4) − 3 = −9. The sum is (4, −9). Indeed 81 = 64 + 17.
+# torus|Over the complex numbers|The groups over different fields
+Take a lattice Λ in ℂ. The <strong>Weierstrass function</strong>
+= ℘(z) = 1/z² + ∑ (1/(z − λ)² − 1/λ²), over all λ ≠ 0 in Λ
+does not change when z moves by an element of Λ. It has a double pole at each lattice point. Its derivative ℘′ has a triple pole. Compare the first terms of the Laurent series and you find a relation.
+= (℘′)² = 4℘³ − g₂℘ − g₃
+The difference of the two sides has no pole, is periodic and vanishes at 0, so <a href="complex-analysis.html#periodic">it is 0 everywhere</a>. The numbers g₂ and g₃ are 60 times the sum of 1/λ⁴ and 140 times the sum of 1/λ⁶. They are <a href="modular-forms.html#forms">modular forms</a> of the lattice.
+So z ↦ (℘(z), ℘′(z)) maps the torus ℂ/Λ to a cubic curve. It is an isomorphism of groups. <strong>Over ℂ, the strange addition with chords is the ordinary addition of complex numbers modulo Λ.</strong> Every elliptic curve over ℂ arises in this way. Two lattices give isomorphic curves exactly when one is a multiple of the other, so the curves correspond to the points of the <a href="modular-forms.html#upperhalf">fundamental domain</a>, and the j-invariant tells them apart.
+Multiplication by a complex number α maps ℂ/Λ to itself if αΛ lies in Λ. For most lattices, only whole numbers do this. If there are others, such as i for the square lattice, the curve has <strong>complex multiplication</strong>.
+? How many solutions P does the equation 3P = O have on an elliptic curve over ℂ?|Nine. They are (a/3)ω₁ + (b/3)ω₂ with a and b from 0 to 2. These are the inflection points.
+# torsion|Points of finite order
+The points with nP = O form the group E[n]. Over ℂ, the torus shows that E[n] ≅ (ℤ/n)². The coordinates of these points are roots of polynomials. So for a curve over ℚ they are algebraic numbers.
+Only few of them can be rational. Suppose that a and b are whole numbers.
+<strong>Theorem of Nagell and Lutz.</strong> A rational point of finite order other than O has whole coordinates, and y = 0 or y² divides 4a³ + 27b².
+So one can find all of them. For the curve y² = x³ − x, the number 4a³ + 27b² is −4. The rational points of finite order are O, (0, 0), (1, 0) and (−1, 0).
+What can the group of these points be? Barry Mazur proved in 1977 that there are only fifteen possibilities. They are ℤ/n for n from 1 to 10 and n = 12, and ℤ/2 × ℤ/2n for n from 1 to 4. The proof studies rational points on <a href="modular-forms.html#curves">modular curves</a>.
+? A curve y² = x³ + ax + b with whole a and b has the rational point (1/4, 7/8). What follows?|The coordinates are not whole. So the point has infinite order, and the curve has infinitely many rational points.
+# reduction|Reduction modulo a prime
+Read the equation modulo a prime p. If the curve stays smooth, p is a prime of <strong>good reduction</strong>. For the form above these are the primes p ≥ 5 that do not divide 4a³ + 27b², if the equation is the simplest possible. The group over the field with p elements is finite. Helmut Hasse proved that it has
+= N<sub>p</sub> = p + 1 − a<sub>p</sub> elements, with |a<sub>p</sub>| ≤ 2√p
+Write a rational point with whole homogeneous coordinates without common factor, and reduce them. This gives a homomorphism from E(ℚ) to the group modulo p. For good p ≥ 3, no point of finite order except O goes to O. So <strong>the rational points of finite order embed in every such finite group.</strong>
+That is a fast tool. For y² = x³ + 3, count 6 points modulo 5 and 13 points modulo 7. The order of the torsion group divides 6 and 13. So it is 1. The point (1, 2) therefore has infinite order.
+At bad primes the curve gets a singular point, a cusp or a node. The primes of bad reduction, each with an exponent that measures how bad it is, form a number N, the <strong>conductor</strong>.
+? Modulo 5 there are six points on y² = x³ + 3. Why exactly p + 1?|Modulo 5, every element is a cube of exactly one element. So x³ + 3 takes each value once, as x would. Counting y² = u over all u gives 5 points, and O is the sixth.
+# descent|Halving points|All rational points
+Is a given rational point P of the form 2Q? Suppose that the curve is
+= y² = (x − e₁)(x − e₂)(x − e₃) with whole e₁, e₂, e₃
+Then P = (x, y) is twice a rational point exactly when x − e₁, x − e₂ and x − e₃ are all squares in ℚ. More is true. The map that sends P to the three classes of x − eᵢ modulo squares is a homomorphism, if it is adjusted at the points where y = 0. Its kernel is 2E(ℚ).
+Now look at a prime p that divides none of the differences eᵢ − eⱼ. Suppose that p occurs in x − e₁ with an odd exponent. If the exponent is negative, all three factors have the same exponent −m, and their product y² has the exponent −3m. So m is even, which is a contradiction. If it is positive, p does not divide the other two factors, and y² would have an odd exponent. So this is impossible too. Therefore only the sign and the primes that divide a difference can occur. There are finitely many classes, and
+= E(ℚ)/2E(ℚ) is finite.
+This is the <strong>weak Mordell–Weil theorem</strong>. For a curve whose eᵢ are not rational, one works in a number field that contains them. There the argument needs the finite class group and the finitely generated units.
+Fermat’s proof that no right triangle with rational sides has the area 1 is such a descent, on the curve y² = x³ − x.
+? For y² = x³ − x, which primes can occur in the classes of x, x − 1 and x + 1?|The differences of 0, 1 and −1 are 1, 1 and 2 up to sign. So only 2 and the sign can occur.
+# heights|Heights
+Finite modulo 2 does not mean finitely generated. The group ℚ has ℚ/2ℚ = 0 and is not finitely generated. We need a measure of size that halving reduces. For x = m/n in lowest terms, let the <strong>height</strong> of P be
+= h(P) = log max(|m|, |n|)
+There are only finitely many rational points below any height. The formula for 2P expresses x(2P) as a quotient of polynomials of degree 4 in x(P). That leads to two estimates.
+= h(2P) ≥ 4h(P) − c and h(P + Q) ≤ 2h(P) + c<sub>Q</sub>
+The first holds for all P. The number c depends only on the curve, and c<sub>Q</sub> also on Q. So doubling a point multiplies the number of digits by about 4. Multiplying by n multiplies it by about n².
+<div class="lab pad"><h3>Watch the digits grow</h3><p class="guide">The curve is y² + y = x³ − x, and P is (0, 0). Predict how many digits x(40P) has if x(20P) has 9.</p><div id="ecMult"></div><svg id="ecMultPlot" class="plot xp" viewBox="0 0 620 340" role="img" aria-label="Heights of the multiples of a point"></svg><div id="ecMultRead" class="valueBox" role="status"></div></div>
+The limit of h(nP)/n² exists. It is the <strong>canonical height</strong> ĥ(P). It is exactly quadratic, and it is 0 only for points of finite order. For the point in the experiment it is 0.0511….
+? Two points have canonical heights 1 and 9. Could the second be a multiple of the first?|Yes, 3P has the canonical height 9 × 1. The heights do not prove that it is.
+# mordellweil|The Mordell–Weil theorem
+Put the two parts together. Louis Mordell proved in 1922 that <strong>the group E(ℚ) is finitely generated.</strong>
+Proof. Choose points Q₁, …, Qᵣ that represent the finite group E(ℚ)/2E(ℚ). Take any P. Then P = 2P₁ + Qᵢ for some i. The two estimates give
+= 4h(P₁) ≤ h(2P₁) + c = h(P − Qᵢ) + c ≤ 2h(P) + c′
+So h(P₁) ≤ h(P)/2 + c′/4, where c′ is the same for all P. Repeat this with P₁, and so on. After finitely many steps the height is below c′/2 + 1. So P is a combination of the Qᵢ and of the finitely many points below that height. These generate the group.
+By the structure of <a href="group-theory.html#abelian">finitely generated abelian groups</a>,
+= E(ℚ) ≅ T × ℤʳ
+with a finite group T, described by Mazur’s theorem, and a number r, the <strong>rank</strong>. André Weil extended the theorem to number fields and to varieties of higher dimension that are groups.
+For y² + y = x³ − x the rank is 1, T is trivial, and (0, 0) generates everything. So the experiment above lists half of all rational points, and the points −nP are the other half.
+? Where does this proof fail to give a method that finds the generators?|The estimates are explicit, but there is no known method that always finds representatives Qᵢ of E(ℚ)/2E(ℚ). The descent only bounds their number. One does not know when to stop searching for points.
+# rank|The rank, and what is not known
+Descent gives an upper bound for the rank. For n ≥ 2, one defines a finite group that can be computed, the <strong>Selmer group</strong> Selₙ(E). Its elements are classes that look like points over ℝ and over every ℚ<sub>p</sub>. They fit into an exact sequence.
+= 0 → E(ℚ)/nE(ℚ) → Selₙ(E) → Ш(E)[n] → 0
+The <strong>Tate–Shafarevich group</strong> Ш(E), read <em>Sha</em>, measures the classes that have solutions everywhere locally and none over ℚ. It is conjectured to be finite. <a href="categories-and-homological-algebra.html#galoiscohomology">Galois cohomology</a> constructs the sequence.
+Now count modulo primes. A curve with many rational points should have many points modulo p on average. In the 1960s Bryan Birch and Peter Swinnerton-Dyer computed the product of N<sub>p</sub>/p over the primes p up to X.
+<div class="lab pad"><h3>Guess the rank from counts</h3><p class="guide">The four curves have ranks 0, 1, 2 and 3, in a mixed order. Let X grow and decide which is which. Then compare with the list below.</p><div id="ecBsdBank" class="bank"></div><div id="ecBsd"></div><svg id="ecBsdPlot" class="plot xp" viewBox="0 0 620 340" role="img" aria-label="Products of the numbers N p over p for four curves"></svg><div id="ecBsdRead" class="valueBox" role="status"></div><details><summary>Show the ranks</summary><p>Curve A has rank 2, curve B rank 0, curve C rank 3 and curve D rank 1.</p></details></div>
+The products seem to grow like a power of log X, and the power is the rank. In a precise form, let
+= L(E, s) = the product over good p of 1/(1 − a<sub>p</sub>p<sup>−s</sup> + p<sup>1−2s</sup>), with simple factors for bad p
+The <strong>conjecture of Birch and Swinnerton-Dyer</strong> says that the order of the zero of L(E, s) at s = 1 is the rank r. A finer form gives the first coefficient there in terms of Ш, the canonical heights and other data. By work of Benedict Gross, Don Zagier and Victor Kolyvagin, the first statement holds if the order of the zero is 0 or 1. In general it is open, and it is one of the Millennium Prize Problems.
+Nobody knows whether the rank can be arbitrarily large. In 2024 Noam Elkies and Zev Klagsbrun found a curve of rank at least 29. In 2026 computer searches went further. <a href="https://www.quantamagazine.org/updates/transformation/race-to-find-high-ranking-curves-shows-ais-current-limits/">A report from November 2026</a> names curves with 32 independent points. On the other hand, Manjul Bhargava and Arul Shankar proved that the average rank, with curves ordered by the size of their coefficients, is less than 1.
+? A 2-descent on a curve without rational points of order 2 shows that Sel₂ has 4 elements. What can the rank be?|E(ℚ)/2E(ℚ) has 2ʳ elements, and it is a subgroup of a group with 4 elements. So r is at most 2.
+# tate|The Tate module|Galois groups and modular forms
+The Galois group G of the algebraic numbers over ℚ moves the coordinates of the points in E[n]. The addition formulas have rational coefficients, so G acts on E[n] ≅ (ℤ/n)² by group automorphisms. This gives a matrix in GL₂(ℤ/n) for every element of G.
+Fix a prime ℓ and take E[ℓ], E[ℓ²], E[ℓ³], … together, linked by multiplication by ℓ. The limit is the <strong>Tate module</strong>
+= T<sub>ℓ</sub>E ≅ ℤ<sub>ℓ</sub> × ℤ<sub>ℓ</sub>
+and G acts on it. So <strong>an elliptic curve gives a two-dimensional representation of the Galois group</strong> with ℓ-adic entries. Over ℂ, the same construction gives Λ ⊗ ℤ<sub>ℓ</sub>. The Tate module is the lattice, as far as algebra can see it.
+The <strong>Weil pairing</strong> is a map
+= eₙ: E[n] × E[n] → {nth roots of 1}
+It is bilinear, eₙ(P, P) = 1, no point except O pairs to 1 with everything, and it commutes with G. A bilinear map of this kind on a plane is a determinant. So the determinant of the matrix of σ tells how σ acts on roots of unity. In particular, if all points of E[n] have coordinates in a field K, then K contains the nth roots of 1.
+For a good prime p ≠ ℓ, the Frobenius element at p acts on T<sub>ℓ</sub>E with
+= trace a<sub>p</sub> = p + 1 − N<sub>p</sub> and determinant p
+These numbers do not depend on ℓ. Its characteristic polynomial T² − a<sub>p</sub>T + p is the one in the Euler factor of L(E, s), and Hasse’s bound says that its roots are not real, or equal. The L-function is made from the Galois representation alone.
+? Can all nine points of E[3] have rational coordinates?|No. Then ℚ would contain the cube roots of 1.
+# modularity|Modularity
+Compare two sources of L-functions with Euler factors of degree 2. One is an elliptic curve over ℚ with conductor N. The other is a <a href="modular-forms.html#petersson">newform</a> f of weight 2 and level N with whole coefficients. The <strong>modularity theorem</strong> says that they match.
+= For every elliptic curve E over ℚ there is a newform f with a<sub>p</sub>(E) = a<sub>p</sub>(f) for all primes p.
+In particular L(E, s) extends to all complex s, which the conjecture of Birch and Swinnerton-Dyer needs before it makes sense at s = 1. In another form, there is a nonconstant map from the modular curve X₀(N) to E. <a href="modular-forms.html#curves">Modular Forms</a> has an experiment with the conductor 11.
+The proof compares Galois representations. A modular form also has one, and it is enough to match T<sub>ℓ</sub>E for one prime ℓ. Andrew Wiles started from E[3], where the image is a <a href="representations-of-finite-groups.html">finite group</a> small enough for the theorem to be known, and showed that modularity lifts from E[3] to T₃E under certain conditions.
+Fermat’s last theorem follows. A solution of aᵖ + bᵖ = cᵖ would give the curve y² = x(x − aᵖ)(x + bᵖ). Kenneth Ribet had proved that a newform for it would lead to one of level 2 and weight 2. But the modular curve X₀(2) has genus 0, so there is none.
+<div class="lab pad"><h3>Practice with elliptic curves</h3><div id="ecPractice"></div></div>
+# transfer|Transfer problem · A second triangle
+The right triangle with sides 3, 4, 5 has the area 6. Is there another right triangle with rational sides and the area 6? The map from triangles with legs a, b, hypotenuse c and area n to points is x = nb/(c − a), y = 2n²/(c − a), and it lands on the curve y² = x³ − n²x. In the other direction, a = (x² − n²)/y, b = 2nx/y and c = (x² + n²)/y.
+? Work it out before you open this.|The triangle goes to x = 6 × 4/2 = 12 and y = 72/2 = 36. Check: 36² = 1296 = 12³ − 36 × 12. A new point means a new triangle, and one point is enough, if you use the tangent. The slope is (3 × 144 − 36)/72 = 11/2. So x = 121/4 − 24 = 25/4, and y = 11/2 × (12 − 25/4) − 36 = −35/8. The formulas give, up to signs, the sides 7/10, 120/7 and 1201/70. Check: half of 7/10 × 120/7 is 6. The point has infinite order, so there are infinitely many such triangles. The first step to see is that a triangle can be a point on a curve.
+# next|What comes next
+<a href="categories-and-homological-algebra.html">Categories and Homological Algebra</a> explains the exact sequences behind descent. <a href="modular-forms.html">Modular Forms</a> is the other side of modularity. <a href="number-theory.html#curves">Number Theory</a> shows where these curves stand among the open problems.
+# sources|Sources and further reading
+The multiples and the counts modulo p in the experiments are computed exactly by your browser.
+<ul><li>J. S. Milne, <a href="https://jmilne.org/math/Books/EC2.pdf">Elliptic Curves</a>, 2nd edition, 2021. Section I.3 for the group law and chapter IV for descent, heights, Selmer groups and the conjecture of Birch and Swinnerton-Dyer. The contents and the first sections were read.</li><li>Andrew Sutherland, <a href="https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec_s_01.pdf">18.783 Elliptic Curves, introduction</a>, MIT OpenCourseWare, 2025, for the theorems of Mordell and Mazur, the conjecture and the average rank.</li><li>Barry Mazur, <a href="https://numdam.org/item/10.1007/BF02684339.pdf">Modular curves and the Eisenstein ideal</a>, <em>Publications Mathématiques de l’IHÉS</em> 47, 1977, theorem 8.</li><li>Caleb Ji, <a href="https://www.math.columbia.edu/~calebji/mordell-weil.pdf">The Mordell–Weil theorem</a>, notes, for the two parts of the proof and the estimates for heights.</li><li>Christophe Breuil, Brian Conrad, Fred Diamond and Richard Taylor, <a href="https://www.ams.org/jams/2001-14-04/S0894-0347-01-00370-8/">On the modularity of elliptic curves over ℚ</a>, <em>Journal of the American Mathematical Society</em> 14, 2001. The abstract was read.</li><li>Keith Conrad, <a href="https://kconrad.math.uconn.edu/blurbs/ugradnumthy/congnumber.pdf">The congruent number problem</a>, for triangles and the curve y² = x³ − n²x.</li><li>LMFDB, <a href="https://www.lmfdb.org/EllipticCurve/Q/37/a/1">elliptic curve 37.a1</a>, for its rank, generator and canonical height.</li><li>Simons Collaboration, <a href="https://simonscollab.icerm.brown.edu/2024/08/record-breaking-elliptic-curve/">Record-breaking elliptic curve</a>, August 2024, for rank 29.</li><li>Eric Weisstein, <a href="https://mathworld.wolfram.com/CannonballProblem.html">Cannonball Problem</a>, MathWorld, for Lucas and Watson.</li></ul>
+Read on 25 December 2026.

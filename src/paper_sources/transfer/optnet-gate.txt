@@ -1,0 +1,30 @@
+# When a cue protects working memory
+## Summary
+A clerk hears a succession of numbers but must remember only the one that follows a bell. Does it help to open a memory register when the bell rings? A network with a reliable cue reached 100% on long synthetic streams. With a systematically misplaced cue, the same model fell to 50.10%, below a model that simply averaged everything. Both results depend on how much the bell tells the network.
+## The process being imitated
+McNab and Klingberg found that activity in human prefrontal cortex and basal ganglia preceded filtering of irrelevant items from working memory. A gate here is an engineering analogy to selective admission. It specifies when a neural state changes. It makes no claim about which cells implement that decision.
+Raffel and Ellis studied learned attention over sequences. The present comparison deliberately supplies a cue. It separates the benefit of acting on a relevant signal from the harder problem of finding that signal.
+## Four ways to read one stream
+A stream contains n vectors of nine independent signs. Choose a target index uniformly. A fixed hidden teacher assigns the target a label from the sign of its dot product with nine random signs. An odd dimension prevents a tie. No other vector affects the answer. A cue points to one position.
+The hard gate copies the cued vector. The average takes the mean over all positions. A soft gate gives three quarters of its weight to the cued vector and one quarter to the mean. A displaced gate takes the vector immediately after the cue, wrapping at the end. All states have nine coordinates. Every model is given the same stream and cue. Averaging discards the cue by design.
+## Mechanistic prediction
+For a single coordinate the mean includes signal 1/n times the target sign. Its other n − 1 signs have combined standard deviation √(n − 1)/n. The ratio therefore falls as 1/√(n − 1). A correct gate keeps the whole target. If the cue misses, the chosen vector is independent of the label. This predicts an advantage that depends on cue reliability even for a perfect classifier.
+The primary comparison was hard gating versus averaging at length 24 with a correct cue. The criterion was a gain of at least two points and wins on at least nine of ten seeds.
+---
+# Stressing a fixed selection rule
+## Training and evaluation
+For seeds 0–9 use 480 training streams of length six with accurate cues. Fit a separate bias-free sigmoid neuron for each state. Start its nine weights at zero. Present the streams in the same order six times. For state x and signed label y, add 0.12 yx / (1 + exp(y w · x)) to w at every step. Each arm receives 2,880 updates. Test the sign of the logit on 800 fresh streams per row, granting half credit for ties. All arms share the samples within a row.
+When corrupting a cue, choose uniformly from the other positions. The probability of corruption is set before sampling. Each row uses fresh data. Times include data generation and all arms, about 0.56 seconds total.
+|Items / error      Hard gate       Average        Soft gate       Displaced
+|24 / 0%          100.00 ± 0.00   55.33 ± 1.68   100.00 ± 0.00   49.46 ± 1.77
+| 6 / 0%          100.00 ± 0.00   63.23 ± 1.02    99.79 ± 0.16   50.24 ± 2.42
+|24 / 25%          87.05 ± 0.65   55.33 ± 1.91    87.05 ± 0.65   50.24 ± 1.49
+|24 / 100%         50.10 ± 1.37   56.25 ± 2.45    50.10 ± 1.37   50.35 ± 1.73
+## Results
+Accuracy in percent, mean ± sample SD. The primary paired gain was 44.68 ± 1.68 points, positive in all ten seeds. With one cue in four misplaced, the ideal hard-gate expectation is 0.75 × 1 + 0.25 × 0.5 = 87.5%. This simple information calculation explains most of the result. At full corruption the average won all ten comparisons.
+## Conclusion
+Tested with an external cue. The soft gate tied the hard rule on the primary task. There is no corresponding evidence that a binary gate is necessary. Every arm scans the input in this program. Train selection from noisy contextual clues and compare to learned attention with equal parameters. A loss there would defeat the case for this fixed gate in that setting.
+## References and replication
+~McNab and Klingberg (2008), Prefrontal cortex and basal ganglia control access to working memory. Nature Neuroscience 11, 103–107. https://pubmed.ncbi.nlm.nih.gov/18066057/
+~Raffel and Ellis, Feed-Forward Networks with Attention. https://arxiv.org/abs/1512.08756
+~Web and arXiv search, 25 Dec 2026. Run python3 -B optnet_transfer.py. See gate in optnet-transfer.json.

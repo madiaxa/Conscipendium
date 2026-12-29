@@ -1,0 +1,13 @@
+# idea|Grading a probability
+A forecaster says that rain has a chance of 70%. The day stays dry. Was the forecast wrong? One day cannot tell, because a chance of 70% leaves room for dry days. You need many forecasts and a way to grade each one.
+Write the outcome as a number, 1 if it rained and 0 if it did not. The announced chance is also a number between 0 and 1. Take the difference and square it. A confident forecast that comes true costs almost nothing, and a confident one that fails costs nearly 1. The average over many days is the <strong>Brier score</strong>, named after the meteorologist Glenn Brier. Like a golf score, lower is better.
+The square has a useful effect. Your average score is best when you announce exactly the chance you believe. Exaggerating and playing safe both cost you.
+# example|A worked example
+Someone gives rain a chance of 70%, and it rains. The difference is 0.3, and its square is 0.09. Had it stayed dry, the score would have been 0.49.
+Over four days a forecaster says 70%, 70%, 20% and 0%, and it rains on the first day only. The squares are 0.09, 0.49, 0.04 and 0. Their average is 0.155.
+# try|Say what you believe
+Rain truly falls on the chosen share of days. You announce the same chance every day. Predict which announcement gives the lowest average score.
+LAB
+# check|A distinction to remember
+Zero is perfect. The score depends on how often the event occurs, so compare it with the score of a simple rule for the same cases.
+? In a desert it rains on 1 day in 100. Someone announces 0% every day and gets a score of 0.01. Is that a skilled forecaster?|No. The score is low because rain is rare there. A fair comparison is with the rule “always say 1%,” which does slightly better, at about 0.0099.

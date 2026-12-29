@@ -1,0 +1,11 @@
+# idea|Ask fifty twins
+A weather forecast starts from measurements, and these are never perfect. A tiny error at the start may stay tiny or grow into the wrong forecast. How can you tell in advance? Run the model many times. Each time, change the start by an amount as small as the possible errors of the measurements. The runs are called <em>members</em>, and together they form an <strong>ensemble</strong>.
+If all members agree after five days, the small errors did not matter, and you can trust the forecast. If they scatter, the honest answer is a range or a probability. The spread changes from day to day, so an ensemble tells you not only what is likely but also how sure to be today.
+# example|A worked example
+In 30 of 50 runs at least 1 mm of rain falls in a town. The first estimate of the chance is 60%.
+# try|Let the members drift apart
+Forty members start with slightly different temperatures. Predict on which day you would no longer trust a single run.
+LAB
+# check|A distinction to remember
+The average of the runs can be misleading if they form two groups. All runs can also share the same fault of the model.
+? Half of the members bring a storm to the city, and the other half send it out to sea. Is “half a storm” a good forecast?|No. That is the average, and no member predicts it. The useful message is that there is an even chance of a full storm and of a dry day.

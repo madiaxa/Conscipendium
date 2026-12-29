@@ -1,0 +1,11 @@
+# idea|A calendar with bars
+A list says what must be done. A calendar says when. Draw a row for each task and time from left to right, and give each task a bar from its first day to its last. The result is a <strong>Gantt chart</strong>, named after Henry Gantt, an engineer who used such charts in the 1910s.
+In one look it answers questions that a list cannot. What happens this week? Which tasks overlap, and do we have enough people for them? What has to wait for what? Many charts draw an arrow from the end of one bar to the start of another when the second depends on the first. A line for today shows what should be finished by now.
+# example|A worked example
+Digging runs from Monday to Wednesday and planting from Thursday to Friday. The planting bar starts where the digging bar stops, so you can see that one waits for the other.
+# try|Delay one task
+Planting waits for digging, and watering waits for planting. The fence depends on nothing. Predict the last day if the digging takes two days longer.
+LAB
+# check|A distinction to remember
+The bars show when, and not how much work is involved. A long bar can be a week of waiting for paint to dry. The chart is a plan and has to be redrawn when the facts change.
+? Two bars overlap for three days, and both tasks need the same crane. What does the chart tell you?|That the plan cannot work as drawn. One of the tasks must move, or a second crane is needed. The chart shows the overlap, but you have to know about the crane.

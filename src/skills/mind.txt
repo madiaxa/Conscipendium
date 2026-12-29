@@ -1,0 +1,69 @@
+# levels|Levels of explanation|levels|Sort explanations of one catch by their level again|Judge what a machine that acts like a brain explains > mind#artificial
+In Marr’s levels of analysis, which|2|apply|2=The goal and the method are confused.
+Why can a single linear threshold|2|explain|1=The failure is blamed on the output for two inputs and not on the shape of the boundary.
+Why include a no-report condition in|3|design|1=A missing report is taken for missing experience.
+Match each question about catching a|1|recall|An answer about cells is believed to explain the goal as well.
+Is it true of a living|2|apply|An artificial unit is believed to be a complete model of a nerve cell.
+Theory A says that a stimulus|3|design|Any brain activity during awareness is believed to confirm a theory.
+# neurons|Voltage and spikes|voltage|Build the voltage from a concentration difference again|Compare a real membrane with one that has a single ion > mind#spike
+Where does a spike often begin|1|recall|1=The spike is believed to begin at the insulation.
+At 37 °C a positive monovalent|2|calculate|1=The sign is lost, because only the ratio is considered.
+Which process contributes directly to the|2|recall|2=The pump is believed to end each spike.
+For rest −70 mV, R =|2|calculate|1=The sign of the current effect is reversed.
+A leaky model starts below threshold|3|interpret|1=The voltage is believed to reach its target after one time constant.
+A neuron fires 12 times in|1|calculate|1=The number of spikes is given without the time.
+A nerve cell fires once. Put|1|recall|Potassium is believed to start the spike.
+A signal passes through this nerve|1|interpret|The cell body is believed to hand on the signal.
+A model cell rests at −70|2|design|A target exactly at the threshold is believed to be enough.
+Use E = 61.5 mV ×|2|calculate|The two concentrations are put into the fraction the wrong way round.
+A passive membrane has a resistance|2|calculate|The powers of ten of mega and pico are mixed up.
+A spike travels at 60 m/s|1|calculate|The two speeds are subtracted.
+# synapses|Synapses and plasticity|synapse|Follow the transmitter across the synapse again|Apply a learning rule to a pair of cells > mind#plasticity
+A synaptic channel opens at its|3|explain|2=Inhibition is believed always to need a lower voltage.
+What makes an NMDA receptor sensitive|2|explain|1=The receptor is believed to respond to voltage alone.
+A spike arrives at the end|1|recall|The spike is believed to jump across the gap.
+A cell rests at −70 mV|2|calculate|The inhibition is forgotten.
+A learning rule strengthens a synapse|1|calculate|The change is given in place of the new strength.
+# perception|Senses and perception|senses|Compute the response to a contrast again|Combine expectation and evidence in a new case > mind#prediction
+What happens to a center-minus-surround response|2|calculate|1=The sum and not the difference is believed to drive the cell.
+How can you verify that the|1|design|1=Agreement between observers is believed to be a measurement.
+Prior odds of 3 to 1|2|calculate|1=The two factors are multiplied, although the evidence favors B.
+Prior odds are 4 to 1|2|calculate|1=The evidence is believed to strengthen the first guess.
+Which energy does this receptor turn|1|recall|Hearing is believed to be a chemical sense because its signal passes through fluid.
+You expect a sound from 10°|3|calculate|The two values are averaged with equal weight.|The source with the smaller variance gets more weight.
+Two lines are equal in length,|2|explain|1=Seeing is believed to follow what we know.
+# detection|Signal detection and reaction time|detection|Move the line between alarm and silence again|Compare two observers with different caution > mind#attention
+Hit rate and false-alarm rate both|2|interpret|1=More hits are believed to prove better sensitivity.
+Why report errors alongside median correct|2|judge|1=Errors are believed to be slow in every case.
+A guard watches for intruders at|1|recall|Miss and false alarm are confused.
+A person detects 42 of 50|1|calculate|The number of missed flashes is divided by the total.
+A smoke alarm rings when its|2|design|Every alarm is believed to be worth avoiding, even at the cost of missed fires.
+An observer sees 100 trials with|1|calculate|The false alarms are divided by all alarms.
+The sensitivity d′ is z(hit rate)|2|calculate|The minus sign of the second value is lost.
+In a reaction test, group A|3|design|Faster responses are believed to show better processing.
+# memory|Memory and learning|memory|Sort examples of memory by their kind again|Plan a week of study with retrieval > mind#retrieval
+A person improves at tracing a|2|interpret|1=Learning is believed to need conscious memory.
+In a digit recall test scored|1|calculate|1=The digits are counted without regard to their places.
+What does grouping do for the|1|explain|3=Grouping is confused with sorting.
+Which memory holds where you were|1|recall|1=The memory of an event is confused with knowledge of facts.
+Which study plans use retrieval practice?|2|judge|Rereading is believed to work best because it feels easy.
+A student reads each chapter three|2|design|What feels easy while learning is believed to last.
+Which kind of memory is it?|1|apply|Everything that is remembered is believed to be stored in one system.
+People remember the first and last|1|recall|The two names are exchanged.
+# reward|Reward, emotion and decision|reward|Follow the value of the two patches again|Assign credit across several steps > mind#credit
+An action becomes more frequent because|2|apply|1=Negative is read as unpleasant, and the word is confused with punishment.
+With ε = 0.30 and two|2|calculate|1=All exploring choices are believed to be wrong ones.
+A transition has reward 0, next|3|calculate|1=The current value is not subtracted.
+The old value is 0.40, the|1|calculate|3=The reward is added in proportion without subtracting the old value.
+Why might five matching reports provide|2|judge|1=Agreement is believed to be suspicious in itself.
+What is the expected value of|1|calculate|1=The full number of points is given, without its chance.
+You expect a reward of 4|1|calculate|The full surprise is added.
+Name the kind of learning by|2|apply|Negative reinforcement is believed to be a punishment.
+The value begins at 0, the|2|calculate|The same amount is added in every trial.
+A disease affects 1% of people.|3|calculate|The base rate is ignored, and 90% is given.|Imagine 1,000 people and count.
+# language|Language and measurement of ability|language|Calculate the surprise of a word again|Judge the use of a test score > mind#intelligence
+A word has conditional probability 1/16.|2|calculate|1=The number of alternatives is given and not its logarithm.
+A timed test gives consistent scores.|2|judge|3=Consistent results are believed to need only a normal distribution.
+The surprisal of a word is|2|calculate|The surprisals are multiplied.
+Does the finding concern the reliability|2|apply|A test with stable results is believed to measure what its name says.
+A sentence is read word by|2|interpret|The longest word is chosen and not the one that forces a new reading.

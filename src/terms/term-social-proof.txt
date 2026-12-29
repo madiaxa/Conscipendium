@@ -1,0 +1,12 @@
+# idea|They must know something
+You stand at an unknown station with two exits. Everybody goes left. So do you. You have no reason except the others, and usually it is a good one. Following what many do because many do it is the effect of <strong>social proof</strong>.
+Robert Cialdini made the term popular in his book <em>Influence</em> of 1984. The pull is strongest when we are unsure and when the others are like us. A sign in a hotel that says how many guests use their towels twice works better than one that only asks.
+The weak point is that the others may be following too. Then a hundred people can hold up a single guess. Sellers know the effect as well, and so there are bestseller lists, laugh tracks and invented reviews.
+# example|A worked example
+Two restaurants stand side by side in a town you do not know. One is full and one is empty. Most people choose the full one without reading either menu.
+# try|Two restaurants, one after another
+Both are equally good. Each guest prefers the fuller one with the strength that you set. Predict what happens to the second one.
+LAB
+# check|A distinction to remember
+It is often a sensible shortcut, because others may know something. It fails when they are copying each other too, or when the numbers and reviews are invented.
+? A product has 4,000 reviews with five stars, all from the same week. What do you conclude?|Little about the product. So many equal voices in so short a time suggest that they are not independent and perhaps not real.

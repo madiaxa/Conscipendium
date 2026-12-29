@@ -1,0 +1,12 @@
+# idea|What the words do not say
+“How nice that you could come,” says the host at a quarter past ten. Dinner was at eight. Nobody hears a compliment. The meaning lies in the distance between the words and the situation. What a text lets us understand without saying it is its <strong>subtext</strong>.
+Writers use it because people rarely say outright what moves them. Two siblings argue about who gets the old clock and never mention the father. We understand that the quarrel is not about a clock. Readers who find this out for themselves believe it more than if they are told.
+It needs a clue: a detail that does not fit, a pause, an answer to a question that nobody asked. Ernest Hemingway compared a story to an iceberg, most of which is under water.
+<figure class="termFig"><svg viewBox="0 0 620 210" role="img" aria-label="A line of dialogue above a water line and three unspoken thoughts below it"><path d="M10 76L610 76" stroke="var(--neg)" stroke-width="3" stroke-dasharray="10 6" fill="none"/><path d="M200 76L250 24H370L420 76Z" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/><path d="M200 76L130 140L190 196H430L490 140L420 76Z" fill="var(--tint)" stroke="var(--ink)" stroke-width="2"/><text x="310" y="58" text-anchor="middle" font-size="17" fill="var(--ink)">“You are early.”</text><text x="310" y="112" text-anchor="middle" font-size="17" fill="var(--red)">You surprised me.</text><text x="310" y="144" text-anchor="middle" font-size="17" fill="var(--red)">I am not alone.</text><text x="310" y="176" text-anchor="middle" font-size="17" fill="var(--red)">Please go.</text><text x="20" y="62" text-anchor="start" font-size="17" fill="var(--ink)">said</text><text x="20" y="102" text-anchor="start" font-size="17" fill="var(--red)">meant</text></svg><figcaption>A small part is said. The rest carries it.</figcaption></figure>
+# example|A worked example
+“You are early,” she said, and did not move from the door. The words are about time. The meaning is that the visitor is not welcome.
+# try|Is there something underneath?
+LAB
+# check|A distinction to remember
+Subtext needs evidence on the page. If no action or detail points to the hidden meaning, the reader sees only a puzzling remark.
+? A test reader does not understand why the woman leaves the room. Should you add a sentence that explains it?|First add a clue and not an explanation, for example a glance at the letter on the table. Subtext fails when there is too little on the page.

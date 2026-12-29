@@ -1,0 +1,43 @@
+# claims|Etymological claims and evidence|claim|Ask what each word story would leave in old texts again|Investigate a word whose origin is unknown > etymology#next
+English *island* comes from Old English|2|explain|1=Every silent letter is believed to have been spoken once.
+What does an asterisk before a|1|recall|1=The asterisk is taken for a mark of great age in writing.
+English *brother* and Latin *frater* go|1|recall|1=Doublets, which stand in one language, are confused with cognates.
+A dictionary gives 1300 as the|1|interpret|1=The first record is taken for the birth of the word.
+A story says that a medieval|2|judge|1=Medieval writing is believed to have had no short forms.
+A word from which another word|1|recall|The term for a related word, cognate, is used for the source.
+A word was used once per|3|calculate|Three expected finds are believed to make a find certain.
+What does the evidence say about|2|judge|A story that explains every letter is believed because it is neat.
+Somebody says that *posh* stands for|2|judge|A story is accepted because nobody has disproved it.
+# routes|Borrowing and its routes|routes|Follow the trade routes of the word again|Follow a custom that travels like a word > culture#routes
+Why are function words such as|1|explain|1=Length is believed to decide what is borrowed.
+One author writes that most English|2|interpret|3=The two authors are believed to disagree about history and not to count differently.
+German *Wolkenkratzer*, “cloud-scraper,” was modeled on|1|apply|1=Every borrowed idea is called a loanword.
+Portuguese says *chá* for tea, and|1|explain|1=Different forms of a word are explained by unrelated languages.
+Trace the route by which most|1|interpret|The Portuguese route is chosen because it was the earlier trade.
+*Avon* comes from a Brittonic word|1|interpret|The older word is believed to describe a property of the water.
+Match each part of an English|2|recall|All endings are believed to come from Old English.
+# sounds|Sound correspondences|sounds|Line up the related words again, sound by sound|Test a family tree with shared changes > language#change
+English has *chief* with the sound|2|explain|1=The different sounds are explained by different source languages.
+*Catch* and *chase* both go back|1|recall|1=Minimal pairs, which differ in one sound, are confused with doublets.
+“Night” is *notte* in Italian, *noche*|3|interpret|1=The form with a double letter is believed to be the oldest in every case.
+Latin *ca-* became *cha-* in the|2|interpret|The northern form is chosen, because *cattle* is the more familiar word.
+Northern French kept the w that|1|apply|*Warranty* and its partner are believed to be unrelated, because they begin differently.
+Latin *octo* became Spanish *ocho*, and|2|apply|Each word is believed to change in its own way.
+How are the two words related?|2|judge|Two words that look alike are believed to have come from each other.
+# building|Word formation and reanalysis|building|Take the words apart again and check each part|Measure which patterns still make new words > language#productivity
+*Burglar* is recorded in the sixteenth|1|recall|1=Shortening a word is confused with blending two.
+Middle English *a napron* became *an|2|explain|1=The change is believed to be a loss of n in all words.
+Old English *brȳdguma*, “bride’s man,” became|2|explain|2=The new form is explained by a regular change of sounds.
+Match each word with the process|1|recall|Clipping and back-formation are confused, because both shorten a word.
+Which of these words were changed|2|judge|Every word that contains another word is believed to be a folk etymology.
+Three of these words are blends,|1|recall|Every word made of two others is called a blend.
+# meaning|Changes of meaning|meaning|Place the old and new senses side by side again|Study related senses in the present language > semantics#lexicon
+Old English *bed* or *gebed* meant|2|apply|1=Any link between two senses is called a metaphor.
+“*Meticulous* must mean fearful, because Latin|1|judge|1=The source is believed to be wrong, although only the conclusion is.
+Did the meaning of the word|2|judge|The first sense is believed to be the widest in every word.
+Put these senses of *silly* in|2|recall|The oldest sense is believed to be the one closest to today’s.
+# grammar|Grammaticalization and survival|grammar|Find the sentence that no longer needs the old meaning again|Watch a pattern become productive > language#productivity
+Which sentence shows that *be going|2|interpret|1=A sentence with real movement is chosen.
+Put the three stages of English|2|recall|*Not* is believed to have been the older form of negation.
+The word for a meaning has|1|calculate|After two half-lives the word is believed to be gone.
+Two sister languages each keep 80%|2|calculate|The two losses are added, which gives 60%, or only one language is counted.

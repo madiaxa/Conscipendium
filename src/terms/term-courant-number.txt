@@ -1,0 +1,13 @@
+# idea|Do not outrun your grid
+A weather program knows the air only at the points of a grid and only at certain moments. To find out what happens in a cell next, a simple method looks at the cell itself and its direct neighbors. This works only if nothing important can arrive from farther away during one step in time.
+Suppose the wind crosses three cells in one step. The air that arrives comes from a cell that the method never looked at. The result is not slightly wrong. The errors grow with each step until the numbers explode. So programmers check how many cells the flow crosses in one step. This is the <strong>Courant number</strong>:
+= C = speed × time step / cell width
+Making the cells half as wide doubles C, so the time step has to be halved as well. This is why finer forecasts cost so much more.
+# example|A worked example
+Air moves at 20 m/s over cells of 5,000 m. With a step of 100 s it travels 2,000 m, so the Courant number is 0.4.
+# try|Push the step too far
+A simple method carries a square pulse to the right for 40 steps. Predict what you will see just above C = 1.
+LAB
+# check|A distinction to remember
+Many simple methods fail if it is larger than one. Some other methods stay stable there, but they still lose accuracy.
+? A program is stable at 5 km cells and a step of 60 s. You refine the cells to 1 km. What is the largest step you should try first?|About 12 s. The cells are five times narrower, so the step must be five times shorter to keep the same Courant number.

@@ -1,0 +1,28 @@
+# intent|Intentional torts against people|intentional|Compare the four torts in the table again|Trace intent from one person or tort to another
+A child pulls a tablecloth, knowing that the hot soup on it will certainly spill on his aunt. He does not want to hurt her. Does he have the intent for battery?|2|judge|1=Intent is confused with a wish to do harm.
+A woman kisses a sleeping stranger on a train. He learns of it from another passenger the next day. Which tort fits?|2|apply|2=Awareness is believed to be required for battery as it is for assault.
+A man swings a stick to frighten his brother. It slips and hits a passerby. What does the law do with his intent?|2|apply|2=An unexpected victim is believed to turn the act into carelessness.
+# things|Land and things|propertyharm|Compare a borrowed bicycle with one that is sold|Measure how serious an interference is
+A student takes a classmate’s laptop by mistake, notices it after an hour and returns it unharmed. Why is this not conversion?|2|judge|2=Mistake is believed to be a defense to all intentional torts.
+A hiker reasonably but wrongly believes that a meadow belongs to a public park. She walks across it and damages nothing. Is she liable for trespass to land?|2|apply|1=A reasonable mistake is believed to remove the intent.
+# privileges|Defenses to intentional torts|privilege|Compare public and private necessity again|Decide how much force a defense allows
+Match each story with the privilege.|1|recall|The two kinds of necessity are treated alike.
+A shop owner tired of burglars wires the door handle of the closed shop so that it gives a dangerous electric shock. A burglar is badly injured. What decides the claim?|3|judge|1=A wrongdoer is believed to lose every right.
+# nofault|Strict liability|strict|List the questions for an abnormally dangerous activity|Test whether the harm is the kind behind the rule
+A circus tiger that has always been gentle scratches a keeper’s visitor through no fault of the circus. Which statement is right?|2|apply|1=The rule for pets is applied to a wild animal.
+A truck carrying explosives rolls backward slowly and crushes a parked bicycle. Nothing explodes. Why is strict liability unavailable?|2|judge|3=The scope of the rule is confused with the question of common use.
+# products|Defective products|products|Name the defect in six products again|Compare strict liability with negligence for a shop > othertorts#transfer
+A grocery store sells a sealed jar that contains a piece of metal. The store could not have known. May a customer who is cut sue the store in strict liability?|2|apply|1=Strict liability is confused with negligence.
+Which facts support a claim that the design of a lamp is defective?|2|interpret|Damage to one item is taken for a defect in the design.
+# nuisance|Nuisance|nuisance|Weigh the cement plant against its neighbors again|Choose between money and an order to stop
+A musician with unusually sensitive hearing sues because her neighbor’s children play in their garden in the afternoon. No one else minds. Why does the claim fail?|2|apply|2=Nuisance is confused with trespass, or limited to what can be touched.
+A chemical spill closes a public beach. Why can the owner of the beach’s only boat rental sue for public nuisance when an ordinary swimmer cannot?|2|explain|3=A greater inconvenience of the same kind is treated as enough.
+# words|Defamation and privacy|reputation|Change the person and the reporter’s knowledge again|Combine defamation with a privacy tort > othertorts#transfer
+A public official who sues for defamation must prove that the speaker knew the statement was false or acted with reckless [[disregard;indifference]] of whether it was true.|1|recall|Actual malice is taken to mean spite.
+A newspaper carelessly reports that a private citizen caused a train crash. She proves negligence and shows that she lost her job. She also asks for punitive damages. What result does the Constitution require?|3|judge|1=The rule for public officials is applied to private people.
+A website truthfully publishes the medical records of an unknown bus driver. Which claim fits best?|2|judge|1=Truth is believed to defeat every claim about published words.
+Sort the statements about a restaurant by whether they can be defamatory.|2|apply|The words “I think” are believed to turn a fact into an opinion.
+# business|Lies and interference|economic|Name the best claim in five stories again|Separate interference from competition
+A salesperson says, “This is the finest watch you will ever own.” The buyer is disappointed and sues for fraud. What is missing?|2|judge|2=Any disappointed expectation is believed to show fraud.
+Two bakeries want the same hotel as a customer. One wins it by offering a lower price before any contract is signed. Can the other sue for interference?|2|judge|1=An expected deal is protected as if it were a contract.
+A landlord tells a tenant’s employer, “She is a thief.” He believes it because a neighbor said so. It is false, and the tenant is dismissed. Discuss her claim for defamation and his best defense.|3|design|An honest belief is taken for a complete defense.

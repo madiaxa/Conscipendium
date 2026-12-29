@@ -1,0 +1,23 @@
+# sunflowers|Sunflowers and cores|picture|Look for the core of three sets again|Decide which families of four sets form a sunflower
+Which three sets have the same|1|interpret|1=Each pair shares an element, but not the same one.
+Three sets have no elements in|1|interpret|1=An empty core is believed not to be allowed.
+What is the largest number of|2|calculate|1=The two triangles are not found, so a smaller family is taken for the best.|Draw the pairs as lines between points.
+More than 60 sets each contain|1|explain|1=An average is taken for the exact value at every element.
+There are k boxes with 2 objects each.|2|explain|1=The sizes are discussed, although all sets have k elements.
+The sets {1, 2, 5}, {1,|1|interpret|The core is counted with the petal, which gives 4.
+Do the three sets form a|1|interpret|Three sets that touch each other pairwise are always called a sunflower.
+There are k boxes with 2 objects each,|1|calculate|The objects are counted, which gives 10.
+The sets {1, 2, 7} and|1|apply|One element of an existing petal is used again.
+# bounds|The sunflower lemma and its bounds|lemma|Go through the classical proof again|Work out the classical bound for four petals
+In the classical proof of the|2|explain|2=The common core is believed to touch everything.
+The classical bound promises 3 petals|1|calculate|k! is replaced by k².
+Put the steps of the proof|2|explain|The popular element is removed before it is shown to exist.
+Compare the classical bound k! ×|2|calculate|The power is believed to stay ahead for ever because it leads at first.
+Match each case in the modern|3|explain|A popular group is believed to block a sunflower, although it is its core.
+# claims|What a theorem settles|gap|Read the order of the quantifiers in the conjecture again|Read the order of the quantifiers in a definition of a limit > realanalysis
+For every k there is a|3|explain|1=The comparison of powers and factorials is turned round.
+A computer has checked every step|2|judge|1=The computer is believed to leave the inferences unchecked.
+Which statements would show that the|3|judge|A constant that depends on k is believed to be enough.
+Razborov’s method of 1985 replaces many|2|recall|The petals are kept and the common part is dropped.
+A theorem says: for every r|3|interpret|The existence of a base is taken for knowledge of the best base.
+A computer has checked a proof|2|judge|Either the computer check is believed to settle everything or it is believed to be worthless.

@@ -1,0 +1,12 @@
+# idea|How far does a kilogram go?
+A rocket moves by throwing mass backward. Two things count: how much it throws and how fast. Fuel is heavy and has to be carried along, so it pays to throw little and throw it fast. The <strong>specific impulse</strong> measures how well an engine does this.
+It is stated in seconds, which seems odd at first. Think of an engine that holds up its own fuel. If one kilogram of propellant can produce a push equal to its own weight for 300 seconds, the specific impulse is 300 seconds. Multiply by 9.81, and you have the speed of the exhaust in meters per second.
+Solid boosters reach around 270 seconds, hydrogen with oxygen about 450, ion engines 3,000 and more. The gain is enormous, because the mass of the fuel grows exponentially with the speed you want to reach.
+# example|A worked example
+An engine with a specific impulse of 300 seconds throws its exhaust backward at about 300 × 9.81 ≈ 2,940 meters per second. One with 450 seconds reaches about 4,410 and needs less propellant for the same change of speed.
+# try|Plan a trip
+Reaching orbit takes about 9.4 km/s. Predict how much of the rocket must be fuel at 300 seconds and at 450.
+LAB
+# check|A distinction to remember
+A high value does not mean a strong push. An ion engine can reach 3,000 seconds and push no harder than the weight of a few sheets of paper. It cannot lift itself from the ground, yet it can work for months in space.
+? Why do rockets not simply use ion engines for the launch?|To rise, the push must exceed the weight. An ion engine pushes with less than a newton, while a rocket weighs millions. It saves fuel but cannot lift anything off the ground.

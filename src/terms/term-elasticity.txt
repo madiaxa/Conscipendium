@@ -1,0 +1,13 @@
+# idea|Who notices a higher price?
+The price of salt doubles. You will hardly buy less, since it is a tiny part of your budget and nothing replaces it. The price of one brand of orange juice doubles. You reach for the bottle next to it. Buyers react weakly in the first case and strongly in the second. The <strong>price elasticity of demand</strong> measures this reaction.
+Suppose a price rises by 10% and sales fall by 5%. The elasticity is −5 / 10 = −0.5. The reaction is weaker than the change, and the demand is called <em>inelastic</em>. If sales fall by 20%, the elasticity is −2, and the demand is <em>elastic</em>. Percentages are used so that loaves and cars, dollars and yen can be compared.
+Sellers care about the border at −1. If demand is inelastic, a higher price brings in more money. If it is elastic, a higher price brings in less.
+# example|A worked example
+With Q = 100 − 2P, at P = 30 the quantity is 40. Point elasticity is (dQ/dP)(P/Q) = −1.5. A small 1% increase in price predicts about a 1.5% fall in quantity. Revenue falls locally because the loss of sales outweighs the higher price.
+# try|Find the best price
+Sales follow Q = 100 − 2P. Predict at which price the income is greatest, and what the elasticity is there.
+LAB
+The amount is the height and the price is the width, so the area is the income.
+# check|A distinction to remember
+Elasticity is not the slope. Along the straight line above the slope is always −2, but the elasticity runs from almost 0 at low prices to very large negative numbers at high ones. One unit less means little when 90 are sold and much when 4 are sold.
+? Gasoline becomes 20% more expensive. In the first month people buy 4% less, after three years 12% less. Why the difference?|In a month people can only drive less. In three years they can buy other cars, move or find another job. Demand is usually more elastic over a longer time.

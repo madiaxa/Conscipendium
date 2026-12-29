@@ -1,0 +1,12 @@
+# idea|From scores to shares
+A judge gives three singers the scores 2, 1 and 0. How would you divide a prize of 100 according to these scores? You could divide by the total, but what if a score is negative? You need a rule that accepts any numbers and always produces positive shares that add up to 1.
+<strong>Softmax</strong> does it in two steps. First raise the number e ≈ 2.718 to the power of each score. This is always positive, and each extra point multiplies the result by 2.718. Then divide each result by the total.
+The name says what it does. A hard maximum would give everything to the winner. The soft one gives the winner the most and leaves something for the others. A setting called <em>temperature</em> controls how soft it is. A language model uses softmax to turn its scores into the probabilities of the next <a href="glossary-tokenizer.html" class="termLink">token</a>.
+# example|A worked example
+For the scores 2, 1 and 0, the powers are about 7.39, 2.72 and 1, with a total of 11.11. The probabilities are 0.665, 0.245 and 0.090. They add up to 1, and the order of the scores is kept.
+# try|Change the temperature
+The third score stays at 0. Predict what happens to the shares when the temperature is very low and very high.
+LAB
+# check|A distinction to remember
+Only the differences between scores matter. The scores 12, 11 and 10 give the same probabilities. A high probability means that a score is higher than its rivals. It does not prove that the answer is right.
+? A model that has never seen a zebra must choose between cat, dog and horse. Softmax gives horse 0.97. Is the model right to be so sure?|The 0.97 says only that horse scored much higher than cat and dog. “None of these” was not among the choices.

@@ -1,0 +1,13 @@
+# idea|A note that says where
+A cloakroom ticket is not a coat. It is a small piece of paper with a number, and the number tells the attendant where the coat hangs. The ticket is easy to carry, and handing it to a friend does not move the coat.
+The memory of a computer is a long row of numbered cells. The number of a cell is its address. A value that is itself such an address is a <strong>pointer</strong>. To follow it means to go to the cell with that number and use what lies there.
+Pointers let a program hand over a large object by passing one small number. They also let objects refer to one another, so that lists, trees and networks can be built.
+# example|A worked example
+Cell 20 holds 7. The variables p and q both hold 20. If the program stores 9 in the cell that p points to, cell 20 now holds 9. Reading through q also gives 9, although nobody touched q. Both are tickets for the same coat.
+Now store 21 in p itself. This does not change cell 20. It gives p another ticket.
+# try|Two tickets
+Which of the three actions changes what q finds? Decide first, then choose them one at a time.
+LAB
+# check|A distinction to remember
+Changing a pointer and changing the thing it points to are different acts. Copying a pointer copies the address and not the object. A pointer can also outlive its object. If the memory has been given back and used for something else, the old address leads to a stranger’s data.
+? A program copies the pointer to a photograph into ten variables. Then it turns the photograph upside down through one of them. What do the other nine show?|The photograph upside down. There was only one photograph, and all ten variables lead to it.

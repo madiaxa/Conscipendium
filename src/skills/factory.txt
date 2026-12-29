@@ -1,0 +1,33 @@
+# precision|Precision and matching parts|parts|Raise the share of joints that fit again|Read the fits on a drawing > blueprint#fits
+Which purchase is a capital|1|recall|2=Every durable thing is called a capital good, even if it produces nothing.
+Three metal plates are scraped|2|explain|1=Two surfaces that match are believed to be flat.
+A product has 20 joints.|2|calculate|2=The chances are added up, so 20 joints lose 2% each only once.
+A product has 10 joints,|2|design|The share for single joints is set equal to the share for the whole product.
+Three blocks of 10 ±|3|calculate|The tolerance of the stack is believed to equal that of one block.
+# flow|Bottlenecks and moving lines|bottleneck|Add a worker to the slowest step again|Find what slows a processor down > cpu#performance
+Four steps of a job|1|calculate|2=The average of the steps is used and not the slowest step.
+The slowest step of a|2|explain|3=A second machine is believed to have a fixed effect.
+A line must deliver a|2|design|1=A faster conveyor is believed to shorten the work at a station.
+A line has steps of|2|calculate|After the slowest step is doubled, its new time is used although another step is slower now.
+A plant works 8 hours|3|calculate|4.5 stations are rounded down, or the breaks are not subtracted.
+Four steps follow each other.|2|interpret|The step with the longest time is chosen without dividing by its workers.
+# queues|Queues and work in process|queues|Fill the workshop with more orders again|Ask how waiting packets share a network > internet#tcp
+A workshop holds 300 unfinished|1|calculate|1=The rate is given in place of the time.
+For a machine with random|3|calculate|1=The wait is believed to grow as slowly as the load.
+A clinic treats 24 patients|2|calculate|The 8 hours are divided by the 24 patients, which gives the time between two patients.
+A workshop completes 60 parts|2|calculate|A part is believed to leave sooner only if the machines run faster.
+# economics|Quality and cost|cost|Change the number of pieces in the cost comparison again|Plan the money of a small business > business#money
+A hand method costs $30|2|calculate|1=The purchase is divided by the price of the hand method and not by the saving.
+Why might a computer-controlled mill|2|explain|1=A programmable machine is believed to cost nothing before the first piece.
+Is this a fixed or|1|recall|A cost that is paid only once is believed to vary with the output.
+A step that takes 60|2|calculate|The faulty parts are believed to cost only their material.
+Method A costs $5,000 once|2|calculate|The method with the lower cost for each piece is believed to be cheaper for every order.
+# automation|Automation and people|lights|Run the line through the night again|Follow automatic trades that feed each other > flashcrash#feedback
+Each of 5 machines stops|3|calculate|1=The chance of a single machine is given for the whole line.
+Why does a stock of|1|explain|2=A store between machines is believed to reduce the unfinished parts.
+An automatic control system fails|2|explain|1=A rare fault is believed to be hard only because it is large.
+A robot has stopped in|1|judge|1=A machine that stands still is believed to be safe.
+Which measures help a line|2|design|More speed is believed to make up for every stop.
+A machine runs for 90|2|calculate|A chain is believed to be as available as its single machines.
+A person must clear a|2|recall|The switch is turned off, but nobody tests whether the machine can still start.
+A plant wants to replace|3|judge|Automation is believed to remove the need for skilled people.

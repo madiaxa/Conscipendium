@@ -1,0 +1,12 @@
+# idea|Who has the next generation?
+Beetles of two colors live on a dark tree. Birds find the green ones more easily. Nobody teaches the beetles anything, and no beetle changes its color. But more brown beetles live long enough to have young, and the young are brown like their parents. A generation later there are more brown beetles. Repeat this fifty times.
+This is <strong>natural selection</strong>. Charles Darwin and Alfred Russel Wallace presented the idea in 1858. It needs three things. Individuals must <em>differ</em>. The differences must be <em>inherited</em>. And they must <em>matter</em> for how many offspring an individual leaves. Where all three are given, the population changes, without a plan and without a goal.
+A small advantage is enough, because it works like compound interest.
+# example|A worked example
+Birds eat the beetles they can see. On dark bark, 60% of the brown beetles and 30% of the green ones live long enough to breed. If both began equally common and color is inherited, two thirds of the breeding beetles are now brown.
+# try|Give one color a small advantage
+Brown begins as a rarity, 1 in 100. Predict how many generations an advantage of 5% needs to make it common.
+LAB
+# check|A distinction to remember
+Three things are needed, namely variation, inheritance and a difference in success. Nothing plans ahead and no single beetle changes. A feature that helps in one place can harm in another. Chance also changes populations, and that process is called genetic drift.
+? A gardener breeds larger and larger pumpkins by sowing only the seeds of the largest. Is this natural selection?|The mechanism is the same: variation, inheritance and unequal reproduction. Because a person chooses, it is called artificial selection. Darwin used it as his first argument.

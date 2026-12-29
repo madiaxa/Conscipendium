@@ -1,0 +1,12 @@
+# idea|Costs that land next door
+You decide to practice the drums at night. You weigh the fun against the effort. You may forget the family on the other side of the wall, because their lost sleep does not cost <em>you</em> anything. An effect on somebody outside the decision, which the decision does not take into account, is an <strong>externality</strong>.
+It need not be bad. A beekeeper’s bees also pollinate the neighbor’s apple trees. A person who is vaccinated protects others. Harmful effects lead to too much of an activity, because the actor sees only part of the cost. Helpful ones lead to too little.
+The usual remedies let the actor feel the whole effect: a tax or a fine, a payment for the helpful side, a rule, or an agreement between the neighbors.
+# example|A worked example
+A bakery chooses when to run a noisy mixer. A midnight shift saves 30 in electricity but costs neighbors an estimated 45 in lost sleep. The private gain coexists with a social loss of 15. A quieter machine would change both options.
+# try|Choose the hours of the mixer
+Each hour at night saves the bakery less than the hour before and costs the neighbors more. Predict who wants how many hours, then add a charge.
+LAB
+# check|A distinction to remember
+Ordinary changes in market prices also affect other people. In competitive markets these transfers alone are different from direct spillovers such as noise. Ask what real cost is missing from the decision.
+? Someone opens a second bakery in the street, and the first one loses customers. Is this an externality of the kind that calls for a remedy?|Economists would usually say no. The loss of the first baker is a gain for the customers and the second baker. It works through prices, and no real cost is hidden from the decision.

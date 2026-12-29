@@ -1,0 +1,13 @@
+# idea|An area that counts hits
+Throw many small balls without aiming at a wall on which a few plates hang. The share of balls that hit a plate tells you how much of the wall the plates cover. You can measure the size of a plate without seeing it.
+Physicists do the same with beams of particles. They count which share is thrown off its course by a target with a known number of atoms. The area that each atom seems to have is its <strong>scattering cross section</strong>.
+For very small things this area is not a real size. A particle behaves like a wave, and it can be deflected by a force without touching anything. So the cross section also depends on the speed of the beam and on the force. A common unit is the barn, 10⁻²⁸ square meters, about the size of a large atomic nucleus.
+# example|A worked example
+A foil holds 10²⁴ atoms per square meter. Each has a cross section of 100 barn, or 10⁻²⁶ square meters. Together they cover 10²⁴ × 10⁻²⁶ = 0.01 of the area. So 1% of the beam is scattered.
+A slow neutron that meets a free proton finds a cross section of about 20 barn, hundreds of times the area of the proton. With fast neutrons it is much smaller.
+# try|Make the target thicker
+Predict which share of the beam gets through if you double the thickness. Is twice as much lost?
+LAB
+# check|A distinction to remember
+The total cross section counts all scattered particles. The <em>differential</em> cross section tells how many go into each direction. Two targets can agree in the first and differ completely in the second.
+? A target has a cross section of almost 0 for electrons of one special speed. Has the atom vanished?|No. The electrons are still influenced inside the atom, but their wave leaves as if nothing had happened. Noble gases do this to slow electrons.

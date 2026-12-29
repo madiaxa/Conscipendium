@@ -1,0 +1,60 @@
+<p class="lead">A piece of cardboard and a spring day are enough to make a clock that never needs winding. In this tutorial you will draw a sundial for the exact place where you live, cut it out, point it at the pole of the sky and read the time from it, usually to within five or ten minutes. Then you will find out why it disagrees with your phone, and correct it.</p>
+Many garden sundials are only ornaments, because they were made for another latitude. Yours will work, since this page calculates the lines for your own position. You need a printer, or a ruler and a protractor.
+! Never look at the Sun, not even for a moment or through dark glasses. Everything here is done by looking at shadows.
+# plan|How a shadow tells the time|Before you build
++ know-dial|Learn what the dial does
+The Earth turns once a day, so the Sun seems to circle around us once a day. It moves around a line that runs parallel to the axis of the Earth. A full circle has 360° and a day has 24 hours, so the Sun moves <strong>15° in an hour</strong>.
+Now imagine a straight stick that is parallel to the axis of the Earth. The Sun circles around that stick at a steady pace, at every season. In summer the Sun stands higher and in winter lower, but at a given hour it is always on the same side of the stick. So the shadow falls along the same line at that hour, all year. An upright stick does not have this property, and its shadow at 9 in the morning wanders with the seasons.
+The slanted edge that casts the shadow is called the <strong>style</strong>, and the piece that carries it is the <strong>gnomon</strong>, pronounced <em>NO-mon</em>. The angle between the style and the level plate must equal your <strong>latitude</strong>, your distance from the equator in degrees. That tilt makes it parallel to the axis.
+> Say in your own words why the style must be tilted. If you can also say what it would look like at the North Pole, you have understood it. There it stands straight up.
++ find-place|Find your position
+Open a map program, press on the place where the dial will stand and read its two numbers. The first is the latitude and the second the <strong>longitude</strong>, your distance east or west of Greenwich in London. A minus sign means south for the latitude and west for the longitude. One decimal place is enough.
+> The numbers describe the right part of the world. New York is near 40.7 and −74.0, Madrid near 40.4 and −3.7, and Sydney near −33.9 and 151.2.
+# draw|Draw the dial|At the table
++ set-latitude|Set your latitude
+Move the slider to your latitude and choose your hemisphere. Before you do, look at the angle between the lines for noon and for 1 o’clock. Will it grow or shrink when you go nearer to the equator?
+<div class="lab pad"><h3>A dial for your latitude</h3><div id="sdHalf" class="bank" role="group" aria-label="Hemisphere"></div><div id="sdLat"></div><svg id="sdPlot" class="plot" viewBox="0 0 620 420" role="img" aria-label="The plate of the sundial with its hour lines, seen from above"></svg><div id="sdRead" class="valueBox" role="status"></div><div class="row"><button type="button" class="primary" id="sdSave">Save the dial to print</button></div><p class="guide" id="sdSaid" role="status">The file has the plate and the gnomon on one page, in real size.</p></div>
+It shrinks. On the plate, the hour lines are spaced unevenly, because the plate is level and the Sun’s circle is tilted. The angle of a line from the noon line follows this rule.
+= tan(angle on the plate) = sin(latitude) × tan(15° × hours from noon)
+<div class="tableView" tabindex="0" role="region" aria-label="Angles of the hour lines for your latitude"><table><thead><tr><th>Hours before noon and after noon</th><th>Angle from the noon line</th></tr></thead><tbody id="sdTable"><tr><td>1</td><td>The table fills in when the page runs its script.</td></tr></tbody></table></div>
+Check one line by hand. At a latitude of 40°, sin 40° ≈ 0.643. Three hours from noon, tan 45° = 1. So the tangent of the angle is 0.643, and the angle is about 32.7°.
+> The lines for 6 in the morning and 6 in the evening form one straight line, at right angles to the noon line. This is true at every latitude.
++ print-dial|Print it, or draw it by hand
+Press <strong>Save the dial to print</strong>. Open the file in a web browser and print it at 100% size on A4 or US Letter paper. Turn off any option called “fit to page.”
+Without a printer, draw a line across a sheet of cardboard and mark a point in its middle. That is the center, where all lines meet. Draw the noon line up from it at a right angle. With the protractor at the center, mark the angles from the table on both sides and draw the hour lines. For the gnomon, draw a triangle with a right angle. One of its other angles equals your latitude, and the side between that angle and the right angle is 8 cm long.
+> Measure the line marked 5 cm on the print. If it is 4.8 cm long, the angles are still right and the dial works. If the page is stretched in one direction only, the angles are wrong. Measure the height and the width of the frame to find out.
+# build|Build it
++ cut-parts|Cut and glue the parts
+Glue the sheet to stiff cardboard and let it dry flat under a book. Cut out the plate along its frame. Cut out the triangle and its two flaps. Score the fold lines with the back of a knife, and fold one flap to the left and the other to the right.
+! Cut on a thick board, along a metal ruler and away from your fingers.
+> The slanted edge of the triangle is straight. This is the edge that tells the time, so cut it with the most care.
++ set-gnomon|Set the gnomon upright
+Put the triangle on the noon line. The corner with your latitude angle goes exactly to the center, where the lines meet. The high end points toward 12. Glue down the flaps.
+> Hold a book or another square corner beside the triangle. It stands upright and leans to neither side. A lean of a few degrees can shift the reading by ten minutes or more.
+# place|Point it at the pole|Outside, on a sunny day
+A dial that points the wrong way is a clock that was set wrong. A compass is a poor guide, because it points to the magnetic pole, which can differ from true north by many degrees, and because metal and phones disturb it. The Sun itself is better.
++ find-noon|Calculate when the Sun is highest
+When the Sun crosses the line from north to south, it is noon on a sundial. Your clock usually shows another time then, for two reasons.
+<ul><li><strong>Your place in the time zone.</strong> A whole zone shares one time, but the Sun needs 4 minutes for each degree of longitude. The farther west you live within your zone, the later it arrives.</li><li><strong>The season.</strong> The Earth’s path around the Sun is a slight oval, and its axis is tilted against that path. The Sun therefore runs up to 16 minutes ahead of an even clock in early November and about 14 minutes behind it in February. The difference is called the <strong>equation of time</strong>.</li></ul>
+The offset of a time zone is its difference from Coordinated Universal Time (UTC). It is −5 in New York in winter and −4 in summer. Phones show it in the settings for date and time, often as GMT−5.
+<div class="lab pad"><h3>Correct for place and season</h3><div id="sdClock"></div><svg id="sdClockPlot" class="plot" viewBox="0 0 620 340" role="img" aria-label="The difference between sundial and clock through the year for your position"></svg><div id="sdClockRead" class="valueBox" role="status"></div></div>
+> With a longitude of −74, an offset of −5 and 1 November, the page shows noon at about 11:40. For the same place and 11 February it shows about 12:10.
++ mark-north|Mark the line with a hanging thread
+Choose a level place that has sun around noon. Tie a small weight to a thread and hang it from a branch, a chair or a broom handle across two chairs. When the clock shows the time you calculated, mark two points on the shadow of the thread and join them with chalk. This line runs from true north to true south.
+> Watch the shadow for ten minutes more. It moves away from your line. If you missed the moment by 4 minutes, the line is off by a degree or more, so repeat it on another day if you can.
++ place-dial|Set down the dial
+Lay the noon line of the dial on the chalk line. In the northern hemisphere, the 12 and the high end of the gnomon point north. In the southern hemisphere, they point south. Check with a bubble level, or with a marble, that the plate is level in both directions.
+> At the calculated time of noon, the gnomon’s shadow is a thin line on the 12.
++ read-dial|Read the time
+Look where the edge of the shadow that comes from the slanted edge crosses the numbers. Between two lines, estimate. Halfway between 2 and 3 is about 2:30. Then add the correction that the page shows for today.
+> Compare the corrected time with your clock at 10 in the morning and at 3 in the afternoon. If both agree within ten minutes, the dial is built and placed correctly.
+# mend|When it is wrong
+<div class="tableView" tabindex="0" role="region" aria-label="Faults and their repair"><table><thead><tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody><tr><th>Wrong by exactly an hour</th><td>Daylight saving time</td><td>Use the present offset from UTC</td></tr><tr><th>Slow in the morning and fast in the afternoon, or the reverse</th><td>The tilt does not match your latitude, or the plate is not level</td><td>Check the angle of the gnomon and the level</td></tr><tr><th>Too early or too late all day by a similar amount</th><td>The dial is turned</td><td>Find the noon line again</td></tr><tr><th>Right in one season and wrong in another</th><td>The equation of time was left out, or the style is not parallel to the axis</td><td>Correct for the date, then check tilt and direction</td></tr><tr><th>No reading early or late</th><td>The Sun is below the horizon or behind a building</td><td>Nothing is wrong</td></tr></tbody></table></div>
++ keep-dial|Make one that lasts
+Cardboard survives until the first rain. When yours has proved itself, copy the lines with a pencil onto slate, painted wood or a tile, and make the gnomon from sheet metal or plywood. If the gnomon is thicker than about 2 mm, it has two slanted edges. Leave a gap as wide as its thickness along the noon line, measure the morning lines from one edge and the afternoon lines from the other.
+> You can take the dial anywhere at the same latitude. If you move far north or south, make a new one.
+You have now used the turning Earth as a clock. <a href="the-measurement-of-time.html#sky">The Measurement of Time</a> explains why nobody relies on it alone any more. <a href="climate-and-the-earth-system.html#balance">Climate and the Earth System</a> follows the same sunlight as it warms the ground.
+# sources|Sources and what was tested
+The angles and the equation of time were calculated for this page. The angles were compared with a separate calculation of the shadow in three dimensions, and the times of noon with the formula of the National Oceanic and Atmospheric Administration (NOAA). They agree within one minute. The dial’s file was opened in a web browser. <strong>Nobody has built the cardboard dial from these instructions yet.</strong>
+<ul><li>The rule for the hour lines: <a href="https://sundialsoc.org.uk/discussions/glossary-a-z/33">Sundial equations</a>, British Sundial Society.</li><li>How the angles arise: <a href="https://www.ams.org/samplings/feature-column/fc-2011-08">The Shadow Knows</a>, American Mathematical Society.</li><li>The equation of time: <a href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF">General solar position calculations</a>, NOAA. Its <a href="https://gml.noaa.gov/grad/solcalc/">solar calculator</a> gives the time of solar noon for any place and day, so you can check this page.</li></ul>
+Read on 24 December 2026.

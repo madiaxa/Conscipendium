@@ -1,0 +1,31 @@
+# first|First-order equations|linear|Solve the equation with an integrating factor again|Add noise to a first-order equation > stochastic#ito
+Newton’s law of cooling is|2|apply|3=The same number of degrees is believed to be lost in each 10 minutes.
+Which factor makes the left|2|calculate|1=The factor for a constant coefficient 2 is used.
+The solution of y′ = 2ty|2|calculate|The slope is taken without the factor 2t.
+The solution of y′ +|2|calculate|The constant of integration is multiplied by nothing, although it belongs inside the bracket.|Multiply by e^(2t) and integrate.
+A tank holds 100 L|3|apply|The outflow is calculated with the constant inflow concentration.|Write the balance of the salt: inflow minus outflow per minute.
+# theory|Existence and uniqueness|uniqueness|Follow the two solutions from one start again|See the fixed-point theorem at work > realanalysis#metric
+Which equation has more than|3|judge|1=Fast growth is confused with a failure of uniqueness.
+The right side f(t, y)|3|judge|1=A smooth right side is believed to give a solution for all time.
+Put the steps of the|3|apply|The fixed point is taken before the map is known to shrink distances.
+The picture claims to show|2|interpret|Curves that only come close are taken for curves that meet.
+The solution of y′ = y²|2|calculate|The solution is believed to exist for all time, because the right side is smooth.|Separate the variables and look for a zero of the denominator.
+The equation y′ = 3y^(2/3)|3|explain|A solution is accepted without being put into the equation.
+# oscillation|Oscillations and boundary problems|oscillators|Change the damping of the oscillator again|Turn a string into many oscillators > pdes#waves
+The equation x″ + 6x′|2|calculate|1=The discriminant is set to zero without the factor 4.
+For which λ does −y″|2|calculate|1=The factor π² is left out.
+The solution of x″ +|2|calculate|The root is added to the exponent only once, although the start speed needs a second term.|The characteristic equation has a double root.
+For x″ + 9x =|2|calculate|The driving frequency is subtracted without squares.|Try x = A cos 2t.
+# systems|Systems, phase plane and stability|phase|Choose the trace and the determinant again|Study rest points of a population model > ecology
+A has the eigenvalues 2|2|interpret|3=The growing part is believed to be hidden by the decaying one.
+A 2 by 2 system|2|interpret|1=Complex eigenvalues are assumed without a look at the discriminant.
+Match each trace T and|2|recall|A negative determinant is overlooked when the trace is positive.
+The system x′ = y,|2|design|The trace is negative, but the determinant is too small for a spiral.
+At a rest point the|3|judge|3=The picture of the linear part is carried over to the nonlinear system.
+The system x′ = x(3|3|calculate|The Jacobian matrix is evaluated at the origin only.|Differentiate both right sides, then insert each rest point.
+For x′ = Ax with|2|calculate|The eigenvalues are put in, but the start is not split along the eigenvectors.|Write (3, 1) as a sum of multiples of (1, 1) and (1, −1).
+# longrun|Cycles and chaos|chaos|Let two close starts separate again|Predict the weather with many forecasts > forecast
+A solution of a smooth|3|recall|1=Bounded motion without a rest point is believed to be chaotic even in the plane.
+A model doubles small errors|2|calculate|1=The factor of 1,000 is multiplied by the doubling time.|How many doublings make up a factor of 1,000?
+Which statements about chaotic systems|3|judge|Every irregular system is believed to be random.
+In polar coordinates a system|3|calculate|The radius at which the speed is largest is chosen.|A cycle needs a radius that does not change.

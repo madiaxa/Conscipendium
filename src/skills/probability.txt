@@ -1,0 +1,78 @@
+# outcomes|Outcomes, events and meaning|outcomes|List the outcomes of two coins again|Model a drawn number as a measure > stochastic#spaces
+A red die and a|1|calculate|1=Results that differ only in the order of the dice are counted once.
+Two fair coins are tossed.|2|explain|1=The coins are blamed, although each of them is fair.
+In probability theory, what is|1|recall|1=An event is confused with one run of the experiment.
+A forecaster gives rain a|2|interpret|1=A chance of 20% is believed to mean that it should not rain.
+Which of these does not|2|recall|3=Equal likelihood is believed to be part of the axioms, so a true axiom is picked.
+Which source of a probability|2|judge|2=Every probability is believed to be a frequency in many trials.
+# counting|Counting|counting|Count selections with and without order again|Count arrangements with repeated parts > discrete
+In how many ways can|2|calculate|1=Every order of the same three people is counted.
+Two fair dice are rolled.|1|calculate|1=The number of ways for each sum is not counted.
+Why is n! / (n|2|explain|1=The division is explained by identical things.
+A drawer holds 4 blue|2|calculate|Ordered pairs are counted, which gives 42.
+Four runners finish a race|1|calculate|The four runners are multiplied as 4 × 4.
+Five cards are dealt from|3|calculate|The number of favorable hands is divided by the wrong total, or order is used in one of the two.|Count the hands with exactly two aces and three other cards.
+# rules|Sums and complements|adding|Shade the overlap of two events again|Handle three overlapping events > sets
+Events A and B have|1|calculate|1=The overlap is counted twice.
+When may you simply add|2|recall|1=Independence is confused with events that exclude each other.
+What is usually the shortest|2|apply|1=The ten probabilities are added.
+The probability of at least|2|calculate|Four times one sixth is given.
+Of 80 travelers, 45 speak|2|calculate|The overlap is subtracted once for each language.|Draw two overlapping circles and start with the overlap.
+Which statements hold for all|2|judge|Rules for independent events or for events that exclude each other are used without their condition.
+# conditional|Conditional probability and independence|condition|Remove the outcomes that the condition rules out again|Measure dependence in bits > shannon#together
+Two fair dice are rolled,|3|calculate|1=The information is treated as if it named one particular die.
+Two fair dice, one red|2|calculate|1=The answer for “at least one six” is given.
+Which expression defines the conditional|1|recall|1=The probability of the wrong event stands in the denominator.
+One card is drawn from|1|calculate|1=The share in the whole deck is given.
+In a class, 12 of|1|calculate|The 3 students are divided by all 30.
+A fair coin has just|1|judge|1=Tails are believed to be due after a run of heads.
+Two events both have positive|2|judge|1=Events that exclude each other are called independent.
+Each of two engines on|2|judge|The formula for independent events is believed to hold for all machines.
+Two cards are drawn from|1|calculate|The first ace is not removed from the deck.
+Sort each pair of events|1|judge|Two events on the same die are believed to be independent.
+Two players take turns rolling|3|calculate|The chance of a win is calculated for the first round only.|What are the odds within one round that decides the game?
+# bayes|Bayes’ theorem|bayes|Count true and false alarms among many people again|Combine several pieces of evidence > inference
+A disease affects 1% of|2|calculate|1=The share of cases that the test finds is given.
+Why can most positive results|2|explain|1=The false alarms are blamed on missed cases.
+A court hears that only|2|judge|3=The use of other evidence is believed to be the mistake.
+What is a prior probability|1|recall|1=The prior is confused with the likelihood of the evidence.
+Order the steps for finding|1|apply|The positives are divided by all people.
+Of 1,000 machines, 10 are|2|calculate|The 8 true alarms are divided by the 10 faulty machines.
+A condition affects 10 of|3|design|The share of false alarms is set to 50%.
+A condition affects 1 of|3|calculate|The first result is used, but the second one is judged with the old base rate.|Use the odds: multiply by 0.8/0.1 for each positive result.
+# expectation|Expected value and spread|random|Compare the average of many games with the expected value again|Relate expectation to a fair game > stochastic#martingales
+A game pays $6 with|1|calculate|2=The payments are averaged without all their probabilities.
+Ten guests each take one|3|apply|3=The dependence between the hats is believed to rule out a sum.
+What must be true for|2|recall|1=Independence is believed to be needed for sums.
+A ticket wins $50 with|1|calculate|The probability is not multiplied by the prize.
+Which statements about the expected|2|judge|The expected value is confused with the most likely value.
+Independent variables X and Y|2|calculate|1=The standard deviations are added.
+Why is the square root|1|explain|1=The root is believed to be smaller in every case.
+A quantity is 10 or|2|calculate|The variance 100 is given.
+These are three distributions on|1|interpret|The tallest distribution is believed to have the largest spread.
+X has mean 4 and|2|calculate|The factor 3 is not squared, or the 7 is added to the variance.|A shift does not change the spread.
+# trials|Binomial, geometric and Poisson distributions|binomial|Repeat the trials in the experiment again|Pass from many rare events to a rate > heat
+Which situation is best described|1|recall|2=Draws without replacement are believed to have a constant probability.
+In 20 tosses of a|2|interpret|1=A small probability is taken as evidence against the coin.
+Three seeds each sprout with|2|calculate|The three places for the failure are not counted.
+A trial with success probability|1|calculate|The variance is given as 50 × 0.2.
+Which conditions does the binomial|1|recall|A fair chance of one half is believed to be required.
+A trial succeeds with probability|1|recall|1=Half of the range is taken for the average.
+Emails arrive independently at an|1|recall|1=The number of events is confused with the waiting time.
+Match each quantity with the|1|recall|The geometric and the binomial distribution are exchanged.
+Calls arrive as a Poisson|2|calculate|The probability of one call is given.
+A web page gets on|2|calculate|The probability of exactly two events is given.|Subtract the probabilities of 0 and of 1 from 1.
+The bars show how likely|2|interpret|The chance is set so that the bar at 3 is high, without a look at the mean.
+# continuous|Densities and the law of large numbers|density|Read a probability as an area again|Approximate many sums by one curve > stochastic#clt
+A continuous random variable has|1|recall|1=The height of the density is taken for a probability.
+Can a probability density be|2|judge|1=A density is treated as a probability.
+A bus arrives at a|1|calculate|The length 2 is not divided by 10.
+A machine cuts a rod|2|design|The width is set to 2 and not to 1/2.
+A fair coin is tossed|2|explain|1=The difference is believed to vanish along with the share.
+The standard deviation of one|2|calculate|1=The standard deviation is divided by 100 and not by its root.
+To halve the standard deviation|1|calculate|Twice as many observations are believed to halve the spread.
+Which statements about a long|2|judge|Past results are believed to be balanced by later ones.
+An airline sells more tickets|2|apply|1=Dependence is believed to change the average.
+A boat with 2 seats|2|calculate|The probability that all three stay away is given.
+A random variable has the|2|calculate|The density is evaluated at the end of the interval.|The area under the density over [0, 2] must be 1.
+A roulette player says that|2|explain|The law is described as a force that corrects earlier results.

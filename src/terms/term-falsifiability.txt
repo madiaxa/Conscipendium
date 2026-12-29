@@ -1,0 +1,12 @@
+# idea|What would prove you wrong?
+Someone says: “This stone keeps tigers away. Do you see any tigers?” You cannot win this argument, and that is the problem with it. Whatever you observe seems to agree. Now compare: “With this stone in the house, no tiger will enter if we open the cage next door.” This claim could fail in the next five minutes.
+A claim is <strong>falsifiable</strong> if you can describe an observation that would contradict it. The philosopher Karl Popper saw this as the mark of science. A theory that forbids nothing tells you nothing. The more it forbids, the more it says about the world, and the more impressive it is when no one manages to refute it.
+There is a reason for the lopsided interest in refuting. A thousand white swans do not prove that all swans are white. One black swan settles the matter.
+# example|A worked example
+“All swans are white” is falsifiable, since one black swan refutes it. “Something wonderful will happen some day” is not. Whatever happens tomorrow, the claim can wait.
+# try|Which claims take a risk?
+For each claim, try to imagine an observation that would refute it.
+LAB
+# check|A distinction to remember
+Falsifiable does not mean false. It means that the claim takes a risk. In practice, a failed prediction can also be the fault of a bad instrument or an extra assumption, so one surprise rarely ends a theory. Philosophers disagree about whether this idea alone separates science from everything else.
+? “It will rain tomorrow or it will not rain.” Is this statement falsifiable, and is it true?|It is certainly true, and it cannot be refuted by any weather. For that reason it tells you nothing about tomorrow.

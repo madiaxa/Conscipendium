@@ -1,0 +1,12 @@
+# idea|Writing over the edge of the box
+A paper form has eight boxes for a name, and the boxes for the account number follow directly. Someone writes a name with eleven letters and simply keeps going. The last three letters now stand in the account number.
+A program reserves a piece of memory for incoming data in the same way. Such a piece is called a <em>buffer</em>. The memory after it belongs to something else. If the program copies the data without checking its length, the excess is written over whatever lies there. This fault is a <strong>buffer overflow</strong>.
+The damage depends on the neighbor. It may be a harmless leftover, the price of an order, or the address at which the program will continue. In the last case, someone who chooses the data also chooses what the program does next.
+# example|A worked example
+A buffer for a name has 8 cells, and the next cell holds a number that says whether the user is an administrator: 0 for no. A name of 8 letters fits. A name with 9 characters puts its last one into that cell, and the program now reads something other than 0.
+# try|A name that is too long
+At which length does the first neighbor change? Decide, then move the slider. After that, turn on the check.
+LAB
+# check|A distinction to remember
+The overflow does not always cause a crash. Often nothing seems to happen, and the program is still wrong. Testing with ordinary names will not reveal it. Languages such as Java, Python and Rust check the length at every access. In C the programmer has to do it.
+? A buffer has 100 cells, and the program refuses data longer than 100. Then a zero is added after the data to mark its end. Is the program safe?|No. Data of exactly 100 characters fills the buffer, and the zero lands in cell 101. The limit for the data must be 99.

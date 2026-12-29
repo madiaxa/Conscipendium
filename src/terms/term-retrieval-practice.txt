@@ -1,0 +1,12 @@
+# idea|Pull it out, do not push it in
+You have read a chapter twice, and it seems familiar. Then somebody asks what it said, and you have little to say. Recognizing a text and being able to recall it are different skills. Reading again trains the first. If you need the second, you must practice it: close the book and try to say what was in it. Learning in this way is <strong>retrieval practice</strong>, also called the testing effect.
+Each successful recall makes the next one easier. Even a failed attempt helps if you look up the answer afterward, because now you know what is missing.
+In a study of 2006, Henry Roediger and Jeffrey Karpicke let students either read a text again or write down what they remembered. After five minutes those who had read it again did better. After a week it was the other way around.
+# example|A worked example
+You study ten foreign words. One friend reads the list four more times. You cover the meanings and try to say them four times, checking after each try. A week later you will probably remember more.
+# try|Test it on yourself
+Look at the pairs, cover them and try to recall.
+LAB
+# check|A distinction to remember
+It feels harder than reading and less successful, which leads many people to stop. The effort is part of what helps. You still need to check the answer, or you may practice a mistake.
+? A student underlines every important sentence and feels well prepared. What would you suggest?|Turn the underlined sentences into questions and answer them with the book closed. The feeling of being prepared comes from familiarity, and it is a poor guide.

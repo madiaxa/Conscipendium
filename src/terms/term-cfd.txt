@@ -1,0 +1,12 @@
+# idea|Cutting the flow into boxes
+Nobody can write down a formula for the air around a whole car. But in a very small box of air, things are simple. What flows in must flow out, pressure pushes from the full side to the empty side, and neighbors drag each other along. A computer can apply these rules to one box in an instant.
+So the space is divided into thousands or millions of small boxes. The computer applies the rules to each, passes the results on to the neighbors and repeats this for a tiny step in time, again and again. The pattern of the whole flow emerges from the boxes. This is <strong>computational fluid dynamics</strong>, or CFD for short.
+Smaller boxes show finer swirls but cost much more work. Halving the size of the boxes in three dimensions makes eight times as many, and the time steps usually have to be halved as well.
+# example|A worked example
+To see the flow around a wing, a program stores speed and pressure in each cell and calculates what enters and leaves it. Finer cells near the surface show the thin layer in which friction matters.
+# try|Refine the grid
+The smooth curve is the true speed near a wall. The steps show what a grid with boxes of equal height can store. Predict how many boxes you need before the thin layer appears.
+LAB
+# check|A distinction to remember
+A colorful picture proves nothing. Compare the result with a measurement and check that it hardly changes when the cells become smaller.
+? Two programs give beautiful pictures of the same flow and disagree about the drag by 30%. How would you decide between them?|Repeat both with finer grids and see which result settles down. Then compare with a wind tunnel measurement of a similar shape. The beauty of the picture is no evidence.

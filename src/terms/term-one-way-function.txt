@@ -1,0 +1,12 @@
+# idea|Easy to scramble, hard to unscramble
+You can break an egg in a second. Putting it back together is another matter. Or take a printed phone book: finding the number of a given name is quick, but finding the name that belongs to a given number means reading page after page. Some calculations are like that. Forward they take a moment, and backward they seem to take forever.
+A function with this property is a <strong>one-way function</strong>. The careful definition asks for more than an occasional hard case. Going backward must be hard for almost <em>every</em> typical input.
+Modern cryptography rests on this imbalance. The rightful owner calculates forward or knows a secret shortcut. The attacker has to go backward.
+# example|A worked example
+Multiplying two primes of 300 digits takes a computer a moment. Nobody knows a quick way to find the two primes from the product with an ordinary computer.
+# try|Forward and backward
+The computer multiplies two primes. Then it looks for them again by trying divisors. Predict how the work grows with two more digits.
+LAB
+# check|A distinction to remember
+No function has been proved to be one-way. A proof would show that P ≠ NP.
+? Is squaring a number a one-way function? The square root is harder to work out by hand than the square.|No. A computer finds the root about as quickly as the square. A one-way function needs an enormous gap that grows with the length of the number.

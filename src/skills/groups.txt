@@ -1,0 +1,43 @@
+# basics|Groups, subgroups and orders|axioms|Check the group axioms on an example again|Find all groups with 8 elements
+Which of these is a group|1|judge|1=Associativity, or the lack of it under subtraction and of inverses, is not checked.
+In a group, what is the|1|recall|1=The order is not reversed.
+Which of these sets with an|2|judge|Zero divisors modulo 6 are overlooked.
+How many subgroups does the cyclic|2|calculate|1=Every element is believed to give its own subgroup.
+What is the order of the|1|calculate|1=The element is given for its order.
+What is the largest order of|2|calculate|1=Only single cycles are considered.|Split 7 into cycle lengths with a large common multiple.
+Which permutation is even?|1|recall|1=The parity of the length is taken for the parity of the permutation.
+The permutation (1 2 3 4)(5|2|calculate|The cycle lengths are multiplied, which gives 24.
+Six objects are moved as the|1|interpret|A fixed object is chosen.
+Carry out (1 2 3) first|2|calculate|The permutations are applied in the other order, which sends 2 to 3.
+Give the order of each element|2|calculate|The additive order, 7 for every element, is given.
+Prove that a group in which|2|explain|(ab)² = a²b² is used, which already assumes commutativity.
+# cosets|Cosets, homomorphisms and quotients|cosets|Divide a small group into cosets again|Find all quotients of a dihedral group
+A finite group has a subgroup|1|calculate|1=The orders are added.
+Which statement about a finite group|2|recall|1=Lagrange’s theorem is doubted, and its converse is believed.
+A group of order 84 has|1|calculate|The number of cosets and their size change places.
+The table shows the group ℤ/6ℤ|1|interpret|A set with the right size but the wrong difference is chosen.
+How many homomorphisms are there from|2|calculate|2=Every element of ℤ/4ℤ is allowed as the image of 1.|The image of 1 must have an order that divides 6.
+A homomorphism from a group with|1|calculate|1=The kernel is subtracted.
+Match each homomorphism with its kernel.|1|recall|The kernel is confused with the image.
+What is required for the rule|2|recall|1=Commutativity of H is confused with normality.
+Which subgroup of S₃ is not|2|apply|1=The subgroup of rotations has index 2 and is normal.
+Put the steps in order to|2|explain|f(g) and f(n) are exchanged, as if K were commutative.
+The quotient of ℤ/12ℤ by the|2|calculate|The subgroup is believed to have 12/8 elements or to be {0, 8}.
+f: ℤ/8ℤ → ℤ/12ℤ is a|2|calculate|The map is believed to be injective because f(1) is not 0.
+Prove Lagrange’s theorem: the order of|2|explain|The equal size of the cosets is assumed without a reason.
+# actions|Group actions and counting|actions|Count colorings with Burnside’s lemma again|Count the ways to color the faces of a cube
+A group of order 60 acts|1|calculate|1=The order of the stabilizer is subtracted.
+How many different necklaces of 3|2|calculate|1=All colorings are counted.
+The rotation group of a regular|2|calculate|The number of corners is added to the size of the stabilizer.
+Beads on a ring can have|3|design|The number 2ⁿ/n is used without the fixed colorings.
+The faces of a cube are|2|calculate|The fixed colorings are added without the sizes of the classes.
+The symmetric group S₄ acts on|2|calculate|Only the identity and the transposition itself are believed to commute with it.
+# structure|Sylow, abelian and solvable groups|sylow|Count Sylow subgroups for a few orders again|Show that no group of order 30 is simple
+How many Sylow 5-subgroups can a|2|apply|2=The number 6 is allowed although it does not divide 4.
+Which orders force a group to|2|apply|Only one of the two counting conditions is used.
+How many abelian groups of order|2|calculate|1=The partition 2 + 2 or 2 + 1 + 1 of the exponent is missed.
+Which group is isomorphic to ℤ/36ℤ?|2|apply|1=The orders of the factors are multiplied without checking for common divisors.
+Which of these groups is not|1|recall|1=S₄ is believed to be too large to be solvable.
+Which groups are simple?|2|recall|ℤ/9ℤ is called simple because it is a power of a prime.
+There are [[#6]] abelian groups of|2|calculate|The partitions of 3 and 2 are added.
+Put this series of subgroups of|2|apply|A₄ is placed before the group with four elements that it contains.

@@ -1,0 +1,27 @@
+# measure|A first measurement|baseline|Take a two-evening diagnostic|Say what five questions can and cannot show > barplan#baseline
+A student takes a short test before studying anything for the bar exam. What is the best use of the result?|2|judge|2=A first score is taken as a forecast.
+Sort each result by what is missing.|2|interpret|Every low score is believed to mean that the notes should be read again.
+A student would answer 50% of all contracts questions correctly. A small test has 2 independent questions. What is the chance, in percent, that both answers are right? [[#25]]|3|calculate|A perfect small score is believed to prove mastery.
+# budget|An honest budget of hours|calendar|Write your own week with a buffer|Test a plan against your best real week > barplan#calendar
+A student has 12 weeks with 15 hours each and keeps 20% as a buffer. How many hours remain to be planned? [[#144]]|2|calculate|The buffer is counted as study time for a subject.
+Last year a student’s best study week beside a job had 14 hours. The new plan assumes 28 hours every week. What is the best change?|2|apply|2=A strong wish is believed to create time.
+Where should the buffer of a ten-week plan go?|2|judge|1=Free time at the end is believed to repair every earlier problem.
+A survey of 107 volunteers finds that people who studied more hours a day passed an exam more often. What does it show?|2|interpret|1=A link in a survey is believed to prove a cause.
+# recall|Recall, gaps and mixing|memory|Write one subject’s rules on an empty page|Compare the block order with a rotation again > barplan#memory
+A student has one hour for a rule sheet that was learned two weeks ago. Which use of the hour helps most on a test a month later?|2|judge|1=Easy reading is taken for learning.
+A plan has 48 meetings for 13 subjects. Three weak subjects get twice as many meetings as each of the others. How many meetings does each strong subject get? [[#3]]|2|calculate|The meetings are divided by 13, although weak subjects need two parts.
+Why do mixed sets of questions prepare better for the bar exam than sets on one topic?|2|explain|3=A higher practice score is believed to prove better learning.
+A plan gives each subject one full week and never returns to it. Which changes repair it?|2|apply|More time in one block is believed to replace later returns.
+# produce|Timed writing and feedback|writing|Write one timed essay and mark it the same day|Rewrite the weakest paragraph of your last answer > barplan#writing
+When should a student write the first timed essay?|2|judge|1=Writing is believed to be a test of finished knowledge only.
+A friend offers to read your practice essay but knows no law. Which question should you ask?|2|apply|3=A formal tone is believed to earn the marks.
+Put a useful weekly round for writing in order.|1|recall|The model answer is read first, so nothing has to be produced.
+# adjust|Repair by evidence|repair|Find the cause of your last three errors|Repair a plan after a lost week > barplan#repair
+Match each pattern of errors with its first repair.|2|interpret|More reading is believed to repair every kind of error.
+A student loses one week of six. All subjects still need work. What is the best repair?|3|judge|2=The old order is believed to be more important than covering every subject.
+A student’s practice scores in torts are 8, 7 and 4 out of 10. What should happen first?|2|judge|1=The latest score is believed to cancel the earlier ones.
+A student has six weeks and 90 hours. Contracts and property are weak, and evidence is strong. The student wants to spend the first three weeks on property only and then read everything else. In four to six sentences, criticize the plan and propose a better one.|2|explain|Time on the weakest subject alone is believed to be the best plan.
+# life|Requests, rest and costs|needs|Put three outside deadlines into your calendar|Compare the cost of a late application and a withdrawal > barplan#needs
+A student with a disability needs more time in the exam. When should the request be prepared?|2|judge|2=A request is believed to be decided at once.
+In a laboratory study, people slept six hours a night for two weeks. Their attention kept getting worse, but they hardly felt sleepier. What follows for a student who says, “I am used to six hours”?|2|interpret|1=Feeling awake is taken as proof of full attention.
+An exam costs 800 dollars. A student who withdraws in time receives 60% back. How many dollars are lost by withdrawing? [[#320]]|2|calculate|The refund is taken for the loss.

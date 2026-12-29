@@ -1,0 +1,12 @@
+# idea|How do you eat an elephant?
+“Organize the summer party.” How long will it take, and what will it cost? Nobody can say. The task is too large to be seen all at once. So divide it: food, invitations, seating, music. Divide again: seating means borrowing 20 chairs, fetching them, setting them up and <em>returning</em> them. Now each piece is so small that you can estimate it and give it to one person.
+Drawn as a tree, this is a <strong>work breakdown structure</strong>. At the top stands the whole project, at the bottom are the pieces of work.
+One rule makes it reliable: the pieces of each branch must add up to exactly the branch, no more and no less. If something is missing from the tree, nobody will do it, and it will be missing from the budget as well.
+# example|A worked example
+“Garden party” divides into food, invitations and seating. Seating divides into borrowing 20 chairs, bringing them and returning them.
+# try|Open the tree
+Open the branches one by one. Predict how the estimate changes when you look more closely.
+LAB
+# check|A distinction to remember
+The tree says what has to be produced and not in which order. The order comes later, when you ask which part depends on which. Returning the chairs is easy to forget, and the tree helps you notice.
+? Does the tree tell you what has to be done first?|No. It shows what belongs to the project. For the order you need a second step that asks which piece must wait for which, for example a <a href="glossary-gantt-chart.html" class="termLink">Gantt chart</a>.

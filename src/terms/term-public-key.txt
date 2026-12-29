@@ -1,0 +1,13 @@
+# idea|A padlock for everyone
+You want to receive secret letters from strangers. So you hand out open padlocks and keep the only key. Anyone can put a letter in a box and snap your padlock shut. After that, not even the sender can open it. Only you can. You never had to meet the sender to agree on a secret.
+<strong>Public-key cryptography</strong> does this with numbers. You make two keys that belong together. The <em>public</em> one locks and may be printed in the newspaper. The <em>private</em> one unlocks and never leaves your hands. Finding the private key from the public one is possible in principle, but with known methods it would take longer than the universe has existed.
+Turned around, the pair makes signatures. What you lock with the private key can be checked by everyone with the public key, so they know that it came from you.
+# example|A worked example
+Ada publishes a public key. Ben locks a letter with it and sends the result through strangers. The public key cannot unlock the letter, so only Ada can read it. The two never had to meet to agree on a secret.
+# try|Lock a number
+Small RSA keys: multiply the message by itself e times and keep the remainder modulo n. Predict whether locking twice with the public key opens it.
+LAB
+Keys this small can be broken by hand. Real ones have hundreds of digits.
+# check|A distinction to remember
+The method does not say whose key you have. If a stranger gives you a key and claims that it is Ada’s, your letter goes to the stranger. Certificates and fingerprints compared in person address that separate problem.
+? Public-key methods are slow. How do web browsers still encrypt whole films with them?|They use them only at the start, to agree on a fresh secret key. The film itself is encrypted with a much faster method that uses this shared key.

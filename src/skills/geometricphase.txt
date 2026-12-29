@@ -1,0 +1,30 @@
+# berry|The Berry phase|berry|Guide the spin around another loop again|Compare with the curvature of a surface > riemannian
+A parameter of a system is|1|explain|1=A slow journey is believed to change the energy at the end.
+Two experimenters guide a spin|2|explain|2=The phases from energy and from geometry are believed to be the same thing.
+A physicist chooses other phases|2|explain|1=A change of convention is believed to change a measurable phase.
+Where in the space of parameters|2|interpret|3=The curvature is believed to come from the speed of the change.
+A magnetic field is turned|2|calculate|The whole solid angle is given for spin ½, which is 180°.
+A spin ½ follows a magnetic|2|explain|A full turn of the field is believed to restore the state exactly.
+The Berry curvature of a spin|2|calculate|The full solid angle is used, which gives the Chern number 2.
+# aharonovbohm|The Aharonov–Bohm effect|aharonovbohm|Change the current in the coil again|See the vector potential as a connection > gaugetheory
+Electrons pass on both sides of a shielded|2|interpret|1=Without a field on the path nothing seems to be able to happen.
+The fringes behind two slits|1|apply|Half a flux unit is believed to restore the pattern.
+Electrons pass on both sides of a thin|2|calculate|The flux h/(2e) of a superconductor is used.
+Without flux the middle of|2|calculate|The cosine of the whole phase is used, which gives darkness.
+# bands|Topological bands|chern|Change the bonds of the chain until the gap closes again|Classify shapes of maps in general > algtopology
+A long chain has alternating|2|interpret|1=A strong bond inside the cell is believed to free the ends.
+A chain has the bond v inside|2|design|The gap is believed to be v − w and not twice its size, or the wrong side is chosen.
+A band has the Chern number|1|explain|1=A Chern number is believed to change a little under a small disturbance.
+How does one find the Chern|2|recall|The curvature is integrated before the eigenstates are known.
+A chain has the bond v = 0.6|2|calculate|Only the distance from zero to the upper band is given for the gap.
+A crystal has d(k) = (sin kx,|2|calculate|Only the point kx = ky = 0 is examined.
+# hall|Hall effect and edge states|hall|Follow the edge channels around the crystal again|Relate edges to fields inside > gaugetheory
+Why does a quantum Hall plateau|3|explain|1=The width of the step is blamed on an imperfect magnet.
+A crystal with the Chern number|2|apply|1=The channels are believed to come in pairs with opposite directions.
+Why does a nonmagnetic obstacle|3|explain|1=The state that runs back is believed not to exist.
+The step with ν = 1 has a Hall|1|calculate|The resistance is multiplied by 4.
+What does each system have|1|recall|Every topological material is believed to have one-way channels.
+A layer holds 3.0 × 10¹⁵ electrons|1|calculate|A stronger field is believed to fill more levels.
+A region with the Chern number|2|apply|The Chern numbers are added, which gives no channel.
+The edge of a two-dimensional|2|apply|More pairs are believed to be safer.
+The resistance on a quantum|3|explain|The precision is believed to come from very clean samples.

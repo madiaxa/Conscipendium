@@ -1,0 +1,12 @@
+# idea|This time it will go smoothly
+How long will it take you to clear out the basement? You see it before you: carry boxes, sort, sweep. A Saturday. The last time it took three weekends, but that was different. A friend had canceled, and it rained.
+Something always comes up. When we plan, we picture the job from the inside, step by step, and each step looks easy. The interruptions do not appear in the picture, because we do not know which ones will come. We only know from experience that some will. To estimate too little time in spite of such experience is the <strong>planning fallacy</strong>. Daniel Kahneman and Amos Tversky described it in 1979.
+The remedy is to look from the outside. Do not ask how <em>this</em> job will go. Ask how long similar jobs took.
+# example|A worked example
+You have painted four rooms, and each took two days. For the fifth you still plan one day, because you picture the work going smoothly and not the delays that came before.
+# try|Add up the steps
+Each step usually takes the planned time and sometimes much longer. Predict how often ten steps in a row stay within the plan.
+LAB
+# check|A distinction to remember
+It is not the same as laziness or a deliberate lie about a date. People tend to judge the jobs of others more soberly. Asking how long similar jobs really took gives a better estimate than picturing this one.
+? You need a date for a customer. Your last six similar projects took 8, 9, 9, 11, 12 and 15 weeks. Your plan says 6. What do you promise?|Not 6. The middle of your experience is 10. If being late is expensive, promise something near 15.

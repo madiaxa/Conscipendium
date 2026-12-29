@@ -1,0 +1,26 @@
+# straightlines|Straight edges and triangulations|delaunay|Count triangles and edges for five points of your own|Prove the bound for drawings in which all edges touch > geometricgraph#kinds
+A graph is drawn with 20 points|1|recall|1=The star is believed to be best possible.
+Which condition describes the triangles|1|recall|3=Delaunay neighbors are confused with nearest neighbors.
+Put the steps in order to prove that every simple planar|2|recall|The vertex is placed before the hole is cleared.
+In the usual inductive proof|3|explain|Every polygon is believed to have a place that sees all corners.
+Of 50 points in the plane|1|calculate|The corners of the hull are left out of the count.
+Why does the process that always flips|3|explain|Finiteness is claimed without excluding a circle of flips.
+# distances|Rules of distance|unit|Turn the rhombus once more and look for distance 1|Derive the bound for unit distances from crossings > geometricgraph#unit
+What is known about the smallest number of colors|1|recall|3=The result of 2018 is not known.
+Two rhombi, each made of two|2|explain|The seven points are tried without a reason that forces the colors.
+Prove that every edge ab of a Euclidean|3|explain|The new edge is added on the wrong side, which makes a cycle.
+In a Euclidean minimum spanning tree|2|calculate|A right angle is taken for the limit.
+Seven radio masts have equal range|3|explain|The masts are assumed to be spread evenly.
+# shapes|Contact, sight and incidence|intersection|Try to draw a four-cycle with intervals|Find the smallest cubic graphs for other cycle lengths > geometricgraph#levi
+Decide whether the graph can be drawn|2|judge|Touching and overlapping disks are treated alike.
+The incidence graph of points and lines|2|interpret|1=A triangle of points is confused with a cycle of length 4.
+Every vertex of a graph has degree 3|2|calculate|Neighbors are counted from a vertex when the short cycles are even.
+Two corners of a simple polygon are joined|2|judge|The graph is believed to fix the shape.
+Which graph is the graph of corners|2|judge|2=Three edges at each corner are thought to be enough.
+By Balinski’s theorem|1|apply|The number of removed corners is taken equal to the dimension.
+# addresses|Addresses and flips|cubes|Write addresses for a hexagon and compare opposite corners|Describe the flip graph of a pentagon > geometricgraph#flips
+A path visits the vertices|1|apply|One digit is changed twice.
+Finitely many lines are drawn|3|explain|Only one of the two inequalities is proved.
+A triangle has 8 ways to direct|1|calculate|Orientations with a source are counted.
+Match each family with the partial cube|2|recall|The smallest change is described wrongly.
+A convex polygon with 9 corners|2|calculate|2=The number of triangles is used in place of the diagonals.

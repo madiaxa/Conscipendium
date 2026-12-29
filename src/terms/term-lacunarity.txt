@@ -1,0 +1,11 @@
+# idea|How large are the holes?
+Two lawns have lost a quarter of their grass. On one the bare spots are tiny and evenly spread, and from a window it looks fine. On the other all the damage lies in one corner. The <em>amount</em> of grass is equal, and the lawns look nothing alike. A number that tells them apart has to describe the holes, not the filling.
+<strong>Lacunarity</strong>, from the Latin word for a pit or gap, is such a number. Lay a square frame on the pattern and count what lies inside. Move the frame and count again, at every place. If all counts are nearly equal, the pattern is even. If some frames are full and others empty, it is full of gaps. The calculation compares the mean of the squared counts with the square of the mean. Even patterns give 1. Uneven ones give more.
+# example|A worked example
+The counts 2, 2, 2, 2 give 4/4 = 1. The counts 0, 0, 0, 8 have the same mean and give 16/4 = 4.
+# try|Same number, different gaps
+Each pattern has 32 filled squares. Predict which has the greatest lacunarity, and what happens when the frame grows.
+LAB
+# check|A distinction to remember
+The value depends on the size of the box, so report the size or a whole curve.
+? Two fractals have the same dimension, but one looks like fine lace and the other like a few clumps. Is one of the measurements wrong?|No. The dimension says how the amount of detail grows with magnification. Lacunarity describes how unevenly it is spread. Both are needed to describe the look.

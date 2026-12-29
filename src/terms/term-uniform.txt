@@ -1,0 +1,12 @@
+# idea|Arriving together
+A class walks to the museum. Every child will arrive at some time. That is one kind of promise. Another is: “At ten o’clock <em>all</em> of them will be there.” The second is stronger, because it sets one time for everybody. If a few children dawdle endlessly, the first promise can hold while the second fails.
+A sequence of curves can approach a limit in the same two ways. <em>Pointwise</em> convergence says that at each place the values get there sooner or later. <strong>Uniform convergence</strong> says that you can draw a thin band around the limit curve, and after some step the whole curve lies inside the band, everywhere at once.
+Why does it matter? With uniform convergence, good properties survive. If all curves are without jumps, so is the limit. You may also exchange the limit with an integral. Without it, surprises happen.
+# example|A worked example
+On [0,1], xⁿ tends to 0 except at 1, where it stays 1. For every n there is a point x = (1/2)^(1/n) below 1 where the error is still 1/2. On [0,0.9] the largest error is 0.9ⁿ and tends to zero.
+# try|Catch the dawdler
+The curves are xⁿ, and the limit is 0 for every x below 1. Predict whether the curve ever lies entirely inside the band.
+LAB
+# check|A distinction to remember
+A uniform limit of continuous functions is continuous. On a compact interval uniform convergence also lets you pass a limit through the integral of continuous functions. Differentiation requires additional control.
+? Each curve of a sequence is continuous, but the limit has a jump. What do you know about the convergence?|It is not uniform. A uniform limit of continuous functions is always continuous. The powers xⁿ on [0, 1] are the standard example.

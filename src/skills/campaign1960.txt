@@ -1,0 +1,27 @@
+# electors|The Electoral College|map|Flip one state on the map again and watch the total|Compare districts and states as winner-take-all units > vote#seats
+In 1960 the United States had|1|recall|1=The national vote is believed to decide if the electors do not.
+A state gives all its electors|1|explain|1=Electors are believed to weigh votes differently and not to ignore margins.
+Every state swings by the same|2|explain|3=The jumps are blamed on rounding.
+In 1960 Kennedy won 303 electors,|1|calculate|1=Losing one large state is believed to reverse the result.
+Put the steps of an election|1|recall|Voters are believed to elect the president directly in November.
+The leader is ahead by 0.5|2|calculate|The electors are believed to grow evenly with the swing.
+# margins|Close margins and disputed counts|closest|Count what one changed vote does to a lead again|Judge a claim that one event decided a close result > campaign1960#lesson
+A candidate leads a state by|2|calculate|2=Every switch is believed to change the lead by one.
+An election turned on 5,000 votes.|2|judge|1=The largest of several causes is called the only one.
+In Alabama in 1960, voters chose|2|interpret|1=The dispute is believed to be about missing ballots and not about a counting rule.
+A candidate wins a state by|2|calculate|Half of the lead is taken, which gives only a tie.
+A party receives 330,000 votes for|1|calculate|One counting rule is believed to follow from the ballots themselves.
+A newspaper finds irregular counting in|3|judge|Proof that something went wrong is taken for proof that the result was reversed.
+# effects|Evidence about effects|debate|Compare watching by choice and watching by chance again|Measure what a message changes > propaganda#effect
+People who chose to watch a|2|judge|3=Every comparison of groups is rejected, and not only one with self-chosen groups.
+A researcher divides volunteers by chance.|2|explain|3=Random division is confused with random selection from the country.
+Which facts support the claim that|2|judge|A message that people remember is believed to have changed their votes.
+Sort what each kind of study|3|apply|A poll is believed to isolate the effect of the picture.
+In towns that saw a broadcast,|2|calculate|The whole rise in the towns with the broadcast is credited to the broadcast.
+# television|Campaign messages on television|television|Separate what was bought, what was seen and what was believed again|Compare plans for reaching an audience > marketing#cost
+A party buys 41 short broadcasts,|2|interpret|1=Purchases are taken for homes reached.
+Every broadcast of a campaign is|2|calculate|1=The shares of all broadcasts are added.
+In 1960 one campaign built its|3|explain|1=The attack is believed to work because experience never matters.
+A candidate answers viewers’ telephone questions|2|judge|1=A selected question is believed to make the answer false.
+Sort the features of the television|2|recall|Both campaigns are believed to have used the same style.
+Each of 3 broadcasts is seen|2|calculate|The shares are added, which gives 60%.

@@ -1,0 +1,12 @@
+# idea|Jumps that never happen
+An atom can fall from a higher level to a lower one and send out light. One might expect a line in the spectrum for every pair of levels. Many of these lines are missing.
+The reason is symmetry. Light carries away angular momentum, which is a measure of rotation. The most common kind of light from atoms carries one unit. So the angular momentum J of the atom can change by one unit or stay the same, and it cannot change by two or more. There is also a mirror rule. Turn every position to the opposite side of the center. Some states then keep their sign and others reverse it. This property is called <em>parity</em>, and it must change in such a jump.
+A rule of this kind, which forbids a jump because of a symmetry, is a <strong>selection rule</strong>.
+# example|A worked example
+Hydrogen has two kinds of states in its second level, called 2s and 2p. The lowest level is 1s. The jump from 2p to 1s changes the parity and one unit of rotation. It is allowed and takes about 1.6 billionths of a second. From 2s to 1s the parity stays the same, so this kind of jump is forbidden. The atom has to send out two photons at once, and it waits about an eighth of a second.
+# try|Judge a jump
+In each case, decide whether the atom can make the jump with the most common kind of light, called electric dipole light.
+LAB
+# check|A distinction to remember
+Forbidden does not mean impossible. A selection rule belongs to one way of sending out light. Rarer ways have other rules and are often a million times slower. The green glow of the northern lights comes from a forbidden line of oxygen, whose upper state lives for about a second.
+? A state can reach the ground state only by a forbidden jump. What do you expect of its lifetime?|It is long. Such states are called metastable, and lasers often use them to store energy.

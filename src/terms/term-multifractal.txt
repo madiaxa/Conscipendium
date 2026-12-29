@@ -1,0 +1,12 @@
+# idea|Where the rain falls
+Look at a map of rainfall. Most places get a little. Some get much, and inside these there are spots that get even more, and so on down to a single cloudburst. The question is no longer only <em>where</em> there is rain, as with a normal fractal, but <em>how much</em>, at every scale.
+Here is a simple way to make such a pattern. Take a bar with one unit of ink. Move 70% of the ink to the left half and 30% to the right. Do the same inside each half, again and again. After a few rounds the ink forms high peaks and deep valleys.
+Zoom in on one point and ask how fast the ink in a window shrinks as the window gets smaller. The answer, an exponent, is different at different points. If a whole range of exponents is needed, the pattern is a <strong>multifractal</strong>. Researchers use the idea for turbulence, rainfall and market prices.
+# example|A worked example
+Send three quarters of the ink left and one quarter right at every step of the Cantor construction. The local exponents then range from about 0.262 to 1.262.
+# try|Divide the ink unevenly
+Predict what happens to the range of exponents when the ink is divided equally.
+LAB
+# check|A distinction to remember
+A pattern can be a fractal without being a multifractal. If every place follows the same exponent, one number is enough, and the pattern is called a <em>monofractal</em>. To test for the difference, researchers calculate a whole family of dimensions that give more and more weight to dense places. If they are all equal, the pattern is a monofractal.
+? In the experiment, the tallest bars get rarer as the rounds go on, and yet they hold much of the ink. What does that mean for someone who measures at ten random places?|They will probably miss the peaks and report too small an average. Rainfall and turbulence pose this problem in practice.

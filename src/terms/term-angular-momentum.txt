@@ -1,0 +1,13 @@
+# idea|The amount of turning motion
+A heavy object moving fast is hard to stop. Physicists measure this with <em>momentum</em>, the mass times the speed. Turning motion has a measure of its own, and it needs a third ingredient: the distance from the center. The same push matters more at the end of a long arm than close to the hinge.
+This is <strong>angular momentum</strong>. For a small body it is mass × distance × sideways speed. Only the part of the speed that goes around the center counts. Motion straight toward the center or straight away from it adds nothing.
+The quantity is worth naming because it is conserved. A force that pulls straight toward the center cannot twist the body around that center. So if the distance shrinks, the sideways speed must grow to keep the product the same. That is why a comet races when it passes near the Sun and crawls when it is far away.
+# example|A worked example
+A satellite passes 7,000 km from Earth’s center at 8 km each second, moving sideways. When it is 14,000 km away, its sideways speed must be 4 km per second, so that the product stays the same.
+Check it with the numbers: 7,000 × 8 = 56,000 and 14,000 × 4 = 56,000. The mass is the same in both, so it can be left out of the comparison.
+# try|Pull the ball in
+A ball on a string circles at 1 m from your hand at 2 m/s. You pull the string through your hand. Predict the speed at half the distance, and what happens to the energy.
+LAB
+# check|A distinction to remember
+A skater who pulls in the arms spins faster because the mass is closer to the axis. The angular momentum is unchanged, but the energy of motion increases. The skater’s muscles supply it. Angular momentum always refers to a chosen center.
+? A diver leaves the board spinning slowly and tucks into a ball. No one pushes the diver in the air. Why does the spin speed up?|Gravity pulls equally on the whole body and does not twist it around its own center, so the angular momentum stays the same. In the tuck the mass is closer to the axis, and the rate of turning must rise to keep the product.

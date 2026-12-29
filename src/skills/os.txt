@@ -1,0 +1,115 @@
+# structure|Kernel, rings and system calls|rings|Send a request through the system call again|Compare a monolithic kernel with a microkernel for a car > os#kinds
+Which of these is part of the kernel|1|recall|1=A program with a window is taken for a part of the kernel.
+What are the three main jobs of|1|recall|1=The tasks of programs are taken for those of the system.
+What is userland?|1|recall|1=The word is taken for a folder.
+In which ring does the kernel run?|1|recall|1=The numbers are read as ranks that rise with power.
+What stops a program in ring 3|2|explain|1=The compiler is believed to guard the machine.
+A program in ring 3 tries a forbidden|1|recall|3=A forbidden instruction is believed to raise the rank of the program.
+Why does a system call lead to|3|explain|1=The single entry is explained by a lack of memory.
+A program passes an address to|3|judge|The kernel is believed to trust every address that a program names.
+What is the main advantage of a|2|judge|3=The structure is believed to be faster as well as safer.
+What is a hypervisor?|1|recall|2=A hypervisor is confused with a shell.
+What do containers on one machine|2|recall|Containers are believed to be as separate as virtual machines, or not separate at all.
+Why could a faulty security update|2|explain|The fault is looked for in an ordinary program.
+May an ordinary program in ring|1|apply|Asking the kernel for a file is believed to be forbidden as well.
+Turn on the jobs that only the|1|recall|Every instruction is believed to need the kernel.
+A Linux program calls `write`.|2|recall|The kernel is believed to run as a separate program to which the message is sent.
+Why does the processor enter the|2|apply|Every entry into the kernel is believed to be a request by the program.
+Which statements are true for virtual|2|judge|A container is believed to bring its own kernel.
+Drivers can run inside the kernel|3|judge|One advantage is named without its price.
+# processes|Processes and the shell|people|Start a program from the shell again|Connect two programs so that one feeds the other > os#people
+What is a shell?|1|recall|1=The shell is taken for a part of the kernel.
+What does a library do for a program?|1|recall|2=A library is believed to do the work of the kernel.
+What is a process?|1|recall|1=The file is confused with the program that runs.
+A trace of a Linux program shows|1|interpret|2=The number is taken for an error.
+`read` returns 0. What does it|2|interpret|3=Zero is taken for a failure or an empty beginning.
+To which number does a program|1|recall|1=The number of the input is given.
+Put the system calls of a program|1|recall|The output is written before anything has been read.
+A Unix program calls `fork()` three|2|calculate|Three calls are believed to add three processes.|Every process that exists at a call is doubled by it.
+A Unix program sets x = 5 and calls|2|interpret|The two processes are believed to share the variable x.|The child gets a copy of the memory at the moment of the call.
+A Unix shell carries out `ls >|3|apply|The shell is believed to change its own output instead of that of the child.
+Match each event with the change|2|interpret|A process that waits for a disk is believed to be ready to run.
+# scheduling|Scheduling|turns|Change the length of the turns again|Check whether a set of urgent tasks can meet its deadlines > os#transfer
+What lets the kernel stop a program|1|explain|1=The program is believed to give up the processor by itself.
+Turns of 50 ms are shared by three|3|design|1=The program with much work is given more time.
+What does the scheduler choose?|1|recall|1=The scheduler is confused with the file system.
+What is a context switch?|1|recall|3=The switch is confused with copying a file.
+Turns get shorter and each switch|2|explain|1=Short turns are believed to slow down the answer.
+A heater must be checked every|2|design|1=More hardware is offered for a problem of order.
+Match each term with its meaning.|1|recall|An interrupt is confused with a context switch.
+Each turn lasts 9.9 ms and each|1|calculate|The time of the switch is left out of the whole.
+Four programs share one processor|2|design|The slice is given the whole 100 ms.
+Three jobs of 24 ms, 3 ms and 3|2|calculate|The running time of a job is added to its own waiting time.|The first job waits 0 ms. Each later job waits for all the jobs before it.
+Jobs A, B and C need 24, 3 and|3|calculate|The long job is believed to keep the processor until it ends.
+Four jobs arrive at 0, 1, 2 and|3|calculate|A job that has started is believed to finish first.|At time 1 compare what is left of the first job with the need of the second.
+A controller runs three tasks on|3|calculate|The shares are multiplied and not added.
+A low-priority task holds a lock.|3|explain|The waiting task is believed to be blocked by its direct rival alone.
+# locks|Synchronization and deadlock|locks|Step through the two programs that share a number again|Prove that a rule excludes every deadlock > os#locks
+Two programs each hold a lock that|2|design|2=Random order is believed to make a collision unlikely enough.
+What is a race?|1|recall|1=The word is taken in its everyday sense.
+What does a lock guarantee?|1|recall|3=A lock is confused with fair sharing.
+A variable x is 0. One thread runs|3|calculate|The largest result is believed to be the only one.|Each addition reads x, adds 1 and writes x. Let one thread sleep between its read and its write.
+A producer puts an item into a|2|apply|The lock is taken before the thread knows that there is room, so it may wait while holding it.
+A counting semaphore starts at|1|calculate|All five threads are believed to wait.
+A deadlock needs four conditions|2|apply|The four conditions are recited without a view to what removes them.
+A system has 12 units of a resource.|3|calculate|The process with the largest claim is served first, although its demand cannot be met.|Three units are free. Which process needs no more than three?
+Two threads each withdraw 60 from|2|interpret|The steps are believed to be harmless because every single line is correct.
+# memory|Virtual memory|memory|Follow an address through the page table again|Choose a rule for replacing pages > os#paging
+Two processes use the same virtual|2|explain|3=Each process is believed to have its own memory chips.
+What does the kernel do at a page|2|explain|1=Every page fault is taken for a mistake of the program.
+How large is a page on common processors?|1|recall|1=The size of a cache line is given.
+A process duplicates itself. Why|2|explain|1=The whole memory is believed to be copied at once.
+50 programs use one library. How|1|apply|1=Every program is believed to need its own copy.
+A page has 4,096 bytes, so 10 pages|1|calculate|A page is taken to have 4,000 bytes.
+A computer with 32 MB of memory|2|calculate|Megabytes and kilobytes are divided without conversion.
+A program asks for address 0x2010.|2|interpret|The offset is translated as well.
+Pages have 1,024 bytes. The virtual|2|calculate|The whole address is replaced by the number of the frame.|Divide the address by the size of a page. The remainder stays the same.
+On 32-bit x86, an address consists|3|calculate|The address is cut at the wrong bits.|Write the address in binary. The last 12 bits are the offset, and 10 bits belong to each table.
+A process has 32-bit addresses|2|calculate|The size of a page is used as the size of an entry.
+A memory access takes 100 ns. One|3|calculate|The rare fault is believed not to matter.|Convert 8 ms to nanoseconds before you multiply.
+A process has three frames, which|3|apply|The oldest page is removed and not the one unused for the longest time.|Keep a list of the three pages in the order of their last use.
+A process uses the pages 1, 2,|3|calculate|More frames are believed to lead to fewer faults under every rule.|Go through the list with a queue. A page that is used again keeps its place in the queue.
+A process with 100 pages in memory|2|calculate|The child is believed to need a full copy.
+A computer runs a few programs|3|explain|The slow machine is believed to need a faster processor.
+# storage|Devices and files|files|Delete a file and look at its blocks again|Work out the largest file that a table of blocks can describe > os#files
+What is a driver?|1|recall|1=The word is taken in its everyday sense.
+What does DMA allow?|2|explain|2=Direct access is believed to bypass the kernel for programs.
+You delete a file of 5 GB in an|1|explain|2=The speed of the disk is given as the reason.
+What does a disk offer to the file|2|recall|1=The folders are believed to exist on the disk itself.
+What does a journal add to a file|2|explain|1=A journal is confused with a backup.
+A driver can ask a device again|2|judge|Interrupts are believed to be better in every case.
+The head of a hard disk stands|3|calculate|The nearest request is chosen from the start position each time.|After each step, measure the distances from the new place.
+A file system has blocks of 4 KiB.|3|calculate|The block of pointers is counted as data.|How many pointers of 4 bytes fit into a block of 4 KiB?
+In a file allocation table, entry|1|interpret|The blocks of a file are believed to lie side by side.
+A Unix file has one name. You add|2|interpret|Deleting a name is believed to delete the data.
+A file system with a journal changes|2|recall|The change is made in place before it has been noted.
+Unix writes rights as three digits|1|calculate|The three groups of rights are read in the wrong order.
+# security|Protection|guard|Try the attack on the unprotected page again|List what a browser tab should be allowed to do > os#guard
+What does least privilege mean?|1|recall|1=A right is confused with a rank in the queue.
+Why are pages not both writable|2|explain|3=The rule is explained by the size of a page.
+What does Secure Boot check?|2|recall|3=A signature is taken for a check of the version.
+Match each measure with the attack|2|apply|Each defense is believed to stop every attack.
+A program shows weather data from|3|design|Rights are listed for convenience and not for the task.
+# boot|Starting a computer|power|Follow the start from the firmware to the first process again|Compare the start of an old and a new computer > os#bios
+Which code runs first when a computer|1|recall|3=The kernel is believed to start itself.
+What does a BIOS load from a disk|2|recall|3=The firmware is believed to know the file system of the kernel.
+What is the task of a bootloader?|1|recall|2=The bootloader is confused with the firmware.
+Why did disks outgrow the MBR?|2|explain|3=The limit is blamed on the kind of disk.
+What is the initramfs of Linux?|2|recall|1=The archive is confused with a piece of hardware.
+A boot sector must end with which|1|recall|3=The mark of Windows programs is given.
+Switch on a computer and put the|1|recall|The kernel is believed to load the bootloader.
+A bootloader reads a kernel of|2|calculate|The number of sectors is rounded down.|Part of a sector still takes a whole sector.
+In 16-bit real mode, the processor|2|calculate|The segment is added without being multiplied by 16.|A shift by one hexadecimal digit multiplies by 16.
+# building|Writing a small kernel|hello|Read the code of the small kernel again|Add a second process to your own kernel > os#programs
+A bootloader copies a flat kernel|3|explain|2=The address is believed to belong to the C language.
+How can a small kernel start a|3|design|1=The kernel is believed to call the program like a function.
+A new x86 kernel makes the emulator|2|interpret|3=The restart is blamed on a device that is not even in use.
+What is a kernel panic?|1|recall|3=A failed program is confused with a failed kernel.
+Why develop a kernel in an emulator|1|judge|3=An emulator is believed to be the only machine that accepts the kernel.
+A system works only without optimization.|2|judge|1=The fault is blamed on the hardware and not on the promise to the compiler.
+The text screen of a PC has 80|2|calculate|Each character is counted as one byte.|Every place on the screen takes two bytes, one for the letter and one for its color.
+This 32-bit x86 routine should|3|interpret|The handler is written like an ordinary function.
+This C code works without optimization|3|interpret|The mistake is looked for in the loop, which is correct C for an ordinary variable.
+The timer chip of a PC counts at|2|calculate|The rate is multiplied and not divided.
+A small kernel switches from process|3|recall|The next process is chosen before the state of the old one is safe.
+You test a new x86 kernel in an|3|interpret|Every crash is believed to have the same cause.

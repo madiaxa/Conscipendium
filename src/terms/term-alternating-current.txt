@@ -1,0 +1,12 @@
+# idea|A push that keeps reversing
+A battery pushes electric charge around a circuit in one direction. A wall socket pushes it one way, then the other way, over and over. The push is the <strong>voltage</strong>, and it follows a smooth wave called a sine wave. The number of complete waves in a second is the <strong>frequency</strong>, measured in hertz (Hz). Much of the world uses 50 Hz, and North America uses 60 Hz.
+Why accept such restlessness? A changing current makes a changing magnetic field, and a changing magnetic field makes a voltage in a coil nearby. Two coils side by side can therefore turn a low voltage into a high one, or back again. That device is a transformer. High voltage carries the same power with less current, so less energy is lost as heat in long lines.
+# example|A worked example
+In a 50 Hz network, the voltage goes through 50 full cycles each second and passes zero 100 times. A socket marked 230 volts has peaks of about 325. The marked number is the steady voltage that would heat a wire just as much.
+The factor between 325 and 230 is the square root of 2, about 1.41. Heating depends on the square of the voltage. The square of a sine wave averages half of its largest value, and the root of one half turns the peak of 325 into 230.
+# try|One twenty-fifth of a second
+Predict first. If you double the frequency, does the peak of the wave change? Then set the socket to the one in your own country.
+LAB
+# check|A distinction to remember
+The electrons mostly jiggle in place, and energy still travels along the line. Alternating voltage is easy to raise and lower with a transformer, which made long lines practical. Modern electronics can also send direct current over long distances.
+? Why does a lamp on a 50 Hz network flicker 100 times a second and not 50?|The lamp is fed whenever current flows, in either direction. Each cycle has one push forward and one push back, so the brightness rises twice in every cycle.

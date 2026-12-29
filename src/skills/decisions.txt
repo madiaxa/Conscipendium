@@ -1,0 +1,47 @@
+# framing|Framing a decision|framing|Separate limits from wishes in a decision of your own again|Turn a yes or no question into real alternatives > decisions#project
+A candidate violates an absolute budget|2|judge|1=A limit is treated as a wish that good scores can outweigh.
+What is a hard constraint?|1|recall|1=A limit is confused with a criterion of high weight.
+Put the steps of a decision|1|design|Weights are set before the ranges of the criteria are known.
+A family looks for an apartment.|1|judge|Everything that matters a lot is called a limit.
+A town council asks, “Should we|2|design|The first idea is compared only with doing nothing.
+# dominance|Dominance and the Pareto frontier|front|Remove the dominated options again before you weigh anything|Find an option that no weighted sum can select > decisions#alternatives
+Option A costs less than B|1|interpret|3=Being equal on one criterion is believed to prevent dominance.
+A shuttle costs more, takes longer|2|judge|2=Dominance is believed to depend on the weights.
+Why can no weighted sum select|3|explain|1=An option that no weighted sum selects is believed to be dominated.
+What is the Pareto frontier?|1|recall|1=The frontier is believed to be one single option.
+Option A is cheaper, and B|1|interpret|1=Leading on one criterion is taken for dominance.
+Four apartments differ only in rent|2|interpret|An option in the middle of both criteria is dropped as mediocre.
+Three phones are compared. Which one|1|interpret|The most expensive option is dropped, although it is the lightest.
+Each option has a cost, which|2|interpret|An option that ties on one criterion is believed to stay on the frontier.
+# values|Values and weights|value|Build a value function from its worst and best points again|Find out what a minute is worth in money > decisions#weights
+Benefits score 80 and 40 with|1|calculate|1=The scores are averaged without their weights.
+What comparison does a swing weight|2|explain|1=A weight is believed to describe the criterion without its range.
+With cost anchors $8 worst and|2|calculate|1=The distance from the best point is used and not from the worst.
+Weight 0.40 covers an $8 cost|3|calculate|2=Only the value of a dollar is given.
+A trip can take 10 to|1|calculate|2=The scale is read upside down, so a short trip scores low.
+Why can the weight of cost|2|explain|3=Cost is believed to weigh most in every decision.
+Two criteria have weights 0.6 and|1|calculate|The two scores are averaged without their weights.
+All value functions are straight lines|2|calculate|The measurement is divided by the best value, and the worst point is left out.
+Somebody rates the swing from worst|1|calculate|The points are divided by 100, and the weights add up to 2.
+# sensitivity|Sensitivity|sensitivity|Move one weight until the ranking changes again|Report a decision that depends on a doubtful weight > decisions#project
+Two alternatives exchange rank after a|1|interpret|2=A small change of weight is believed to have small consequences.
+Two score lines cross when the|2|interpret|3=A crossing outside the possible range is taken for a fault of the criterion.
+A comparison favors riding over walking|2|judge|1=The middle of the estimate is used and its range forgotten.
+Option A scores 90 on comfort|2|calculate|The point where A alone reaches a good score is chosen.
+Option A scores 80 on quality and 40 on price.|2|calculate|Equal weights are believed to make the options equal.
+Option A scores 80 on quality and 40 on price,|2|calculate|The weight of quality is changed, but that of price is left as it was.
+# rules|Other decision rules|alternatives|Decide the same case with two rules again|Choose a rule for a group > vote#criteria
+Pairwise answers say criterion 1 is|2|calculate|1=The two ratios are added.
+Cost is twice as important as|1|calculate|1=The two ratios are added.
+Match each decision rule with what|2|recall|Satisficing is believed to look for the best option.
+Criterion 1 is twice as important|2|calculate|The ratios 2, 3 and 1 are used as weights.
+A lexicographic rule compares price first|1|apply|Ten dollars are believed to be outweighed by 14 more hours.
+Four options have the cost and|1|apply|A quality of 7 is rounded up and accepted.
+# risk|Risk and uncertainty|risk|Fill in the table of regrets again|Ask what information is worth before you decide > probability#random
+An option pays 100 with probability|1|calculate|1=The chance of getting nothing is used.
+Values on quiet and noisy days|2|calculate|1=The largest payoff is chosen and not the smallest regret.
+A pays 90 on quiet days|1|calculate|1=The two results are averaged as if both days were equally likely.
+A ticket pays $200 with a|1|calculate|The payoff is given without its probability.
+The payoffs in rain and in|2|calculate|Regret is measured from the best payoff of the same option.
+A person values an amount of|3|calculate|The expected amount, $50, is given, although the person dislikes risk.
+A project brings $100 if demand|3|calculate|The whole average with the forecast, $40, is given.

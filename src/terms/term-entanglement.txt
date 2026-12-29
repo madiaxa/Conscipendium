@@ -1,0 +1,12 @@
+# idea|A pair that is known better than its parts
+Put a left and a right glove into two boxes and send them away. Whoever opens one box knows at once what is in the other. Nothing strange has happened, because each glove was left or right all the time.
+Two photons can be prepared so that their results also agree, whichever direction you measure. But here the assumption that each photon carried its answers from the start leads to predictions that fail in experiments. Before a measurement, only the pair has a definite state. Each photon alone has none.
+This is <strong>quantum entanglement</strong>. Everything is known about the whole, and as little as possible about each part.
+# example|A worked example
+A qubit is a quantum system with two basic states, written 0 and 1. In one entangled state of two qubits, the pair is found as 00 half of the time and as 11 the other half. That alone could be done with gloves. Now measure both qubits along another direction, at a right angle to the first. They agree again. A plain mixture of 00 and 11 would agree only half of the time there.
+# try|Compare three pairs
+Each source makes many pairs. Predict how often both results agree in the first direction and in the second.
+LAB
+# check|A distinction to remember
+Entanglement does not send messages. Whatever Ana does to her photon, Ben sees 50% of each result. The agreement appears only when they compare their lists, and for this they need an ordinary channel.
+? Two qubits are in the state “0 and 0” with certainty. Their results always agree in this direction. Are they entangled?|No. Each qubit has a definite state of its own, namely 0. Agreement in one direction is not enough.

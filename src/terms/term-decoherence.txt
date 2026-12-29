@@ -1,0 +1,13 @@
+# idea|A record that spoils the pattern
+Send a molecule toward two slits. If nothing reveals which slit it takes, many molecules together build a striped pattern, called <em>interference</em>. The stripes come from the two paths acting together.
+Now let gas drift through the apparatus. A gas atom that bounces off the molecule flies away differently, depending on where the molecule was. It carries a record of the path. The stripes fade, even if nobody ever reads the record.
+This loss of interference through contact with the surroundings is <strong>decoherence</strong>. It explains why we do not see everyday things in two places at once. Air, light and heat take records of them all the time.
+# example|A worked example
+Suppose that each passing atom leaves 90% of the contrast between bright and dark stripes. After 10 atoms, 0.9¹⁰ = 35% is left. After 44 atoms it is 1%. Each atom alone does little harm, and together they erase the pattern.
+A grain of dust meets a huge number of air molecules in every second. No experiment could protect it for long in ordinary air.
+# try|Let records pile up
+Predict how many atoms it takes to remove half of the contrast, if each one leaves 90%.
+LAB
+# check|A distinction to remember
+Decoherence is not the same as a loss of energy. The molecule may keep all of its energy while its ability to interfere is gone. It also does not say which slit the molecule took. It says only that the two possibilities no longer act together.
+? Engineers cool quantum computers to a few hundredths of a degree above absolute zero and shield them from radiation. Why?|Every stray photon or vibration can record something about the state of the machine. Fewer records mean that the state keeps its ability to interfere for longer.

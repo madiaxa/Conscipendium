@@ -1,0 +1,12 @@
+# idea|What a lasso can find out
+Stand on a surface, throw out a loop of rope that returns to your hand, and try to pull it in. On a ball it always works. On a ring-shaped surface, such as a swimming ring, a loop around the hole or around the tube gets caught. So you can detect holes without ever leaving the surface.
+Two loops count as the same if one can be slid into the other without tearing or letting go of the starting point. Loops can also be combined: walk along the first and then along the second. And each has an opposite, the same way walked backward. With this combination the kinds of loops form a group, the <strong>fundamental group</strong> of the space. Henri Poincaré introduced it in 1895.
+Its value lies in comparison. If two spaces have different fundamental groups, no bending or stretching can turn one into the other.
+# example|A worked example
+In the plane without one point, a loop is described by how often it winds around the missing point. The group is that of the whole numbers with addition. On a sphere every loop can be pulled together, so the group has one element.
+# try|Wind around the missing point
+A loop in a plane with one missing point, in the middle. Predict which loops can be pulled together.
+LAB
+# check|A distinction to remember
+A trivial fundamental group does not mean that a space has no holes. A sphere encloses a cavity, which loops cannot detect.
+? On a sphere with one missing point, can you catch a loop around it?|No. Pull the loop the other way, around the back of the sphere, and it slips together. A sphere without a point is the same as a plane, which has no hole.

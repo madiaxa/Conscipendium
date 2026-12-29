@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Softmax · Conscipendium</title>
+<meta name="description" content="Softmax turns a list of scores into probabilities. It raises e, about 2.718, to the power of each score and divides every result by their total.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-softmax.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-softmax">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Softmax</h1><div class="timing" data-minutes="5" data-words="381">5 min read · 381 words</div>
+<p class="lead">Softmax turns a list of scores into probabilities. It raises e, about 2.718, to the power of each score and divides every result by their total.</p>
+</section>
+<article>
+<section id="idea" data-name="From scores to shares"><h2>From scores to shares</h2>
+<p>A judge gives three singers the scores 2, 1 and 0. How would you divide a prize of 100 according to these scores? You could divide by the total, but what if a score is negative? You need a rule that accepts any numbers and always produces positive shares that add up to 1.</p>
+<p><strong>Softmax</strong> does it in two steps. First raise the number e ≈ 2.718 to the power of each score. This is always positive, and each extra point multiplies the result by 2.718. Then divide each result by the total.</p>
+<p>The name says what it does. A hard maximum would give everything to the winner. The soft one gives the winner the most and leaves something for the others. A setting called <em>temperature</em> controls how soft it is. A language model uses softmax to turn its scores into the probabilities of the next <a href="glossary-tokenizer.html" class="termLink">token</a>.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>For the scores 2, 1 and 0, the powers are about 7.39, 2.72 and 1, with a total of 11.11. The probabilities are 0.665, 0.245 and 0.090. They add up to 1, and the order of the scores is kept.</p>
+</section>
+<section id="try" data-name="Change the temperature"><h2>Change the temperature</h2>
+<p>The third score stays at 0. Predict what happens to the shares when the temperature is very low and very high.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>Only the differences between scores matter. The scores 12, 11 and 10 give the same probabilities. A high probability means that a score is higher than its rivals. It does not prove that the answer is right.</p>
+<details><summary><span>A model that has never seen a zebra must choose between cat, dog and horse. Softmax gives horse 0.97. Is the model right to be so sure?</span></summary><p>The 0.97 says only that horse scored much higher than cat and dog. “None of these” was not among the choices.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="the-attention-model.html#machine">The Attention Model</a></li><li><a href="teaching-machines-to-classify.html#several">Teaching Machines to Classify</a></li><li><a href="linguistics-iii.html#representation">Mathematical and Computational Linguistics III</a></li><li><a href="neural-networks.html#forward">Neural Networks</a></li><li><a href="optimizing-neural-networks.html#overview">Optimizing Neural Networks</a></li><li><a href="make-a-neural-network-from-scratch-in-rust.html#predict">Make a Neural Network from Scratch in Rust</a></li><li><a href="create-an-llm-in-rust.html#tape">Create an LLM in Rust</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Softmax_function" aria-label="Softmax on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a><a href="lessons.html#data-science">Data science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

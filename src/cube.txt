@@ -1,0 +1,80 @@
+<p class="lead">You turn one side of the cube, then another, and after ten seconds nothing is where it was. There are more than 43 quintillion ways to mix it up, and trying them one by one would never end. Yet people solve it in minutes with eight short steps. In this tutorial you will learn those steps, practice them on a cube in the page and then finish a real one.</p>
+You need no mathematics and no talent for puzzles. You need patience for one evening, because the last three steps make the cube look worse before it is finished.
+<p class="note">This is a method for beginners. It has eight steps and asks you to remember seven short strings of turns. The number of positions, 43,252,003,274,489,856,000, comes from <a href="https://cube20.org/">the project that measured the cube</a> with computers.</p>
+# letters|The cube and its letters|Before you turn
++ find-pieces|Find the three kinds of pieces
+Hold the cube and look at its pieces, not at its stickers. The six <strong>centers</strong> have one sticker each. They only spin in place, so the yellow center is always opposite the white one. A center therefore tells you which color its side will have at the end.
+The twelve <strong>edges</strong> have two stickers and the eight <strong>corners</strong> have three. An edge can never become a corner. A white and green edge has exactly one home, between the white center and the green center.
+So you do not solve six colors. You bring twenty pieces home, a few at a time.
+> Point to the white and green edge on your cube. Now point to the place between the white center and the green center. That is where it belongs.
++ learn-letters|Learn the letters for the turns
+Each side has a letter. <strong>U</strong> is the upper side, <strong>D</strong> is down, <strong>F</strong> is the front, <strong>B</strong> is the back, <strong>R</strong> is the right and <strong>L</strong> is the left. A letter alone means a quarter turn clockwise, as if you looked straight at that side. The mark in <code>R'</code>, read <em>R prime</em>, means a quarter turn the other way. A 2 means a half turn.
+Here is the string you will use most, <code>R U R' U'</code>. Turn the right side up, the top clockwise, the right side down and the top back. If you do it again and again on a solved cube, how many rounds pass before the cube is solved again? Guess first.
+<div class="lab pad"><h3>Turns and their letters</h3><p class="guide">Press R and watch the right side. Then reset the cube and count the rounds of R U R' U'.</p><div class="bank" id="cubeKeys" role="group" aria-label="Turns"></div><div class="run"><button type="button" class="primary" id="cubeRound">Play R U R' U'</button> <button type="button" class="secondary" id="cubeReset">Reset the cube</button></div><svg class="plot xp" id="cubeLearn" viewBox="0 0 620 350" role="img" aria-label="A cube seen from the front and from behind, with a letter for the color on each sticker"></svg><div class="valueBox" id="cubeLearnRead" role="status"></div><p class="note">Letters on the stickers name colors: W white, Y yellow, G green, B blue, O orange, R red. The words around the cube name its sides. The second picture shows the same cube from behind and below.</p></div>
+It takes six rounds. In between the cube looks thoroughly mixed, although you did nothing but repeat four turns. The whole method rests on this fact. A string can carry two or three pieces somewhere and put nearly all the others back.
+> Do six rounds on your real cube. If it returns to its starting colors, you read the letters correctly. If not, undo your turns or go on, because you will solve it anyway.
+# first|The white layer|The first layer
++ white-petals|Make a flower around the yellow center
+Hold the cube with the <strong>yellow center on top</strong>. Bring the four white edges to the top, so that they surround the yellow center like petals. The other color of each petal does not matter yet.
+Look for a white edge and ask which side turns it to the top. If a petal is already where the new one will land, turn the top first to move it out of the way. If a white sticker is on a side and will not lie flat on top, turn that side once and look again.
+> The top shows a yellow center with four white edges. The corners can have any color.
++ white-cross|Send the petals down
+Look at the front sticker of a petal, on the side of the cube. Turn the top until this sticker matches the center below it. Then turn that whole side by a half turn, <code>F2</code>. The petal goes to the bottom, and its two stickers now agree with two centers.
+Do the same with the other three. Turn the whole cube in your hands to bring the next side to the front.
+> Look at the bottom. It has a white cross. On each of the four sides, the lowest edge has the color of the center above it. If the cross is right but the sides do not match, go back to the flower.
++ white-corners|Bring in the white corners
+Keep yellow on top. Find a corner with white in the top layer. Read its other two colors. It belongs between the two centers with those colors. Turn the top until the corner stands directly above that place, and hold the cube so that both are at the front right.
+Now repeat <code>R U R' U'</code> until the corner sits below with its white sticker facing down. You need one, three or five rounds.
+If no corner in the top layer has white, a white corner is sitting wrongly in the bottom layer. Hold it at the front right and do one round. It comes up to the top.
+! Always finish the round you have started. If you stop after two turns, the layer you built stays broken.
+> The bottom is white, and the lowest row of every side has the color of its center.
+# second|The middle layer|The second layer
++ middle-edges|Put in the four edges
+The bottom now stays where it is. Look in the top layer for an edge <strong>without yellow</strong>. Turn the top until its front sticker matches the front center. The sticker on top tells you where it wants to go.
+<div class="tableView" tabindex="0" role="region" aria-label="Turns for the middle layer"><table><thead><tr><th>The edge belongs</th><th>Turns</th></tr></thead><tbody><tr><th>On the right</th><td><code>U R U' R' U' F' U F</code></td></tr><tr><th>On the left</th><td><code>U' L' U L U F U' F'</code></td></tr></tbody></table></div>
+The first turn moves the edge away from its goal. That looks wrong. The turns that follow open the slot, bring the corner and the edge together and lower them as a pair.
+If every edge in the top layer has yellow but the middle is not finished, one edge sits in the wrong slot or the wrong way round. Hold it at the front right and do the first string once. It comes out, and you can place it properly.
+> Two layers are finished. Only the top is still mixed.
+# third|The yellow layer|The last layer
++ yellow-cross|Make a yellow cross
+Look only at the yellow stickers of the four edges on top. Ignore the corners. You see one of four pictures.
+<div class="tableView" tabindex="0" role="region" aria-label="Pictures of yellow edges"><table><thead><tr><th>Yellow edges on top</th><th>How to hold the cube</th></tr></thead><tbody><tr><th>None</th><td>Any side in front</td></tr><tr><th>Two neighbors, a corner shape</th><td>The arms point back and left</td></tr><tr><th>Two opposite, a line</th><td>The line goes from left to right</td></tr><tr><th>Four, a cross</th><td>Go to the next step</td></tr></tbody></table></div>
+Then do <code>F R U R' U' F'</code>, look again and hold the cube according to the new picture. From nothing you get a corner shape, then a line, then the cross.
+> There is a yellow cross on top. The two lower layers are still finished.
++ cross-sides|Match the cross with the sides
+Turn the top until at least two of the four yellow edges match the centers on the sides. If all four match, go on.
+If the two that match are neighbors, hold them <strong>at the back and on the right</strong>. Do <code>R U R' U R U2 R' U</code>. If the two are opposite each other, do the same string once with any side in front, and look for two neighbors again.
+> The upper edge on every side has the color of its center.
++ corner-places|Carry the corners home
+Now look for a corner that is between the right three centers. It may be twisted, so read its colors and ignore which way they face. Hold it <strong>at the front right</strong> and do <code>U R U' L' U R' U' L</code>. That corner stays, and the other three change places in a circle. Do it once more if they are not home.
+If no corner is in its place, do the string with any side in front. Afterward one corner is home.
+> Each top corner has the same three colors as the centers around it.
++ twist-corners|Twist the corners
+This is the step in which most people give up, because the finished layers fall apart while you do it. They come back by themselves.
+<ol><li>Hold the cube so that a twisted corner is at the front right. From now on, keep the same side in front.</li><li>Repeat <code>R' D' R D</code> until this corner shows yellow on top. That takes two or four rounds.</li><li>Turn only the top until the next twisted corner is at the front right.</li><li>Repeat from the second point until all corners are yellow. Then turn the top until the sides match.</li></ol>
+! Do not turn the whole cube during this step, and do not stop in the middle of a round. Either mistake leaves the lower layers mixed, and you would have to start again.
+> Every side has one color.
+# practice|A cube to practice on|Practice
++ try-practice|Solve one with help
+Mix the cube below. Try to say what the next step is before you press the button. Which step will need the most turns?
+<div class="lab pad"><h3>One piece at a time</h3><p class="guide">Press Mix the cube. Name the step you are in, then compare it with the answer.</p><div class="run"><button type="button" class="primary" id="cubeNext">Place the next piece</button> <button type="button" class="secondary" id="cubeMix">Mix the cube</button> <button type="button" class="secondary" id="cubeStop">Stop</button></div><svg class="plot xp" id="cubePractice" viewBox="0 0 620 350" role="img" aria-label="The practice cube seen from the front and from behind"></svg><div class="valueBox" id="cubeRead" role="status"></div><p class="note">The letter y means that you turn the whole cube clockwise in your hands, seen from above. The page follows the steps of this tutorial exactly. It does not look for the shortest way.</p></div>
+In a trial with 1,500 mixed cubes, this method needed 167 turns on average and never more than 226. The white corners took about 50 of them, more than any other step. A computer has shown that <a href="https://doi.org/10.1137/120867366">20 turns are always enough</a>, but nobody finds those by hand.
+> You named the step correctly for one whole cube.
++ choose-next|Know which step you are in
+<div class="lab pad"><h3>Read the cube</h3><p class="guide">Imagine that a friend hands you a cube and describes it.</p><p id="cubeCaseAsk"></p><div class="bank" id="cubeCasePick" role="group" aria-label="Answers"></div><div class="valueBox" id="cubeCaseRead" role="status"></div><button type="button" class="secondary" id="cubeCaseNext">Next</button></div>
+> You can solve your cube with only the four strings of the yellow layer written on a card.
+# better|Getting faster|Afterward
+Solve the cube once a day for a week. The strings move from your head into your fingers, and you will no longer think of the letters. Then save time where the method is slow. Look for two white corners before you begin with the first, and search for the next edge while your hands finish the last one.
+To mix a cube fairly, make about 25 random turns and do not turn the same side twice in a row.
+# faults|Find a fault
+? Only one corner is twisted at the end, and nothing helps.|Somebody has twisted a corner by hand, or the cube was taken apart and put together wrongly. No series of turns can twist a single corner. Turn the top by an eighth, lift out a piece carefully and set the corner right.
+? Can any cube that was put together from its pieces be solved?|No. Turns keep three things in step: the twist of the corners, the flips of the edges and the order of the pieces. A cube assembled at random has one chance in three, one in two and one in two of getting them right. Together that is one chance in twelve.
+? There is one yellow edge on top, or three.|That cannot happen by turning. An edge was put in the wrong way round. Take it out and flip it.
+? The lower layers are mixed after the last step.|You probably turned the whole cube, or stopped in the middle of a round. Begin again with the flower. It goes faster now.
+? My cube has other neighbors, such as blue where the page has green.|The colors of some cubes are arranged differently. The method does not change, because it always compares a piece with the centers of your own cube.
+# next|What to read next
+A string of turns that you can repeat, undo and combine is an example of a group, an idea from algebra. <a href="algebras-over-fields.html">Algebras Over Fields</a> goes further in that direction, and <a href="axioms-and-proofs.html">Axioms and Proofs</a> shows how one proves that something is impossible. If you enjoy planning several moves ahead, try <a href="introduction-to-chess.html">Introduction to Chess</a>.
+# sources|Sources and what was tested
+Every string of turns on this page was run in a simulated cube. The method solved each of 1,500 randomly mixed cubes, and the counts of turns come from that trial. A half turn counted as one turn, and turning the whole cube did not count. <strong>No beginner has yet learned the method from this page.</strong>
+<ul><li>The greatest number of turns that is ever needed: Tomas Rokicki, Herbert Kociemba, Morley Davidson and John Dethridge, <a href="https://doi.org/10.1137/120867366">The Diameter of the Rubik’s Cube Group Is Twenty</a>, SIAM Journal on Discrete Mathematics 27 (2013), pages 1082 to 1105.</li><li>The number of positions and the story of the search: the same authors’ page <a href="https://cube20.org/">God’s Number is 20</a>.</li><li>The letters for the turns, and the three factors behind one chance in twelve: Massachusetts Institute of Technology, <a href="https://ocw.mit.edu/courses/es-268-the-mathematics-in-toys-and-games-spring-2010/a8eff8931ee89897a1a647791ad4476b_MITES_268S10_Ses6_Rubiks.pdf">notes on the cube for the course ES.268</a>, 2010.</li><li>Another method in layers that also begins with a flower: <a href="https://cdn.shopify.com/s/files/1/0881/0899/0813/files/Rubiks-3x3-Solve-Guide.pdf">the solving guide under the Rubik’s name</a>.</li></ul>
+Rubik’s Cube is a trademark of its owner. This page is independent of the maker.

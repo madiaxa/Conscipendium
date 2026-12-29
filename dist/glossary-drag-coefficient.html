@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drag coefficient · Conscipendium</title>
+<meta name="description" content="The drag coefficient is a number that says how strongly a shape is held back by the air, apart from its size and speed. A lower number means a smoother passage.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-drag-coefficient.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-drag-coefficient">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#engineering">Engineering</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Drag coefficient</h1><div class="timing" data-minutes="5" data-words="371">5 min read · 371 words</div>
+<p class="lead">The drag coefficient is a number that says how strongly a shape is held back by the air, apart from its size and speed. A lower number means a smoother passage.</p>
+</section>
+<article>
+<section id="idea" data-name="Shape as a single number"><h2>Shape as a single number</h2>
+<p>Hold a flat board into the wind, and then a ball of the same width. The board is much harder to hold. Air has to turn sharply at its edges and leaves a wide, swirling wake with low pressure behind it, which pulls the board back. A ball does better, and a teardrop with a long tail does better still.</p>
+<p>How can shapes be compared fairly, when size, speed and air also matter? The drag grows with the area and with the <a href="glossary-dynamic-pressure.html" class="termLink">dynamic pressure</a>, half the density times the speed squared. Divide the measured force by both, and what remains depends almost only on the shape. This number is the <strong>drag coefficient</strong>:</p>
+<div class="eq">drag = ½ × density × speed² × area × coefficient</div>
+<p>A flat plate has about 1.2, a ball about 0.5, a modern car between 0.2 and 0.35 and a good airfoil below 0.05.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A car has a drag coefficient of 0.25 and a frontal area of 2.2 m². At 30 m/s in air of 1.2 kg/m³ the drag is ½ × 1.2 × 30² × 0.25 × 2.2 ≈ 297 N.</p>
+</section>
+<section id="try" data-name="What does the speed cost?"><h2>What does the speed cost?</h2>
+<p>Predict what happens to the drag when the car goes twice as fast, and what a flat plate of the same area would feel.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The coefficient describes the shape and not the whole vehicle. A large van can have a lower coefficient than a small car and still feel more drag, because its area is larger. The number also depends on which area was used to define it.</p>
+<details><summary><span>A cyclist crouches. Which part of the formula changes?</span></summary><p>Mostly the area, which becomes smaller. The coefficient falls a little as well, since the back is straighter. The two effects multiply.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="atmospheric-dynamics.html#trust">Meteorology and Fluid Dynamics II</a></li><li><a href="learn-to-fly-i.html#ellipse">Learn to Fly I</a></li><li><a href="learn-to-fly-ii.html#estimate">Learn to Fly II</a></li><li><a href="learn-to-fly-iii.html#landing">Learn to Fly III: Rocket Science</a></li><li><a href="learn-to-fly-v.html#fins">Learn to Fly V: Sustainability and Reuse</a></li><li><a href="fly-a-kite.html#sources">Fly a Kite</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Drag_coefficient" aria-label="Drag coefficient on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#engineering">Engineering</a><a href="lessons.html#physics">Physics and chemistry</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

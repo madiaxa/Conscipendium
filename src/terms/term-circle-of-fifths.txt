@@ -1,0 +1,11 @@
+# idea|A map of the keys
+Start on a note and count seven semitones up. The distance is called a <em>fifth</em>, because it spans five notes of the major scale. After the octave, it is the interval that sounds most settled. Repeat the jump, and drop down an octave whenever you go too high. You visit all twelve notes before you come back to the first. Written around a clock face, this order is the <strong>circle of fifths</strong>.
+The circle is useful because it sorts keys by how much they have in common. One step clockwise replaces a single note: from C to G major, F becomes F♯ and the other six stay. Two keys on opposite sides share only two of their seven notes. That is why a change of key to a neighbor sounds smooth and a change across the circle sounds bold.
+# example|A worked example
+Start at C and add seven semitones each time to get G, D, A and so on. G major has one sharp, D major has two and A major has three. Neighbors differ by a single note.
+# try|Compare a key with C major
+Move around the circle. Predict how many notes the key opposite C will share with C major.
+LAB
+# check|A distinction to remember
+The circle closes only because the usual tuning makes each fifth a little narrow. With pure fifths, twelve steps overshoot and the line becomes a spiral. Neighbors on the circle are related in harmony. They are not neighbors on the keyboard.
+? A song in D major moves to a neighboring key for its middle part. Which two major keys are the nearest?|G major and A major. They stand on either side of D on the circle, and each differs from D major by a single note.

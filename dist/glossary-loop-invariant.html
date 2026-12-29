@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loop invariant · Conscipendium</title>
+<meta name="description" content="A loop invariant is a statement that is true each time a loop comes to the same point. It is used to show that the loop gives the right result.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-loop-invariant.js"></script><meta name="dateCreated" content="2026-12-26"><meta name="dateModified" content="2026-12-26T07:00:00Z"></head>
+<body data-page="term-loop-invariant">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#computer-science">Computer science</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Loop invariant</h1><div class="timing" data-minutes="5" data-words="420">5 min read · 420 words</div>
+<p class="lead">A loop invariant is a statement that is true each time a loop comes to the same point. It is used to show that the loop gives the right result.</p>
+</section>
+<article>
+<section id="idea" data-name="What stays true while everything changes"><h2>What stays true while everything changes</h2>
+<p>You move a pile of books from one table to another, one at a time. After each trip both piles have changed. But the number of books on the two tables together is the same as before. When the first table is empty, you know without counting that all books are on the second.</p>
+<p>A loop in a program repeats a few steps and changes some values each time. A statement that is true every time the loop comes to the same point is a <strong>loop invariant</strong>. It explains why the loop gives the right result, for every input at once.</p>
+<p>Two things must be shown. The statement is true before the first round. If it is true before a round, that round leaves it true. Then it is also true at the end, and together with the reason for stopping it gives the answer.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A program adds the numbers 5, 4, 3, 2, 1. It keeps a sum and the next number n. Before each round, “the sum plus all numbers from n down to 1” is 15. At the start that is 0 + 15. After one round it is 5 + 10, and after two rounds 9 + 6. When n is 0 nothing is left to add, so the sum itself is 15.</p>
+</section>
+<section id="try" data-name="Two parts of one total"><h2>Two parts of one total</h2>
+<p>Predict first. Which of the numbers in the drawing will stay the same as you move through the rounds?</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>An invariant does not show that the loop ends. For that you need a quantity that gets smaller in every round and cannot fall below zero, such as the number of books on the first table. A statement can also be invariant and useless. “The sum is a whole number” is true in every round and says nothing about the result.</p>
+<details><summary><span>You move two books at a time and stop when the first table is empty. It starts with 7 books. Is the invariant still true, and what goes wrong?</span></summary><p>The total number of books never changes. But after three trips one book is left, and a trip with two books is no longer possible. The invariant holds, and the plan still does not reach its end.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="programming-a-computer.html#invariant">Programming a Computer</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Loop_invariant" aria-label="Loop invariant on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T07:00:00Z">26 December 2026 at 07:00:00 UTC</time>.<br>Created on <time datetime="2026-12-26">26 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

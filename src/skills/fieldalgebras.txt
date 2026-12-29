@@ -1,0 +1,85 @@
+# products|Bilinear products and their tables|products|Multiply two elements with a small table again|Classify the products on a plane up to a change of basis
+Why does the real dot product|1|explain|2=The number of inputs is discussed, although the output is the problem.
+What must a bilinear product give|1|recall|1=Zero is treated like a unit.
+Which pair of matrix products shows|1|calculate|1=The identity matrix commutes with everything, so this pair shows nothing.
+Which familiar operation on real three-dimensional|1|recall|1=The dot product is not internal.
+How is the product of two|1|recall|1=Different basis vectors are believed to multiply to zero.
+What does the incidence product on|2|recall|1=The product is believed to work entry by entry.
+Two sets of structure coefficients differ.|2|explain|2=The dimension alone is believed to decide.
+Why can associativity be checked on|2|explain|1=Commutativity is confused with associativity.
+In the dual numbers, (2 +|1|calculate|The term 15ε² is added although ε² = 0.
+A general bilinear product on a|1|calculate|The exponent 2 is used in place of 3.
+A complex unital algebra has generator|2|calculate|The square is not completed, and 2a is left in the answer.
+What distinguishes the dual numbers over|2|interpret|1=Both algebras have a unit.
+The quaternions have i² = j²|2|calculate|The products are believed to commute, so kj becomes i.
+In the dual numbers with ε²|2|calculate|The two coordinates are inverted one by one, which gives 1/3 for ε.
+For a polynomial f, the dual|2|calculate|The powers ε² and ε³ are kept.
+Every unital complex algebra of dimension|2|apply|a² + 4 is believed to give a field, as it would over the real numbers.
+# ideals|Ideals, quotients and units|productmaps|Test a subspace for the ideal property again|Find all ideals of the upper triangular matrices
+Which condition makes multiplication of cosets|2|explain|2=A subalgebra is taken for an ideal.
+The evaluation homomorphism at 2 sends|1|calculate|2=Evaluation at 0 is described.
+Why does the scalar map land|2|explain|1=The whole algebra is believed to be commutative.
+Which statement describes conjugation of complex|2|interpret|1=Linearity over ℝ is confused with linearity over ℂ.
+Which object can carry a zero|2|apply|1=A field has a unit, so its product cannot be zero.
+Match each property to its name.|1|recall|A subalgebra is confused with an ideal.
+An algebra over ℂ has basis|3|explain|2=The complex numbers are believed to hide a missing commutativity.
+Which subspaces are two-sided ideals of|3|judge|A subspace closed under its own products is taken for an ideal.
+Prove that the real 2 ×|3|explain|Only products from one side are used, although one-sided ideals do exist.
+# fields|Field extensions as vector spaces|fielddegree|Count the directions of an extension again|Work out the subfields of a splitting field > galois#correspondence
+Why is ℂ a finite extension|1|explain|2=The number of elements is confused with the degree.
+A relation of degree six vanishes|2|explain|1=An upper bound is taken for the exact degree.
+An extension has degree 11. What|2|apply|1=The degree is believed to count the intermediate fields.
+Which radical already belongs to ℚ(√2)?|1|calculate|3=√6 = √2 × √3 is believed to lie in the field because it contains √2.
+Which substitution fixes every complex rational|2|apply|1=The shift is believed to leave T² unchanged.
+What makes left and right degrees|3|explain|1=Addition is blamed, although it always commutes.
+After extending scalars from ℝ to|1|calculate|1=The dimension is doubled, as in the other direction.
+The degree of ℚ(√2) over ℚ|1|recall|The number of elements is looked for.
+For K inside L inside M,|1|calculate|The degrees are subtracted.
+Show that the tower products are|2|explain|Independence over K is used before the terms are grouped.
+The field with 125 elements has|1|calculate|125/5 = 25 is given.
+The extension ℂ(T) over ℂ(T²) has|2|recall|The two kinds of degree are exchanged.
+A three-dimensional complex space viewed only|1|calculate|The dimension is halved.
+Which proposed base field is missing|2|apply|Every smaller power of 2 is believed to give a subfield.
+The field ℚ(√2, √3) has the|2|calculate|The squares are added, which leads to x² − 5.|Square the sum, isolate √6 and square again.
+α has degree 3 over K|2|calculate|The degrees are added.
+Let α be the real root|2|calculate|α³ is kept as a new direction.
+# lie|Lie brackets and their laws|bracketrules|Check the Jacobi identity on a small table again|Find all Lie algebras of dimension 2
+Why does a commutator appear in|2|explain|1=The first-order terms are believed to differ.
+Which axiom must be checked separately|3|recall|2=Lie algebras are believed to be associative.
+Which identity makes the adjoint action|2|recall|3=A rule for commuting numbers is named.
+How can two elements generate the|2|explain|1=Generating is confused with spanning.
+Why can the Heisenberg quotient by|3|explain|1=Every vector space has a basis, so this cannot be the obstacle.
+Which term survives to first order|2|calculate|1=The second-order term is chosen.
+With [X,Y] = Y, the coefficient|2|calculate|The two products are added and not subtracted.
+Locate the faulty step in the|3|judge|The bracket of the lifts is believed to vanish because the classes commute.
+What does the tensor map σ|3|recall|2=The cyclic shift is confused with a swap.
+Why does the quotient of consecutive|2|explain|2=An abelian group is taken for a vector space.
+Which grading rule is compatible with|2|recall|2=Degrees are multiplied like the elements.
+With [A, B] = AB −|1|calculate|Only one of the two products is computed.
+In the Heisenberg algebra [X, Y]|2|calculate|The sign of [Y, X] is not reversed, which gives 7.
+The operators x (multiplication by x)|2|calculate|D and x are believed to commute like numbers.
+Show that the center of a|1|explain|It is only checked that the center is closed under its own brackets.
+# groups|Lie groups, algebras and representations|tangentgroups|Differentiate the condition of a matrix group again|Compute the Lie algebra of the symplectic group > liegroups
+Which condition does a real velocity|2|apply|1=The condition for the group is taken for that of the algebra.
+Why does any nonzero ideal in|2|explain|1=The brackets of a single vector with others are not used.
+Which pair has identical local Lie|2|apply|3=Surfaces that look alike are named, although the sphere is no group.
+What is the kernel of the|1|recall|1=The derived algebra is confused with the center.
+What does the Poincaré–Birkhoff–Witt theorem add|3|recall|1=The operators are believed to commute after ordering.
+Match the matrix group to its|2|recall|The conditions for O and U are exchanged.
+If Hv = 5v and Ev|2|calculate|The weight is lowered by 2 or raised by 1.
+Choose the incorrect bracket in the|2|judge|A bracket with the right sign is doubted because of the order of its inputs.
+The Lie algebra sl(2) acts on|2|calculate|The weight is taken to be the exponent itself.
+The Lie algebra of SO(4) consists|2|calculate|The diagonal entries are counted for the skew-symmetric matrices.
+With e₁, e₂, e₃ as a|1|calculate|e₁ × e₃ is given the sign +.
+The irreducible representation of sl(2) with|3|calculate|The dimension is believed to equal the highest weight.
+# structure|Solvable, nilpotent and semisimple algebras|radicalform|Compute a Killing form again|Read the rank of an algebra from its root diagram
+The two-dimensional Lie algebra with [X,|2|explain|1=The bracket is believed to be zero because the algebra is solvable.
+Which test establishes semisimplicity in finite|2|recall|1=One nonzero value is taken for nondegeneracy.
+If root vectors with roots α|1|calculate|3=The sign from the second root is reversed.
+What can distinguish compact and split|3|recall|1=An invariant that both forms share is named.
+Select the nilpotent Lie algebras among|2|apply|Every solvable algebra is believed to be nilpotent.
+For the element H of sl(2),|2|calculate|The eigenvalues are added and not their squares.
+Match the classical families to their|2|recall|B and D are exchanged.
+For the upper triangular 3 ×|2|calculate|The dimensions are believed to fall by one each time.
+The Lie algebra sl(3) has rank|2|calculate|Only the positive roots are counted.
+Sort these complex Lie algebras.|2|apply|gl(2) is believed to be semisimple because it contains sl(2).

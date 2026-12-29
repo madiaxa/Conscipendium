@@ -1,0 +1,11 @@
+# idea|A wire with the right length
+Push electrons up and down a wire and they disturb the electric and magnetic fields around it. The disturbance leaves the wire at the speed of light. This is a radio wave. When the wave reaches another wire, it pushes the electrons there up and down in the same rhythm, only far more weakly. Any piece of metal does this a little. An <strong>antenna</strong> is shaped to do it well.
+The length matters because the push needs time to run along the wire. If the electrons reach the end just as the push reverses, each push adds to the last one, as with a child on a swing. For a rod in the open, this happens when the rod is about half a wavelength long. A rod standing on metal or on the ground needs only a quarter, because the ground acts like a mirror and supplies the other half.
+# example|A worked example
+A radio works at 150 MHz, where a wave is 300 / 150 = 2 m long. A simple rod above the ground should be about a quarter of that, 50 cm.
+# try|Find the length
+Higher frequency means shorter waves. Predict the rod for a Wi-Fi router at 2,400 MHz before you move the slider.
+LAB
+# check|A distinction to remember
+An antenna does not create power. One that sends more strongly in one direction sends less in the others.
+? Two antennas get the same 10 watts. One sends equally in all directions along the ground, and the other sends a narrow beam. Which one is heard farther away?|The beam is, for a listener who stands inside it. The same power is squeezed into a smaller range of directions. A listener elsewhere hears less than before.

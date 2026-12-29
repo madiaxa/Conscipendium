@@ -1,0 +1,34 @@
+# series|The S-matrix and Wick’s theorem|smatrix|Pair the fields of a product again|Ask what the series means as a whole > renormalization
+Why does Dyson’s formula for|2|explain|3=The particles are believed to need an order, although the operators do.
+What does Wick’s theorem achieve?|2|recall|1=The theorem is believed to guarantee that the series converges.
+The number of ways to join|1|calculate|The pairs are counted with their order, which gives 90.
+The perturbation series of|2|judge|3=More terms are believed to help always.
+The term of order 4 in Dyson’s|1|calculate|The factor 1/4! is believed to remain in the rules.
+The ordinary integral of e^(−x²/2|1|calculate|The signs of the terms are not alternated.
+# rules|Feynman diagrams and rules|rules|Follow the momentum along each line again|Estimate which loops diverge > renormalization#counterterms
+What does an inner line of|1|explain|1=The diagram is taken for a picture of real paths.
+How does the lowest-order amplitude|1|calculate|2=The power for the probability is given for the amplitude.
+Match each part of a QED diagram|2|recall|The factors for the inner electron line and the photon line change places.
+In this diagram, time runs|2|interpret|The outer lines are believed to be the unusual ones.
+A diagram of φ⁴ theory has|2|calculate|Each inner line is counted at both of its vertices.|Count the ends of lines at the vertices.
+A magazine says: “Two electrons|3|judge|Virtual particles are believed to be small objects that fly between the electrons.
+# forces|Forces from exchange|exchange|Change the mass of the exchanged particle again|Give the carriers of the force a charge > gaugetheory#yangmills
+The exchange of a particle|1|recall|1=Every force is believed to follow the law of Coulomb.
+Two equal particles interact|2|recall|1=The signs for spin 0 and spin 1 change places.
+Two heavy particles exchange|2|apply|A heavier carrier is believed to reach farther.
+A force has the potential e^(−μr)/r|2|calculate|The range is believed to grow with the mass.
+The weak force is carried by|1|calculate|The weakness of the force is blamed on its coupling alone.
+# rates|Cross sections and rates|annihilation|Turn the detector around the collision again|Correct the result for running couplings > renormalization#flow
+Unpolarized beams collide,|2|recall|1=Averaging and summing change places.
+How does the total cross section|2|calculate|1=A cross section is believed not to depend on energy.
+The ratio of e⁺e⁻ → hadrons|2|calculate|1=The factor for three colors is left out.
+Two electrons with spin ½ collide,|1|calculate|The sum is divided by 16, for the final spins as well.
+For e⁺e⁻ → μ⁺μ⁻ through one|2|calculate|The energy itself is inserted for s, which gives 8.69 nanobarn.
+At a total energy of 30 GeV,|2|calculate|The charges are added without being squared.
+The trace of p̸k̸ is 4 p·k.|2|calculate|The sign of the metric is forgotten, which gives 64.
+# consistency|Crossing, gauge invariance and unitarity|crossing|Rotate the diagram to another process again|See the same demands build a theory > gaugetheory
+Which process is related by|2|apply|1=Any process with two particles on each side is believed to be related.
+In a sum of QED diagrams, the|2|recall|2=The replaced photon is believed to disappear from the diagram.
+At second order in the coupling,|3|explain|2=An imaginary part is believed to need unstable particles.
+Two massless particles collide|1|calculate|The sum of the three is believed to be s, so u comes out as 25.
+Two particles of mass 1 scatter,|2|apply|The masses of the incoming particles are used for the threshold.

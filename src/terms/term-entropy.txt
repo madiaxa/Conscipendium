@@ -1,0 +1,14 @@
+# idea|How surprised should you be?
+A friend tosses a coin and asks you to guess. You need one yes-or-no question to find out the result. Now the friend hides a pea under one of eight cups. Three questions are enough if you split the cups in half each time: 8, 4, 2, 1. Eight equal chances are worth three questions, because 2 × 2 × 2 = 8. Each question is worth one <strong>bit</strong>.
+Suppose the friend likes the first cup and uses it nine times out of ten. You ask about it first and are usually done. On average you need fewer questions, because the outcome is less of a surprise. <strong>Entropy</strong> is this average, for the best possible way of asking. In a formula, each outcome with chance p counts with its surprise log₂(1/p):
+= H = sum of p × log₂(1/p)
+The result also tells you how far a message can be shortened. No code that loses nothing can use fewer bits on average.
+# example|A worked example
+A fair coin has an entropy of 1 bit. Four equally likely boxes have 2 bits, since two questions find the right one. A coin that lands heads 90% of the time has only about 0.47 bits, because you can usually guess it.
+Check the last one. Heads gives 0.9 × log₂(1/0.9) = 0.9 × 0.152 = 0.137. Tails gives 0.1 × log₂(10) = 0.1 × 3.322 = 0.332. Together they make 0.469.
+# try|Bend the coin
+Predict at which chance of heads the entropy is highest, and what it is for a coin that always lands heads.
+LAB
+# check|A distinction to remember
+Entropy belongs to the source and not to one result. A password that looks messy has little entropy if a person chose it in a predictable way. The entropy of physics measures how energy and matter are spread out. The formulas are related, and the units and uses differ.
+? A weather station in a desert reports “dry” on 99 days of 100. Which carries more information, a report of “dry” or one of “rain”?|“Rain,” with log₂ 100 ≈ 6.6 bits. “Dry” carries only about 0.014. The entropy of the station is the average over both, about 0.08 bits a day.

@@ -1,0 +1,12 @@
+# idea|Everyone gets house number 1
+In every town there is a Main Street 1. Nobody gets confused, because the town belongs to the address. Computers give each program a town of its own. Each may believe that memory begins at 0 and belongs to it alone. In truth, a hundred programs share the same memory chips. The processor translates each address, on every access, into a real place. This is <strong>virtual memory</strong>.
+Addresses are translated in blocks and not one by one. The program’s memory is divided into <em>pages</em>, commonly 4,096 bytes, and the real memory into <em>frames</em> of the same size. A <em>page table</em> lists which page lies in which frame. The position within the page stays the same.
+This brings three gains. No program can read another one’s memory by accident. The frames need not lie side by side. And pages that are not needed can wait on the disk.
+# example|A worked example
+Memory is divided into pages of 4,096 bytes. Address 8,200 lies 8 bytes into page 2. If page 2 is kept in frame 5, the real address is 5 × 4,096 + 8 = 20,488.
+# try|Translate an address
+Program A and program B use the same addresses. Predict whether they reach the same place.
+LAB
+# check|A distinction to remember
+Two programs can use the same address and reach different places. The term does not mean only that a disk stands in for missing memory. That is one use of the translation.
+? Two programs want to share a large block of data. How can the page tables help?|Let a page of each point to the same frame. Both then see the same bytes, perhaps even under different addresses, and nothing has to be copied.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="A single-engine airplane climbing above a mountain lake at sunrise">
+<defs>
+ <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#c8dfe1"/><stop offset=".55" stop-color="#fff1cf"/><stop offset="1" stop-color="#f6ad7c"/></linearGradient>
+ <linearGradient id="sunrise" x2="0" y2="1"><stop stop-color="#ffaf55"/><stop offset="1" stop-color="#e55434"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#fff1cf"/><stop offset="1" stop-color="#73a6ab"/></linearGradient>
+ <filter id="paperTexture"><feTurbulence baseFrequency=".62" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/></filter>
+ <path id="pine" d="M0 0l-5 19 3-2-6 16 4-2-8 18 5-2-8 16h30l-8-16 5 2-8-18 4 2-6-16 3 2Z"/>
+ <g id="window"><rect width="10" height="7" rx="2" fill="#143641"/></g>
+</defs>
+<path fill="url(#dawn)" d="M0 0H720V400H0Z"/>
+<circle cx="493" cy="155" r="115" fill="url(#sunrise)"/>
+<g fill="none" stroke="#fef9e8">
+ <circle cx="493" cy="155" r="126" opacity=".85"/><circle cx="493" cy="155" r="145" stroke-dasharray="2 7" stroke-width="4"/>
+ <path d="M0 90h91q12-12 25-5 20-32 49-8 14-5 31 8h98M49 101h96M543 130h101q13-20 29-13 18-21 47-16M584 142h94" stroke-width="3"/>
+</g>
+<g fill="#fff6dd" opacity=".82"><path d="M0 133h209l-56-4-19-7-17 1q-22-19-42-3l-24-4-12 10H0Z"/><path d="M317 184h315l-56-4-11-6-25-2-16 5h-39l-24-9-43 2-26 9Z"/></g>
+<path d="M0 214L88 155L134 187L164 170L247 226L291 208L338 218L407 192L464 229L525 208L579 169L601 182L666 140L720 172V309H0Z" fill="#bdac97"/>
+<path d="M0 204L65 173L96 189L160 146L202 181L219 175L299 247L331 232L416 259L538 210L580 181L618 195L687 153L720 171V307H0Z" fill="#729299"/>
+<path fill="#f9eed4" d="M93 193L160 146L202 181L219 175L243 197L214 185L216 194L192 183L178 190L154 159L150 174L138 171L127 189L122 180ZM540 211L580 181L618 195L589 192L581 202L579 190L557 211ZM624 194L687 153L720 171L695 167L679 166L656 192L663 177Z"/>
+<path fill="#446c78" d="M0 165L46 188L87 181L189 245L213 236L262 246L325 269L360 271L415 280L517 259L604 215L626 218L720 174V318H0Z"/>
+<path d="M0 212L46 218L146 255L211 271L320 287L355 296L462 284L571 254L720 225V320H0Z" fill="#2b5664"/>
+<path d="M0 297H720V400H0Z" fill="url(#lake)"/>
+<path fill="#fff3d2" d="M345 298h133l-53 6 38 3-76 4 89 4-156 6 69 3-24 5 73 2-149 7 43 2-11 6-101 2 78-9-59-5 102-11-58-3 79-7-59-4 73-6Z"/>
+<path d="M97 317h142m-52 7h125m60 18h226m-38 11h-81M63 371h391m-90-14h92M264 364h59" stroke="#fef4d2" stroke-width="2"/>
+<path d="M0 245l98 16 120 28 57 12H136l76 25H0ZM720 221l-132 49-96 25-18 5 57 4-106 15 119 5-32 10h208Z" fill="#214655"/>
+<path d="M0 257q60 41 104 50l173 57 90 36H0ZM720 268l-74 21-54 42-191 69h319Z" fill="#102f3d"/>
+<g fill="#102f3d">TREES</g>
+<path d="M0 209Q94 231 173 188T368 131" stroke="#fef9df" stroke-width="2.3" fill="none" stroke-dasharray="8 7"/>
+<g transform="translate(359 133) rotate(-12)" stroke="#112f3d" stroke-width="2.5" stroke-linejoin="round">
+ <path d="M-32-8L-90-68L-70-67L26-8Z" fill="#ede7d0"/>
+ <path d="M-73-61L-46-51L-18-29Z" fill="#bf4735" stroke="none"/>
+ <path d="M-97-13L-118-43L-102-43L-71-15L-19-12L8-27L48-25L72-9Q111-6 112 5L98 14L23 17L-104-2L-118-11Z" fill="#fff7dd"/>
+ <path d="M-108-18L-118-43H-102L-75-18Z" fill="#c64c37"/>
+ <path d="M-109-9L72-2L108 3L106 10L51 8L-48 1Z" fill="#d04e32" stroke="none"/>
+ <path d="M-21-11L9-26L48-24L68-10Z" fill="#1b4354"/>
+ <path d="M27-25L20-10M44-25L50-10" stroke="#fff2d5" stroke-width="3"/>
+ <path d="M-89-8L-124 6L-119 10L-65-2M21 0L-62 64L-41 67L64 6Z" fill="#f5ebd5"/>
+ <path d="M-42 49L-23 56L-41 67L-62 64Z" fill="#d64f34"/>
+ <path d="M-36 46L16 16M101 0L105 12" stroke-width="1.5"/>
+ <path d="M112 5l2-39M112 5l-2 40" stroke-width="3.5"/>
+ <ellipse cx="112" cy="5" rx="6" ry="42" opacity=".35" fill="none" stroke-width="1.5"/>
+ <circle cx="112" cy="5" r="4" fill="#e8ae61"/>
+ <use href="#window" x="-39" y="-10"/><use href="#window" x="-56" y="-11"/>
+</g>
+<path d="M0 0H720V400H0Z" filter="url(#paperTexture)" opacity=".115" style="mix-blend-mode:multiply"/>
+</svg>

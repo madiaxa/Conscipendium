@@ -1,0 +1,12 @@
+# idea|Light against dark
+Reading depends on the difference in brightness between the letters and the page. Pale gray on white is hard to read, whatever the font. To set a rule, someone has to turn “hard to read” into a number.
+The web standard for access, called WCAG, first gives each color a <em>relative luminance</em>, from 0 for black to 1 for white. Green counts most, red less and blue least, because the eye responds to them in that way. Then it adds 0.05 to both values, for the light that a screen always reflects, and divides the larger by the smaller. The result is the <strong>contrast ratio</strong>.
+The standard asks for at least 4.5 for ordinary text and at least 3 for large text.
+# example|A worked example
+White has a relative luminance of 1 and black has 0. The ratio is (1 + 0.05) / (0 + 0.05) = 21. Ordinary text on a web page should reach at least 4.5.
+# try|Make the text readable
+Predict which slider changes the ratio more on a white page: the red, the green or the blue in the letters.
+LAB
+# check|A distinction to remember
+Contrast here depends on brightness and not on hue. A red and a green can look very different to many people and still have a ratio near 1. The contrast in an advertisement for a screen is a different measurement.
+? A designer puts red text on a green ground because the two colors are so different. What should be checked?|The contrast ratio. The two may have nearly the same luminance. Many people also see little difference between red and green, so brightness has to do the work.

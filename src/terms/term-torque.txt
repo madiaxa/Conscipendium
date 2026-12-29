@@ -1,0 +1,13 @@
+# idea|Push where it counts
+A door handle sits far from the hinges for a reason. Push close to the hinge, and you need a lot of strength. Push at the edge, and one finger is enough. What turns the door is not the force alone, but the force together with its distance from the axis. This turning effect is the <strong>torque</strong>:
+= torque = force × distance × sin(angle)
+The angle takes care of the direction. Only the part of the push that is at a right angle to the lever helps. If you push along the lever toward the axis, nothing turns.
+The unit is the newton-meter. Tightening a car wheel takes some 100 of them. When torques in opposite directions are equal, the thing stays at rest. A seesaw balances for this reason when the heavier child sits closer to the middle.
+# example|A worked example
+Pushing with 100 newtons at the end of a wrench 0.2 m long gives 20 newton-meters. A wrench of 0.4 m gives 40 with the same effort. Pushing along the handle toward the bolt gives none.
+# try|Turn the bolt
+The bolt needs 40 N·m. Predict how to reach this with as little force as possible.
+LAB
+# check|A distinction to remember
+A newton-meter of torque looks like the unit of energy but is not energy. Nothing is spent while the bolt does not move. An engine’s power is its torque multiplied by how fast it turns.
+? A child of 20 kg sits 3 m from the middle of a seesaw. Where must an adult of 60 kg sit?|1 m from the middle on the other side, because 20 × 3 = 60 × 1.

@@ -1,0 +1,12 @@
+# idea|How much do two arrows agree?
+You pull a sled with a rope. If the rope points along the path, all your effort counts. If it points steeply upward, most is wasted. If you pull straight sideways, nothing moves the sled forward. A measure for this should be large when two arrows point the same way, zero when they stand at a right angle and negative when they oppose each other.
+The <strong>dot product</strong> does exactly this, and it is easy to calculate. Multiply the first entries, multiply the second entries, and so on, and add the results. The same number equals the two lengths multiplied together and by the cosine of the angle between the arrows. The first form is quick for a computer. The second tells you what it means.
+Lists need not be arrows in space. If one list holds your interest in topics and the other holds the topics of a film, the dot product is a rough score for how well they match.
+# example|A worked example
+For (3, 4) and (2, 1) it is 3 × 2 + 4 × 1 = 10. For (3, 4) and (−4, 3) it is −12 + 12 = 0, and these two arrows stand at a right angle.
+# try|Turn one arrow
+One arrow stays at (3, 4). Predict where the second must point to give zero.
+LAB
+# check|A distinction to remember
+The result is one number and not an arrow. It grows with the lengths as well as with the agreement, so a large value can come from two long arrows that point in rather different directions. Divide by both lengths to compare directions alone.
+? Two shopping lists are (2, 0, 1) and (1, 5, 0), counting apples, eggs and bread. The prices are (1, 0.5, 3). What does the dot product of a list with the prices tell you?|The cost of the list. The first costs 2 × 1 + 0 × 0.5 + 1 × 3 = 5, and the second 1 + 2.5 + 0 = 3.5.

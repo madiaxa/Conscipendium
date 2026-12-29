@@ -1,0 +1,11 @@
+# idea|Cleaning up what nobody can reach
+A program constantly asks for memory: for a text, a list, a picture. When it is done, the memory should be free for something else. In some languages the programmer must give it back by hand. Forget it, and memory fills up. Do it too early, and another part of the program still reads what is no longer there.
+<strong>Garbage collection</strong> hands this duty to the running system. It starts from the names that the program can use right now and follows every reference from there, as you would follow paths from the front door. Whatever it can reach is kept. Whatever it cannot reach can never be used again, so its memory is recycled. Some systems count the references to each object instead and recycle it when the count drops to zero.
+# example|A worked example
+A program in Python makes a list, uses it and then gives its name to something else. Nothing refers to the old list now, so its memory is recycled without an instruction from the programmer.
+# try|Cut a reference
+The program holds the names <em>a</em> and <em>b</em>. Objects refer to one another as the arrows show. Predict what is recycled when <em>b</em> is removed.
+LAB
+# check|A distinction to remember
+It prevents the use of memory that was given back too early. It does not prevent waste, because a list that is still referred to somewhere is kept even if nobody will ever look at it.
+? A program keeps every message it ever received in one long list and never reads the old ones. Will garbage collection help?|No. The list still refers to all of them, so they can be reached. The collector cannot know that nobody will look. The program must drop them itself.

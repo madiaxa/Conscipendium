@@ -1,0 +1,19 @@
+# evidence|Reading the evidence|reading|Decide between a broken gauge and a broken ship again|Read a console with two hundred values > moon#telemetry
+After the explosion on Apollo 13, which|2|judge|2=A gap in the signal is taken for proof, although it fits a false alarm as well.
+Before the launch of Apollo|2|interpret|1=A gauge at the end of its scale is believed to show the true value.
+A spacecraft reports that an|2|judge|Two displays are counted as two witnesses.
+Several gauges of a machine|3|judge|A sudden jump of many values is always taken for a fault in the instruments.
+# return|The way home and its supplies|supplies|Share out the water and the current again|Plan the air for a longer flight > rocketry#crew
+After the explosion on Apollo 13, why|2|judge|1=The engine is believed to have been empty.
+On Apollo 13, dropping the|2|explain|1=The dead module is believed to have been still useful as a source of power.
+On Apollo 13, why did|2|explain|2=The saving is looked for in the drinking water.
+How did the crew of|2|explain|2=The filter is believed to recover by itself.
+Three people live in a|1|calculate|The 40 hours are compared with the filter without counting the people.
+On the way home of|2|interpret|A gain is believed to have been possible without giving anything up.
+Batteries hold 1,800 ampere-hours. At|1|calculate|The ampere-hour is read as amperes for each hour, and the numbers are multiplied.
+A spacecraft makes 1,000 W|2|calculate|The hour is not changed into seconds.
+# causes|Causes and safeguards|cause|Follow the chain from the factory to the launch again|Compare four accidents and their warnings > rocketry#disasters
+The service module of Apollo|2|judge|1=A second tank is believed to protect against every fault of the first.
+Put the chain that led|2|recall|The spark is taken for the only cause.
+A heater was designed for|2|calculate|The heat is believed to grow in proportion to the voltage.
+A safety switch in a|3|design|More instruments are believed to replace a test of the parts.

@@ -1,0 +1,47 @@
+# equation|The rocket equation and staging|equation|Raise the mass ratio step by step again|Plan the burns of a flight to the Moon > moon#modes
+A rocket fires its engine|1|explain|1=A rocket is believed to need something behind it to push against.
+What change of speed does|1|calculate|The logarithm is left out, and the mass ratio is used itself.
+Why does dropping an empty|2|explain|3=The dropped stage is believed to give an extra push.
+A rocket has a mass|1|calculate|The propellant is divided by the empty mass.
+The exhaust leaves at 3,000|2|design|Twice the speed is believed to need twice the mass ratio.
+A rocket throws its exhaust|2|calculate|The change is given as u times the share of propellant, which holds only for small burns.
+Complete the changes of speed|2|calculate|The mass ratio of the whole rocket is worked out from its first and its last mass.
+# engine|Engines and nozzles|nozzle|Widen the nozzle in the experiment again|Ask what other engines throw out > reuse#push
+Hydrogen and oxygen give a|2|explain|1=The temperature alone is believed to decide the exhaust speed.
+How does gas that is|2|recall|1=The gas is believed to behave like water in a wider pipe.
+Why do upper stages have|2|explain|3=The size is explained by the noise and not by the pressure outside.
+What is the main reason|1|explain|3=The pump is confused with the part that speeds up the gas.
+How is the thrust of|2|recall|1=A solid motor is believed to have a throttle like an engine with valves.
+Which kind of propellant is|1|recall|Every liquid propellant is believed to be very cold.
+Hot gas flows through this|1|interpret|The gas is believed to pass the speed of sound at the exit.
+An engine throws out 250|2|calculate|Gravity is not subtracted.
+The gas in a rocket|3|design|A thicker wall is believed to last longer.
+# vehicle|Tanks, stability and steering|tanks|Move the fins and the balance point again|Compare the balance with that of an airplane > flight#balance
+You double the diameter of|2|calculate|3=The larger volume alone is considered, without the larger wall.
+In a stable model rocket,|1|recall|1=The balance point is believed to belong at the back.
+A tank with a radius|2|calculate|The diameter is used in place of the radius.
+A gust tilts the nose|2|recall|The engine is believed to be centered as soon as the rocket turns back.
+A gust tips a model|2|interpret|The wind is believed to push at the center of gravity, or any fins are believed to give stability.
+Two thrusters of 200 N push in opposite directions, each at|2|calculate|Only one of the two thrusters is counted.
+# orbit|Ascent and orbits|orbit|Change the burn in the orbit experiment again|Plan a transfer to the Moon > moon#leaving
+What is the largest loss|1|recall|1=The air is believed to cost the most.
+A station is ahead of|3|explain|1=An orbit is treated like a road on which more speed closes the gap.
+Match each loss during the|1|recall|Drag and gravity loss are confused, because both slow the climb.
+The lowest point of an|1|recall|The two words are exchanged.
+The capsule circles the Earth|2|design|A burn toward the Earth is believed to be needed to come lower.
+The Earth’s gravitational parameter is|2|calculate|The height above the ground is used in place of the distance from the center.
+The ground at the equator|2|calculate|The sine of the latitude is used, or the orbit is believed to follow the circle of latitude.
+Turning the plane of an orbit by an angle θ costs Δv = 2v|2|calculate|The whole angle is put into the sine and not half of it.
+# crew|Crew and risk|chances|Multiply the chances of the parts again|Judge an alarm during a landing > moon#alarms
+Which danger appears first in|2|recall|1=The oxygen is believed to run out first.
+Three needed parts each work|1|calculate|1=The chance of the whole is believed to equal the chance of one part.
+What does normalization of deviance|2|recall|1=The word normal is read as a term of statistics.
+A valve fails in 1|3|calculate|Two parts are believed to be independent, although they share a supply.
+Four people fly for six|1|calculate|The amount for one person is multiplied by the days alone.
+Before a launch an engineer|3|judge|A row of successful flights is counted as evidence that the damage is harmless.
+# entry|Launch day, entry and landing|entry|Compare the shapes during entry again|Bring a capsule home from the Moon > moon#homeward
+Why is a capsule blunt|2|explain|1=A pointed shape is believed to be better, as on a fast airplane.
+Put the events of a|1|recall|The clamps are believed to open before the engines are checked.
+A capsule in low orbit|1|calculate|Half the speed is believed to leave half of the energy.
+A capsule of 6,000 kg|3|calculate|The capsule is believed to need more drag than its weight to sink steadily.
+A crewed capsule returns from|2|recall|The service section is believed to be dropped before the braking burn.

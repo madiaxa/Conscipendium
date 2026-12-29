@@ -1,0 +1,25 @@
+# pearson|Pearson’s correlation|pearson|Move one dot and watch r again|Connect r with the area of the misses > relationships#line
+A household’s electricity bill|2|interpret|1=A correlation near zero is taken for independence.
+Every recorded bill is 10|2|explain|1=A constant column is believed to have the correlation zero.
+If the centered product sum is 6|1|calculate|The square root is forgotten, or only one of the two sums is used.
+Three points are (1, 2), (2, 4)|2|calculate|The raw values are multiplied before the means are subtracted.
+A fair draw gives −1, 0 or 1|3|explain|1=Zero correlation is taken for independence.
+A single predictor with an intercept|2|calculate|1=The size of r is taken for the share of variation.
+When does zero Pearson correlation|3|recall|1=Two bell-shaped histograms are taken for joint normality.
+# robust|Ranks and unusual points|ranks|Stretch the scale and compare the ranks again|Find patterns that both measures miss > relationships#alternatives
+A judge cubes distinct positive|2|apply|1=Every increasing change is believed to keep Pearson’s r.
+With four concordant and two|2|calculate|Only the concordant pairs are divided by the total.
+Why is a lone observation far|2|explain|1=An unusual value is believed to be a mistake.
+What detects a general dependence|3|recall|1=Different means are believed to show a dependence.
+# samples|Samples and time|sampling|Narrow the range of x again|Judge a claim before you sign it > relationships#decision
+What usually happens to r if|2|apply|3=A smaller range is believed to remove the relationship.
+In the Fisher approximation|2|calculate|The square root is taken of 28 and not of 28 minus 3.
+A meter copies another|2|apply|1=Only readings of the same hour are believed to be comparable.
+To judge a correlation from n independent pairs, one uses t|2|calculate|The number of points is used without subtracting two.
+Match each association with its most likely source.|2|judge|Every association is explained by a hidden common cause.
+A vendor’s forecasts correlate with later energy bills at r|3|judge|A high correlation of a forecast is taken for proof of a saving.
+# tables|Tables of correlations|matrices|Try to build an impossible table again|Repair a table by projections > relationships#repair
+Why can three standardized|3|explain|1=Negative correlations are believed to be impossible in a table.
+Higham’s method finds the nearest|3|recall|The diagonal is restored before the correction is saved.
+Success odds are 4 in one group|2|calculate|2=The odds of one group are taken for the odds ratio.
+For an odds ratio of 9|2|calculate|The odds ratio itself is taken for a correlation.

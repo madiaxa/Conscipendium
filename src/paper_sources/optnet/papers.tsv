@@ -1,0 +1,7 @@
+optnet-expert-fatigue	Expert fatigue	EXPLORATION  1
+optnet-event-merging	Merging at surprises	EXPLORATION  2
+optnet-urgency-votes	Urgency in voting	EXPLORATION  3
+optnet-steady-surprise	Two kinds of surprise	EXPLORATION  4
+optnet-sleep-replay	Replay without pictures	EXPLORATION  5
+optnet-slow-weights	Slow weights	EXPLORATION  6
+optnet-dendrites	Dendritic branches	EXPLORATION  7

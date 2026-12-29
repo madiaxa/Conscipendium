@@ -1,0 +1,12 @@
+# idea|A large world from a few stamps
+A child with ten rubber stamps, grass, water, tree and so on, can fill a whole sheet with a landscape. To describe it to a friend, nobody has to send the picture. It is enough to say which stamp goes on which square. Early video games worked like this, because memory was tiny. Many still do, because it is practical.
+Such a world is a <strong>tile map</strong>. It consists of two parts: a small set of pictures, all the same size, and a table of numbers that says which picture belongs on each square. To change the world, you change a number.
+The table can hold more than looks. The game asks it whether you can walk on a square, where a door leads and whether a monster fits between two trees.
+# example|A worked example
+A map of 100 by 100 squares with 16 by 16 pixels each shows 2,560,000 pixels. Stored as one byte per square, the map needs only 10,000 bytes, and all the pictures together may be a few thousand more.
+# try|Build an island
+Change one square at a time. The numbers under the pictures are all that is stored.
+LAB
+# check|A distinction to remember
+The picture of a tile and its meaning are separate facts. Whether you can walk on it should be stored or looked up on its own, because two walkable tiles may look quite different.
+? The designer paints a new water tile with foam. How much work is it to use it at every coast of a finished game?|If all coasts already use one number for “coast,” only one picture has to be exchanged. That is the strength of storing meanings as numbers.

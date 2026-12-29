@@ -1,0 +1,13 @@
+# idea|Why the spoon looks broken
+Imagine a row of people marching arm in arm from a road onto a muddy field, at an angle. Those who reach the mud first slow down, while the others go on at full speed. The row swings around. Light does the same when it passes from air into water or glass, where it moves more slowly. It bends.
+The <strong>refractive index</strong> is the factor by which it is slowed. In water it is 1.33, in window glass about 1.5 and in diamond 2.4. In empty space it is exactly 1. The larger the difference between two materials, the sharper the bend. The rule was found by Willebrord Snell around 1621, and by others before him:
+= index₁ × sin(angle₁) = index₂ × sin(angle₂)
+The angles are measured from the line that stands upright on the surface.
+# example|A worked example
+Water has an index of 1.33. A ray that enters it at 45° from the straight-in direction continues at 32°, since sin 45° / 1.33 ≈ 0.53. A spoon in a glass therefore looks broken at the surface.
+# try|Bend a ray
+Predict what happens when light goes from glass into air and you make the angle larger and larger.
+LAB
+# check|A distinction to remember
+A ray that enters straight on slows down without bending. The index differs a little between colors, which is how a prism spreads white light. Going from water to air, a ray that is too slanted does not leave at all.
+? Drop clear glass beads with an index of 1.47 into an oil with the same index. What do you see?|Nothing. Without a difference in index the light neither bends nor reflects at the surface, and the beads become invisible.

@@ -1,0 +1,46 @@
+# paths|Paths between Earth and Moon|conic|Change the speed of the ship by a little again|Fly around a station with small burns > moon#chase
+The Earth is drawn as|1|recall|1=The distance in pictures, where the Moon is drawn near the Earth, is taken as true.
+Two measurements at one moment|2|recall|1=The mass of the ship is believed to change its coasting path.
+Where does a ship on|1|explain|1=The ship is believed to be slow where it is close to the Earth.
+A ship aims at the|1|explain|1=The aim ahead is explained by light and not by the motion of the Moon.
+What is a free return?|1|recall|1=The word free is believed to mean without cost or danger.
+Put the main steps of|1|recall|The burn into orbit around the Moon is forgotten.
+The Earth and the Moon|2|interpret|The point halfway between the two bodies is chosen.
+Two satellites circle the Earth.|2|calculate|The period is believed to grow in proportion to the radius.
+# navigation|Tracking and corrections|tracking|Combine the two measurements again|Follow a stage that must find its deck > reuse#funnel
+Two independent measurements have errors|3|calculate|1=The two errors are averaged.
+Why is a course correction|1|explain|1=The gain is explained by the engine and not by time.
+A lander crosses a crater|3|judge|1=A narrow limit is believed to make the filter trust too much.
+The distance to a ship|1|calculate|1=The power is believed to fall in proportion to the distance.
+A radio signal needs 2.6|1|calculate|The time for both ways is used for one way.
+A coasting ship is 2|2|calculate|The size of the push is believed not to depend on the time that is left.
+# ships|Burns and ships|modes|Compare one large ship with two smaller ones again|Size a rocket from the crew down > rocketry#sizing
+A ship makes no braking|1|explain|1=The Moon is believed to hold every ship that comes close.
+Why does landing a small|2|explain|3=Air on the Moon is assumed.
+A ship of 20 t|3|calculate|The length is worked out as if the mass did not change.
+The upper part of a|2|calculate|The ratio of the two speeds is used without the exponential function.
+Match each system of a|1|recall|Space is believed to cool the ship by itself, so no radiator seems necessary.
+# landing|Descent and landing|descent|Land the craft by hand again|Land a rocket stage on a ship > reuse#light
+Why is a simple target-seeking|3|explain|1=Gravity is believed to vanish close to the ground.
+Which lander is least likely|1|judge|3=The center of the lander is believed to need one strong leg.
+Gravity on the Moon is|1|calculate|The mass is believed to fall to a sixth together with the weight.
+The lander is 20 m|2|calculate|Only the push that slows the lander is counted, without the push against gravity.
+A lander hovers for 40|1|calculate|Hovering is believed to be free, because the speed stays zero.
+Put the phases of a|2|recall|The craft is believed to stop above the site and to sink straight down from orbit.
+A crewed lander loses its|3|judge|A landing is believed to be possible without the descent engine.
+Dangerous stones lie at random, with n = 0.01 of them for|2|calculate|The expected number of stones is mixed up with the chance of meeting at least one, which matters when stones are frequent.
+# surface|Surface stay and return|surface|Keep the lander warm through the night again|Compare landings on other worlds > moon#worlds
+Which change helps a lander|2|design|3=More activity is believed to be the best source of heat.
+A capsule returns from the|2|explain|3=A flat path is believed to be gentle and safe.
+Why is landing heavy craft|2|explain|1=The gravity of Mars is overestimated.
+A box of instruments on|2|calculate|The temperature inside is multiplied in place of the difference.
+What helps a lander most|2|recall|A parachute is believed to work on every world.
+A lander has reached a|2|recall|The lander is believed to aim at the ship and accelerate from the start.
+On the Moon (g = 1.62 m/s²) a layer of soil 2 m thick has a|2|interpret|A thick layer of soil is believed to hold the roof of the cabin down.
+A suit carries 0.6 kg of oxygen and 4 kg of cooling water.|2|apply|Only the oxygen is thought to limit a walk.
+# control|The control room|telemetry|Take the console in the alarm experiment again|Judge a real accident from its signals > apollo13#reading
+What belongs in a good|1|judge|1=More detail is believed to make a better call.
+Why could the Apollo 11|2|explain|3=The computer is believed to have been useless after the alarm.
+Match each voice in the|1|recall|Every controller is believed to talk with the crew.
+A console shows four events.|2|interpret|The largest jump is believed to be the most serious event.
+During a landing the main|3|judge|Every unknown alarm is believed to demand an immediate stop.

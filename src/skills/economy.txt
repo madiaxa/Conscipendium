@@ -1,0 +1,105 @@
+# firms|Ownership and finance of a firm|ownership|Compare what lenders and owners can lose again|Value a share from its dividends > market#value
+A company closes after a busy|2|explain|2=Owners are believed to have a claim to repayment like that of a lender.
+A shop sells goods for $300|1|calculate|1=Revenue is taken for profit.
+What does it mean to reinvest|1|recall|3=Keeping profit in the firm is believed to hide it.
+Who elects the board of directors|1|recall|1=Customers are confused with owners.
+What is a dividend?|1|recall|1=Income of owners is confused with repayment of a loan.
+A company has 1,000 shares with|1|interpret|1=A majority of shares is believed to give no control as long as others own some.
+What is the principal of a|1|recall|1=The amount borrowed is confused with the price of borrowing.
+What is collateral?|1|recall|3=A pledge is confused with a witness or a promise.
+What does limited liability protect?|1|recall|3=The liability is confused with confidentiality.
+Who gets the residual of a|1|recall|3=The state is believed to receive whatever is left.
+A company goes bankrupt. In what|2|recall|Owners are believed to be paid before lenders.
+A loan of $8,000 at 5%|1|calculate|The whole repayment, $8,400, is given.
+You buy a building for $200,000|2|calculate|The change of the price, 10%, is taken for the change of one’s own money.
+# choice|Costs and choices|choice|Ask which costs still change again|Decide between two uses of scarce time > economy#borders
+In one hour a bakery can|1|calculate|1=The two outputs are divided the wrong way round.
+Rent for this month is paid|2|judge|3=Money already spent is believed to matter for the next decision.
+Marginal cost is 2 + Q|1|calculate|1=The price is taken for the quantity.
+What is an opportunity cost?|1|recall|1=The price paid is taken for the whole cost.
+Are these costs of a bakery|1|apply|Every regular cost is called fixed.
+The total cost of 0, 1,|1|calculate|The total is divided by the number of cakes, which gives the average cost.
+A stall pays $300 a month|1|calculate|The rent is divided by the price and not by what each soup contributes.
+# market|Supply and demand|demand|Find the price at which both amounts agree again|Follow a tax through both curves > economy#incidence
+The price of bread falls and|1|interpret|1=A change of price is believed to move the curve itself.
+What would move the whole demand|2|apply|A lower price of the good is believed to move its demand curve.
+Does it move the demand curve|2|apply|A sale is believed to move the demand curve.
+The rising line shows what sellers|1|interpret|The highest price at which anything is sold is chosen.
+Buyers want 100 − 10P loaves and sellers offer 20P − 20, where P is the price in|2|calculate|The price is found, but it is given for the quantity as well.
+The market for bread starts in|2|interpret|A higher price is believed to reduce the quantity in every case, although a shift in demand raises both.
+# surplus|Surplus and taxes|incidence|Compare the prices before and after the tax again|Compare a tax with a limit on emissions > economy#smoke
+A $2 per loaf tax moves|1|interpret|1=Whoever sends the money is believed to bear the tax.
+A baker would sell a loaf|1|calculate|3=The price is taken for the gain.
+What is deadweight loss?|2|recall|1=The tax revenue itself is called the loss.
+Who bears most of a tax?|2|explain|1=The law is believed to decide who bears the tax.
+The price is held at the|1|interpret|The distance to the balance price is taken for the shortage.
+Buyers want 100 − 10P loaves and sellers offer 20P − 20, where P is the price each|3|calculate|The whole tax is added to the old price, which gives $7.
+Four people value a loaf at|1|calculate|The person who values the loaf at $3 is counted with a loss of $1.
+# elasticity|Elasticity|response|Compare percent changes again|Set a price from the reaction of buyers > marketing#money
+At $4 a 1% price rise|2|calculate|1=The two changes are divided the wrong way round.
+Price rises by 1% and sales|1|calculate|1=The two changes are divided the wrong way round.
+Demand is inelastic at −0.5. What|2|interpret|1=A higher price is believed to lower revenue in every case.
+With Q = 12 − P,|2|calculate|The highest possible price, 12, or the lowest is chosen.
+A museum raises its ticket from|1|calculate|Fewer visitors are believed to mean less revenue.
+Is demand in the short run|2|judge|Cheap goods are believed to have elastic demand.
+# failure|Externalities and market power|smoke|Compare the private cost with the cost to everyone again|Weigh rules that protect people outside a sale > ethics#consequences
+What makes oven smoke that damages|1|explain|1=A higher price for the neighbor is confused with harm outside the price.
+What is a Pareto improvement?|2|recall|1=An improvement for most people is called a Pareto improvement.
+What does a tax on smoke|1|explain|1=The tax is believed to forbid the activity.
+A sole seller can sell three|2|calculate|1=The price is taken for the marginal revenue.
+What is a price taker?|1|recall|3=A seller of one unchanged good is taken for a price taker.
+An insured baker takes less care|1|apply|2=Changed behavior after insurance is confused with market power.
+Buyers would pay 10 − Q|2|calculate|The best amount is believed to be zero as soon as there is any harm.
+Demand is P = 12 −|3|calculate|The single seller is believed to set price equal to cost, or to charge the highest possible price.
+A brick factory’s smoke harms a|3|judge|One instrument is believed to be best in every case.
+# accounts|National accounts|accounts|Follow one good from the field to the table again|Compare two countries by production for each person > economy#growth
+A farmer sells grain for $2,|1|calculate|1=All sales are added, and the grain is counted three times.
+Why is a pension check not|2|explain|1=A transfer is confused with investment.
+A mill buys grain for $2|1|calculate|1=The whole sale is taken for the value added.
+Which of these counts in GDP|1|judge|2=The purchase of a share is taken for production.
+Households spend 60, firms invest 20|2|calculate|Imports are added and not subtracted.
+A country makes only bread: 100|2|calculate|Growth of nominal GDP is taken for growth of production.
+Does it count in this year’s|1|judge|Everything that has value or moves money is believed to count.
+# labor|Work, prices and distribution|employment|Put each person into the right group again|Ask what an average hides > ethics#contract
+90 adults work, 10 are looking|2|calculate|1=The labor force is left unchanged when people stop looking.
+Prices rise 5% and your wage|1|calculate|1=The rise in prices is ignored.
+Incomes are 1, 2, 3, 4|1|calculate|1=Mean and median are exchanged.
+80 people work, 20 look for|1|calculate|1=The unemployed are divided by all people and not by the labor force.
+Out of each extra dollar, 75|2|calculate|The share that is spent is taken for the multiplier.
+An employer pays 100 and the|1|calculate|2=The gap is divided by the pay of the worker and not by the cost of the employer.
+Of 1,000 adults, 570 have a|1|calculate|The unemployed are divided by all adults, which gives 3%.
+A basket of goods cost $50|1|calculate|The $2 are read as 2%.
+Income up to $10,000 is taxed|2|calculate|The rate of the highest bracket is applied to the whole income, which gives $9,000.
+# time|Money, interest and banks|finance|Move a payment one year forward and back again|Value a long row of payments > market#value
+What is a certain $110 next|1|calculate|2=The payment is multiplied and not divided.
+Savings earn 5% while prices rise|2|calculate|2=The two rates are subtracted, which is only an approximation.
+A bank has valuable loans and|1|recall|1=A bank without cash is believed to have no property.
+Match each term with its meaning.|1|recall|Liquidity is confused with wealth.
+At 10% interest, a certain $110|1|calculate|10% of 110 is subtracted, which gives $99.
+A machine costs $100 today and|2|calculate|The payments are added without discounting, which gives $20.
+A bank has loans of $100|2|calculate|The loss is believed to be shared by the depositors in proportion.
+# trade|Trade, growth and systems|borders|Calculate what each person gives up again|Compare who owns, prices and decides in a mixed economy > economy#mixed
+Bakery A makes 12 loaves or|2|explain|1=The faster producer is believed to have the advantage in everything.
+Country A gives up 2 loaves|1|interpret|1=The larger number is believed to show the better producer.
+What does productivity measure?|1|recall|3=Productivity is confused with profit.
+A state-owned firm expects to be|2|recall|3=A rescue is believed to help everyone and harm nobody.
+In a day Ana makes 10|2|calculate|The numbers of hats are compared without asking what is given up.
+A quantity that grows by 2%|1|calculate|100% is divided by 2%, which gives 50 years and leaves out growth on growth.
+Match each form of enterprise with|1|recall|A market economy is believed to contain only private firms.
+A country considers a tariff on|3|judge|A country is believed to gain or lose as a whole, without winners and losers inside it.
+# risk|Decisions under risk|risk|Turn money into utility and back again|Decide what information is worth > decisions#risk
+With utility √x, a coin toss|2|calculate|1=The expected amount is given, as if risk did not matter.
+A coin toss pays $80 or $120. What|1|calculate|1=The better result is given.
+A coin toss pays $80 or $120. Its|2|calculate|The range of 40 between the results is given.
+Two shares move in opposite ways.|2|design|Equal amounts are believed to cancel swings of different size.
+A person values wealth W by|3|calculate|The fair price of $10 is believed to be the most that anybody would pay.
+Two investments are independent, and each|2|calculate|The average of the two volatilities, 20%, is given.
+# stochastic|Random processes and option prices|walk|Add up the squares of the steps again|Price a contract with a longer tree > stochastic#ito
+What does “independent” say about coin|1|recall|2=A run of tails is believed to make heads more likely.
+You hold a call option with|1|calculate|1=The strike price is taken for the payoff.
+A model rounds time into steps.|1|explain|1=A rough calculation is believed to be safer because it is faster.
+A quantity takes 16 independent steps|2|calculate|The spread is believed to grow with the number of steps and not with its square root.
+Standard Brownian motion starts at 0.|2|recall|The square of an average of zero is believed to be zero as well.
+Demand should be 100 but starts|1|calculate|The same amount is added every month, so 100 is passed.
+A price of $50 has a|3|calculate|The volatility is multiplied by the time and not by its square root, which gives $53.50.
+A share costs $100 and will|3|calculate|The payoff is averaged with guessed probabilities.

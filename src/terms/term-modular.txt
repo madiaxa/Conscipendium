@@ -1,0 +1,12 @@
+# idea|Arithmetic on a clock
+It is 9 o’clock, and a train arrives in 5 hours. You say 2 o’clock without hesitation, although 9 + 5 is 14. You have thrown away a full turn of the dial. Days of the week work the same way with 7. In 100 days it will be two weekdays later than today, because 100 = 14 × 7 + 2.
+This is <strong>modular arithmetic</strong>. Fix a number, the <em>modulus</em>, and keep only the remainder after division by it. Two numbers with the same remainder count as equal: 14 ≡ 2 (mod 12). You may add and multiply first and take the remainder at the end, or take it at every step. The result is the same, and the numbers stay small.
+This makes it a workhorse of cryptography. Computers calculate the last digits of numbers that could never be written out.
+# example|A worked example
+Five hours after 9 o’clock it is 2 o’clock, because 9 + 5 = 14 and 14 leaves the remainder 2 after division by 12. This is written 14 ≡ 2 (mod 12).
+# try|Jump around the clock
+Start at 0 and jump by the same step again and again. Predict which steps visit every number.
+LAB
+# check|A distinction to remember
+Adding, subtracting and multiplying work as usual. Division needs care. On a clock of 12, both 2 × 1 and 2 × 7 give 2, so dividing by 2 has no single answer. If the modulus is prime, you can divide by anything except zero.
+? What is the last digit of 7¹⁰⁰?|Work modulo 10. 7² ends in 9, and 7⁴ ends in 9 × 9 = 81, so in 1. 7¹⁰⁰ = (7⁴)²⁵ therefore ends in 1.

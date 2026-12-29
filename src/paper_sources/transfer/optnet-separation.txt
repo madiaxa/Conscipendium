@@ -1,0 +1,29 @@
+# Remembering similar events after one exposure
+## Summary
+You put two identical-looking keys in different drawers. Tomorrow you have to pick the right drawer from a partial view of one key. A useful memory must keep similar experiences apart without treating every scratch as a new key. In a synthetic one-shot association task, retaining the twelve strongest hidden responses improved recall by 5.47 percentage points on average. The spread of that improvement was larger than the mean.
+## A prediction about interference
+Let z be the activity of 128 hidden units, rescaled to length one. Each stored item carries an arbitrary label y of +1 or −1. Add yz to an initially empty vector w exactly once. For a query q, predict the sign of the weighted sum w · q. The contribution of a single stored item is its label times its similarity to the query.
+|Score for a cue from item i = yᵢ(zᵢ · q) + sum over j ≠ i of yⱼ(zⱼ · q)
+The first term is the desired signal. The others are accidental votes. For independent fair labels, with the codes and the original item fixed, the accidental votes have mean zero and their variances add. Each variance is the square of the corresponding similarity. A few strong overlaps therefore matter more than many very small ones. Reducing overlap can help, provided the distorted query still overlaps its own stored code.
+## A human analogy with a limit
+Bakker and colleagues reported a response consistent with pattern separation in a combined human hippocampal region, CA3 and dentate gyrus. Pattern separation means giving distinguishable representations to similar inputs. Their imaging experiment could not assign our selection rule to a specific human circuit. Here it supplies a question about interference.
+Makhzani and Frey retained the largest activations in a trained autoencoder. Our test freezes the encoder, then varies the number retained during both storage and recall. That isolates one intervention in an associative network. We make no priority claim.
+## Primary test
+With one bit changed, will twelve winners outperform the full rectified code? Before scoring, the decision rule required at least two percentage points on average and a positive difference in at least nine of ten seeds. Full recall and three changed bits probe other conditions. Thirty-two winners are a width control.
+---
+# A trade between separation and recall
+## Method
+For each seed 0–9, generate eight independent 24-bit centers with signs equally likely. Around each center make eight items by flipping three distinct bits. Use distinct masks within a center. Store 64 independent random labels. Draw a shared 128 by 24 matrix of standard normal weights. Apply it to each item, set negative responses to zero, select the top k, then normalize. Each model stores 128 learned readout weights. All 3,072 fixed coefficients are shared across arms for a seed.
+Probe each item once unchanged and four times per noise level with fresh masks, changing one or three distinct positions. Each arm sees the same probes. A zero score gets half credit. A perturbed probe measures robustness of memory for a stored event. It is not a new independent event. Treat the seed as the unit of replication.
+|Bits flipped         Top 12           All 128          Top 32
+|1                    69.30 ± 3.36     63.83 ± 6.49     66.29 ± 4.73
+|0                    74.38 ± 4.31     64.69 ± 6.68     68.59 ± 6.44
+|3                    66.48 ± 3.23     62.54 ± 5.80     64.14 ± 4.94
+## Results and limits
+Accuracy in percent, mean ± sample SD. With one flip the paired gain was 5.47 ± 5.98 points, positive in nine runs. With three flips it was 3.95 ± 3.34 points. Even clean recall falls far short of perfect storage. Selection still computes all responses and then sorts them. No speed saving follows. Total time for all arms and seeds was about 1.05 seconds on the recorded run.
+## Conclusion and next test
+Tested. The criterion was met on these clustered associations. ReLU codes also share a positive background, so removing their average could reduce interference without sorting. Compare against centered dense codes and measure the two score terms separately. If the dense control catches up, the evidence for competition as the essential ingredient weakens.
+## References and replication
+~Bakker et al. (2008), Pattern Separation in the Human Hippocampal CA3 and Dentate Gyrus. Science 319, 1640–42. https://pmc.ncbi.nlm.nih.gov/articles/PMC2829853/
+~Makhzani and Frey, k-Sparse Autoencoders. https://arxiv.org/abs/1312.5663
+~Web and arXiv search, 25 Dec 2026. Run python3 -B optnet_transfer.py. See separation in optnet-transfer.json.

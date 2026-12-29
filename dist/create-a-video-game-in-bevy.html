@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create a Video Game in Bevy · Conscipendium</title>
+<meta name="description" content="Build a small 2D role-playing game in Rust, with a world to walk in, an inventory, conversations and battles in turns.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/bevy.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-23T07:46:55Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="bevy">
+<a href="#overview" class="skip">Skip to tutorial</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html#tutorials"><i data-icon="book"></i>All tutorials</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#tutorials">Tutorials</a><i data-icon="right"></i><a class="subjectLink" href="lessons.html#computer-science">Computer science</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save tutorial" title="Save tutorial"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share tutorial" title="Share tutorial"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Create a Video Game in Bevy</h1><div class="timing" data-minutes="70" data-words="8895">Two or three evenings · 27 steps · 8,895 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="24" y="20" width="352" height="184" rx="10" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/><g shape-rendering="crispEdges"><path fill="#1d1f2b" d="M87 71h30v5h-30zM82 76h5v5h-5zM117 76h5v5h-5zM77 81h5v5h-5zM122 81h5v5h-5zM77 86h5v5h-5zM122 86h5v5h-5zM77 91h5v5h-5zM92 91h5v5h-5zM107 91h5v5h-5zM122 91h5v5h-5zM82 96h5v5h-5zM117 96h5v5h-5zM82 101h10v5h-10zM112 101h10v5h-10zM77 106h5v5h-5zM122 106h5v5h-5zM72 111h5v5h-5zM127 111h5v5h-5zM72 116h5v5h-5zM82 116h5v5h-5zM122 116h10v5h-10zM72 121h5v5h-5zM82 121h5v5h-5zM122 121h5v5h-5zM132 121h5v5h-5zM77 126h10v5h-10zM122 126h10v5h-10zM82 131h5v5h-5zM117 131h5v5h-5zM82 136h5v5h-5zM97 136h10v5h-10zM117 136h5v5h-5zM87 141h10v5h-10zM107 141h10v5h-10z"/><path fill="#8a5a38" d="M87 76h30v5h-30zM82 81h40v5h-40zM82 86h5v5h-5zM117 86h5v5h-5zM82 91h5v5h-5zM117 91h5v5h-5z"/><path fill="#ebbd95" d="M87 86h30v5h-30zM87 91h5v5h-5zM97 91h10v5h-10zM112 91h5v5h-5zM87 96h30v5h-30zM92 101h20v5h-20zM77 121h5v5h-5zM127 121h5v5h-5z"/><path fill="#4a6bb0" d="M82 106h5v5h-5zM117 106h5v5h-5zM77 111h40v5h-40zM77 116h5v5h-5zM87 116h30v5h-30zM87 121h30v5h-30zM87 126h30v5h-30z"/><path fill="#f4c95d" d="M87 106h30v5h-30z"/><path fill="#33497d" d="M117 111h10v5h-10zM117 116h5v5h-5zM117 121h5v5h-5zM117 126h5v5h-5z"/><path fill="#553521" d="M87 131h30v5h-30zM87 136h10v5h-10zM107 136h10v5h-10z"/></g><g shape-rendering="crispEdges"><path fill="#1d1f2b" d="M252 46h7v7h-7zM329 46h7v7h-7zM259 53h7v7h-7zM322 53h7v7h-7zM238 60h35v7h-35zM280 60h28v7h-28zM315 60h35v7h-35zM238 67h7v7h-7zM273 67h7v7h-7zM308 67h7v7h-7zM343 67h7v7h-7zM238 74h7v7h-7zM280 74h7v7h-7zM301 74h7v7h-7zM343 74h7v7h-7zM238 81h7v7h-7zM280 81h7v7h-7zM301 81h7v7h-7zM343 81h7v7h-7zM238 88h7v7h-7zM280 88h7v7h-7zM301 88h7v7h-7zM343 88h7v7h-7zM238 95h7v7h-7zM280 95h7v7h-7zM301 95h7v7h-7zM343 95h7v7h-7zM245 102h7v7h-7zM280 102h7v7h-7zM301 102h7v7h-7zM336 102h7v7h-7zM252 109h7v7h-7zM280 109h7v7h-7zM301 109h7v7h-7zM329 109h7v7h-7zM252 116h14v7h-14zM280 116h7v7h-7zM301 116h7v7h-7zM322 116h14v7h-14zM245 123h7v7h-7zM280 123h7v7h-7zM301 123h7v7h-7zM336 123h7v7h-7zM245 130h7v7h-7zM280 130h7v7h-7zM301 130h7v7h-7zM336 130h7v7h-7zM245 137h7v7h-7zM273 137h7v7h-7zM287 137h14v7h-14zM308 137h7v7h-7zM336 137h7v7h-7zM252 144h21v7h-21zM315 144h21v7h-21z"/><path fill="#5f4f80" d="M245 67h28v7h-28zM280 67h28v7h-28zM315 67h28v7h-28zM245 74h7v7h-7zM266 74h14v7h-14zM308 74h14v7h-14zM336 74h7v7h-7zM245 81h7v7h-7zM273 81h7v7h-7zM287 81h14v7h-14zM308 81h7v7h-7zM336 81h7v7h-7zM245 88h14v7h-14zM266 88h14v7h-14zM287 88h14v7h-14zM308 88h14v7h-14zM329 88h14v7h-14zM245 95h35v7h-35zM287 95h14v7h-14zM308 95h35v7h-35zM252 102h7v7h-7zM266 102h14v7h-14zM287 102h14v7h-14zM308 102h14v7h-14zM329 102h7v7h-7zM259 109h21v7h-21zM287 109h14v7h-14zM308 109h21v7h-21zM266 116h14v7h-14zM287 116h14v7h-14zM308 116h14v7h-14zM252 123h28v7h-28zM287 123h14v7h-14zM308 123h28v7h-28zM252 130h7v7h-7zM266 130h14v7h-14zM287 130h14v7h-14zM308 130h14v7h-14zM329 130h7v7h-7zM252 137h21v7h-21zM315 137h21v7h-21z"/><path fill="#85342f" d="M252 74h14v7h-14zM322 74h14v7h-14zM252 81h7v7h-7zM266 81h7v7h-7zM315 81h7v7h-7zM329 81h7v7h-7zM259 88h7v7h-7zM322 88h7v7h-7zM259 130h7v7h-7zM322 130h7v7h-7z"/><path fill="#e07b39" d="M287 74h14v7h-14z"/><path fill="#f4c95d" d="M259 81h7v7h-7zM322 81h7v7h-7z"/><path fill="#a795c4" d="M259 102h7v7h-7zM322 102h7v7h-7z"/></g><g shape-rendering="crispEdges"><path fill="#1d1f2b" d="M197 89h3v3h-3zM194 92h3v3h-3zM200 92h3v3h-3zM194 95h3v3h-3zM203 95h3v3h-3zM191 98h3v3h-3zM203 98h3v3h-3zM191 101h3v3h-3zM206 101h3v3h-3zM188 104h3v3h-3zM209 104h3v3h-3zM185 107h3v3h-3zM209 107h3v3h-3zM185 110h3v3h-3zM212 110h3v3h-3zM185 113h3v3h-3zM212 113h3v3h-3zM185 116h3v3h-3zM212 116h3v3h-3zM185 119h3v3h-3zM212 119h3v3h-3zM188 122h3v3h-3zM209 122h3v3h-3zM191 125h3v3h-3zM206 125h3v3h-3zM194 128h12v3h-12z"/><path fill="#e07b39" d="M197 92h3v3h-3zM197 95h6v3h-6zM194 98h9v3h-9zM194 101h3v3h-3zM200 101h6v3h-6zM191 104h6v3h-6zM203 104h6v3h-6zM188 107h6v3h-6zM206 107h3v3h-3zM188 110h3v3h-3zM206 110h6v3h-6zM188 113h3v3h-3zM209 113h3v3h-3zM188 116h3v3h-3zM209 116h3v3h-3zM188 119h6v3h-6zM206 119h6v3h-6zM191 122h6v3h-6zM203 122h6v3h-6zM194 125h12v3h-12z"/><path fill="#f4c95d" d="M197 101h3v3h-3zM197 104h6v3h-6zM194 107h12v3h-12zM191 110h6v3h-6zM200 110h6v3h-6zM191 113h3v3h-3zM203 113h6v3h-6zM191 116h3v3h-3zM203 116h6v3h-6zM194 119h3v3h-3zM203 119h3v3h-3zM197 122h6v3h-6z"/><path fill="#f7f5f2" d="M197 110h3v3h-3zM194 113h9v3h-9zM194 116h9v3h-9zM197 119h6v3h-6z"/></g><path d="M50 172H350" stroke="var(--line)" stroke-width="3"/><path d="M50 187H210" stroke="var(--muted)" stroke-width="4"/>
+</svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#art-and-stories">Art and Stories</a> / Planning and making a game · Page 3 of 3</span><a href="paths.html#bevy">Show on its path</a><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav>
+<p class="lead">A harbor lantern has gone out. A moth the size of a door carried off its flame, and an old lamp keeper is waiting for somebody to bring it back. In this tutorial you will write that game yourself, from an empty window to the final battle.</p>
+<p><strong>Low Lantern</strong> is a small role-playing game, or RPG, a kind of game in which you guide one character who talks, collects things and grows stronger. You see its world from above, in two dimensions. It has a map to walk around, a bag for what you find, a conversation with choices and battles in turns. It takes about five minutes to play and about 1,100 lines to write.</p>
+<p>You will write it in <strong>Rust</strong>, a programming language that checks your work strictly before it runs, with <strong>Bevy</strong>, a free game engine made for Rust. An <strong>engine</strong> is the part that most games share. It opens the window, draws the pictures, reads the keyboard and keeps time.</p>
+<p class="note">You should have written a little code before, in any language. Rust is explained as it comes up, so you do not need to know it. For a full start in the language, read <a href="introduction-to-rust.html">Introduction to Rust</a>. If words such as function and variable are new, begin with <a href="programming-a-computer.html">Programming a Computer</a>. The reasons behind this game’s design are in <a href="creating-a-video-game.html">Creating a Video Game</a>, which uses the same example. Every line on this page was compiled and played with Bevy 0.20.1 on 22 December 2026.</p>
+<div class="facts"><div><strong>You will finish with</strong><p>A finished game that you wrote and can change, with your own pictures if you like, in a folder that you can give to a friend.</p></div><div><strong>Have ready</strong><ul><li>A computer with macOS, Windows or Linux and about 10 GB of free space</li><li>A text editor for code</li><li>An hour in which the computer may work alone, for the first build</li><li>Some experience with any programming language helps</li></ul></div></div><div class="stepBar" id="stepBar"><span id="stepCount" role="status">27 steps</span><div class="stepTrackBar"><i id="stepFill"></i></div><a id="stepNext" href="#overview">Start</a><button type="button" id="stepClear">Clear ticks</button></div></section>
+<article>
+<section id="plan" data-name="What will you build?" data-group="Before you begin"><h2>What will you build?</h2>
+<h3 class="step" id="step-play-first"><span class="stepNo"></span>Play the finished game</h3><label class="stepDone"><input type="checkbox" data-step="play-first" aria-label="Done · Play the finished game"> Done</label>
+<p>This is a small copy of the game that runs in the page. Walk to Oda, who stands in the red coat below the lantern, and talk. Then find out how the story ends, or stop after one moth. Knowing where you are going makes the code easier to read.</p>
+<div class="lab pad" id="bvPlay"><h3>Low Lantern, in the page</h3><p class="guide" id="bvHow">Click the picture, then use the arrow keys, Space and B. You can also use the buttons below it.</p><canvas id="bvCanvas" width="240" height="160" tabindex="0" role="application" aria-label="Low Lantern. Arrow keys walk or choose, Space talks, fights or confirms, B opens the bag." aria-describedby="bvHow bvSay"></canvas><pre class="labTrace" id="bvSay" role="status"></pre><div class="bvPad" role="group" aria-label="Game buttons"><button type="button" class="secondary" data-key="left">Left</button><button type="button" class="secondary" data-key="up">Up</button><button type="button" class="secondary" data-key="down">Down</button><button type="button" class="secondary" data-key="right">Right</button><button type="button" class="primary" data-key="ok">Space</button><button type="button" class="secondary" data-key="bag">Bag</button><button type="button" class="secondary" id="bvRestart">Start again</button></div><p class="note">This copy has the same map, words and rules as the game you will write. It moves in jumps where yours will glide.</p></div>
+<h3 class="step" id="step-see-parts"><span class="stepNo"></span>See how the program is divided</h3><label class="stepDone"><input type="checkbox" data-step="see-parts" aria-label="Done · See how the program is divided"> Done</label>
+<p>A Bevy program is built from four kinds of things. The first three give the pattern its name, the <strong><a class="termLink" title="Glossary · Entity component system" href="glossary-entity-component-system.html">entity component system</a></strong>, or ECS.</p>
+<ul><li>An <strong>entity</strong> is a thing in the game, such as Oda or one jar of honey. By itself it is only a number.</li><li>A <strong>component</strong> is a piece of data attached to an entity. Oda has a position, a picture and a mark that says nobody can walk through them.</li><li>A <strong>system</strong> is a function that Bevy calls for you, usually once in every frame. It asks for the entities that have certain components and does something with them.</li><li>A <strong>resource</strong> is data that exists once for the whole game, such as the contents of your bag.</li></ul>
+<p>You never write “ask every moth to draw itself.” You give each moth a picture and a position, and Bevy’s own drawing system finds everything that has both.</p>
+<p>The program has eight files. Each one is a <strong>plugin</strong>, which is a group of systems that belong together.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Files of the game"><table><thead><tr><th>File</th><th>What it looks after</th></tr></thead><tbody><tr><td><code>main.rs</code></td><td>The window and the list of plugins</td></tr><tr><td><code>map.rs</code></td><td>The map, its tiles and where things stand</td></tr><tr><td><code>player.rs</code></td><td>Walking and the camera</td></tr><tr><td><code>rules.rs</code></td><td>Your strength, damage, dice and levels</td></tr><tr><td><code>ui.rs</code></td><td>The text box, lists and the health line</td></tr><tr><td><code>items.rs</code></td><td>Things to pick up, and the bag</td></tr><tr><td><code>talk.rs</code></td><td>Oda, the conversation and the ending</td></tr><tr><td><code>battle.rs</code></td><td>Moths and fights</td></tr></tbody></table></div>
+<p>The game is always on one of four <strong>screens</strong>. You are exploring, looking in the bag, talking or fighting. Most systems run on one screen only, and that is why you cannot walk away in the middle of a sentence.</p>
+<div class="callout expect"><strong>Check</strong><p>In your own words, say what kind of thing the bag is and what kind of thing a jar of honey on the ground is. The bag is a resource, because there is one. The jar is an entity with a picture, a position and a component that says which item it is.</p></div>
+</section>
+<section id="setup" data-name="Set up Rust and Bevy" data-group="Prepare"><h2>Set up Rust and Bevy</h2>
+<h3 class="step" id="step-install-rust"><span class="stepNo"></span>Install Rust</h3><label class="stepDone"><input type="checkbox" data-step="install-rust" aria-label="Done · Install Rust"> Done</label>
+<p>Choose your system. The steps below change to match.</p>
+<div class="lab pad"><h3>Your computer</h3><div class="bank" id="bvOs"></div></div>
+<div data-when="os:mac">
+<p>Open the Terminal program. The first line installs Apple’s tools for building programs, and a window asks you to agree. When that has finished, run the second line, which installs Rust, and press Enter to accept the usual settings.</p>
+<figure class="cmd sh"><figcaption><span>macOS, in Terminal</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>xcode-select --install
+curl --proto &#x27;=https&#x27; --tlsv1.2 -sSf https://sh.rustup.rs | sh</code></pre></figure>
+</div>
+<div data-when="os:windows">
+<p>Rust needs Microsoft’s C++ build tools. Download the <a href="https://visualstudio.microsoft.com/visual-cpp-build-tools/">Visual Studio Build Tools</a>, run the installer and tick “Desktop development with C++.” Then go to <a href="https://rust-lang.org/tools/install">rust-lang.org/tools/install</a>, download <code>rustup-init.exe</code> and run it with the usual settings. Use the program called PowerShell for the commands on this page.</p>
+</div>
+<div data-when="os:linux">
+<p>Install the libraries that Bevy uses for windows, sound and controllers, then install Rust. The first command is for Ubuntu and Debian. Bevy’s documentation has <a href="https://github.com/bevyengine/bevy/blob/latest/docs/linux_dependencies.md">the names for other distributions</a>.</p>
+<figure class="cmd sh"><figcaption><span>Linux, in a terminal</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>sudo apt-get install g++ pkg-config libx11-dev libasound2-dev libudev-dev libxkbcommon-x11-0 libwayland-dev libxkbcommon-dev
+curl --proto &#x27;=https&#x27; --tlsv1.2 -sSf https://sh.rustup.rs | sh</code></pre></figure>
+</div>
+<p>Close the terminal and open a new one, so that it finds the new commands. If you already had Rust, run <code>rustup update</code> instead.</p>
+<figure class="cmd sh"><figcaption><span>In the new terminal</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>rustc --version</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>You should see a version of 1.97.1 or higher, which Bevy 0.20.1 needs.</p></div>
+<p>You also need an editor. Visual Studio Code with the rust-analyzer extension is free. It underlines mistakes while you type and shows what each name means.</p>
+<h3 class="step" id="step-new-project"><span class="stepNo"></span>Create the project</h3><label class="stepDone"><input type="checkbox" data-step="new-project" aria-label="Done · Create the project"> Done</label>
+<p><strong>Cargo</strong> came with Rust. It creates projects, downloads the libraries they use and builds them.</p>
+<figure class="cmd sh"><figcaption><span>In the folder where you keep your work</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo new low-lantern
+cd low-lantern</code></pre></figure>
+<p>Stay in this folder for every later command. Open it in your editor. It contains <code>Cargo.toml</code>, which describes the project, and <code>src/main.rs</code>, which holds the program. Replace all of <code>Cargo.toml</code> with this.</p>
+<figure class="cmd file" id="bvCargo"><figcaption><span>Cargo.toml, the whole file</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>[package]
+name = &quot;low-lantern&quot;
+version = &quot;0.1.0&quot;
+edition = &quot;2024&quot;
+
+[dependencies]
+bevy = { version = &quot;0.20.1&quot;, default-features = false, features = [&quot;2d&quot;, &quot;ui&quot;] }
+
+# Compile your own code lightly and the engine thoroughly.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package.&quot;*&quot;]
+opt-level = 3</code></pre></figure>
+<p>The <code>features</code> line asks for the parts of Bevy that a 2D game with text needs, so there is less to build. The last lines tell Cargo to spend effort on making the engine fast and to build your own code quickly, because your code is what changes.</p>
+<p>Write the version number as it stands here. Bevy changes a good deal between versions, and code from this page may not build with 0.21.</p>
+<h3 class="step" id="step-first-window"><span class="stepNo"></span>Open a window</h3><label class="stepDone"><input type="checkbox" data-step="first-window" aria-label="Done · Open a window"> Done</label>
+<p>Replace everything in <code>src/main.rs</code>.</p>
+<figure class="cmd file" id="bvMain1"><figcaption><span>src/main.rs, the whole file</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use bevy::prelude::*;
+
+#[derive(States, Default, Clone, Copy, PartialEq, Eq, Hash, Debug)]
+pub enum Screen {
+    #[default]
+    Explore,
+    Bag,
+    Talk,
+    Battle,
+}
+
+fn main() {
+    App::new()
+        .add_plugins(
+            DefaultPlugins
+                .set(ImagePlugin::default_nearest())
+                .set(WindowPlugin {
+                    primary_window: Some(Window {
+                        title: &quot;Low Lantern&quot;.into(),
+                        resolution: (960, 640).into(),
+                        resizable: false,
+                        ..default()
+                    }),
+                    ..default()
+                }),
+        )
+        .init_state::&lt;Screen&gt;()
+        .run();
+}</code></pre></figure>
+<p>Read it from the bottom. <code>main</code> is where a Rust program starts. It makes an <code>App</code>, adds Bevy’s own plugins and runs it. <code>default_nearest</code> keeps enlarged pixels sharp and square. <code>..default()</code> means “and the usual value for everything I did not mention.”</p>
+<code>Screen</code> is an <strong>enum</strong>, a type whose value is always one of a fixed list. The line above it that begins with <code>#[derive</code> asks Rust to write some routine code for you, for example the code that compares two screens. <code>init_state</code> tells Bevy to remember which screen is showing, beginning with the one marked <code>#[default]</code>.
+<figure class="cmd sh"><figcaption><span>In the low-lantern folder</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo run</code></pre></figure>
+<p>The first build compiles the whole engine. It can take from a few minutes to half an hour, depending on the computer. Later builds take seconds.</p>
+<div class="callout expect"><strong>Check</strong><p>A window called Low Lantern opens with nothing in it. Close it, and the program ends.</p></div>
+</section>
+<section id="world" data-name="Make a world to walk in" data-group="Build the game"><h2>Make a world to walk in</h2>
+<h3 class="step" id="step-make-tiles"><span class="stepNo"></span>Make the pictures</h3><label class="stepDone"><input type="checkbox" data-step="make-tiles" aria-label="Done · Make the pictures"> Done</label>
+<p>All the pictures sit in one file, 128 pixels wide and 32 high. It holds sixteen squares of 16 by 16 pixels, called <strong>tiles</strong>. Loading one file is simpler and faster than loading sixteen.</p>
+<p>Here are tiles you can use as they are. You can also change any of them, pixel by pixel. Give the hero your own hair, or turn the moths into something worse.</p>
+<div class="lab pad" id="bvPaint"><h3>The tile sheet</h3><div class="bank" id="bvTile"></div><div class="bvEasel"><canvas id="bvEdit" width="256" height="256" role="img" aria-label="The chosen tile, enlarged"></canvas><div><p class="guide" id="bvPixel" role="status">Choose a color, then click or drag on the tile. With the keyboard, use the arrow keys on the grid and press Space to paint.</p><div class="bvColors" id="bvColors" role="group" aria-label="Colors"></div><div class="run"><button type="button" class="secondary" id="bvUndo">Restore this tile</button></div></div></div><canvas id="bvSheet" width="128" height="32" role="img" aria-label="The whole tile sheet with sixteen tiles"></canvas><div class="run"><button type="button" class="primary" id="bvSave">Download tiles.png</button></div><p class="note">The first seven tiles fill their whole square. The others have a transparent background, shown here in gray, so that the ground can be seen behind them.</p></div>
+<p>In the <code>low-lantern</code> folder, beside <code>src</code> and not inside it, create a folder called <code>assets</code>. Put <code>tiles.png</code> there. An <strong>asset</strong> is any file the game loads while it runs, such as a picture or a sound, and Bevy looks for them in a folder with this name.</p>
+<div class="callout expect"><strong>Check</strong><p>The file must be at <code>low-lantern/assets/tiles.png</code>. Check that your browser did not name it <code>tiles (1).png</code>.</p></div>
+<h3 class="step" id="step-write-map"><span class="stepNo"></span>Write the map</h3><label class="stepDone"><input type="checkbox" data-step="write-map" aria-label="Done · Write the map"> Done</label>
+<p>Create <code>src/map.rs</code>. The file comes in three parts. Copy each one below the last.</p>
+<figure class="cmd file" id="bvMap1"><figcaption><span>src/map.rs, part 1 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use bevy::prelude::*;
+
+pub const TILE: f32 = 16.0;
+
+// # tree   ~ water   . grass   , flowers   = path   R roof   W wall
+// @ you    O Oda     L lantern
+// h honey  s staff   m moth    D dusk moth
+const MAP: [&amp;str; 15] = [
+    &quot;########################&quot;,
+    &quot;#~~~~~~#######,,..######&quot;,
+    &quot;#~~~~~~##s...m..h..#####&quot;,
+    &quot;#..L...##.######...,####&quot;,
+    &quot;#.=O=..##.#######.######&quot;,
+    &quot;#.=...,##.####....######&quot;,
+    &quot;#.=RRR.##.m..,.######,##&quot;,
+    &quot;#.=RRR.#####.######..,.#&quot;,
+    &quot;#.=WWW.#####.#####.,...#&quot;,
+    &quot;#.==@=======.##,,..D...#&quot;,
+    &quot;#.,...,##..=.##m##.,...#&quot;,
+    &quot;##..h.###..=....###..,.#&quot;,
+    &quot;#########..===..####.###&quot;,
+    &quot;###########....,########&quot;,
+    &quot;########################&quot;,
+];
+
+/// Where something stands, counted in tiles.
+#[derive(Component)]
+pub struct Cell(pub IVec2);
+
+/// Nobody can walk into a cell that holds something solid.
+#[derive(Component)]
+pub struct Solid;</code></pre></figure>
+<p>The map is a picture made of letters. You can see the harbor at the top left, the house and the winding woods. Changing the world later means changing a letter.</p>
+<code>Cell</code> and <code>Solid</code> are your first components. <code>IVec2</code> is a pair of whole numbers, one across and one up. <code>Solid</code> holds no data at all. Having it is the whole message.
+<figure class="cmd file" id="bvMap2"><figcaption><span>src/map.rs, part 2 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>/// The picture with all the tiles.
+#[derive(Resource)]
+pub struct Art(pub Handle&lt;Image&gt;);
+
+impl Art {
+    pub fn sprite(&amp;self, number: u32) -&gt; Sprite {
+        Sprite {
+            image: self.0.clone(),
+            rect: Some(tile_rect(number)),
+            ..default()
+        }
+    }
+}
+
+/// The part of the picture that holds one tile. There are eight in a row.
+pub fn tile_rect(number: u32) -&gt; Rect {
+    let corner = Vec2::new((number % 8) as f32, (number / 8) as f32) * TILE;
+    Rect::from_corners(corner, corner + Vec2::splat(TILE))
+}
+
+/// The point in the world at the middle of a cell. Height above the ground is z.
+pub fn place(cell: IVec2, z: f32) -&gt; Transform {
+    let middle = cell.as_vec2() * TILE;
+    Transform::from_xyz(middle.x, middle.y, z)
+}</code></pre></figure>
+<code>Art</code> is a resource that remembers the picture. Its function <code>sprite</code> cuts out one tile. A <strong>sprite</strong> is a picture that the game places in its world. The tiles are numbered from 0, eight in a row, so tile 11 is in row 11 / 8 = 1 and column 11 % 8 = 3. The sign <code>%</code> gives the remainder of a division.
+<code>place</code> turns a cell into a position in the world. Two things are easy to trip over here. In Bevy, up is positive, while the lines of the map run downward. So the second line of the map is row −1. The third number, <code>z</code>, decides what is drawn in front. The ground has 0, things have 1 and you have 2.
+<figure class="cmd file" id="bvMap3"><figcaption><span>src/map.rs, part 3 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>/// Every cell of the map with its letter. The first line is row 0 and lower lines are negative.
+fn cells() -&gt; impl Iterator&lt;Item = (IVec2, char)&gt; {
+    MAP.iter().enumerate().flat_map(|(row, line)| {
+        line.chars()
+            .enumerate()
+            .map(move |(column, letter)| (ivec2(column as i32, -(row as i32)), letter))
+    })
+}
+
+/// All cells that hold this letter.
+pub fn find(wanted: char) -&gt; Vec&lt;IVec2&gt; {
+    cells()
+        .filter(|(_, letter)| *letter == wanted)
+        .map(|(cell, _)| cell)
+        .collect()
+}
+
+/// Whether the ground in this cell can be walked on.
+pub fn is_ground(cell: IVec2) -&gt; bool {
+    cells().any(|(at, letter)| at == cell &amp;&amp; !&quot;#~RW&quot;.contains(letter))
+}
+
+pub fn plugin(app: &amp;mut App) {
+    app.add_systems(PreStartup, load_art)
+        .add_systems(Startup, draw_map);
+}
+
+fn load_art(mut commands: Commands, assets: Res&lt;AssetServer&gt;) {
+    commands.insert_resource(Art(assets.load(&quot;tiles.png&quot;)));
+}
+
+fn draw_map(mut commands: Commands, art: Res&lt;Art&gt;) {
+    for (cell, letter) in cells() {
+        let tile = match letter {
+            &#x27;=&#x27; | &#x27;@&#x27; | &#x27;O&#x27; =&gt; 1,
+            &#x27;~&#x27; =&gt; 2,
+            &#x27;#&#x27; =&gt; 3,
+            &#x27;W&#x27; =&gt; 4,
+            &#x27;R&#x27; =&gt; 5,
+            &#x27;,&#x27; =&gt; 6,
+            _ =&gt; 0,
+        };
+        commands.spawn((art.sprite(tile), place(cell, 0.0)));
+    }
+}</code></pre></figure>
+<code>cells</code> walks through the letters and gives each one its position. <code>is_ground</code> says that you may walk anywhere except on trees, water, roofs and walls.
+<p>At the bottom are the plugin and its two systems. Look at what they ask for in their parentheses. <code>Commands</code> is a list of changes for Bevy to make, such as spawning an entity. <code>Res&lt;Art&gt;</code> means “let me read the resource Art.” Bevy sees the request and supplies it. You never call these functions yourself.</p>
+<code>PreStartup</code> runs once before <code>Startup</code>, so the picture is ready to be used by the time the map is drawn.
+<h3 class="step" id="step-connect-map"><span class="stepNo"></span>Connect the map and add yourself</h3><label class="stepDone"><input type="checkbox" data-step="connect-map" aria-label="Done · Connect the map and add yourself"> Done</label>
+<p>Create <code>src/player.rs</code>.</p>
+<figure class="cmd file" id="bvPlayer1"><figcaption><span>src/player.rs, part 1 of 2</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use crate::Screen;
+use crate::map::{Art, Cell, Solid, TILE, find, is_ground, place};
+use bevy::prelude::*;
+
+const SPEED: f32 = 5.0 * TILE; // five tiles in a second
+
+#[derive(Component)]
+pub struct Player {
+    facing: IVec2,
+}
+
+impl Player {
+    /// The cell in front of the player.
+    pub fn ahead(&amp;self, cell: &amp;Cell) -&gt; IVec2 {
+        cell.0 + self.facing
+    }
+}
+
+pub fn plugin(app: &amp;mut App) {
+    app.add_systems(Startup, spawn_player).add_systems(
+        Update,
+        (walk.run_if(in_state(Screen::Explore)), follow).chain(),
+    );
+}
+
+pub fn start() -&gt; IVec2 {
+    find(&#x27;@&#x27;)[0]
+}
+
+fn spawn_player(mut commands: Commands, art: Res&lt;Art&gt;) {
+    commands.spawn((
+        Player {
+            facing: IVec2::NEG_Y,
+        },
+        Cell(start()),
+        art.sprite(8),
+        place(start(), 2.0),
+    ));
+    commands.spawn((
+        Camera2d,
+        Projection::Orthographic(OrthographicProjection {
+            scale: 0.25,
+            ..OrthographicProjection::default_2d()
+        }),
+    ));
+}</code></pre></figure>
+<p>The lines that begin with <code>use</code> bring in names from other files. <code>spawn_player</code> creates two entities. The first is you, with four components. The second is the <strong>camera</strong>, which decides which part of the world the window shows. Its scale of 0.25 makes each art pixel four screen units wide, so the window shows 15 tiles by 10.</p>
+<code>run_if(in_state(Screen::Explore))</code> is the promise from before. You can walk only while you are exploring. <code>chain</code> means “in this order,” so the camera moves after you do.
+<figure class="cmd file" id="bvPlayer2"><figcaption><span>src/player.rs, part 2 of 2</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn walk(
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    time: Res&lt;Time&gt;,
+    player: Single&lt;(&amp;mut Cell, &amp;mut Player, &amp;mut Transform, &amp;mut Sprite)&gt;,
+    solids: Query&lt;&amp;Cell, (With&lt;Solid&gt;, Without&lt;Player&gt;)&gt;,
+) {
+    let (mut cell, mut player, mut transform, mut sprite) = player.into_inner();
+
+    // Glide toward the middle of the cell we belong to.
+    let goal = place(cell.0, 2.0).translation;
+    transform.translation = transform
+        .translation
+        .move_towards(goal, SPEED * time.delta_secs());
+    if transform.translation != goal {
+        return;
+    }
+
+    // We have arrived, so look for the next step.
+    let step = if keys.any_pressed([KeyCode::ArrowUp, KeyCode::KeyW]) {
+        IVec2::Y
+    } else if keys.any_pressed([KeyCode::ArrowDown, KeyCode::KeyS]) {
+        IVec2::NEG_Y
+    } else if keys.any_pressed([KeyCode::ArrowLeft, KeyCode::KeyA]) {
+        IVec2::NEG_X
+    } else if keys.any_pressed([KeyCode::ArrowRight, KeyCode::KeyD]) {
+        IVec2::X
+    } else {
+        return;
+    };
+    player.facing = step;
+    if step.x != 0 {
+        sprite.flip_x = step.x &lt; 0;
+    }
+    let target = cell.0 + step;
+    if is_ground(target) &amp;&amp; !solids.iter().any(|solid| solid.0 == target) {
+        cell.0 = target;
+    }
+}
+
+fn follow(
+    player: Single&lt;&amp;Transform, With&lt;Player&gt;&gt;,
+    mut camera: Single&lt;&amp;mut Transform, (With&lt;Camera2d&gt;, Without&lt;Player&gt;)&gt;,
+) {
+    // Whole quarters keep every art pixel on the screen&#x27;s own grid.
+    let quarters = (player.translation * 4.0).round() / 4.0;
+    camera.translation.x = quarters.x;
+    camera.translation.y = quarters.y;
+}</code></pre></figure>
+<p>Walking happens in two halves. If the picture has not reached the middle of its cell, it glides a little closer and the function ends. Once it has arrived, the function looks at the keys and chooses the next cell.</p>
+<p>The distance for one frame is the speed multiplied by <code>time.delta_secs()</code>, the seconds since the last frame. A fast computer draws more frames with smaller steps, and a slow one draws fewer with larger steps. Both cross the map in the same time.</p>
+<code>Single</code> asks for the one entity that matches, and <code>Query</code> asks for all of them. The words <code>&amp;mut</code> mean “I want to change this.” Without <code>mut</code> you may only read. Rust allows many readers or one writer at a time, never both. That is why <code>solids</code> says <code>Without&lt;Player&gt;</code>. It proves to Bevy that the cells being read are not the one being changed.
+<p>Now tell the program about both files. Replace <code>src/main.rs</code> once more.</p>
+<figure class="cmd file" id="bvMain2"><figcaption><span>src/main.rs, the whole file</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use bevy::prelude::*;
+
+mod map;
+mod player;
+
+#[derive(States, Default, Clone, Copy, PartialEq, Eq, Hash, Debug)]
+pub enum Screen {
+    #[default]
+    Explore,
+    Bag,
+    Talk,
+    Battle,
+}
+
+fn main() {
+    App::new()
+        .add_plugins(
+            DefaultPlugins
+                .set(ImagePlugin::default_nearest())
+                .set(WindowPlugin {
+                    primary_window: Some(Window {
+                        title: &quot;Low Lantern&quot;.into(),
+                        resolution: (960, 640).into(),
+                        resizable: false,
+                        ..default()
+                    }),
+                    ..default()
+                }),
+        )
+        .init_state::&lt;Screen&gt;()
+        .add_plugins((
+            map::plugin,
+            player::plugin,
+        ))
+        .run();
+}</code></pre></figure>
+<code>mod map;</code> says that the file <code>map.rs</code> is part of the program. <code>map::plugin</code> means the function <code>plugin</code> inside it.
+<div class="callout expect"><strong>Check</strong><p>Run the game with <code>cargo run</code>. You stand on the path beside the house. Walk with the arrow keys or W, A, S and D. Trees, water and walls stop you. Try to leave the map. The ring of trees should make it impossible. Until the last step, the <a class="termLink" title="Glossary · Compiler" href="glossary-compiler.html">compiler</a> prints a few yellow warnings about things that are “never used.” They are harmless, because later files use them. A red error is different and stops the build.</p></div>
+</section>
+<section id="bag" data-name="Pick things up and carry them"><h2>Pick things up and carry them</h2>
+<h3 class="step" id="step-write-rules"><span class="stepNo"></span>Remember how strong you are</h3><label class="stepDone"><input type="checkbox" data-step="write-rules" aria-label="Done · Remember how strong you are"> Done</label>
+<p>Create <code>src/rules.rs</code>. For now it only holds the numbers that describe you. You will add the rules of battle later.</p>
+<figure class="cmd file" id="bvRules1"><figcaption><span>src/rules.rs, part 1 of 2</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use bevy::prelude::*;
+
+/// Everything the game remembers about your strength.
+#[derive(Resource)]
+pub struct Hero {
+    pub hp: i32,
+    pub max_hp: i32,
+    pub attack: i32,
+    pub defense: i32,
+    pub level: i32,
+    pub xp: i32,
+    pub has_staff: bool,
+}
+
+impl Default for Hero {
+    fn default() -&gt; Self {
+        Hero {
+            hp: 20,
+            max_hp: 20,
+            attack: 5,
+            defense: 1,
+            level: 1,
+            xp: 0,
+            has_staff: false,
+        }
+    }
+}
+
+impl Hero {
+    /// Restore health, but never above the maximum.
+    pub fn heal(&amp;mut self, amount: i32) {
+        self.hp = (self.hp + amount).min(self.max_hp);
+    }
+}
+
+pub fn plugin(app: &amp;mut App) {
+    app.init_resource::&lt;Hero&gt;();
+}</code></pre></figure>
+<p>HP is short for hit points, the usual name for how much harm a character can take. XP is short for experience points. <code>i32</code> is a whole number that may be negative.</p>
+<code>pub</code> means that other files may use a name. Everything without it is private to its own file, so you know that nothing elsewhere depends on it.
+<h3 class="step" id="step-write-ui"><span class="stepNo"></span>Write the text box</h3><label class="stepDone"><input type="checkbox" data-step="write-ui" aria-label="Done · Write the text box"> Done</label>
+<p>Create <code>src/ui.rs</code>. UI is short for user interface, the parts of the screen that speak to the player and not to the characters. The bag, the conversation and the battle all share this one box.</p>
+<figure class="cmd file" id="bvUi"><figcaption><span>src/ui.rs, the whole file</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use crate::rules::Hero;
+use bevy::prelude::*;
+
+const PAPER: Color = Color::srgb(0.97, 0.95, 0.89);
+const NIGHT: Color = Color::srgb(0.11, 0.12, 0.18);
+
+/// True in the one frame when Space or Enter goes down.
+pub fn confirm(keys: &amp;ButtonInput&lt;KeyCode&gt;) -&gt; bool {
+    keys.any_just_pressed([KeyCode::Space, KeyCode::Enter])
+}
+
+/// Move a cursor through a list and wrap around at the ends.
+pub fn move_cursor(keys: &amp;ButtonInput&lt;KeyCode&gt;, cursor: &amp;mut usize, count: usize) {
+    if count == 0 {
+        *cursor = 0;
+    } else if keys.any_just_pressed([KeyCode::ArrowDown, KeyCode::KeyS]) {
+        *cursor = (*cursor + 1) % count;
+    } else if keys.any_just_pressed([KeyCode::ArrowUp, KeyCode::KeyW]) {
+        *cursor = (*cursor + count - 1) % count;
+    }
+}
+
+/// Write a list with an arrow in front of the chosen line.
+pub fn list(lines: &amp;[String], cursor: usize) -&gt; String {
+    lines
+        .iter()
+        .enumerate()
+        .map(|(i, line)| format!(&quot;{} {line}\n&quot;, if i == cursor { &quot;&gt;&quot; } else { &quot; &quot; }))
+        .collect()
+}
+
+/// The box at the bottom of the window that every screen writes into.
+pub fn text_box(text: impl Into&lt;String&gt;) -&gt; impl Bundle {
+    (
+        Text::new(text),
+        TextFont {
+            font_size: FontSize::Px(22.0),
+            ..default()
+        },
+        TextColor(PAPER),
+        BackgroundColor(NIGHT),
+        BorderColor::all(PAPER),
+        Node {
+            position_type: PositionType::Absolute,
+            left: px(24),
+            right: px(24),
+            bottom: px(24),
+            min_height: px(200),
+            padding: UiRect::all(px(20)),
+            border: UiRect::all(px(3)),
+            ..default()
+        },
+        GlobalZIndex(1),
+    )
+}
+
+#[derive(Component)]
+struct HealthLine;
+
+pub fn plugin(app: &amp;mut App) {
+    app.add_systems(Startup, spawn_health_line)
+        .add_systems(Update, show_health.run_if(resource_changed::&lt;Hero&gt;));
+}
+
+fn spawn_health_line(mut commands: Commands) {
+    commands.spawn((
+        HealthLine,
+        Text::default(),
+        TextFont {
+            font_size: FontSize::Px(18.0),
+            ..default()
+        },
+        TextColor(PAPER),
+        BackgroundColor(NIGHT),
+        Node {
+            position_type: PositionType::Absolute,
+            left: px(12),
+            top: px(12),
+            padding: UiRect::axes(px(12), px(6)),
+            ..default()
+        },
+        GlobalZIndex(2),
+    ));
+}
+
+fn show_health(hero: Res&lt;Hero&gt;, mut line: Single&lt;&amp;mut Text, With&lt;HealthLine&gt;&gt;) {
+    line.0 = format!(
+        &quot;HP {}/{}   Level {}   Space: talk, fight   B: bag&quot;,
+        hero.hp, hero.max_hp, hero.level
+    );
+}</code></pre></figure>
+<p>The first three functions are small tools. <code>just_pressed</code> is true for a single frame, however long the key is held. Without that, one press of Space would run through a whole conversation.</p>
+<code>text_box</code> returns a <strong>bundle</strong>, which is a group of components to spawn together. A <code>Node</code> gives the box its place and its size. <code>px(24)</code> means 24 screen units.
+<p>The last part shows your health. <code>resource_changed::&lt;Hero&gt;</code> lets the system rest until a number in <code>Hero</code> has changed.</p>
+<h3 class="step" id="step-write-items"><span class="stepNo"></span>Write the items and the bag</h3><label class="stepDone"><input type="checkbox" data-step="write-items" aria-label="Done · Write the items and the bag"> Done</label>
+<p>Create <code>src/items.rs</code>.</p>
+<figure class="cmd file" id="bvItems1"><figcaption><span>src/items.rs, part 1 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use crate::Screen;
+use crate::map::{Art, Cell, find, place};
+use crate::player::Player;
+use crate::rules::Hero;
+use crate::ui;
+use bevy::prelude::*;
+
+#[derive(Component, Clone, Copy, PartialEq, Debug)]
+pub enum Item {
+    Honey,
+    Staff,
+    Ember,
+}
+
+impl Item {
+    pub fn name(self) -&gt; &amp;&#x27;static str {
+        match self {
+            Item::Honey =&gt; &quot;Honey&quot;,
+            Item::Staff =&gt; &quot;Walking staff&quot;,
+            Item::Ember =&gt; &quot;Ember&quot;,
+        }
+    }
+
+    fn about(self) -&gt; &amp;&#x27;static str {
+        match self {
+            Item::Honey =&gt; &quot;Eat it to restore 10 health.&quot;,
+            Item::Staff =&gt; &quot;Hold it to hit 2 points harder.&quot;,
+            Item::Ember =&gt; &quot;Warm, and brighter than it should be. It belongs in a lantern.&quot;,
+        }
+    }
+}
+
+/// What you carry. Each slot is an item and how many of it there are.
+#[derive(Resource, Default)]
+pub struct Bag {
+    slots: Vec&lt;(Item, u32)&gt;,
+}
+
+impl Bag {
+    pub fn add(&amp;mut self, item: Item) {
+        match self.slots.iter_mut().find(|slot| slot.0 == item) {
+            Some(slot) =&gt; slot.1 += 1,
+            None =&gt; self.slots.push((item, 1)),
+        }
+    }
+
+    pub fn count(&amp;self, item: Item) -&gt; u32 {
+        self.slots
+            .iter()
+            .find(|slot| slot.0 == item)
+            .map_or(0, |slot| slot.1)
+    }
+
+    /// Take one out. Returns false if there was none.
+    pub fn take(&amp;mut self, item: Item) -&gt; bool {
+        let Some(at) = self.slots.iter().position(|slot| slot.0 == item) else {
+            return false;
+        };
+        self.slots[at].1 -= 1;
+        if self.slots[at].1 == 0 {
+            self.slots.remove(at);
+        }
+        true
+    }
+}</code></pre></figure>
+<p>The items are an enum again, so an item that does not exist cannot be written by mistake. The keyword <code>match</code> looks at a value and chooses a line. If you add a fourth item and forget to give it a name, Rust refuses to build the program and tells you where the line is missing.</p>
+<p>The bag is a <strong>list of slots</strong>. A slot is a pair, the item and how many there are. <code>Vec</code> is Rust’s list that can grow. Two jars of honey share one slot, and a slot disappears when it is empty. Three functions, <code>add</code>, <code>count</code> and <code>take</code>, are the only way to change the slots from outside, so no other file can leave a slot with zero jars in it.</p>
+<code>Option</code> is Rust’s way of saying “perhaps.” A search returns <code>Some(slot)</code> or <code>None</code>, and the program must say what to do in each case. There is no way to forget that the honey might not be there.
+<figure class="cmd file" id="bvItems2"><figcaption><span>src/items.rs, part 2 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>/// The open bag: which line is chosen and what happened last.
+#[derive(Resource, Default)]
+struct BagView {
+    cursor: usize,
+    note: String,
+}
+
+#[derive(Component)]
+struct BagText;
+
+pub fn plugin(app: &amp;mut App) {
+    app.init_resource::&lt;Bag&gt;()
+        .init_resource::&lt;BagView&gt;()
+        .add_systems(Startup, spawn_items)
+        .add_systems(
+            Update,
+            (pick_up, open_bag).run_if(in_state(Screen::Explore)),
+        )
+        .add_systems(OnEnter(Screen::Bag), show_bag)
+        .add_systems(
+            Update,
+            (use_bag, draw_bag).chain().run_if(in_state(Screen::Bag)),
+        );
+}
+
+fn spawn_items(mut commands: Commands, art: Res&lt;Art&gt;) {
+    for (letter, tile, item) in [(&#x27;h&#x27;, 12, Item::Honey), (&#x27;s&#x27;, 13, Item::Staff)] {
+        for cell in find(letter) {
+            commands.spawn((item, Cell(cell), art.sprite(tile), place(cell, 1.0)));
+        }
+    }
+}
+
+fn pick_up(
+    mut commands: Commands,
+    mut bag: ResMut&lt;Bag&gt;,
+    player: Single&lt;&amp;Cell, With&lt;Player&gt;&gt;,
+    items: Query&lt;(Entity, &amp;Item, &amp;Cell)&gt;,
+) {
+    for (entity, item, cell) in &amp;items {
+        if cell.0 == player.0 {
+            bag.add(*item);
+            commands.entity(entity).despawn();
+        }
+    }
+}
+
+fn open_bag(keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;, mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;) {
+    if keys.just_pressed(KeyCode::KeyB) {
+        next.set(Screen::Bag);
+    }
+}</code></pre></figure>
+<code>spawn_items</code> asks the map where the letters h and s are, and puts an entity on each. <code>pick_up</code> compares your cell with the cell of every item. When they match, the entity leaves the world and its item goes into the bag.
+<code>OnEnter(Screen::Bag)</code> is a schedule that runs once, at the moment the screen changes to the bag.
+<figure class="cmd file" id="bvItems3"><figcaption><span>src/items.rs, part 3 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn show_bag(mut commands: Commands, mut view: ResMut&lt;BagView&gt;) {
+    *view = BagView::default();
+    commands.spawn((BagText, DespawnOnExit(Screen::Bag), ui::text_box(&quot;&quot;)));
+}
+
+fn use_bag(
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    mut bag: ResMut&lt;Bag&gt;,
+    mut hero: ResMut&lt;Hero&gt;,
+    mut view: ResMut&lt;BagView&gt;,
+    mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;,
+) {
+    if keys.any_just_pressed([KeyCode::KeyB, KeyCode::Escape]) {
+        next.set(Screen::Explore);
+        return;
+    }
+    ui::move_cursor(&amp;keys, &amp;mut view.cursor, bag.slots.len());
+    if !ui::confirm(&amp;keys) {
+        return;
+    }
+    let Some(&amp;(item, _)) = bag.slots.get(view.cursor) else {
+        return;
+    };
+    view.note = match item {
+        Item::Honey if hero.hp == hero.max_hp =&gt; &quot;You are not hurt.&quot;.into(),
+        Item::Honey =&gt; {
+            bag.take(Item::Honey);
+            hero.heal(10);
+            &quot;Sweet. You feel better.&quot;.into()
+        }
+        Item::Staff =&gt; {
+            hero.has_staff = !hero.has_staff;
+            if hero.has_staff {
+                &quot;You hold the staff.&quot;.into()
+            } else {
+                &quot;You put the staff away.&quot;.into()
+            }
+        }
+        Item::Ember =&gt; &quot;You cannot use it yourself.&quot;.into(),
+    };
+    // The last honey may be gone, so keep the arrow on a line that exists.
+    view.cursor = view.cursor.min(bag.slots.len().saturating_sub(1));
+}
+
+fn draw_bag(bag: Res&lt;Bag&gt;, view: Res&lt;BagView&gt;, mut text: Single&lt;&amp;mut Text, With&lt;BagText&gt;&gt;) {
+    let lines: Vec&lt;String&gt; = bag
+        .slots
+        .iter()
+        .map(|(item, count)| format!(&quot;{} x{count}&quot;, item.name()))
+        .collect();
+    let about = match bag.slots.get(view.cursor) {
+        Some((item, _)) =&gt; item.about(),
+        None =&gt; &quot;Your bag is empty.&quot;,
+    };
+    text.0 = format!(
+        &quot;BAG   Space: use   B: close\n\n{}\n{about}\n{}&quot;,
+        ui::list(&amp;lines, view.cursor),
+        view.note
+    );
+}</code></pre></figure>
+<code>DespawnOnExit</code> removes the box when the screen changes, so there is no code for closing it. <code>use_bag</code> changes the data and <code>draw_bag</code> writes the data as text. Keeping those two apart makes faults easy to find. If the honey count is right and the text is wrong, the fault is in the drawing.
+<h3 class="step" id="step-connect-bag"><span class="stepNo"></span>Connect the bag</h3><label class="stepDone"><input type="checkbox" data-step="connect-bag" aria-label="Done · Connect the bag"> Done</label>
+<p>Add three lines to <code>src/main.rs</code> below <code>mod map;</code>, and three to the list of plugins.</p>
+<figure class="cmd file" id="bvMods2"><figcaption><span>src/main.rs, below mod map;</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>mod items;
+mod rules;
+mod ui;</code></pre></figure>
+<figure class="cmd file" id="bvPlug2"><figcaption><span>src/main.rs, below map::plugin,</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>            items::plugin,
+            rules::plugin,
+            ui::plugin,</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Run the game. A line at the top says HP 20/20. Take two steps down from where you started, onto the jar of honey. Press B. The bag shows Honey x1. Press Space, and it answers that you are not hurt. Press B again to close the bag.</p></div>
+</section>
+<section id="talk" data-name="Let somebody speak"><h2>Let somebody speak</h2>
+<h3 class="step" id="step-write-words"><span class="stepNo"></span>Write the conversation</h3><label class="stepDone"><input type="checkbox" data-step="write-words" aria-label="Done · Write the conversation"> Done</label>
+<p>Create <code>src/talk.rs</code>. A conversation with choices is a set of pages. Each page has words and answers, and each answer leads to another page or ends the talk.</p>
+<figure class="cmd file" id="bvTalk1"><figcaption><span>src/talk.rs, part 1 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use crate::Screen;
+use crate::items::{Bag, Item};
+use crate::map::{Art, Cell, Solid, find, place, tile_rect};
+use crate::player::Player;
+use crate::ui;
+use bevy::prelude::*;
+
+/// Every page of the conversation with Oda.
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Page {
+    Hello,
+    Lantern,
+    Moths,
+    Promise,
+    Waiting,
+    Return,
+    Lit,
+    After,
+}
+
+/// What Oda says, and the answers you can give. An answer leads to a page or ends the talk.
+fn page(page: Page) -&gt; (&amp;&#x27;static str, &amp;&#x27;static [(&amp;&#x27;static str, Option&lt;Page&gt;)]) {
+    match page {
+        Page::Hello =&gt; (
+            &quot;Mind the step. It is dark with the harbor lantern out.&quot;,
+            &amp;[
+                (&quot;Why is it out?&quot;, Some(Page::Lantern)),
+                (&quot;Good night.&quot;, None),
+            ],
+        ),
+        Page::Lantern =&gt; (
+            &quot;A dusk moth as big as a door took the ember. It sits in the clearing, east past the woods.&quot;,
+            &amp;[
+                (&quot;I will get it back.&quot;, Some(Page::Promise)),
+                (&quot;Are there other moths?&quot;, Some(Page::Moths)),
+                (&quot;That is not my problem.&quot;, None),
+            ],
+        ),
+        Page::Moths =&gt; (
+            &quot;Small ones. Fight those first and you will learn. I left my staff up north when I ran.&quot;,
+            &amp;[
+                (&quot;I will get the ember.&quot;, Some(Page::Promise)),
+                (&quot;Good night.&quot;, None),
+            ],
+        ),
+        Page::Promise =&gt; (
+            &quot;Take this honey. When the big one spreads its wings, guard yourself. Do not swing.&quot;,
+            &amp;[(&quot;Thank you.&quot;, None)],
+        ),
+        Page::Waiting =&gt; (
+            &quot;No light yet. Look for my staff in the north, and eat if you are hurt.&quot;,
+            &amp;[(&quot;I am going.&quot;, None)],
+        ),
+        Page::Return =&gt; (
+            &quot;You are glowing. Is that the ember?&quot;,
+            &amp;[
+                (&quot;Here. Light the lantern.&quot;, Some(Page::Lit)),
+                (&quot;Not yet.&quot;, None),
+            ],
+        ),
+        Page::Lit =&gt; (
+            &quot;There. Now the boats can find us. Thank you.&quot;,
+            &amp;[(&quot;Good night, Oda.&quot;, None)],
+        ),
+        Page::After =&gt; (
+            &quot;Listen. Oars. They saw the light.&quot;,
+            &amp;[(&quot;Good night, Oda.&quot;, None)],
+        ),
+    }
+}</code></pre></figure>
+<p>Follow it with a finger. From Hello you can reach Lantern, from there Moths, and both lead to Promise. Writing every page into one <code>match</code> has a benefit. Rust checks that every page exists, so an answer can never lead nowhere.</p>
+<p>The words are ordinary text between quotation marks. Keep them short. A line that takes three seconds to read is a pause in the game, and a line that takes thirty is a lecture. The font that comes with Bevy has the letters, digits and signs of plain English. For other alphabets you have to load a font of your own.</p>
+<h3 class="step" id="step-write-story"><span class="stepNo"></span>Let the conversation remember</h3><label class="stepDone"><input type="checkbox" data-step="write-story" aria-label="Done · Let the conversation remember"> Done</label>
+<figure class="cmd file" id="bvTalk2"><figcaption><span>src/talk.rs, part 2 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>/// What the story remembers.
+#[derive(Resource, Default)]
+struct Story {
+    promised: bool,
+    lit: bool,
+}
+
+/// Where a new conversation begins depends on what has happened.
+fn first_page(story: &amp;Story, bag: &amp;Bag) -&gt; Page {
+    if story.lit {
+        Page::After
+    } else if bag.count(Item::Ember) &gt; 0 {
+        Page::Return
+    } else if story.promised {
+        Page::Waiting
+    } else {
+        Page::Hello
+    }
+}
+
+#[derive(Resource)]
+struct Talk {
+    page: Page,
+    cursor: usize,
+}
+
+#[derive(Component)]
+struct Oda;
+
+#[derive(Component)]
+struct Lantern;
+
+#[derive(Component)]
+struct TalkText;
+
+pub fn plugin(app: &amp;mut App) {
+    app.init_resource::&lt;Story&gt;()
+        .insert_resource(Talk {
+            page: Page::Hello,
+            cursor: 0,
+        })
+        .add_systems(Startup, spawn_people)
+        .add_systems(Update, start_talk.run_if(in_state(Screen::Explore)))
+        .add_systems(OnEnter(Screen::Talk), show_talk)
+        .add_systems(
+            Update,
+            (answer, draw_talk).chain().run_if(in_state(Screen::Talk)),
+        )
+        .add_systems(Update, light_lantern.run_if(resource_changed::&lt;Story&gt;));
+}
+
+fn spawn_people(mut commands: Commands, art: Res&lt;Art&gt;) {
+    for cell in find(&#x27;O&#x27;) {
+        commands.spawn((Oda, Solid, Cell(cell), art.sprite(9), place(cell, 1.0)));
+    }
+    for cell in find(&#x27;L&#x27;) {
+        commands.spawn((Lantern, Solid, Cell(cell), art.sprite(7), place(cell, 1.0)));
+    }
+}
+
+fn start_talk(
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    player: Single&lt;(&amp;Player, &amp;Cell)&gt;,
+    oda: Single&lt;&amp;Cell, With&lt;Oda&gt;&gt;,
+    story: Res&lt;Story&gt;,
+    bag: Res&lt;Bag&gt;,
+    mut talk: ResMut&lt;Talk&gt;,
+    mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;,
+) {
+    let (player, cell) = player.into_inner();
+    if ui::confirm(&amp;keys) &amp;&amp; player.ahead(cell) == oda.0 {
+        talk.page = first_page(&amp;story, &amp;bag);
+        talk.cursor = 0;
+        next.set(Screen::Talk);
+    }
+}</code></pre></figure>
+<code>Story</code> holds two <strong>flags</strong>, values that are true or false and record what has happened. <code>first_page</code> reads them. The order of its questions matters. If it asked about the promise first, Oda would still be waiting after you came back with the ember.
+<code>start_talk</code> begins a conversation when you press Space and Oda is in the cell in front of you.
+<figure class="cmd file" id="bvTalk3"><figcaption><span>src/talk.rs, part 3 of 3</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn show_talk(mut commands: Commands) {
+    commands.spawn((TalkText, DespawnOnExit(Screen::Talk), ui::text_box(&quot;&quot;)));
+}
+
+fn answer(
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    mut talk: ResMut&lt;Talk&gt;,
+    mut story: ResMut&lt;Story&gt;,
+    mut bag: ResMut&lt;Bag&gt;,
+    mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;,
+) {
+    let (_, answers) = page(talk.page);
+    ui::move_cursor(&amp;keys, &amp;mut talk.cursor, answers.len());
+    if !ui::confirm(&amp;keys) {
+        return;
+    }
+    let Some(turned) = answers[talk.cursor].1 else {
+        next.set(Screen::Explore);
+        return;
+    };
+    talk.page = turned;
+    talk.cursor = 0;
+
+    // Some pages change the world when you reach them.
+    match turned {
+        Page::Promise =&gt; {
+            story.promised = true;
+            bag.add(Item::Honey);
+        }
+        Page::Lit =&gt; {
+            bag.take(Item::Ember);
+            story.lit = true;
+        }
+        _ =&gt; {}
+    }
+}
+
+fn draw_talk(talk: Res&lt;Talk&gt;, mut text: Single&lt;&amp;mut Text, With&lt;TalkText&gt;&gt;) {
+    let (words, answers) = page(talk.page);
+    let lines: Vec&lt;String&gt; = answers.iter().map(|(line, _)| line.to_string()).collect();
+    text.0 = format!(&quot;ODA\n{words}\n\n{}&quot;, ui::list(&amp;lines, talk.cursor));
+}
+
+fn light_lantern(story: Res&lt;Story&gt;, mut lantern: Single&lt;&amp;mut Sprite, With&lt;Lantern&gt;&gt;) {
+    if story.lit {
+        lantern.rect = Some(tile_rect(15));
+    }
+}</code></pre></figure>
+<p>The <code>match</code> at the end of <code>answer</code> is where words become events. When you reach Promise, the story notes it and you receive honey. When you reach Lit, the ember leaves your bag. The last system notices the change in <code>Story</code> and swaps the picture of the lantern. It does not know or care who changed it.</p>
+<h3 class="step" id="step-connect-talk"><span class="stepNo"></span>Connect the conversation</h3><label class="stepDone"><input type="checkbox" data-step="connect-talk" aria-label="Done · Connect the conversation"> Done</label>
+<figure class="cmd file" id="bvMods3"><figcaption><span>src/main.rs, below mod map;</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>mod talk;</code></pre></figure>
+<figure class="cmd file" id="bvPlug3"><figcaption><span>src/main.rs, below map::plugin,</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>            talk::plugin,</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Walk up the path to Oda, face them and press Space. Choose answers with the up and down arrows. Promise to help, then talk again. Oda should now begin with “No light yet,” and your bag should hold one more jar of honey.</p></div>
+</section>
+<section id="battle" data-name="Fight in turns"><h2>Fight in turns</h2>
+<h3 class="step" id="step-finish-rules"><span class="stepNo"></span>Add the rules and test them</h3><label class="stepDone"><input type="checkbox" data-step="finish-rules" aria-label="Done · Add the rules and test them"> Done</label>
+<p>Add this to the end of <code>src/rules.rs</code>.</p>
+<figure class="cmd file" id="bvRules2"><figcaption><span>src/rules.rs, part 2 of 2</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>impl Hero {
+    /// Attack with the staff counted in.
+    pub fn power(&amp;self) -&gt; i32 {
+        self.attack + if self.has_staff { 2 } else { 0 }
+    }
+
+    /// Add experience. Returns true if it was enough for a new level.
+    pub fn learn(&amp;mut self, xp: i32) -&gt; bool {
+        self.xp += xp;
+        let needed = self.level * 8;
+        if self.xp &lt; needed {
+            return false;
+        }
+        self.xp -= needed;
+        self.level += 1;
+        self.max_hp += 5;
+        self.attack += 1;
+        self.hp = self.max_hp;
+        true
+    }
+}
+
+/// Damage of one hit. The roll is -1, 0 or 1. A hit always does at least 1.
+pub fn damage(attack: i32, defense: i32, roll: i32) -&gt; i32 {
+    (attack - defense + roll).max(1)
+}
+
+/// Guarding lets a third of the damage through, rounded up.
+pub fn guarded(damage: i32) -&gt; i32 {
+    (damage + 2) / 3
+}
+
+/// A small random number generator called xorshift.
+#[derive(Resource)]
+pub struct Dice(u32);
+
+impl Dice {
+    pub fn new() -&gt; Self {
+        let clock = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map_or(1, |time| time.subsec_nanos());
+        Dice(clock | 1)
+    }
+
+    /// A whole number from low to high, with both ends possible.
+    pub fn roll(&amp;mut self, low: i32, high: i32) -&gt; i32 {
+        self.0 ^= self.0 &lt;&lt; 13;
+        self.0 ^= self.0 &gt;&gt; 17;
+        self.0 ^= self.0 &lt;&lt; 5;
+        low + (self.0 % (high - low + 1) as u32) as i32
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_hit_always_does_something() {
+        assert_eq!(damage(5, 1, 0), 4);
+        assert_eq!(damage(1, 9, -1), 1);
+    }
+
+    #[test]
+    fn guarding_lets_a_third_through() {
+        assert_eq!(guarded(12), 4);
+        assert_eq!(guarded(1), 1);
+    }
+
+    #[test]
+    fn honey_never_overfills() {
+        let mut hero = Hero::default();
+        hero.hp = 15;
+        hero.heal(10);
+        assert_eq!(hero.hp, 20);
+    }
+
+    #[test]
+    fn two_moths_make_a_level() {
+        let mut hero = Hero::default();
+        assert!(!hero.learn(4));
+        assert!(hero.learn(4));
+        assert_eq!((hero.level, hero.max_hp, hero.attack), (2, 25, 6));
+    }
+
+    #[test]
+    fn dice_reach_both_ends_and_no_further() {
+        let mut dice = Dice(1);
+        let rolls: Vec&lt;i32&gt; = (0..1000).map(|_| dice.roll(-1, 1)).collect();
+        assert_eq!(rolls.iter().min(), Some(&amp;-1));
+        assert_eq!(rolls.iter().max(), Some(&amp;1));
+    }
+}</code></pre></figure>
+<p>A battle runs on three ideas.</p>
+<ul><li><strong>Damage</strong> is attack minus defense, with a small roll of the dice. If you attack with 5 and a moth defends with 1, you do 3, 4 or 5. The rule that a hit does at least 1 prevents a fight that nobody can win.</li><li><strong>Guarding</strong> lets a third of the harm through.</li><li><strong>Learning</strong> turns experience into a level. The first level needs 8 points, the second 16. Each gives you more health and a stronger attack.</li></ul>
+<p>Computers have no dice. <code>Dice</code> stirs a number with shifts and a comparison called exclusive or, written <code>^</code>, until it looks random. It starts from the clock, so every game differs. <a href="pseudo-random-number-generation.html">Pseudo-Random Number Generation</a> explains why this works.</p>
+<p>These rules do not mention windows, keys or pictures, and that is deliberate. It means that a program can check them without anyone playing. The lines below <code>#[cfg(test)]</code> do so.</p>
+<figure class="cmd sh"><figcaption><span>In the low-lantern folder</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo test</code></pre></figure>
+<figure class="cmd out"><figcaption><span>The last lines you should see. The order may differ.</span></figcaption><pre tabindex="0"><code>running 5 tests
+test rules::tests::dice_reach_both_ends_and_no_further ... ok
+test rules::tests::honey_never_overfills ... ok
+test rules::tests::guarding_lets_a_third_through ... ok
+test rules::tests::a_hit_always_does_something ... ok
+test rules::tests::two_moths_make_a_level ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>All five tests pass. To see what a failure looks like, change the 2 in <code>guarded</code> to a 0 and test again. Then change it back.</p></div>
+<h3 class="step" id="step-write-foes"><span class="stepNo"></span>Write the enemies</h3><label class="stepDone"><input type="checkbox" data-step="write-foes" aria-label="Done · Write the enemies"> Done</label>
+<p>Create <code>src/battle.rs</code>.</p>
+<figure class="cmd file" id="bvBattle1"><figcaption><span>src/battle.rs, part 1 of 4</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use crate::Screen;
+use crate::items::{Bag, Item};
+use crate::map::{Art, Cell, Solid, find, place, tile_rect};
+use crate::player::{Player, start};
+use crate::rules::{Dice, Hero, damage, guarded};
+use crate::ui;
+use bevy::prelude::*;
+
+/// The kinds of enemy.
+#[derive(Component, Clone, Copy, PartialEq)]
+enum Foe {
+    Moth,
+    DuskMoth,
+}
+
+struct FoeStats {
+    name: &amp;&#x27;static str,
+    tile: u32,
+    hp: i32,
+    attack: i32,
+    defense: i32,
+    xp: i32,
+}
+
+impl Foe {
+    fn stats(self) -&gt; FoeStats {
+        match self {
+            Foe::Moth =&gt; FoeStats {
+                name: &quot;Moth&quot;,
+                tile: 10,
+                hp: 12,
+                attack: 4,
+                defense: 1,
+                xp: 4,
+            },
+            Foe::DuskMoth =&gt; FoeStats {
+                name: &quot;Dusk moth&quot;,
+                tile: 11,
+                hp: 36,
+                attack: 5,
+                defense: 2,
+                xp: 20,
+            },
+        }
+    }
+}</code></pre></figure>
+<p>All the numbers for an enemy stand in one place. You will change them often while you look for the right difficulty, and you should never have to search for them.</p>
+<figure class="cmd file" id="bvBattle2"><figcaption><span>src/battle.rs, part 2 of 4</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[derive(Clone, Copy, PartialEq)]
+enum Phase {
+    Choose,
+    FoeActs,
+    Won,
+    Lost,
+    Done,
+}
+
+/// The battle that is going on now.
+#[derive(Resource)]
+struct Battle {
+    entity: Entity,
+    foe: Foe,
+    hp: i32,
+    phase: Phase,
+    cursor: usize,
+    guarding: bool,
+    turn: u32,
+    report: String,
+}
+
+const CHOICES: [&amp;str; 4] = [&quot;Strike&quot;, &quot;Guard&quot;, &quot;Eat honey&quot;, &quot;Run&quot;];
+
+#[derive(Component)]
+struct BattleText;
+
+pub fn plugin(app: &amp;mut App) {
+    app.insert_resource(Dice::new())
+        .add_systems(Startup, spawn_foes)
+        .add_systems(Update, start_battle.run_if(in_state(Screen::Explore)))
+        .add_systems(OnEnter(Screen::Battle), show_battle)
+        .add_systems(
+            Update,
+            (play, draw_battle).chain().run_if(in_state(Screen::Battle)),
+        );
+}
+
+fn spawn_foes(mut commands: Commands, art: Res&lt;Art&gt;) {
+    for (letter, foe) in [(&#x27;m&#x27;, Foe::Moth), (&#x27;D&#x27;, Foe::DuskMoth)] {
+        for cell in find(letter) {
+            commands.spawn((
+                foe,
+                Solid,
+                Cell(cell),
+                art.sprite(foe.stats().tile),
+                place(cell, 1.0),
+            ));
+        }
+    }
+}
+
+fn start_battle(
+    mut commands: Commands,
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    player: Single&lt;(&amp;Player, &amp;Cell)&gt;,
+    foes: Query&lt;(Entity, &amp;Foe, &amp;Cell)&gt;,
+    mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;,
+) {
+    let (player, cell) = player.into_inner();
+    let ahead = player.ahead(cell);
+    let Some((entity, foe, _)) = foes.iter().find(|(_, _, at)| at.0 == ahead) else {
+        return;
+    };
+    if ui::confirm(&amp;keys) {
+        commands.insert_resource(Battle {
+            entity,
+            foe: *foe,
+            hp: foe.stats().hp,
+            phase: Phase::Choose,
+            cursor: 0,
+            guarding: false,
+            turn: 0,
+            report: format!(&quot;{} turns toward you.&quot;, foe.stats().name),
+        });
+        next.set(Screen::Battle);
+    }
+}
+
+fn show_battle(mut commands: Commands, battle: Res&lt;Battle&gt;, art: Res&lt;Art&gt;) {
+    commands.spawn((
+        DespawnOnExit(Screen::Battle),
+        BackgroundColor(Color::srgb(0.17, 0.2, 0.3)),
+        Node {
+            width: percent(100),
+            height: percent(100),
+            justify_content: JustifyContent::Center,
+            padding: UiRect::top(px(100)),
+            ..default()
+        },
+        children![(
+            ImageNode {
+                image: art.0.clone(),
+                rect: Some(tile_rect(battle.foe.stats().tile)),
+                ..default()
+            },
+            Node {
+                width: px(256),
+                height: px(256),
+                ..default()
+            },
+        )],
+    ));
+    commands.spawn((BattleText, DespawnOnExit(Screen::Battle), ui::text_box(&quot;&quot;)));
+}</code></pre></figure>
+<code>Battle</code> is a resource that exists while you fight. Its <code>phase</code> says what the next press of Space will do. This is a second small state inside the larger one.
+<code>show_battle</code> covers the window with a dark sheet and draws the enemy sixteen times larger than on the map. <code>children!</code> puts one entity inside another, so the picture is placed within the sheet and disappears with it.
+<h3 class="step" id="step-write-turns"><span class="stepNo"></span>Write the turns</h3><label class="stepDone"><input type="checkbox" data-step="write-turns" aria-label="Done · Write the turns"> Done</label>
+<figure class="cmd file" id="bvBattle3"><figcaption><span>src/battle.rs, part 3 of 4</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>/// Your choice and what comes of it.
+fn your_turn(battle: &amp;mut Battle, hero: &amp;mut Hero, bag: &amp;mut Bag, dice: &amp;mut Dice) {
+    battle.guarding = false;
+    battle.phase = Phase::FoeActs;
+    match CHOICES[battle.cursor] {
+        &quot;Strike&quot; =&gt; {
+            let hit = damage(hero.power(), battle.foe.stats().defense, dice.roll(-1, 1));
+            battle.hp -= hit;
+            battle.report = format!(&quot;You strike for {hit}.&quot;);
+            if battle.hp &lt;= 0 {
+                battle.phase = Phase::Won;
+            }
+        }
+        &quot;Guard&quot; =&gt; {
+            battle.guarding = true;
+            battle.report = &quot;You raise your arms.&quot;.into();
+        }
+        &quot;Eat honey&quot; =&gt; {
+            if bag.take(Item::Honey) {
+                hero.heal(10);
+                battle.report = &quot;You eat the honey and feel better.&quot;.into();
+            } else {
+                battle.phase = Phase::Choose;
+                battle.report = &quot;You have no honey.&quot;.into();
+            }
+        }
+        _ =&gt; {
+            if dice.roll(1, 2) == 1 {
+                battle.phase = Phase::Done;
+                battle.report = &quot;You get away.&quot;.into();
+            } else {
+                battle.report = &quot;You run, but it is faster.&quot;.into();
+            }
+        }
+    }
+}
+
+/// The enemy&#x27;s answer. The dusk moth warns you before its heavy blow.
+fn foe_turn(battle: &amp;mut Battle, hero: &amp;mut Hero, dice: &amp;mut Dice) {
+    let foe = battle.foe.stats();
+    battle.phase = Phase::Choose;
+    battle.turn += 1;
+    let beat = if battle.foe == Foe::DuskMoth {
+        battle.turn % 3
+    } else {
+        1
+    };
+    if beat == 2 {
+        battle.report = format!(&quot;{} spreads its wings wide.&quot;, foe.name);
+        return;
+    }
+    let mut hit = damage(foe.attack, hero.defense, dice.roll(-1, 1));
+    if beat == 0 {
+        hit *= 3;
+    }
+    if battle.guarding {
+        hit = guarded(hit);
+    }
+    hero.hp = (hero.hp - hit).max(0);
+    battle.report = format!(&quot;{} hits you for {hit}.&quot;, foe.name);
+    if hero.hp == 0 {
+        battle.phase = Phase::Lost;
+    }
+}</code></pre></figure>
+<p>A small moth attacks in every turn. The dusk moth follows a beat of three. It strikes, then spreads its wings, then strikes three times as hard. The spread wings are a <strong>telegraph</strong>, a sign that tells an attentive player what is coming. Without it, the heavy blow would be bad luck. With it, the blow is a question, and Guard is the answer.</p>
+<figure class="cmd file" id="bvBattle4"><figcaption><span>src/battle.rs, part 4 of 4</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn play(
+    mut commands: Commands,
+    keys: Res&lt;ButtonInput&lt;KeyCode&gt;&gt;,
+    mut battle: ResMut&lt;Battle&gt;,
+    mut hero: ResMut&lt;Hero&gt;,
+    mut bag: ResMut&lt;Bag&gt;,
+    mut dice: ResMut&lt;Dice&gt;,
+    mut next: ResMut&lt;NextState&lt;Screen&gt;&gt;,
+    player: Single&lt;(&amp;mut Cell, &amp;mut Transform), With&lt;Player&gt;&gt;,
+) {
+    if battle.phase == Phase::Choose {
+        ui::move_cursor(&amp;keys, &amp;mut battle.cursor, CHOICES.len());
+    }
+    if !ui::confirm(&amp;keys) {
+        return;
+    }
+    match battle.phase {
+        Phase::Choose =&gt; your_turn(&amp;mut battle, &amp;mut hero, &amp;mut bag, &amp;mut dice),
+        Phase::FoeActs =&gt; foe_turn(&amp;mut battle, &amp;mut hero, &amp;mut dice),
+        Phase::Won =&gt; {
+            commands.entity(battle.entity).despawn();
+            if battle.foe == Foe::DuskMoth {
+                bag.add(Item::Ember);
+            }
+            let xp = battle.foe.stats().xp;
+            battle.phase = Phase::Done;
+            battle.report = format!(&quot;It is over. You gain {xp} experience.&quot;);
+            if hero.learn(xp) {
+                battle.report += &amp;format!(&quot; You reach level {}!&quot;, hero.level);
+            }
+        }
+        Phase::Lost =&gt; {
+            let (mut cell, mut transform) = player.into_inner();
+            cell.0 = start();
+            *transform = place(start(), 2.0);
+            hero.hp = hero.max_hp;
+            battle.phase = Phase::Done;
+            battle.report = &quot;Everything goes dark. You wake up by the harbor.&quot;.into();
+        }
+        Phase::Done =&gt; next.set(Screen::Explore),
+    }
+}
+
+fn draw_battle(battle: Res&lt;Battle&gt;, mut text: Single&lt;&amp;mut Text, With&lt;BattleText&gt;&gt;) {
+    let menu = if battle.phase == Phase::Choose {
+        ui::list(&amp;CHOICES.map(String::from), battle.cursor)
+    } else {
+        &quot;Space: go on&quot;.into()
+    };
+    text.0 = format!(
+        &quot;{}   HP {}/{}\n{}\n\n{menu}&quot;,
+        battle.foe.stats().name,
+        battle.hp.max(0),
+        battle.foe.stats().hp,
+        battle.report
+    );
+}</code></pre></figure>
+<code>play</code> is the referee. It waits for Space and then lets the right side act, depending on the phase. When you win, the moth leaves the map for good. When you lose, you wake up by the harbor with your health restored and everything still in your bag. A defeat costs you a walk, which is enough to matter and not enough to make anyone stop.
+<h3 class="step" id="step-connect-battle"><span class="stepNo"></span>Connect the battles</h3><label class="stepDone"><input type="checkbox" data-step="connect-battle" aria-label="Done · Connect the battles"> Done</label>
+<figure class="cmd file" id="bvMods4"><figcaption><span>src/main.rs, below mod map;</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>mod battle;</code></pre></figure>
+<figure class="cmd file" id="bvPlug4"><figcaption><span>src/main.rs, below map::plugin,</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>            battle::plugin,</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Run the game. Follow the path east from the house and turn north at its first opening into the woods. Face the moth and press Space. After two small moths you should reach level 2, with 25 HP and an attack of 6.</p></div>
+<h3 class="step" id="step-play-through"><span class="stepNo"></span>Play it to the end</h3><label class="stepDone"><input type="checkbox" data-step="play-through" aria-label="Done · Play it to the end"> Done</label>
+<p>Play the whole story once without looking at the code. Talk to Oda, find the staff in the north and hold it from the bag. Win two fights, then go south and east to the clearing. Guard when the wings spread. Bring the ember back.</p>
+<div class="callout expect"><strong>Check</strong><p>The lantern lights up, and Oda has something new to say if you talk once more. If you got stuck anywhere, note where. That is your first report from a <a class="termLink" title="Glossary · Playtest" href="glossary-playtest.html">playtest</a>.</p></div>
+</section>
+<section id="change" data-name="Make it yours" data-group="Go further"><h2>Make it yours</h2>
+<p>You now have a working game, which is the best place to learn from. Change one thing, run it and see. These four changes grow in difficulty.</p>
+<h3 class="step" id="step-change-map"><span class="stepNo"></span>Change the map</h3><label class="stepDone"><input type="checkbox" data-step="change-map" aria-label="Done · Change the map"> Done</label>
+<p>Open <code>src/map.rs</code>. Turn a <code>#</code> into a <code>.</code> and a tree is gone. Put another <code>h</code> or <code>m</code> on a dot and a jar or a moth appears. Keep every line 24 letters long and keep the border closed. There must be exactly one <code>@</code>, one <code>O</code> and one <code>L</code>, because the code asks for a single one of each.</p>
+<h3 class="step" id="step-add-item"><span class="stepNo"></span>Add an item</h3><label class="stepDone"><input type="checkbox" data-step="add-item" aria-label="Done · Add an item"> Done</label>
+<p>Suppose you want a thick coat that makes you harder to hurt. Four files need a change.</p>
+<ol><li>In <code>items.rs</code>, add <code>Coat</code> to the enum <code>Item</code>. Then run <code>cargo build</code>. Rust lists every <code>match</code> that does not know the coat yet. Let its messages lead you.</li><li>Give it a name and a description. In <code>use_bag</code>, let it add 1 to <code>hero.defense</code> and take the coat out of the bag, so that it can be worn only once.</li><li>In <code>spawn_items</code>, add a line for the letter <code>c</code> with a tile number. Tile 13 will do until you have painted a coat.</li><li>In <code>map.rs</code>, put a <code>c</code> on the map.</li></ol>
+<details><summary><span>I am stuck on the line in use_bag. What does it look like?</span></summary><p>One version is <code>Item::Coat =&gt; { bag.take(Item::Coat); hero.defense += 1; "You put on the coat.".into() }</code>.</p></details>
+<h3 class="step" id="step-tune-battle"><span class="stepNo"></span>Tune the last battle</h3><label class="stepDone"><input type="checkbox" data-step="tune-battle" aria-label="Done · Tune the last battle"> Done</label>
+<p>Change the numbers of the dusk moth and play the fight three times for each change. Try 30 and 44 health. Then try an attack of 6 in place of 5, and notice how much a single point does. The <a href="creating-a-video-game.html#balance">balance laboratory</a> in the lesson plays the same battle 2,000 times and tells you how often you would win.</p>
+<h3 class="step" id="step-next-features"><span class="stepNo"></span>Choose what comes next</h3><label class="stepDone"><input type="checkbox" data-step="next-features" aria-label="Done · Choose what comes next"> Done</label>
+<p>Pick one at a time and finish it before the next.</p>
+<ul><li><strong>Sound.</strong> Add <code>"audio"</code> to the list of features in <code>Cargo.toml</code>, put an <code>.ogg</code> file in <code>assets</code> and spawn an <code>AudioPlayer</code>. The engine’s own <a href="https://github.com/bevyengine/bevy/tree/latest/examples/audio">audio examples</a> are short.</li><li><strong>A second person to talk to.</strong> Give the <code>Oda</code> component a field that says where the conversation starts, and rename it to <code>Speaker</code>.</li><li><strong>A second map.</strong> Mark everything that belongs to a map, remove it when you go through a door and draw the next one.</li><li><strong>Saving.</strong> Write your cell, the bag, the hero, the story and the list of defeated moths to a file, and read them back. The lesson explains <a href="creating-a-video-game.html#save">what belongs in a save file</a>.</li></ul>
+</section>
+<section id="share" data-name="Give it to a friend" data-group="Finish"><h2>Give it to a friend</h2>
+<h3 class="step" id="step-build-release"><span class="stepNo"></span>Build the finished version</h3><label class="stepDone"><input type="checkbox" data-step="build-release" aria-label="Done · Build the finished version"> Done</label>
+<figure class="cmd sh"><figcaption><span>In the low-lantern folder</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo build --release</code></pre></figure>
+<p>A release build takes longer to make and runs faster. The program is <code>target/release/low-lantern</code>, or <code>low-lantern.exe</code> on Windows.</p>
+<p>Make a new folder. Copy the program into it, and copy the <code>assets</code> folder beside it. The program looks for its pictures next to itself.</p>
+<div class="callout expect"><strong>Check</strong><p>Start the copy from the new folder by double-clicking it or from a terminal. You should see the same game with all its pictures. If everything is invisible, the <code>assets</code> folder is missing or in the wrong place.</p></div>
+<p>The program runs only on the kind of system it was built on. A friend with Windows needs a version built on Windows. Unsigned programs also make macOS and Windows show a warning, because neither can tell who wrote them. Bevy is free to use in any game, including one you sell. It comes under the MIT and Apache 2.0 licenses, which ask you to include their notice.</p>
+<h3 class="step" id="step-watch-friend"><span class="stepNo"></span>Watch somebody play</h3><label class="stepDone"><input type="checkbox" data-step="watch-friend" aria-label="Done · Watch somebody play"> Done</label>
+<p>Sit beside a person who has not seen the game. Tell them nothing about the controls. Write down where they stop, what they try first and what they say. Do not help for the first five minutes. The places where you want to speak are the places the game has to speak.</p>
+<h3 class="step" id="step-compare-project"><span class="stepNo"></span>Compare with the finished project</h3><label class="stepDone"><input type="checkbox" data-step="compare-project" aria-label="Done · Compare with the finished project"> Done</label>
+<p>If something does not work and you cannot find out why, download the whole project and compare the files. It contains the code from this page and the tiles as you painted them. Run it with <code>cargo run</code> in the unpacked folder.</p>
+<div class="lab pad"><h3>The whole project</h3><div class="run"><button type="button" class="primary" id="bvZip">Download low-lantern.zip</button></div><div class="valueBox" id="bvZipRead" role="status">Ten files, made in your browser from the code above.</div></div>
+</section>
+<section id="faults" data-name="When something goes wrong"><h2>When something goes wrong</h2>
+<p>Rust’s messages are long because they try to help. Read the first error only, fix it and build again. The later ones often vanish with it.</p>
+<div class="tableView" tabindex="0" role="region" aria-label="Common faults and what to do"><table><thead><tr><th>What you see</th><th>Likely reason</th><th>What to do</th></tr></thead><tbody><tr><td>The world is empty, and the terminal says “Path not found”</td><td>The picture is not where Bevy looks</td><td>Move it to <code>assets/tiles.png</code> and run <code>cargo run</code> from the <code>low-lantern</code> folder</td></tr><tr><td><code>unresolved import</code> or <code>file not found for module</code></td><td>A file is misnamed, or its <code>mod</code> line is missing</td><td>Compare the names in <code>src</code> with the <code>mod</code> lines in <code>main.rs</code></td></tr><tr><td>The build works, but nothing new happens</td><td>The plugin is not in the list</td><td>Add its line below <code>map::plugin,</code></td></tr><tr><td>You cannot move at all</td><td>Another screen is still open, or the window is not in front</td><td>Click the window and press B</td></tr><tr><td>A message about conflicting access and a crash at the start</td><td>One system reads and changes the same component in two queries</td><td>Add <code>Without&lt;…&gt;</code> to one of them, as <code>walk</code> does</td></tr><tr><td>The linker is not found</td><td>The build tools of your system are missing</td><td>Return to <a href="#step-install-rust">the first step of the setup</a></td></tr></tbody></table></div>
+<p>To undo everything, delete the <code>low-lantern</code> folder. Its <code>target</code> folder takes several gigabytes, and you can empty it at any time with <code>cargo clean</code>. The next build is then slow again. To remove Rust itself, run <code>rustup self uninstall</code>.</p>
+</section>
+<section id="sources" data-name="Sources and what was tested"><h2>Sources and what was tested</h2>
+<p>Bevy’s <a href="https://bevy.org/learn/quick-start/getting-started/setup/">setup guide</a> is the source for the installation steps and the build settings. The <a href="https://bevy.org/news/bevy-0-20/">announcement of Bevy 0.20</a> and the <a href="https://bevy.org/learn/migration-guides/0-19-to-0-20/">migration guide</a> say what changed from the version before. The <a href="https://github.com/bevyengine/bevy/tree/latest/examples">official examples</a> are the best place to look when you want to do something new. <a href="https://doc.rust-lang.org/book/">The Rust Programming Language</a> is a complete and free book on Rust.</p>
+<p>In December 2026, the code from this page was built with Rust 1.100.1 and Bevy 0.20.1 on Linux. It was compiled at the end of each of the five stages that make the game grow, and the five automatic tests passed. The release version was copied into a new folder with its pictures and played there from the harbor to the lit lantern, including a talk with Oda, all three kinds of item, a lost fight and the fight with the dusk moth. It ran in a virtual window without a graphics card. Nobody has tried it on macOS or Windows yet, and the steps for those systems follow the guides above. The copy in the page is a separate program in JavaScript that uses the same map, conversations, pictures and numbers.</p>
+<p>Low Lantern, Oda and the tiles were made for this page. You may use the code and the pictures in your own games.</p>
+</section>
+<aside class="fieldwork" id="extension"><h3>Extension challenge</h3><p>Add a pause state that still accepts a resume command.</p><p><b>Check your work</b> Pause during motion. Resume and check for a jump or a doubled entity.</p></aside></article><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="lead"><a href="pseudo-random-number-generation.html" data-stop="random"><small>Another path · Computers and Code</small><strong>Pseudo-Random Number Generation</strong><span>Fake a coin, interrogate four dice, mix a lottery box and scramble a counter. Then break a weak generator, look inside a secure one and make a drawing that everyone can check.</span><em>3 hr 15 min</em></a></li><li class="lead"><a href="introduction-to-rust.html" data-stop="rust"><small>Another path · Computers and Code</small><strong>Introduction to Rust</strong><span>Learn Rust from the first line to threads. Follow values as they move, argue with a borrow checker and build a tested command-line program.</span><em>2 hr 15 min</em></a></li><li class="near"><a href="perspective-in-art.html" data-stop="perspective"><small>Another branch · Depth and movement</small><strong>Perspective in Art</strong><span>Begin here to draw a room that looks deep, then make a ball bounce.</span><em>1 hr 5 min</em></a></li><li class="near"><a href="color-theory.html" data-stop="color"><small>Another branch · Color and symbols</small><strong>Color Theory</strong><span>Begin here to see why one gray looks like two, then design a flag.</span><em>1 hr 35 min</em></a></li></ul><p><a href="creating-a-video-game.html">← Back to Creating a Video Game</a><a href="paths.html#art-and-stories">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/make-a-video-game">Make a Video Game</a></div></nav><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-entity-component-system.html">Entity component system</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Entity_component_system" aria-label="Entity component system on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-compiler.html">Compiler</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Compiler" aria-label="Compiler on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-playtest.html">Playtest</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Playtest" aria-label="Playtest on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related pages"><div><strong>See also</strong><span><a href="advanced-rust.html">Advanced Rust</a><a href="introduction-to-rust.html">Introduction to Rust</a><a href="creating-a-video-game.html">Creating a Video Game</a><a href="pseudo-random-number-generation.html">Pseudo-Random Number Generation</a><a href="introduction-to-animation.html">Introduction to Animation</a><a href="programming-a-computer.html">Programming a Computer</a><a href="color-theory.html">Color Theory</a><a href="copyright.html">Copyright and The Public Domain</a><a href="make-a-neural-network-from-scratch-in-rust.html">Make a Neural Network from Scratch in Rust</a><a href="make-a-gui-with-iced-and-rust.html">Make a GUI with Iced and Rust</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a><a href="lessons.html#art">Art and design</a></span></div></nav><footer class="row"><a href="lessons.html#tutorials">All tutorials</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save tutorial</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-23T07:46:55Z">23 December 2026 at 07:46:55 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

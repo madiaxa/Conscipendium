@@ -1,0 +1,38 @@
+# axioms|Neighborhoods, closure and convergence|closure|Check the four closure axioms for a small example again|Describe a topology on functions by the nets that converge in it > functional#duals
+Which condition is one of Kuratowski’s|2|recall|1=Closure is believed to respect overlaps in the same way as unions.
+In an arbitrary topological space, which statement|2|explain|1=Sequences are believed to reach every point of a closure.|How many neighborhoods can a point have?
+Neighborhoods N(x) are given for|3|explain|The set N itself is taken for an open set.|Collect all points of which N is a neighborhood.
+The line has its usual topology. Match|1|apply|A set of separate points is believed to be its own closure in every case.
+On the whole numbers let c(A)|2|calculate|Closing twice is believed never to add points.
+Functions fₙ on [0, 1] are 1|3|explain|Every notion of convergence is believed to come from a topology.|Compare the whole sequence with its subsequences.
+# comparing|Finer and coarser topologies|compare|Send a sequence through the seven topologies again|Find the join of the cofinite topology and a topology of rays
+T is a strictly finer topology|2|explain|1=The identity is believed to be continuous toward the topology with more open sets.
+In the lower limit topology on ℝ|2|apply|1=The intervals [a, b) are believed to let sequences arrive from the left.
+In the cofinite topology on ℝ|2|apply|1=The limit of the usual topology is believed to be the only one.
+The sequence is 1, 1/2, 1/3|2|apply|The cocountable topology is believed to behave like the cofinite one.|Can you remove all terms and still have an open set?
+On the set {a, b, c}, the topology S|2|calculate|The union of two topologies is believed to be a topology already.
+Prove that no topology on a set|3|explain|The identity map is used in the direction in which it is not continuous.
+The balls of three norms on the plane|2|interpret|The size at which the diamond contains the square is chosen.
+# finite-spaces|Finite spaces and separation|finite|Draw arrows between three points again|Decide which finite spaces are connected by looking at their arrows
+A finite topological space is T₁|1|explain|1=A property of separate points is confused with being connected.
+A topology on {a, b, c, d}|2|calculate|The four single points are counted as open sets.|Which sets does no arrow leave?
+A finite space on {a, b, c}|2|calculate|The closure of a point is read along the arrows and not against them.
+Three points carry the arrows a → b|2|apply|The set {a} is believed to be open because it is where the arrows start.
+Four spaces are listed. Choose the one|2|judge|Closed points are believed to be enough for separate neighborhoods.
+# building|Topologies from maps, norms and graphs|constructions|Test the diagonal map with a box again|Describe convergence in a product of uncountably many lines
+Why is the map t ↦ (t, t, t|2|explain|1=The components are believed to be the reason.
+On which vector space do all norms|2|judge|1=All norms are believed to be equivalent in every vector space.
+Two real numbers are glued when|3|explain|The quotient is believed to inherit intervals from the line.|What does the preimage of an open set contain?
+For vectors v in ℝ³ let|2|calculate|The vector (1, 0, 0) is taken for the worst case.
+A linear graph consists of infinitely|3|judge|2=The graph is believed to have the topology of any drawing of it.
+A finite connected graph has 6|1|calculate|Every edge is counted as a generator.|How many edges does a tree with 6 corners have?
+# structures|Topology with algebra and logic|groups|Follow the powers of the two shifts again|Show that every open subgroup of a topological group is closed
+A topological group is T₀. Which|2|recall|1=Separation is confused with compactness.
+What does Hochster’s theorem say?|2|recall|1=Compactness alone is believed to be enough.
+On the whole numbers, a set is open|2|calculate|A large number is believed to be far from 0 in every topology.|Which factorial is the first multiple of 10?
+On the space of square-summable sequences|3|apply|Weak convergence to 0 is believed to make the lengths small.
+Let k be an infinite field|3|explain|The Zariski plane is believed to be a product because the plane is a product of sets.
+On the real line let U = (0, 1)|2|calculate|The law not-not-U = U is used, which holds only for complements of points.
+Let F(0) = [0, 1] and F(x)|2|apply|1=The two kinds of hemicontinuity are exchanged.
+The vector x = (1, 0, 0, 0, …)|2|calculate|The length of the vector is believed to shrink.
+A classmate says: “The line and|2|judge|Equal invariants are believed to prove that spaces are homeomorphic.

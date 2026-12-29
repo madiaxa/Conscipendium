@@ -1,0 +1,31 @@
+# purpose|Purpose and parts of a design document|purpose|Take the example document apart again|Decide for a real project whether a document is worth its hours > designdoc#purpose
+What does a design document explain|1|recall|1=The design is confused with a manual for users.
+A document costs 5 hours. The chance|2|calculate|1=The full cost of a repair is counted as saved.|Multiply the chance, the share that review catches and the cost of the repair.
+A paragraph of the design serves|2|judge|3=A longer text is believed to mend a missing reason.
+Which document should contain the|2|apply|The reasons for the project are confused with the reasons for the solution.
+Without a design document, a project|3|calculate|The hours for writing are not subtracted.|Work out the expected loss without a document first.
+# goals|Goals and requirements|goals|Turn one vague wish into a goal again|Find the hidden non-goals of a project you know > designdoc#transfer
+Which of these is a non-goal?|2|apply|1=A requirement with the word not is taken for a non-goal.
+Which goal can be checked?|1|judge|3=A strong word is taken for a measure.
+A test failed. Trace it back to|1|interpret|Every property of a finished product is believed to come from a need.
+A design says: “The app should|3|design|A number is added, but the conditions of the measurement are left open.
+A town wants a system for lending|2|judge|A choice of a solution is taken for a requirement.
+# views|Views, numbers and consistency|views|Trace the reservation through the four views again|Check the numbers in a document that somebody else has written > designdoc#numbers
+Two people will build two parts|2|apply|1=Agreement on the appearance is believed to come first.
+Which view shows who and what surrounds|1|recall|1=The outside of the system is confused with what it stores.
+Two people reserve the last seat|3|design|1=More speed is believed to remove the gap between looking and saving.
+A site has 1,000 members who each|1|calculate|2=One order a month is counted for each member.
+A site has 500 members. Each looks|1|calculate|The visits are multiplied by the days of a year and not by the weeks.
+Match each view with the question|1|recall|The parts of a system are confused with the order of events.
+A design allows for 500 new photographs|2|calculate|Megabytes and gigabytes are not converted, or a year is forgotten.
+A site expects 57,600 requests|3|calculate|The average over the day is believed to be enough for the busiest moment.|Eight hours have 28,800 seconds.
+These four sentences come from|3|interpret|Each sentence is checked alone and not against the others.
+# decisions|Alternatives, review and change|alternatives|Judge the comparison of the options again|Write a short decision record for a choice you made this year > designdoc#life
+Every advantage is on the side|2|judge|3=The choice is believed to be free of any price.
+Which comment helps an author most?|1|judge|2=Agreement is taken for help.
+A recorded decision is reversed.|2|apply|2=The history is rewritten to fit the new choice.
+Put the life of a design in a sensible|1|recall|The review is placed after the building.
+The document must choose a way|1|interpret|Only one of the two conditions is checked.
+Two options are rated from 1 to|2|calculate|The points are added without their weights.
+Match each part of a decision record|2|recall|Only the result is recorded, without the reasons.
+You have drafted a design for the|2|judge|Reviewers are chosen because they agree with the author.

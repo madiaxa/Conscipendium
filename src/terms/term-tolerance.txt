@@ -1,0 +1,12 @@
+# idea|Nothing is exactly 20 millimeters
+Order a hundred steel pins with a diameter of 20 mm and measure them carefully. You will find 19.98, 20.03, 20.01, and never exactly 20. No machine can do better than <em>nearly</em>. So a drawing must also say how far a part may be off. This permitted range is the <strong>tolerance</strong>, for example 20 ± 0.1 mm.
+Tolerances make exchangeable parts possible. If every pin and every hole stays within its range, any pin fits any hole, even if they come from different continents. Before this idea, workers had to file each part to fit its partner.
+How narrow should the range be? As wide as the task allows. Each step toward greater precision costs more, and a garden chair does not need the precision of a turbine.
+# example|A worked example
+A shaft is drawn as 20 mm with a tolerance of ± 0.1, so 19.9 to 20.1 pass. The hole is 20.3 ± 0.1. The tightest pair leaves 20.2 − 20.1 = 0.1 mm, and the loosest leaves 20.4 − 19.9 = 0.5. Every pair fits.
+# try|Will every pin fit?
+Predict how large the smallest gap is when both parts lie at the worst end of their range.
+LAB
+# check|A distinction to remember
+A tighter tolerance is not simply better. It costs more to make and to measure. Choose it from what the part has to do. When parts are stacked, their variations add up, so check the whole stack.
+? Ten plates of 5 ± 0.1 mm are stacked. How thick can the stack be?|Between 49 and 51 mm in the worst case. If the errors are independent, most stacks will lie much closer to 50, because thick and thin plates partly balance.

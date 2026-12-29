@@ -1,0 +1,15 @@
+# Routing under a load ceiling
+## Replacing a comparison at unequal loads
+A peak of 5.61 and a peak of 5.77 can give different delays. The two numbers also summarize the busiest expert averaged over batches. Neither guarantees that an individual batch fits. The original “fourteen of fifteen” comparison lacks a specified common operating point. Use a constraint that all methods must meet, then ask which one sacrifices the least score.
+## A retrospective split of the ten runs
+Define load as the busiest count divided by 16 in each batch. Average that ratio over batches and then seeds. On seeds 0–4 keep settings with mean load at most six, then minimize raw score lost within each family. Freeze those choices. Evaluate on 5–9. The archive had already been seen, so this split checks sensitivity and cannot supply independent confirmation.
+|Family and setting         Mean peak ± SD      Raw score lost ± SD
+|Sign, 0.1                    5.68 ± 0.32         0.599 ± 0.061
+|Proportional, 0.01           5.74 ± 0.29         0.265 ± 0.059
+|Fatigue, 0.2 and 0.8         5.59 ± 0.41         0.082 ± 0.016
+## What the fading term buys
+Write d for load divided by its target minus one, and b for the additive score correction. Substitute the update of f into b = −β(16f − 1). This gives b′ = λb − β(1 − λ)d. The comparison to proportional bias now has a direct interpretation. Its update is b′ = b − ud. A matched update size for the chosen fatigue setting is u = 0.04. That value is absent from the original grid.
+A historical load error contributes only 0.8²⁰, about 1.15%, of its previous correction after one topic. A proportional correction has no such decay on its own, though later errors can cancel it. The simulated schedule makes this distinction especially consequential.
+## Status and next test
+Tested for the proxy. The controller with decay gave up less raw score under this ceiling. Fatigue had fifteen chances to fit the ceiling, each alternative five. Give each the same search budget, include the matched gain, vary topic duration and report actual task loss and the 99th percentile of batch time. A worse task loss at equal delay would defeat the practical claim.
+~Run python3 -B optnet_review.py. The archive keys for peak and loss reproduce these means and sample standard deviations from optnet-fatigue.json. No new model was trained.

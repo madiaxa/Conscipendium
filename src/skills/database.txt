@@ -1,0 +1,52 @@
+# modeling|Tables and design|design|Split the long sheet into tables again|Design the tables for a clinic > database#design
+One sheet lists every loan of a|1|explain|3=Two people with one name are believed to be the main problem.
+What does a foreign key do?|1|recall|2=A key is confused with an order of the rows.
+Students take many courses, and|2|design|1=Several values are packed into one column.
+Why should an order store the price|2|design|3=The price in the product table is believed to be enough as long as the product exists.
+Match each term with its meaning.|1|recall|Primary and foreign keys are exchanged.
+Each row of this table is one order,|2|interpret|A repeated customer number is taken for the fault, although it is a proper reference.
+A music school stores teachers,|3|design|One table is made for everything, or lists are stored in a column.
+# queries|Queries in SQL|ask|Write the queries for the library again|Answer a question that needs three tables > database#ask
+What does UPDATE members SET town|1|interpret|2=The database is believed to refuse a change without a condition.
+In SQL, `SELECT name FROM members|1|recall|The condition is written with the word IF.
+Choose the row that this query|1|interpret|Only one of the two conditions is checked.
+There are 3 members. Ann has 2|2|calculate|A member without loans is believed to appear in both results.|Count the loans for each member, and then ask what happens to the member without any.
+A table of loans has the rows (Ann,|2|calculate|The number of rows is given and not the number of groups.
+This SQL query should list the|3|interpret|The condition on groups is believed to belong in WHERE.
+Five members live in Dale, three|3|interpret|A missing value is believed to count as different from every town.|Ask what the database knows about a member whose town is NULL.
+In which logical order does SQL|2|recall|The query is believed to be carried out in the order in which it is written.
+# indexes|Indexes|index|Search with and without the index again|Choose indexes for a slow page > database#index
+A table grows from one thousand|2|explain|1=The work is believed to grow in step with the table.
+An index halves the remaining rows|2|calculate|Half of the rows is believed to be the largest number of steps.
+Each page of a B-tree index points|2|calculate|The number of rows in one page is taken for the number of pages.|Each level multiplies the reach by the number of entries in a page.
+A B-tree index covers the columns|3|apply|An index over two columns is believed to help with either of them alone.|Think of a telephone book, which is sorted by family name and then by first name.
+Does an index on the column help|2|judge|An index is believed to cost nothing.
+# transactions|Transactions and copies|promise|Interrupt the transfer again|Find out what two transactions may see of each other > database#promise
+The power fails after the first|1|apply|1=The finished part of a transaction is believed to survive.
+Two visitors book the last seat|3|design|1=A second look is believed to close the gap.
+There are 3 copies, and each write|2|calculate|3=Every copy is believed to have to answer.
+Move $50 from one account to another|1|recall|The commit is placed between the two changes.
+Match each promise of a transaction|1|recall|Isolation and consistency are exchanged.
+An account holds 100. Two programs|3|calculate|The two amounts are believed to add up in every case.|Each program writes the sum of what it has read and its own amount.
+A store keeps 5 copies of each|2|calculate|Half of the copies is believed to be enough.|The copies written and the copies read must overlap in at least one.
+# kinds|Kinds of databases|choose|Match the four shops with a database again|Defend a choice against a colleague who prefers another > database#choose
+Which question suits a key–value|2|apply|2=A question about connections is given to a store that knows only keys.
+A new shop needs accounts, orders|2|judge|1=The kind of database is chosen for its name and not for its promises.
+Where should a website keep the|2|design|1=Files are kept where they disappear with the server.
+Match each task with the kind of|2|apply|Every kind of data is believed to fit one kind of database.
+# security|Passwords and access|inject|Break into the unprotected form again|Review the login of a small website > database#session
+What does a salt add to a stored|2|explain|1=A salt is believed to make the hash reversible.
+What is the reliable defense against|2|judge|2=A check in the browser is believed to bind an attacker.
+A member changes the number at|2|interpret|3=Encryption on the way is believed to settle who may see what.
+What may a website store about|1|judge|Encryption with a key beside it is believed to be as safe as a hash.
+A login page builds its queries|2|interpret|The line that runs the query is chosen and not the line that builds it.
+A member signs in to a website|2|recall|The password is believed to be decrypted and compared.
+A program builds the command `SELECT|3|interpret|The input is believed to be harmless because it stands inside quotation marks.
+# running|Running a website|balance|Take one server away in the experiment again|Write a plan for the day on which the database is lost > database#fail
+A backup lies in another drive|2|judge|1=One failed drive is believed to be the largest danger.
+Why should a web server keep nothing|2|design|3=The database is believed to become unnecessary.
+A site needs a web server and a|2|calculate|1=The parts are believed to be as reliable as one of them.
+Two servers each work 90% of the|2|calculate|The chances of failure are added and not multiplied.
+A site receives 2,000 requests|2|calculate|The share of hits is taken for the share that reaches the database.
+A shop makes a full backup every|2|calculate|The time for restoring is confused with the data that is lost.
+A service promises to be available|2|calculate|99.9% is believed to mean almost no interruption.

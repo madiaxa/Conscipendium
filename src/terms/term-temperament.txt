@@ -1,0 +1,13 @@
+# idea|Sharing out a small mistake
+Tune a piano by pure fifths. Start at C and go up: G, D, A and on. After twelve fifths you arrive at C again, seven octaves higher. At least you should. Twelve pure fifths overshoot the seven octaves by about a quarter of a semitone. The circle does not close.
+Somebody has to swallow this difference. You could leave eleven fifths pure and squeeze the whole error into the last one. That one howls so badly that it was called the <em>wolf</em>. Or you spread the error. A plan for making pure intervals slightly impure, so that a fixed set of notes can serve many keys, is a <strong>temperament</strong>.
+<em>Equal temperament</em> gives each of the twelve fifths the same small share. All keys then sound alike, and none is quite pure. Older temperaments favored the common keys, so that each key had a color of its own.
+# example|A worked example
+Twelve pure fifths, each a ratio of 3/2, go a little past seven octaves, by a factor of about 1.0136. Equal temperament makes each fifth slightly narrow, about 1.4983 in place of 1.5, and the circle closes exactly.
+# try|Close the circle
+Choose how much each fifth gives up. Predict which value closes the circle.
+LAB
+A cent is a hundredth of a semitone. The gap is drawn eight times too large.
+# check|A distinction to remember
+Nothing is free. In the familiar twelve-note system, fifths are nearly pure, while major thirds are noticeably wide. Another temperament makes other compromises. In psychology, the same word means a person’s inborn tendencies.
+? Bach wrote <em>The Well-Tempered Clavier</em> with pieces in all 24 keys. Does the title prove that he used equal temperament?|No. <em>Well tempered</em> means that all keys are usable. Many unequal temperaments of his time allowed this, and which one he had in mind is still disputed.

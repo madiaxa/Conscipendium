@@ -1,0 +1,13 @@
+# idea|An operation that deserves to be called a quantity
+In quantum physics, a state is described by a wave, and a measurable quantity by an operation on waves. Momentum, for example, takes the slope of the wave. The operation decides which values a measurement can give.
+Such values must be real numbers. An operation that guarantees real averages is called <em>symmetric</em>. For small tables of numbers this is enough. For operations on waves it is not, because one also has to say on which waves the operation may act, for example what a wave does at a wall.
+If you allow too few waves, the list of possible values is not fixed. If you allow too many, averages stop being real. An operator that has exactly the right set of waves is <strong>self-adjoint</strong>. Then its possible values are real, and every state gets a clear probability for each of them.
+# example|A worked example
+Take momentum on a line of length L. Suppose that each wave must return at the right end to the value it had at the left end. The allowed waves then fit in a whole number of times, and the momenta are 0, ±h/L, ±2h/L and so on. Here h is Planck’s constant.
+Now demand instead that the wave returns with the opposite sign. The momenta are ±h/2L, ±3h/2L and so on. This is a different quantity, given by the same formula.
+# try|Join the two ends
+The wave below must arrive at the right end turned by the angle you choose. Predict what happens to the list of momenta after half a turn and after a full one.
+LAB
+# check|A distinction to remember
+Symmetric and self-adjoint are not the same. Many books call both of them Hermitian. Every self-adjoint operator is symmetric. A symmetric one may still need a boundary condition before it describes a measurement.
+? Someone gives you only the formula for momentum on an interval, with no word about the ends. Can you list the possible results?|No. The list depends on how the wave at one end is tied to the wave at the other. Different choices give different lists.

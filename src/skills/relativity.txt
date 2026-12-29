@@ -1,0 +1,36 @@
+# dilation|Time dilation and length contraction|clocks|Watch the light clock on the train again|Measure the slowing of clocks in satellites > timekeeping
+Muons at rest live 2.2 microseconds|1|calculate|2=The factor is applied in the wrong direction, so that moving clocks run fast.
+A clock and a rod of 1 m, which|1|calculate|The square of v/c is forgotten under the root.
+A muon is created 10 km above|2|explain|The muon is believed to notice that its own clock runs slow.
+A spaceship flies straight|3|calculate|Only time dilation is used, which gives 4 pulses per second.|Each pulse has a shorter way than the one before. Combine this with the slow clock.
+# lorentz|The Lorentz transformation|lorentz|Transform the two flashes on the train again|Combine boosts and rotations > relativity#groups
+Two flashes happen at the same|1|explain|1=Simultaneous events are believed to be simultaneous for everybody.
+A spaceship moves away from|1|recall|1=Velocities are believed to add as they do for trains.
+The diagram shows place to|2|design|Lines of equal time are believed to stay horizontal for a moving observer.
+A spaceship leaves the Earth|1|calculate|The speeds are simply added, which would give c.
+For an observer an event happens|2|calculate|The time is only divided by γ and the term vx/c² is left out.
+# interval|The spacetime interval|interval|Compare the path of the traveling twin with the straight one again|Use the interval to restrict quantum fields > quantumfields#causality
+Two events are separated by|2|explain|1=Events that are far apart are believed to be connected in a fixed order.
+Twins part and meet again.|2|explain|3=The situation of the twins is believed to be symmetric.
+For one observer, event A happens|1|calculate|Time and distance are compared without a common unit.
+A star is 8 light-years away.|2|calculate|The traveler’s time is divided by γ twice, or γ is applied to the time on the Earth.
+Suppose a signal could travel|3|explain|The problem is believed to be only that nobody can build such an engine.
+# energy|Energy, momentum and mass|energy|Go through the triangle of energy, momentum and mass again|Find an equation of waves with the same relation > dirac
+What is the relation between|1|recall|2=The formula for small speeds is believed to be exact.
+Which statement about a particle|1|explain|1=Without mass there seems to be no momentum.
+A particle has the energy 5|2|calculate|Energy, momentum and mass are subtracted without being squared.
+Which quantities have the same|2|apply|Everything that is conserved is believed to be the same for all observers.
+An electron has the rest energy|2|calculate|The kinetic energy is taken for the total energy, which gives γ = 1.
+# collisions|Relativistic collisions|collisions|Compare a fixed target with two beams again|Calculate how often a collision happens > feynman
+A proton beam hits protons at rest. For|2|explain|1=All of the beam energy is believed to be available for new particles.
+Why can a single photon in|2|explain|2=Energy alone is believed to decide, and not momentum as well.
+A photon beam of 4 GeV can|2|calculate|Only the beam energy is compared, which is the same for every target.
+Two photons of 3.0 GeV each|2|calculate|The mass of a system is believed to be the sum of the masses, which is 0.|Add the energies, add the momenta as vectors, and then use the relation for the mass.
+A proton beam hits protons at rest. An|3|calculate|Twice the proton mass, 1.88 GeV, is believed to be enough, because two particles are new.|Write the invariant square before and after. At the threshold the products are at rest relative to each other.
+A charged pion at rest, with|3|calculate|The energy set free, 33.9 MeV, is split into equal halves.
+# symmetry|Fields and the Lorentz group|tensorfield|Move past a charge and compare the two fields again|Study the groups behind the symmetry > liegroups
+An observer finds a purely|2|recall|1=The energy density is believed to be the same for all observers.
+What do two Lorentz boosts|2|recall|1=Boosts are believed to form a closed set of their own, like shifts.
+How many independent spin states|2|recall|1=The rule 2s + 1 is applied to particles without mass as well.
+At a point the electric field|2|calculate|The fields are added like the sides of a right triangle, which gives 5.8.
+A large charged plate at rest|2|calculate|The electric field is believed to be the same for all observers because charge is.|What happens to the area over which the charge is spread?

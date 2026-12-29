@@ -1,0 +1,40 @@
+# systems|Boundaries, levels and niches|levels|Draw the boundary of the lake again|Predict where a fish finds a refuge > ecology#niche
+A leaf falls into a pond.|2|apply|1=The leaf is believed to be an import in any case.
+A fish needs both oxygen and|2|apply|1=The two regions are added and not overlapped.
+To which level does the question|1|apply|Community and ecosystem are used as two words for the same thing.
+Is this the fundamental or the|2|apply|An animal is believed to live everywhere it could survive.
+The lake is warm at the|2|design|Only one of the two limits is respected.
+# growth|Population growth and life tables|growth|Predict next year’s numbers again|Find out how a life table shows a decline > ecology#lives
+A colony grows by a fixed|1|explain|1=A growing number is believed to need a growing rate.
+Which stock maximizes logistic production at|1|calculate|1=The largest production is expected at the largest stock.
+Starting with 80 animals, add 20|1|calculate|Arrivals and departures are forgotten.
+Half the newborn females reach their|2|calculate|The survival up to the breeding season is left out.
+A colony of 200 birds grows|1|calculate|10% of the first number is added three times, which gives 260.
+A population follows logistic growth with|2|calculate|The growth is believed to increase with the size without end.
+Complete the life table of a|2|calculate|The daughters are added without the share that is still alive.
+# use|Harvest and counting|harvest|Fish the same lake two ways again|Judge a count when the animals become shy > ecology#measure
+What makes a constant quota particularly|2|judge|1=A constant quota is believed to adapt to the stock.
+In a mark–recapture study, marked animals|3|interpret|1=Fewer recaptures are believed to mean fewer animals.
+A fish stock has a carrying|2|calculate|The growth rate is multiplied by the full carrying capacity.
+Biologists mark 60 perch and release|1|calculate|The catches are added and not compared.|What share of the second catch is marked?
+You want to know how many|3|design|A sample at an easy place is believed to represent the whole area.
+# interactions|Competition, predators and partners|competition|Test each species as the newcomer again|Follow an effect through three levels of a web > ecology#webs
+In a Lotka–Volterra model of two|3|interpret|1=Growth from rarity is confused with exclusion.
+Why can lynx numbers keep rising|2|explain|2=The two peaks are expected at the same time.
+Trout eat grazers directly. What first|2|apply|3=Trout are believed to change their food.
+Match each pair with its kind|1|recall|Every close relationship is believed to help both sides.
+A plant gives sugar to a|3|explain|1=A mutualism is believed to help both partners under all conditions.
+Hares and lynx follow each other|1|explain|Predators are believed to peak first and cause the peak of the prey.
+# flows|Energy and nutrients|energy|Change the efficiency of the three transfers again|Follow the nutrients that make a lake green > ecology#cycles
+What can lower oxygen after an|2|explain|2=Dead algae are believed to be of no further use to any living thing.
+After two 10% transfers from 700|1|calculate|10% is subtracted at each step and not kept.
+Follow an oxygen loss after an|2|explain|The algae are believed to use up the oxygen while they grow.
+A field yields 2,000 units of|1|calculate|The efficiency is taken for the share that is lost.
+Algae take up carbon, nitrogen and|2|interpret|The element that is present in the smaller amount is always believed to be the limiting one, without the ratio of the need.
+Does it flow through an ecosystem|1|recall|Energy is believed to be recycled like matter.
+# change|Disturbance and islands|change|Compare resistance and recovery again|Connect a broken landscape > ecology#islands
+Which meadow shows greater resistance to|2|interpret|1=A quick recovery is confused with a small loss.
+With colonization rate 0.8 and extinction|2|calculate|The ratio is given without being subtracted from one.
+Does this measure resistance or recovery?|2|interpret|A stable ecosystem is believed never to change.
+In a landscape with colonization rate|3|calculate|The species is believed to survive until the last patch is gone.
+A protected area can be one|3|judge|One large area is believed to be better for every species.

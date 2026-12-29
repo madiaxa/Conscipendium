@@ -1,0 +1,12 @@
+# idea|A lamp with two switches
+In a workshop, a saw starts only if you press a button with each hand. In a house, a bell rings if somebody presses the button at the front door or the one at the back. Both devices make a small decision. The saw asks for one <em>and</em> the other. The bell asks for one <em>or</em> the other.
+In a computer, such decisions are made by tiny circuits of transistors. A low voltage at an input means 0 and a high one means 1. The output is 0 or 1 as well, and follows a fixed rule. The circuit is a <strong>logic gate</strong>. AND gives 1 if both inputs are 1. OR gives 1 if at least one is. XOR gives 1 if exactly one is. NOT has a single input and gives the opposite. NAND is AND followed by NOT.
+Gates can be joined, with the output of one leading to the input of the next. Everything that a processor calculates is done by such chains.
+# example|A worked example
+Two gates add two single digits in binary. XOR gives the sum digit and AND the carry. For 1 + 1, XOR gives 0 and AND gives 1. Read together that is 10, which is two in binary.
+# try|Six rules, two inputs
+Set both inputs to 1. Predict which of the rules give 0. Then try each.
+LAB
+# check|A distinction to remember
+In everyday speech, “tea or coffee” usually means one of the two. The OR of a gate also gives 1 when both are 1. The everyday meaning is XOR. The word gate has a second use too: inside a transistor, it is the contact that controls the current.
+? You have only NAND gates. How do you make a NOT?|Lead the same signal to both inputs. For 0, NAND of 0 and 0 gives 1. For 1, NAND of 1 and 1 gives 0. From NAND alone you can build every other gate.

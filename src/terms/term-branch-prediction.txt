@@ -1,0 +1,13 @@
+# idea|A driver who does not wait for directions
+A driver comes to a fork every morning, and the passenger needs a moment to find the map. On most days the way led to the left. So the driver turns left at once and corrects the mistake on the rare day when it was wrong. Stopping at the fork each time would take longer.
+A processor meets forks as well. A program says, “if this number is zero, continue over there.” The test takes a few cycles, but the next instruction has to be fetched now. The processor guesses the outcome from what the same fork did before and begins to work on that path. This is <strong>branch prediction</strong>.
+The work is provisional. If the guess was right, no time was lost. If it was wrong, the results are dropped and the other path begins. The answer of the program is the same either way. Only the time differs.
+# example|A worked example
+Every fifth instruction is a fork, and a wrong guess costs 15 cycles. If 10% of the guesses are wrong, an average instruction takes 0.2 × 0.1 × 15 = 0.3 cycles longer. At 2% it is only 0.06.
+# try|Guess the next outcome
+A simple rule says: do the same as last time. Predict how often it is right for a loop that goes around four times and then ends, again and again.
+LAB
+The two-bit counter needs two surprises in a row before it changes its mind.
+# check|A distinction to remember
+A prediction concerns the path, not the value of a calculation. And it is not a risk for the result, since nothing becomes final before the guess has been checked.
+? A test asks whether random numbers are odd. A loop asks whether it has reached its end after 1,000 rounds. Which fork is easy to predict?|The loop. It gives the same outcome 999 times and surprises once. The random test has no pattern, so no method does better than one half.

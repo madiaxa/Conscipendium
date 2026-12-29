@@ -1,0 +1,27 @@
+# duty|Duty|duty|Sort the visitors on land again|Argue both views of the unforeseeable plaintiff
+A host invites a friend to dinner. The host knows that a floorboard in the dark hall is broken and says nothing. The friend is hurt. What did the traditional common law require of the host?|2|apply|1=A social guest is treated as an invitee because he was invited.
+A stranger finds an injured climber, carries him halfway to safety and leaves him on a cliff that nobody visits. Why may the stranger be liable?|2|judge|1=The law is believed to demand rescue in general.
+Which defendants had an affirmative duty to help?|2|interpret|Being able to help is believed to create the duty.
+# breach|Breach|breach|Weigh the railing with other numbers|Find which special standard a problem calls for
+An accident has a 5 percent chance each year and would cause a loss of $40,000. Under Judge Hand’s comparison, leaving out a precaution that would prevent it looks careless if the precaution costs less than $[[#2000]] a year.|2|calculate|The size of the loss is compared with the cost without counting its probability.
+A twelve-year-old drives a motorboat into a swimmer. What standard of care applies in most states?|2|apply|1=The child’s standard is applied to every activity of a child.
+All dentists in a town reuse a tool without boiling it. A patient is infected. Why does the custom not decide the case?|2|judge|1=Common practice is believed to be a complete defense.
+A statute requires drivers to dim their headlights for oncoming cars. A driver who failed to dim them runs into a parked car that he did not notice. Why is negligence per se a poor argument?|3|judge|3=Every violation is believed to prove breach, or none is.
+A patient wakes after stomach surgery with a new burn on the shoulder. Nobody can say how it happened. Which doctrine helps the patient reach the jury?|2|apply|2=Two doctrines about proving breach are confused.
+# cause|Cause in fact|cause|Apply the but-for test to three stories|Recognize when the but-for test has to be replaced
+The question “Would the harm have happened without the defendant’s carelessness?” is called the [[but-for;but for]] test.|1|recall|The test is confused with foreseeability.
+Two polluters each release enough poison to kill all the fish in a pond. Which test allows the owner to recover from both?|2|apply|1=The but-for test is used although each cause was enough alone.
+Two drivers carelessly throw bottles from two cars. One bottle hits a cyclist, and nobody knows whose. What does the rule of Summers v. Tice do?|2|judge|1=The plaintiff is believed always to carry the burden on cause.
+# scope|Proximate cause|proximate|Follow the chain of events again|Argue whether an intervening act is superseding
+A careless driver bumps a man lightly. The man has brittle bones, and his hip shatters. How much of the injury must the driver pay for?|2|apply|3=The amount of harm is believed to need foreseeability.
+A building company leaves a deep pit beside a sidewalk without a fence. A stranger pushes a pedestrian into it in an argument. What is the company’s best argument against liability?|3|judge|1=Lack of foreseeability is confused with lack of cause in fact.
+# shared|Harm and shared liability|harm|Divide the loss in the bicycle case again|Trace the loss when one wrongdoer cannot pay > negligence#transfer
+A plaintiff without fault loses $90,000. Defendant A bears 70 percent of the fault and B 30 percent. Both are jointly and severally liable, and A has no money. The plaintiff can collect $[[#90000]] from B.|2|calculate|Joint and several liability is confused with paying only one’s own share.
+A driver runs a red light and misses a pedestrian by an inch. The pedestrian is unhurt. Why is there no claim for negligence?|1|explain|1=A dangerous act is believed to be enough.
+# vicarious|Liability for others|others|Separate detour and frolic again|Find a direct claim beside a vicarious one
+Sort the acts by whether the employer is usually vicariously liable.|2|apply|An employer is believed to answer for everything an employee does.
+A shop hires an independent company to repair its escalator. The company does it badly, and a customer is hurt. Why may the shop be liable although it was careful?|3|judge|1=The line between contractors and employees is believed to disappear.
+# defenses|The plaintiff’s own fault|defenses|Move the share of fault to 49, 50 and 51 percent|Work out one loss under every system > negligence#transfer
+A plaintiff loses $80,000 and is 60 percent at fault. In a pure comparative negligence state she recovers $[[#32000]].|2|calculate|The pure system is believed to bar a plaintiff who is mostly at fault, or the award is reduced by the wrong share.
+A plaintiff is 50 percent at fault. In which system does she recover nothing even though the defendant is equally at fault?|2|judge|1=The two versions of the modified rule are confused.
+A beginner takes a skiing lesson. The instructor leads the group onto an icy expert slope that a sign had closed. She sees the sign, follows him and breaks a leg. Discuss assumption of risk for the ski school.|3|design|Joining a sport is believed to accept every danger that anyone creates.

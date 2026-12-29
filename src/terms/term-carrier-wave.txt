@@ -1,0 +1,11 @@
+# idea|A horse for the rider
+Your voice moves the air a few hundred to a few thousand times a second. An antenna for such slow waves would have to be many kilometers long, and two speakers in one town would drown each other out. Radio solves both problems at once. It uses a fast, regular wave that an antenna of ordinary size can send, and lets the voice shape it. That fast wave is the <strong>carrier wave</strong>.
+On its own the carrier is a plain hum with no message. To load a message onto it, you change one of its features in step with the voice. Changing the height gives AM, for <em>amplitude modulation</em>. Changing the frequency slightly gives FM, for <em>frequency modulation</em>. The receiver removes the carrier and keeps the changes. Each station has a carrier frequency of its own, so you can choose one by tuning.
+# example|A worked example
+An AM station announces 1,000 kHz. Its wave goes up and down a million times a second. The voice changes the height of these waves a few hundred or thousand times a second.
+# try|Load a tone onto the carrier
+The picture slows the waves down so that you can see them. Predict what the wave looks like when the message is silent.
+LAB
+# check|A distinction to remember
+The carrier by itself says nothing except that the transmitter is on. The information is in the changes.
+? Why does an electrical storm disturb AM radio more than FM?|Lightning adds sudden bursts, which change the height of the received wave. An AM receiver reads its message from the height, so it plays the bursts as crackling. An FM receiver ignores the height.

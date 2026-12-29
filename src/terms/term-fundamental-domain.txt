@@ -1,0 +1,12 @@
+# idea|The smallest sample that tells everything
+To copy a wallpaper you do not need the whole wall. One block is enough, since shifting it produces the rest. Look more closely, and the block itself may repeat something. If its right half is the mirror image of its left half, then half a block will do. Go on until nothing in your piece can be obtained from another part of it.
+What remains is a <strong>fundamental domain</strong>. Every place in the endless pattern matches exactly one place in it, except along its edges, where two copies meet. The more symmetries a pattern has, the smaller the domain is compared with the repeating block.
+The shape is not unique. You can cut a dent into one side if you add the same piece where the symmetry carries it. The area, however, is always the same. M. C. Escher used this freedom to turn plain tiles into lizards and birds.
+# example|A worked example
+In a wallpaper with mirrors, half of a motif may be enough. The mirrors supply the rest.
+# try|Cut the block down
+The pattern repeats by shifts of one square. Add further symmetries and predict the share of the square that you still need.
+LAB
+# check|A distinction to remember
+Copies of the domain under all symmetries must cover everything and overlap only along borders.
+? A chessboard pattern goes on forever. What is a fundamental domain if you allow only shifts?|One white and one black square together, for example side by side. A single square is not enough, since shifts never turn white into black.

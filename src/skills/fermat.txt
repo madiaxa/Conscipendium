@@ -1,0 +1,25 @@
+# statement|The statement and its reductions|reduction|Reduce a few exponents by hand again|Reduce a similar equation such as xⁿ + yⁿ = 2zⁿ
+Which restriction makes Fermat’s Last Theorem|1|recall|1=The reduction to prime exponents is taken for part of the statement.
+In Fermat’s theorem, why would a|2|explain|1=The bases are divided and not raised to a power.
+Why does Fermat’s theorem require a|2|explain|1=Four is treated like a prime exponent.
+To reduce a hypothetical Fermat solution|1|calculate|The exponent 4 is used for the bases in place of 28/4.
+Is this a counterexample to the|1|judge|An identity of a different form is believed to contradict the theorem.
+It is enough to prove Fermat’s|2|apply|Each composite exponent is believed to need its own proof.
+On a calculator with nine digits,|2|judge|Agreement on a calculator’s display is taken for equality.
+# descent|Infinite descent|descent|Follow the descent for exponent four again|Use descent to show that √2 is irrational > proofs#contradiction
+In Fermat’s fourth-power descent, what contradicts|2|explain|1=A larger solution is believed to contradict the choice.
+Why do two coprime positive factors|2|explain|1=Being even is confused with being a square.
+In the fourth-power case of Fermat’s|1|calculate|An odd fourth power is believed to have remainder 3 for some numbers.
+Choose the first unjustified claim in|3|judge|The later contradiction is blamed and not the missing condition on common factors.
+Primitive Pythagorean triples have the form|1|calculate|The factor 2 in 2mn is left out.
+Put the steps of the descent|2|explain|The smallest solution is chosen after the smaller one has been found.
+# modularity|From an equation to modular forms|curve|Trace the chain from the solution to the contradiction again|Compare the argument with that for a generalized equation > modularforms#levels
+For Fermat’s hypothetical A + B|1|calculate|2=The product, which appears in the discriminant, is given.
+In the proof of Fermat’s Last|2|recall|2=A claim about all curves is made where a space of forms is empty.
+Why was an onto map insufficient|3|explain|2=Surjective is taken for bijective.
+In the proof of Fermat’s theorem,|3|recall|1=The exponents of the equation are confused with the primes of the representations.
+What would a nonzero final space|3|interpret|1=A missing contradiction is taken for a solution.
+Put the steps of the proof|2|recall|Ribet’s step is placed before modularity, although it needs a modular form to start from.
+The discriminant of the cubic x(x|2|calculate|The product 72 is not squared.
+Order these events from the earliest|1|recall|The announcement of 1993 is taken for the finished proof.
+What would settle a claim about|2|judge|A very large finite check is believed to be a proof.

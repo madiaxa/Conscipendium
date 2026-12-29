@@ -1,0 +1,732 @@
+<p class="lead">You have a bag of buttons. Someone has counted them into groups of four with none left over. Can you promise that the buttons will also fit into pairs, even if nobody tells you how many are in the bag?</p>
+Open one group of four and split it into two pairs. Do the same to every group. Nothing can be left over, because every button started in one of those groups. You just gave a proof. You explained why the answer must be yes for every bag that meets the starting condition.
+<p class="note">You only need counting and basic arithmetic to begin. Later examples use fractions and simple algebra. The path runs from everyday arguments to <a href="#grammar">proofs a computer can check</a>, <a href="#arithmetic">the reason why 1 + 1 = 2</a>, <a href="#induction">rules for every natural number</a> and <a href="#leanstart">proofs in the language Lean</a>. It ends with <a href="#practice">a proof of your own</a>. The bags, lamps and warehouses are invented.</p>
+# language|Premises and conclusions|Arguments in everyday language
+The puzzle takes for granted that every button belongs to a complete group of four. A statement we accept for an argument is a <strong>premise</strong>. If somebody slipped a thirteenth button into a bag of twelve, the premise would no longer describe that bag.
+The statement we want to establish is the <strong>conclusion</strong>. Here it is “the buttons can be put into pairs with none left.” The move from the premise to the conclusion is an <strong>inference</strong>. This one works because each group splits in two. Whenever the premise is true, the conclusion is true as well.
+## The limits of examples
+Try bags of four, eight and twelve buttons. Each works, and the examples may help you discover the splitting trick. But they say nothing about a bag of 4,000,004. The trick does, because it works for each group no matter how many groups there are.
+An <strong>integer</strong> is a whole number, its negative or zero. An integer is <strong>even</strong> if it is twice an integer. This is a <strong>definition</strong>. It tells us what the word means. Six is even because 6 = 2 × 3. Zero is even because 0 = 2 × 0. Negative six is even because −6 = 2 × (−3).
+An integer is <strong>divisible by four</strong> if it is four times an integer. The puzzle now becomes a claim about all integers. “Every integer divisible by four is even.” A claim beginning with “every” is a <strong>universal statement</strong>.
+Let k be any integer, and write 4k for 4 × k. Then 4k = 2 × (2k). The number in parentheses is an integer, so 4k is even. This is the splitting trick, written with numbers.
+## The reverse claim
+“Every even integer is divisible by four.” Try six. It makes three pairs, but only one group of four with two left over. A case that satisfies the starting condition and violates the conclusion is a <strong>counterexample</strong>. One counterexample defeats a claim about every integer.
+? Why is seven a poor counterexample to “every even integer is divisible by four”?|Seven fails the starting condition. The claim promises something only about even integers. Six is a useful test because it meets the condition and breaks the promise.
+<div class="lab pad"><h3>Find a bag that breaks the reverse claim</h3><p>Try eight, six and seven buttons. The top row groups the buttons in fours. The bottom row groups the same number in pairs. A dashed box marks an incomplete group.</p><div id="bagSize"></div><svg viewBox="0 0 544 176" class="plot" id="bagView" role="img" aria-label="Buttons arranged in groups of four and then in pairs"></svg><div id="bagRead" class="valueBox" role="status"></div></div>
+# starting|Axioms, definitions and theorems
+Our argument relied on familiar facts about multiplication. We could prove those from simpler rules of arithmetic. But if every reason needed an earlier reason, where would we start?
+An <strong>axiom</strong> is a statement we agree to use as a starting point in a particular system. We may write it down without proving it there. Later we will adopt “adding zero on the right leaves a number unchanged” as an axiom. Choosing it tells readers exactly what they may use.
+A <strong>theorem</strong> is a statement proved from the allowed starting points. In our arithmetic, “adding zero on the <em>left</em> leaves a number unchanged” will be a theorem. It looks almost the same as the axiom, and proving it will show why the order of the symbols matters.
+A definition gives a name its meaning. An axiom supplies a starting claim for a whole system. A premise is an extra assumption for one problem. “Every bag comes in complete fours” described one bag, and we would hardly want it as an axiom.
+? Classify these three lines. “A pair means two objects.” “This bag contains eight objects.” “So the bag contains four pairs.”|The first gives a definition. The second supplies a premise about this bag. The third is a conclusion. Its justification is that four groups of two use exactly eight objects.
+# arrows|The promise of an implication
+Write P for “the number is divisible by four” and Q for “the number is even.” Once we choose a number, each letter stands for a statement that is true or false. Such a statement is a <strong>proposition</strong>. <strong>Propositional logic</strong> studies how propositions fit together and ignores what is inside them.
+= P → Q &nbsp; means &nbsp; If P is true, then Q is true.
+This is an <strong>implication</strong>. The part before the arrow is the <strong>antecedent</strong>, and the part after it is the <strong>consequent</strong>. For eight, P and Q are both true. For six, P is false and Q is true. Has six broken the promise? No. The promise says nothing about numbers that are not divisible by four.
+Reversing the arrow gives the <strong>converse</strong>, Q → P. Six breaks this promise. An implication and its converse are different claims, and that is the whole point of the counterexample.
+## Every combination in a table
+The pattern stays the same when we substitute other statements. Let P mean “the lamp is on” and Q mean “the door is open.” The two are independent, so there are four combinations of true and false. One such choice is a <strong>valuation</strong>, and a <strong>truth table</strong> lists the result for each. The symbol ¬ means “it is false that” and is called <strong>negation</strong>. T stands for true and F for false.
+<div class="tableView" tabindex="0" role="region" aria-label="Truth values of the implication and its converse"><table><tr><th>P</th><th>Q</th><th>¬P</th><th>P → Q</th><th>Q → P</th></tr><tr><td>T</td><td>T</td><td>F</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td><td>T</td><td>F</td></tr><tr><td>F</td><td>F</td><td>T</td><td>T</td><td>T</td></tr></table></div>
+Read the second row aloud. The lamp is on, yet the door is shut. The promise “if the lamp is on, the door is open” fails. In the last two rows the lamp is off, so nothing can break the promise, and the implication counts as true.
+This meaning of the arrow is called <strong>material implication</strong>. It rules out one combination. It does not say that the lamp causes the door to open. A row shows whether a statement holds in one case. To establish it for every case you must account for all the rows that matter.
+? Which row describes the number six when we return to our original P and Q?|The third. P is false and Q is true. Reading across the row shows why six refutes Q → P but leaves P → Q intact.
+# grammar|A language for checking arguments|A small proof system
+A friend who checks your reasoning may fill in a missing step from experience. A computer needs exact rules for which strings of symbols it can read and which moves are allowed. A <strong>formal system</strong> gives both.
+Its <strong>alphabet</strong> is the list of symbols. Ours has capital letters, ¬, → and parentheses. Its <strong>grammar</strong> says how to combine them. An expression built by the grammar is a <strong>formula</strong>.
+<ol><li>A single sentence letter, such as P, is a formula.</li><li>Put ¬ before any formula to make a new formula. From P we obtain ¬P.</li><li>Join two formulas with an arrow and enclose the result in parentheses. From ¬P and Q we obtain (¬P → Q).</li></ol>
+Every formula can serve as a piece of a larger one. Negation applies to the next complete piece. So ¬(P → Q) denies the whole promise, while ¬P → Q starts with a different condition. We leave off the outermost parentheses. Without inner parentheses, P → Q → R means P → (Q → R).
+A machine accepts (P → P) and rejects (P → ), because the right side is missing. That tells us only what can be read. Whether a formula is true or can be derived is a separate question.
+## One permitted move
+Suppose P and P → Q are both lines of a proof. Only the first row of the truth table makes both true, and there Q is true. So we may write Q as a new line. A permission of this kind is an <strong>inference rule</strong>. This one is called <strong>modus ponens</strong>, or MP.
+<ol><li>If twenty is divisible by four, it is even. This is P → Q.</li><li>Twenty is divisible by four, because 20 = 4 × 5. This is P.</li><li>Twenty is even. Lines 1 and 2 together license Q.</li></ol>
+In the proof checker below, the first input to MP is the line with the condition, here line 2. The second input is the line with the matching arrow, here line 1. It does not matter which was written first.
+? If we know Q and P → Q, can MP give us P?|No. The third row of the table has both Q and P → Q true while P is false. The mistake of treating the conclusion as enough evidence for the condition is called affirming the consequent. Six illustrates the mistake.
+# schemas|Axiom schemas
+Which lines may a proof contain before there is anything to combine? A long list of axioms would do, but templates with blanks are shorter. Such a template is an <strong>axiom schema</strong>, and a filled-in copy is an <strong>instance</strong>. The blanks are called A, B and C. Each can hold an entire formula. The same blank must get the same formula everywhere, and different blanks may share one.
+## K · Keep a fact you already have
+= A → (B → A)
+Let A mean “the bag contains eight buttons” and B mean “the bag is blue.” If there are eight, then there are still eight under the extra assumption that the bag is blue.
+Fill A with P and B with Q to get P → (Q → P). Fill A with the whole formula P → Q and B with R to get (P → Q) → (R → (P → Q)). Both copies of A changed together. Writing (P → Q) → (R → Q) would quietly change the second one.
+## S · Use the same starting fact twice
+A library lends a book to anyone with an active account who also has identification on file. Every active account has identification on file. Can the holder of an active account borrow a book?
+Let A mean that the account is active, B that identification is on file and C that the person can borrow. The rules say A → (B → C) and A → B. If A holds, the first gives B → C and the second gives B. MP then gives C.
+= (A → (B → C)) → ((A → B) → (A → C))
+Read the formula in three pieces. Give me the first rule. Give me the second rule. Then I can get from A to C.
+## C · Reverse and negate together
+“If a number is divisible by four, it is even” can also be said as “if it is not even, it is not divisible by four.” The second form is the <strong>contrapositive</strong>. To form it, reverse the two sides and negate both. The two statements fail under exactly the same conditions. The template named C goes from the negated form to the plain one, and A and B are its only blanks.
+= (¬A → ¬B) → (B → A)
+To make B → A fail, B must be true and A false. Then ¬A is true and ¬B is false, so the left side fails too. No row makes the left side true and the right side false.
+## Formulas that are always true
+The <strong>main arrow</strong> joins the two largest parts of a formula. In A → (B → A) it is the first arrow. In (¬A → ¬B) → (B → A) it is the middle one. To test a formula, evaluate the parts in parentheses first and the main arrow last.
+A formula that is true on every row is a <strong>tautology</strong>, such as P → P. One that is false on every row is a <strong>contradiction</strong>, such as ¬(P → P). Our three templates always produce tautologies.
+<div class="lab pad"><h3>Try to break a template</h3><p>A check means true. An empty box means false. Try K first. Keep A true and change B. Now change the final part of the formula with the button below and try to make the whole statement false.</p><div class="bank" id="schemaBank"></div><div class="panelRow" id="truthInputs"><label><input type="checkbox" id="truthA" checked> A true</label><label><input type="checkbox" id="truthB"> B true</label><label><input type="checkbox" id="truthC"> C true</label></div><div class="valueBox" id="schemaResult" role="status"></div><button id="schemaBreak" class="secondary">Change the rule</button><div class="guide" id="schemaCheck"></div></div>
+The laboratory checks 2 × 2 × 2 = 8 rows, one for each choice of three truth values. That covers every filling of the blanks, because even a long formula in place of A is either true or false on a given row.
+? In K, change the final A to C. Which choices make the result false?|Set A and B true and C false. Then B → C is false. A is true, so A → (B → C) fails. Compare that with the original final A, which had to stay true on this row.
+# builder|An identity proof from two schemas
+The truth table shows that P → P always holds. Can we also reach this formula with only K, S, C and MP, and no premises? A list of permitted lines that reaches a goal is a <strong>derivation</strong>. A system like ours, with axiom templates and very few inference rules, is a <strong>Hilbert system</strong>.
+## A plan from the goal backward
+S ends in A → C. To make that P → P, set A = P and C = P. Then we must supply P → (B → P) and P → B. K gives the first for any B. For the second, choose B so that P → B is also an instance of K. The choice B = (P → P) works, because K gives P → (P → P).
+Have we assumed what we want to prove? No. K permits the whole line P → (P → P), but no rule lets us lift the inner P → P out of it. We still need the other lines.
+## The derivation in five lines
+For reading, call P → ((P → P) → P) by the name X and P → (P → P) by the name Y. The checker writes the full formulas.
+<ol><li>Write X using K with A = P and B = (P → P).</li><li>Write Y using K with A = P and B = P.</li><li>Use S with A = P, B = (P → P), C = P. The line reads X → (Y → (P → P)).</li><li>Line 1 establishes X. Apply MP to lines 1 and 3 to obtain Y → (P → P).</li><li>Line 2 establishes Y. Apply MP to lines 2 and 4 to obtain P → P.</li></ol>
+<div class="lab pad"><h3>Proof bench</h3><p>Enter formulas with letters, parentheses, <code>!</code> for negation and <code>-&gt;</code> for implication. Select <strong>Fill next guided step</strong>, then <strong>Add line</strong>. Repeat five times. On the two MP steps check which earlier line supplies the condition and which supplies the whole implication.</p><label class="pick">Goal <input id="proofGoal" value="P -> P" maxlength="120"></label><div id="proofMethods" class="bank"></div><div id="proofFields"></div><div class="panelRow"><button class="primary" id="proofAdd">Add line</button><button class="secondary" id="proofHint">Fill next guided step</button><button class="secondary" id="proofUndo">Undo</button><button class="secondary" id="proofReset">Reset</button></div><div class="valueBox" id="proofStatus" role="status"></div><ol id="proofLines"></ol><p class="guide">Reset returns to P → P. To try another goal, type it in the box and choose your own steps. The checker verifies the lines you supply. It only understands statement letters, negation and implication. It cannot decide from an unfinished attempt whether a proof exists.</p></div>
+? Can you prove (P → Q) → (P → Q) with the same five moves?|Replace every P in the five lines with the whole formula P → Q. For the first K line, A is P → Q and B is (P → Q) → (P → Q). For the second, both blanks are P → Q. For S, use the A and B of the first line and set C to P → Q. The line numbers for MP stay the same. Replacing every occurrence consistently is called uniform substitution.
+# meaning|The guarantee of a derivation
+We reached P → P in two ways, by checking every row and by writing five legal lines. How do the two ways relate? A <strong>model</strong> of some premises is an interpretation that makes them all true. In propositional logic it is a choice of truth values. In arithmetic it must also say which objects we talk about and what operations such as addition do.
+Write Γ, the Greek letter gamma, for a collection of premises.
+<ul><li><strong>Γ ⊢ A</strong> means we can write a finite proof of A from Γ using the system’s axioms and rules. Look for a derivation.</li><li><strong>Γ ⊨ A</strong> means A is true in every model of Γ. Look for a case where all premises hold but A fails. If there is one, this claim is false.</li></ul>
+A proof system is <strong>sound</strong> when everything it derives from Γ really holds in every model of Γ. Ours is. On any row where the premises hold, the axioms are true, and MP leads from true lines to a true line. A first false line could be neither a premise, nor an axiom, nor a result of MP, so there is none.
+A system is <strong>complete</strong> when everything that holds in all the models has a derivation. Soundness asks whether the rules ever go wrong. Completeness asks whether they reach everything they should. Deriving one formula by hand does not prove completeness.
+Proofs can be organized in other ways. In <strong>natural deduction</strong> you may assume P for a while, repeat P and then close the assumption to conclude P → P. The final line no longer depends on P. Our checker needs five lines because it knows only the Hilbert rules.
+? Why is failure to finish a proof different from finding a counterexample?|You may have overlooked a useful line. A counterexample actually exhibits a situation in which the premises hold and the proposed conclusion fails. A sound system cannot derive that conclusion from those premises.
+# equality|Names and equality|Equality and arithmetic
+The letter P can stand for “one plus one equals two,” but our proof checker cannot look inside the letter and add. For that we need a language that names numbers and describes operations.
+Our <strong>natural numbers</strong> are 0, 1, 2, 3 and so on. The objects we agree to discuss are the <strong>domain</strong>, and the choice matters. “Some number gives zero when we add one” is true for integers, because of −1, and false for natural numbers.
+<ul><li>A <strong>variable</strong> such as x stands for a number that can vary.</li><li>A <strong>constant</strong> such as 0 always names the same object.</li><li>A <strong>function</strong> gives one output for each input. Our first is the successor function S, which gives the next number. S(4) is 5. It has nothing to do with the template S.</li><li>A <strong>term</strong> names an object, as S(0) does.</li></ul>
+A term is neither true nor false. The formula S(0) = 0 makes a claim about two terms, and in ordinary arithmetic the claim is false.
+## Two names for one object
+The sign = says that both sides name the same object, as the labels “one dozen” and “12” name the same count. Two rules govern it.
+<ul><li><strong>Reflexivity.</strong> t = t for every term t.</li><li><strong>Substitution of equals.</strong> If two terms name the same object, one may replace the other in a statement without changing its truth.</li></ul>
+Three more rules follow. Suppose s = t.
+<ul><li><strong>Symmetry.</strong> Start with s = s and replace the first s by t. This gives t = s.</li><li><strong>Transitivity.</strong> If also r = s, replace s by t in it. This gives r = t.</li><li><strong>Congruence.</strong> Start with S(s) = S(s) and replace the s on the right. This gives S(s) = S(t). Equal inputs give equal outputs, for every function.</li></ul>
+? Does S(0) = S(0) need any fact about addition?|No. Reflexivity applies to the whole term. Once we define 1 as a shorter way of writing S(0), this is exactly 1 = 1.
+# quantifiers|Universal and existential claims
+“x is even” is true for some x and false for others. A property with a space for an object is a <strong>predicate</strong>. Write E(x) for this one. Then E(4) is true and E(5) is false. We can also make a complete statement by saying how many objects we mean, with a <strong>quantifier</strong>. The symbol ∀ means “for every” and ∃ means “there is at least one.” A language that quantifies over the objects of the domain is called <strong>first-order logic</strong>.
+<ul><li><strong>∀x E(x)</strong> says that every natural number is even. The counterexample 5 refutes it.</li><li><strong>∃x E(x)</strong> says that at least one natural number is even. The number 4 settles it. An object that proves existence is a <strong>witness</strong>.</li></ul>
+The two are linked by negation. To deny “every x has the property” is to say that some x lacks it. To deny “some x has it” is to say that every x lacks it.
+A rule for every number applies to 4, to S(4) and to any other. The other direction takes care. A fact about 4 alone proves nothing about all numbers. To prove a claim for all, take an <strong>arbitrary</strong> number and use only properties that every number has. The reasoning then works whichever number is supplied.
+## The order of the quantifiers
+“Every person has some birthday” lets the day depend on the person. “Some day is everyone’s birthday” demands one common day. In arithmetic, ∀x ∃y (y = S(x)) is true, because y may be chosen after x. The reverse, ∃y ∀x (y = S(x)), is false. The same y would have to be 1 for x = 0 and 2 for x = 1.
+<details><summary>Why proof writers sometimes rename a letter before substituting</summary><p>In ∃y (x ≠ y), read ≠ as “is different from.” The y is <strong>bound</strong>, because the quantifier gives it a local job. The x is <strong>free</strong> to receive a value from outside. The statement says that something is different from x.</p><p>Suppose the value for x happens to be named y. Replacing x blindly gives ∃y (y ≠ y), which says that something is different from itself. The quantifier has captured the incoming letter. Rename the bound y to z first. Then the substitution gives ∃z (y ≠ z), as intended.</p><p>In the same spirit, if you know only that some even number exists, give it a fresh name and use only that it is even. You cannot conclude that it is four.</p></details>
+? What is needed to refute “there exists a natural number smaller than zero”?|You must exclude every possible candidate in the domain. Testing 0 and 1 alone leaves other candidates unchecked. By our choice of domain the natural numbers start at 0 and continue upward.
+# arithmetic|Arithmetic from successors
+How would you describe 2 without the symbol 2? Start at zero and take the next number twice. We write 1 for S(0) and 2 for S(S(0)). A written name for a number is a <strong>numeral</strong>.
+The starting statements below are a version of the <strong>Peano axioms</strong>, named after Giuseppe Peano. In each, x and y may be any natural numbers. The short labels appear on the buttons of the laboratories.
+## The successor rules
+<strong>Z</strong> says S(x) ≠ 0. No step forward lands on zero. This excludes a clock face, where the last position leads back to zero.
+<strong>I</strong> says S(x) = S(y) → x = y. Different numbers never share a next number. A function with this property is <strong>injective</strong>. Together the rules keep numbers apart. If S(S(0)) were equal to S(0), rule I would give S(0) = 0, which rule Z excludes.
+## Addition by recursion
+To add three, move forward three times. The rules need a place to stop and a way to remove one step.
+= A0 &nbsp; · &nbsp; x + 0 = x
+= AS &nbsp; · &nbsp; x + S(y) = S(x + y)
+The first rule stops. The second says that adding the next number after y is adding y and then taking one more step. Reducing a problem to a smaller one of the same kind is called <strong>recursion</strong>. For 4 + 3, rule AS gives S(4 + 2), then S(S(4 + 1)), then S(S(S(4 + 0))). A0 leaves S(S(S(4))), which is 7. Each outer S is one step we still owe.
+## Multiplication by recursion
+Think of x · y as y groups of x buttons. No groups contain no buttons. One more group adds x.
+= M0 &nbsp; · &nbsp; x · 0 = 0<br>MS &nbsp; · &nbsp; x · S(y) = x · y + x
+For instance, 4 · 3 = 4 · 2 + 4. Applying MS twice more and then M0 finishes the calculation.
+## Proof that 1 + 1 = 2
+Try these four moves on paper first. Watch the outer S in the third.
+<ol><li><strong>Expand 1.</strong> Replace both copies of 1 with S(0). This gives S(0) + S(0).</li><li><strong>Use AS</strong> with x = S(0) and y = 0. This gives S(S(0) + 0).</li><li><strong>Use A0 inside S.</strong> The inner sum S(0) + 0 equals S(0), and the outer S stays. This gives S(S(0)).</li><li><strong>Name 2.</strong> S(S(0)) is what we call 2.</li></ol>
+<div class="lab pad"><h3>Rewrite one expression</h3><div class="mathrow" id="oneTerm"></div><div class="bank" id="oneRules"></div><div id="oneReason" role="status" class="valueBox"></div><button class="secondary" id="oneRestart">Start again</button></div>
+Transitivity links the first expression to the last. The proof used two axioms, the meaning of the numerals and equality.
+? Suppose a two-position switch moves from 0 to 1 and then from 1 back to 0. Why do two steps bring it back to 0?|The switch wraps around. Its version of S satisfies S(1) = 0 and violates Z. Arithmetic that keeps only the remainder after division by two is called arithmetic modulo two. Its symbols refer to different operations from the ones we just used.
+# induction|Proof by induction|From a calculation to a general proof
+A0 says n + 0 = n. What about 0 + n? We may not swap the two numbers, because we have not yet proved <strong>commutativity</strong>, the rule that order does not matter in a sum.
+Try small cases. A0 gives 0 + 0 = 0. For 0 + 1, AS gives S(0 + 0), which is S(0). For 0 + 2 it gives S(0 + 1), which is S(1). Each answer helps with the next one.
+## A starting point and a repeatable step
+<strong>Mathematical induction</strong> turns this pattern into a proof. Let P(n) be the claim about n. Two arguments are needed.
+<ol><li><strong>Base case.</strong> Establish P(0). Here A0 with x = 0 gives 0 + 0 = 0.</li><li><strong>Inductive step.</strong> Choose an arbitrary natural number k. Temporarily assume P(k), meaning 0 + k = k. Use that assumption to establish P(S(k)), the claim about the very next number.</li></ol>
+Here is the whole step. First use AS, then the assumption inside S.
+= 0 + S(k) = S(0 + k) = S(k)
+The assumption P(k) is the <strong>induction hypothesis</strong>. Is it allowed? Yes, because we only prove “if the rule holds at k, it holds at the next number.” Once that is proved, the assumption is closed, or <strong>discharged</strong>. We never assumed the rule for every number.
+The first argument gives case 0. The step leads from 0 to 1, from 1 to 2 and on to any natural number. The induction axiom says that these two arguments are enough. Read ∧ as “and.”
+= Ind &nbsp; · &nbsp; [P(0) ∧ ∀k(P(k) → P(S(k)))] → ∀n P(n)
+This is another schema, with one axiom for each property P that a formula of our arithmetic can express. The formula may mention other numbers that stay fixed during the proof. In the laboratory, choose Ind and set x = 4 to see the step from four to five.
+<div class="lab pad"><h3>Try a rule with actual numbers</h3><p>Choose a rule and predict what happens with x = 2 and y = 1. Move the sliders to test another case. Some rules use only x.</p><div class="bank" id="arithBank"></div><div id="arithVars"></div><div class="valueBox" id="arithResult" role="status"></div><p class="guide">Z asks whether a next number can be zero. I compares two next numbers. A0 and AS govern addition, M0 and MS govern multiplication, and Ind illustrates one step of induction.</p></div>
+? Why would the step alone fail?|Try “n is greater than 100.” Whenever this is true, it stays true for the next number. But it is false at zero. Without the base case, the chain has nowhere to begin.
+? Why does checking the first million cases still leave a gap?|A property might hold up to a million and fail immediately afterwards. The inductive step must work at an arbitrary k, including a k nobody has checked separately.
+# lemma|Commutativity of addition
+Our goal is a + b = b + a for all natural numbers. Take the next step in b. AS handles a + S(b) at once. The other side is S(b) + a, with S in the first position, and we have no rule for that. A small result proved for use in a larger proof is a <strong>lemma</strong>. The obstacle tells us which one we need.
+## Lemma · A step in the first position
+= S(a) + b = S(a + b)
+Keep a arbitrary and fixed, and use induction on b. For b = 0, A0 turns both sides into S(a). For the step, assume S(a) + b = S(a + b). On the left, use AS and then the assumption.
+= S(a) + S(b) = S(S(a) + b) = S(S(a + b))
+On the right, AS turns S(a + S(b)) into S(S(a + b)) as well. So the lemma holds for every b, and a was arbitrary.
+## Theorem · The order does not matter
+Use induction on b again. For b = 0, a + 0 = a by A0, and 0 + a = a by <a href="#induction">the earlier induction</a>. For the step, assume a + b = b + a.
+<ol><li>AS turns a + S(b) into S(a + b).</li><li>The induction hypothesis turns this into S(b + a).</li><li>The lemma, read backward, turns this into S(b) + a.</li></ol>
+That is the goal. From now on we may use commutativity. We could not have used it to prove 0 + n = n, because its own proof depends on that fact. The argument would have been circular.
+? Prove x · 1 = x. Where do we need zero on the left?|Expand 1 as S(0). MS gives x · S(0) = x · 0 + x. M0 changes the first product to 0. That leaves 0 + x, precisely the case our first induction established.
+# strategy|Choosing a proof strategy|Strategies and limits
+Read the wording of a claim before you do any algebra. It tells you what the end of the proof must look like.
+## A one-way implication
+A <strong>direct proof</strong> starts with the condition and works toward the result, as the button argument did. If that is awkward, prove the contrapositive. Take “if n² is even, n is even,” where n² means n × n. It is easier to show that an odd n has an odd square.
+Every integer is even or odd, because dividing by two leaves the remainder zero or one. So an odd n is 2k + 1 for some integer k. Multiplying out, n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, which is odd. An even square therefore needs an even n.
+## Both directions of an equivalence
+“P if and only if Q” states both P → Q and Q → P. This is an <strong>equivalence</strong>, and each direction needs a proof. We just showed that n is even if n² is. For the other direction let n = 2k. Then n² = 4k² = 2(2k²), which is even. So n² is even if and only if n is.
+## Proof by cases
+A <strong>proof by cases</strong> splits a problem into possibilities that cover everything. To show that n(n + 1) is even, note that n is even or odd. If n is even, the first factor is even. If n is odd, n + 1 is even. Either way the product is even. Showing that no case is missing is part of the proof.
+## Existence and uniqueness
+To claim that there is <em>exactly one</em> solution is to claim existence and <strong>uniqueness</strong>. Show that one exists and that any two are equal. For S(x) = 3, the number 2 works. If y also works, S(y) = 3 = S(2), and axiom I gives y = 2.
+? Someone divides both sides of ax = ay by a to conclude x = y. Which case was missed?|When a = 0 both sides are zero for every x and y. Take x = 1 and y = 2. Division by zero is undefined in ordinary arithmetic. The argument works only with the extra condition a ≠ 0.
+# contradiction|The irrationality of the square root of two
+A <strong>proof by contradiction</strong> assumes the opposite of a claim and derives something impossible. Our example is √2, the positive number whose square is two. A number is <strong>rational</strong> if it is a fraction a/b of integers with b ≠ 0. We prove that √2 is not rational.
+Two facts are needed. An integer with an even square is even, <a href="#strategy">as shown above</a>. And every fraction can be reduced to <strong>lowest terms</strong>, where top and bottom share no factor greater than one. Each division by a common factor makes the positive denominator smaller, so reducing must stop.
+<ol><li>Suppose √2 = a/b in lowest terms with b positive.</li><li>Square both sides and multiply by b². This gives a² = 2b². So a² is even, and therefore a is even.</li><li>Write a = 2c. Then 4c² = 2b², so b² = 2c².</li><li>Now b² is even, so b is even too. Both a and b have the factor two.</li></ol>
+A fraction in lowest terms has no common factor, yet this one has. So no such fraction exists.
+? Why could we not stop after discovering that a is even?|A reduced fraction can have an even numerator. For instance, 2/3 is already in lowest terms. We needed the same factor in the denominator to reach a contradiction.
+# limits|Limits of proof
+Our checker uses <strong>classical logic</strong>, in which each proposition is either true or false. To show A, it is enough to rule out ¬A. This move, written ¬¬A → A, is called double-negation elimination.
+<strong>Intuitionistic logic</strong> does without it in general. There, a claim that something exists must come with a way to construct it. Showing that not all candidates can fail does not produce one that succeeds. Our template C makes the system classical, and that was a choice.
+## Logical completeness and incomplete arithmetic
+Two famous theorems of Kurt Gödel sound contradictory. The completeness theorem for first-order logic says that whatever holds in <em>every</em> model of the premises has a formal proof.
+The other concerns a particular list of arithmetic axioms. Such a list is <strong>consistent</strong> if it never proves a sentence and its negation. It is <strong>effectively axiomatized</strong> if a mechanical procedure can list its axioms, even forever. The first incompleteness theorem, in its strengthened form, says that a consistent, effectively axiomatized theory with enough elementary arithmetic leaves some sentences <strong>undecided</strong>. It proves neither the sentence nor its negation.
+Both can hold, because first-order axioms have more than one model. A sentence can be true of the ordinary natural numbers and false in another model of the same axioms. Completeness covers what all models share. An undecided sentence is one on which they differ.
+? Does a difficult unsolved problem automatically count as an undecided sentence in this sense?|No. “We have not found a proof” describes our present knowledge. Proving that neither direction has a derivation from particular axioms is itself a mathematical task.
+# leanstart|A first Lean file|Formal proofs in Lean
+Our small checker knows only arrows and negation. <strong>Lean</strong> is a programming language and proof checker that can express all the arithmetic above and much more. The next sections prove the button puzzle in it.
+Open a blank Lean 4 file in the <a href="https://live.lean-lang.org/">Lean web editor</a> or in a local editor. Copy the listings into this one file in order, because later ones use earlier ones. They need no extra library. On your own computer you can save the file as Buttons.lean and check it with <code>lean Buttons.lean</code>. Inside an existing Lake project, use <code>lake env lean Buttons.lean</code> from the project folder.
+```file|Ask Lean for three types
+#check Nat
+#check (4 : Nat)
+#check (4 = 2 + 2)
+```
+The command <code>#check</code> shows the <strong>type</strong> of an expression, the kind of thing it is. Read the colon as “has type.” Nat, the natural numbers, is itself a type. The number 4 has type Nat. The statement 4 = 2 + 2 has type Prop, the type of propositions. So far Lean has only found that the statement makes sense. To prove it, give a term whose type is the statement.
+```file|Check a calculation and give it a name
+theorem buttonFour : (4 : Nat) = 2 + 2 := rfl
+#check buttonFour
+#print buttonFour
+```
+The symbol := introduces the value you supply. Here it is <code>rfl</code>, short for reflexivity. Both sides compute to the same number, so Lean accepts the equation as that number being equal to itself. Change the last 2 to 3. The statement is still a proposition, but the proof no longer fits. Change it back before you continue.
+## Statements, proofs and values
+<code>#check (0 = 1)</code> succeeds, because a false statement is still a statement. <code>#check buttonFour</code> shows the equation that buttonFour proves. For each line of output, ask whether you are looking at data, a type, a proposition or a proof.
+Three signs look alike. A single = states an equation. The sign := gives a definition. The sign == asks for a computation that returns true or false, a value of type Bool. Parentheses also have two uses. In <code>(4 : Nat)</code> they say how to read a value. In a declaration, <code>(n : Nat)</code> after the name introduces a parameter.
+```file|Compare a computation with a proposition
+#eval (4 : Nat) == 2 + 2
+#check ((4 : Nat) == 2 + 2)
+#check ((4 : Nat) = 2 + 2)
+example : (4 : Nat) = 2 + 2 := by
+  decide
+```
+The first line prints true. The two checks show Bool and Prop. The last lines prove the proposition by computation. The keyword <code>by</code> starts a proof made of commands, called tactics. The tactic <code>decide</code> runs a decision procedure, which exists for this kind of proposition, and turns a positive result into a proof. Asked for a false equality, it reports that the statement is false. With most other tactics a failure leaves the question open.
+? What does a successful type query on a proposed theorem statement establish?|The statement is a meaningful expression in the current environment. Check that its type is Prop. A separate declaration must supply evidence of the statement.
+# proofterms|Implication as a function
+In Lean, a proof of P → Q is a function that turns a proof of P into a proof of Q. So modus ponens is simply applying a function. Suppose f proves P → Q and g proves Q → R. From a proof p of P, f p is a proof of Q, and g (f p) is a proof of R.
+```file|Compose two implications directly
+theorem chainButtons (P Q R : Prop)
+    (f : P → Q) (g : Q → R) : P → R :=
+  fun p => g (f p)
+
+#check chainButtons
+#check @chainButtons
+```
+The expression <code>fun p =&gt; ...</code> is the function with input p. The proof never looks inside P, so it works for all propositions. Treating propositions as types and proofs as their terms is called the <strong>propositions-as-types</strong> interpretation.
+Two conventions save parentheses. Application groups to the left, so f p q means (f p) q. Arrows group to the right, so P → Q → R means P → (Q → R). A function with two inputs takes the first and returns a function that waits for the second. For example, <code>chainButtons P Q R f g</code> proves P → R, and one more input p gives R.
+## The schemas K and S as functions
+```file|Inhabit two familiar formulas
+theorem keepButton (P Q : Prop) : P → Q → P :=
+  fun p _ => p
+
+theorem shareButton (P Q R : Prop) :
+    (P → Q → R) → (P → Q) → P → R :=
+  fun f g p => f p (g p)
+```
+The proof of K receives two inputs and returns the first. The underscore marks an input that is not used. The proof of S gives p to both f and g. In the <a href="#builder">Hilbert system</a> P → P took five lines. Lean accepts <code>fun p =&gt; p</code>, because its rules already allow you to introduce an input and return it. How long a proof is depends on the system.
+## Backward proofs with tactics
+You can also begin at the goal. To prove P → R, accept p and look for R. The rule g would give R if you had Q, and f would give Q if you had P.
+```file|Compose by working from the goal
+theorem chainBackward (P Q R : Prop)
+    (f : P → Q) (g : Q → R) : P → R := by
+  intro p
+  apply g
+  apply f
+  exact p
+```
+In the editor, place the cursor after each tactic. The panel shows what you have, then the sign ⊢, then what remains to be proved.
+<ul><li><code>intro p</code> moves the condition P into the list of things you have.</li><li><code>apply g</code> replaces the goal R by Q, because g would finish from there. It does not prove Q.</li><li><code>apply f</code> replaces Q by P.</li><li><code>exact p</code> supplies a term that fits the goal completely.</li></ul>
+<div class="lab pad"><h3>Reconstruct the proof state</h3><p>Choose the next tactic for the displayed goal. This exercise follows the four moves of chainBackward. Try applying the two rules in the opposite order, then build the complete term.</p><div id="lpState" class="valueBox" role="status"></div><div id="lpMoves" class="bank"></div><button class="secondary" type="button" id="lpAgain">Start again</button><div id="lpHint" role="status"></div></div>
+Tactics build a term with holes. After <code>apply g</code> the term is g with a hole of type Q, and at the end it is the same g (f p) as before. A small part of Lean, the <strong>kernel</strong>, checks the finished term against the statement.
+? Why does <code>exact g</code> fail at the goal R while <code>apply g</code> helps?|The type of g is Q → R. The goal asks for R. Application can leave the argument as a new goal. Exact requires a term that already fits.
+# proofcontext|Conjunction, disjunction and equivalence
+The word “and” is written ∧. A proof of A ∧ B is a pair, a proof of A and a proof of B. Build it with angle brackets, or with <code>And.intro</code>. The parts of a pair h are h.1 and h.2.
+```file|Open a pair and close it in reverse order
+theorem reverseEvidence (A B : Prop) (h : A ∧ B) : B ∧ A :=
+  ⟨h.2, h.1⟩
+
+theorem reverseWithGoals (A B : Prop) (h : A ∧ B) : B ∧ A := by
+  constructor
+  · exact h.2
+  · exact h.1
+```
+In the second version, <code>constructor</code> splits the goal into two, first B and then A. Each bullet · holds the proof of one goal. If something is missing, Lean reports it at that bullet, which helps you find the place in a long proof.
+The word “or” is written ∨. A proof of A ∨ B holds either a proof of A or a proof of B. To use it, you need a plan for both cases.
+```file|Eliminate a disjunction
+theorem mergeRoutes (A B C : Prop) (h : A ∨ B)
+    (leftRoute : A → C) (rightRoute : B → C) : C := by
+  cases h with
+  | inl a => exact leftRoute a
+  | inr b => exact rightRoute b
+```
+The names <code>inl</code> and <code>inr</code> stand for the left and the right case. Each branch has only its own evidence. Change the first branch to <code>exact rightRoute a</code>, and Lean refuses, because a proves A and rightRoute needs B. Change it back before you continue.
+## Statements in both directions
+A proof of P ↔ Q contains both directions. For h : P ↔ Q, use h.mp to go forward and h.mpr to go back. The next example says that a fact A together with a choice is the same as a choice between two pairs that each contain A.
+```file|Distribute a common assumption across alternatives
+theorem distributeEvidence (A B C : Prop) :
+    A ∧ (B ∨ C) ↔ (A ∧ B) ∨ (A ∧ C) := by
+  constructor
+  · intro h
+    cases h.2 with
+    | inl b => exact Or.inl ⟨h.1, b⟩
+    | inr c => exact Or.inr ⟨h.1, c⟩
+  · intro h
+    cases h with
+    | inl ab => exact ⟨ab.1, Or.inl ab.2⟩
+    | inr ac => exact ⟨ac.1, Or.inr ac.2⟩
+```
+In the forward direction, h.1 is available in both branches, and the last step chooses a side with Or.inl or Or.inr. In the reverse direction the last step builds a pair. The main connective of the goal tells you how to finish.
+? Could you choose the left output before opening h.2 in the forward direction?|That would commit you to producing B even when h.2 contains only C. Let the incoming choice determine which constructor you can justify.
+# witness|Quantifiers and hidden witnesses
+A proof of ∀ x, T x is a function that takes any x and returns a proof of T x. A proof of ∃ x, T x is a pair, a witness and a proof that the witness has the property.
+```file|Apply a rule at the witness you receive
+theorem moveWitness {α : Type} (P Q : α → Prop)
+    (h : ∀ x, P x → Q x) (w : ∃ x, P x) : ∃ x, Q x := by
+  obtain ⟨a, pa⟩ := w
+  have qa : Q a := h a pa
+  exact ⟨a, qa⟩
+
+#check @moveWitness
+```
+The line with <code>obtain</code> opens the pair and names its parts. Then h a pa applies the general rule to this witness. The line with <code>have</code> records an intermediate result under a name. The last line packs the same witness with its new proof. The braces in {α : Type} mark an <strong>implicit argument</strong>, which Lean works out by itself. The sign @ in front of a name shows such arguments.
+Could the conclusion be ∀ x, Q x? No. Let P and Q both mean “equals zero.” The rule holds and zero is a witness, yet one fails Q. A small example like this can save a long search for a proof that does not exist.
+## The order of choices
+If one item fits everyone, each person has an item that fits. The converse can fail, as with <a href="#quantifiers">birthdays</a>. Lean shows the difference in the order in which names become available.
+```file|Move from one shared witness to individual witnesses
+theorem shareWitness {α β : Type} (Fits : α → β → Prop)
+    (h : ∃ b, ∀ a, Fits a b) : ∀ a, ∃ b, Fits a b := by
+  obtain ⟨b, allFit⟩ := h
+  intro a
+  exact ⟨b, allFit a⟩
+```
+Here b is known before a is chosen, so the same b serves every a. For the converse, take the two Boolean values and let “fits” mean “is equal to.” Each value fits itself, but no value equals both.
+```file|Refute a shared Boolean witness
+theorem individualFit : ∀ a : Bool, ∃ b : Bool, a = b :=
+  fun a => ⟨a, rfl⟩
+
+theorem noSharedFit : ¬ (∃ b : Bool, ∀ a : Bool, a = b) := by
+  intro h
+  obtain ⟨b, fits⟩ := h
+  have clash : true = false := (fits true).trans (fits false).symm
+  cases clash
+```
+The proof of ¬ (...) assumes the statement and looks for a contradiction. For equations, .symm swaps the sides and .trans joins two of them. The result, true = false, is impossible because the two are different constructors of Bool. So <code>cases clash</code> finds no case left to prove.
+## Existence and usable data
+A program cannot simply take the witness out of a proof of ∃. Lean keeps proofs apart from data, and a proof can be erased when a program runs. If a program needs the value, return it together with the proof that it is right. Such a pair is a <strong>subtype</strong>. Its parts are .val and .property.
+```file|Keep a witness available to a program
+def nextTicket (n : Nat) : {m : Nat // m = n + 1} :=
+  ⟨n + 1, rfl⟩
+
+#eval (nextTicket 41).val
+example (n : Nat) : (nextTicket n).val = n + 1 :=
+  (nextTicket n).property
+```
+Inside a proof you may still open an existential, as above. A principle called classical choice also selects a witness for a definition, but it gives no method to compute it.
+? What happens if α has no elements in moveWitness?|The universal rule has no inputs to serve. The additional premise w is then impossible to supply. The implication theorem remains valid and makes no claim that α contains an element.
+# formalbuttons|The bag of buttons in Lean
+Now state the puzzle exactly. A bag of b buttons can be put into bundles of size n if b = n * k for some natural number k of bundles. Zero bundles are allowed. Colors play no role, so a bag with four different buttons counts as one bundle of four.
+```file|Record what a successful grouping means
+def Bundled (n b : Nat) : Prop :=
+  ∃ k : Nat, b = n * k
+
+example : Bundled 4 12 := ⟨3, rfl⟩
+example : Bundled 4 0 := ⟨0, rfl⟩
+
+#check Nat.mul_assoc
+#check Nat.mul_comm
+```
+In the first example the witness is 3, and the remaining equation 12 = 4 * 3 computes. For the puzzle, let k be the number of fours. Each four gives two pairs, so the number of pairs is 2 * k. On paper,
+= b = 4 · k = (2 · 2) · k = 2 · (2 · k)
+The first step is the premise, the second is a computation and the third is associativity. Lean can follow the same chain with <code>calc</code>.
+```file|Prove the original claim
+theorem foursGivePairs (b : Nat) (h : Bundled 4 b) : Bundled 2 b := by
+  obtain ⟨k, hk⟩ := h
+  refine ⟨2 * k, ?_⟩
+  calc
+    b = 4 * k := hk
+    _ = (2 * 2) * k := rfl
+    _ = 2 * (2 * k) := Nat.mul_assoc 2 2 k
+
+#print axioms foursGivePairs
+```
+The tactic <code>refine</code> works like exact but allows holes, written ?_. Here it gives the witness and leaves the equation as the new goal. In a calc block the underscore stands for the previous right side. The last command lists the axioms behind the proof. The section on <a href="#kernel">what the checker relies on</a> explains its answer.
+## A theorem for every group size
+Only one thing about four mattered. It is a product of two factors. Replace them by m and n, and the same proof works, even when one of them is zero.
+```file|Remove a factor from the group size
+theorem splitBundles (m n b : Nat)
+    (h : Bundled (m * n) b) : Bundled m b := by
+  obtain ⟨k, hk⟩ := h
+  exact ⟨n * k, hk.trans (Nat.mul_assoc m n k)⟩
+
+example (b : Nat) : Bundled 12 b → Bundled 3 b :=
+  splitBundles 3 4 b
+
+example (b : Nat) : Bundled 4 b → Bundled 2 b :=
+  splitBundles 2 2 b
+```
+In the last example Lean computes 2 * 2 to see that it is 4. The number b stays arbitrary, so one proof replaces endlessly many checks.
+## The reverse claim fails
+Two buttons make a pair but no group of four. To prove the second part, rule out every number k of groups. If k is zero, the equation says 2 = 0. If k is a successor j + 1, it says 2 = 4 * j + 4, which is too large.
+```file|A counterexample with no bound on the proposed count
+theorem twoCannotGroup : ¬ Bundled 4 2 := by
+  intro h
+  obtain ⟨k, hk⟩ := h
+  cases k with
+  | zero => cases hk
+  | succ j =>
+    rw [Nat.mul_succ] at hk
+    cases hk
+
+theorem pairingConverseFails :
+    ¬ (∀ b : Nat, Bundled 2 b → Bundled 4 b) := by
+  intro converse
+  have onePair : Bundled 2 2 := ⟨1, rfl⟩
+  exact twoCannotGroup (converse 2 onePair)
+```
+The tactic <code>rw</code> rewrites with an equation, here Nat.mul_succ, inside hk. The right side then starts with four successors and the left has only two. Removing common successors leads to an impossible equation, and <code>cases hk</code> closes the branch. The second theorem uses the bag of two as a counterexample to the general claim.
+<div class="lab pad"><h3>Choose a witness before rewriting</h3><p>A bag holds k bundles of size m × n. Which number of bundles of size m does it hold? Predict which of the four witnesses works for every choice. Then set one number to zero and see which others work by accident.</p><div id="lpGroups"></div><div class="bank" id="lpChoice"></div><div id="lpGoal" class="valueBox" role="status"></div></div>
+? Would the reverse claim hold if the number of pairs were also even?|Yes. If b = 2k and k = 2j, then b = 2(2j) = 4j. The extra premise supplies the missing factor.
+# leaneq|Computation and rewriting
+When does <code>rfl</code> prove an equation? Lean compares both sides by computing. It applies functions to their arguments, unfolds definitions and follows the matching case of a recursion. Expressions that agree in this way are <strong>definitionally equal</strong>.
+```file|Three reductions visible to reflexivity
+example (n : Nat) : (fun x : Nat => x + 1) n = n + 1 := rfl
+example (n : Nat) : (let m := n + 2; m) = n + 2 := rfl
+example (n : Nat) : n + 0 = n := rfl
+```
+The third example works because addition is defined by recursion on its <em>right</em> argument, as in <a href="#arithmetic">A0 and AS</a>. In 0 + n the right argument is unknown, so the computation cannot start. The equation is still true, and induction proves it.
+```file|Supply the missing argument by induction
+theorem zeroFromLeft (n : Nat) : 0 + n = n := by
+  induction n with
+  | zero => rfl
+  | succ k ih =>
+    change Nat.succ (0 + k) = Nat.succ k
+    exact congrArg Nat.succ ih
+```
+The hypothesis ih says 0 + k = k. The tactic <code>change</code> replaces the goal by a definitionally equal one, here to show the outer successor. The theorem <code>congrArg</code> is the congruence rule. From x = y it gives f x = f y, here with f = Nat.succ. So one part of the step is mere computation, and the other needs ih. That is why two facts that look equally simple on paper can have very different formal proofs.
+## Rewriting in the goal or in a hypothesis
+Suppose a = b, and you know something about b + 1. You can rewrite the goal with the equation or rewrite what you know.
+```file|Rewrite the goal, then try the hypothesis
+example (T : Nat → Prop) (a b : Nat)
+    (e : a = b) (h : T (b + 1)) : T (a + 1) := by
+  rw [e]
+  exact h
+
+example (T : Nat → Prop) (a b : Nat)
+    (e : a = b) (h : T (b + 1)) : T (a + 1) := by
+  rw [← e] at h
+  exact h
+```
+The equation e reads from a to b, and <code>rw [e]</code> replaces a by b in the goal. To change h, which contains b, reverse the equation with ←. If you use the wrong direction, Lean reports that it cannot find the pattern. Look at the expression it searches before you try a stronger tactic.
+Some theorems, such as commutativity, match in many places. Give the arguments to say which sum you mean.
+```file|Choose the inner sum explicitly
+example (a b c : Nat) : (a + b) + c = (b + a) + c := by
+  rw [Nat.add_comm a b]
+
+example (a b c : Nat) : a + (b + c) = c + (a + b) := by
+  calc
+    a + (b + c) = (a + b) + c := (Nat.add_assoc a b c).symm
+    _ = c + (a + b) := Nat.add_comm (a + b) c
+```
+The first proof swaps the inner sum. Then both sides are identical, and rw finishes on its own. The second proof regroups first and then swaps the whole sum a + b with c. It needs associativity as well as commutativity.
+? Why does <code>rw [Nat.add_comm]</code> without arguments fail to finish the first example?|It swaps the first sum it finds, which is the whole sum (a + b) + c. The result is c + (a + b), and that does not match the other side.
+# leanlists|A program with a specification
+A machine places two copies of every label in a tray. Is a tray with twice as many places always large enough? Tests with a few inputs can find a mistake. A proof covers every input.
+A list is either empty, written [], or it has a first element x followed by a list xs, written x :: xs. Define the machine by these two cases.
+```file|Copy each label twice
+def duplicateLabels {α : Type} : List α → List α
+  | [] => []
+  | x :: xs => x :: x :: duplicateLabels xs
+
+#eval duplicateLabels [3, 1, 4]
+#eval duplicateLabels ["red", "blue"]
+```
+The definition works for labels of any type α. Lean accepts the recursion because the call uses xs, a smaller part of the input, so it must reach the empty list.
+## The length of the output
+The output should have length 2 * xs.length. The proof is an induction on the list.
+```file|Prove the tray size formula
+theorem duplicateLength {α : Type} (xs : List α) :
+    (duplicateLabels xs).length = 2 * xs.length := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih =>
+    change (duplicateLabels xs).length + 2 = 2 * (xs.length + 1)
+    rw [ih, Nat.mul_succ]
+```
+Write L for the length of the output for xs, and n for the length of xs. The goal is L + 2 = 2 * (n + 1). The hypothesis gives L = 2 * n, and Nat.mul_succ turns the right side into 2 * n + 2. The label x never matters.
+## A second program with the same length
+Now put two copies of the whole input one after the other. For [3, 1] the first machine gives [3, 3, 1, 1] and this one gives [3, 1, 3, 1]. The sign ++ appends one list to another.
+```file|Compare two implementations
+def twoTrays {α : Type} (xs : List α) := xs ++ xs
+
+theorem twoTraysLength {α : Type} (xs : List α) :
+    (twoTrays xs).length = 2 * xs.length := by
+  unfold twoTrays
+  rw [List.length_append, Nat.two_mul]
+
+example : duplicateLabels [3, 1] ≠ twoTrays [3, 1] := by
+  decide
+```
+Both programs satisfy the length theorem, but they do different things. A proved specification guarantees what it says and nothing more. If copies must be neighbors, you need a second theorem.
+## A test for order
+The first machine can process two batches separately and append the results. The second cannot.
+```file|Prove that a batch boundary does not change the result
+theorem duplicateAppend {α : Type} (xs ys : List α) :
+    duplicateLabels (xs ++ ys) =
+      duplicateLabels xs ++ duplicateLabels ys := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih =>
+    change x :: x :: duplicateLabels (xs ++ ys) =
+      x :: x :: (duplicateLabels xs ++ duplicateLabels ys)
+    rw [ih]
+
+example : twoTrays ([3] ++ [1]) ≠ twoTrays [3] ++ twoTrays [1] := by
+  decide
+```
+The induction is on xs because append computes by recursion on its first list. With xs empty, both sides agree at once. With x :: xs, both sides begin with the same two labels and the hypothesis handles the rest. Induction on ys would leave xs ++ [] in the first case, which does not compute.
+Length and batches still allow a machine that replaces every label by 0. Add one more rule, that a single label x gives [x, x]. Then the output is determined. The batch rule splits off one label at a time, the new rule fixes its copies, and the length rule makes the output of the empty list empty.
+? Is a theorem about every list of natural numbers enough to replace a theorem about lists of arbitrary type α?|It settles one choice of type. The polymorphic proof also works for strings and for types you define later because it only uses the list constructors.
+# generalize|An induction hypothesis strong enough to use
+A second machine counts labels. It carries a counter, and for each label it adds one and goes on with the rest.
+```file|Carry a counter through the traversal
+def countFrom {α : Type} : List α → Nat → Nat
+  | [], n => n
+  | _ :: xs, n => countFrom xs (Nat.succ n)
+
+#eval countFrom [8, 6, 7] 10
+```
+Started at zero, it should return the length. Try to prove countFrom xs 0 = xs.length by induction. In the step the machine calls itself with the counter 1, but the hypothesis speaks only of the counter 0. It does not fit.
+The remedy is to prove more. Show countFrom xs n = xs.length + n for <em>every</em> n. The words <code>generalizing n</code> keep n free in the induction hypothesis, so that you can use it with n + 1.
+```file|Prove the invariant before specializing
+theorem countInvariant {α : Type} (xs : List α) (n : Nat) :
+    countFrom xs n = xs.length + n := by
+  induction xs generalizing n with
+  | nil =>
+    change n = 0 + n
+    exact (Nat.zero_add n).symm
+  | cons x xs ih =>
+    change countFrom xs (Nat.succ n) = Nat.succ xs.length + n
+    rw [ih (Nat.succ n), Nat.succ_add, Nat.add_succ]
+
+theorem countFromZero {α : Type} (xs : List α) :
+    countFrom xs 0 = xs.length := by
+  exact countInvariant xs 0
+```
+Follow the step. The hypothesis turns the left side into xs.length + succ n. Then Nat.succ_add and Nat.add_succ move the successor outside on both sides, and the sides are equal. Setting n to zero gives the original claim, because xs.length + 0 computes to xs.length.
+<div class="lab pad"><h3>Find the invariant</h3><p>Change the number of unprocessed labels and the initial counter. Advance one call at a time. Predict which sum will remain fixed even after the list is empty.</p><div id="lpCount"></div><button type="button" class="primary" id="lpStep">Process one label</button> <button type="button" class="secondary" id="lpRestart">Reset trace</button><div class="valueBox" id="lpTrace" role="status"></div></div>
+The sum of remaining labels and counter never changes. Such a quantity is an <strong>invariant</strong>. When a recursive call changes a second argument, write down the hypothesis you would like to have at that call. It tells you what to generalize before the induction.
+You can also state the theorem as ∀ n : Nat, countFrom xs n = xs.length + n and begin the induction before introducing n. The effect is the same.
+? Would it help to generalize the label x as well?|No. The recursive call drops x. Only the counter changes, so only the counter must stay free.
+# evidencefamilies|Evidence built by rules
+Bundled 2 n describes an even number by a count of pairs. You can also describe it by rules. Zero is pairable. If n is pairable, so is n + 2. The keyword <code>inductive</code> defines a proposition whose proofs are built only by the listed rules.
+```file|Two constructors for evidence of evenness
+inductive Pairable : Nat → Prop where
+  | empty : Pairable 0
+  | more (n : Nat) : Pairable n → Pairable (n + 2)
+
+example : Pairable 4 :=
+  Pairable.more 2 (Pairable.more 0 Pairable.empty)
+```
+The example reads from the inside out. Start at 0, add two to reach 2, add two again to reach 4.
+Do the rules describe the same numbers as Bundled 2? One direction uses induction on the <em>evidence</em>. If it was built by empty, there are zero pairs. If it was built by more, the hypothesis gives a count k for the smaller number, and the new count is k + 1.
+```file|Extract an existential count by induction on a derivation
+theorem pairableGivesCount (n : Nat) (h : Pairable n) :
+    Bundled 2 n := by
+  induction h with
+  | empty => exact ⟨0, rfl⟩
+  | more j previous ih =>
+    obtain ⟨k, hk⟩ := ih
+    refine ⟨Nat.succ k, ?_⟩
+    rw [hk, Nat.mul_succ]
+```
+In the step, previous is the evidence for the smaller number j, and ih is the result already proved for it. The other direction starts from a count k and applies the rule more k times, by induction on k.
+```file|Reconstruct a derivation from a witness
+theorem pairsByNumber (k : Nat) : Pairable (2 * k) := by
+  induction k with
+  | zero => exact Pairable.empty
+  | succ k ih =>
+    rw [Nat.mul_succ]
+    exact Pairable.more (2 * k) ih
+
+theorem pairableIff (n : Nat) : Pairable n ↔ Bundled 2 n := by
+  constructor
+  · exact pairableGivesCount n
+  · intro h
+    obtain ⟨k, hk⟩ := h
+    rw [hk]
+    exact pairsByNumber k
+```
+The rules and the count now agree in both directions. The same pattern appears in accounts of languages, where rules define the legal words and a program recognizes them. One theorem says that every accepted word is legal, and the other that every legal word is accepted.
+## A wrong rule
+Suppose someone adds a rule that 1 is pairable. The step from counts to rules still works. The other direction gets a new case that needs a k with 1 = 2 * k, and there is none. The failed case points at the bad rule. If the rule empty is missing instead, no evidence can ever be built, and the step from counts to rules already fails at zero.
+? Which direction would detect a recognizer that always returns false?|The direction from a derivation to acceptance. Take the simplest derivable example and the machine rejects it. The conditional claim about words it accepts can remain vacuously true.
+# kernel|What the checker relies on
+Lean works in stages. First it reads the structure of the text. Then it resolves names, fills in implicit arguments and runs tactics, which together build a term. Finally the kernel checks that the term has the stated type. A faulty tactic can waste time or fail, but a wrong term does not pass the kernel.
+Errors follow the same stages. A missing parenthesis stops the reading. An unknown name stops the second stage. A goal left at the end means that a piece of the proof is missing. No stage checks whether you stated what you meant, so read the theorem itself again.
+## Dependence on axioms
+A parameter such as h : P is an open condition. Whoever uses the theorem must supply it. An axiom is different. It adds a statement to the whole system without proof. The command <code>#print axioms</code> lists the axioms that a theorem uses, directly or through other theorems.
+```file|Inspect dependencies
+#print axioms chainBackward
+#print axioms pairableIff
+#print axioms countInvariant
+
+theorem doubleNegationBack (P : Prop) (h : ¬ ¬ P) : P :=
+  Classical.byContradiction h
+
+#print axioms doubleNegationBack
+```
+The first two theorems use no axioms. The last one, double-negation elimination, uses <a href="#limits">classical logic</a>, and Lean reports three principles.
+<ul><li><strong>propext</strong> says that equivalent propositions are equal.</li><li><strong>Classical.choice</strong> selects an element of any type that has one.</li><li><strong>Quot.sound</strong> says that identified elements become equal in a quotient.</li></ul>
+Many theorems of the library use propext, and proofs that call them inherit it. The three are Lean’s standard axioms. Such a list shows what a proof depends on. It cannot show that axioms you add yourself are consistent.
+The opposite direction needs no axiom. ¬ P is a function from P to False, a proposition without any proof. So a denial applied to p gives the contradiction.
+```file|Introduce a double negation directly
+theorem doubleNegationOut (P : Prop) : P → ¬ ¬ P :=
+  fun p denial => denial p
+```
+From a proof of False every proposition follows. That is why inconsistent assumptions make a theorem worthless.
+## Gaps and automation
+While you work, the placeholder <code>sorry</code> fills a gap, and Lean warns you. The theorem is not proved. In the list of axioms the gap appears as sorryAx, even when it sits in a theorem you only refer to. Check the final results before you trust them.
+The tactic <code>simp</code> simplifies with a large collection of equations. With <code>simp only</code> you name the ones it may use, so a reader can see where the result comes from.
+```file|Limit the simplifier to named rules
+example (n : Nat) : 0 + (n + 0) = n := by
+  simp only [Nat.zero_add, Nat.add_zero]
+```
+Leave routine steps to automation and keep the main idea visible. In the counting proof, that idea was to generalize the counter.
+? Would an empty dependency report for a theorem prove that a physical tray has enough space?|It describes dependencies of a term in a formal system. The dimensions of the physical tray and the claim that the formal model represents them require separate evidence.
+# leanreview|Repairing a proof
+Start with the first error in the file. Compare the type that Lean expects with the type it found, and look for the first difference.
+<ul><li>You have an implication and need its conclusion. Supply the missing input.</li><li>An equation points the wrong way. Use .symm.</li><li>Only the grouping differs. Use associativity.</li><li>The induction hypothesis has a fixed value where the call needs another. Generalize before the induction.</li></ul>
+## Two bags in one delivery
+Two bags b and c are each arranged in bundles of size m. Show the same for b + c. A first attempt uses the k bundles of the first bag as the witness. The goal becomes m * k + c = m * k, and the leftover c shows what was forgotten. Open the second premise too, and add the counts.
+```file|Combine two independently supplied witnesses
+theorem joinBundles (m b c : Nat)
+    (hb : Bundled m b) (hc : Bundled m c) :
+    Bundled m (b + c) := by
+  obtain ⟨k, bk⟩ := hb
+  obtain ⟨j, cj⟩ := hc
+  refine ⟨k + j, ?_⟩
+  calc
+    b + c = m * k + m * j := by rw [bk, cj]
+    _ = m * (k + j) := (Nat.mul_add m k j).symm
+```
+The last step uses distributivity, m * (k + j) = m * k + m * j, from right to left.
+## A small project
+One bag comes in groups of six and another in groups of ten. Prove that the combined delivery can be paired. Write the statement first. You can finish with earlier theorems alone, without opening a witness.
+? Which lemma should be the last one in the proof?|The conclusion concerns a sum, so joinBundles with m equal to two can finish. It needs a pairing proof for each bag. Use splitBundles with the factors two and three, then two and five.
+```file|Check your solution against a term built from earlier theorems
+theorem deliveryPairs (b c : Nat)
+    (hb : Bundled 6 b) (hc : Bundled 10 c) :
+    Pairable (b + c) := by
+  have leftPairs : Bundled 2 b := splitBundles 2 3 b hb
+  have rightPairs : Bundled 2 c := splitBundles 2 5 c hc
+  exact (pairableIff (b + c)).mpr
+    (joinBundles 2 b c leftPairs rightPairs)
+
+#print axioms deliveryPairs
+```
+The theorem pairableIff turns Pairable into Bundled in the forward direction. We have Bundled and want Pairable, so we use .mpr. Now change ten to nine. An empty first bag and one group of nine give an odd total. No repair of the proof can help, because the statement is false.
+# proofspec|From one theorem to a specification
+The warehouse manager points to deliveryPairs and asks whether the boxes can go onto a belt with room for forty pairs. The theorem does not say. A thousand buttons can be paired and still overload the belt. Capacity is a separate requirement.
+State that some number of pairs accounts for the whole bag <em>and</em> that the same number fits. Both facts must stand under one ∃. Otherwise a small, unrelated number could satisfy the second.
+```file|Tie the capacity test to the grouping witness
+def FitsBelt (capacity b : Nat) : Prop :=
+  ∃ k : Nat, b = 2 * k ∧ k ≤ capacity
+
+theorem fitsImpliesPairable (capacity b : Nat)
+    (h : FitsBelt capacity b) : Pairable b := by
+  obtain ⟨k, grouped, _⟩ := h
+  exact (pairableIff b).mpr ⟨k, grouped⟩
+
+example : FitsBelt 40 80 := by
+  refine ⟨40, rfl, ?_⟩
+  exact Nat.le_refl 40
+```
+Forgetting the bound gives back Pairable, so all earlier theorems still apply. The reverse needs new evidence. A bag of 82 buttons makes 41 pairs, one too many.
+## A bound from the certificate
+A useful consequence for the operator is that a fitting bag has at most twice as many buttons as the belt has places for pairs.
+```file|Turn a certificate into a numerical bound
+theorem beltBound (capacity b : Nat) (h : FitsBelt capacity b) :
+    b ≤ 2 * capacity := by
+  obtain ⟨k, grouped, small⟩ := h
+  rw [grouped]
+  exact Nat.mul_le_mul_left 2 small
+
+example : ¬ FitsBelt 40 82 := by
+  intro h
+  have impossible : ¬ (82 ≤ 2 * 40) := by decide
+  exact impossible (beltBound 40 82 h)
+```
+The second proof does not search through all possible counts. Every count would imply 82 ≤ 80, and that is false. To refute an existence claim, derive a consequence that does not mention the witness and refute the consequence.
+? A delivery has 79 buttons. Does the inequality in beltBound show that it fits?|No. The inequality 79 ≤ 80 holds, but 79 is odd and cannot be paired. Both requirements must be tested.
+## Tests at the boundary
+Check a specification at its edges before you study its proof. Try an empty delivery on an empty belt, a delivery that exactly fits, one button too many and one pair too many. For each, say whether pairing fails, capacity fails or both do. If the tray has separate lanes for colors, a total bound is not enough, because one lane can be overloaded. Each lane then needs its own count and its own bound.
+# leanlaws|Laws bundled into a class
+The proof of 0 + n = n used only how addition on natural numbers behaves. Integers and fractions behave in a similar way. Must you prove the same fact again for each kind of number? You can instead write down the laws once and prove the theorem from them.
+Lean writes the integers, the whole numbers with their negatives, as <strong>Int</strong>. A <strong>class</strong> collects operations together with the laws they must obey.
+```file|State two laws and prove them for the integers
+class Combine (R : Type) extends Add R where
+  blank : R
+  comm : ∀ a b : R, a + b = b + a
+  add_blank : ∀ a : R, a + blank = a
+
+instance : Combine Int where
+  blank := 0
+  comm := Int.add_comm
+  add_blank := Int.add_zero
+```
+Read the class as a form to fill in for a type R. The words <code>extends Add R</code> demand an addition on R, so that a + b makes sense. The field blank is an element of R. The fields comm and add_blank are laws, and a law can only be filled in with a proof.
+The <strong>instance</strong> fills in the form for Int. Its blank element is 0, and two theorems from Lean’s library prove the laws. Lean already knows an addition for Int and uses it.
+## A theorem from the laws alone
+```file|Prove once, use for every instance
+open Combine
+
+theorem blank_add {R : Type} [Combine R] (a : R) : blank + a = a := by
+  rw [comm, add_blank]
+
+example (n : Int) : 0 + n = n := blank_add n
+```
+The square brackets in <code>[Combine R]</code> tell Lean to find an instance for R by itself. The line <code>open Combine</code> lets you write comm in place of Combine.comm. The proof swaps the sum and then removes blank. It uses nothing else about R.
+A theorem proved from the laws holds for <em>every</em> type that has an instance. The work moves to the instance. Whoever claims one for the real numbers must still prove that real numbers obey the laws. The theorem alone does not show this.
+## Data with named parts
+A <strong>structure</strong> bundles data under names. A place in the warehouse has a row and a box.
+```file|Name the parts of a place
+structure Place where
+  row : Int
+  box : Int
+
+def up (p : Place) : Place := ⟨p.row + 1, p.box⟩
+
+theorem up_keeps_box (p : Place) : (up p).box = p.box := rfl
+
+example (p q : Place) (h : p = q) : p.row = q.row :=
+  congrArg Place.row h
+```
+Angle brackets list the parts in order. If p is a place, p.row and p.box are its parts. The function up changes the row only, and the theorem follows by computation. The last example uses congrArg with the function that reads off the row. Equal places have equal rows.
+## Impossible cases and cases on any statement
+```file|Two ways to split off a case
+example (a b : Nat) (h : a < a) : a = b :=
+  absurd h (Nat.lt_irrefl a)
+
+theorem decideOne (P Q : Prop) (yes : P → Q) (no : ¬ P → Q) : Q := by
+  cases Classical.em P with
+  | inl h => exact yes h
+  | inr h => exact no h
+
+#print axioms blank_add
+#print axioms decideOne
+```
+In the first example the premise a &lt; a is impossible. The term <code>absurd</code> takes a proof of a statement and a proof of its negation, and it proves whatever the goal asks. The library theorem Nat.lt_irrefl a says ¬ a &lt; a.
+The second example splits on whether P holds. <code>Classical.em P</code> proves P ∨ ¬ P, the <strong>law of excluded middle</strong>. It says that one of the two holds and does not tell which, so it belongs to <a href="#limits">classical logic</a>. The last command shows this. The theorem decideOne depends on Lean’s classical axioms, while blank_add depends on none.
+? Someone proves a theorem for every R with [Combine R] and applies it to a type of colors, where + mixes two colors. What is still missing?|An instance for the colors. It needs a mixing operation, a blank color that changes nothing, and proofs that the order of mixing does not matter and that blank really changes nothing.
+# practice|An independent proof|Practice
+When you add three numbers, does it matter which pair you add first? Compare (2 + 3) + 4 with 2 + (3 + 4). Both give 9. The order of the numbers stays the same and only the grouping changes. This property is called <strong>associativity</strong>.
+Prove that (a + b) + c = a + (b + c) for all natural numbers. Use only A0, AS, equality and induction. Write a reason for every step before you open the hints.
+? Which number should change during induction?|Choose c. It appears on the right of an addition on both sides, exactly where AS can remove one successor. Keep a and b arbitrary and fixed during the proof.
+? How do I start?|When c = 0, A0 turns (a + b) + 0 into a + b. On the right, use A0 inside the parentheses to turn a + (b + 0) into a + b. The two results agree.
+<details><summary>Compare your step with a complete solution</summary><p>Assume (a + b) + c = a + (b + c) for an arbitrary c. Our new target is (a + b) + S(c) = a + (b + S(c)).</p><ol><li>Start with (a + b) + S(c). By AS this equals S((a + b) + c).</li><li>Use the induction hypothesis inside S to obtain S(a + (b + c)).</li><li>Read AS backward with x = a and y = b + c. This gives a + S(b + c).</li><li>Read AS backward again, now on S(b + c), to obtain a + (b + S(c)).</li></ol><p>This establishes the next case from the current one. The base and step prove the claim by induction for every c. Since a and b were arbitrary, the result holds for all three numbers.</p></details>
+Review your proof by covering the reasons and supplying them again. If you catch yourself saying “clearly,” name the rule that licenses the move. If a line depends on a temporary assumption, find the place where you close it.
+# transfer-review|Counterexamples to a universal claim
+? How many examples disprove a claim about every integer?|One verified counterexample is enough because the claim allows no exceptions.
+# sources|Sources and further reading
+For another system of proof, compare the natural deduction examples in <a href="https://forallx.openlogicproject.org/">forall x · Calgary</a>. The <a href="https://builds.openlogicproject.org/open-logic-complete.pdf">Open Logic Project</a> develops proofs and interpretations in detail. For the precise conditions on arithmetic, read the Stanford Encyclopedia of Philosophy on <a href="https://plato.stanford.edu/entries/goedel-incompleteness/">Gödel’s incompleteness theorems</a>.
+For Lean, the book <em>Theorem Proving in Lean 4</em> has chapters on <a href="https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/">propositions and proofs</a>, <a href="https://lean-lang.org/theorem_proving_in_lean4/Tactics/">tactics</a>, <a href="https://lean-lang.org/theorem_proving_in_lean4/Inductive-Types/">inductive types</a> and <a href="https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/">axioms and computation</a>.
+Continue with <a href="logical-frameworks.html">Logical Frameworks</a> to compare proof systems, or see how choosing different starting rules affects <a href="axioms-of-geometries.html">geometry</a>.

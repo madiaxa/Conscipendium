@@ -1,0 +1,100 @@
+# strategy|Customers and positioning|people|Ask three people about their last purchase again|Write a plan with a condition for stopping > marketing#plan
+A leaking bottle becomes famous through|2|interpret|1=Advertising is believed to repair a bad product.
+How does advertising relate to marketing?|1|recall|1=Marketing and advertising are believed to be the same.
+A lunch takes 40 minutes and|1|judge|1=More guests are believed to make a better kitchen.
+Which question to a customer brings|2|judge|1=A polite guess about the future is taken for evidence.
+A gap on a map of|2|judge|2=An empty place is believed to be a chance as long as nobody has seen it.
+What is a segment?|1|recall|1=The segment is believed to be a part of the message and not of the buyers.
+What is the position of a|1|recall|1=The position is confused with the place on the shelf.
+Which question asks about real behavior?|1|apply|1=Praise from a customer is taken for behavior.
+Why should a marketing plan name|2|explain|3=A public condition is believed to serve the competitors.
+A night bus is empty although|2|judge|1=Every weak sale is believed to be a lack of attention.
+A company sells dish soap in|1|apply|The kind of product is confused with its difference from others.
+You interview people about lunch. Is|1|judge|Friendly words are believed to predict a purchase.
+A town library wants more visitors|3|design|The plan begins with a poster and not with the people it should serve.
+# economics|Value of a customer|money|Follow one customer through all purchases again|Set a price from the reaction of buyers > economy#response
+The margin is $4 for each|2|calculate|3=Only the repeat purchases are counted, and the first is left out.
+Winning a customer costs $9 and|2|interpret|1=Growth is believed to repair a loss on each customer.
+What is the margin on one|1|recall|1=The price is taken for the margin.
+60% of customers buy again each|2|calculate|1=The repeat rate is added to 1.
+A customer makes 2.5 purchases with|1|calculate|3=The two numbers are divided.
+Which change raises lifetime value from|2|interpret|1=A small change of the margin is believed to matter as much as a longer relationship.
+A customer costs $12 to win|1|calculate|Two purchases are believed to be enough, because the result is rounded down.
+With a repeat rate of 80%,|2|calculate|The repeat rate is read as 8 further purchases in 10.
+A share of the customers buys|2|calculate|The group with the higher margin is believed to be worth more.
+At a price of $10 a|2|calculate|The higher revenue is believed to give the higher profit.
+Winning a subscriber costs $30, and|1|calculate|The price of the subscription is used and not its margin.
+After each purchase the same share|2|calculate|A repeat rate of 80% is believed to mean about 4 purchases, because 0.8 × 5 = 4.
+# memory|Memory and availability|memory|Link the brand to the moment of buying again|Compare the size and the loyalty of brands > marketing#effect
+What does the double jeopardy pattern|2|recall|1=Small brands are believed to have especially loyal buyers.
+What is mental availability?|1|recall|2=Being easy to remember is confused with being easy to find.
+People know your brand name but|2|apply|1=The name is believed to be the only link that memory needs.
+In a town of 1,000 households,|1|calculate|The share of buyers is believed to equal the share of sales.
+Does the action make a brand|1|apply|A brand that people like is believed to sell wherever it is.
+# diffusion|Diffusion of innovations|diffusion|Calculate the next year from the last one again|Compare this curve with that of a custom > culture#curve
+In the Bass model p =|2|calculate|1=Only the people who join without an example are counted.
+Sales of a lasting product rise|2|explain|2=A fall in sales is believed to show the character of the first buyers.
+Who adopts first in the model|1|recall|1=The first large group is taken for the first group.
+In a Bass model with p|1|calculate|1=3% is read as 30%.
+What does q stand for in|1|recall|1=The letter is believed to stand for quality.
+Order the groups by when they|1|recall|The early majority is placed before the early adopters.
+In a model, 300 households join|1|calculate|Only the second year is given.
+A Bass model has p =|3|calculate|The rate of the first year is used again, without imitation.
+The curve shows how many households|2|interpret|The highest point of the curve is taken for the highest sales.
+# networks|Networks and chance|networks|Follow a message from friend to friend again|Compare simple and complex contagion > culture#network
+A new habit costs effort, and|2|design|1=Spreading single people widely is believed to be best for every behavior.
+What are weak ties good for?|1|explain|1=Weak ties are believed to change habits.
+What is a complex contagion?|1|recall|2=Complex contagion is confused with a spread by one contact.
+Every customer brings 0.75 new ones|2|calculate|1=Only the first round of new customers is counted.
+Each customer brings 0.5 new ones.|1|calculate|1=Only the first round of new customers is counted.
+When is a product viral in|1|recall|1=A large number of views is believed to be viral growth.
+Why does even viral growth end?|1|explain|2=The number of new customers for each old one is believed to turn negative.
+Ten people hear about a song.|2|calculate|One listener in two is believed to be needed, whatever the number of friends.
+In the Music Lab experiment of|2|recall|1=Popularity is believed to show quality.
+In the Music Lab experiment, listeners|2|recall|1=The best songs are believed to win in every group.
+What is social proof?|1|recall|2=The choice of others is confused with a test of the product.
+Eight people tell 5 friends each|2|calculate|The same number of people is added in every round.
+Advertising wins 200 customers, and every|2|calculate|Only the first round is added, which gives 320.
+A book studies 20 videos that|2|judge|What all winners share is believed to be the cause of winning.
+# media|Kinds and costs of advertising|cost|Follow a thousand showings to one sale again|Compare the next dollar in two channels > marketing#effect
+Showings cost $10 per thousand, 2%|2|calculate|1=The price of a click is given as the price of a customer.
+What does direct response advertising ask|1|recall|1=The two kinds of advertising are exchanged.
+What is the drawback of publicity?|1|recall|1=Publicity is believed to be expensive because it is valuable.
+What does CPM stand for?|1|recall|1=M is believed to stand for a click or a month.
+A thousand showings cost $8 and|1|calculate|2=A tenth of the right price is given.
+A click costs $0.80 and 4%|1|calculate|1=The price of a click is multiplied by 4.
+What is a funnel?|1|recall|1=The word is believed to name a kind of advertisement.
+An advertisement is shown 20,000 times.|1|calculate|The two shares are added.
+Is it brand advertising or direct|1|apply|Every advertisement with a company’s name is called direct response.
+An advertisement is shown 50,000 times|2|calculate|The 4% are taken of all viewers and not of those who click.
+Which channel wins a customer for|3|calculate|The cheapest showings or the most clicks are believed to give the cheapest customers.
+A campaign reaches 60% of a|1|calculate|The number is believed to be a percentage of people and so cannot exceed 100.
+# message|The message|message|Say what changes for the buyer again|Look for devices that replace a reason > propaganda#devices
+How many points should one advertisement|1|recall|2=More reasons are believed to persuade more.
+Viewers love a funny film and|2|explain|2=An entertaining film is believed to work by itself.
+Is it a feature or a|1|apply|A technical number is believed to be a benefit.
+One sentence of this advertisement makes|1|judge|An impressive sentence is taken for a reason.
+A bicycle light has a battery|2|design|All features are listed, and the reader has to find out what they are good for.
+# causal|Measuring what advertising causes|cause|Compare two groups chosen by chance again|Judge a natural comparison without chance > knowing#cause
+People who saw an advertisement buy|2|explain|1=Only the size of the difference is questioned and not the choice of the groups.
+What is a holdout?|1|recall|1=A person who refuses to pay is confused with a person who is not shown the message.
+1,000 people saw an ad and|2|calculate|1=All sales in the first group are credited to the advertisement.
+Why do people who see search|2|explain|1=The difference is believed to show the strength of the advertisement.
+Match each problem with the remedy.|2|design|A larger sample is believed to repair every comparison.
+Half the visitors, picked by chance,|1|interpret|All sales on the new page are credited to the new page.
+Chance divides 20,000 people into two|2|calculate|The cost is divided by all buyers who saw the advertisement.
+You compare two versions of a|2|design|The test is believed to be finished when the hoped-for result appears.
+Were the groups made by chance,|1|judge|Any two large groups are believed to be comparable.
+# returns|Effectiveness and returns|effect|Look at what the last dollars brought again|Set a budget from marginal returns > economy#choice
+The first $500 in a channel|2|interpret|1=The average cost of a customer is believed to guide the next step.
+What is the marginal return?|1|recall|1=The first dollar is believed to show what the next one will bring.
+$300 won 80 customers and the|1|calculate|1=The average of all customers is given.
+What did a study of 288|2|recall|1=Sales are believed to grow in step with advertising.
+Four steps of $100 win 40,|2|calculate|All four steps are taken, because the budget as a whole earns money.
+A study finds that sales rise|1|calculate|Sales are believed to rise by 20% as well.
+# honesty|Deception and fair persuasion|tricks|Look for what a design hides again|Judge a borderline case with reasons > ethics#method
+Which recommendation meets the American rule|2|judge|3=Any label is believed to be enough, wherever it stands.
+What is a dark pattern?|1|recall|3=The term is taken literally as a dark color.
+Which acts are deceptive?|1|judge|Paying for reviews is believed to be fair as long as the buyers are real.
+Match each dark pattern with an|1|apply|A design is believed to be fair as long as nothing on the page is false.
+A streaming service lets people join|2|judge|A rule that is written in the terms is believed to be fair for that reason.

@@ -1,0 +1,34 @@
+# discovery|Discovery|discovery|Read the table of discovery tools again|Decide which sanction fits a lost video file
+Match each federal discovery tool with its limit or condition.|1|recall|Every tool is thought to work against anybody without a court order.
+A company’s investigator writes notes of a witness interview because a lawsuit is expected. The witness is alive and willing to talk to both sides. The opponent asks for the notes. What is the likely ruling in federal court?|2|apply|3=Work product is thought to protect only what a lawyer writes.
+A company should have kept its security video for a lawsuit. An employee carelessly let it be erased, and it cannot be replaced. The loss harms the other side. What may a federal court do under Rule 37(e)?|3|judge|1=Any loss of evidence is thought to allow an adverse instruction.
+A party asks for every e-mail that 200 employees sent in ten years. The dispute is about one invoice for $9,000. Explain how a federal court would judge the request, and suggest a better one.|2|explain|Relevance alone is thought to be enough.
+# early|Injunctions, default and dismissal|early|Go through the four requirements for a preliminary injunction again|Test a second voluntary dismissal
+What must a person establish to receive a preliminary injunction in federal court? Choose all that apply.|2|recall|A mere possibility of harm is thought to be enough.
+A defendant was served, never appeared and is an adult business owner. The complaint seeks an unspecified sum for pain and suffering. Who may enter a default judgment?|2|apply|1=The clerk is thought to handle every default.
+A plaintiff files a notice of dismissal before the defendant responds. The plaintiff sues again on the same claim and once more files a notice of dismissal before any response. What is the effect of the second notice?|3|apply|2=A dismissal by notice is thought to be always without prejudice.
+A federal temporary restraining order issued without notice expires after no more than [[#14]] days, unless it is extended for good cause or by consent.|1|recall|The order is thought to last until trial.
+# summary|Summary judgment|summary|Trace the burden through its three steps again|Compare the burden of a California defendant
+A defendant moves for summary judgment in federal court. The plaintiff must prove at trial that a machine was defective. What must the defendant do first?|2|explain|1=The moving party is thought to have to disprove the other side’s case.
+In a suit over a car crash, the only issue is who had the green light. The defendant moves for summary judgment. Sort the plaintiff’s responses by whether they can create a genuine dispute.|3|judge|Any statement in the file is thought to count as evidence.
+A California defendant wants summary judgment because the plaintiff cannot prove causation. How does the defendant’s first step differ from federal practice?|2|recall|1=The two motions are thought to be identical.
+# jury|Jury trial|jury|Read the table on federal civil juries again|Decide the order of trial for a mixed case
+A plaintiff seeks damages for past trespass and an injunction against future trespass. Both depend on where the boundary runs. Who normally decides that question first in federal court if a jury was demanded in time?|2|apply|1=An injunction in the case is thought to remove the jury.
+In federal civil cases a jury has at least [[#6]] and no more than [[#12]] members.|1|recall|Every jury is thought to need twelve members.
+A lawyer believes that a proposed federal jury instruction misstates the law. What preserves the point for appeal?|2|apply|2=New arguments are thought to be welcome on appeal.
+# motions|Trial and post-trial motions|motions|Move through the stages of a case again and watch the 28 days|Trace a ground that was raised too late
+A defendant in a federal jury trial makes no motion before the case goes to the jury. The jury finds for the plaintiff on very weak evidence. Which motion can the defendant still make 10 days after judgment?|3|apply|1=The renewed motion is thought to stand alone.
+In federal court, a motion for a new trial must be filed no later than [[#28]] days after the entry of judgment.|2|recall|The 30 days for an appeal are used for the motion.
+Put these steps of a federal jury case in the order in which they can first be taken by a defendant.|3|apply|The renewed motion is thought to come before the verdict.
+# preclusion|Claim and issue preclusion|preclusion|Go through the conditions for each doctrine again|Compare one crash under two tests
+A driver sues for a broken arm after a collision and loses at trial. The driver then sues the same defendant for damage to the car in that collision. Under the transactional test, what is the result?|2|apply|2=Only what was argued is thought to be barred.
+A court enters a default judgment for breach of contract. In a later case about a different contract, the winner says that the first judgment settles that the parties had a partnership. Why does issue preclusion fail?|3|apply|1=A default judgment is thought to have no effect at all.
+Ten people became ill at one dinner. The first sues the caterer for $2,000 and wins, with a finding that the food was spoiled. The second, who knew of the first case, sues for $900,000 and wants to use the finding. Should a federal court allow it? Argue both sides.|3|judge|A finding is thought to bind the loser in every later case without a look at fairness.
+# appeal|Appeal|appeal|Read the ways to appeal before the final judgment again|Choose the standard for a mixed ruling
+Sort these federal district court orders by whether a party can normally appeal at once as of right.|2|apply|Every important order is thought to be open to an immediate appeal.
+Match each ruling with the standard of review in a federal court of appeals.|2|recall|Appeal courts are thought to look at every question afresh.
+In a federal civil case between private parties, the notice of appeal is due within [[#30]] days after entry of judgment.|1|recall|The 28 days for motions after trial are used for the appeal.
+# california|California civil practice|california|Compare the two columns of the last table again|Trace a missed motion through both systems
+Match each point with the California rule for an unlimited civil case.|2|recall|The federal numbers are thought to apply in state court.
+A plaintiff’s lawyer in California misses a deadline, and the case is dismissed. The lawyer swears to the fault. The plaintiff asks for relief four months later, in proper form. The dismissal was caused by the lawyer’s neglect. What must the court do?|3|apply|2=All relief for neglect is thought to be discretionary.
+A California defendant made no motion for a directed verdict. The jury returned a verdict without substantial evidence. Which statement is right?|2|apply|1=The federal requirement of an earlier motion is thought to apply in California.

@@ -1,0 +1,67 @@
+<p class="lead">A letter in the newspaper makes you nod until the last line. Your neighbor reads the same letter and is furious. Both of you react to the whole text at once. Neither could say which sentence carries the weight. In this tutorial you will take a short argument apart like a clock, lay the pieces on the table and see which of them holds the others up.</p>
+You need one text of 100 to 300 words that wants to convince you, such as a letter to an editor, a review or a speech. No knowledge of logic is assumed.
+<p class="note">In everyday speech an argument is a quarrel. Here an <strong>argument</strong> is a set of reasons that are meant to support a claim. The library in the example is invented.</p>
+# claim|The claim and its reasons|Read it
++ choose-text|Choose a text you do not already love
+Take a text about a question on which you have not made up your mind. If you choose a view that you hate, you will only look for faults. If you choose one that you share, you will find none.
+Copy it out and give each sentence a number.
+> Every sentence has a number, and you have read the whole text twice.
++ find-claim|Find the conclusion
+Ask what the author wants you to believe or do after the last word. That is the <strong>conclusion</strong>. It can stand anywhere, even in the first sentence. Often a word points to it, such as <em>so</em>, <em>therefore</em> or <em>should</em>.
+If you are not sure, put <em>because</em> between two sentences and read them aloud. “We should open on Sundays because many people work on weekdays” makes sense. The other way round it does not. The conclusion is what stands before <em>because</em>.
+> You can write the conclusion in one sentence of your own, and the author would agree that they said it.
++ find-reasons|Mark the reasons and leave the rest
+A sentence that gives you a cause to accept the conclusion is a reason. Philosophers call it a <strong>premise</strong>. The rest is background, a story, an example or mood. It may be true and important, but the conclusion does not rest on it.
+Sort this letter. Which sentence sounds important and does no work?
+<div class="lab pad"><h3>Sort the sentences</h3><p class="guide">Choose a role for each sentence, then check all of them.</p><ol id="argSort"></ol><div class="run"><button type="button" class="primary" id="argCheck">Check the roles</button> <button type="button" class="secondary" id="argClear">Start again</button></div><div class="valueBox" id="argSortRead" role="status"></div></div>
+> In your own text, each number has one of three marks: conclusion, reason or background.
+# hidden|The unspoken reason|Fill the gap
++ add-hidden|Write down the reason that nobody said
+Look at two sentences from the letter. Many people work from Monday to Saturday. The library closes before they finish. Does it follow that the library should open on Sundays? Only if you add something that the author took for granted: the town should offer its library to people who cannot come now.
+Such a step is a <strong>hidden premise</strong>. Nearly every argument in daily life has one, and disagreements often hide there. To find it, look for something that the conclusion mentions and the reasons do not connect. Then test your sentence with <a href="https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Thinking_Well_-_A_Logic_And_Critical_Thinking_Textbook_4e_(Lavin)/03%3A_Argument_Mapping/3.02%3A_Missing_Assumptions">Andrew Lavin’s negative test</a>. Deny it, and see whether the argument falls apart. If the argument still makes sense, it did not need the sentence.
+When you add one, choose the most sensible version that makes the argument work. Philosophers call this the <a href="https://plato.stanford.edu/ENTRIES/logic-informal/">principle of charity</a>. A silly version is easy to defeat and teaches you nothing.
+<div class="lab pad"><h3>Name the missing step</h3><p class="guide">Which unspoken belief connects the reason with the conclusion?</p><p id="argGapAsk"></p><div class="bank" id="argGapPick" role="group" aria-label="Answers"></div><div class="valueBox" id="argGapRead" role="status"></div><button type="button" class="secondary" id="argGapNext">Next</button></div>
+> Your list has at least one sentence that the author did not write. Mark it, so that you do not blame the author for your words.
+# map|A drawing of the argument|Draw it
++ draw-map|Draw what rests on what
+Write the conclusion at the top of a page. Write each reason below it and draw a line upward to what it supports. There are two ways in which reasons can work, and the drawing shows the difference.
+<ul><li><strong>Reasons that need each other</strong> share one line. If you take one away, the others support nothing.</li><li><strong>Reasons that stand alone</strong> have a line each. If one falls, the others still hold.</li></ul>
+In the example, reasons A, B and H belong together, and reason C stands alone. Suppose somebody shows that the library is in fact open until ten at night, so that B is false. What is left of the argument?
+<div class="lab pad"><h3>Take away a reason</h3><p class="guide">Remove the tick at B first. Which lines survive?</p><div id="argParts"></div><svg class="plot xp" id="argMap" viewBox="0 0 620 330" role="img" aria-label="Map of the argument. Reasons A, B and H support the conclusion together, and reason C supports it alone. An objection O weighs against it."></svg><div class="valueBox" id="argMapRead" role="status"></div><p class="note">The map shows which support remains. It cannot tell you how much weight a reason has.</p></div>
+A and H may still be true. Without B they no longer lead anywhere. Only C still supports the conclusion, and one reason about students may be too little for a decision that costs money.
+Drawing such maps seems to help. At Princeton University, students in a seminar on them <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6279835/">improved more in a test of reasoning</a> than a comparison group. They had not been assigned by chance and also received much personal advice, so the maps may not explain all of the difference.
+> In your drawing, every reason has a line that ends at the conclusion or at another reason. A sentence without a line is background.
+# test|Three questions for every reason|Test it
++ ask-three|Test each reason
+Ask three questions, and write the answers beside the line.
+<ol><li><strong>Is it acceptable?</strong> Is it true, or at least well supported? Where could you look?</li><li><strong>Is it relevant?</strong> If it is true, does it make the conclusion more likely at all?</li><li><strong>Is it sufficient?</strong> Do the reasons together carry a conclusion as strong as this one?</li></ol>
+The first is about facts and the other two are about the connection. Keep them apart. To test the connection, pretend for a moment that every reason is true. A true sentence can be a bad reason, and a false one can be perfectly relevant.
+<div class="lab pad"><h3>The failed question</h3><p class="guide">Assume that nothing is known except what you read.</p><p id="argFailAsk"></p><div class="bank" id="argFailPick" role="group" aria-label="Answers"></div><div class="valueBox" id="argFailRead" role="status"></div><button type="button" class="secondary" id="argFailNext">Next</button></div>
+> Beside each line stands a word for each of the three questions, and for at least one fact you looked it up.
++ find-objection|Look for the best objection
+Now change sides. What would a clever and friendly person say against it? There are three places to aim at: a reason, the connection or the conclusion itself.
+Against the library letter one might say that Sunday hours cost money, and that the town would shorten the hours on weekdays to pay for them. This does not make any reason false. It puts a weight on the other side.
+Then ask whether the author could answer. An argument that has met its best objection is stronger than one that nobody has questioned.
+> You wrote down one objection that made you hesitate. If all of your objections seem foolish, ask somebody who disagrees with you.
+# judge|Your judgment|Decide
++ write-verdict|Write your judgment in four sentences
+Use this pattern, and be as fair as if the author were reading over your shoulder.
+```file|A pattern for your judgment
+The author claims that ...
+The strongest reason is ..., because ...
+The weakest point is ..., because ...
+I am convinced / not convinced / undecided, and I would change my mind if ...
+```
+The last half sentence is the most useful one. If nothing could change your mind, you have not judged the argument. You have only met it.
+Remember also that a bad argument can have a true conclusion. If you defeat the letter, you have not shown that the library should stay closed.
+> Give your four sentences to somebody who read the text. They recognize the author’s view in the first one.
+# faults|Find a fault
+? I cannot find a conclusion.|Perhaps there is none. A report, a story or a complaint does not have to argue. Ask what the author would like you to do. If you find no answer, choose another text.
+? Everything looks like a reason.|Cross out one sentence and read the rest. If the conclusion is just as well supported as before, the sentence was background.
+? The author is unpleasant, or gains something from it.|That is a good cause to check the facts more carefully. It does not show that the reasons are bad. A company can be right about its own product.
+? I find a fault in every argument.|Few everyday arguments prove anything beyond doubt. Ask whether the reasons are good enough for what is at stake, and test one of your own opinions as strictly.
+# next|What to read next
+<a href="how-we-know-what-we-know.html">How We Know What We Know</a> asks when a fact is well supported. <a href="logical-frameworks.html">Logical Frameworks</a> makes the step from reasons to conclusion exact. For texts that try to convince you without reasons, read <a href="propaganda-and-its-many-forms.html">Propaganda and its Many Forms</a>.
+# sources|Sources and what was tested
+The letter about the library and all other examples were written for this page. The method combines common steps from the sources below. It has not been tried with readers yet, and no philosopher has reviewed it.
+<ul><li>Arguments, words that point to a conclusion, and the difference between testing the facts and testing the logic: OpenStax, <a href="https://openstax.org/books/introduction-philosophy/pages/5-3-arguments">Introduction to Philosophy, section 5.3</a>.</li><li>Hidden premises, charity, diagrams, and the three tests of acceptability, relevance and sufficiency: Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/ENTRIES/logic-informal/">Informal Logic</a>, sections 3 and 4.</li><li>The negative test, and reasons that work together or alone: Andrew Lavin, <a href="https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Thinking_Well_-_A_Logic_And_Critical_Thinking_Textbook_4e_(Lavin)/03%3A_Argument_Mapping/3.02%3A_Missing_Assumptions">Thinking Well, section 3.2</a>, a free textbook.</li><li>Maps of arguments in teaching: Simon Cullen and colleagues, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6279835/">Improving analytical reasoning and argument understanding</a>, npj Science of Learning, 2018. It compared 105 students of the seminar with 56 others and names its own limits.</li></ul>

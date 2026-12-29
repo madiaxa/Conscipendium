@@ -1,0 +1,12 @@
+# idea|Shout and listen
+Shout toward a cliff. If the echo returns after two seconds, the sound has traveled there and back, so the cliff is one second of sound away, some 340 meters. A bat does it with squeaks. <strong>Radar</strong> does it with radio waves. An antenna sends a short pulse, falls silent and listens. The word began as an American abbreviation for <em>radio detection and ranging</em>.
+The delay gives the distance. The direction in which the antenna points gives the direction. If the echo comes back at a slightly higher pitch, the object is approaching. This is the <a href="glossary-doppler.html" class="termLink">doppler</a> effect.
+Radio waves pass through night, fog and cloud. That is why ships, airplanes and weather services rely on radar. Rain returns an echo too, and from its strength one can estimate how hard it is raining.
+# example|A worked example
+An echo returns 0.0002 s after the pulse. The wave has covered 300,000 × 0.0002 = 60 km there and back, so the object is 30 km away.
+# try|Measure the distance
+Predict how long the echo takes from an airplane 30 km away.
+LAB
+# check|A distinction to remember
+A radar does not see a picture of the object. It measures delay, direction, strength and change of pitch, and others can hear its pulses.
+? The radar sends its next pulse after 500 µs. What goes wrong with an object at 100 km?|Its echo needs 667 µs and arrives after the second pulse. The radar may take it for the echo of that pulse and report an object only 25 km away.

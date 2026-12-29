@@ -1,0 +1,12 @@
+# idea|One person, many purchases
+A café sells you one coffee and earns a dollar on it. If you come back every week for two years, it earns about a hundred. To the café, the two visits that made you a regular were worth far more than the first dollar suggested. The expected profit from all purchases of one customer together is the <strong>customer lifetime value</strong>.
+A simple estimate multiplies three things: the profit on each purchase, the number of purchases in a year and the number of years a customer stays. Staying longer usually matters most and is easy to overlook, because the loss of a customer makes no sound.
+# example|A worked example
+Each purchase leaves $4 after costs, and a typical customer buys five times. The lifetime value is 5 × $4 = $20.
+If a tenth of all customers leave each year, a customer stays about 1 / 0.10 = 10 years on average. If a fifth leave, it is only 5.
+# try|What is a regular worth?
+Predict which change adds more: 10% more profit on each purchase, or losing 20% of customers each year in place of 25%.
+LAB
+# check|A distinction to remember
+Use the money that remains after costs and not the sales price. The number is a forecast, and new customers may behave differently from the old ones it was based on.
+? An app earns $2 a month from each user, and a typical user leaves after five months. Should it pay $12 to win one?|No. A user brings about $10, so each one would lose $2. The offer would make sense if users stayed longer than six months.

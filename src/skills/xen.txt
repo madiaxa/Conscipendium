@@ -1,0 +1,36 @@
+# measuring|Ratios and cents|units|Compare hertz, ratios and cents again|Judge the size of a comma > xen#temper
+Two pitches have a frequency ratio of 2|1|recall|1=An octave is mistaken for half an octave.
+An ideal string keeps|2|explain|1=The frequency is believed to follow the length and not its inverse.
+Why do a 220 to 440|2|explain|1=The rises are compared as differences in hertz.
+An octave has|1|recall|A step is believed to be a hundredth of an octave.
+Turn these frequency ratios|2|calculate|Ratios are converted in proportion, so that 3/2 becomes 600 cents.|The size in cents is 1,200 times the logarithm to base 2.
+The size in cents of an interval|2|recall|The logarithm of 2 is left out, so an octave does not give 1,200.
+A string sounds 200 Hz|2|apply|The string is shortened to half, which gives an octave.
+# just|Just intonation|just|Build a chord from whole-number ratios again|Split a fourth with a mean > temperament#mediants
+A just fifth above 200|1|calculate|3=The ratio 4/3 of the fourth is used.
+Using prime order 2, 3, 5|2|apply|1=The signs of the exponents are turned round.
+Match each just interval|1|recall|The ratios of the fourth and the major third are mixed up.
+In the primes 2, 3 and 5, the interval 6/5|1|apply|The exponent of 5 is written as positive, although 5 stands below the line.
+A pure major third|2|calculate|The ratios are subtracted and not divided.
+In the primes 2, 3 and 5, the syntonic|2|calculate|81 is factored as 9 × 9 and the exponent of 3 is given as 2.
+Which of these ratios is the smallest|1|interpret|Large numbers in a ratio are believed to mean a large interval.
+# divisions|Equal divisions of the octave|edo|Look for the nearest fifth in another division again|Read a peak of the zeta function > temperament#lists
+How large is one step of 24edo|1|calculate|1=The number of steps is taken for the size of one step.
+One step of 19 equal|1|calculate|The 1,200 cents are divided by 12 and the number of notes is ignored.
+How well do three equal divisions|3|calculate|More notes are believed to give a better fifth in every case.|Find the step size first, then the whole number of steps nearest to the pure fifth.
+In 24 equal divisions of the octave a half-sharp|1|calculate|A half-sharp is believed to be half of a quarter tone.
+The red marks show equal|2|design|A larger division is believed to be always closer.
+A peak in the magnitude|3|judge|1=A high score is believed to prove a pure fifth.
+# temperament|Commas and generated scales|temper|Follow a chain of fifths around a comma again|Find the rank of a temperament > temperament#mapping
+How many distinct adjacent step|2|recall|2=Each step of the scale is believed to have its own size.
+What does it mean to temper out|2|explain|1=The comma is believed to grow.
+Order these intervals|1|interpret|The comma is believed to be larger than a semitone.
+Four fifths less two octaves|2|calculate|The whole comma is taken from one fifth.
+Stack a generator of 700|3|calculate|The seven notes are believed to divide the octave equally.|Write the notes in cents, sort them and take the differences.
+The twelve switches are the steps|2|apply|Notes above the octave are left out and not brought back.
+# judging|Judging and sharing a tuning|ear|Listen for beats between two tones again|Test a tuning with several numbers > temperament#cautions
+Two errors are +3|2|calculate|1=Errors of opposite sign are believed to cancel.
+A tuning misses four target|2|calculate|The errors are added with their signs and divided by 4.
+The same interval can sound smooth|3|explain|Consonance is believed to depend on the ratio alone.
+You have built your own scale|2|design|Only the number of notes is given, without a reference pitch.
+One tone stays at 200|1|apply|The beat rate is believed to be the average of the two frequencies.

@@ -1,0 +1,58 @@
+# limits|Limits and continuity|limits|Move the two points together in the experiment again|Prove a limit with ε and δ > realanalysis
+As x approaches 3, what|1|calculate|1=The value 0/0 is taken for zero.
+What does the slope of|1|explain|The slope is confused with the height of the curve.
+As x approaches 0, sin(3x)/x|2|calculate|The limit of sin(3x)/x is believed to be 1 for any factor inside the sine.|Compare with sin(u)/u for u = 3x.
+Let f(x) = x² +|2|design|The two pieces are made equal in slope and not in value.|Both pieces must have the same value at x = 2.
+As x grows without bound,|2|calculate|The largest numbers in the expression are compared without looking at the powers of x.|Divide the numerator and the denominator by x².
+# differentiation|Differentiation|rules|Take the composite function apart again|Differentiate a map between spaces > fields#derivative
+For f(x) = x², the|2|explain|1=The step h is kept, although the derivative is the limit as h goes to zero.
+What is the derivative of|1|calculate|2=The outer function is not differentiated.
+The derivative of x⁵ is|1|recall|The exponent is lowered but does not appear as a factor.
+Match each function with its|1|recall|The derivative of a product is taken to be the product of the derivatives.
+Slide the point along the|2|interpret|Every flat tangent is taken for a low point.
+The derivative of x/(x² +|2|calculate|The numerator of the quotient rule is written in the wrong order.|Use (u′v − uv′)/v².
+The curve x² + xy|3|calculate|y is treated as a constant and its derivative is left out.|Differentiate both sides with respect to x, with y as a function of x.
+# applications|Using derivatives|applications|Search for the largest value step by step again|Find extremes under a constraint > surface#constrained
+A smooth function has f′(2)|2|interpret|2=A local result is taken for a statement about the whole domain.
+Newton’s method starts at x|2|calculate|3=One step of the method is believed to give the root itself.
+Find the largest value of|2|apply|The endpoints of the interval are left out.
+An open box with a|3|apply|The derivative is taken before one variable is removed.|Use the volume to write the height in terms of the side of the base.
+A 5 m ladder leans|3|apply|The rate at which the foot moves is taken for the rate at which the top moves.|Differentiate x² + y² = 25 with respect to time.
+# graphs|Theorems and graphs|sketch|Build the graph from its signs again|Ask what a continuous function can still do > realanalysis
+Why does x³ + x|2|explain|2=Every cubic is believed to have only one real root.
+For f(x) = x²/(x −|3|interpret|1=The remainder of the division is dropped along with the constant term 1.
+Where on this graph is|2|interpret|An extreme point is confused with a point of inflection.
+The function f(x) = x⁴|2|calculate|Every zero of the second derivative or of the first is counted.|Find where the second derivative changes its sign.
+The function f(x) = 1/x²|3|judge|A theorem is applied without a look at its conditions.
+# integral|The integral and the fundamental theorem|theorem|Move the edge of the area again|See which functions have an integral at all > measuretheory
+F(x) integrates t² from 1|2|apply|1=The value of the integral is given and not its derivative.
+A left-endpoint sum estimates the|2|explain|1=The rule for increasing functions is believed to hold for all.
+What is the integral of|1|calculate|1=The factor 1/3 is forgotten.
+A car moves at 2t|2|calculate|Displacement is taken for distance, although the car turns back.
+The average of t² on|2|calculate|The integral is not divided by the length of the interval.
+The shaded area under f(t)|1|interpret|The height of the edge is taken for the area.
+Let G(x) be the integral|3|calculate|The derivative of the upper limit is forgotten.|The upper limit is itself a function of x, so use the chain rule.
+The left-endpoint sum estimates the|2|interpret|The size of the sum is compared with 1 and not the missing area.
+# techniques|Integration techniques|integration|Choose the method for each integral again|Integrate over an infinite interval > fields#improper
+What does the substitution u|2|calculate|2=The variable is replaced, but the factor 2x stays in the integral.
+The integral of ln x|2|calculate|The product of the two antiderivatives is taken.|Let the logarithm be the part that you differentiate.
+The integral of 6x(1 +|2|calculate|The limits are not changed along with the variable.|Substitute u = 1 + x².
+The integral of 2/(x² −|3|calculate|The denominator is integrated as a whole.|Split 1/(x² − 1) into two simple fractions.
+An antiderivative of x² eˣ|3|calculate|One integration by parts is believed to be enough.|Use integration by parts twice.
+# models|Models and differential equations|differential|Let the solution start above the limit again|Solve linear equations of higher order > odes
+A particle has velocity 2t|1|calculate|2=The final velocity or the total path is given for the displacement.
+In the logistic model y′|2|interpret|1=Growth with r > 0 is believed to be growth for every start.
+What solves y′ = ky|1|recall|1=The rate is believed to add the same amount in each unit of time.
+The solution of y′ =|2|calculate|The constant is added at the end and does not become a factor or part of the root.|Bring y to one side and x to the other, then integrate.
+The region under y =|2|calculate|The radius is not squared, or π is counted twice.|Each slice is a disk with the area π times the square of the height.
+# series|Sequences, series and Taylor polynomials|series|Group the harmonic series into blocks again|Estimate the error of a power series > fields#power
+Why does the harmonic series|2|explain|Terms that shrink are believed to have a finite sum.
+Do these series converge or|2|judge|Convergence is decided by whether the terms tend to zero.
+What is the cubic Taylor|2|recall|3=The factorial 3! is replaced by 3.
+The power series with the|2|calculate|The ratio is found, but the value of x at the edge is not solved for.|Compare two neighboring terms and let n grow.
+The Taylor polynomial of degree|3|calculate|The terms are used without their signs or without the factorials.|Use the terms up to x⁴ of cos x at x = 1.
+# several|Several variables|several|Change one variable at a time again|Read the matrix of all partial derivatives > fields#derivative
+For f(x, y) = x²y|1|calculate|Both variables are differentiated at once.|Treat y as a constant.
+For f(x, y) = x² +|2|calculate|The gradient is taken for the rate in every direction, or the direction is not of length one.|Take the dot product of the gradient with a unit vector.
+The integral of xy over|2|calculate|The two integrals are added and not nested.|Integrate in y first, with x held fixed.
+The function f(x, y) =|3|calculate|A point where both partial derivatives vanish is taken for a minimum without a test.|Set both partial derivatives to zero.

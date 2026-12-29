@@ -1,0 +1,29 @@
+# genus|Lattices and their genus|genus|Compare three quadratic forms of discriminant −23 again|Find two lattices of one genus with different theta series > thetalift#kernel
+Why is the group of symmetries of a positive definite|2|explain|3=Finitely many closed subgroups are confused with finitely many elements.
+Two lattices belong to the same genus|1|recall|1=Being in one genus is confused with having equal counts of vectors.
+How many classes are in the genus of the binary|3|calculate|2=The two forms that are mirror images are counted as one class.
+Which statements about genera of positive|2|judge|Equal determinants are believed to be enough for one genus.
+Let ω = (1 + √−7)/2.|2|calculate|The mixed term xy is overlooked, so only (0, ±1) are found.|Try y = 0, 1 and −1.
+The Gaussian integers are the numbers|2|calculate|Only the entries 1 and −1 are counted, which gives 48.|What do vectors of length 1 look like?
+Sort these Hermitian forms on ℂ².|2|judge|A form without a minus sign is believed to be positive.
+# mass|The mass of a genus|mass|Add the reciprocals of the symmetry orders again|Prove with a mass formula that a list of classes is complete
+What does the mass of a genus add up|1|recall|1=The orders themselves are added.
+A genus has mass 5/6. One known class|1|apply|1=A mass that is not a whole number is taken for a sign of further classes.
+The mass of a genus is 1/12 + 1/18|2|calculate|The orders 12 and 36 are added before the reciprocal is taken.
+A genus of positive definite lattices has mass 3/4|2|calculate|The number of classes is believed to equal the denominator.
+A genus has three classes with|2|calculate|The shares are made proportional to the numbers of symmetries.
+Explain why a class with many|2|explain|The mass is believed to count the classes.
+# forms|Algebraic modular forms|forms|Take a weighted inner product of two lists again|Find the forms with values in a representation that is not trivial
+For a definite unitary group, functions|1|apply|1=The rank of the lattices is confused with the number of classes.
+Which inner product makes Hecke operators|2|recall|1=The weights of the classes are left out.
+Which data are finite for a definite|3|judge|The lattices of a genus are confused with their classes.
+A genus has two classes with|2|calculate|The weights are left out, which gives −2.|Divide each product by the number of symmetries.
+A genus has two classes. An|2|apply|One dimension is counted for each class, whatever its symmetries do.
+# hecke|Hecke operators and eigenvalues|hecke|Apply a neighbor matrix to a list again|Match the eigenvalues with the points of an elliptic curve > unitary#elliptic
+A Hecke operator at p sends a function|2|recall|3=Neighbors at p are confused with a rescaled lattice.
+The constant function on a finite genus|1|apply|2=A constant is believed to stay unchanged.
+Two eigenvectors (1, 1) and (2, −3)|3|explain|1=Congruent vectors are believed to have equal eigenvalues.
+A Hecke operator on two classes has the matrix|2|calculate|The trace is taken for the other eigenvalue.
+The elliptic curve y² + y = x³ − x²|2|calculate|The number aₚ is added to p + 1 and not subtracted.
+A Hecke operator on three classes|1|calculate|The old value of the class itself is added as well.
+A Hecke operator has the matrix|2|calculate|The diagonal entries 4 and 3 are taken for the eigenvalues.

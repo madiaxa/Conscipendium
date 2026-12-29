@@ -1,0 +1,12 @@
+# idea|A gas in pieces
+Heat ice, and it becomes water. Heat water, and it becomes steam. What if you go on heating? At several thousand degrees the atoms collide so hard that electrons are torn off. The gas is now a mixture of free negative electrons and positive ions. This fourth state of matter is a <strong>plasma</strong>.
+Since its particles carry charge, a plasma does things that air cannot. It conducts electricity, and magnetic fields can guide it and hold it together. It also glows, because electrons that return to an ion give off light.
+On Earth plasma is rare: lightning, a flame at its hottest, neon signs, welding arcs. In space it is the rule. The Sun and all the other stars are balls of plasma.
+# example|A worked example
+A lightning channel, the glow in a neon sign and the Sun are plasmas.
+# try|Heat a gas
+Raise the temperature of hydrogen. Predict at how many degrees half of the atoms have lost their electron.
+LAB
+# check|A distinction to remember
+A plasma as a whole has almost no net charge, because the electrons and the nuclei are still together in one place. The word has another meaning in medicine, the liquid part of blood.
+? Why must a fusion reactor hold its fuel with magnets and not with walls?|At more than 100 million degrees the fuel is a plasma. Touching a wall would cool it at once and damage the wall. Charged particles, however, circle around magnetic field lines and can be kept away from it.

@@ -1,0 +1,700 @@
+<p class="lead">You click a small square and a check mark appears in it. Between the click and the mark, a program had to notice the mouse, remember your choice and draw the window again. How do you write a program that does this and never shows you something that is no longer true?</p>
+In this tutorial you will write a checklist, an app with a window of its own on your desktop. You type a task and press Enter to add it. You tick it when it is done, hide what is finished and remove what you no longer need. The list is still there when you open the app the next day.
+A window with buttons, boxes and text that you operate directly is called a <strong>graphical user interface</strong>, or GUI. You will write this one in <strong>Rust</strong>, a programming language that checks your work strictly before it runs, with <strong>Iced</strong>, a free library for making GUIs. In Rust, a library that you add to a program is called a <strong>crate</strong>. The finished program is a single file of about 250 lines.
+<p class="note">You should have written a little code before, in any language. Rust is explained as it comes up. For a full start in the language, read <a href="introduction-to-rust.html">Introduction to Rust</a>. If words such as function and variable are new, begin with <a href="programming-a-computer.html">Programming a Computer</a>. Every stage of the code on this page was compiled with Iced 0.14.0 on 24 December 2026.</p>
+# loop|The loop behind the window|Before you begin
++ watch-loop|Watch one click travel through the app
+Here is a copy of the finished app that runs in the page. It shows two things that the real app keeps to itself. Before you use it, predict what the program has to remember while you type a word but have not yet added it.
+<div class="lab pad" id="icPlay"><h3>The checklist with its inside showing</h3><div class="icSplit"><div class="icApp" role="group" aria-label="The checklist"><form id="icForm" class="icRow"><label class="icLabel" for="icText">New task</label><input id="icText" type="text" autocomplete="off" placeholder="What needs doing?"><button type="submit" class="primary">Add</button></form><div class="bank" id="icShow"></div><ul id="icList" class="icList"></ul><div class="icRow"><span id="icLeft" role="status"></span><button type="button" class="secondary" id="icClear">Clear finished</button></div></div><div><p class="icTag">Last message</p><pre class="labTrace" id="icMessage" role="status"></pre><p class="icTag">State after it</p><pre class="labTrace" id="icState"></pre></div></div></div>
+Every letter you type is a message, and the unfinished word is part of what the app remembers. Now look for the pattern. Whatever you do, the same four parts take turns.
+<ul><li>The <strong>state</strong> is everything the app remembers. Here it is the tasks, the unfinished word and the choice of what to show.</li><li>The <strong>view</strong> is a function that reads the state and describes the window that belongs to it. It cannot change anything.</li><li>A <strong>message</strong> is a small value that says what the reader of the window did, such as “task 2 was ticked.”</li><li>The <strong>update</strong> is a function that receives a message and changes the state. Nothing else may change it.</li></ul>
+After each update, Iced calls the view again and shows the new window. You never write “now draw a check mark in that box.” You change the state, and the picture follows from it. That is the answer to the question at the top. The window cannot keep an old picture of a task, because it is always described again from the task itself.
+This arrangement is called <strong>the Elm Architecture</strong>, after the language Elm, where it was first used.
+> Say which of the four parts notices that the box for “What needs doing?” is empty and refuses to add a task. It is the update. The view only sends the message <code>Add</code>, and the update decides what follows from it.
+# setup|Rust, Iced and an empty window|Prepare
++ install-rust|Install Rust
+Choose your system. The steps below change to match.
+<div class="lab pad"><h3>Your computer</h3><div class="bank" id="icOs"></div></div>
+<div data-when="os:mac">
+Open the Terminal program. The first line installs Apple’s tools for building programs, and a window asks you to agree. When that has finished, run the second line, which installs Rust, and press Enter to accept the usual settings.
+```sh|macOS, in Terminal
+xcode-select --install
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+</div>
+<div data-when="os:windows">
+Rust needs Microsoft’s C++ build tools. Download the <a href="https://visualstudio.microsoft.com/visual-cpp-build-tools/">Visual Studio Build Tools</a>, run the installer and tick “Desktop development with C++.” Then go to <a href="https://rust-lang.org/tools/install">rust-lang.org/tools/install</a>, download <code>rustup-init.exe</code> and run it with the usual settings. Use the program called PowerShell for the commands on this page.
+</div>
+<div data-when="os:linux">
+Install a compiler for C, which Rust uses to join the finished pieces of a program, and the library that reads your keyboard layout. Then install Rust. The first command is for Ubuntu and Debian.
+```sh|Linux, in a terminal
+sudo apt-get install build-essential curl libxkbcommon-x11-0
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+</div>
+Close the terminal and open a new one, so that it finds the new commands. If you already had Rust, run <code>rustup update</code> instead.
+```sh|In the new terminal
+rustc --version
+```
+> You should see version 1.88 or higher, which Iced 0.14 needs.
+You also need an editor for code. Visual Studio Code with the rust-analyzer extension is free and underlines mistakes while you type.
++ new-project|Create the project
+<strong>Cargo</strong> came with Rust. It creates projects, downloads the crates they use and builds them.
+```sh|In the folder where you keep your work
+cargo new checklist
+cd checklist
+```
+Stay in this folder for every later command. Open it in your editor. It contains <code>Cargo.toml</code>, which describes the project, and <code>src/main.rs</code>, which holds the program. Replace all of <code>Cargo.toml</code> with this.
+```file#icCargo|Cargo.toml, the whole file
+[package]
+name = "checklist"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = "0.14.0"
+```
+Keep the version number as it stands here. Iced is still changing, and its authors call it experimental. Code for one version often needs repairs before it works with the next. With <code>0.14.0</code>, Cargo may choose a later repair of version 0.14 but never 0.15.
++ first-window|Open a window
+Replace everything in <code>src/main.rs</code>.
+```file#icHello|src/main.rs, the whole file
+use iced::Element;
+use iced::widget::text;
+
+fn main() -> iced::Result {
+    iced::run(update, view)
+}
+
+fn update(_state: &mut (), _message: ()) {}
+
+fn view(_state: &()) -> Element<'_, ()> {
+    text("Nothing to do yet").into()
+}
+```
+<code>main</code> is where a Rust program starts. It hands your update and your view to Iced, which opens the window and runs the loop. This app remembers nothing and receives no messages, so both have the type <code>()</code>, which is Rust’s way to write “nothing.” A name that begins with an underscore tells the compiler that you know the value is not used.
+The view returns an <strong>element</strong>, any piece of a window. A particular kind of piece, such as a text, a button or a checkbox, is called a <strong>widget</strong>. <code>.into()</code> turns the text widget into a general element.
+```sh|In the checklist folder
+cargo run
+```
+The first build compiles Iced and everything it uses, which takes from one to several minutes. Later builds take seconds.
+> A window opens with the words “Nothing to do yet” in its top left corner. Close it, and the program ends.
+# list|A list you can tick|Build the app
+The empty window proved that the tools work. Now give the app something to remember. You will write one new file in three parts: what the app knows, how it changes and how it looks.
++ describe-state|Describe the state and the messages
+Delete everything in <code>src/main.rs</code> and begin again with this.
+```file#icData|src/main.rs, part 1 of 3
+use iced::Element;
+use iced::widget::{checkbox, column};
+
+fn main() -> iced::Result {
+    iced::application(start, update, view)
+        .title("Checklist")
+        .window_size((480.0, 640.0))
+        .run()
+}
+
+/// One line of the list.
+#[derive(Debug, Clone, PartialEq)]
+struct Item {
+    id: u64,
+    label: String,
+    done: bool,
+}
+
+/// Everything the app remembers.
+#[derive(Default)]
+struct Checklist {
+    items: Vec<Item>,
+}
+
+/// Everything that can happen.
+#[derive(Debug, Clone)]
+enum Message {
+    Toggle(u64, bool),
+}
+```
+A <strong>struct</strong> is a type made of named parts. An <code>Item</code> has a number, a label and a mark that is true or false. <code>Vec&lt;Item&gt;</code> is a list of items that can grow.
+An <strong>enum</strong> is a type whose value is one of a fixed list. <code>Message</code> has one kind so far. <code>Toggle(4, true)</code> will mean “the item with number 4 was ticked.” The number, its <strong>id</strong>, stays with an item for as long as the item exists. Its place in the list does not, because places shift when something above is removed.
+The lines with <code>#[derive]</code> ask Rust to write routine code for you. <code>Default</code> makes an empty checklist, <code>Clone</code> copies a value and <code>PartialEq</code> compares two of them.
+<code>iced::application</code> does the same as <code>iced::run</code> and also lets you choose a title and a size. Its first part, <code>start</code>, makes the state that the app begins with.
++ write-update|Write how the state changes
+```file#icUpdate|src/main.rs, part 2 of 3
+fn start() -> Checklist {
+    let mut state = Checklist::default();
+    for (id, label) in ["Water the fern", "Return the ladder"].iter().enumerate() {
+        state.items.push(Item {
+            id: id as u64,
+            label: label.to_string(),
+            done: false,
+        });
+    }
+    state
+}
+
+fn update(state: &mut Checklist, message: Message) {
+    match message {
+        Message::Toggle(id, done) => {
+            if let Some(item) = state.items.iter_mut().find(|item| item.id == id) {
+                item.done = done;
+            }
+        }
+    }
+}
+```
+<code>start</code> puts two tasks into the list, so that there is something to look at. <code>enumerate</code> counts them from 0, and the count becomes the id.
+In <code>update</code>, <code>&amp;mut Checklist</code> means “I may change this checklist.” <code>match</code> looks at which kind of message arrived. The search returns either an item or nothing, and <code>if let Some(item)</code> continues only when there is one.
++ write-view|Write how the window looks
+```file#icView|src/main.rs, part 3 of 3
+fn view(state: &Checklist) -> Element<'_, Message> {
+    let rows = state.items.iter().map(view_item);
+    column(rows).spacing(12).padding(20).into()
+}
+
+fn view_item(item: &Item) -> Element<'_, Message> {
+    let id = item.id;
+    checkbox(item.done)
+        .label(&item.label)
+        .on_toggle(move |done| Message::Toggle(id, done))
+        .into()
+}
+```
+The view receives <code>&amp;Checklist</code> without <code>mut</code>. It may read the state and cannot change it, and the compiler enforces this.
+<code>column</code> stacks its elements from top to bottom. <code>map(view_item)</code> makes one element from each item. The part between vertical bars and what follows is a <strong>closure</strong>, a small function without a name. Iced calls it when somebody clicks the box and passes in the new value. The closure does not change the item. It only answers with a message. The type <code>Element&lt;'_, Message&gt;</code> says so: this is a piece of a window that can send messages of your kind.
+> Run <code>cargo run</code>. Two tasks appear, and a click on the box or on its label ticks one. Now make an experiment. Put <code>//</code> in front of <code>item.done = done;</code> and run the app again. The boxes no longer react, because the message arrives but the state stays the same. Rust also warns that <code>done</code> is not used. Remove the two slashes before you go on.
+# add|New tasks|Build the app
+The app can only change what is already there. To add a task, it has to remember the word you are typing, and it has to put the cursor into the text box for you.
++ extend-state|Give the state a draft
+Work from the top of the file to the bottom. Each block names what it replaces. First replace the two lines that begin with <code>use</code>.
+```file#icUse2|src/main.rs, in place of the two use lines
+use iced::widget::{button, checkbox, column, operation, row, text_input};
+use iced::{Element, Fill, Task};
+
+const NEW_TASK: &str = "new-task";
+```
+```file#icState2|src/main.rs, in place of struct Checklist
+struct Checklist {
+    items: Vec<Item>,
+    draft: String,
+}
+```
+```file#icMessage2|src/main.rs, in place of enum Message
+enum Message {
+    Typed(String),
+    Add,
+    Toggle(u64, bool),
+}
+```
+Keep the comment and the <code>#[derive]</code> line above the struct and the enum. The <strong>draft</strong> is the unfinished text. <code>NEW_TASK</code> is a name for the text box, which you will need in order to place the cursor there.
++ extend-update|Add the task
+Replace the whole function <code>start</code> and the whole function <code>update</code>.
+```file#icStart2|src/main.rs, in place of start
+fn start() -> (Checklist, Task<Message>) {
+    (Checklist::default(), operation::focus(NEW_TASK))
+}
+```
+```file#icUpdate2|src/main.rs, in place of update
+fn update(state: &mut Checklist, message: Message) -> Task<Message> {
+    match message {
+        Message::Typed(text) => state.draft = text,
+        Message::Add => {
+            let label = state.draft.trim().to_string();
+            if !label.is_empty() {
+                let last = state.items.iter().map(|item| item.id).max();
+                let id = last.map_or(0, |id| id + 1);
+                state.items.push(Item {
+                    id,
+                    label,
+                    done: false,
+                });
+                state.draft.clear();
+            }
+            return operation::focus(NEW_TASK);
+        }
+        Message::Toggle(id, done) => {
+            if let Some(item) = state.items.iter_mut().find(|item| item.id == id) {
+                item.done = done;
+            }
+        }
+    }
+    Task::none()
+}
+```
+<code>trim</code> cuts spaces from both ends, so a task made only of spaces counts as empty and is refused. A new item gets the highest id in the list plus one, or 0 if the list is empty.
+Both functions now also return a <strong>Task</strong>. The name is Iced’s and has nothing to do with the tasks on your list. It is a request for Iced to do something after the update. <code>operation::focus</code> asks it to put the cursor into the box with that name, so you can add five things in a row without touching the mouse. <code>Task::none()</code> asks for nothing.
++ extend-view|Show the text box
+```file#icView2|src/main.rs, in place of view
+fn view(state: &Checklist) -> Element<'_, Message> {
+    let entry = row![
+        text_input("What needs doing?", &state.draft)
+            .id(NEW_TASK)
+            .on_input(Message::Typed)
+            .on_submit(Message::Add)
+            .padding(10),
+        button("Add").on_press(Message::Add).padding(10),
+    ]
+    .spacing(8);
+
+    let rows = state.items.iter().map(view_item);
+
+    column![entry, column(rows).spacing(12)]
+        .spacing(20)
+        .padding(20)
+        .width(Fill)
+        .into()
+}
+```
+<code>row!</code> places its elements side by side, and <code>column!</code> places them one below the other. The exclamation mark belongs to a <strong>macro</strong>, code that writes code. These two accept elements of different kinds.
+The text box shows the draft from the state. That sounds circular, since the draft came from the box. Follow one key. You press M, the box sends <code>Typed("M")</code>, the update stores it, and the view describes a box that contains M. If the update ignored the message, the box would stay empty however long you typed.
+<code>on_submit</code> is sent when you press Enter. It and the button send the same message, so there is one rule for adding a task and not two.
+> Run the app. The cursor is already in the box. Type three tasks and press Enter after each. Then press Enter with an empty box and with only spaces in it. Nothing should be added.
+# remove|Removing and counting|Build the app
+A list that only grows is soon useless. Add a button to each task, a button that clears everything finished, and a line that says how much is left.
++ remove-messages|Add two messages
+```file#icUse3|src/main.rs, in place of the first use line
+use iced::widget::{button, checkbox, column, operation, row, space, text, text_input};
+```
+```file#icUse3b|src/main.rs, in place of the second use line
+use iced::{Center, Element, Fill, Task};
+```
+```file#icMessage3|src/main.rs, in place of enum Message
+enum Message {
+    Typed(String),
+    Add,
+    Toggle(u64, bool),
+    Remove(u64),
+    ClearDone,
+}
+```
+Before you go on, run <code>cargo build</code>. It fails, and the reason is worth reading.
+```out|Part of the message from the compiler
+error[E0004]: non-exhaustive patterns: `Message::Remove(_)` and `Message::ClearDone` not covered
+```
+You have said that two new things can happen and not what follows from them. Rust will not build an app that has forgotten a message.
++ remove-update|Say what they do
+Put this into <code>update</code>, directly above the line <code>Message::Toggle(id, done) =&gt; {</code>.
+```file#icArms3|src/main.rs, in update, above Message::Toggle
+        Message::Remove(id) => state.items.retain(|item| item.id != id),
+        Message::ClearDone => state.items.retain(|item| !item.done),
+```
+<code>retain</code> goes through the list and keeps the items for which the closure is true. The first line keeps every item with another id. The second keeps every item that is not done. The sign <code>!</code> means “not.”
++ remove-view|Show the buttons and the count
+```file#icView3|src/main.rs, in place of view
+fn view(state: &Checklist) -> Element<'_, Message> {
+    let entry = row![
+        text_input("What needs doing?", &state.draft)
+            .id(NEW_TASK)
+            .on_input(Message::Typed)
+            .on_submit(Message::Add)
+            .padding(10),
+        button("Add").on_press(Message::Add).padding(10),
+    ]
+    .spacing(8);
+
+    let rows = state.items.iter().map(view_item);
+
+    let left = state.items.iter().filter(|item| !item.done).count();
+    let any_done = left < state.items.len();
+    let footer = row![
+        text!("{left} left"),
+        space::horizontal(),
+        button("Clear finished")
+            .on_press_maybe(any_done.then_some(Message::ClearDone))
+            .style(button::secondary),
+    ]
+    .align_y(Center);
+
+    column![entry, column(rows).spacing(12), footer]
+        .spacing(20)
+        .padding(20)
+        .width(Fill)
+        .into()
+}
+```
+```file#icItem3|src/main.rs, in place of view_item
+fn view_item(item: &Item) -> Element<'_, Message> {
+    let id = item.id;
+    row![
+        checkbox(item.done)
+            .label(&item.label)
+            .on_toggle(move |done| Message::Toggle(id, done))
+            .width(Fill),
+        button("Remove")
+            .on_press(Message::Remove(id))
+            .style(button::text),
+    ]
+    .spacing(12)
+    .align_y(Center)
+    .into()
+}
+```
+The state has no field for “how many are left.” The view counts each time. A stored count would be a second copy of something the list already says, and one day you would change the list and forget the count. Store what cannot be worked out, and work out the rest.
+<code>on_press_maybe</code> takes a message or nothing. A button without a message is gray and cannot be pressed, so “Clear finished” is available only when something is finished. <code>space::horizontal()</code> is empty and takes all the width it can get, which pushes the button to the right edge.
+> Add three tasks and tick two. The line says “1 left” and “Clear finished” becomes active. Remove a task in the middle of the list, and check that the right one disappears.
++ try-layout|Try how rows share their width
+You wrote <code>.width(Fill)</code> on the checkbox. Predict where the Remove buttons would stand without it, then change the setting.
+<div class="lab pad"><h3>Three rows in one window</h3><div class="bank" id="icWidth"></div><div id="icLayout"></div><div class="icScroll" tabindex="0" role="region" aria-label="Drawing of the three rows"><svg class="plot" id="icRows" viewBox="0 0 620 210" role="img" aria-label="Three rows of the checklist, each with a checkbox, a label and a Remove button"></svg></div><div class="valueBox" id="icRowsRead" role="status"></div><p class="note">The widths of the words were measured with one font. With yours they may differ a little.</p></div>
+A widget with the width <code>Shrink</code> takes only the room its contents need. A widget with <code>Fill</code> takes all the room that its neighbors leave. <strong>Padding</strong> is the empty border inside a container, between its edge and its contents. <strong>Spacing</strong> is the gap between neighbors.
+# filter|Showing part of the list|Build the app
+When twenty tasks are finished and two are not, you want to see the two. The list must stay complete while the window shows only a part of it.
++ filter-state|Remember what to show
+```file#icShowType|src/main.rs, new lines directly above the comment of enum Message
+/// Which items the window shows.
+#[derive(Debug, Clone, Copy, Default, PartialEq)]
+enum Show {
+    #[default]
+    All,
+    Open,
+    Done,
+}
+
+impl Show {
+    fn includes(self, item: &Item) -> bool {
+        match self {
+            Show::All => true,
+            Show::Open => !item.done,
+            Show::Done => item.done,
+        }
+    }
+}
+```
+```file#icState4|src/main.rs, in place of struct Checklist
+struct Checklist {
+    items: Vec<Item>,
+    draft: String,
+    show: Show,
+}
+```
+```file#icMessage4|src/main.rs, in place of enum Message
+enum Message {
+    Typed(String),
+    Add,
+    Toggle(u64, bool),
+    Remove(u64),
+    ClearDone,
+    Show(Show),
+}
+```
+```file#icArms4|src/main.rs, in update, above Message::Toggle
+        Message::Show(show) => state.show = show,
+```
+<code>Show(Show)</code> looks odd and is fine. The first is the name of a message, and the second is the type of the value it carries.
++ filter-view|Add three buttons and filter the rows
+In <code>view</code>, replace the one line that begins with <code>let rows</code>.
+```file#icRowsLine|src/main.rs, in view, in place of the line let rows
+    let choice = |label, show| {
+        let style = if state.show == show {
+            button::primary
+        } else {
+            button::text
+        };
+        button(label).on_press(Message::Show(show)).style(style)
+    };
+    let choices = row![
+        choice("All", Show::All),
+        choice("Open", Show::Open),
+        choice("Done", Show::Done),
+    ]
+    .spacing(8);
+
+    let rows = state
+        .items
+        .iter()
+        .filter(|item| state.show.includes(item))
+        .map(view_item);
+```
+Then add <code>choices</code> to the last column of <code>view</code>.
+```file#icColumn4|src/main.rs, in view, in place of the line column![entry, …]
+    column![entry, choices, column(rows).spacing(12), footer]
+```
+<code>filter</code> leaves items out of the window and never out of the list. Here the ids pay off. Suppose a message carried the position in the window instead. With “Open” chosen, the first row might be the fourth item of the list, and Remove would delete the wrong task.
+> Tick one of three tasks and choose “Open.” It vanishes, and the count does not change. Choose “All,” and it is back.
+? With “Open” chosen, you tick a task. It disappears at once, although no line of the program says so. Why?|The update sets <code>done</code> to true. Iced then calls the view, which asks <code>Show::Open</code> whether it includes the item. It no longer does, so no row is described for it.
+# test|Rules tested without a window|Build the app
+You could click through every case after each change. It is quicker to let a program do it. The update is an ordinary function that takes a state and a message, so a test can call it without opening a window.
++ write-tests|Write three tests
+Add this at the very end of the file.
+```file#icTests|src/main.rs, new lines at the end
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A checklist that has received these messages in order.
+    fn after(messages: Vec<Message>) -> Checklist {
+        let mut state = Checklist::default();
+        for message in messages {
+            let _ = update(&mut state, message);
+        }
+        state
+    }
+
+    fn add(label: &str) -> Vec<Message> {
+        vec![Message::Typed(label.to_string()), Message::Add]
+    }
+
+    #[test]
+    fn empty_tasks_are_refused() {
+        assert!(after(add("   ")).items.is_empty());
+    }
+
+    #[test]
+    fn a_new_task_empties_the_draft() {
+        let state = after(add(" Buy stamps "));
+        assert_eq!(state.items[0].label, "Buy stamps");
+        assert_eq!(state.draft, "");
+    }
+
+    #[test]
+    fn removing_the_middle_task_keeps_the_others() {
+        let mut messages = [add("One"), add("Two"), add("Three")].concat();
+        messages.push(Message::Remove(1));
+        messages.push(Message::Toggle(2, true));
+        let state = after(messages);
+        let labels: Vec<_> = state.items.iter().map(|item| &item.label).collect();
+        assert_eq!(labels, ["One", "Three"]);
+        assert!(state.items[1].done);
+    }
+}
+```
+<code>#[cfg(test)]</code> means that this part is built only for tests. Each test sends messages, as a person would by clicking, and then compares the state with what it should be. <code>let _ =</code> throws away the request that the update returns, because no window exists to carry it out.
+```sh|In the checklist folder
+cargo test
+```
+```out|The last lines you should see. The order may differ.
+running 3 tests
+test tests::a_new_task_empties_the_draft ... ok
+test tests::empty_tasks_are_refused ... ok
+test tests::removing_the_middle_task_keeps_the_others ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+```
+> All three pass. To see a failure, take <code>.trim()</code> out of the update and test again. Two tests now fail and name the line. Put it back.
+# look|A window that is easy to read|Build the app
+The app works, and three things about it are still poor. A long list runs out of the bottom of the window. In a wide window the rows stretch from edge to edge, so the eye has to travel far from a task to its button. And a finished task looks as urgent as an open one.
++ style-view|Scroll, limit the width and add a heading
+```file#icUse6|src/main.rs, in place of the first use line
+use iced::widget::{
+    button, center_x, checkbox, column, operation, row, scrollable, space, text, text_input,
+};
+```
+```file#icUse6b|src/main.rs, in place of the second use line
+use iced::{Center, Element, Fill, Task, Theme};
+```
+In <code>view</code>, replace everything from the line <code>column![entry, choices, …]</code> to the closing brace of the function.
+```file#icColumn6|src/main.rs, the new end of view
+    let page = column![
+        text("Checklist").size(32),
+        entry,
+        choices,
+        scrollable(column(rows).spacing(12)).height(Fill).spacing(8),
+        footer,
+    ]
+    .spacing(20)
+    .max_width(560);
+
+    center_x(page).padding(20).into()
+}
+```
+<code>scrollable</code> shows a part of something taller and adds a bar when it is needed. With <code>.height(Fill)</code> it takes all the height the other parts leave, so the count stays at the bottom of the window. <code>.max_width(560)</code> lets the column grow no wider than 560 units, and <code>center_x</code> places it in the middle. Iced counts in <strong>logical pixels</strong>, which your system enlarges on a sharp screen, so the text has a similar size everywhere.
++ style-done|Make finished tasks quieter
+```file#icItem6|src/main.rs, in place of view_item
+fn view_item(item: &Item) -> Element<'_, Message> {
+    let id = item.id;
+    let done = item.done;
+    row![
+        checkbox(done)
+            .label(&item.label)
+            .on_toggle(move |done| Message::Toggle(id, done))
+            .width(Fill)
+            .style(move |theme: &Theme, status| {
+                let quiet = theme.palette().text.scale_alpha(0.65);
+                checkbox::Style {
+                    text_color: done.then_some(quiet),
+                    ..checkbox::primary(theme, status)
+                }
+            }),
+        button("Remove")
+            .on_press(Message::Remove(id))
+            .style(button::text),
+    ]
+    .spacing(12)
+    .align_y(Center)
+    .into()
+}
+```
+A style is a closure too. It receives the <strong>theme</strong>, the set of colors in use, and the <strong>status</strong>, which says for example whether the mouse is over the box. It starts from the usual style <code>checkbox::primary</code> and changes one thing. <code>scale_alpha(0.65)</code> makes the text color partly see-through, so it moves toward the background whether that is light or dark. The check mark still says that the task is done, so nobody has to notice the paler color.
+> Run the app and make the window wide, then short. The list stays in the middle, and it scrolls when it no longer fits. If your system uses dark mode, the app is dark as well, because you have not chosen a theme.
++ choose-theme|Choose a theme, if you like
+Iced has more than twenty themes. To use one, add one line to <code>main</code>, directly above <code>.run()</code>.
+```file|src/main.rs, in main, above .run()
+        .theme(Theme::GruvboxLight)
+```
+Others are <code>Theme::Light</code>, <code>Theme::Dark</code>, <code>Theme::Nord</code> and <code>Theme::TokyoNight</code>. The rest of this page works with or without this step. Leave it out if you want the app to follow the system.
+# save|A list that survives|Build the app
+Close the app and open it again. Everything is gone, because the state lived in the memory of a program that has ended. To keep the list, write it to a file after each change and read the file at the start.
++ add-crates|Add three crates
+Replace the last two lines of <code>Cargo.toml</code>.
+```file#icDeps|Cargo.toml, in place of [dependencies] and the line below it
+[dependencies]
+dirs = "7.0.0"
+iced = "0.14.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+```
+<code>serde</code> turns Rust values into other forms and back. <code>serde_json</code> does it for <strong>JSON</strong>, a plain text format that you can read and repair in any editor. <code>dirs</code> knows where each operating system wants programs to keep their data.
++ save-state|Prepare the state
+```file#icUse7|src/main.rs, new lines below the use lines, above const NEW_TASK
+use serde::{Deserialize, Serialize};
+use std::path::PathBuf;
+use std::{fs, io};
+```
+Leave an empty line on each side. Next, let <code>Item</code> be written and read, and give the state two more fields.
+```file#icDerive7|src/main.rs, in place of the derive line above struct Item
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+```
+```file#icState7|src/main.rs, in place of struct Checklist
+struct Checklist {
+    items: Vec<Item>,
+    draft: String,
+    show: Show,
+    notice: Option<String>,
+    can_save: bool,
+}
+```
+<code>Option&lt;String&gt;</code> is a text or nothing. The <strong>notice</strong> will tell the reader when something went wrong. <code>can_save</code> protects a list that could not be read, as you will see in a moment.
++ write-files|Read and write the file
+Add these four functions directly above <code>fn update</code>.
+```file#icFiles|src/main.rs, new lines above fn update
+fn list_file() -> io::Result<PathBuf> {
+    let data = dirs::data_dir().ok_or(io::Error::other("this system has no data folder"))?;
+    Ok(data.join("rust-checklist").join("items.json"))
+}
+
+fn load() -> io::Result<Vec<Item>> {
+    match fs::read_to_string(list_file()?) {
+        Ok(json) => Ok(serde_json::from_str(&json)?),
+        Err(error) if error.kind() == io::ErrorKind::NotFound => Ok(Vec::new()),
+        Err(error) => Err(error),
+    }
+}
+
+fn save(items: &[Item]) -> io::Result<()> {
+    let file = list_file()?;
+    if let Some(folder) = file.parent() {
+        fs::create_dir_all(folder)?;
+    }
+    let unfinished = file.with_extension("tmp");
+    fs::write(&unfinished, serde_json::to_string_pretty(items)?)?;
+    fs::rename(unfinished, file)
+}
+
+fn update_and_save(state: &mut Checklist, message: Message) -> Task<Message> {
+    let before = state.items.clone();
+    let task = update(state, message);
+    if state.can_save && state.items != before {
+        state.notice = save(&state.items)
+            .err()
+            .map(|error| format!("The list was not saved: {error}"));
+    }
+    task
+}
+```
+Reading and writing files can fail, so these functions return a <strong>Result</strong>, which holds either a value or an error. The sign <code>?</code> means “if this is an error, stop here and hand it to whoever called me.”
+Two details protect the list.
+<ul><li><strong>A missing file is normal.</strong> On the first day there is none, so <code>load</code> answers with an empty list. Any other error is passed on.</li><li><strong>The old file stays until the new one is complete.</strong> <code>save</code> writes to <code>items.tmp</code> and then gives that file the final name. If the program is stopped in the middle of writing, <code>items.json</code> still holds the previous list.</li></ul>
+<code>update_and_save</code> wraps the update. It compares the items before and after, so typing a letter does not write a file. The update itself knows nothing about files, and your tests can go on calling it without touching your real list.
++ connect-files|Connect them
+```file#icMain7|src/main.rs, in main, in place of the line iced::application(…)
+    iced::application(start, update_and_save, view)
+```
+```file#icStart7|src/main.rs, in place of start
+fn start() -> (Checklist, Task<Message>) {
+    let mut state = Checklist::default();
+    match load() {
+        Ok(items) => {
+            state.items = items;
+            state.can_save = true;
+        }
+        Err(error) => {
+            state.notice = Some(format!(
+                "Your list could not be read, so nothing will be saved. {error}"
+            ));
+        }
+    }
+    (state, operation::focus(NEW_TASK))
+}
+```
+```file#icPage7|src/main.rs, in view, in place of the line text("Checklist").size(32),
+        text("Checklist").size(32),
+        state
+            .notice
+            .as_ref()
+            .map(|notice| text(notice).style(text::danger)),
+```
+Suppose you open <code>items.json</code> in an editor and delete a bracket by mistake. The app cannot understand the file. If it started with an empty list and saved that at your first click, it would destroy everything you could still have repaired. So <code>can_save</code> stays false, the file is left alone and the notice says why.
+<code>map</code> turns a notice into a text widget and nothing into nothing. A column accepts either.
+> Run the app, add two tasks, tick one and close the window. Run it again. Both are there, and one is ticked. Run <code>cargo test</code> once more. The three tests still pass.
++ see-file|Look at the file
+<div data-when="os:mac">
+```sh|macOS, in Terminal
+cat ~/Library/Application\ Support/rust-checklist/items.json
+```
+</div>
+<div data-when="os:windows">
+```sh|Windows, in PowerShell
+Get-Content $env:APPDATA\rust-checklist\items.json
+```
+</div>
+<div data-when="os:linux">
+```sh|Linux, in a terminal
+cat ~/.local/share/rust-checklist/items.json
+```
+</div>
+```out|An example
+[
+  {
+    "id": 0,
+    "label": "Buy stamps",
+    "done": true
+  },
+  {
+    "id": 1,
+    "label": "Return the ladder",
+    "done": false
+  }
+]
+```
+> You see your own tasks. The file is not encrypted, so do not keep passwords in the list.
+# share|The finished program|Finish
++ build-release|Build the finished version
+On Windows, a program opens an extra black window for text unless you tell it not to. Add this as the very first line of <code>src/main.rs</code>. On other systems it does nothing.
+```file#icWindows|src/main.rs, the new first line
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+```
+```sh|In the checklist folder
+cargo build --release
+```
+A release build takes longer to make and gives a smaller and faster program. You find it at <code>target/release/checklist</code>, or <code>checklist.exe</code> on Windows. Copy that one file to wherever you keep your programs.
+> Start the copy by double-clicking it or from a terminal. It shows the same list, because both versions read the same file.
+The program runs only on the kind of system it was built on. macOS and Windows may show a warning on another person’s computer, because the program is not signed and they cannot tell who made it.
++ compare-file|Compare your file with this page
+If something does not work and you cannot find out why, choose the stage you have reached and paste your <code>src/main.rs</code> below. The page looks for the first line that differs. Spaces at the start of a line and empty lines do not count. Nothing you paste leaves your browser.
+<div class="lab pad"><h3>Find the first difference</h3><div class="bank" id="icStage"></div><label for="icPaste">Your src/main.rs</label><textarea id="icPaste" class="icPaste" rows="8" spellcheck="false"></textarea><div class="run"><button type="button" class="primary" id="icCompare">Compare</button><button type="button" class="secondary" id="icZip">Download the finished project</button></div><div class="valueBox" id="icCompareRead" role="status">Choose a stage and paste your file.</div><details id="icWholeBox"><summary>The whole file at this stage</summary><pre class="labTrace" id="icWhole" tabindex="0"></pre></details></div>
+# extend|Changes to make yourself|Go further
+The app is small enough to hold in your head, which makes it a good place to practice. For each change, ask the same three questions in the same order. What must the app remember? What can happen? What should the window show?
++ change-count|Show progress
+Let the footer say “2 of 5 done” in place of “3 left.” Decide first whether the state needs a new field.
+? Does it, and what does the line become?|It does not, because both numbers can be counted from the list. With <code>let total = state.items.len();</code> above the footer, the line is <code>text!("{} of {total} done", total - left)</code>.
++ change-edit|Edit a task
+Clicking a button beside a task should turn its label into a text box, and Enter should finish the change.
+? How would you begin?|The app must remember which task is being edited and the changed text, for example in a field <code>editing: Option&lt;(u64, String)&gt;</code>. Three things can happen: <code>Edit(u64)</code> starts, <code>Edited(String)</code> follows the typing and <code>FinishEdit</code> stores the text in the item. The view shows a <code>text_input</code> for the item whose id is in <code>editing</code> and the usual row for all others. An <code>Option</code> allows one edited task at most, so two open text boxes cannot occur.
++ change-more|Choose what comes next
+<ul><li><strong>A second list.</strong> Put the items into a struct <code>List</code> with a name, and let the state hold several lists and the one that is open.</li><li><strong>Slow work.</strong> Your file is tiny, so writing it takes no noticeable time. A download would freeze the window if the update waited for it. <code>Task::perform</code> runs such work beside the window and sends a message when it is finished. Iced’s own <a href="https://github.com/iced-rs/iced/tree/0.14/examples/todos">todos example</a> saves in this way.</li><li><strong>Other widgets.</strong> The <a href="https://docs.rs/iced/0.14.0/iced/widget/index.html">list of widgets</a> has sliders, pictures, tables and a canvas for your own drawings.</li></ul>
+# faults|Common faults
+Read the first error only, fix it and build again. The later ones often vanish with it.
+<div class="tableView" tabindex="0" role="region" aria-label="Common faults and what to do"><table><thead><tr><th>What you see</th><th>Likely reason</th><th>What to do</th></tr></thead><tbody><tr><td>You type and the box stays empty</td><td>The update does not store the text, or the box has no <code>on_input</code></td><td>Look at the arm <code>Message::Typed</code> and at the <code>text_input</code></td></tr><tr><td><code>non-exhaustive patterns</code></td><td>A message has no arm in the update</td><td>Add an arm for each name in the error</td></tr><tr><td><code>cannot find function</code> or <code>cannot find type</code></td><td>A name is missing from the <code>use</code> lines</td><td>Compare the <code>use</code> lines with those of your stage</td></tr><tr><td><code>expected Task&lt;Message&gt;, found ()</code></td><td>The last line of the update is missing</td><td>End the function with <code>Task::none()</code>, without a semicolon</td></tr><tr><td>Code from another website does not build</td><td>It was written for another version of Iced. In 0.13, for example, a checkbox took its label first.</td><td>Look for examples made for 0.14</td></tr><tr><td>On Linux the app stops at once and mentions <code>xkbcommon</code></td><td>A system library is missing</td><td>Return to <a href="#step-install-rust">the first step of the setup</a></td></tr><tr><td>Two open copies of the app undo each other’s changes</td><td>Each writes its own whole list to the same file</td><td>Keep one copy open</td></tr></tbody></table></div>
+Iced has a limit that you should know before you build something for other people. Version 0.14 does not describe its widgets to screen readers, and the Tab key does not move between buttons and checkboxes. An app for the public needs a library that does both.
+To undo everything, delete the <code>checklist</code> folder and the folder <code>rust-checklist</code> that you saw in <a href="#step-see-file">the step about the file</a>. The <code>target</code> folder inside the project can take more than a gigabyte. Empty it at any time with <code>cargo clean</code>. The next build is then slow again. To remove Rust itself, run <code>rustup self uninstall</code>.
+# sources|Sources and what was tested
+The <a href="https://docs.rs/iced/0.14.0/iced/">documentation of Iced 0.14.0</a> describes every function used here, and its <a href="https://github.com/iced-rs/iced/blob/master/CHANGELOG.md">list of changes</a> says what is new in each version. The official <a href="https://book.iced.rs/">Iced book</a> explains the ideas at more length and is not finished. The <a href="https://guide.elm-lang.org/architecture/">Elm guide</a> describes the architecture that Iced follows. <a href="https://doc.rust-lang.org/book/">The Rust Programming Language</a> is a complete and free book on Rust.
+In December 2026, the code from this page was put together by the page’s own comparison tool, one version for each of the nine stages, and every version was built with Rust 1.100.1 and Iced 0.14.0 on Linux without a warning. The three tests passed, and the two mistakes described on the way gave the results that the page names. The finished app was operated in a virtual window without a graphics card. Tasks were added, ticked, filtered, removed and cleared, a restart brought the list back, and a damaged file was reported and left unchanged. Nobody has tried it on macOS or Windows yet, and the steps for those systems follow the official guides. The copy in the page is a separate program in JavaScript that follows the same rules.
+The tasks in the examples are invented. You may use the code in your own programs.

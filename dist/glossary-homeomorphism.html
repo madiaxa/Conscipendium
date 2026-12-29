@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homeomorphism · Conscipendium</title>
+<meta name="description" content="A homeomorphism matches the points of two shapes one to one, without tearing in either direction. Shapes related in this way are the same for topology.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-homeomorphism.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-homeomorphism">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#mathematics">Mathematics</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Homeomorphism</h1><div class="timing" data-minutes="5" data-words="393">5 min read · 393 words</div>
+<p class="lead">A homeomorphism matches the points of two shapes one to one, without tearing in either direction. Shapes related in this way are the same for topology.</p>
+</section>
+<article>
+<section id="idea" data-name="Same shape, if you may bend but not tear"><h2>Same shape, if you may bend but not tear</h2>
+<p>Imagine a figure made of perfect rubber. You may stretch it, bend it and let it shrink. You may not cut it, and you may not glue parts together. If you can match two figures in this way, topology treats them as the same. A ball and a cube are the same. So are a doughnut and a coffee cup, because each has one hole through it.</p>
+<p>The exact version speaks of a matching. Each point of the first figure gets exactly one partner in the second, and nobody is left over. Neighbors must stay neighbors, both on the way there and on the way back. Such a matching is a <strong>homeomorphism</strong>.</p>
+<p>To show that two figures are <em>not</em> the same, look for something that no stretching can change, such as the number of pieces, the number of holes or what happens when one point is removed.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A square outline and a circle match. Send each point of the square straight out from the center until it meets the circle. Corners do not matter. A circle and a straight segment do not match. Removing one inner point cuts the segment in two, while a circle with a point removed stays in one piece.</p>
+</section>
+<section id="try" data-name="Same or different?"><h2>Same or different?</h2>
+<p>Think of the letters as thin wires without any extra strokes.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+<figure class="termFig"><svg viewBox="0 0 620 190" role="img" aria-label="Three pairs of shapes: a square and a circle match, a segment and a circle do not, and a cup and a ring match"><rect x="20" y="40" width="64" height="64" rx="0" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="152" cy="72" r="34" fill="none" stroke="var(--red)" stroke-width="3"/><text x="105" y="150" text-anchor="middle" font-size="17" fill="var(--neg)">same</text><path d="M230 72L300 72" stroke="var(--ink)" stroke-width="3" fill="none"/><circle cx="356" cy="72" r="34" fill="none" stroke="var(--red)" stroke-width="3"/><text x="305" y="150" text-anchor="middle" font-size="17" fill="var(--red)">different</text><path d="M440 44H490V96Q490 110 465 110Q440 110 440 96ZM490 58Q514 58 514 74Q514 90 490 90" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="574" cy="76" r="34" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="574" cy="76" r="14" fill="none" stroke="var(--red)" stroke-width="3"/><text x="520" y="150" text-anchor="middle" font-size="17" fill="var(--neg)">same</text><text x="465" y="132" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">cup</text><text x="574" y="132" text-anchor="middle" font-size="15" fill="var(--muted)" class="s">ring</text></svg><figcaption>Bending and stretching are allowed. Cutting and gluing are not.</figcaption></figure>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>Both directions must be continuous. Wrapping a half-open segment once around a circle covers every point exactly once, but the return trip tears the circle at the place where the ends meet. A knotted loop and a plain loop do match, because the shapes are compared without the space around them.</p>
+<details><summary><span>Remove one point from a circle. What does the rest match?</span></summary><p>An open line without its ends. Cut at the missing point and straighten it. This also explains why a map of a sphere without one point can fill the whole plane.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="axioms-of-geometries.html#maps">Axioms of Geometries</a></li><li><a href="analyzing-fractals.html#dimensions">Analyzing Fractals</a></li><li><a href="topology.html#continuity">Topology</a></li><li><a href="smooth-manifolds.html#charts">Smooth Manifolds</a></li><li><a href="dynamical-systems.html#languages">Dynamical Systems</a></li><li><a href="topological-graph-theory.html#space">Topological Graph Theory</a></li><li><a href="topological-spaces.html#compare">Topological Spaces</a></li><li><a href="branches-of-topology.html#mug">The Branches of Topology</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Homeomorphism" aria-label="Homeomorphism on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#mathematics">Mathematics</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

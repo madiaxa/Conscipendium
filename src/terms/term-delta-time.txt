@@ -1,0 +1,11 @@
+# idea|How long was the last picture?
+A game draws a picture, moves everything a little and draws the next. If every step moves the hero by two pixels, then a computer that draws twice as many pictures makes the hero run twice as fast. Early games really had this problem on newer machines.
+The remedy is to think in seconds. The hero has a speed of 120 pixels <em>per second</em>. Before each picture, the program looks at the clock and asks how much time has passed since the last one. That time is <strong>delta time</strong>, often written dt. Speed times delta time gives the distance for this picture. Slow computers take fewer but longer steps, and everybody arrives at the same place. The Greek letter delta, Δ, stands for a difference in mathematics.
+# example|A worked example
+A hero walks 120 pixels a second. At 60 frames a second each step is 120 / 60 = 2 pixels. At 30 frames each step is 4 pixels. After one second both have walked 120.
+# try|Two computers, one race
+Both heroes should run at 120 pixels a second for three seconds. Predict where the slow computer’s hero stops if the program ignores delta time.
+LAB
+# check|A distinction to remember
+Multiply a speed by delta time, but not an amount that happens once. A jump that adds 5 health should add 5, however long the frame took.
+? The window freezes for two seconds and then goes on. With delta time, the hero suddenly appears behind a wall. Why, and what helps?|The delta time was two seconds, so the hero moved 240 pixels in one step and jumped past the wall. Programs usually set an upper limit for delta time or cut a long step into short ones.

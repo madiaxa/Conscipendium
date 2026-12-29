@@ -1,0 +1,12 @@
+# idea|Will a faster computer help?
+Two programs each solve a puzzle with 20 pieces in a second. You double the size of the puzzle. The first program needs 4 seconds. The second needs twelve days. What is the difference?
+The first compares pairs. Its work grows like n × n, so doubling n makes it four times as large. The second tries all combinations. Every <em>single</em> extra piece doubles its work, and 20 more pieces mean 2²⁰, about a million times as much.
+Growth like n², n³ or n with any fixed exponent is called <em>polynomial</em>. A method whose steps stay below such a limit runs in <strong>polynomial time</strong>. The word is used as a rough border between methods that can cope with large inputs and those that cannot. A computer that is a thousand times faster gives the second program only about ten more pieces.
+# example|A worked example
+Comparing every pair in a list of n names takes fewer than n² steps. Trying every set of names takes 2ⁿ steps, which no polynomial can bound.
+# try|Watch the race
+Predict at which size 2ⁿ overtakes 100 × n².
+LAB
+# check|A distinction to remember
+Measure against the length of the input. Dividing a number N by every smaller number takes about N steps, which is exponential in the number of digits of N.
+? A method needs n¹⁰⁰ steps. Is it polynomial, and is it useful?|It is polynomial and hopeless in practice. The definition is a border drawn for theory. In practice the exponents of useful methods are mostly small.

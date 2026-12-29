@@ -1,0 +1,13 @@
+# idea|Shape as a single number
+Hold a flat board into the wind, and then a ball of the same width. The board is much harder to hold. Air has to turn sharply at its edges and leaves a wide, swirling wake with low pressure behind it, which pulls the board back. A ball does better, and a teardrop with a long tail does better still.
+How can shapes be compared fairly, when size, speed and air also matter? The drag grows with the area and with the <a href="glossary-dynamic-pressure.html" class="termLink">dynamic pressure</a>, half the density times the speed squared. Divide the measured force by both, and what remains depends almost only on the shape. This number is the <strong>drag coefficient</strong>:
+= drag = ½ × density × speed² × area × coefficient
+A flat plate has about 1.2, a ball about 0.5, a modern car between 0.2 and 0.35 and a good airfoil below 0.05.
+# example|A worked example
+A car has a drag coefficient of 0.25 and a frontal area of 2.2 m². At 30 m/s in air of 1.2 kg/m³ the drag is ½ × 1.2 × 30² × 0.25 × 2.2 ≈ 297 N.
+# try|What does the speed cost?
+Predict what happens to the drag when the car goes twice as fast, and what a flat plate of the same area would feel.
+LAB
+# check|A distinction to remember
+The coefficient describes the shape and not the whole vehicle. A large van can have a lower coefficient than a small car and still feel more drag, because its area is larger. The number also depends on which area was used to define it.
+? A cyclist crouches. Which part of the formula changes?|Mostly the area, which becomes smaller. The coefficient falls a little as well, since the back is straighter. The two effects multiply.

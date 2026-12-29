@@ -1,0 +1,12 @@
+# idea|The calm part of the map
+Take a number, square it, square the result and go on. Start with 0.5, and the values shrink toward 0. Start with 0.51, and they do the same. A small change in the start hardly matters. Now start with 1. The value stays 1 forever. A little less than 1 leads to 0, and a little more leads to infinity. Here the smallest change decides everything.
+Every start belongs to one of these two kinds. Where all close neighbors share the same fate, the start lies in the <strong>Fatou set</strong>. The other points form the <a href="glossary-julia-set.html" class="termLink">Julia set</a>, the border at which fates divide. If you use complex numbers, the starts fill a plane, and you can draw the two sets as a map. The Fatou set is made of whole regions. The Julia set between them is often a fractal.
+Both are named after the French mathematicians who studied them around 1918, Pierre Fatou and Gaston Julia.
+# example|A worked example
+For z ↦ z² the Fatou set is the whole sphere without the unit circle. Points inside go to zero together with their neighbors, and points outside go to infinity together with theirs.
+# try|Two neighbors under squaring
+Two starts lie close together. Predict where on the line their paths will separate.
+LAB
+# check|A distinction to remember
+Distances are measured on a sphere, so points that escape together count as staying together.
+? A point lies in a region where all neighbors settle into the same cycle of three values. Fatou set or Julia set?|Fatou set. The neighbors need not reach a single value. It is enough that they behave alike for all time.

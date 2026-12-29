@@ -1,0 +1,41 @@
+# concept|Ideas, loops and choices|idea|Find the verbs of the game again|Describe the core loop of a game you know > gamedesign#loop
+An idea lists what the characters|1|apply|1=More story is believed to turn an idea into a game.
+Which layer of a game can its designer|2|recall|1=The behavior that arises in play is believed to be written directly.
+What is the core loop?|1|recall|1=The core loop is confused with the loop of the program.
+Move A is at least as good as move|1|recall|1=An option that is always best is taken for an interesting one.
+Is it a source or a sink in the|2|apply|Healing is taken for a sink, because it costs the player time.
+A player can use one of three weapons.|3|judge|A choice is believed to be interesting because it has many options.|For each option, look for a situation in which it is the best.
+Somebody wants to make a game about|3|design|The story is described and not what the player does.
+# scope|Difficulty and scope|difficulty|Set the chance for the three fights again|Cut a game idea down to what you can finish in a month > gamedesign#scope
+An enemy stops nearly every beginner|2|apply|1=A strong obstacle is taken for one that cannot be passed at all.
+Ten towns have eight people each,|1|calculate|1=The pages are counted for one person in each town.
+A player wins each fight with the|2|calculate|The chance for one fight is taken for the chance for the whole level.
+A game is planned with 6 towns,|2|calculate|The hours for one page are believed to be the whole work.|Multiply the towns, the people, the pages and the hours for each page.
+An enemy drops a rare item with|3|calculate|The chance is multiplied by the number of tries.|Work out the chance that every try fails.
+# worlds|Worlds, stories and screens|world|Walk through the map again|Find a soft lock in a map of your own > gamedesign#world
+The only key lies behind the door|1|interpret|1=Any obstacle in a level is taken for a narrow passage.
+A game keeps five independent true|2|calculate|1=Each flag is believed to add two states.
+In an adventure game the lamp lies|2|design|An item is believed to be within reach because it is on the map.
+A player explores and fights in|2|judge|Every number that the program knows is believed to belong on the screen.
+A villager should thank the player|2|design|A condition is tested in a way that ignores the order in which players can act.
+# engine|Game loop and data|clock|Change the frame rate in the experiment again|Choose the data structures for a small strategy game > gamedesign#structures
+A hero moves at 150 pixels a second.|1|calculate|1=The speed for one second is applied to each frame.
+In an entity component system,|2|recall|2=The data of a thing are confused with the rule that works on them.
+A map is 30 tiles wide and stored|2|calculate|1=The column is forgotten.|Four full rows lie in front of this one.
+Two upright boxes overlap from|1|interpret|1=Overlap in one direction is believed to be enough.
+Which of these belongs in a save|2|judge|1=What never changes is saved as well.
+A game runs at 50 frames a second.|1|calculate|The number of frames is given as the number of milliseconds.
+Put one round of the game loop|1|recall|The picture is drawn before the world has moved.
+Match each term with its meaning|1|recall|Components and systems are exchanged.
+A guard may only step to neighboring|2|apply|The first free way is taken without a comparison.
+Two round characters touch when|1|calculate|The distance is set to the difference of the radii.
+A game moves its world in fixed|3|calculate|The rest of the time is thrown away.|How many whole steps fit into the time that has passed?
+A hero moves 3 pixels to the right|3|calculate|Moving right and up at once is believed to be as fast as moving right.
+Match each need in a game with|2|apply|One structure is believed to answer every question well.
+In a game at 60 pictures a second,|3|explain|The test is believed to notice everything on the way between two pictures.
+# balance|Balance and playtests|balance|Work out the hits for each enemy again|Plan a playtest that could prove you wrong > gamedesign#playtest
+An enemy has 24 health and defense|1|calculate|1=The defense is left out.
+Which note is an observation?|1|interpret|1=A conclusion is taken for something that was seen.
+Someone tests your game for the|1|apply|Helping the tester is believed to improve the test.
+An axe does 12 damage every 1.5|2|calculate|The larger damage of a single strike is believed to decide.
+Three of five testers leave the|2|judge|What players ask for is taken for what they need.

@@ -1,0 +1,12 @@
+# idea|How many states are within reach?
+An atom in a warm room can be in its lowest state or in one with more energy. High energies are rarer, because the surroundings must pay for them. For each state, write down a weight that is 1 at the energy 0 and shrinks as the energy E grows: e<sup>−E/kT</sup>. T is the absolute temperature and k is the Boltzmann constant. So kT is the energy that heat typically offers.
+Add the weights of all states. The sum is the <strong>partition function</strong>, written Z. Divide a weight by Z, and you have the probability of that state.
+The sum tells you more than that. A state far below kT counts almost fully, and one far above it hardly counts. So Z is roughly the number of states within reach. From the way Z changes with temperature you can compute the average energy, the heat capacity, the pressure and the entropy.
+# example|A worked example
+A system has the energies 0, 1 and 2 in units of kT. The weights are 1, 0.368 and 0.135, and Z = 1.503. The probabilities are 1/1.503 = 66.5%, 24.5% and 9.0%. The average energy is 0.245 + 2 × 0.090 = 0.425 kT.
+# try|Warm up a ladder of levels
+The levels are equally spaced, as for a vibrating molecule. Predict what Z is when it is very cold.
+LAB
+# check|A distinction to remember
+Z is a sum over states and not over energies. If three states share one energy, that energy counts three times. The value also depends on where you put the zero of energy. The probabilities do not.
+? A system has one state at the energy 0 and three states at an energy far below kT. What is Z, and how likely is the state at 0?|All four weights are close to 1, so Z is about 4. Each state, the one at 0 included, has a probability of about 25%.

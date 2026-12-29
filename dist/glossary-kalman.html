@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalman filter · Conscipendium</title>
+<meta name="description" content="A Kalman filter combines a prediction with a measurement and gives more weight to whichever is less uncertain. It repeats this with each new measurement.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/terms.js"></script><script defer src="assets/lessons/term-kalman.js"></script><meta name="dateCreated" content="2026-12-22"><meta name="dateModified" content="2026-12-26T03:17:51Z"></head>
+<body data-page="term-kalman">
+<a href="#overview" class="skip">Skip to lesson</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html"><i data-icon="book"></i>All lessons</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main><nav id="activeRoute" aria-label="Your learning route" hidden></nav>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#engineering">Engineering</a><i data-icon="right"></i><a href="lessons.html#glossary">Glossary</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save entry" title="Save entry"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share lesson" title="Share lesson"><i data-icon="share"></i></button></div></div>
+<h1>Kalman filter</h1><div class="timing" data-minutes="5" data-words="376">5 min read · 376 words</div>
+<p class="lead">A Kalman filter combines a prediction with a measurement and gives more weight to whichever is less uncertain. It repeats this with each new measurement.</p>
+</section>
+<article>
+<section id="idea" data-name="Guess, look, correct"><h2>Guess, look, correct</h2>
+<p>You walk through your home in the dark. You count steps to know where you are, and now and then you touch a wall. Counting drifts, because your steps are not equal. Touching is reliable but rare and rough. You use both: you predict from your steps and correct when you feel something.</p>
+<p>A <strong>Kalman filter</strong> does this with numbers. It keeps an estimate and also a measure of its own uncertainty. Each round has two halves. <em>Predict</em>: move the estimate forward with a model, and let the uncertainty grow a little. <em>Update</em>: take a measurement and move the estimate toward it. How far depends on who is more certain. Then the uncertainty shrinks. Rudolf Kalman published the method in 1960, and it soon helped to steer spacecraft to the Moon. Phones use it to follow your position.</p>
+</section>
+<section id="example" data-name="A worked example"><h2>A worked example</h2>
+<p>A model predicts that a ship is at 100 km with a typical error of 2. A radar says 106 with a typical error of 4. The weights follow the squares, 4 and 16, so the prediction counts four times as much. The estimate is (4 × 100 + 106) / 5 = 101.2 km.</p>
+</section>
+<section id="try" data-name="Follow a ship"><h2>Follow a ship</h2>
+<p>The dots are radar readings, the dashed line is the true course and the solid line is the filter. Predict what happens if you tell the filter that the radar is nearly perfect.</p>
+<div class="lab pad termLab"><div id="termControls"></div><div id="termView"></div><div class="valueBox" id="termRead" role="status"></div></div>
+</section>
+<section id="check" data-name="A distinction to remember"><h2>A distinction to remember</h2>
+<p>The estimate is more certain than either source alone. Its typical error here is about 1.8 km. This holds only if the stated errors are honest. A filter that trusts a wrong model too much will ignore good measurements.</p>
+<details><summary><span>The GPS of a car fails in a tunnel. What does the filter do, and what happens to its certainty?</span></summary><p>It goes on predicting from speed and direction, without any correction. The uncertainty grows with each second. At the exit, the first good reading therefore moves the estimate strongly.</p></details>
+</section>
+<section id="context" data-name="In context"><h2>In context</h2>
+<ul><li><a href="robotics.html#estimate">Robotics and its Muse</a></li><li><a href="learn-to-fly-iv.html#tracking">Learn to Fly IV: To the Moon</a></li><li><a href="learn-to-fly-v.html#know">Learn to Fly V: Sustainability and Reuse</a></li></ul>
+<a class="wiki" href="https://en.wikipedia.org/wiki/Kalman_filter" aria-label="Kalman filter on Wikipedia">Wikipedia ↗</a>
+</section>
+</article><nav class="related" aria-label="Related lessons"><div><strong>See also</strong><span><a href="lessons.html#glossary">All glossary entries</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#engineering">Engineering</a><a href="lessons.html#mathematics">Mathematics</a><a href="lessons.html#data-science">Data science</a></span></div></nav><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save entry</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-26T03:17:51Z">26 December 2026 at 03:17:51 UTC</time>.<br>Created on <time datetime="2026-12-22">22 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

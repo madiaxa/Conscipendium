@@ -1,0 +1,72 @@
+<p class="lead">A jar of peanut butter costs $3.20. The one beside it costs $5.40 and is called Family Value. The big jar must be the better buy, or the name would make no sense. Is it? One division answers the question, and in this tutorial you will learn to do it in the time it takes to lift the jar.</p>
+You need to be able to divide with a calculator. If <em>per 100 grams</em> is new to you, <a href="ratios-rates-and-percentages.html">Ratios, Rates and Percentages</a> explains it slowly.
+<p class="note">All prices, packages and shops on this page are invented. The prices are in dollars, but the method works with any money.</p>
+# find|The two numbers that matter|At the shelf
++ pick-things|Choose five things that you buy often
+Write down five products that you buy at least once a month, such as rice, coffee, detergent, milk and dog food. Cheap things that you buy every week matter more than one dear thing that you buy each year.
+> Your list has five lines, with a guess beside each about how much you buy in a month.
++ read-pack|Read the price and the quantity
+Find the price that you will really pay, and the <strong>net quantity</strong>. That is the amount of the product without its package. It is printed as a weight, a volume or a number of pieces. Ignore the size of the box, the word <em>big</em> and the picture.
+For food in liquid, such as olives, look for the <strong>drained weight</strong> if it is given. You want to compare olives, not water.
+> You have two numbers for each package, one with a dollar sign and one with a unit such as grams, milliliters or pieces.
++ same-unit|Use the same unit for both
+You cannot compare a price for a kilogram with a price for a pound. Turn both quantities into the same unit first. One kilogram is 1,000 grams, one liter is 1,000 milliliters, one pound is about 454 grams and one ounce is about 28.35 grams.
+A <strong>fluid ounce</strong> is different. It measures volume, about 29.6 milliliters in the United States. Never compare it with an ounce of weight.
+> Both packages are measured in the same unit, and both by weight, both by volume or both by the piece.
+# divide|The division|Work it out
++ unit-price|Work out the price of one unit
+Divide the price by the quantity. The result is the <strong>unit price</strong>, the cost of one gram, one liter or one piece. One gram costs a tiny part of a cent, so use 100 grams or a kilogram.
+= price for 100 g = price ÷ grams × 100
+The small jar holds 340 g for $3.20, which is 3.20 ÷ 340 × 100, or about $0.94 for 100 g. The Family Value jar holds 510 g for $5.40. That is about $1.06 for 100 g. The big jar costs more for each spoonful.
+Does that surprise you? Usually the larger package is cheaper by the gram, and shops know that we expect it. In surveys of stores, <a href="https://ageconsearch.umn.edu/record/21512/files/sp99bi01.pdf">about a quarter of brands</a> had at least one larger package with a higher unit price.
+<div class="lab pad"><h3>Two or three packages</h3><p class="guide">Before you change anything, what price would make the Family Value jar equal to the small one? Guess, then try it.</p><div id="unitForm"></div><div class="valueBox" id="unitRead" role="status"></div><p class="note">Leave the price of the third package empty if you compare only two.</p></div>
+At $4.80 the two are equal, because 510 g is one and a half times 340 g and $4.80 is one and a half times $3.20. That gives you a shortcut without a calculator. Ask how many times the small package fits into the big one, and multiply its price by that number.
+> Your division gives the same winner as the shortcut.
++ shelf-label|Let the shelf label do the work
+Many shops print the unit price on the label at the edge of the shelf. In the United States, <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1181e2025/NIST.SP.1181e2025.html">16 states and 3 territories</a> had laws or regulations about it when the National Institute of Standards and Technology counted in 2025. Elsewhere shops may do it or leave it.
+Check two things before you trust the label. Is the <strong>unit the same</strong> on both labels? One may say <em>per ounce</em> and the other <em>per pound</em>. And does it use the price of today? The label may still show the price without the offer.
+In an experiment in which shoppers were taught to use unit prices, <a href="https://ideas.repec.org/a/eee/joreco/v32y2016icp198-209.html">they saved 17% to 18% at the peak</a>, and between 11% and 13% at the end of the study. Your own saving depends on what you buy and how much you compared before.
+> You find the unit price for one product on your list, or you know that your shop does not show it.
+# offers|Offers and their fine print|Offers
++ compare-offers|Turn an offer into a unit price
+An offer changes either the price or the quantity. Work out what you pay in total and what you carry home, and divide as before.
+Which is better, <em>50% more for the same price</em> or <em>a third off the price</em>? Most people choose the larger number. Decide, then compare the two.
+<div class="lab pad"><h3>One product, six offers</h3><p class="guide">The product costs $6.00 for 300 g without an offer. Begin with three packages. Then ask what happens if you use only one.</p><div id="unitOffers"></div><svg class="plot xp" id="unitBars" viewBox="0 0 620 380" role="img" aria-label="Price for 100 grams under six offers"></svg><div class="valueBox" id="unitOfferRead" role="status"></div></div>
+They are the same. With 50% more you get 450 g for $6.00. With a third off you pay $4.00 for 300 g. Both come to $1.33 for 100 g.
+Now set the slider to one package. Only the two offers that lower the price still help you. An offer that asks for three packages is only as good as your use for three packages.
+> You can say what the offer costs in total, how much you get and what you would have bought without it.
++ count-waste|Count what you will throw away
+You pay for the part that spoils as well. If you use only a share of a package, divide by the amount that you use.
+<div class="lab pad"><h3>The price of what you eat</h3><p class="guide">The big bag of salad costs $5.00 for 500 g. The small one costs $3.00 for 200 g. How much of the big bag may spoil before the small one is the better buy?</p><div id="unitWaste"></div><svg class="plot xp" id="unitWastePlot" viewBox="0 0 620 340" role="img" aria-label="Price of 100 grams eaten against the share of the big bag that is thrown away"></svg><div class="valueBox" id="unitWasteRead" role="status"></div><p class="note">The small bag is eaten completely. Storage, work and the effect on the environment are left out.</p></div>
+In this example a third of the big bag may spoil. After that the small bag wins, although every gram on its label costs more.
+> For each large package on your list, you know whether you finish it before it goes bad.
++ same-thing|Check that you compare the same thing
+A unit price compares quantities. It says nothing about quality or strength. A liter of concentrated juice makes several liters to drink, and a detergent may need twice the dose. In such cases, compare the price of <strong>one use</strong>. Divide the price by the number of glasses or washes.
+Weigh the rest against the difference. A better taste, a fair wage for the grower or a package that you can carry may well be worth more to you than eight cents.
+> You can finish this sentence for your choice: “It costs this much more for each use, and I pay that because …”
+# watch|Shrinking packages|Over time
++ keep-record|Keep a record of your five things
+A price can rise without a change on the price tag. The shop charges the same, and the package holds less. The United States Government Accountability Office calls this <a href="https://files.gao.gov/reports/GAO-25-107451/index.html">product downsizing, or shrinkflation</a>. It found that fewer than 5% of the items in each group it studied had shrunk between 2021 and 2023, and that buyers react much less to a smaller package than to an equally large rise in price.
+You will only notice if you wrote the old size down. Make a table with the date, the shop, the price, the quantity and the unit price. Copy this first line.
+```file|The first lines of a price record
+date,shop,product,price,quantity,unit,price per 100
+2026-12-25,Corner Shop,peanut butter,3.20,340,g,0.94
+```
+Suppose the jar shrinks from 340 g to 300 g and still costs $3.20. The unit price goes from $0.94 to $1.07. That is a rise of about 13%, because 340 ÷ 300 is about 1.13.
+> Your record has five lines today. Put a reminder in your calendar to fill in five more in three months.
++ final-choice|Decide for the whole basket
+Do not drive across town for eight cents. Multiply the difference by the amount you buy in a year. If the small jar saves $0.12 for 100 g and you eat 4 kg a year, it saves you $4.80. A trip of 20 minutes would use that up.
+Begin with the product that has the largest yearly difference, and change one habit at a time.
+> You know which of your five things is worth changing, and what it saves in a year.
+# check|Try it without help|Practice
+<div class="lab pad"><h3>At the shelf</h3><p class="guide">Try each in your head or with a calculator before you answer.</p><p id="unitCaseAsk"></p><div class="bank" id="unitCasePick" role="group" aria-label="Answers"></div><div class="valueBox" id="unitCaseRead" role="status"></div><button type="button" class="secondary" id="unitCaseNext">Next</button></div>
+# faults|Find a fault
+? My result is a hundred times too large or too small.|You mixed up dollars and cents, or grams and 100 grams. Ask whether the result makes sense. 100 g of peanut butter cannot cost $94.
+? The label at the shelf gives another number than mine.|Compare the units first. Then see whether the label uses the price before the offer, or the price for members. Rounding explains a difference of a cent.
+? One package is sold by weight and the other by the piece.|Weigh one piece, or count the pieces in a package at home. Until you know that, the two cannot be compared.
+? The cheaper one tastes bad.|Then it is not the same thing. Note it in your record, so that you do not test it again next year.
+# next|What to read next
+<a href="ratios-rates-and-percentages.html">Ratios, Rates and Percentages</a> has more practice with rates. <a href="the-marketing-scheme.html">The Marketing Scheme</a> explains how a price tag is built to be misread, and <a href="capitalism.html">Capitalism as it Functions</a> asks where prices come from in the first place.
+# sources|Sources and what was tested
+The products and prices were invented, and every calculation was checked with a program. The method has not been tried with a group of shoppers for this page.
+<ul><li>What a unit price is, which units to use and where it is required: National Institute of Standards and Technology, <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1181e2025/NIST.SP.1181e2025.html">Unit Pricing Guide, Special Publication 1181e2025</a>. The count of states there differs from others by the way in which districts and territories are counted.</li><li>Larger packages with a higher unit price: James Binkley and John Bejnarowicz, <a href="https://ageconsearch.umn.edu/record/21512/files/sp99bi01.pdf">Consumer Price Awareness in Food Shopping</a>, 1999, which sums up earlier surveys of stores. Shops today may differ.</li><li>What shoppers saved: Clinton Weeks, Gary Mortimer and Lionel Page, <a href="https://ideas.repec.org/a/eee/joreco/v32y2016icp198-209.html">Understanding how consumer education impacts shoppers over time</a>, Journal of Retailing and Consumer Services 32 (2016), read in its summary.</li><li>Shrinking packages: United States Government Accountability Office, <a href="https://files.gao.gov/reports/GAO-25-107451/index.html">report GAO-25-107451</a>.</li></ul>

@@ -1,0 +1,16 @@
+# Branches, width and the cost of a mask
+## A narrower conclusion
+The sparse network achieved the highest mean accuracy in this comparison. That leaves several possible explanations. The two sparse networks have different numbers of independently readable features. Even their early layers allocate different numbers of weights. Neither result identifies the cause of the gap to the dense model.
+## Counting what the networks actually store
+In Masked, the matrix is created at full width. Multiplication by a fixed mask silences most entries, but the parameter tensor and its gradient retain those positions. Count the bias of every branch, the four learned mixing coefficients for each branched unit, and the final ten biases.
+|Model             Live scalars     Parameter tensor slots    Readouts
+|Dense                  25,450                 25,450               32
+|Sparse                 25,690                190,810              240
+|Branched               25,738                201,866               64
+The original live count of 25,738 checks out. There are 256 × 96 input connections, 256 biases, 256 mixing coefficients and 64 × 10 + 10 output parameters. A mask buffer also occupies storage. The table excludes buffers and optimizer state. Live connections are a reasonable capacity proxy. Inferring a runtime saving requires measuring the implementation.
+## Pair the seeds
+Subtract the sparse accuracy from the branched accuracy within each seed. The five differences average −0.21 percentage points with sample SD 0.33. One favors branches. A test of equivalence needs a tolerance chosen in advance and enough data to rule out larger discrepancies. The current differences establish no such equivalence.
+## A cleaner intervention
+Give both arms exactly 64 groups of four branches with the same masks, initial weights, output connections and batches. In one arm rectify each branch before mixing. In the other, mix the signed values first. Keep the final rectifier in both. This changes one nonlinear operation while holding the grouping fixed. Cross that test with adjacent patches versus random wiring.
+Did not hold up for the proposed advantage. A repeatable gain at equal width in the paired test would change the interpretation. A sparse-versus-dense claim separately needs a width-matched dense arm.
+~Source audit of Masked.params and Masked.forward in optnet_dendrites.py. Run python3 -B optnet_review.py for branches minus sparse in optnet-review.json. No timings were recorded for these networks.

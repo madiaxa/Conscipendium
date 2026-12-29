@@ -1,0 +1,15 @@
+# Replay needs a common coordinate system
+## A small example of drift
+Suppose an old digit used to activate units as (1, 0). After learning the next digit the same image activates (0, 1). Even a perfect copy of the old vector now teaches the classifier to read the wrong coordinate. Storing more precise old vectors need not help. Freezing the encoder prevents this particular change, at the cost of learning no new features.
+## What the archive can separate
+The five endpoints below refer to the same final task across five seeds. Each contrast is computed within a seed. The shared seed aligns initialization, but replay draws consume different amounts of randomness and can change later batch orders.
+|Final comparison                    Mean difference ± SD    Wins
+|Slow summaries − no protection         +0.22 ± 0.59 pp       3/5
+|Frozen summaries − slow summaries     +53.41 ± 6.62 pp       5/5
+|Frozen summaries − stored images       +2.10 ± 8.28 pp       2/5
+The last mean favors the frozen model even though three paired seeds favor pictures. A claim that summaries outperform images would be especially fragile. The second contrast varies the encoder learning rate, so it cannot tell us how much useful information comes from replay itself.
+## A memory accounting check
+A mean and spread for 256 units cost 512 numbers per class. Twenty 784-pixel images cost 15,680 numbers. At four bytes a number these payloads occupy 2,048 and 62,720 bytes per class respectively. Byte-valued pixels would cut the latter to 15,680 bytes. These counts omit labels, working memory and model state. The script retains the original training tensors while it runs. It demonstrates a replay policy, without establishing deletion of old data or a privacy guarantee.
+## Next test
+Did not hold up with slow features. Tested with the encoder frozen. Add a frozen arm without replay and a frozen arm with images. Generate batch orders independently of replay. Track displacement of a held-out probe set across tasks, then test a map from old features to new ones. A poor slow arm despite little displacement would undermine the drift explanation.
+~Run python3 -B optnet_review.py. The three contrasts use the last evaluation in each row of optnet-sleep.json. The proposed frozen controls are absent from those files.

@@ -1,0 +1,12 @@
+# idea|Sheet music written by the sound itself
+Sheet music shows time from left to right and pitch from bottom to top. Imagine that a machine could write such a sheet from any sound at all, from a bird, a door or a voice, and mark how loud each pitch is by the darkness of the ink. That picture is a <strong>spectrogram</strong>.
+To make it, a computer cuts the sound into short slices, each perhaps a fiftieth of a second. For each slice it works out which frequencies are present and how strong they are. The result becomes one narrow column. Thousands of columns side by side make the picture.
+Biologists count whales with it, doctors study hearts and voices, and programs that understand speech often look at such pictures instead of the raw sound.
+# example|A worked example
+A whistle that slides upward draws one rising line. A clap draws a vertical stripe, because it holds many frequencies for a very short time. A sung vowel draws several level lines, one for each harmonic.
+# try|Read the picture
+Choose a sound and the length of the slices. Predict what a clap looks like, and what longer slices do to it.
+LAB
+# check|A distinction to remember
+The picture depends on how long a slice of sound is measured at a time. A long slice separates close frequencies and blurs quick events. A short slice does the opposite. No choice is sharpest in both directions.
+? In a spectrogram of speech you see a gap without any ink in the middle of a word. Is it a pause between two words?|Not necessarily. In sounds like p, t and k the mouth closes for a moment. Pauses <em>inside</em> words are common, and the borders between words often show none.

@@ -1,0 +1,13 @@
+# idea|A fair way to say how large
+On a ruler, the stretch from 2 to 3 is as long as the one from 102 to 103. If you shift a set, its size stays the same. That is what makes length fair: no place on the line is favored.
+Many collections cannot be shifted, but they have a motion of their own. Positive numbers can be <em>multiplied</em>. Rotations can be followed by another rotation. Is there a fair size for these as well, one that does not change when all elements are moved in this way? For a very large class of groups the answer is yes, and apart from the choice of a unit there is only one. This is the <strong>Haar measure</strong>, found by Alfréd Haar in 1932.
+For multiplication it looks strange at first. From 1 to 10 must be as large as from 10 to 100, because multiplying by 10 carries one into the other. Size is then measured by the logarithm.
+Its best-known use is choice at random. “A random rotation” makes sense only when every rotation is treated alike.
+# example|A worked example
+For shifts of the line it is ordinary length. For positive numbers under multiplication, the interval from 1 to 10 has the same size as that from 10 to 100, because multiplying by 10 carries one to the other.
+# try|Multiply an interval
+Predict which of the two sizes stays the same when the interval is multiplied.
+LAB
+# check|A distinction to remember
+Coordinates can mislead. If you choose the angle of a rotation in space evenly between 0 and 180 degrees, the rotation is not uniformly random, because small angles then occur too often.
+? You want a random direction in space and choose latitude and longitude evenly. Is this fair?|No. The bands near the poles are smaller, but they receive as many points as those at the equator. The points crowd at the poles. A fair choice takes the <em>height</em> on the globe evenly instead of the latitude.

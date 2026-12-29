@@ -1,0 +1,11 @@
+# idea|Enough neighbors to keep it going
+One smoldering log goes out, and several logs pushed together keep burning, because each receives the heat that another loses. Fissile material behaves in a similar way with neutrons. Each fission releases two or three, but in a small lump most of them reach the surface and fly away before they can split anything. In a larger lump they have a longer way out and meet more nuclei.
+At a certain amount, exactly one neutron from each fission goes on to cause another. The <a href="glossary-chain-reaction.html" class="termLink">chain reaction</a> then just sustains itself. This amount is the <strong>critical mass</strong>. The word <em>critical</em> sounds alarming, but a power reactor is critical all day long. It means that the reaction is steady.
+# example|A worked example
+Neutrons escape through the surface. A ball of twice the radius has four times the surface and eight times the volume, so a smaller share of its neutrons escapes.
+# try|Grow the ball
+Compare the surface, through which neutrons escape, with the volume, in which they are born. Predict what happens to the ratio when the radius doubles.
+LAB
+# check|A distinction to remember
+The amount is not fixed. Shape, density, a reflector around it and a moderator all change it.
+? Why is fissile solution kept in long, thin containers and never poured into one round tank?|A thin shape has much surface for its volume, so most neutrons escape and no chain reaction can sustain itself. The same amount in a round tank could be critical.

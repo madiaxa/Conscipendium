@@ -1,0 +1,108 @@
+# sounds|Sounds and spelling|sounds|Say each beat aloud again|Fit a name to the sounds > tokipona#names
+Which of these could be a|2|apply|1=A beat is accepted although the language leaves it out.
+How is the letter j said|1|recall|1=The letter is read as in English.
+How is the vowel “i” said|1|recall|1=The vowel is read as the name of the English letter.
+Which beat of the word “soweli”|1|recall|2=The stress is put on the second beat, as in many English words.
+Toki Pona has [[#5]] vowel letters.|1|recall|The y of English is counted as a vowel.
+Toki Pona uses only fourteen letters.|1|recall|Letters of the English alphabet are believed to be used as well.
+Three of these beats occur in|2|recall|Every consonant is believed to go with every vowel.
+The word *kepeken* has [[#3]] syllables.|1|apply|Letters or consonants are counted and not vowels.
+# statement|Basic statements|first|Build three statements about yourself and an animal again|Say the same with an object > tokipona#objects
+What does the word li do?|1|explain|1=The particle is taken for the verb “to be.”
+Which sentence is correct?|1|apply|1=The particle is added after *mi* as after other subjects.
+What does “mi pona” mean?|1|recall|1=*Mi* and *sina* are exchanged.
+How do you say “They sleep”?|1|apply|1=The particle is placed at the end.
+How do you say “You are|1|apply|1=The particle is added after *sina* alone.
+What does “soweli li suli” mean?|1|interpret|1=A sentence is read as a phrase.
+Complete “The animal sleeps.” soweli [[li]]|1|apply|The particle is left out, because English has no word there.
+In which of these sentences does|2|apply|Every subject that contains *mi* is believed to go without *li*.
+Are these sentences correct in standard|1|judge|*Sina* is treated like *ona*.
+Complete “The bird is big.” waso|1|apply|*Waso suli* is written, which is only the phrase “big bird.”
+# objects|Objects|objects|Mark who acts and what is acted on again|Give an object a quality > tokipona#preverbs
+How do you say “I have|2|apply|1=The word *en* is used between objects, as “and” is in English.
+If “telo li seli” says that|2|interpret|1=The words are read as a description and not as an action.
+What does the word “e” show?|1|recall|1=The object is confused with the subject.
+How do you say “I see|1|apply|1=The particle is placed before the action.
+What does “jan li pona e|2|interpret|1=The effect on the object is read as a quality of it.
+Complete “I eat fruit.” mi moku|1|apply|The object follows the action directly, as in English.
+Build the sentence “The person gives|1|apply|*Li* and *e* are exchanged.
+Choose the word that marks what|1|recall|The word that begins the statement is chosen.
+Complete “I see the bird and|1|apply|The second object is joined with *en*.
+Match each sentence with its meaning.|2|interpret|*Moku* is believed to mean “eat” wherever it stands.
+# questions|Questions and negation|questions|Turn a statement into a question again|Ask about a condition > tokipona#context
+What is a natural way to|1|apply|3=A separate word for “yes” is expected.
+What does “seme” do in a|1|recall|1=The word is taken for a mark at the end of a sentence.
+How do you ask “Is the|1|apply|1=A question mark alone is believed to make a question.
+What does “soweli ni” mean?|1|interpret|2=*Ni* and *seme* are exchanged.
+Complete “Do you see the animal?”|2|apply|The whole sentence is repeated and not only the action.
+Match each question with a fitting|2|interpret|The place of *seme* is ignored, and every question seems to ask “what.”
+“The animal is not sleeping.” Choose|1|apply|*Ala* is placed before the action, as “not” is in English.
+# describe|Describing and grouping|describe|Build a phrase from its first word outward again|Describe a thing that has no word > tokipona#around
+What does “jan li toki pona”|2|interpret|1=The quality is believed to belong to the person in both sentences.
+When is pi needed?|2|explain|1=*Pi* is used wherever English has “of.”
+What is “tomo pi telo nasa”?|2|interpret|1=The last word is applied to the building.
+Where does a describing word stand?|1|recall|1=The order of English is kept.
+What does “jan pona mi” mean?|1|interpret|1=A phrase is read as a sentence.
+Which phrase is wrong?|2|apply|2=*Pi* is believed to be wrong before two words as well.
+What does “jan pi wawa ala”|2|interpret|1=*Ala* is applied to the person.
+Match each phrase with its usual|1|interpret|The first word is read as the description.
+Match each phrase with its meaning.|2|interpret|The group after *pi* is read word by word.
+One word in this phrase has|2|apply|*Pi* is placed directly before the last word.
+Is it a phrase or a|2|interpret|A group without *li* is believed to be a phrase in every case.
+Does the phrase need *pi*?|2|judge|*Pi* is used for every owner.
+Complete “tool of a good person.”|1|apply|The words are placed side by side, and the group is lost.
+# places|Prepositions|places|Move a person into, out of and around a house again|Tell a journey in three sentences > tokipona#conversation
+How do you say “I am|1|apply|1=The place is marked as an object.
+What does “mi lon tomo” mean?|1|interpret|2=Being in a place is confused with going there.
+What does “tan” mean?|1|recall|2=*Tan* and *tawa* are exchanged.
+How do you say “I write|1|apply|1=The tool is marked as an object.
+What is the difference between “mi|2|interpret|1=*E* is believed to change nothing.
+Match each word with its meaning.|1|recall|*Tawa* and *tan*, the two directions, are exchanged.
+Fill in the missing word of|2|apply|*E* is used for everything that follows the action.
+Build the sentence “I give the|1|apply|The receiver is placed before the object, as in “I give the child fruit.”
+# preverbs|Preverbs|preverbs|Put each preverb before the same action again|Deny the wish or the action > tokipona#questions
+What does “mi wile moku ala”|2|interpret|1=*Ala* is believed to deny the whole sentence wherever it stands.
+What does “mi ken lape” mean?|1|interpret|1=*Ken* and *wile* are exchanged.
+How do you say “I begin|1|apply|2=The preverb is placed after the action.
+Which kind of word is it|2|judge|All short words are believed to be particles.
+Choose the word that turns “I|1|recall|The subject or the action is chosen and not the word for the wish.
+Fill in the preverb.|2|apply|Being able and knowing how are expressed with the same word.
+Match each sentence about sleeping with|3|interpret|The place of *ala* is believed not to matter.
+# context|Context with la|context|Move the condition to the front again|Tell a story in three times > tokipona#conversation
+In “sina lape ala la sina|1|interpret|1=The condition and the result are exchanged.
+What does “tenpo pini la” say?|1|recall|1=*Pini* and *kama* are exchanged.
+How do you say “If you|1|apply|1=The result is placed before *la*.
+Does it speak about the past,|1|interpret|The time is looked for in the verb.
+Complete “In the future I will|1|apply|The setting is placed at the end without *la*.
+Build the sentence “If water comes,|1|apply|*La* is placed before the condition, like “if” in English.
+Match each expression of time with|1|interpret|*Suno* is read only as the Sun, and the phrase seems to make no sense.
+# joining|Joining ideas and speaking to people|joining|Join two subjects, two objects and two sentences again|Hold a short conversation > tokipona#conversation
+How do you say “I know|2|apply|1=One sentence is put inside the other, as in English.
+Which word joins two subjects, as|1|recall|1=The particle for objects is used between subjects.
+What does “taso” mean at the|1|recall|1=The meaning after a word is used at the start of a sentence.
+How do you say “Welcome”?|1|recall|1=One wish is confused with another.
+What does “o lape!” mean?|1|interpret|1=A command is read as a statement.
+Complete “You and I eat fruit|3|apply|*Li* is left out because the last word before the gap is *mi*.
+Build the sentence “I know that|2|apply|The second sentence is attached directly behind the action.
+Match each expression with its use.|1|recall|Both ways of saying goodbye are believed to be interchangeable.
+# numbers|Numbers|numbers|Add up the number words again|Count with other bases > arithmetic#places
+Which number is “mute luka luka|1|calculate|2=The word *mute* is counted as ten.
+What is “luka luka tu” in|1|calculate|1=The digits are written side by side.
+With *wan* for one, *tu* for|1|calculate|The words are read as digits and not added.
+In the longer system *mute mute|1|calculate|The second *mute* is counted as an emphasis.
+Give the numbers. *Wan* is 1,|1|calculate|A larger word before a smaller one is multiplied, as in “two hundred.”
+With *wan* 1, *tu* 2, *luka*|2|calculate|The number is built from *tu* alone after *mute*.
+# names|Names and writing|names|Put the kind of thing before each name again|Write your own name with characters > tokipona#writing
+Why does “jan” stand before the|1|explain|1=The word is believed to tell a woman from a man.
+How do you say “Canada” as|1|apply|1=A country is introduced as a person.
+A name is written in sitelen|1|recall|1=The characters are read by their meaning.
+Match each name with what it|1|interpret|The first word is read as a part of the name.
+In a name frame each character|2|apply|The words are translated, and the name becomes “fish tool number nothing.”
+# paraphrase|Reading and paraphrase|reader|Check your own sentences one particle at a time again|Describe a new object to somebody > tokipona#transfer
+A clerk says “lipu ni li|2|interpret|3=One familiar word, *ma*, decides the whole reading.
+You need a word for “umbrella.”|1|design|1=The search begins with the English word and not with the thing.
+Which sentence contains a mistake?|1|judge|The sentence with *ona* is suspected, although only *mi* and *sina* go without *li*.
+Match each phrase with a likely|1|interpret|The first word is read as the description of the second.
+One of these sentences about looking|2|judge|The sentence with *mi mute* is suspected, because it contains *mi*.
+Read this text: “tenpo pini la|2|interpret|*Ala* is overlooked, so the last sentence seems to say the opposite.
+Describe a library in Toki Pona|3|design|An English sentence is replaced word by word.

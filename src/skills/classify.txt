@@ -1,0 +1,78 @@
+# conditional|Probability of a label|conditional|Count the messages with the word again|Combine a description with new class frequencies > classify#generative
+What does a discriminative probabilistic|1|recall|2=The two directions of the conditional probability are confused.
+Of 200 messages, 40 are spam|2|calculate|1=All 200 messages are kept in the denominator.
+Why can the joint distribution of features|3|explain|2=A conditional distribution is believed not to add up to 1.
+In 1,000 messages, 300 are spam. The word “prize” stands in|2|calculate|The share of spam that contains the word is taken for the share of messages with the word that are spam.|Imagine 1,000 messages and count those with the word.
+# decide|Decisions and costs|decide|Set the threshold for unequal costs again|Give a policy a forbidden action > classify#actions
+A false alarm costs 2|3|calculate|1=The two costs are divided by each other, and not by their sum.|Write down the average cost of each decision for a probability p.
+What is the Bayes error rate|2|recall|1=The name is taken for a reference to the naive Bayes method.
+A classifier gives class A 60%|2|judge|1=The rarity of a class is given as the reason, and not the cost of a mistake.
+A wrong decision costs 10|3|calculate|1=The cost of asking is read as the threshold itself.
+A sorter can put an object|3|calculate|The cost of asking is set equal to the probability of a mistake.
+Match each statement about a decision|2|judge|A predicted probability is taken for a decision.
+How does a policy network usually|2|recall|1=Probabilities are changed after softmax, so that they no longer add up to 1.
+# scores|Scores and probabilities|score|Move the border by changing the weights again|Interpret coefficients learned from choices > classify#learned
+A linear classifier has the weights 2|1|calculate|1=The second weight loses its minus sign or the bias is forgotten.
+In a logistic regression a feature|3|interpret|1=The coefficient is read as a change of the probability.
+A logistic regression turns a score|2|calculate|Odds of 9 to 1 are read as a score of 9.
+A logistic regression has the score s = 2x − 6. The border|2|calculate|The score zero is thought to mean the probability zero.
+# loss|Losses and training|loss|Compare the losses of a confident mistake again|Compare the losses of three methods > classify#margin
+Why is the 0–1 loss rarely|2|explain|3=The 0–1 loss is believed to be convex.
+A classifier gives the correct labels|1|calculate|The two probabilities are added or averaged.
+What does the convexity of the log|3|explain|1=Finding the lowest loss is confused with reaching a loss of zero.
+The two classes in a training set|3|explain|1=An easy problem is believed to have a finite best solution.
+Which penalty on the weights|2|recall|1=Both penalties are believed to set weights to zero.
+A logistic regression has all weights|3|calculate|The feature value 2 is left out of the gradient.|With all weights at 0 the predicted probability is 0.5.
+# several|Several classes|several|Change three scores and watch softmax again|Train with millions of classes > classify#millions
+Three classes have the scores 3|2|explain|1=Adding a constant is believed to change the shares.
+Three classes have the exponentiated|1|calculate|The exponential function is applied a second time.
+Two classes in a softmax model|3|explain|3=The curved exponential function is believed to bend the border.
+A photo may show any combination|2|apply|1=Softmax is used although several tags can be true.
+How many binary classifiers|2|calculate|3=Each pair is counted twice.
+A one-against-one scheme for 6|1|calculate|Each pair is counted twice, which gives 30.
+Three one-against-the-rest|2|apply|2=A new class for rejected cases is believed to be necessary.
+The lines are the borders between|2|interpret|A point on one border is chosen, where only two classes are equal.
+# confusion|Errors among classes|confusion|Read the rows and columns of the table again|Judge how honest the stated probabilities are > classify#networks
+A test set has 980 cases|3|calculate|1=The accuracy is taken for the average recall.
+In a confusion matrix the rows|2|interpret|1=The row is used, which gives the recall.
+Of 50 true cases of class B|2|calculate|The 50 true cases are used as the denominator, which gives the recall.
+Among all cases to which|2|interpret|A stated probability is taken for a measured frequency.
+# generative|Generative and discriminative models|generative|Describe each class and derive the border again|Compare the two approaches with little data > classify#race
+Two classes have normally distributed|3|explain|3=The quadratic terms are believed to remain when the covariances are equal.
+A classifier is built from P(x given y)|2|apply|2=Everything is believed to need new training when only the class frequencies change.
+What did Ng and Jordan report|2|recall|1=The roles of the two methods are exchanged.
+A data set contains the same feature|2|explain|2=The method is believed to notice the copies.
+Why can a purely discriminative|3|explain|2=The parameters are believed to be fixed.
+Which of these is a generative|1|recall|1=Logistic regression gives probabilities and is therefore taken for generative.
+Sort these methods in their usual|2|recall|Every method that gives probabilities is called generative.
+Which statements hold for a generative|2|judge|A model that describes more is believed to make fewer errors.
+Explain the difference between a generative|3|explain|Generative is taken to mean only that a program writes texts or draws pictures.
+# borders|Margins, trees and neighbors|margin|Move a point that is not a support vector again|Compare four methods on one map > classify#map
+A linear support vector machine|2|explain|2=Every training point is believed to pull the line.
+With labels +1 and −1, what is|2|calculate|1=A case on the right side is believed to have no loss inside the margin.
+Two groups are to be separated|1|interpret|Any line without errors is believed to be as good as the widest gap.
+Match each method with the loss|2|recall|The 0–1 loss is believed to be what every classifier minimizes.
+Why does a random forest let|2|explain|1=Hiding features is believed to improve each tree.
+What is the main idea of AdaBoost|2|recall|1=Boosting is confused with a random forest.
+A node of a decision tree holds|2|calculate|The share of the smaller class, 0.2, is given as the impurity.
+A nearest neighbor classifier|2|explain|1=The training error is believed to say something about new cases.
+Put the steps of an honest comparison|2|design|The test set takes part in the choice of the method.
+A network has a softmax output layer|2|explain|3=A hidden layer is believed to make training easier.
+# structure|Sequences, numbers and fewer features|sequences|Follow the labels along the sentence again|Combine several goals in one network > classify#goals
+How does a linear-chain|3|explain|1=Normalizing at each position is believed to be the cure, although it is the cause.
+Under which assumption about the noise|3|recall|3=A mean of zero is believed to be enough.
+How does Fisher’s linear|2|explain|3=The direction of the largest spread is believed to separate the classes best.
+Each of 5 words gets one of 3 labels. There are|2|calculate|The number of labels is multiplied by the number of words.
+Which of these tasks are classification, and which are|1|recall|Every prediction made by a model is called classification.
+# criteria|Weights and choices|criteria|Change the weights of the options again|Test a choice model with an added option > classify#learned
+What do an additive value model|2|explain|1=The weights are believed to come from data in both cases.
+A logit model gives the car|3|apply|1=The answer describes real travelers and not the model.
+Where do the weights come from|2|recall|Weights from observed choices are taken for stated preferences.
+In a logit model of trips|3|calculate|2=The ratio of the coefficients is turned around.
+In the Bradley–Terry model|2|calculate|1=The strength 1 is divided by 4 and subtracted from 1.
+Two benefits are to be maximized|3|judge|1=Every efficient option is believed to win for some weights.
+# millions|Choosing among millions|millions|Follow the two stages of the search again|Plan a recommendation with several goals > classify#goals
+Why do recommendation systems|2|explain|2=Sampling is believed to replace the labels.
+A system scores items by|2|explain|2=Vectors are believed to need no training.
+Put the stages of a large|1|recall|All items are scored by the expensive model.
+A shop has 10 million items. A slow model needs 0.2 ms for|2|calculate|All items are scored by the slow model in the plan with two stages.

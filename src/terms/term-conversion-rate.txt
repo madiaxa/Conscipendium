@@ -1,0 +1,11 @@
+# idea|How many of those who came did the thing?
+Two shops on one street each sell 30 loaves in an hour. One had 40 visitors and the other had 300. The sales are equal, but the shops are in different situations. In the first almost everybody bought. The second loses nine out of ten people somewhere between the door and the counter.
+The <strong>conversion rate</strong> captures this difference. Divide the number of people who took the step by the number who could have. The step can be anything you care about: buying, signing up, returning a form. Before you compare two rates, make sure that both count the same thing at the bottom, for example visitors and not visits.
+# example|A worked example
+A page has 5,000 visitors and 150 of them buy. The conversion rate is 150 / 5,000 = 3%.
+# try|More visitors or more buyers?
+Your page now has 5,000 visitors and a rate of 3%. Compare a campaign that doubles the visitors but lowers the rate with a better page. Predict which brings more sales.
+LAB
+# check|A distinction to remember
+A higher rate is not always better business. A page that turns away casual visitors can raise its rate and sell less. Always look at the number of people as well.
+? A shop tests a new button on 20 visitors. Three buy, compared with 2 of 20 before. Has the rate improved by half?|The numbers are too small to tell. One extra buyer can easily be chance. With 2,000 visitors in each group, a difference of the same size would be convincing.

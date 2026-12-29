@@ -1,0 +1,84 @@
+<p class="lead">You meant to start at seven. It is nine, the book is still closed, and you have learned a great deal about other people’s kitchens from your phone. This tutorial helps you close the gap between what you decide in the morning and what you do in the evening.</p>
+<strong>Self-discipline</strong> is doing what you chose earlier when something else looks better now. It is easy to imagine it as a strong inner voice that shouts down every temptation. Research gives a calmer picture. In six studies with 2,274 people, those who scored high on self-control reported good habits, and those habits helped to explain why they did better at things such as homework, exercise and sleep. Much of the time they were not fighting at all.
+So you will not train yourself to suffer. You will choose one small action, tie it to a moment in your day, move the temptation out of reach and keep an honest record for four weeks. The example follows Ines, an invented person who wants to learn Portuguese. Put your own words in her place.
+! This guide is about everyday intentions. Do not use it to eat less than you need, to train while injured or to give up rest. If you want to stop drinking or stop taking a drug or medicine that you use every day, speak to a doctor first, because stopping suddenly can be dangerous.
+# choose|Choose one thing|Before you begin
++ notice-gap|Watch yourself for three days
+Change nothing yet. Each time you do something other than what you intended, write one line. Note the time, the place, what you meant to do and what you did. Leave out the insults.
+```out|Three lines from Ines
+Mon 19:10  sofa     meant to study   watched videos until 21:00
+Tue 07:40  kitchen  meant to study   answered messages
+Wed 19:05  sofa     meant to study   watched videos, fell asleep
+```
+> Read your lines together and look for a repeated time, place or object. Ines sees the sofa twice and her phone three times. That is more useful to her than the verdict “I am lazy”, because a sofa and a phone can be moved.
++ pick-one|Pick one action
+Choose a single action to work on for the next four weeks. A good choice passes four tests.
+<ul><li><strong>You can see it.</strong> “Study for 20 minutes” can be seen. “Be more serious” cannot.</li><li><strong>It depends on you.</strong> You control whether you send an application, and somebody else controls whether you get the job.</li><li><strong>It comes round often.</strong> An action you do every day, or every weekday, gives you more chances to learn it than one you do monthly.</li><li><strong>You want what it leads to.</strong> Finish the sentence “I want this because…” with a reason of your own. If the only reason is that somebody would approve, choose something else.</li></ul>
+Put the other nine ambitions on a list and close it. They will still be there in a month.
++ make-small|Find the two-minute version
+Describe a version so small that you could do it on a bad day in two minutes. Ines wants to study for 20 minutes. Her small version is to open the book and read one sentence aloud.
+The small version does two jobs. It makes starting easy, and starting is often the hardest part. It also keeps the action alive on days when the full version is out of reach. You may always continue after two minutes, and you may always stop.
+> Ask whether you would do it with a mild headache after a long day. If the answer is no, make it smaller.
+# plan|Make the plan|Write it down
++ choose-cue|Choose the moment
+Pick something that already happens every day and place the new action directly after it. Such a moment is called a <strong>cue</strong>. “In the evening” is too vague, since an evening has no edge. “When I put my breakfast bowl in the sink” is a moment you cannot miss.
+Choose the morning if you can. A review of 20 studies found that morning habits, and habits people had chosen for themselves, tended to become stronger. An evening cue is still far better than none.
++ write-plan|Write an if-then plan
+Fill in the boxes. The card below takes your words, and nothing you type leaves this page. It is not saved either, so copy the card or write it out by hand when you like it.
+<div class="lab pad" id="sdLab"><h3>Your plan</h3><div class="inputs"><label>What I will do <input id="sdAction" maxlength="90"></label><label>The two-minute version <input id="sdTiny" maxlength="110"></label><label>The moment it follows <input id="sdCue" maxlength="110"></label><label>Where <input id="sdPlace" maxlength="70"></label><label>What usually pulls me away <input id="sdLure" maxlength="70"></label><label>Where that will be instead <input id="sdMove" maxlength="70"></label><label>What may go wrong <input id="sdTrouble" maxlength="90"></label><label>What I will do then <input id="sdBackup" maxlength="110"></label></div></div>
+```file#sdCard|A card for your wall or your wallet
+My action:   {{action}}.
+My plan:     When {{cue}},
+             I will {{tiny}}
+             {{place}}. Then I may go on or stop.
+Beforehand:  I will put {{lure}} {{move}}.
+If trouble:  If {{trouble}},
+             then I will {{backup}}.
+```
+A plan of this shape is called an <strong>implementation intention</strong>. You decide the time, the place and the response in advance, so there is less left to argue about when the moment comes. A well-known review from 2006 found a medium to large benefit over having only a goal. Later reviews that looked at health behavior measured from outside found smaller benefits. Expect help, then, and not magic.
+> Read the card aloud. A friend who knows nothing about your goal should be able to tell exactly when you will act and what they would see you do.
++ change-room|Change the room
+Now make the action easier to begin and the temptation harder to reach. Do this today, while you are calm. Each extra step you put in front of a distraction gives you a moment to remember what you wanted.
+<div class="tableView" tabindex="0" role="region" aria-label="Ways to change a room"><table><thead><tr><th>If you want to</th><th>Make it easier</th><th>Make the rival harder</th></tr></thead><tbody><tr><td>Study at breakfast</td><td>Leave the book open on the table the night before</td><td>Charge the phone in the hallway</td></tr><tr><td>Walk every day</td><td>Put your shoes and coat by the door</td><td>Decide the route in advance, so there is nothing to discuss</td></tr><tr><td>Go to bed on time</td><td>Set an alarm for the start of bedtime</td><td>Turn off automatic play, and keep the charger outside the bedroom</td></tr><tr><td>Spend less on small things</td><td>Move savings on payday, automatically</td><td>Remove saved cards from shops, and wait a day before buying</td></tr></tbody></table></div>
+This is the step people most like to skip, because it feels like cheating. In one experiment 159 university students set study goals for a week. Some were told to remove temptations from sight, and some were told to resist them by willpower. Those who changed their surroundings met their goals better. Those who relied on willpower did about as well as students who were given no strategy.
+> Stand where you will be when the moment comes. The tool you need should be in reach, and the thing that pulls you away should need at least one deliberate trip.
++ tell-someone|Tell one person, if that helps you
+Choose somebody kind and tell them what you will do and how you will record it. Ask them to look at the record once a week. A review of 138 studies found that keeping track of progress helped people reach goals, and that it helped more when the results were written down or shared. If being watched makes you want to hide, skip this step and keep the record for yourself.
+# do|Do it for four weeks|The daily part
++ start-today|Start with the small version
+Begin at the next cue, even if it is a Thursday. For the first week, treat the two-minute version as a complete success. You are learning to notice the moment and begin. The amount can come later.
+> At the end of the first day you should have done something so small that it is slightly embarrassing. That is correct.
++ keep-record|Mark each day
+Press a day once for the full action, twice for the small version and a third time for a missed day. The fourth press clears it. The marks stay in this browser on this device. A paper calendar works just as well.
+<div class="lab pad" id="sdTrack"><h3>Four weeks</h3><div class="sdDays" id="sdDays"></div><div class="valueBox" id="sdRead" role="status"></div><button class="secondary" id="sdClear">Clear all 28 days</button></div>
+Record what happened and not what you wish had happened. A false mark spoils the only evidence you have about whether the plan works.
++ ride-urge|Wait out an urge
+When you want to break off, say what you feel in plain words, such as “I want to look at my phone.” Then set a timer for ten minutes and carry on. When it rings, you may choose again. Often the wish has faded. If it has not, take a real break of five minutes, away from the thing you were tempted by, and come back.
+For a long task, work in rounds. Decide what you will finish, work for about 25 minutes and rest for five. The numbers are a convention and not a law, so adjust them until you can finish a round without a struggle.
++ recover|Recover from a missed day
+You will miss one. In a well-known study of 96 people building a daily habit, missing a single opportunity did not noticeably harm the process. Being very inconsistent did. The useful skill is returning quickly.
+<ol><li>Say what happened in one sentence, without a verdict. “I stayed late at work and forgot.”</li><li>Do the small version now if there is still time. Two minutes count.</li><li>If not, prepare tomorrow’s cue before you go to bed.</li><li>Do not double tomorrow’s amount to pay for today. A debt gives you a reason to avoid the whole thing.</li></ol>
+Treating yourself decently is a practical choice as well as a pleasant one. In four experiments, people who were led to take a kind view of their own failure became more motivated to improve than those in the comparison groups.
+> A good rule of thumb is not to miss twice in a row. If you do miss twice, change the plan and not your opinion of yourself.
++ review-week|Review the plan every Sunday
+Take ten minutes once a week and answer three questions in writing. On which days did it work, and what was different about them? What got in the way most often? Which one thing will I change?
+Change only one thing at a time, or you will not know what helped. Try these in order.
+<ol><li>If you forget, choose a clearer cue.</li><li>If you remember but do not start, make the small version smaller.</li><li>If you start but drift away, move the distraction farther off.</li><li>If you do it and dislike it every time, ask whether there is another road to the same goal.</li></ol>
+# grow|Build on it|After four weeks
++ raise-amount|Raise the amount slowly
+Look at your record. If you did the full or small version on at least five days in each of the last two weeks, add a little. Ines goes from 20 minutes to 25. If the marks thin out after a rise, go back down for a week. The five-day line is a sensible guess and not a scientific threshold.
+Do not expect the action to feel automatic yet. A review of studies on health habits found a typical time of about two months, and individual people took anywhere from 4 days to 335.
++ add-second|Add a second action
+Wait until the first one happens without much debate. Then return to your list, choose one more and go through the same steps. Attach it to a different cue. Two or three solid habits will carry more of your life than ten that start every January.
++ protect-rest|Plan your rest
+Put sleep, meals, friends and idle time into the week before you fill it with duties. A person who is tired or lonely has a harder time with every other step on this page. Choose your pleasures on purpose too. An evening of films that you looked forward to is no failure of discipline.
+# trouble|When it does not work|If you get stuck
+? I only manage it when I feel motivated.|Then the plan still depends on a mood. Tie the action to a moment you cannot miss and shrink it until the mood does not matter. Motivation often arrives a few minutes after you begin.
+? I keep all my promises to other people and none to myself.|Borrow the pressure. Arrange to study beside a friend, book a class or send somebody a one-line report each evening.
+? Did I use up my willpower during the day?|The idea that willpower drains like a battery was once widely taught. A large test in 36 laboratories with 3,531 people found an effect close to zero. You may well be tired or fed up at night, and that is a good reason to act in the morning or choose the small version. It does not mean that a tank is empty.
+? Should I reward or punish myself?|A small pleasure during or right after the action can help, such as good coffee with the grammar book. Skip the punishments. They make the whole activity something to avoid.
+? Nothing on this page helps, and it has been like this for years.|Please do not read that as a weak character. Trouble with starting, focusing and finishing can come from ADHD, depression, anxiety, poor sleep, pain or an exhausting situation. If it affects your work, your relationships or your care of yourself, talk to a doctor or a therapist. If money, danger or caring for others takes all your strength, the first step may be asking for help with that.
+# sources|Sources and what they can tell you
+<ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4731333">Galla and Duckworth, 2015</a>. Six studies on self-control and habits.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4856169">Duckworth, White, Matteucci, Shearer and Gross, 2016</a>. The experiments on changing the situation. The university study is described above.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892">Wang, Wang and Gai, 2021</a>. A review that also summarizes earlier results on if-then plans, large and small.</li><li><a href="https://eprints.whiterose.ac.uk/id/eprint/87431/">Harkin and colleagues, 2016</a>. Keeping track of progress.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/39685110/">Singh and colleagues, 2024</a>. How long health habits take to form.</li><li><a href="https://doi.org/10.1002/ejsp.674">Lally, van Jaarsveld, Potts and Wardle, 2010</a>. The study of 96 people. Among those whose data could be used, a new habit took from 18 to 254 days to settle.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/22645164/">Breines and Chen, 2012</a>. Four experiments on self-compassion.</li><li><a href="https://experts.umn.edu/en/publications/a-multisite-preregistered-paradigmatic-test-of-the-ego-depletion-/">Vohs and colleagues, 2021</a>. The large test of the battery idea.</li></ul>
+Many of these studies followed students for a few weeks and asked them to report on themselves. They show what tends to help on average. They cannot promise what will help you, which is why the plan above includes a record and a weekly review. The two-minute version, the ten-minute wait, the rule about two misses and the order of the weekly changes are practical advice and have not been tested here as a program. The sources were checked on 22 December 2026.
+To judge claims like these for yourself, continue with <a href="how-we-know-what-we-know.html">How We Know What We Know</a>.

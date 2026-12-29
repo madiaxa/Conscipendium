@@ -1,0 +1,12 @@
+# idea|The point of no return
+Bend a paper clip a little and let go. It springs back. Bend it farther, and it stays bent. Somewhere in between was a border. Below it the atoms are only pulled a bit apart, like springs, and return. Above it whole layers of atoms slide past each other and find new neighbors. They have no reason to go back.
+The border is the <strong>yield strength</strong>. It is a <em>stress</em>, a force for each area, because a thick rod can bear more than a thin one of the same metal. Ordinary building steel yields at about 250 newtons for each square millimeter. That is as if 25 kilograms hung on a wire of one square millimeter.
+Engineers stay well below this border so that a bridge has the same shape after the truck as before. Beyond it, the material usually holds on for a while and stretches. This gives a warning before it breaks.
+# example|A worked example
+A steel rod with a cross-section of 100 mm² and a yield strength of 250 newtons per mm² returns to its length after a pull of up to 25,000 newtons. Pull harder and it remains slightly longer when released.
+# try|Pull and let go
+Pull the rod and watch the curve. Predict what remains when you release it at 1%.
+LAB
+# check|A distinction to remember
+Yielding is not breaking. Many metals carry more load after they yield, and the bending gives a warning. Glass breaks with almost no yielding at all. A part can also fail far below its yield strength if the load is repeated millions of times.
+? Two rods of the same steel, one with twice the cross-section. Which has the higher yield strength?|Both have the same, because it belongs to the material. The thicker rod bears twice the <em>force</em> before it yields.

@@ -1,0 +1,48 @@
+# minimal|Invariant subspaces and minimal polynomials|invariant|Read the subspaces that the map keeps again|Treat a map as a module over polynomials > rings
+A real matrix A satisfies|2|apply|2=Roots of the equation for numbers are believed to be the only matrices.
+When is a linear map|2|recall|1=The characteristic polynomial is used in place of the minimal one.
+A diagonal matrix has the|2|calculate|The characteristic polynomial is given.|Test whether (A − 2)(A − 5) is already zero.
+A satisfies A² − 5A|3|apply|The matrix is inverted entry by entry.|Solve the equation for the identity matrix.
+# jordan|The Jordan form|jordan|Read the block sizes from the kernels again|Solve an equation with a repeated root > odes
+A 5 × 5 matrix|2|interpret|The dimensions of the kernels are read as block sizes.
+J is a Jordan block|2|calculate|2=The derivative of x⁴ is taken without the power of 3.
+The lower left corner of|3|calculate|1=The eigenvalues are believed to move as little as the entry.
+A complex matrix has the|2|interpret|The number of different eigenvalues is given as the number of blocks.
+A 6 × 6 matrix|2|interpret|The dimensions of the kernels are matched with the block sizes themselves.
+A nilpotent 7 × 7|3|calculate|The rank of N is taken for the number of blocks.|The number of blocks is the dimension of the kernel of N.
+J is the Jordan block|2|calculate|The upper right entry of the exponential is left as 1.|Write J = 2I + N with N² = 0.
+# bilinear|Bilinear forms|bilinear|Change the basis of the Gram matrix again|Follow a form that measures area > motion
+A bilinear form has the|1|recall|1=The rule for linear maps is used.
+In which dimensions does a|2|recall|2=Alternating forms are believed to exist without loss in every dimension.
+Which vector is isotropic for|1|calculate|1=The vector (1, 1, 1) is accepted without inserting it.
+The form Q(x, y) =|2|calculate|The coefficient of xy is put in both places off the diagonal.|Half of the mixed coefficient belongs in each of two places.
+B has the matrix with|2|calculate|The vector is taken to be orthogonal in the usual sense.|Set B((1, 2), (x, 1)) to zero.
+A quadratic form satisfies Q(u)|2|calculate|The unknown entries of the form are read from one vector only.|Use Q(u + v) − Q(u) − Q(v) = 2B(u, v).
+# signature|Signature|signature|Change the coefficient until the curve changes its kind again|Meet a metric with a minus sign > relativity
+What is the signature of|2|calculate|1=The form is believed to be positive because its coefficient is positive.
+Which real quadratic form is|2|judge|1=Positive diagonal entries are believed to be enough.
+Which real symmetric matrices, given|2|judge|A negative entry on the diagonal is believed to be necessary.
+The curve belongs to the|2|design|The value at which the determinant is zero is included.
+The form x² + 4xy|3|calculate|The signs on the diagonal are counted.|Complete the square with x, then look at what is left.
+The symmetric matrix with rows|2|calculate|The determinant is taken for the only condition.|All leading minors must be positive.
+A real symmetric 3 by|2|apply|The number of negative eigenvalues is found from the trace.|What does the sign of the determinant say about the number of negative eigenvalues?
+# hermitian|Hermitian forms and unitary groups|unitary|Test which matrices keep the form again|Restrict a representation to a smaller unitary group > unitary
+Why is h(x, x) real|1|explain|1=Hermitian forms are believed to be linear in both arguments.
+Up to equivalence, how many|2|calculate|2=The dimension is given and the signature with no minus sign is forgotten.
+Which matrix is unitary?|2|judge|1=The factor 1/√2 is believed not to matter.
+Which of these groups is|2|recall|1=Groups of indefinite forms are believed to be compact.
+What is the dimension of|2|calculate|3=All real parameters of a complex 3 by 3 matrix are counted.
+Match each group with what|2|recall|The groups O and U are matched with alternating forms.
+With h(x, y) = x₁ȳ₁|2|calculate|The second argument is not conjugated.|Conjugate the entries of one of the two vectors.
+The group SU(4) has the|2|calculate|The condition of determinant 1 is counted as two real conditions.|U(n) has n² real dimensions. How many does the determinant remove?
+# spectral|The spectral theorem|spectral|Find orthogonal eigenvectors again|Extend the theorem to infinite dimension > quantumrigor
+Which condition on a complex|2|recall|1=Hermitian matrices are believed to be the only ones.
+Sort these complex matrices, given|2|judge|Every diagonalizable matrix is believed to be normal.
+Put the steps in order|3|apply|The smaller space is used before it is known that T keeps it.
+The positive square root of|3|calculate|The eigenvectors are found, but the function is applied to the entries.|Apply the square root to the eigenvalues and keep the eigenvectors.
+Prove that eigenvectors of a|3|explain|A fact about real eigenvalues is confused with orthogonality.
+# lattices|Lattices|lattices|Change the basis of the lattice again|Count the vectors of each length > modularforms
+Two bases of the same|2|recall|1=The change of basis is believed to keep lengths.
+When do two integral lattices|3|recall|1=The determinant is believed to be enough.
+The lattice in the plane|2|calculate|The length of a basis vector is given as the shortest.|Try small whole combinations of the two vectors.
+An integral lattice has the|2|calculate|The dual lattice is taken to have the same determinant.|The Gram matrix of the dual lattice is the inverse.

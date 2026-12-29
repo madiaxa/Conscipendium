@@ -1,0 +1,12 @@
+# idea|A spare that you hope never to use
+An airplane has two engines though it can fly with one. A diver carries a second regulator. An important letter is sent twice. All this looks wasteful as long as nothing happens. Having more than strictly needed so that a failure does less harm is <strong>redundancy</strong>.
+The arithmetic is generous. If one part fails once in a thousand uses and a second one fails independently, both fail together once in a million. That word <em>independently</em> carries the whole weight. Two pumps on one fuse, two backups in one building and two alarms with the same faulty software are hardly better than one.
+Language is redundant too. Y cn rd ths sntnc wtht vwls. The extra letters protect the message when somebody mumbles.
+# example|A worked example
+A pump fails on one flight in 1,000. With two independent pumps, both fail on one flight in 1,000,000.
+# try|Add a spare
+Predict what a small shared cause, such as one fuse, does to the benefit of a third pump.
+LAB
+# check|A distinction to remember
+The calculation holds only if the failures are independent. Two pumps that share one fuse can stop together. Extra parts also add weight and need care of their own.
+? You keep your photos on a laptop and on a disk in the same bag. Is this a redundant backup?|Against a broken disk, yes. Against theft, fire or a lost bag, no. A copy in another place protects from causes that hit both.

@@ -1,0 +1,13 @@
+# idea|A photocopier that copies its own copies
+Take a photocopier that reduces everything to half size and prints three copies on one sheet: two at the bottom and one above them in the middle. Put in any picture, say a cat. Out come three small cats in a triangle. Put that sheet back in, and you get nine smaller cats. After ten rounds nobody can see that it began with a cat. What you see is a triangle full of triangular holes, the Sierpiński triangle.
+The final shape does not depend on the first picture. It depends only on the rules of the copier. A set of rules like this, each of which shrinks everything, is an <strong>iterated function system</strong>. The final shape is its <em>attractor</em>. If you put the attractor itself into the copier, it comes out unchanged.
+# example|A worked example
+On the line use f(x) = x/3 and g(x) = (x+2)/3. Replace [0,1] with the union of its two images. Each repetition removes the middle third of every remaining interval. The limiting compact set is unchanged by applying both maps and taking their union.
+# try|Run the copier
+Start with a square or a circle. Predict after how many rounds you can no longer tell which it was.
+LAB
+# check|A distinction to remember
+The rules must shrink. If one of them enlarged the picture, the copies would run off the page, and there need not be a final shape.
+Copies may also overlap. Then the simple formula that finds the dimension of the attractor from the number of copies and their size gives a value that is too large.
+On the line, the two rules “shrink to a third” and “shrink to a third and move right by two thirds” lead to the <em>Cantor set</em>, a dust of points.
+? Someone changes only the first picture and wants a different fractal. What will you tell them?|The result will be the same. To change the final shape, change the rules: the size, the place or the rotation of the copies.

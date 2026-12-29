@@ -1,0 +1,102 @@
+# html|HTML structure|pagetree|Mark the elements of the ticket page again|Write a form with three labeled fields from an empty file > dynamicweb#wholefile
+What do angle brackets mark in|1|recall|1=The brackets are read as signs of comparison.
+In which kind of program should|1|recall|1=A program for styled text is believed to save plain files.
+What does UTF-8 do?|1|recall|3=A way to store letters is confused with encryption.
+Two elements on one page have the|2|interpret|3=The browser is believed to remove one of the two elements.
+Which element of an HTML page holds|1|recall|1=The head is taken for the visible top of the page.
+What does `value` set in `<input|1|recall|1=The starting value is confused with the limit.
+A browser shows the markup as text|2|apply|3=The computer is suspected and not the name of the file.
+What connects a separate label|1|recall|1=Equal words on the screen are believed to connect the two elements.
+Which attribute fits several boxes|1|recall|1=An id is believed to be allowed several times.
+In HTML, JavaScript is written|1|recall|The element for styles is named instead of the one for code.
+One line of this HTML closes its|1|interpret|The first tag that was opened is closed first.
+A click on the words “Your name”|2|interpret|The label and the field are believed to be joined because they stand side by side.
+Match each piece of content with|1|recall|Elements are chosen for their looks and not for their meaning.
+# css|CSS rules and boxes|stylebox|Change the rules of the box again|Lay out a page for a phone and a wide screen > dynamicweb#spacing
+A box should have a different background.|1|recall|1=Data about the page is confused with its appearance.
+What does the selector .booth choose?|1|recall|1=The point and the number sign are exchanged.
+One rule sets the result color|2|interpret|1=A later rule is believed to switch off the whole earlier rule.
+A 200 px content box has 10 px|1|calculate|1=Padding and border are counted on one side only.
+Why keep a visible focus outline|2|explain|The outline is taken for decoration.
+A color declaration is crossed|2|interpret|3=A crossed-out rule is believed to be a problem of space.
+A border-box element is 160 pixels|1|calculate|Padding and border are added to the width instead of being taken from it.
+This box has a width of 200 px,|1|calculate|The border is counted on one side only.
+A paragraph is written as `<p id="total"|3|apply|The last rule is believed to win in every case.|Compare the kinds of selectors before you look at the order.
+The root element of a page has|2|calculate|The unit rem is believed to be the size of the parent element.
+A style sheet shows the cards in|2|interpret|The rule is believed to apply above the width that it names.
+A box is 360 px wide, including|2|calculate|The padding of the outer box is forgotten.|Work out the room inside the outer box first.
+# javascript|JavaScript basics|writingrules|Try the expressions in the console of your browser|Write a function that turns minutes into hours and minutes > dynamicweb#testing
+What does the JavaScript expression|1|interpret|1=Texts that look like numbers are believed to be added.
+A hall has `rows` rows with `each`|2|apply|1=One seat is taken off the whole hall and not off each row.
+What does the plus sign do in `12|1|interpret|2=A number and a text are believed not to fit together.
+What does `function draw(rows,|1|recall|3=The names in parentheses are taken for a list.
+How can a const name refer to an|2|explain|The word const is believed to freeze the object as well.
+A JavaScript function `render`|2|interpret|3=The word const is believed to protect the warning.
+In JavaScript `'2' + '3'` gives|1|interpret|The text and the number are treated alike.
+`draw(3, 4)` sets `total` to [[#12]]|1|calculate|The two inputs are added.
+A plain input gives its value as|2|interpret|The value of a field is believed to be a number because the visitor typed one.
+Use `[[let]]` for a variable that|1|recall|The words let and const are exchanged.
+What do these JavaScript expressions|2|interpret|Every sign is believed to turn texts into numbers.|Only the plus sign also joins texts.
+In JavaScript, `let sum = 0; for|2|calculate|The last value of the counter is believed to be included.
+This script should show “Total:|2|interpret|The function is believed to give back its last calculation by itself.
+JavaScript stops this script with|2|apply|The line that declares the value is believed to be wrong and not the line that replaces it.
+JavaScript runs `[10, 9, 1].sort()`|3|interpret|Numbers are believed to be sorted as numbers.
+The list `[3, 8, 5]` holds the|2|apply|Changing every item is confused with choosing some of them.
+A script runs `const a = [1, 2];|3|interpret|A list is believed to be copied when it is given a second name.
+# dom|Reaching the page from a script|findingnodes|Connect the script to the three controls again|Build a list on the page from data > dynamicweb#findingnodes
+Why give the output element of|1|explain|1=Different elements are believed to need different classes.
+In the call `document.querySelector('#seatRead')`,|1|recall|3=The sign for a class is confused with the one for an id.
+A script says `const output = document.querySelector('#seatRead')`.|2|explain|1=The word const is believed to freeze the content of the element.
+Why is `textContent` a safe way|2|explain|1=Safe is taken to mean correctly spelled.
+The HTML says `id="seatRead"`,|2|interpret|2=The browser is believed to look for a similar name.
+A script looks for an input before|2|interpret|3=A missing element is believed to give an empty value.
+What does the second argument of|2|recall|3=The second argument is taken for a duration.
+Why choose textContent to show|2|judge|3=Safe is taken to mean correctly spelled.
+A slider should show its value|2|interpret|The missing number is blamed on the listener.
+Match each JavaScript call with|1|recall|Finding elements and creating them are confused.
+A page shows comments that visitors|3|judge|Text from a visitor is believed to be harmless if it is only shown.
+A script in the head of a page|2|explain|The script is believed to be wrong, although it only runs too early.
+# events|Events and state|listening|Click through the counter again|Add an undo button to a counter > dynamicweb#listening
+A JavaScript helper called as sliders(draw)|2|explain|3=The parentheses are believed to change a setting.
+A JavaScript helper calls a drawing|1|apply|3=The function is believed to need an event before it can run.
+What is a callback?|1|recall|1=The word is taken in its everyday sense.
+A script counts how often a button|2|explain|3=A rule of the browser is believed to be the reason.
+A counter always shows 1 after|2|interpret|3=The visitor is blamed.
+An interactive figure shows a result|2|explain|2=The browser is believed to calculate the result by itself.
+The function render should run|1|apply|1=The function is called at once and its result handed over.
+A form shows 5 tickets at $8 each.|2|apply|1=The wrong total is blamed on the name of the field.
+A ticket form shows a total that|1|recall|The listener is believed to run before the event.
+The greeting should appear when|2|interpret|The line with the number is suspected and not the pair of parentheses.
+A script runs `console.log('A')`,|3|interpret|A timer of 0 is believed to run at once.|A timer never interrupts code that is still running.
+A script declares `let n = 0` once|2|interpret|The variable is believed to start again at each click.
+Match each event of a web page|1|recall|Every change in a field is believed to be a click.
+# forms|Checking what visitors enter|writingrules|Try to break the ticket form again|Check a date field with two conditions > dynamicweb#checkingweb
+Why does checking only that the|2|explain|2=A field with an unwanted number is believed to return zero.
+A theater sells tickets on its|3|judge|3=Every calculation is believed to need a server.
+Tickets cost $8 each, and an order|2|calculate|1=The discount is taken off for each ticket.
+A ticket form accepts whole numbers|1|apply|Only the numbers above the limit are believed to be wrong.
+A shop checks in the browser that|3|judge|A check in the browser is believed to bind everybody who sends data.
+A field is written as `<input type="number"|2|apply|The step is believed to begin at zero.
+A theater has a website. Which|2|judge|Everything that looks alive on a page is believed to need a server.
+# testing|Testing and finding faults|testing|Choose test cases for the hall again|Write a test plan for a discount with two limits > dynamicweb#testing
+A formula adds where it should|1|apply|1=Any small numbers are believed to be a good test.
+One seat in each row is reserved.|1|calculate|2=One seat is taken off the whole hall.
+With one reserved seat per row,|2|apply|3=The largest setting is believed to be the only boundary.
+Where does a browser report a JavaScript|1|recall|Errors of a script are believed to appear on the page.
+Moving a slider on a generated|1|apply|The page is rewritten before the fault has been found.
+A slider does nothing. Put the|1|apply|The source is changed before the message has been read.
+Orders of 10 or more tickets get|2|interpret|The rule and the sign are believed to agree.|Try the value on which the rule turns.
+A ticket price has a discount from|2|apply|Many ordinary cases are believed to be better than a few at the edges.
+A page has a slider with 8 settings,|2|calculate|The numbers of choices are added.
+Match each message or sign with|2|interpret|The first line of the page is blamed, although the message names another.
+A page calculates the price of|3|design|A test is written without the result that is expected.
+# numbers|Numbers and drawings|numbers|Try the sums with decimals in the console again|Draw a chart with a scale of your own > dynamicweb#drawing
+A web figure keeps its drawing|1|recall|1=The drawing is believed to calculate.
+Which language describes the content|1|recall|1=The language of appearance is chosen for the content.
+Pair each part of the page with|1|recall|Appearance and behavior are exchanged.
+This JavaScript should print “Paid|2|interpret|The computer is believed to calculate wrongly, or the sum is believed to be exact.
+A shop keeps prices in whole cents.|2|design|Money is believed to be safe as a decimal if it is rounded for display.
+In JavaScript, `(2.5).toFixed(2)|2|interpret|The result of `toFixed` is believed to be a number.
+A chart shows values from 0 to|2|calculate|The left margin is forgotten, or the value is used as a number of pixels.|What share of the whole range is 45?
+In an SVG, a bar chart has its|3|calculate|Greater values are believed to have a greater y in an SVG.|In an SVG, y grows downward.
+This script should draw rainfall|3|interpret|A drawing that stands on its head is blamed on the data.

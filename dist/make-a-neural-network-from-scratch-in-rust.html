@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make a Neural Network from Scratch in Rust · Conscipendium</title>
+<meta name="description" content="Write a small neural network in plain Rust, without any library. Train it on noisy digits, test its gradients and let it read a digit that you draw.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/catalog.js"></script><script defer src="assets/shared.js"></script><script defer src="assets/paths.js"></script><script defer src="assets/lessons/rustnet.js"></script><meta name="dateCreated" content="2026-12-23"><meta name="dateModified" content="2026-12-24T09:00:44Z"><link rel="stylesheet" href="assets/paths.css"></head>
+<body data-page="rustnet">
+<a href="#overview" class="skip">Skip to tutorial</a>
+<header><div class="bar">
+<div class="barStart">
+<button class="mobile icon" data-action="contents" aria-label="Open contents"><i data-icon="menu"></i></button>
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2.1"><ellipse rx="9" ry="23"/><ellipse rx="9" ry="23" transform="rotate(30)"/><ellipse rx="9" ry="23" transform="rotate(60)"/><ellipse rx="9" ry="23" transform="rotate(90)"/><ellipse rx="9" ry="23" transform="rotate(120)"/><ellipse rx="9" ry="23" transform="rotate(150)"/></svg><span>Conscipendium</span></a>
+</div>
+<div class="finderBar" role="group" aria-label="Find a page"><button class="browse" data-action="browse" aria-haspopup="dialog"><i data-icon="index"></i>Browse</button><button class="search" data-action="search" aria-haspopup="dialog" aria-label="Search every page" title="Search every page"><i data-icon="search"></i><span>Search every page</span><kbd>/</kbd></button></div>
+<div class="actions"><a class="savedLink" href="lessons.html#saved" title="Saved pages"><i data-icon="bookmark"></i><span>Saved</span><b id="savedCount" hidden></b></a><b class="divider"></b><a class="icon" href="about.html" aria-label="About this site" title="About this site"><i data-icon="info"></i></a><button class="icon gear" data-action="settings" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="gear"></i></button><button class="icon quickTheme" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</div><div id="progress"></div></header>
+<div class="layout">
+<aside aria-label="Table of contents">
+<a class="returnhome" href="lessons.html#tutorials"><i data-icon="book"></i>All tutorials</a><div class="tocTitle">Contents<button class="icon" data-action="contents" aria-label="Collapse contents" title="Collapse contents"><i data-icon="panel"></i></button></div>
+<div class="mobileExtras"><button class="openFinder" data-action="browse" aria-haspopup="dialog"><i data-icon="search"></i>Browse and search</button><a href="lessons.html">Lessons</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="releases.html">Releases</a></div><nav id="toc"></nav>
+</aside><div class="scrim" data-action="contents"></div>
+<main>
+<section id="overview" data-name="Overview">
+<div class="meta"><button id="reopen" class="icon" data-action="contents" aria-label="Show contents"><i data-icon="panel"></i></button><div class="crumbs"><a class="subjectLink" href="lessons.html#tutorials">Tutorials</a><i data-icon="right"></i><a class="subjectLink" href="lessons.html#computer-science">Computer science</a></div>
+<div class="tools"><button data-action="type" class="icon aa" title="Reading settings" aria-label="Reading settings">Aa</button><button class="icon" id="mark" data-action="save" aria-label="Save tutorial" title="Save tutorial"><i data-icon="bookmark"></i></button><button class="icon" data-action="share" aria-label="Share tutorial" title="Share tutorial"><i data-icon="share"></i></button></div></div>
+<div class="masthead"><div><h1>Make a Neural Network from Scratch in Rust</h1><div class="timing" data-minutes="25" data-words="2833">About 2 to 3 hours · 9 steps · 2,833 words</div></div><div class="illustration"><svg aria-hidden="true" viewBox="0 0 400 224" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke-width="3" stroke="var(--ink)"><path d="M40 45h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M60 45h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M80 45h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M100 45h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M120 45h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M40 67h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M60 67h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M80 67h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M100 67h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M120 67h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M40 89h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M60 89h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M80 89h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M100 89h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M120 89h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M40 111h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M60 111h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M80 111h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M100 111h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M120 111h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M40 133h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M60 133h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M80 133h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M100 133h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M120 133h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M40 155h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M60 155h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M80 155h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M100 155h16v18h-16Z" stroke="var(--line)" fill="var(--red)" /><path d="M120 155h16v18h-16Z" stroke="var(--line)" fill="var(--soft)" /><path d="M148 111L221 40L333 111" stroke="var(--neg)" fill="none" /><path d="M148 111L221 88L333 111" stroke="var(--neg)" fill="none" /><path d="M148 111L221 136L333 111" stroke="var(--neg)" fill="none" /><path d="M148 111L221 184L333 111" stroke="var(--neg)" fill="none" /><circle cx="221" cy="40" r="11" stroke="var(--ink)" fill="var(--paper)"/><circle cx="221" cy="88" r="11" stroke="var(--ink)" fill="var(--paper)"/><circle cx="221" cy="136" r="11" stroke="var(--ink)" fill="var(--paper)"/><circle cx="221" cy="184" r="11" stroke="var(--ink)" fill="var(--paper)"/><circle cx="333" cy="111" r="25" stroke="var(--red)" fill="var(--tint)"/><text x="333" y="122" fill="var(--red)" stroke="none" text-anchor="middle" font-size="32">8</text></g>
+</svg></div></div><nav id="activeRoute" aria-label="Your learning route" hidden></nav><nav class="pathTop" aria-label="Lesson path"><span><a href="paths.html#data-and-decisions">Data and Decisions</a> / Teach a program to read digits · One page</span><a href="paths.html#rustnet">Show on its path</a><a class="planHere" href="paths.html#planner">Plan a route to this page →</a></nav><details class="pathPrep"><summary>Background and review</summary><p><strong>Assumed knowledge</strong> · <a href="introduction-to-rust.html">Introduction to Rust</a></p><p><strong>Review a section</strong> · <a href="introduction-to-rust.html#flow">How does a program choose and repeat?</a> · <a href="introduction-to-rust.html#slices">How do you look at part of a list?</a> · <a href="introduction-to-rust.html#faults">What if something goes wrong?</a> · <a href="neural-networks.html#backprop">Backpropagation</a></p></details>
+<p class="lead">Can a program learn that a crooked eight is still an eight? Draw one below. Then write the program behind the prediction, down to the loop that adjusts one weight.</p>
+<p class="note">You need functions, slices, loops and Result from <a href="introduction-to-rust.html">Introduction to Rust</a>. For a visual explanation of <a class="termLink" title="Glossary · Gradient" href="glossary-gradient.html">gradients</a> see <a href="neural-networks.html">Neural Networks</a>. The examples use invented printed digits. They do not measure performance on real handwriting.</p>
+<div class="lab pad"><h3>Try the trained network</h3><p>Press a square to toggle it. Use the arrow keys to move and Space to draw. Take away the middle stroke. Will the network choose zero?</p><div id="rnPad" role="group" aria-label="Eight by eight digit"></div><div class="run"><button class="secondary" id="rnClear">Clear drawing</button><button class="secondary" id="rnEight">Restore eight</button></div><div id="rnResult" class="valueBox" role="status"></div><pre id="rnText" class="labTrace" aria-label="Text to put in digit.txt"></pre></div>
+<div class="facts"><div><strong>You will finish with</strong><p>A tested Rust program that trains, saves and reloads a classifier for 8 by 8 digits.</p></div><div><strong>Have ready</strong><ul><li>A Rust toolchain with edition 2024, Cargo and Clippy</li><li>A text editor and a terminal</li><li>An empty project directory</li></ul></div></div><div class="stepBar" id="stepBar"><span id="stepCount" role="status">9 steps</span><div class="stepTrackBar"><i id="stepFill"></i></div><a id="stepNext" href="#overview">Start</a><button type="button" id="stepClear">Clear ticks</button></div></section>
+<article>
+<section id="start" data-name="Prepare the samples" data-group="I · Make a prediction"><h2>Prepare the samples</h2>
+<h3 class="step" id="step-create"><span class="stepNo"></span>Start an empty project</h3><label class="stepDone"><input type="checkbox" data-step="create" aria-label="Done · Start an empty project"> Done</label>
+<p>Work in a directory where a new folder called digits is available. Use Rust with edition 2024 support. The program uses only the standard library.</p>
+<figure class="cmd sh"><figcaption><span>In a terminal in the parent folder</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo new --bin --edition 2024 digits
+cd digits</code></pre></figure>
+<div class="callout warn"><strong>Careful</strong><p>Replace only the starter contents of the new src/main.rs. Training writes weights.txt in the current directory, replacing earlier weights there. Keep any run you want to compare under another name.</p></div>
+<p>Put the seven numbered Rust listings in src/main.rs in order. Replace the starter with the first and append each remaining listing once. Save before running the tests. The main function comes in listing six.</p>
+<div class="callout expect"><strong>Check</strong><p>Cargo.toml and src/main.rs should be inside digits. All further commands run from digits.</p></div>
+<h3 class="step" id="step-samples"><span class="stepNo"></span>Draw ten templates and disturb them</h3><label class="stepDone"><input type="checkbox" data-step="samples" aria-label="Done · Draw ten templates and disturb them"> Done</label>
+<p>Each small number describes five horizontal squares. Fourteen is binary 01110, so its middle three squares light up. The six rows fit inside an eight-by-eight picture at three horizontal and three vertical positions. Put the pixel at row r and column c in slot 8r + c, counting from zero. Sample pairs hold a picture and the digit it represents.</p>
+<p>The generator wraps a 64-bit counter through a multiplication and addition and scales the high 32 bits into [0, 1). A seed repeats a sequence for experiments. Never use this generator for secrets. We flip each pixel independently in the simulation with probability 0.035, about 2.24 flips per picture on average.</p>
+<figure class="cmd file"><figcaption><span>Listing 1 · src/main.rs · data</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>use std::{env, fs};
+type Sample = ([f64; 64], usize);
+const GLYPHS: [[u8; 6]; 10] = [
+    [14, 17, 17, 17, 17, 14],
+    [4, 12, 4, 4, 4, 14],
+    [14, 17, 2, 4, 8, 31],
+    [30, 1, 14, 1, 1, 30],
+    [2, 6, 10, 18, 31, 2],
+    [31, 16, 30, 1, 17, 14],
+    [14, 16, 30, 17, 17, 14],
+    [31, 1, 2, 4, 8, 8],
+    [14, 17, 14, 17, 17, 14],
+    [14, 17, 17, 15, 1, 14],
+];
+struct Rng(u64);
+impl Rng {
+    fn unit(&amp;mut self) -&gt; f64 {
+        self.0 = self.0.wrapping_mul(6364136223846793005).wrapping_add(1);
+        (self.0 &gt;&gt; 32) as f64 / 4294967296.0
+    }
+    fn index(&amp;mut self, n: usize) -&gt; usize {
+        (self.unit() * n as f64) as usize
+    }
+}
+fn draw(k: usize, x: usize, y: usize) -&gt; [f64; 64] {
+    let mut a = [0.; 64];
+    for (r, row) in GLYPHS[k].iter().enumerate() {
+        for c in 0..5 {
+            a[(r + y) * 8 + c + x] = ((row &gt;&gt; (4 - c)) &amp; 1) as f64
+        }
+    }
+    a
+}
+fn samples(rng: &amp;mut Rng, per_digit: usize) -&gt; Vec&lt;Sample&gt; {
+    (0..10 * per_digit)
+        .map(|i| {
+            let k = i % 10;
+            let mut a = draw(k, rng.index(3), rng.index(3));
+            for p in &amp;mut a {
+                if rng.unit() &lt; 0.035 {
+                    *p = 1. - *p
+                }
+            }
+            (a, k)
+        })
+        .collect()
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Check glyph 8 against the drawing above. Its top row 14 and next row 17 give a cap and two sides. In 160 examples per digit there are 1,600 training pairs. Some noisy images may coincide because there are only ten source shapes.</p></div>
+</section>
+<section id="predict" data-name="Convert pixels into probabilities"><h2>Convert pixels into probabilities</h2>
+<h3 class="step" id="step-dense"><span class="stepNo"></span>Store two matrices in one vector</h3><label class="stepDone"><input type="checkbox" data-step="dense" aria-label="Done · Store two matrices in one vector"> Done</label>
+<p>Each hidden unit computes a weighted sum of the 64 pixels plus a bias. One row holds 65 numbers, so 32 rows use 2,080. Each of ten output rows uses the 32 hidden values and one bias, another 330. Check that COUNT is 2,410. The biases start at zero. Independent starting weights break symmetry. A uniform draw between minus and plus √(3/input count) has variance 1/input count, keeping summed inputs on a useful scale.</p>
+<p>The layer function reads one contiguous row per output. Rust’s zip stops at the shorter slice, leaving the final bias out of the <a class="termLink" title="Glossary · Dot product" href="glossary-dot-product.html">dot product</a>. The const parameter N fixes the number of output rows. Rectified linear activation (ReLU) replaces a negative hidden sum by zero. Without this bend two layers could collapse into one affine rule.</p>
+<p>Each output score is called a logit. <a class="termLink" title="Glossary · Softmax" href="glossary-softmax.html">Softmax</a> exponentiates the logits and divides by their sum. Subtracting the largest first divides numerator and denominator by the same factor and keeps every exponential at most one. This avoids overflow for large finite scores.</p>
+<figure class="cmd file"><figcaption><span>Listing 2 · src/main.rs · forward</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>const H: usize = 32;
+const OUT: usize = H * 65;
+const COUNT: usize = OUT + 10 * (H + 1);
+fn init(rng: &amp;mut Rng) -&gt; Vec&lt;f64&gt; {
+    let mut w = vec![0.; COUNT];
+    for (start, inputs, rows) in [(0, 64, H), (OUT, H, 10)] {
+        for j in 0..rows {
+            let offset = start + j * (inputs + 1);
+            for v in &amp;mut w[offset..offset + inputs] {
+                *v = (rng.unit() * 2. - 1.) * (3. / inputs as f64).sqrt()
+            }
+        }
+    }
+    w
+}
+fn layer&lt;const N: usize&gt;(w: &amp;[f64], x: &amp;[f64]) -&gt; [f64; N] {
+    let width = x.len() + 1;
+    std::array::from_fn(|j| {
+        let row = &amp;w[j * width..(j + 1) * width];
+        row[x.len()] + row.iter().zip(x).map(|(a, b)| a * b).sum::&lt;f64&gt;()
+    })
+}
+fn forward(w: &amp;[f64], x: &amp;[f64; 64]) -&gt; ([f64; H], [f64; 10]) {
+    let h = layer::&lt;H&gt;(w, x).map(|v| v.max(0.));
+    (h, layer::&lt;10&gt;(&amp;w[OUT..], &amp;h))
+}
+fn probs(z: [f64; 10]) -&gt; [f64; 10] {
+    let m = z.iter().copied().fold(f64::NEG_INFINITY, f64::max);
+    let exp = z.map(|v| (v - m).exp());
+    let total = exp.iter().sum::&lt;f64&gt;();
+    exp.map(|v| v / total)
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>Imagine ten equal logits. After subtraction all are zero. Each exponential is one, so dividing by their sum gives 0.1 for every class.</p></div>
+</section>
+<section id="gradient" data-name="Calculate how to change one weight" data-group="II · Make corrections"><h2>Calculate how to change one weight</h2>
+<h3 class="step" id="step-backward"><span class="stepNo"></span>Accumulate derivatives from output to input</h3><label class="stepDone"><input type="checkbox" data-step="backward" aria-label="Done · Accumulate derivatives from output to input"> Done</label>
+<p>For the true class k use loss L = −ln pₖ. A confident correct prediction costs little. A uniform guess costs ln 10 ≈ 2.303. For numerical stability the code computes the <a class="termLink" title="Glossary · Logarithm" href="glossary-logarithm.html">logarithm</a> of the shifted exponential sum and adds the gap between the largest score and the target score.</p>
+<p>Write z for the list of logits. Expanding the logarithm gives L = ln(Σ exp zⱼ) − zₖ. Differentiating the first term divides the exponential for j by the sum, giving pⱼ. The second subtracts one only for the correct class. This difference is delta. If the true digit gets probability 0.2, its delta is −0.8. Subtracting that gradient raises its bias.</p>
+<p>A weight multiplying hidden value h contributes delta times h to its gradient. A bias acts like a weight on 1. Follow all outgoing paths backward to one hidden unit, adding delta times the old output weight along each path. At an inactive ReLU use zero <a class="termLink" title="Glossary · Derivative" href="glossary-derivative.html">derivative</a>, choosing zero also at the corner. For active units multiply the returning signal by each input. Accumulate in g without changing the weights mid-calculation.</p>
+<figure class="cmd file"><figcaption><span>Listing 3 · src/main.rs · backward</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn learn_one(w: &amp;[f64], (x, k): &amp;Sample, g: &amp;mut [f64]) -&gt; f64 {
+    let (h, z) = forward(w, x);
+    let p = probs(z);
+    let mut dh = [0.; H];
+    for (j, prob) in p.iter().enumerate() {
+        let delta = prob - if j == *k { 1. } else { 0. };
+        let row = OUT + j * (H + 1);
+        g[row + H] += delta;
+        for i in 0..H {
+            g[row + i] += delta * h[i];
+            dh[i] += delta * w[row + i]
+        }
+    }
+    for i in 0..H {
+        if h[i] &gt; 0. {
+            for (j, v) in x.iter().enumerate() {
+                g[65 * i + j] += dh[i] * v
+            }
+            g[65 * i + 64] += dh[i]
+        }
+    }
+    let m = z.iter().copied().fold(f64::NEG_INFINITY, f64::max);
+    (m - z[*k]) + z.iter().map(|v| (v - m).exp()).sum::&lt;f64&gt;().ln()
+}</code></pre></figure>
+<div class="lab pad"><h3>Check a slope numerically</h3><p>One correct logit varies while the other nine stay at zero. Compare the derivative to the loss change across a small interval.</p><div id="rnSlope"></div><div class="valueBox" id="rnSlopeRead" role="status"></div></div>
+<div class="callout expect"><strong>Check</strong><p>At zero the derivative should be −0.9. A positive sign would reward a decrease in the correct score.</p></div>
+<h3 class="step" id="step-batch"><span class="stepNo"></span>Train on small groups</h3><label class="stepDone"><input type="checkbox" data-step="batch" aria-label="Done · Train on small groups"> Done</label>
+<p>Shuffle with a backward pass that swaps each position with one uniformly chosen from the remaining prefix. Clear the gradient once per group. Divide by the actual group length, including a short last group. Momentum carries 80% of the previous step into the next update. Each epoch visits every example once. The displayed loss averages the predictions made during that epoch, as the weights change.</p>
+<figure class="cmd file"><figcaption><span>Listing 4 · src/main.rs · train</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn train(w: &amp;mut [f64], data: &amp;mut [Sample], rng: &amp;mut Rng, rate: f64) {
+    let mut velocity = vec![0.; COUNT];
+    let mut g = vec![0.; COUNT];
+    for epoch in 1..=12 {
+        for i in (1..data.len()).rev() {
+            let j = rng.index(i + 1);
+            data.swap(i, j)
+        }
+        let mut loss = 0.;
+        for batch in data.chunks(20) {
+            g.fill(0.);
+            for sample in batch {
+                loss += learn_one(w, sample, &amp;mut g)
+            }
+            for i in 0..COUNT {
+                velocity[i] = 0.8 * velocity[i] - rate * g[i] / batch.len() as f64;
+                w[i] += velocity[i]
+            }
+        }
+        println!(&quot;round {epoch:2} mean loss {:.4}&quot;, loss / data.len() as f64);
+    }
+}</code></pre></figure>
+<div class="lab pad"><h3>Compare three recorded training runs</h3><div id="rnRate" class="bank"></div><svg id="rnLoss" class="plot" viewBox="0 0 600 350" role="img" aria-label="Training loss by epoch for the selected rate, seed seven"></svg><div id="rnRateRead" class="valueBox" role="status"></div></div>
+<div class="callout expect"><strong>Check</strong><p>At rate 0.08, an average gradient of 0.5 with no previous velocity gives a step of −0.04. A small rate can learn slowly. A large one can jump past useful weights.</p></div>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="making-a-conscipendium-style-neural-network-in-rust.html">Apply · Make a Conscipendium-Style Neural Network in Rust</a></nav></section>
+<section id="judge" data-name="Test a new set of noisy digits" data-group="III · Check and reuse"><h2>Test a new set of noisy digits</h2>
+<h3 class="step" id="step-compare"><span class="stepNo"></span>Count which mistakes the network makes</h3><label class="stepDone"><input type="checkbox" data-step="compare" aria-label="Done · Count which mistakes the network makes"> Done</label>
+<p>A confusion matrix adds one in the true row and predicted column. The diagonal counts correct answers. Compare against choosing a random class, about 50 correct in 500 balanced cases, and against the nearest clean centered template by pixel disagreement. The latter is a deliberately simple baseline that cannot shift a template to line it up. A stronger rival would compare all nine positions.</p>
+<figure class="cmd file"><figcaption><span>Listing 5 · src/main.rs · judge</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn best(scores: [f64; 10]) -&gt; usize {
+    (0..10)
+        .max_by(|&amp;a, &amp;b| scores[a].total_cmp(&amp;scores[b]))
+        .unwrap()
+}
+fn judge(w: &amp;[f64], data: &amp;[Sample]) {
+    let mut grid = [[0usize; 10]; 10];
+    let mut correct = 0;
+    let mut baseline = 0;
+    for (x, k) in data {
+        let pred = best(forward(w, x).1);
+        grid[*k][pred] += 1;
+        correct += usize::from(pred == *k);
+        let similarity = std::array::from_fn(|i| {
+            -draw(i, 1, 1)
+                .iter()
+                .zip(x)
+                .map(|(a, b)| (a - b).abs())
+                .sum::&lt;f64&gt;()
+        });
+        baseline += usize::from(best(similarity) == *k)
+    }
+    for row in grid {
+        println!(&quot;{row:?}&quot;)
+    }
+    println!(
+        &quot;correct {correct}/{}; centered template {baseline}/{}&quot;,
+        data.len(),
+        data.len()
+    )
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>A true five called a six increments grid[5][6]. The largest logit and largest softmax probability normally choose the same class because exponentiation preserves order.</p></div>
+<h3 class="step" id="step-persist"><span class="stepNo"></span>Write the weights and read a drawing</h3><label class="stepDone"><input type="checkbox" data-step="persist" aria-label="Done · Write the weights and read a drawing"> Done</label>
+<p>Save one number per line in row order. Read them back, reject invalid counts and nonfinite values and compare the recovered numbers. This small format assumes the same architecture and pixel convention. A production format would also record dimensions, version, labels and preprocessing. A valid-looking wrong number can still slip through.</p>
+<p>The first argument selects a training seed or read mode. The second selects a learning rate. The evaluation set uses a separate fixed generator. The read branch loads an eight-line drawing without training again.</p>
+<figure class="cmd file"><figcaption><span>Listing 6 · src/main.rs · files</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>fn parse(s: &amp;str) -&gt; Result&lt;Vec&lt;f64&gt;, String&gt; {
+    let w = s
+        .split_whitespace()
+        .map(str::parse::&lt;f64&gt;)
+        .collect::&lt;Result&lt;Vec&lt;_&gt;, _&gt;&gt;()
+        .map_err(|e| e.to_string())?;
+    if w.len() != COUNT || !w.iter().all(|v| v.is_finite()) {
+        return Err(&quot;invalid weights&quot;.into());
+    }
+    Ok(w)
+}
+fn picture(s: &amp;str) -&gt; Result&lt;[f64; 64], String&gt; {
+    let mut a = [0.; 64];
+    if s.lines().count() != 8 {
+        return Err(&quot;expected eight rows&quot;.into());
+    }
+    for (r, line) in s.lines().enumerate() {
+        if line.len() != 8 {
+            return Err(&quot;expected eight ASCII columns&quot;.into());
+        }
+        for (c, ch) in line.bytes().enumerate() {
+            a[8 * r + c] = match ch {
+                b&#x27;#&#x27; =&gt; 1.,
+                b&#x27;.&#x27; =&gt; 0.,
+                _ =&gt; return Err(&quot;use # or .&quot;.into()),
+            }
+        }
+    }
+    Ok(a)
+}
+fn main() -&gt; Result&lt;(), Box&lt;dyn std::error::Error&gt;&gt; {
+    let args: Vec&lt;_&gt; = env::args().collect();
+    if args.get(1).is_some_and(|s| s == &quot;read&quot;) {
+        let w = parse(&amp;fs::read_to_string(&quot;weights.txt&quot;)?)?;
+        let x = picture(&amp;fs::read_to_string(&quot;digit.txt&quot;)?)?;
+        let p = probs(forward(&amp;w, &amp;x).1);
+        println!(&quot;digit {} probabilities {p:.3?}&quot;, best(p));
+        return Ok(());
+    }
+    let mut rng = Rng(args.get(1).map_or(&quot;7&quot;, String::as_str).parse()?);
+    let rate: f64 = args.get(2).map_or(&quot;0.08&quot;, String::as_str).parse()?;
+    if !(0.0..=1.0).contains(&amp;rate) {
+        return Err(&quot;rate must be between 0 and 1&quot;.into());
+    }
+    let mut data = samples(&amp;mut rng, 160);
+    let test = samples(&amp;mut Rng(9102), 50);
+    let mut w = init(&amp;mut rng);
+    let mut zero = vec![0.; COUNT];
+    let before = data
+        .iter()
+        .map(|s| learn_one(&amp;w, s, &amp;mut zero))
+        .sum::&lt;f64&gt;()
+        / data.len() as f64;
+    println!(&quot;initial loss {before:.4}&quot;);
+    train(&amp;mut w, &amp;mut data, &amp;mut rng, rate);
+    let text = w.iter().map(f64::to_string).collect::&lt;Vec&lt;_&gt;&gt;().join(&quot;\n&quot;);
+    fs::write(&quot;weights.txt&quot;, text)?;
+    let saved = parse(&amp;fs::read_to_string(&quot;weights.txt&quot;)?)?;
+    assert_eq!(saved, w);
+    judge(&amp;saved, &amp;test);
+    Ok(())
+}</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>The training branch evaluates the reloaded weights. A bad length in weights.txt should produce an error in read mode.</p></div>
+<h3 class="step" id="step-verify"><span class="stepNo"></span>Test both layers before trusting the result</h3><label class="stepDone"><input type="checkbox" data-step="verify" aria-label="Done · Test both layers before trusting the result"> Done</label>
+<p>The row test works out 2 × 1 + 3 × 2 + 1 = 9 and −1 × 1 + 4 = 3. The derivative test chooses a nonzero gradient in each matrix, moves that parameter slightly in both directions and divides the difference in loss by twice the move. It restores each weight. A finite difference that crosses a ReLU corner can disagree even with correct code. Check another input before changing the derivative.</p>
+<figure class="cmd file"><figcaption><span>Listing 7 · src/main.rs · tests</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn rows() {
+        assert_eq!(layer::&lt;2&gt;(&amp;[2., 3., 1., -1., 0., 4.], &amp;[1., 2.]), [9., 3.]);
+    }
+    #[test]
+    fn files() {
+        assert!(parse(&quot;NaN&quot;).is_err());
+        assert!(picture(&quot;short&quot;).is_err());
+        assert_eq!(picture(&amp;&quot;........\n&quot;.repeat(8)).unwrap(), [0.; 64]);
+    }
+    #[test]
+    fn derivative() {
+        let mut w = init(&amp;mut Rng(17));
+        let sample = (draw(3, 1, 1), 3);
+        let mut g = vec![0.; COUNT];
+        learn_one(&amp;w, &amp;sample, &amp;mut g);
+        let mut scratch = vec![0.; COUNT];
+        for range in [0..OUT, OUT..COUNT] {
+            let i = range
+                .max_by(|&amp;a, &amp;b| g[a].abs().total_cmp(&amp;g[b].abs()))
+                .unwrap();
+            assert!(g[i].abs() &gt; 0.0001);
+            let start = w[i];
+            let eps = 1e-5;
+            w[i] = start + eps;
+            let hi = learn_one(&amp;w, &amp;sample, &amp;mut scratch);
+            w[i] = start - eps;
+            let lo = learn_one(&amp;w, &amp;sample, &amp;mut scratch);
+            w[i] = start;
+            assert!(((hi - lo) / (2. * eps) - g[i]).abs() &lt; 1e-6)
+        }
+    }
+}</code></pre></figure>
+<figure class="cmd sh"><figcaption><span>From digits after saving all seven listings</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo test --offline
+cargo clippy --offline --all-targets -- -D warnings
+cargo run --offline --release -- 7 0.08</code></pre></figure>
+<figure class="cmd out"><figcaption><span>Selected lines from the reference run</span></figcaption><pre tabindex="0"><code>initial loss 2.3055
+round  1 mean loss 1.9154
+round 12 mean loss 0.0342
+[0, 2, 0, 3, 0, 40, 5, 0, 0, 0]
+correct 461/500; centered template 114/500</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>All three tests passed on Rust 1.99.1, edition 2024, on Apple silicon. The row shown is for five. Five of the fifty fives became sixes. Training seeds 7, 11 and 29 gave 461, 468 and 465 correct respectively on the same 500 examples. <a class="termLink" title="Glossary · Floating-point number" href="glossary-floating-point.html">Floating-point</a> functions can vary between platforms. Release mode speeds the loops.</p></div>
+<h3 class="step" id="step-use"><span class="stepNo"></span>Read your own digit</h3><label class="stepDone"><input type="checkbox" data-step="use" aria-label="Done · Read your own digit"> Done</label>
+<p>Put these eight lines in digit.txt next to Cargo.toml. Use ordinary periods and number signs. Then replace them with the eight lines printed by your own drawing at the top.</p>
+<figure class="cmd file"><figcaption><span>digit.txt</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>........
+..###...
+.#...#..
+..###...
+.#...#..
+.#...#..
+..###...
+........</code></pre></figure>
+<figure class="cmd sh"><figcaption><span>From digits, with the weights from seed 7</span><button type="button" data-copy>Copy</button></figcaption><pre tabindex="0"><code>cargo run --offline --release -- read</code></pre></figure>
+<figure class="cmd out"><figcaption><span>The printed eight in the reference run</span></figcaption><pre tabindex="0"><code>digit 8 probabilities [0.001, 0.000, 0.000, 0.002, 0.000, 0.001, 0.004, 0.000, 0.992, 0.000]</code></pre></figure>
+<div class="callout expect"><strong>Check</strong><p>If the program reports the wrong row count, check for a blank line. If training starts again, check that read follows the double hyphen.</p></div>
+<nav class="studyLinks" aria-label="Practice and explore"><a href="projects.html#hidden-shortcut">Project · A classifier that learned a shortcut</a><a href="topics.html#train-a-network">Try · Train a small network</a></nav></section>
+<section id="next" data-name="What the network learned"><h2>What the network learned</h2>
+<p>It recognized shifted, noisy versions of familiar templates. A confident guess on an empty grid shows a limitation. Every input must distribute its probability over ten digits. There is no “none of these” class. The seeds measure training variation on one synthetic test set, not generalization to new writers.</p>
+<p>Try <a href="create-a-dataset-for-a-neural-network.html">Create a Dataset for a Neural Network</a>. Hold out entire writers, choose the learning rate on a separate validation set and reserve the final test for a single evaluation. For parallel batches give each worker a local gradient and combine them before updating. See <a href="advanced-rust.html#atomics">Advanced Rust</a> for shared state and <a href="https://doc.rust-lang.org/std/primitive.f64.html">Rust floating-point methods</a> for numeric details.</p>
+</section>
+<aside class="fieldwork" id="extension"><h3>Extension challenge</h3><p>Replace one hidden layer width and keep the data split fixed.</p><p><b>Check your work</b> Compare held-out errors over three seeds and include the parameter counts.</p></aside></article><p class="pathDone"><button type="button" class="secondary" id="pathFinish" aria-pressed="false" hidden>Mark as finished</button></p><div id="nextOnRoute" role="status" hidden></div><nav class="playNext" aria-label="Simulations"><b>Try it yourself</b> <a href="topics.html#train-a-network">Train a small network</a></nav><nav class="pathNext" aria-label="Choose what to explore next"><h2>Choose what to explore next</h2><ul><li class="lead"><a href="introduction-to-rust.html" data-stop="rust"><small>Another path · Computers and Code</small><strong>Introduction to Rust</strong><span>Learn Rust from the first line to threads. Follow values as they move, argue with a borrow checker and build a tested command-line program.</span><em>2 hr 15 min</em></a></li><li class="lead"><a href="advanced-rust.html" data-stop="advrust"><small>Another path · Computers and Code</small><strong>Advanced Rust</strong><span>See what the Rust compiler checks and what it makes of your program. Lay out types byte by byte, build a list and an async runtime, and follow a function down to machine code.</span><em>2 hr 40 min</em></a></li><li class="near"><a href="create-a-dataset-for-a-neural-network.html" data-stop="dataset"><small>Another branch · Work with a model</small><strong>Create a Dataset for a Neural Network</strong><span>Collect examples for a network of your own, then put a large model to work.</span><em>An afternoon</em></a></li></ul><p><a href="neural-networks.html">← Back to Neural Networks</a><a href="paths.html#data-and-decisions">See the whole path</a></p><div class="pathTrails"><strong>Focused paths with this page</strong><a href="paths.html#path/neural-networks">Neural Networks</a><a href="paths.html#path/build-ai-in-rust">Build AI in Rust</a></div></nav><nav class="termRefs" aria-label="Glossary links"><a href="lessons.html#glossary">Glossary</a><ul><li><a href="glossary-gradient.html">Gradient</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Gradient" aria-label="Gradient on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-dot-product.html">Dot product</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Dot_product" aria-label="Dot product on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-softmax.html">Softmax</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Softmax_function" aria-label="Softmax on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-logarithm.html">Logarithm</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Logarithm" aria-label="Logarithm on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-derivative.html">Derivative</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Derivative" aria-label="Derivative on Wikipedia">Wikipedia ↗</a></li><li><a href="glossary-floating-point.html">Floating-point number</a> · <a class="wiki" href="https://en.wikipedia.org/wiki/Floating-point_arithmetic" aria-label="Floating-point number on Wikipedia">Wikipedia ↗</a></li></ul></nav><nav class="related" aria-label="Related pages"><div><strong>See also</strong><span><a href="advanced-rust.html">Advanced Rust</a><a href="introduction-to-rust.html">Introduction to Rust</a><a href="neural-networks.html">Neural Networks</a><a href="create-a-dataset-for-a-neural-network.html">Create a Dataset for a Neural Network</a><a href="create-a-video-game-in-bevy.html">Create a Video Game in Bevy</a><a href="make-a-gui-with-iced-and-rust.html">Make a GUI with Iced and Rust</a><a href="create-an-llm-in-rust.html">Create an LLM in Rust</a><a href="making-a-conscipendium-style-neural-network-in-rust.html">Make a Conscipendium-Style Neural Network in Rust</a></span></div><div><strong>Subjects</strong><span><a href="lessons.html#computer-science">Computer science</a></span></div></nav><footer class="row"><a href="lessons.html#tutorials">All tutorials</a><a href="#overview">Back to top</a><button data-action="save" id="bottomSave">Save tutorial</button></footer><p class="revised">This page was last updated on <time datetime="2026-12-24T09:00:44Z">24 December 2026 at 09:00:44 UTC</time>.<br>Created on <time datetime="2026-12-23">23 December 2026</time>.</p>
+<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#v0-0-6">v0.0.6</a></nav></main></div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>

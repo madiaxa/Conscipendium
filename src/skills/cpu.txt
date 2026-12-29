@@ -1,0 +1,92 @@
+# devices|Transistors and manufacturing|crystal|Follow a chip from the crystal to the finished die again|Compare the price of one large die with that of several small ones > cpu#yield
+Why does a transistor still pass|2|explain|1=The insulating layer is blamed, although the current flows between source and drain.
+Fatal defects fall independently|2|calculate|1=The number of expected defects, 0.5, is taken for the share of good dies.
+A wafer costs $8,000 and holds|1|calculate|The wafer price is divided by all dies and not by the good ones.
+One layer of a chip is patterned|2|recall|The resist is believed to be the layer that stays on the chip, so it is removed too early.
+A wafer holds 200 small dies with|2|calculate|The cost of a wafer is divided by the dies of the old size.|Find the number of good dies for each size first.
+# logic|Combinational logic|logic|Set the switches of the gates again|Build the exclusive or from one kind of gate > cpu#circuits
+What does a two-input NAND gate|1|recall|1=The final inversion of the gate is forgotten.
+What does XOR give for the inputs|1|recall|1=XOR is taken for the ordinary OR, which also gives 1 for two ones.
+In a CMOS NAND gate with two inputs,|2|interpret|1=The networks to ground and to the supply are exchanged.
+Match each gate with the condition|1|recall|NAND is read as neither input being 1, which is NOR.
+Match each circuit with what it|1|recall|A decoder is mistaken for a multiplexer, although it raises a line and does not pass on an input.
+The lamp is on when (A AND B) OR|2|apply|Only the AND is looked at, and the inverted third switch is forgotten.
+Which row of the table is wrong|1|interpret|NOR is confused with NAND, which gives 1 as long as one input is 0.
+Complete the table of a full adder.|1|calculate|The carry is written in the sum column when two inputs are 1.
+Four NAND gates are wired as N|3|calculate|The result of the first gate is taken for the final output.|Work out N first. The next two gates both use it.
+# state|Registers and timing|clock|Move the clock edge in the experiment again|Find out why a hold fault cannot be cured by a slower clock > cpu#clock
+What distinguishes a register from|1|recall|1=State is confused with the presence of inputs, although a register has inputs too.
+The slowest path of a chip takes|1|calculate|1=The delay in picoseconds is read as a frequency in megahertz.
+How does an edge-triggered D flip-flop|2|explain|2=Edge triggering is confused with the number of bits stored.
+A chip fails because data reaches|3|judge|1=Hold faults are treated like setup faults, which a slower clock does cure.
+A standard static memory cell stores|1|recall|The dynamic cell is believed to need a loop of inverters as well.
+A flip-flop shows its new value|2|calculate|Only the logic between the registers is counted, without the delays of the registers themselves.
+# arithmetic|Binary arithmetic|arithmetic|Add two numbers bit by bit again|Read a floating-point pattern by hand > cpu#fractions
+What is binary 101 + 011 in four|1|calculate|2=The columns are combined without carrying to the next place.
+A four-bit unsigned display keeps|1|calculate|3=The full sum is expected, although a fifth bit has no place.
+Why can a processor use one adder|2|explain|1=The machine is believed to convert signed numbers before it adds them.
+What does a carry-save adder do|3|explain|2=Carry-save addition is mistaken for an ordinary adder with a long carry chain.
+The binary number 1011 is [[#11]]|1|calculate|The digits are read from the wrong end.
+In eight-bit two’s complement,|2|calculate|The pattern is read as an unsigned number.
+Set the four bits to the number|1|calculate|The place values are added in the wrong order.
+In four-bit two’s complement, 6|2|calculate|The bits are inverted, but the added 1 is forgotten.|Write 6 in four bits before you invert.
+A processor adds 100 and 50 in|2|calculate|The sum is expected to stop at the largest value, 127.
+An eight-bit floating-point format|3|calculate|The hidden 1 in front of the fraction is left out.|The value is 1.fraction × 2 to the power of exponent field minus bias.
+In binary floating-point arithmetic,|2|explain|The computer is believed to add wrongly, although each step is rounded correctly.
+# programs|Instructions and programs|instructions|Step through the small program again|Follow one instruction through the wires > cpu#datapath
+Which task typically belongs to|1|recall|3=The compiler is confused with the operating system, which schedules programs.
+One object file calls a function|1|recall|2=Joining object files is mistaken for something that happens while the program runs.
+A company sells a new chip with|2|explain|1=The instruction set is confused with its implementation.
+What makes an exception precise?|3|explain|1=Precise is taken to mean fast.
+A processor carries out one instruction.|1|recall|The registers are read before the instruction is decoded.
+This program should add 2 and 3|1|interpret|The program looks plausible, and the repeated register name is overlooked.
+This program should put 4 + 3 +|2|interpret|Only the condition of the jump is checked and not its target.
+A loop adds R1 to R0 and then subtracts|1|calculate|The counter is changed before it is added.
+Match each instruction of a load–store|2|interpret|A store is believed to write a register, because it moves data as a load does.
+A device interrupts a running program.|2|recall|The handler is believed to start before the return address is safe.
+# performance|Pipelines and running time|performance|Run the pipeline in the experiment again|Compare two processors that differ in clock rate and in cycles for each instruction > cpu#performance
+What does pipelining primarily|1|recall|3=A pipeline is believed to shorten the time of a single instruction.
+A three-stage pipeline finishes|1|interpret|3=The time of the first job is believed to fall as well.
+A classic five-stage pipeline has|2|apply|1=Forwarding is believed to help before the value exists.
+A program runs 2 billion instructions|1|calculate|The clock rate is multiplied by the number of cycles.
+Which kind of hazard is it?|2|interpret|Two uses of one port are mistaken for a dependence between values.
+An ideal five-stage pipeline without|2|calculate|Five cycles are counted for each instruction, as without a pipeline.
+A program has 10 billion instructions|2|calculate|The higher clock rate is taken for a shorter running time.
+# speculation|Branches and out-of-order execution|branches|Watch the branch predictor in the loop again|Work out how much a better predictor is worth > cpu#branches
+A loop branch is taken nine times|3|calculate|1=Only the exit of the loop is counted as a wrong guess.
+Which dependency can register renaming|2|apply|1=Renaming is believed to remove the wait for a value as well.
+What is the task of a reorder buffer|2|recall|3=The reorder buffer is confused with a cache.
+Without wrong guesses a processor|2|calculate|The penalty is charged for every branch and not only for the wrong guesses.|Multiply the two shares before you multiply by the penalty.
+A two-bit counter runs from 0 to|3|calculate|The counter is believed to change its prediction after one surprise.
+The first instruction is `ADD R1,|2|interpret|Every shared register name is taken for a real wait.
+# memory|Caches and main memory|caches|Run the two orders of reading a matrix again|Split an address into tag, index and offset > cpu#caches
+A hit takes 1 ns, 5% of accesses|1|calculate|2=The cost of a miss is counted, but the time of the hit is forgotten.
+A 32 KiB cache has 64-byte lines|2|calculate|1=The number of lines is given and not divided by the ways.
+Why does reading a large matrix|2|explain|1=The number of sums is blamed, although both orders compute the same ones.
+Why must dynamic memory be refreshed?|1|recall|1=The clock is believed to erase the cells.
+A first-level hit takes 4 cycles.|1|calculate|Every access is charged with the time of a miss.
+Put these places in order, from|1|recall|The size of a memory is mistaken for its speed.
+Which habit of a program does each|1|interpret|Repeating the same item is confused with moving to its neighbor.
+A 48-bit address goes to a cache|3|calculate|The offset is worked out from the size of the cache and not from the size of a line.|A line of 64 bytes needs enough bits to name one byte in it.
+A direct-mapped cache is empty|3|apply|A line is believed to stay in the cache although another line has taken its place.|Divide each address by 16 to find its block. Blocks 0 and 4 share a place.
+A read from an open row of a memory|2|calculate|The two times are averaged without their shares.
+# virtual|Virtual memory|translation|Translate an address with the page table again|Count the levels of a page table > cpu#translation
+What does a translation lookaside|1|recall|1=The buffer for translations is confused with the data cache.
+Pages have 4,096 bytes, so the|2|calculate|The page number is replaced, and the offset is changed as well.
+A translation lookaside buffer|2|calculate|The number of entries is multiplied by the size of an entry and not by the size of a page.
+Virtual addresses have 48 bits,|3|calculate|All 48 bits are divided among the tables, although the offset needs no table.|How many entries of 8 bytes fit into a page of 4,096 bytes?
+A program reads a virtual address.|2|interpret|Every miss in the translation buffer is believed to need the disk.
+# parallel|Parallel processors|cores|Move the serial share of the work again|Find out when a graphics processor loses its advantage > cpu#specialists
+Two threads write to different|3|explain|1=False sharing is mistaken for a wrong result, although only time is lost.
+In the MESI protocol, a core writes|2|recall|1=The write to main memory is believed to come first.
+In a GPU, 32 threads share one|2|explain|3=The threads of a GPU group are believed to have separate control, as CPU cores have.
+A program is 25% serial and the|2|calculate|The limit is taken from the parallel share, 1 / 0.75.
+Which statements about cache coherence|2|judge|Coherence of one location is believed to make a whole sequence indivisible.
+60 minutes of work are 20% serial,|2|calculate|The serial part is divided among the cores as well.
+A vector register has 256 bits.|1|calculate|The number of bits is divided by the length of the array.
+# power|Power and heat|power|Change voltage and frequency again|Plan a processor for a battery > cpu#power
+Supply voltage falls by 10% while|2|calculate|1=The square of the voltage is forgotten.
+What brought Dennard scaling to|2|explain|2=The end of rising clock rates is blamed on compilers.
+At a fixed voltage, doubling the|1|calculate|Voltage and frequency are believed to have the same effect.
+A processor uses 80 W of dynamic|3|calculate|The voltage enters without its square.
+A battery-powered device must finish|3|design|A lower clock rate alone is believed to save energy for a fixed job.

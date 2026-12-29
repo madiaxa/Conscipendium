@@ -1,0 +1,237 @@
+<p class="lead">Somebody hears your name and types it into a search box. What should they find? In this tutorial you will write a small website that answers them, put it online for free and give it an address of your own.</p>
+The site is two pages written in HTML and CSS, the two languages every browser reads. You will not need a site builder, a subscription or a programming course. Because the files are plain text on your own computer, you can move them to another host whenever you like.
+You need to be able to edit a text file, find it again in a folder and use a web browser. The only thing that costs money is the domain name, usually between $10 and $25 a year. Everything before that step is free, so you can stop there and still have a working site.
+# plan|Decide what the site says|Before you build
++ write-purpose|Write one sentence about the visitor
+Fill in the blanks. “A person who ____ should be able to ____ within ten seconds.” For the example site it reads, “A person who saw one of Mara’s maps should be able to see more of them and write to her within ten seconds.” Mara Bell and her maps are invented.
+Everything on the front page has to help that visitor. A list of your favorite films may be charming, but it belongs on a second page unless films are the point.
++ gather-words|Write the text before the design
+Open a blank document and write these five things. Read them aloud, and cut any sentence you would not say to a person standing in front of you.
+<ul><li>Your name, or the name you want to be known by here.</li><li>One line that says what you do or make.</li><li>A short paragraph about you.</li><li>Two to four things you want to show. Give each a title, one sentence and a link or a picture.</li><li>One way to reach you.</li></ul>
++ protect-privacy|Decide what to leave out
+Anything on a public page can be copied and kept, even after you take it down. Leave out your home address, your phone number, your date of birth and the names of children. Do not post photographs of other people without asking them. An email address on a page will attract some spam, so consider making a separate one for the site.
+> Read the text as a stranger would. Could that stranger work out where you will be on a certain day? If so, take that out.
+# write|Write the pages|Build the site
++ make-folder|Make a folder
+Create a folder called <code>website</code>. Use a plain text editor that saves files exactly as you type them. Visual Studio Code is free and runs on every system. If you use TextEdit on a Mac, choose Format, then Make Plain Text, before you type. On Windows, Notepad works if you set “Save as type” to All files.
+Name files in lower case, without spaces. The web server you will use later treats <code>About.html</code> and <code>about.html</code> as different files, even though your own computer may not.
++ fill-text|Put your own words in
+Type your text here. The files in the next steps will fill in as you type, and the preview shows the result. Nothing you type leaves this page.
+<div class="lab pad" id="pwLab"><h3>Your words</h3><div class="inputs"><label>Name <input id="pwName" maxlength="60"></label><label>One line about you <input id="pwLine" maxlength="120"></label><label>Contact email <input id="pwMail" maxlength="90" inputmode="email"></label><label>First thing to show <input id="pwOne" maxlength="70"></label><label>About it <input id="pwOneText" maxlength="160"></label><label>Second thing to show <input id="pwTwo" maxlength="70"></label><label>About it <input id="pwTwoText" maxlength="160"></label><label>Color for links <input type="color" id="pwColor"></label></div><label>About you <textarea id="pwAbout" rows="3" maxlength="600"></textarea></label><div id="pwContrast" class="valueBox" role="status"></div><iframe id="pwFrame" class="tutorialPreview" title="Preview of your front page" sandbox=""></iframe><div class="panelRow"><button class="secondary" id="pwNarrow" aria-pressed="false">Show at phone width</button><button class="secondary" id="pwSaveHtml">Download index.html</button><button class="secondary" id="pwSaveCss">Download style.css</button><button class="secondary" id="pwSaveWork">Download work.html</button></div></div>
++ write-index|Write the front page
+Create a file called <code>index.html</code> in your folder. A web server shows the file with this name when somebody asks for the site without naming a page. Copy the text below into it, or type it, which teaches you more.
+```file#pwHtml|index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{name}}</title>
+  <meta name="description" content="{{line}}">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>{{name}}</h1>
+    <p>{{line}}</p>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Work</a>
+    </nav>
+  </header>
+  <main>
+    <h2>About</h2>
+    <p>{{about}}</p>
+
+    <h2>Recent work</h2>
+    <ul>
+      <li><a href="work.html#one">{{one}}</a>. {{onetext}}</li>
+      <li><a href="work.html#two">{{two}}</a>. {{twotext}}</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:{{mail}}">{{mail}}</a>.</p>
+  </main>
+  <footer>
+    <p>Made by {{name}}.</p>
+  </footer>
+</body>
+</html>
+```
+A <strong>tag</strong> such as <code>&lt;h2&gt;</code> says what a piece of text is, and a closing tag with a slash says where it ends. The part inside <code>&lt;head&gt;</code> is not shown on the page. It holds the title for the browser tab, a description that search engines may show and a link to the file that sets the design. The <code>viewport</code> line tells phones to use their real width. Without it, a phone shrinks the page until nobody can read it.
+If your site is not in English, change <code>en</code> to the code of your language. Screen readers use it to choose the right pronunciation.
+> Save the file and double-click it. It should open in your browser with your name at the top. It will look plain, because the design file does not exist yet.
++ write-style|Write the design
+Create <code>style.css</code> in the same folder.
+```file#pwCss|style.css
+:root {
+  --ink: #222222;
+  --paper: #ffffff;
+  --accent: {{color}};
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  font: 1.125rem/1.6 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1, h2 { line-height: 1.2; }
+h1 { margin-bottom: 0.25rem; }
+h2 { margin-top: 2.5rem; }
+
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+nav { display: flex; gap: 1.25rem; margin-top: 1rem; }
+nav a[aria-current] { font-weight: 700; text-decoration: none; }
+
+li { margin: 0.75rem 0; }
+img { max-width: 100%; height: auto; }
+
+footer { margin-top: 4rem; border-top: 1px solid #cccccc; }
+```
+Each rule names a part of the page and says how it should look. Four decisions here do most of the work of making a page clean.
+<ul><li><strong>A narrow column.</strong> Lines of about 60 to 75 letters are comfortable to read. The <code>max-width</code> line keeps them near that on any screen.</li><li><strong>One typeface and one accent color.</strong> The color marks things you can click and nothing else, so a visitor learns what it means at once.</li><li><strong>Space that shows what belongs together.</strong> The gap above a heading is larger than the gap below it, which ties the heading to its text.</li><li><strong>Strong contrast.</strong> Pale gray text on white may look elegant on your screen and vanish in sunlight.</li></ul>
+> Reload the page. The text should sit in a centered column with your color on the links. If nothing changed, check that both files are in the same folder and that the name <code>style.css</code> is spelled the same in both places.
++ write-work|Write the second page
+Create <code>work.html</code>. It repeats the header, so visitors can always find their way back. The <code>id</code> on each heading is the target of the links from the front page.
+```file#pwWork|work.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work · {{name}}</title>
+  <meta name="description" content="Work by {{name}}.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Work</h1>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html" aria-current="page">Work</a>
+    </nav>
+  </header>
+  <main>
+    <h2 id="one">{{one}}</h2>
+    <p>{{onetext}}</p>
+
+    <h2 id="two">{{two}}</h2>
+    <p>{{twotext}}</p>
+  </main>
+  <footer>
+    <p>Made by {{name}}.</p>
+  </footer>
+</body>
+</html>
+```
+> Go back and forth between the pages with the links. Then follow each link in the list on the front page. It should land on the right heading.
++ add-picture|Add a picture
+A photograph straight from a phone can be larger than the rest of the site put together. Make a copy about 1,600 pixels wide and save it as a JPEG. On a Mac, open the copy in Preview and choose Tools, then Adjust Size. On Windows, open it in Photos and choose Resize. Aim for less than 500 kilobytes. Phone photographs can also carry the place where they were taken, so remove the location before you publish. Preview and Photos both show it in their information panel.
+Put the picture in your folder and add this line in <code>work.html</code>, below the paragraph it belongs to.
+```file|A line to add to work.html
+<img src="harbor-map.jpg" alt="Ink map of a small harbor, with the depths written by hand" width="1600" height="1100">
+```
+The <code>alt</code> text is read aloud to people who cannot see the picture, and it appears if the picture fails to load. Say what a visitor needs to know from the image. Set the width and height to the picture’s real size in pixels. The browser then saves the right space, and the text does not jump while the picture loads.
+# review|Make it clear for everyone
++ test-phone|Try it narrow, enlarged and without a mouse
+Make the browser window as narrow as a phone. Then enlarge the page to 200% with Ctrl and +, or Command and + on a Mac. Last, put the mouse aside and press Tab to move through the links.
+> Nothing should run off the side at any width. As you press Tab, an outline should show where you are, in the same order as the page reads. On a Mac, Safari may skip links until you turn on “Press Tab to highlight each item on a webpage” in its Advanced settings.
++ check-code|Let a machine check the code
+Open the <a href="https://validator.w3.org/#validate_by_upload">W3C validator</a>, choose “Validate by File Upload” and send each HTML file. It finds tags that were never closed and names that were used twice. Fix the first error, then check again, since one mistake often causes several messages.
++ ask-visitor|Watch one person use it
+Give the page to somebody who has not seen it. Ask what the site is for and how they would get in touch. Say nothing else, and watch where they hesitate.
+> If they answer both questions in about ten seconds, the page works. If not, change the words before you change the design.
+# publish|Put it online|Publish the site
+You will use GitHub Pages, which serves files like yours at no charge. GitHub keeps projects in folders called <strong>repositories</strong>. On a free account the repository must be public, so anybody can read the files as well as the site. It is meant for personal pages and projects, not for running a shop.
++ make-account|Create a GitHub account
+Sign up at <a href="https://github.com/signup">github.com</a>. Your username will be part of your first web address, so choose one you are happy to say aloud. Confirm your email address, because an unconfirmed account cannot publish. Then turn on two-factor authentication, which asks for a second proof when you sign in.
+In your account settings, open Emails and turn on “Keep my email addresses private.” Otherwise your address is recorded with every change you make.
+<div class="lab pad"><h3>Your addresses</h3><div class="inputs"><label>GitHub username <input id="pwUser" maxlength="39" autocapitalize="none" spellcheck="false"></label><label>Domain you own or want <input id="pwDomain" maxlength="80" autocapitalize="none" spellcheck="false"></label></div><div id="pwAddresses" class="valueBox" role="status"></div></div>
++ make-repository|Create the repository
+Choose the + at the top right, then New repository. Enter this exact name, all in lower case. The name is what tells GitHub to treat it as your personal site.
+```sh|Repository name
+{{user}}.github.io
+```
+Choose Public, turn on Add README and choose Create repository.
++ upload-files|Upload the files
+Open the repository. Choose Add file, then Upload files. Drag in the contents of your <code>website</code> folder, not the folder itself, so that <code>index.html</code> sits at the top level. Write a short note such as “First version” and choose Commit changes. A <strong>commit</strong> is a saved change with a note attached.
+> The repository should list <code>index.html</code>, <code>work.html</code>, <code>style.css</code> and your picture beside README.md, and not inside another folder.
++ turn-on|Turn on Pages
+In the repository, choose Settings. In the sidebar, under “Code, planning, and automation,” choose Pages. Under “Build and deployment,” set Source to “Deploy from a branch.” Choose the branch <code>main</code> and the folder <code>/ (root)</code>, then Save. Some of this may already be set for you.
+```sh|Your address
+https://{{user}}.github.io
+```
+> Open the address on your phone with Wi-Fi turned off. The first version can take up to ten minutes to appear. If you see a page about 404, look at the troubleshooting section below.
+Your site is now public. If this address is enough for you, skip to <a href="#keep">Look after the site</a>.
+# domain|Register a domain|Your own address
+A <strong>domain</strong> is a name such as example.com. You do not buy it forever. You rent it by the year through a company called a <strong>registrar</strong>, and you keep it as long as you go on renewing.
++ choose-name|Choose a name
+Pick a name you can say over a bad phone line without spelling it. Avoid hyphens, digits and clever misspellings. Your own name is a good choice, because it will still fit when your interests change. Search for the name as well, and leave it alone if it belongs to a known business.
+The ending matters less than people think. Compare what each one costs to renew, not only the first year. Names ending in .dev and .app open only over a secure connection, which GitHub Pages provides. A country’s ending can have its own rules about who may register.
++ choose-registrar|Choose a registrar
+Prices for the same ending differ a great deal. A comparison made in November 2026 found that renewing a .com cost between about $11 and $23 a year at five well-known registrars, although their first-year prices were close. Before you pay, check these five things.
+<ul><li>The renewal price is shown before checkout.</li><li>Your name and address are kept out of the public record at no extra charge. This is often called WHOIS privacy.</li><li>The account can be protected with two-factor authentication.</li><li>You can edit DNS records, which you will need in a moment.</li><li>It is a company you can leave. Newly registered names usually cannot be moved to another registrar for the first weeks, and after that a transfer should be straightforward.</li></ul>
++ register-domain|Register it
+Search for the name at the registrar and add only that to the cart. You do not need the hosting, email, website builder or security extras offered along the way. GitHub Pages supplies the hosting and the certificate. Enter your real contact details, since false ones can cost you the name. Turn on automatic renewal.
+! The registrar must confirm your contact details. If you ignore its message for 15 days, the domain can be suspended or canceled. Open the registrar’s site yourself and confirm there if you are not sure an email is genuine.
+> Your domain appears in the registrar’s account page with an expiry date about a year away. Turn on two-factor authentication there too. Whoever controls that account controls your address.
+# connect|Connect the domain to the site
+The <strong>Domain Name System</strong>, or DNS, is the address book of the internet. Your domain has a short list of records in it that say where to find things. You will prove to GitHub that you own the name, tell GitHub to answer to it and then point the records at GitHub. The order protects you. If the records pointed to GitHub first, a stranger could claim your name there.
++ verify-domain|Prove that you own it
+On GitHub, choose your picture at the top right, then Settings. This is your account’s settings page, not the repository’s. In the sidebar choose Pages, then Add a domain. Enter <code>{{domain}}</code>. GitHub shows a name and a code for a TXT record, which is a record that simply holds text.
+In another tab, open the DNS page at your registrar and add a record.
+<div class="tableView" tabindex="0"><table><tr><th>Type</th><th>Name or host</th><th>Value</th></tr><tr><td>TXT</td><td><code>_github-pages-challenge-{{user}}</code></td><td>The code GitHub shows you</td></tr></table></div>
+Most registrars add your domain to the name by themselves, so enter only the part above. If yours wants the full name, add <code>.{{domain}}</code> to the end. Save, wait a few minutes and choose Verify on GitHub. It can take up to 24 hours before it succeeds.
+> GitHub lists the domain as verified. Leave the TXT record in place for good, because GitHub checks it again.
++ set-domain|Tell the repository its new name
+Go to the repository’s Settings, then Pages. Under “Custom domain,” enter <code>{{domain}}</code> and Save. GitHub adds a file called <code>CNAME</code> to the repository. Do not delete it when you update the site. GitHub will report that the DNS check has failed, because you have not made the records yet.
++ add-records|Point the records at GitHub
+Return to the DNS page at your registrar. Remove any A, AAAA, ALIAS or CNAME records that were already there for the name <code>@</code> or <code>www</code>. They usually lead to an advertising page. Leave MX and TXT records alone, since they serve email and verification. Then add these nine records.
+<div class="tableView" tabindex="0"><table><tr><th>Type</th><th>Name or host</th><th>Value</th></tr><tr><td>A</td><td><code>@</code></td><td><code>185.199.108.153</code></td></tr><tr><td>A</td><td><code>@</code></td><td><code>185.199.109.153</code></td></tr><tr><td>A</td><td><code>@</code></td><td><code>185.199.110.153</code></td></tr><tr><td>A</td><td><code>@</code></td><td><code>185.199.111.153</code></td></tr><tr><td>AAAA</td><td><code>@</code></td><td><code>2606:50c0:8000::153</code></td></tr><tr><td>AAAA</td><td><code>@</code></td><td><code>2606:50c0:8001::153</code></td></tr><tr><td>AAAA</td><td><code>@</code></td><td><code>2606:50c0:8002::153</code></td></tr><tr><td>AAAA</td><td><code>@</code></td><td><code>2606:50c0:8003::153</code></td></tr><tr><td>CNAME</td><td><code>www</code></td><td><code>{{user}}.github.io</code></td></tr></table></div>
+The sign @ stands for the domain itself. An A record holds an address in the older numbering system of the internet, and an AAAA record holds one in the newer system. Several addresses let the site stay up when one of GitHub’s entrances fails. The CNAME record says that <code>www</code> is another name for your GitHub address, and visitors who type it are sent on to <code>{{domain}}</code>.
+! Do not add a record named <code>*</code>, called a wildcard. It would send every possible name under your domain to GitHub, including names a stranger could claim.
++ check-records|Check the records
+Changes to DNS can take up to 24 hours to reach everybody, though minutes are more usual. Ask for the records yourself.
+```sh|In a terminal on macOS or Linux
+dig {{domain}} +noall +answer -t A
+dig www.{{domain}} +nostats +nocomments +nocmd
+```
+```sh|In PowerShell on Windows
+Resolve-DnsName {{domain}} -Type A
+Resolve-DnsName www.{{domain}}
+```
+> The first answer should list the four addresses that begin with 185.199. The second should mention <code>{{user}}.github.io</code>.
++ enforce-https|Turn on the secure connection
+Return to the repository’s Settings, then Pages. Once the DNS check passes, GitHub requests a certificate for you. When the box becomes available, tick “Enforce HTTPS.” Visitors then always get the encrypted version of the page. It can take up to 24 hours before you can tick it.
+> Open <code>https://{{domain}}</code> and <code>https://www.{{domain}}</code>. Both should show your site without a warning, and the second should turn into the first.
+# keep|Look after the site|After launch
++ update-site|Change something
+Edit the file on your computer and check it in the browser. Upload it to the repository in the same way as before. A file with the same name replaces the old one, and GitHub keeps the old version in its history. If the change does not appear after ten minutes, reload while holding Shift.
+When uploading becomes tiresome, learn Git, the program behind GitHub. It sends only what you changed, with one command.
++ be-found|Help people find it
+Put the address where people already know you, such as your profiles and your email signature. Search engines follow those links. To tell Google directly, add the domain to <a href="https://search.google.com/search-console/about">Search Console</a>. A new site can take days or weeks to appear in results.
++ set-reminders|Set two reminders
+Put the renewal date in your calendar a month ahead, even though automatic renewal is on, and check that the payment card is still valid. For most endings, a registrar must send reminders about a month and a week before expiry. An expired name may be recoverable for a while, often for a fee. After that, anybody can register it.
+Set the second reminder for every six months. Open every link, read every sentence and remove what is no longer true.
+> Your files exist in three places. They are on your computer, in the repository and in one backup that is neither.
+# elsewhere|Other places to publish
+Your files are ordinary, so other hosts will accept them unchanged. The records in <a href="#connect">Connect the domain</a> are different for each host. Use the ones in its instructions.
+<div class="tableView" tabindex="0"><table><tr><th>If you want</th><th>Look at</th></tr><tr><td>To keep the source files private without paying</td><td>Cloudflare Pages or Netlify, which accept a folder dropped into the browser</td></tr><tr><td>A friendly community of handmade sites</td><td>Neocities</td></tr><tr><td>A blog with many posts</td><td>A generator such as Hugo or Eleventy, which builds the pages from simple text files</td></tr><tr><td>A shop, comments or accounts</td><td>A hosted service made for that purpose. Files alone cannot store what visitors send.</td></tr></table></div>
+# trouble|If something goes wrong
+? GitHub shows a 404 page.|Check three things. The repository name must match your username exactly. The file must be called index.html in lower case. It must sit at the top level and not inside a folder. Then look at the Actions tab, where a red mark explains a failed upload.
+? The text appears but the design is missing.|The browser cannot find style.css. Compare the capital letters in the file name with those in the link line. Your own computer may forgive a difference that the server does not.
+? GitHub says the domain is improperly configured.|Look for an old A, AAAA or CNAME record left over from the registrar and remove it. Check that www points to your github.io address without a slash or a repository name. Then remove the custom domain on the Pages screen, save it again and wait.
+? “Enforce HTTPS” cannot be ticked after a day.|Remove the custom domain in the repository’s Pages settings and add it again, which restarts the request for a certificate. If your DNS has a CAA record, it must allow letsencrypt.org.
+? The site works for me but not for a friend.|Their network may still remember the old records. Ask them to try with Wi-Fi turned off on a phone, and wait a day.
+? Should I pay for a company that says my domain is about to expire?|Not from the message. Such letters often come from companies that are not your registrar. Sign in to your own registrar and look at the date there.
+# sources|Sources and next steps
+<ul><li><a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site">GitHub · Managing a custom domain</a> and <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages">verifying a custom domain</a>. The addresses and the order of the steps, checked on 22 December 2026.</li><li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">GitHub · Pages limits</a>. What the service may be used for.</li><li><a href="https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en">ICANN · Renewal and expiration</a>. Reminders and recovery, for most endings that are not country codes.</li><li><a href="https://alphasec.io/godaddy-vs-namecheap-vs-cloudflare-vs-google/">Alphasec · Registrar comparison</a>. The source of the price range above. Prices change often.</li><li><a href="https://www.w3.org/WAI/tips/designing/">W3C · Designing for accessibility</a> and <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN · Learn web development</a>. Where to go next.</li></ul>
+For choosing colors that people can read, continue with <a href="color-theory.html">Color Theory</a>. Before you use somebody else’s picture, read <a href="copyright.html">the copyright lesson</a>.

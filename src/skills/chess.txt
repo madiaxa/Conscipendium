@@ -1,0 +1,75 @@
+# moves|Board and piece moves|moves|Move each piece on the empty board again|Find a square from which a knight needs four moves to reach a corner > chess#moves
+Which corner is on White’s right|1|recall|1=The two corners on White’s first rank are exchanged.
+Where does the black queen start?|1|recall|1=The black queen is placed on the king’s square, as if the setup were turned around.
+How many destinations has a knight|1|interpret|1=Only the moves in one direction are counted.
+Which move can a queen never make|1|apply|3=A distant square on the same line is believed to be out of reach.
+A friendly pawn blocks a bishop’s|2|apply|1=A piece is believed to be able to capture its own pawn.
+White has a pawn on e4. Which squares|1|apply|2=A pawn is believed to attack the square in front of it.
+Match each chess piece with its|1|recall|The knight’s move is described as a diagonal.
+Mark every square to which the|2|apply|The rook jumps over the pawn that it could capture, or it captures its own pawns.
+The square a1 is dark. Write “light”|1|apply|The colors are guessed without counting from a known square.|From one square to its neighbor along a rank or file, the color changes.
+# special|Castling, promotion and capture in passing|castle|Castle on both sides again|Say which special moves a position still allows > chess#castle
+What prevents White from castling|3|apply|1=The rule about attacked squares is believed to hold for the rook as well as for the king.
+After White castles kingside, where|1|recall|1=The squares of the king and the rook are exchanged.
+When White castles queenside, the|1|recall|The squares of castling on the other side are given.
+White to move. Black has just played|2|apply|The pawn is captured on its own square.
+White to move. Promote the pawn|3|apply|A pawn is believed to become a queen in every case.
+White to move. Black’s bishop stands|3|apply|Only the empty squares are checked and not the attacked ones.
+# check|Check, mate and draws|endings|Answer three kinds of check again|Mate with a king and a queen against a computer > chess#endings
+An enemy knight is absolutely pinned.|3|judge|1=A pinned piece is believed to attack nothing.
+Black has no legal move and the|1|recall|1=The player without a move is believed to have lost.
+Which defense can never answer|1|apply|1=Capturing is believed not to be an answer to a check.
+A king has moved away and returned|3|interpret|1=A position is believed to be new because the game has gone on.
+How many occurrences of the same|1|recall|1=One return to the position is believed to be enough.
+A rook is checking from a distance.|1|recall|A check of one’s own is believed to cancel the check of the opponent.
+White to move. Give checkmate in one move.|1|interpret|A check on the back rank is overlooked because the king seems safe behind its pawns.
+White to move. Give checkmate in one move without|2|judge|The queen is placed so that the king has no move, although it is not in check.
+White to move. Give checkmate in two|2|apply|Both rooks attack the same rank and leave the king a way out.
+White has a king and a rook against|1|apply|The rook gives check on the file, where the king can step aside.
+A game under FIDE rules reaches|2|judge|Every draw is believed to need a claim or an agreement.|For each case, ask whether the arbiter has to wait for a player.
+# record|Notation, clock and conduct|record|Replay a short game from its score again|Write down a whole game of your own without a mistake > chess#record
+Two white knights on b1 and f3|2|interpret|1=The start and the goal of the move are exchanged.
+After 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6|2|interpret|1=The queen’s guard is looked for among the pieces nearest to her.
+The game began 1.d4 d5 2.Nf3 Nf6.|2|apply|The other knight is moved, because both can reach d2.
+Play White’s moves from this score,|1|interpret|A letter for a square is read as the name of a piece.
+In a game with ten seconds of increment,|1|calculate|3=The increment alone is taken for the time used.
+What should you do before straightening|1|recall|1=The clock is believed to allow the touch.
+With a five-second increment, four|2|calculate|The increment is subtracted only once.
+# material|Exchanges, safety and learning from mistakes|safety|Count both sides of an exchange again|Write down the reason for every lost piece in your next five games > chess#safety
+You lose a bishop and take a rook|1|calculate|2=Only the captured rook is counted.
+A queen protected by a pawn is|2|explain|1=A pawn is believed to be unable to protect a queen.
+Black to move after 1.e4 e5 2.Bc4|2|judge|The threat is not seen, because no piece is attacked at once.
+Black to move after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.Bxf7+|3|calculate|The king runs away, although the checking knight can be captured.
+You overlooked a fork because you|3|judge|1=Studying other games is believed to cure one’s own error of seeing.
+A black pawn on d5 is protected|2|calculate|The captured material is counted, but not the material that is lost.
+After a loss, a player writes:|3|design|The note names the result or a feeling, and not what was overlooked.
+# tactics|Pins, forks and other tactics|tactics|Find the fork and the skewer again|Collect five tactics that you missed in your own games > chess#tactics
+What distinguishes a relative pin|2|recall|3=The two kinds of pin are exchanged.
+What is a Zwischenzug during an|2|recall|1=The recapture is believed to be compulsory.
+Where can the white knight on h5|1|interpret|Only one of the two targets is checked.
+White to move. Win the queen with a knight|1|apply|The knight attacks the queen, but gives no check.
+White to move. Win the queen with a skewer.|2|apply|The rook attacks the queen first, and she moves away.
+Mark every black piece that cannot|2|interpret|A piece pinned to the queen is believed to be unable to move by the rules.
+White to move. The knight stands|2|apply|The knight gives any discovered check and attacks nothing with it.
+# opening|Opening moves and names|opening|Play the first six moves of the Italian Game again|Explain every move of an opening that you use > chess#repertoire
+After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5|2|interpret|2=The check is explained by a white move that was never played.
+What is an opening transposition?|1|recall|2=Similar moves are taken for the same position.
+White to move after 1.e4 e5 2.Nf3|2|apply|A piece protects the pawn, although a pawn was asked for.
+Black to move after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3|2|interpret|The bishop retreats, because only the threat to it is seen.
+Match each opening with its first|1|recall|The openings are recognized by the first white move alone.
+After 1.e4 e5, a beginner likes|3|judge|An early threat is believed to be good because the opponent may overlook it.
+# plans|Pawns, files and plans|structure|Look for the weak pawns again|Write a plan for a quiet position from its pawns alone > chess#structure
+In the French structure with white|1|interpret|1=The foremost pawn of the chain is taken for the target.
+What makes a file half-open for|2|recall|1=The view of White is exchanged with that of Black.
+White has pawns on c3, d4 and e5.|1|recall|2=The most advanced pawn is taken for the base.
+Which advantage might accompany|2|explain|1=Pawns on the same file are believed to guard each other.
+A white knight stands on d5. Mark|2|interpret|The squares in front of the knight are marked, although pawns capture diagonally.
+Mark every isolated white pawn.|2|interpret|Doubled pawns are believed to support each other.
+Mark every passed white pawn.|2|interpret|A pawn is believed to be passed as soon as no pawn stands on its own file.
+# endgame|King and rook endings|races|Hold the draw with the lone king again|Win the same ending against a computer ten times in a row > chess#races
+How many king moves are needed|2|calculate|3=The files and the ranks are added.
+The white king stands on e5 and|2|apply|1=The player to move is believed to hold the opposition.
+In the Lucena method, what is the|2|explain|3=A barrier along a rank is confused with a shield against checks.
+Black to move. Find the only king|3|apply|The king steps to the side and loses the opposition.
+White to move. Black’s rook gives|2|apply|The king runs from the check and leaves the pawn.
+White to move. Only one move wins.|3|apply|The pawn is pushed at once, before the king has made room for it.

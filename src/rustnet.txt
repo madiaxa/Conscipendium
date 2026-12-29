@@ -1,0 +1,347 @@
+<p class="lead">Can a program learn that a crooked eight is still an eight? Draw one below. Then write the program behind the prediction, down to the loop that adjusts one weight.</p>
+<p class="note">You need functions, slices, loops and Result from <a href="introduction-to-rust.html">Introduction to Rust</a>. For a visual explanation of gradients see <a href="neural-networks.html">Neural Networks</a>. The examples use invented printed digits. They do not measure performance on real handwriting.</p>
+<div class="lab pad"><h3>Try the trained network</h3><p>Press a square to toggle it. Use the arrow keys to move and Space to draw. Take away the middle stroke. Will the network choose zero?</p><div id="rnPad" role="group" aria-label="Eight by eight digit"></div><div class="run"><button class="secondary" id="rnClear">Clear drawing</button><button class="secondary" id="rnEight">Restore eight</button></div><div id="rnResult" class="valueBox" role="status"></div><pre id="rnText" class="labTrace" aria-label="Text to put in digit.txt"></pre></div>
+# start|Prepare the samples|I · Make a prediction
++ create|Start an empty project
+Work in a directory where a new folder called digits is available. Use Rust with edition 2024 support. The program uses only the standard library.
+```sh|In a terminal in the parent folder
+cargo new --bin --edition 2024 digits
+cd digits
+```
+! Replace only the starter contents of the new src/main.rs. Training writes weights.txt in the current directory, replacing earlier weights there. Keep any run you want to compare under another name.
+Put the seven numbered Rust listings in src/main.rs in order. Replace the starter with the first and append each remaining listing once. Save before running the tests. The main function comes in listing six.
+> Cargo.toml and src/main.rs should be inside digits. All further commands run from digits.
++ samples|Draw ten templates and disturb them
+Each small number describes five horizontal squares. Fourteen is binary 01110, so its middle three squares light up. The six rows fit inside an eight-by-eight picture at three horizontal and three vertical positions. Put the pixel at row r and column c in slot 8r + c, counting from zero. Sample pairs hold a picture and the digit it represents.
+The generator wraps a 64-bit counter through a multiplication and addition and scales the high 32 bits into [0, 1). A seed repeats a sequence for experiments. Never use this generator for secrets. We flip each pixel independently in the simulation with probability 0.035, about 2.24 flips per picture on average.
+```file|Listing 1 · src/main.rs · data
+use std::{env, fs};
+type Sample = ([f64; 64], usize);
+const GLYPHS: [[u8; 6]; 10] = [
+    [14, 17, 17, 17, 17, 14],
+    [4, 12, 4, 4, 4, 14],
+    [14, 17, 2, 4, 8, 31],
+    [30, 1, 14, 1, 1, 30],
+    [2, 6, 10, 18, 31, 2],
+    [31, 16, 30, 1, 17, 14],
+    [14, 16, 30, 17, 17, 14],
+    [31, 1, 2, 4, 8, 8],
+    [14, 17, 14, 17, 17, 14],
+    [14, 17, 17, 15, 1, 14],
+];
+struct Rng(u64);
+impl Rng {
+    fn unit(&mut self) -> f64 {
+        self.0 = self.0.wrapping_mul(6364136223846793005).wrapping_add(1);
+        (self.0 >> 32) as f64 / 4294967296.0
+    }
+    fn index(&mut self, n: usize) -> usize {
+        (self.unit() * n as f64) as usize
+    }
+}
+fn draw(k: usize, x: usize, y: usize) -> [f64; 64] {
+    let mut a = [0.; 64];
+    for (r, row) in GLYPHS[k].iter().enumerate() {
+        for c in 0..5 {
+            a[(r + y) * 8 + c + x] = ((row >> (4 - c)) & 1) as f64
+        }
+    }
+    a
+}
+fn samples(rng: &mut Rng, per_digit: usize) -> Vec<Sample> {
+    (0..10 * per_digit)
+        .map(|i| {
+            let k = i % 10;
+            let mut a = draw(k, rng.index(3), rng.index(3));
+            for p in &mut a {
+                if rng.unit() < 0.035 {
+                    *p = 1. - *p
+                }
+            }
+            (a, k)
+        })
+        .collect()
+}
+```
+> Check glyph 8 against the drawing above. Its top row 14 and next row 17 give a cap and two sides. In 160 examples per digit there are 1,600 training pairs. Some noisy images may coincide because there are only ten source shapes.
+# predict|Convert pixels into probabilities
++ dense|Store two matrices in one vector
+Each hidden unit computes a weighted sum of the 64 pixels plus a bias. One row holds 65 numbers, so 32 rows use 2,080. Each of ten output rows uses the 32 hidden values and one bias, another 330. Check that COUNT is 2,410. The biases start at zero. Independent starting weights break symmetry. A uniform draw between minus and plus √(3/input count) has variance 1/input count, keeping summed inputs on a useful scale.
+The layer function reads one contiguous row per output. Rust’s zip stops at the shorter slice, leaving the final bias out of the dot product. The const parameter N fixes the number of output rows. Rectified linear activation (ReLU) replaces a negative hidden sum by zero. Without this bend two layers could collapse into one affine rule.
+Each output score is called a logit. Softmax exponentiates the logits and divides by their sum. Subtracting the largest first divides numerator and denominator by the same factor and keeps every exponential at most one. This avoids overflow for large finite scores.
+```file|Listing 2 · src/main.rs · forward
+const H: usize = 32;
+const OUT: usize = H * 65;
+const COUNT: usize = OUT + 10 * (H + 1);
+fn init(rng: &mut Rng) -> Vec<f64> {
+    let mut w = vec![0.; COUNT];
+    for (start, inputs, rows) in [(0, 64, H), (OUT, H, 10)] {
+        for j in 0..rows {
+            let offset = start + j * (inputs + 1);
+            for v in &mut w[offset..offset + inputs] {
+                *v = (rng.unit() * 2. - 1.) * (3. / inputs as f64).sqrt()
+            }
+        }
+    }
+    w
+}
+fn layer<const N: usize>(w: &[f64], x: &[f64]) -> [f64; N] {
+    let width = x.len() + 1;
+    std::array::from_fn(|j| {
+        let row = &w[j * width..(j + 1) * width];
+        row[x.len()] + row.iter().zip(x).map(|(a, b)| a * b).sum::<f64>()
+    })
+}
+fn forward(w: &[f64], x: &[f64; 64]) -> ([f64; H], [f64; 10]) {
+    let h = layer::<H>(w, x).map(|v| v.max(0.));
+    (h, layer::<10>(&w[OUT..], &h))
+}
+fn probs(z: [f64; 10]) -> [f64; 10] {
+    let m = z.iter().copied().fold(f64::NEG_INFINITY, f64::max);
+    let exp = z.map(|v| (v - m).exp());
+    let total = exp.iter().sum::<f64>();
+    exp.map(|v| v / total)
+}
+```
+> Imagine ten equal logits. After subtraction all are zero. Each exponential is one, so dividing by their sum gives 0.1 for every class.
+# gradient|Calculate how to change one weight|II · Make corrections
++ backward|Accumulate derivatives from output to input
+For the true class k use loss L = −ln pₖ. A confident correct prediction costs little. A uniform guess costs ln 10 ≈ 2.303. For numerical stability the code computes the logarithm of the shifted exponential sum and adds the gap between the largest score and the target score.
+Write z for the list of logits. Expanding the logarithm gives L = ln(Σ exp zⱼ) − zₖ. Differentiating the first term divides the exponential for j by the sum, giving pⱼ. The second subtracts one only for the correct class. This difference is delta. If the true digit gets probability 0.2, its delta is −0.8. Subtracting that gradient raises its bias.
+A weight multiplying hidden value h contributes delta times h to its gradient. A bias acts like a weight on 1. Follow all outgoing paths backward to one hidden unit, adding delta times the old output weight along each path. At an inactive ReLU use zero derivative, choosing zero also at the corner. For active units multiply the returning signal by each input. Accumulate in g without changing the weights mid-calculation.
+```file|Listing 3 · src/main.rs · backward
+fn learn_one(w: &[f64], (x, k): &Sample, g: &mut [f64]) -> f64 {
+    let (h, z) = forward(w, x);
+    let p = probs(z);
+    let mut dh = [0.; H];
+    for (j, prob) in p.iter().enumerate() {
+        let delta = prob - if j == *k { 1. } else { 0. };
+        let row = OUT + j * (H + 1);
+        g[row + H] += delta;
+        for i in 0..H {
+            g[row + i] += delta * h[i];
+            dh[i] += delta * w[row + i]
+        }
+    }
+    for i in 0..H {
+        if h[i] > 0. {
+            for (j, v) in x.iter().enumerate() {
+                g[65 * i + j] += dh[i] * v
+            }
+            g[65 * i + 64] += dh[i]
+        }
+    }
+    let m = z.iter().copied().fold(f64::NEG_INFINITY, f64::max);
+    (m - z[*k]) + z.iter().map(|v| (v - m).exp()).sum::<f64>().ln()
+}
+```
+<div class="lab pad"><h3>Check a slope numerically</h3><p>One correct logit varies while the other nine stay at zero. Compare the derivative to the loss change across a small interval.</p><div id="rnSlope"></div><div class="valueBox" id="rnSlopeRead" role="status"></div></div>
+> At zero the derivative should be −0.9. A positive sign would reward a decrease in the correct score.
++ batch|Train on small groups
+Shuffle with a backward pass that swaps each position with one uniformly chosen from the remaining prefix. Clear the gradient once per group. Divide by the actual group length, including a short last group. Momentum carries 80% of the previous step into the next update. Each epoch visits every example once. The displayed loss averages the predictions made during that epoch, as the weights change.
+```file|Listing 4 · src/main.rs · train
+fn train(w: &mut [f64], data: &mut [Sample], rng: &mut Rng, rate: f64) {
+    let mut velocity = vec![0.; COUNT];
+    let mut g = vec![0.; COUNT];
+    for epoch in 1..=12 {
+        for i in (1..data.len()).rev() {
+            let j = rng.index(i + 1);
+            data.swap(i, j)
+        }
+        let mut loss = 0.;
+        for batch in data.chunks(20) {
+            g.fill(0.);
+            for sample in batch {
+                loss += learn_one(w, sample, &mut g)
+            }
+            for i in 0..COUNT {
+                velocity[i] = 0.8 * velocity[i] - rate * g[i] / batch.len() as f64;
+                w[i] += velocity[i]
+            }
+        }
+        println!("round {epoch:2} mean loss {:.4}", loss / data.len() as f64);
+    }
+}
+```
+<div class="lab pad"><h3>Compare three recorded training runs</h3><div id="rnRate" class="bank"></div><svg id="rnLoss" class="plot" viewBox="0 0 600 350" role="img" aria-label="Training loss by epoch for the selected rate, seed seven"></svg><div id="rnRateRead" class="valueBox" role="status"></div></div>
+> At rate 0.08, an average gradient of 0.5 with no previous velocity gives a step of −0.04. A small rate can learn slowly. A large one can jump past useful weights.
+# judge|Test a new set of noisy digits|III · Check and reuse
++ compare|Count which mistakes the network makes
+A confusion matrix adds one in the true row and predicted column. The diagonal counts correct answers. Compare against choosing a random class, about 50 correct in 500 balanced cases, and against the nearest clean centered template by pixel disagreement. The latter is a deliberately simple baseline that cannot shift a template to line it up. A stronger rival would compare all nine positions.
+```file|Listing 5 · src/main.rs · judge
+fn best(scores: [f64; 10]) -> usize {
+    (0..10)
+        .max_by(|&a, &b| scores[a].total_cmp(&scores[b]))
+        .unwrap()
+}
+fn judge(w: &[f64], data: &[Sample]) {
+    let mut grid = [[0usize; 10]; 10];
+    let mut correct = 0;
+    let mut baseline = 0;
+    for (x, k) in data {
+        let pred = best(forward(w, x).1);
+        grid[*k][pred] += 1;
+        correct += usize::from(pred == *k);
+        let similarity = std::array::from_fn(|i| {
+            -draw(i, 1, 1)
+                .iter()
+                .zip(x)
+                .map(|(a, b)| (a - b).abs())
+                .sum::<f64>()
+        });
+        baseline += usize::from(best(similarity) == *k)
+    }
+    for row in grid {
+        println!("{row:?}")
+    }
+    println!(
+        "correct {correct}/{}; centered template {baseline}/{}",
+        data.len(),
+        data.len()
+    )
+}
+```
+> A true five called a six increments grid[5][6]. The largest logit and largest softmax probability normally choose the same class because exponentiation preserves order.
++ persist|Write the weights and read a drawing
+Save one number per line in row order. Read them back, reject invalid counts and nonfinite values and compare the recovered numbers. This small format assumes the same architecture and pixel convention. A production format would also record dimensions, version, labels and preprocessing. A valid-looking wrong number can still slip through.
+The first argument selects a training seed or read mode. The second selects a learning rate. The evaluation set uses a separate fixed generator. The read branch loads an eight-line drawing without training again.
+```file|Listing 6 · src/main.rs · files
+fn parse(s: &str) -> Result<Vec<f64>, String> {
+    let w = s
+        .split_whitespace()
+        .map(str::parse::<f64>)
+        .collect::<Result<Vec<_>, _>>()
+        .map_err(|e| e.to_string())?;
+    if w.len() != COUNT || !w.iter().all(|v| v.is_finite()) {
+        return Err("invalid weights".into());
+    }
+    Ok(w)
+}
+fn picture(s: &str) -> Result<[f64; 64], String> {
+    let mut a = [0.; 64];
+    if s.lines().count() != 8 {
+        return Err("expected eight rows".into());
+    }
+    for (r, line) in s.lines().enumerate() {
+        if line.len() != 8 {
+            return Err("expected eight ASCII columns".into());
+        }
+        for (c, ch) in line.bytes().enumerate() {
+            a[8 * r + c] = match ch {
+                b'#' => 1.,
+                b'.' => 0.,
+                _ => return Err("use # or .".into()),
+            }
+        }
+    }
+    Ok(a)
+}
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let args: Vec<_> = env::args().collect();
+    if args.get(1).is_some_and(|s| s == "read") {
+        let w = parse(&fs::read_to_string("weights.txt")?)?;
+        let x = picture(&fs::read_to_string("digit.txt")?)?;
+        let p = probs(forward(&w, &x).1);
+        println!("digit {} probabilities {p:.3?}", best(p));
+        return Ok(());
+    }
+    let mut rng = Rng(args.get(1).map_or("7", String::as_str).parse()?);
+    let rate: f64 = args.get(2).map_or("0.08", String::as_str).parse()?;
+    if !(0.0..=1.0).contains(&rate) {
+        return Err("rate must be between 0 and 1".into());
+    }
+    let mut data = samples(&mut rng, 160);
+    let test = samples(&mut Rng(9102), 50);
+    let mut w = init(&mut rng);
+    let mut zero = vec![0.; COUNT];
+    let before = data
+        .iter()
+        .map(|s| learn_one(&w, s, &mut zero))
+        .sum::<f64>()
+        / data.len() as f64;
+    println!("initial loss {before:.4}");
+    train(&mut w, &mut data, &mut rng, rate);
+    let text = w.iter().map(f64::to_string).collect::<Vec<_>>().join("\n");
+    fs::write("weights.txt", text)?;
+    let saved = parse(&fs::read_to_string("weights.txt")?)?;
+    assert_eq!(saved, w);
+    judge(&saved, &test);
+    Ok(())
+}
+```
+> The training branch evaluates the reloaded weights. A bad length in weights.txt should produce an error in read mode.
++ verify|Test both layers before trusting the result
+The row test works out 2 × 1 + 3 × 2 + 1 = 9 and −1 × 1 + 4 = 3. The derivative test chooses a nonzero gradient in each matrix, moves that parameter slightly in both directions and divides the difference in loss by twice the move. It restores each weight. A finite difference that crosses a ReLU corner can disagree even with correct code. Check another input before changing the derivative.
+```file|Listing 7 · src/main.rs · tests
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn rows() {
+        assert_eq!(layer::<2>(&[2., 3., 1., -1., 0., 4.], &[1., 2.]), [9., 3.]);
+    }
+    #[test]
+    fn files() {
+        assert!(parse("NaN").is_err());
+        assert!(picture("short").is_err());
+        assert_eq!(picture(&"........\n".repeat(8)).unwrap(), [0.; 64]);
+    }
+    #[test]
+    fn derivative() {
+        let mut w = init(&mut Rng(17));
+        let sample = (draw(3, 1, 1), 3);
+        let mut g = vec![0.; COUNT];
+        learn_one(&w, &sample, &mut g);
+        let mut scratch = vec![0.; COUNT];
+        for range in [0..OUT, OUT..COUNT] {
+            let i = range
+                .max_by(|&a, &b| g[a].abs().total_cmp(&g[b].abs()))
+                .unwrap();
+            assert!(g[i].abs() > 0.0001);
+            let start = w[i];
+            let eps = 1e-5;
+            w[i] = start + eps;
+            let hi = learn_one(&w, &sample, &mut scratch);
+            w[i] = start - eps;
+            let lo = learn_one(&w, &sample, &mut scratch);
+            w[i] = start;
+            assert!(((hi - lo) / (2. * eps) - g[i]).abs() < 1e-6)
+        }
+    }
+}
+```
+```sh|From digits after saving all seven listings
+cargo test --offline
+cargo clippy --offline --all-targets -- -D warnings
+cargo run --offline --release -- 7 0.08
+```
+```out|Selected lines from the reference run
+initial loss 2.3055
+round  1 mean loss 1.9154
+round 12 mean loss 0.0342
+[0, 2, 0, 3, 0, 40, 5, 0, 0, 0]
+correct 461/500; centered template 114/500
+```
+> All three tests passed on Rust 1.99.1, edition 2024, on Apple silicon. The row shown is for five. Five of the fifty fives became sixes. Training seeds 7, 11 and 29 gave 461, 468 and 465 correct respectively on the same 500 examples. Floating-point functions can vary between platforms. Release mode speeds the loops.
++ use|Read your own digit
+Put these eight lines in digit.txt next to Cargo.toml. Use ordinary periods and number signs. Then replace them with the eight lines printed by your own drawing at the top.
+```file|digit.txt
+........
+..###...
+.#...#..
+..###...
+.#...#..
+.#...#..
+..###...
+........
+```
+```sh|From digits, with the weights from seed 7
+cargo run --offline --release -- read
+```
+```out|The printed eight in the reference run
+digit 8 probabilities [0.001, 0.000, 0.000, 0.002, 0.000, 0.001, 0.004, 0.000, 0.992, 0.000]
+```
+> If the program reports the wrong row count, check for a blank line. If training starts again, check that read follows the double hyphen.
+# next|What the network learned
+It recognized shifted, noisy versions of familiar templates. A confident guess on an empty grid shows a limitation. Every input must distribute its probability over ten digits. There is no “none of these” class. The seeds measure training variation on one synthetic test set, not generalization to new writers.
+Try <a href="create-a-dataset-for-a-neural-network.html">Create a Dataset for a Neural Network</a>. Hold out entire writers, choose the learning rate on a separate validation set and reserve the final test for a single evaluation. For parallel batches give each worker a local gradient and combine them before updating. See <a href="advanced-rust.html#atomics">Advanced Rust</a> for shared state and <a href="https://doc.rust-lang.org/std/primitive.f64.html">Rust floating-point methods</a> for numeric details.

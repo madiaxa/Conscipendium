@@ -1,0 +1,12 @@
+# idea|When money shrinks
+Your grandmother says that a loaf of bread used to cost a tenth of what it costs now. The loaf has not become ten times better. The money has become worth less. When prices in general rise, so that the same coin buys less each year, we speak of <strong>inflation</strong>.
+To measure it, statisticians fill an imaginary basket with what typical households buy: food, rent, transport, haircuts. Then they follow the price of the whole basket. If it costs 4% more than a year ago, the inflation rate is 4%.
+Small rates add up, because each year’s rise applies to prices that have already risen. A handy rule: divide 70 by the rate to get the number of years in which prices double. At 2% it takes about 35 years, and at 7% only 10.
+# example|A worked example
+A basket of ordinary goods costs 100 this year and 104 the next. Inflation is 4%. If your pay rises by 2%, you can buy about 2% less than before, because 1.02 / 1.04 ≈ 0.98.
+# try|What will 100 buy?
+You keep 100 in a drawer. Predict what it will buy after 20 years at 4%.
+LAB
+# check|A distinction to remember
+One dearer product is not inflation. The measure follows many prices weighted by how much people spend on them. When inflation falls from 8% to 3%, prices still rise, only more slowly. Your own rate can differ if you buy other things than the average person.
+? Your savings earn 3% interest while inflation is 5%. Are you getting richer?|The number in the account grows, but it buys about 2% less each year. The interest after inflation, called the <em>real</em> interest, is negative.

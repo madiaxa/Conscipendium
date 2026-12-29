@@ -1,0 +1,29 @@
+# mwcapacity|Capacity and intent|capacity|List the four parts of a sound mind|Write facts that move a case from advice to undue influence
+A testator of 84 believes that she can talk to birds. She knows her house, her savings and her two sons, and leaves everything to the younger son because he cared for her. What is the best argument for the will?|2|apply|1=Any strange belief takes away the ability to make a will.
+A son drives his mother to a lawyer, waits outside and inherits everything. His sister says that he had the opportunity to press their mother. What is missing?|2|judge|1=Opportunity alone proves undue influence.
+A person who makes a will is a testator. A person who dies without a will dies [[intestate]].|1|recall|A person without a will leaves everything to the state.
+# mwformalities|Formal and handwritten wills|formalities|Repeat the experiment with only one witness|Explain to a friend how to sign a will safely in your state
+A testator signs a typed will in front of one witness on Monday. On Tuesday the testator shows the signature to a second witness, who signs. Everyone is honest, but no other evidence is offered. Where is the will valid?|2|apply|3=Two signatures of witnesses are enough everywhere, whenever they were made.
+A printed form reads “I leave my property as follows:” and below it stands in the testator’s own hand “house to Ada, all else to Bo,” with a handwritten signature. No one witnessed it. Why can this be a valid holographic will?|2|interpret|2=A single printed word makes a handwritten will invalid.
+Sort these facts by whether California can excuse them with clear and convincing evidence of intent.|1|recall|Strong evidence of intent can replace every formality.
+A man types a will, signs it and shows it to a notary, who stamps it. Nobody else signs. He dies. In five or six sentences compare the result in a strict state, in Colorado and in California.|3|judge|A notary’s stamp makes a will valid in every state.
+# mwcontents|What counts as part of the will|contents|Sort loose papers into the four groups|Rewrite a clause that fails as incorporation by reference
+A will signed in May leaves “my tools to the people named in the letter dated March 3 in my safe.” The letter exists and is dated March 3. Which idea makes it work?|2|apply|1=Every paper outside the will is ignored.
+Why may a will leave “my car” to a niece, even if the testator later buys a different car?|2|explain|3=A person named in a will owns the gift from the day of signing.
+A later document that changes a will and is signed with the same formalities is a [[codicil]].|1|recall|A change to a will needs no formalities.
+# mwrevocation|Revocation and revival|revocation|Match each story with act, writing or law|Invent facts in which the first will should come back to life
+A testator telephones a lawyer and says, “Tear up my will.” The lawyer does so alone in the office. Was the will revoked by this act?|2|apply|1=A clear order is enough for another person to revoke a will.
+Will 1 leaves a boat to Jo and the rest to Kim. Will 2, properly signed, says only “My boat goes to Lee.” What is the effect?|2|interpret|1=Every later will cancels the whole of an earlier will.
+Which of these normally revoke a gift in a will to a spouse? Choose all that apply.|1|recall|A separation cancels gifts between spouses.
+# mwgifts|Gifts that change before death|gifts|Name the type of each gift before you apply a rule|Change one relative into a friend and distribute again
+A will leaves $40,000 to Pia and the rest to Quin. The estate has $70,000 and debts of $50,000. Pia receives $[[#20000]] and Quin $[[#0]].|2|calculate|Debts are shared equally by everyone named in the will.
+A will leaves “my painting to my friend Ida” and “the rest to my brother.” Ida dies before the testator and leaves a son. Who takes the painting under the uniform act?|3|apply|1=The anti-lapse statute saves a gift to anybody.
+A will leaves “my cottage” to Nia. The testator sold the cottage two years before death, was fully paid and spent the money. Under the traditional rule, what does Nia receive?|2|apply|1=The recipient of a specific gift can claim its value if the thing is gone.
+# mwomitted|People left out|omitted|List the exceptions to the omitted spouse’s share|Compare elective share and community property on the same family
+Why do states without community property often have an elective share?|2|explain|2=A will that omits a spouse is invalid.
+Under California law, a testator with two living children signs a will that names only the older one. The younger child was alive and well known to the testator. What does the younger child receive as an omitted child?|2|apply|3=A living child who is not mentioned always gets a share.
+A driver looks at a phone and causes a crash that kills the driver’s aunt, who left the driver $10,000 in her will. No one intended harm. Does the rule about killers take the gift away?|2|judge|1=Anybody who causes a death loses the inheritance.
+# mwintestacy|Property without a will|intestacy|Use the tree with only one child alive|Write the shares for a family with four generations
+A widower dies without a will. One child is alive. Two children are dead, and one of them left one child and the other left two. Under per capita at each generation the living child takes 1/3 and each grandchild takes [[#2]]/9.|2|calculate|Each grandchild always takes an equal part of their own parent’s share.
+A Californian dies without a will and leaves a spouse, two children and $90,000 of separate property. What does the spouse take of it?|2|apply|1=The spouse always takes half of the separate property.
+Put these relatives in the usual order in which they inherit if there is no spouse.|1|recall|Parents inherit before children.

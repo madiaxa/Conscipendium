@@ -1,0 +1,13 @@
+# idea|It matters where the mass sits
+Swing a hammer holding the end of the handle. Then turn it around, hold the head and swing the handle. The hammer weighs the same, yet the second swing is far easier. When something turns, mass far from the axis has to move faster than mass near it, and so it resists more.
+How much more? A piece twice as far away moves twice as fast, and it also has a lever twice as long to resist with. The two effects multiply, so distance counts squared. Adding up mass times distance squared for every part gives the <strong>moment of inertia</strong>. It plays the role for turning that mass plays for motion in a line.
+This is why a figure skater speeds up when pulling in the arms. The moment of inertia falls, and the spin rises to make up for it.
+# example|A worked example
+Two weights of 1 kg sit 0.1 m from an axis, which gives 2 × 1 × 0.1² = 0.02 kg m². Move them out to 0.3 m and it becomes 0.18. The mass is the same and the resistance to turning is nine times as great.
+# try|Pull in the weights
+A platform turns freely once a second with the weights at 0.5 m. Predict the speed when they are halfway in.
+LAB
+The empty platform and rod count for 0.2 kg m².
+# check|A distinction to remember
+A body has a different value for each axis. A pencil is easy to roll between your fingers and harder to swing end over end. In the design of beams, a related quantity with the same name describes the shape of a cross-section and contains no mass.
+? A full can and a hollow pipe with the same mass and width roll down a ramp. Which arrives first?|The full can. Its mass sits closer to the axis on average, so less of the energy goes into spinning and more into moving forward.

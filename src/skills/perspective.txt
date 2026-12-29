@@ -1,0 +1,39 @@
+# window|Size and distance|window|Move a figure away from the glass again|Explain a stretched ball at the edge of a picture > perspective#circles
+A 2 m post stands 10 m|1|calculate|3=The distance to the glass is left out.
+A figure walks from 4 m|1|explain|1=Drawn height is believed to fall with the square of the distance, as light does.
+Why does a tracing on glass|2|explain|1=The drawing is believed to depend on the glass and not on the eye.
+A tree 6 m tall|1|calculate|The two distances change places.
+A post of height H|2|recall|The distance to the pane is put below the line.
+A pane of glass stands 60 cm|2|calculate|The height is believed to fall by an equal amount for equal steps back.
+Equal posts stand 4 m|2|calculate|The heights are taken away in equal steps.|Multiply the drawn height by the distance.
+# horizon|Horizon and eye level|horizon|Raise and lower the viewer’s eye again|Place people on a drawn street > perspective#method
+You stand on flat ground|2|explain|1=The horizon is believed to be a line on the ground.
+You sit down while you draw|1|explain|2=The horizon is believed to be a fixed thing in the landscape.
+Your eyes are 1.6 m|2|calculate|A quarter of the height is taken in place of four times.
+The posts are all 3.2 m|2|design|The horizon is put at the tops of the posts.
+A street on level ground is drawn|3|design|A person farther away is drawn with the eyes below the horizon.
+# vanishing|Vanishing points and boxes|vanish|Follow parallel edges to their meeting point again|Turn a box to another angle > perspective#box
+What do parallel lines share|1|recall|1=Every vanishing point is believed to lie in the center.
+In a two-point drawing|2|calculate|1=The two distances are averaged.
+A square-cornered box is drawn|2|calculate|The two vanishing points are believed to be equally far from the center.|The two distances multiply to the square of the eye distance.
+The edges of this road|1|interpret|The lines are believed to end where the drawn road ends.
+What does an isometric drawing keep|2|explain|3=The drawing is believed to keep the angles as well.
+Do parallel edges that run|1|recall|Every drawing with three visible sides is called perspective.
+Match each way of drawing|1|recall|Isometric drawing is mistaken for perspective.
+# depth|Dividing and measuring depth|divide|Find the middle of a panel with diagonals again|Lay a tiled floor for a real room > perspective#commission
+A drawing of square tiles|1|interpret|2=Equal tiles are believed to look equal at every distance.
+How does a diagonal check|2|explain|1=Straight lines are believed to bend with distance.
+How do you find the middle|1|apply|1=Half the width on paper is taken for half the real width.
+Draw a tiled floor|2|design|The depth of the rows is guessed before the diagonal is drawn.
+Two posts of a receding fence|3|design|The gap between the first two posts is copied with a ruler.
+This fence panel runs|2|design|The post is put in the middle of the paper width.
+Why can a correctly projected ball|3|explain|1=The drawn outline is taken for the shape of the thing.
+Which statements about circles|3|judge|The two centers are believed to coincide.
+# light|Shadows and air|shadow|Construct the shadow of one post again|Mix the colors of a distant hill > color#appearance
+A lamp and an upright post|2|explain|1=The eye is mistaken for the source of light.
+An upright post of 2 m|1|calculate|The difference between height and shadow is believed to stay the same.
+The sun stands in front|3|design|The shadow is drawn toward the sun.
+The lamp hangs straight above|2|apply|The shadow is made as long as the post.
+Mist halves the contrast|1|calculate|1=The halves are added and not multiplied.
+One kilometer of haze|2|calculate|The loss of 20% is taken away three times from the start.
+Sort these ways of painting|1|apply|Distant shadows are believed to be the darkest.

@@ -1,0 +1,12 @@
+# idea|One mountain, two climates
+On the island of Hawaii you can drive in two hours from a dripping rain forest to a near desert. No line of latitude lies between them, only a mountain. The wind comes from one side almost all year.
+Moist air that meets a mountain must climb. It cools, its water vapor condenses into clouds, and rain falls on the slope that faces the wind. Beyond the ridge the air sinks again. It has lost much of its water, and sinking warms it, so the remaining clouds dissolve. The dry land behind is a <strong>rain shadow</strong>.
+The great ranges of the world cast large ones. Patagonia lies in the shadow of the Andes, and Death Valley behind several ranges in a row.
+# example|A worked example
+Moist wind climbs a range, cools and drops its rain on the way up. On the far side the air sinks, warms and has little water left to give.
+# try|Send air over the ridge
+Predict whether the air arrives on the far side with the same temperature as it had before the climb.
+LAB
+# check|A distinction to remember
+The position follows the usual wind and not the compass. If the wind comes from the west, the dry side is the east. A range with changing winds may have no clear shadow.
+? A town lies east of a range and gets little rain. A new settlement is planned west of it. What should the planners check first?|The usual direction of the wind. If it blows mostly from the west, the western side will be wet. In a region with east winds the opposite would be true.

@@ -1,0 +1,39 @@
+# count|Count arrangements|counting|Go through the twelve cases again with three balls and three boxes|Find a recurrence for partitions into at most four parts > discretemath#partitions
+In how many ways can 6|1|apply|1=The pockets are required to hold at least one coin.
+Put 3 balls into 3 boxes|2|calculate|Equal balls are counted as if they had names.
+A generating function has its nearest|2|interpret|1=The distance itself is taken for the growth in a power of n.
+Explain why every number has as|3|explain|The way back from different parts to odd parts is missing.
+Someone wants triples from v people|2|apply|1=Only one of the two divisibility conditions is tested.
+In a design for 9 people|2|calculate|Pairs are counted as if each group held only one.
+# structure|Orders, algebra and logic|orders|Read the four small systems again and find one more example of each|Compare the laws of Boolean algebra with those of numbers modulo 2 > logic#calculi
+Which set shows that|2|judge|1=A set with gaps is given, although the question asks for one without.
+Which description of these things is|1|judge|The object itself is confused with its usual model.
+The largest antichain in a finite|2|interpret|1=The length of a chain is confused with the number of chains.
+Which structure do the words over|1|judge|1=The empty word is thought to supply inverses.
+Match each system with an example|2|apply|Any system with a neutral element is taken for a field.
+Which logic has a proof system|1|recall|1=The names of the two logics are exchanged.
+Fill in the truth table|1|calculate|A false premise is taken to make an implication false.
+Which statements are correct|2|judge|A degree of truth is read as a probability.
+# machines|Machines and invariants|machines|Bring the two robots to a stop again and write down the state|Draw a Petri net for a crossing with two traffic lights > discretemath#transfer
+Why can no finite automaton check|2|explain|1=Reading once is thought to be the obstacle and not the memory.
+In a Petri net|1|recall|1=The order of two events is confused with a complete stop.
+A machine reads a binary number|1|calculate|The digit is added without doubling the old remainder.
+Two people each need a key|2|design|A longer wait is proposed, although it does not resolve the block.
+Six coins lie in a row|2|explain|Several failed trials are offered as a proof.
+What did the work completed by Matiyasevich|2|interpret|1=The absence of a procedure is confused with the existence of solutions.
+# bridge|From continuous to discrete and back|differences|Work through the sum of squares again with n = 5|Take one theorem of calculus and state its version for sequences > numerical#timesteps
+What is the difference|1|calculate|1=The rule for the base 2 is used for the base 3.
+Use falling powers|2|calculate|The upper end of the sum is used without adding one.
+The equation x|2|interpret|The step is thought to change only the accuracy.
+A cosine wave with 7 vibrations|2|apply|1=Half of the number of samples is given.
+Modulo 11 the powers|1|calculate|The remainder is given in place of the exponent.
+You solve a problem first with|2|judge|1=The direction of the bound is reversed.
+What does the Shapley|2|interpret|1=The average is confused with a single mean value.
+A bag holds 9 kg|2|apply|The best single thing is taken for part of the best collection.
+# codes|Finite fields and finite shapes|codes|Lose three values of the message again and calculate the parabola|Count the points of y² = x³ + 2x modulo 7 > discretemath#codes
+A message of 4 numbers|1|apply|1=The length of the message is given and not the number of losses.
+The heights P(0) = 3|3|calculate|Ordinary fractions are used in place of division modulo 7.
+Put the steps in order to find|2|apply|The value of ε is taken to be a small number.
+A grid polygon has 10|1|calculate|1=The 1 at the end of the formula is forgotten.
+A function gives heights|2|explain|1=The sum of the edges is confused with a mean of the corners.
+Which branch treats the question|1|judge|A question about arrangements is confused with one about fast methods.

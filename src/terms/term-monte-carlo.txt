@@ -1,0 +1,13 @@
+# idea|Let chance do the arithmetic
+How likely is it to win a certain game of solitaire? You could try to reason through all orders of the cards, but there are more of them than atoms on Earth. Or you play a thousand games and count your wins. Stanislaw Ulam had this thought in 1946 while recovering from an illness, and with John von Neumann he turned it into a tool for physics. Its name recalls the casino.
+A <strong>Monte Carlo method</strong> replaces a hard calculation with many random trials. It needs a model that says how chance behaves, a way to draw random cases and a count. It works for the spread of a disease, the risk of a bank or the path of light through fog.
+The answer is always approximate. To halve the error, you need four times as many trials.
+# example|A worked example
+Drop 1,000 random points on a square with a quarter circle inside it. About 785 land in the quarter circle. Four times 785 / 1,000 gives 3.14, an estimate of π.
+# try|Throw darts at a square
+Predict how many darts it takes to get π right to two decimal places.
+LAB
+Only the last 1,200 points are drawn.
+# check|A distinction to remember
+The error shrinks slowly. For one more correct digit you need about a hundred times as many cases. More cases do not help if the random model of the situation is wrong. For repeatable results, record the seed of the generator.
+? A model of a flood says that it never rains on two days in a row. You run ten million trials instead of ten thousand. Will the answer be right?|It will be precise and still wrong. More trials remove the error of chance and not the error in the model.

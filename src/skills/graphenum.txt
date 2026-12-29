@@ -1,0 +1,26 @@
+# labeled|Counting labeled graphs|labeled|Go through the table of choices for each pair again|Compare with a random choice of edges > randomgraphs#models
+How many simple graphs are there on 5|1|calculate|3=The pairs are counted as n instead of n(n − 1)/2.
+On 4 labeled vertices there are|1|calculate|Ordered and unordered pairs are confused.|Count the pairs first.
+Match each kind of object on n labeled|2|apply|Two opposite arrows are taken to be one edge.
+A labeled graph on n vertices is chosen|2|explain|1=More vertices are believed to make isolation more likely.
+There are 1, 1 and 4 connected|3|calculate|The other members of the component are not chosen.|Sort the graphs by the component of vertex 1.
+The number of labeled trees on 5|2|calculate|The number of unlabeled trees is given.
+# symmetry|Automorphisms and labelings|sameness|Name the vertices of the eleven shapes again|Find the symmetries of a famous graph > graphs#families
+A graph on 6 vertices has exactly 8|1|calculate|3=The two numbers are multiplied.
+Why is the number of unlabeled graphs|2|explain|1=Symmetry is believed to increase the number of labelings.
+For each graph on 4 vertices give|2|calculate|The number of automorphisms and the number of labelings are exchanged.
+Which statement about large finite graphs|2|recall|3=A statement about almost all graphs is taken as a statement about all.
+For large n, the number of unlabeled|2|calculate|The estimate is believed to be exact.
+Explain why the number of unlabeled|3|explain|Only the identity is mentioned, and nothing is said about the other permutations.
+# burnside|Orbit counting and Pólya’s theorem|burnside|Go through the five kinds of renamings again|Count molecules with a cycle index > graphenum#polya
+What does the orbit-counting theorem|1|recall|1=The size of the set is divided by the size of the group.
+In Pólya’s theorem with the weights|2|apply|1=The pairs of one cycle are chosen independently.
+Count the graphs on 3 vertices up|2|calculate|Cycles of vertices are used in place of cycles of pairs.
+A permutation of 6 vertices consists|3|calculate|Only the pairs inside the cycles are counted.|Pairs between cycles of lengths a and b form gcd(a, b) cycles.
+The symmetries of a square acting|2|calculate|The reflections are forgotten.
+# trees|Trees and catalogs|freetrees|Take a rooted tree apart at its root again|Use the word of a caterpillar for another family > graphenum#caterpillars
+How many non-isomorphic trees have 6|1|recall|2=Rooted trees are counted.
+There are 1, 1, 2 and 4 rooted|2|calculate|The order of the branches at the root is counted.
+A caterpillar on n ≥ 3 vertices|2|calculate|The number of words is halved without a correction for palindromes.|Count the words that read the same backward.
+Which trees are caterpillars, meaning|1|apply|A small largest degree is taken as the test.
+A program should list each graph|2|explain|2=Equal degree sequences are believed to imply isomorphism.

@@ -1,0 +1,13 @@
+# idea|Not a good conductor, but an obedient one
+Copper always conducts. Glass never does. Neither can be used to make a decision. Silicon stands between them, and what makes it valuable is that we can <em>tell</em> it what to do.
+In pure silicon each atom holds on to four neighbors with its outer electrons, and hardly any electron is free. Replace one atom in a million by phosphorus, which has one electron more. This extra electron finds no place in the bonds and can wander. Boron has one electron fewer and leaves a <em>hole</em>. A neighbor can jump into the hole, and so the hole itself moves on. Adding such atoms is called <em>doping</em>.
+Heat, light and electric fields change the number of free carriers as well. A material that can be steered in this way is a <strong>semiconductor</strong>. Transistors, solar cells and light-emitting diodes are made of it.
+# example|A worked example
+Replace one silicon atom in a million by phosphorus, which has one more outer electron. The spare electrons can move, and the material conducts far better. Boron has one fewer and leaves movable gaps called holes. Where the two kinds meet, current flows easily in one direction only.
+# try|Warm it up, add some atoms
+Copper conducts worse when hot. Predict what heat does to pure silicon.
+LAB
+For comparison, a cubic centimeter of silicon has about 5 × 10²² atoms.
+# check|A distinction to remember
+The name can mislead. The important property is control, and not a middling conductivity. Metals always have plenty of free electrons, so they cannot be switched in this way.
+? Why must a chip factory be so clean?|One foreign atom among millions changes how silicon conducts. Dirt is uncontrolled doping, and a grain of dust is larger than a whole transistor.

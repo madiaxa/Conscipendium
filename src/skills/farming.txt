@@ -1,0 +1,38 @@
+# origins|Domestication and early farming|growing|Follow the change of the wild ears again|Compare it with selection in nature > evolution#selection
+Why do sown cereals evolve ears|2|explain|2=Plants are believed to learn from the farmer.
+A farmer sows 150 kg of|2|calculate|1=The seed is not subtracted before and after.|Subtract the seed from both harvests first.
+A village has 120 ha and|2|calculate|2=The area that lies fallow is confused with the area that is gained.
+In the Norfolk rotation of wheat,|2|recall|1=Fire is believed to be the only way to control weeds.
+Did it change because people sowed|2|apply|Early farmers are believed to have bred cereals on purpose from the beginning.
+A village has 180 ha. Compare|1|calculate|In a three-field system, one third is believed to be cropped.
+# nitrogen|Nitrogen in soil and crops|legumes|Follow the nitrogen of a bean crop again|Follow it over sixty years on one field > farming#ledger
+Unfertilized wheat on one plot falls|2|explain|2=A steady yield is believed to need no further supply.
+Soybeans take 55% of their nitrogen|3|calculate|1=All nitrogen fixed from the air is believed to stay in the soil.
+What does a legume provide to|1|recall|1=The gift is confused with what the bacteria give in return.
+Wheat grain contains about 16 kg|1|calculate|The yield is divided by the nitrogen content.
+Does this leave the soil with|2|judge|Every legume is believed to enrich the soil, whatever is harvested.
+The table lists the nitrogen that|2|interpret|The plan with the largest input is chosen, without a look at the losses.
+All values are in kg of|1|calculate|The losses to water and air are left out.
+A clover crop contains 200 kg|2|calculate|All nitrogen in the plant is counted as a gain.
+A soil holds 6,000 kg of|1|calculate|The whole store is believed to be available to the crop.
+# rotation|Rotation, pests and diseases|rotation|Plan the four years again|Find out how a pest can defeat a rotation > farming#adapt
+Wheat after oats often yields more|2|explain|1=Every benefit of a rotation is believed to be nitrogen.
+In a rotation trial with abundant|3|interpret|3=A result that nitrogen cannot explain is taken for an error.
+Which sequence gives the best break|2|design|1=Two hosts of the same disease are placed one after the other.
+A beetle whose larvae eat only|3|interpret|1=The habit is expected to spread fastest where corn is most common.
+A farm grows wheat, corn, beans|1|judge|1=Several crops in one year are taken for a rotation.
+Match each crop with its family.|1|recall|Rapeseed is counted among the legumes because of its pods.
+Which effects of a rotation remain|2|judge|Fertilizer is believed to replace every effect of a rotation.
+A root disease survives 3 years|2|calculate|The third year is chosen, because the break is counted from the wheat year.
+A beetle pest overcomes the rotation|2|explain|The beetles are believed to have learned the farmer’s plan.
+Fields 1 and 2 are planned|3|design|A family of crops is repeated because the names of the crops differ.
+# inputs|Fertilizer, soil and money|factory-nitrogen|Find what limits the harvest again|Decide whether a rotation pays > farming#economics
+A crop needs 24 kg of|2|calculate|1=Only the nitrogen is considered.
+What does the Haber–Bosch process produce?|1|recall|1=Ammonia is confused with nitrate.
+A cover crop of rye is|2|explain|1=Every cover crop is believed to fix nitrogen.
+Continuous wheat earns $800 per hectare|2|calculate|2=The poorer bean year is left out of the average.
+Ammonia, NH₃, has 14 parts of|2|calculate|The mass of the ammonia is believed to equal the mass of its nitrogen.
+A crop needs 20 kg of|2|calculate|The average of the three possible yields is taken.
+Erosion removes 13 tonnes of soil|3|calculate|Tonnes per hectare are believed to say nothing about depth.
+A farmer grows only corn, because|3|judge|The crop with the highest income in one year is believed to be the best plan.
+Which measures reduce erosion on a|1|apply|Deep plowing is believed to protect the soil because it loosens it.

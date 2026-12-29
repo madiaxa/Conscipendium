@@ -1,0 +1,66 @@
+# economics|Costs and fleets|worth|Raise the number of flights for each stage again|Compare the cost of a machine with that of handwork > factory#cost
+Which part of a rocket|1|recall|1=The propellant is believed to be the main cost, as on a long car trip.
+Why must the cost of|2|explain|2=The cost of the propellant is believed to make the difference.
+Why does a ton kept|2|explain|2=The stage is believed to be carried by the air.
+An operator launches 73 times|2|calculate|1=The number of days is given in place of the number of stages.
+A company launches 60 times|2|calculate|A stage is believed to be needed for each flight.
+A rocket that is thrown|2|calculate|The prices of a single flight are compared without the payload.
+A stage costs $40 million|2|calculate|The cost of preparing the stage is counted only once.
+# falling|The way back to the landing place|impact|Predict the landing point without air again|Steer a capsule through the air > rocketry#entry
+A stage falls for 240|1|calculate|3=The error is believed to act twice.
+Why does a returning stage|2|explain|3=The landing place is believed to move.
+A stage slows to two|2|calculate|3=The square is used, as for pressure, and not the cube.
+A stage has strong fins|3|judge|1=Every miss is believed to come from too little power to steer.
+A first stage flies back|2|recall|The entry burn is placed after the fins have steered the fall.
+Match each word with its|1|recall|Guidance and control are taken for the same.
+A stage is at a|2|calculate|A faster stage is believed to stay in the air longer.
+Grid fins push with a|2|apply|Fins are believed to work equally well at every height.
+# touchdown|Landing burn and touchdown|light|Light the engine a little later again|Hold a lander above the Moon > moon#byhand
+What does a landing with|2|explain|1=More thrust is believed to make every landing easier.
+Why is a landing burn|2|explain|1=The limit is looked for in the heat and not in the control.
+What must a stage do|1|apply|1=The sideways motion is believed to stop by itself.
+What is the main gain|2|explain|2=The tower is believed to forgive a larger error.
+One engine slows the stage|2|calculate|The height is believed to grow in proportion to the speed.
+A stage falls at 180|3|calculate|The full push is used for the slowing.
+A stage of 28,000 kg|2|calculate|The speed is not squared.
+A stage weighs 96,000 N and sinks on parachutes, whose area|2|calculate|Half the speed is thought to need twice the area.
+# wear|Wear and inspection|wear|Count the starts of the engine again|Add up the damage of repeated loads > joining#service
+What usually limits the life|2|explain|1=Metal is believed to age like food, by the calendar.
+Match each part of a|2|recall|Every part is believed to wear with the hours of flight.
+In tests an engine part|2|calculate|The tested life is used up fully, or each flight is counted as one start.
+An operator wants to stop|3|judge|A successful flight is taken for proof that nothing has worn.
+# footprint|Traces in air and orbit|sky|Follow the soot into the stratosphere again|Compare the effect with that of an airliner > climate#forcing
+Why does soot from a|2|explain|1=The difference is looked for in the material and not in the place.
+Why is a dead satellite|1|explain|2=The speed is believed to make the difference.
+A piece of metal of|1|calculate|Something so small is believed to be harmless.
+Which measures keep an orbit|2|judge|Small pieces are believed to be less dangerous than one large object.
+How long does the exhaust|2|recall|Exhaust is believed to fall faster from a greater height.
+# fuels|Fuels and energy carriers|carrier|Compare the tanks for the same energy again|Follow the electricity from the power station > power#delivery
+Hydrogen holds almost three times|2|explain|The energy for each kilogram is confused with that for each liter.
+Why can fuel from a|2|explain|2=The fault is looked for in the engine and not on the land.
+What decides most whether an|2|judge|3=The speed of the airplane is believed to matter more than the source.
+For each kilogram, does it|1|recall|A fuel without carbon is believed to hold more energy in every case.
+A jet fuel is made|2|interpret|The word that names the material is chosen and not the word that names the time.
+Each kilogram of jet fuel|2|calculate|The energy is multiplied by the efficiency instead of being divided.
+Compare a tank of jet|2|calculate|The lighter fuel is believed to need the smaller tank.
+A town wants to make|3|judge|One technology is believed to be the best for every distance.
+Of 100 kWh of electricity, about 65 kWh reach the thrust by|2|calculate|The efficiency is judged without counting the losses on the way into the tank.
+# engines|New engines|push|Change the exhaust speed at the same push again|Compare the engines with a propeller > flight#engine
+Two engines give the same|2|calculate|2=A faster jet is believed to need less power, because it uses less propellant.
+Why does a ramjet stop|2|explain|1=The end of the ramjet is explained by missing oxygen.
+What moves around the ring|1|recall|2=Something solid is believed to turn, as in a turbine.
+Why does a nuclear thermal|2|explain|1=The hydrogen is believed to burn.
+How can a solar sail|3|explain|2=The Sun is believed to pull the ship in as soon as the light no longer pushes.
+Why does an air taxi|2|explain|3=Rotors are believed to lift by their speed of turning alone.
+Air at 220 K stopped|2|calculate|The Mach number is not squared.
+What does each engine throw|1|recall|Every engine is believed to throw something out.
+An electric engine pushes with|2|calculate|The factor one half is left out, which gives 6 kW.
+A perfect mirror near the|2|calculate|Such a small force is believed to have no effect worth counting.
+# turning|Turning in air and space|turn-fast|Fly the turn at different speeds again|Turn a rocket that has no fins > rocketry#steer
+What is special about the|2|recall|1=The word corner is taken for a limit of distance.
+When is thrust vectoring most|2|apply|3=Thrust vectoring is believed to help most at high speed.
+Why must reaction wheels be|2|explain|1=Wheels are believed to use up something.
+An unstable airplane is held|2|judge|A more unstable airplane is believed to be easier, because it reacts faster.
+Does it change where a|1|interpret|Turning the nose is believed to turn the path.
+A spacecraft with a moment|2|calculate|The two rates of turning are believed to be equal.
+An airplane flies a level|3|calculate|The load factor is used as the sideways pull without subtracting the part that carries the weight.

@@ -1,0 +1,123 @@
+# meaning|What a fractal is|meaning|Count the copies in an enlarged triangle again|Compare two definitions on one difficult example
+You double every length of the Sierpiński|1|calculate|2=The scaling of a filled triangle is used.
+Why is a straight line not called|2|explain|1=Self-similarity alone is believed to define a fractal.
+Which kind of self-similarity does a coast|1|recall|1=A likeness on average is confused with exact copies.
+What was the weakness of Mandelbrot|2|judge|2=The definition is believed to be about nature and not about dimensions.
+Match each kind of self-similarity|1|recall|The small copies in the Mandelbrot set are believed to be exact.
+What was remarkable about the curve|1|recall|1=A missing slope is believed to need gaps in the curve.
+A computer adds eight waves|2|interpret|1=The finite sum is believed to have the properties of the endless one.
+Why were pictures of Julia sets rare|1|recall|1=The pictures and the theory are believed to have the same age.
+Put these events in the order|1|recall|Fractal shapes are believed to be younger than computers.
+Match each rule with the shape|1|recall|The number of removed parts is not compared with the shape.
+A square is cut into nine|2|calculate|Each round is believed to remove the same area.
+Someone says that a shape is|2|judge|Exact self-similarity is believed to be the definition of a fractal.
+# dimension|Calculate a dimension|similarity|Solve the equation for equal copies again|Find the dimension of a shape with copies of three sizes
+A shape consists of 4 copies of itself|1|calculate|The number of copies is given as the dimension.
+Order these shapes from the lowest|2|interpret|A shape with a longer construction is believed to have a higher dimension.
+You cover a shape with boxes. Halving|1|calculate|The factor for the count is entered in place of the factor for the size.
+A shape of dimension 2 is covered|1|calculate|The count is believed to grow like the factor of the length, by 3.
+In each step of the Koch curve every|1|calculate|The three old parts and not the four new ones are counted.
+The first step of a carpet cuts|1|design|The middle parts of the sides are kept as well, as in the carpet.
+Calculate the dimension from the number|1|calculate|The logarithms of the copies and of the scale are exchanged.
+A set on a line consists|3|calculate|The mean of the two scales, 3/8, is used for both copies.|(1/4)ˢ is the square of (1/2)ˢ.
+Boxes with side 1/10 cover a|2|calculate|The two factors are divided, which gives 2.
+A snowflake curve starts with a|2|calculate|The area is believed to grow without limit because the edge does.
+A square is replaced by four smaller|3|design|Four copies are believed to give dimension 2 at every scale.
+# rules|Shapes from rules|gallery|Follow a text rule for two rounds again|Write the rules for a plant with two kinds of branches
+The Menger sponge keeps 20 of 27|2|interpret|1=The surface is believed to shrink with the volume.
+The dragon and the Lévy C curve|2|judge|1=Equal dimension is believed to mean the same shape.
+What must a continuous curve that fills|3|explain|1=A curve in a square is believed to have a finite length.
+The Hilbert curve consists of|1|calculate|A curve is believed to have the dimension 1 in every case.
+What does a pair of brackets|1|recall|1=Brackets are read as a loop, as in some programs.
+A model with a simple rule draws|2|judge|1=A successful picture is believed to prove the mechanism.
+The rule F → F+F−−F+F|1|calculate|The number of letters is multiplied by 4 only in the first round.
+The rules A → AB and|2|calculate|The new letters of a round are replaced again in the same round.
+The two maps x ↦ x/3|2|calculate|The distance is believed to shrink by the same amount in each round.
+A set of maps each shrink|2|explain|The final picture is believed to contain traces of the first one.
+# proof|Hausdorff dimension|measure|Compare two kinds of cover again|Prove the lower bound for another Cantor set
+How does Hausdorff dimension differ|2|recall|1=The form of the pieces is believed to matter and not their sizes.
+The fractions between 0 and 1 have box|2|judge|1=The box dimension is believed to decide the Hausdorff dimension.
+The set consists of 0 and|3|calculate|Every set that can be listed is believed to have box dimension 0.
+Show that the Hausdorff dimension of|3|explain|One good cover is believed to prove the lower bound too.
+Which statements hold for every bounded|2|judge|The box dimension is believed to be another name for the Hausdorff dimension.
+# chance|Chance and growth|chance|Follow the distance of a random walker again|Estimate the dimension of a cluster from two circles
+A random walker is typically 10 squares|2|calculate|1=The distance is believed to grow like the number of steps.
+In midpoint displacement, what does|2|interpret|1=The roughness exponent is believed to be large for rough curves.
+A ridge should have the dimension 1.3|1|calculate|H is believed to be the part of the dimension after the point.
+Why do the gaps in a cluster grown|2|explain|1=A force is believed to be necessary to keep the gaps open.
+What is special about percolation|2|recall|2=The critical point is believed to mean that all sizes are alike.
+A cluster has dimension 1.7|2|calculate|The number is believed to double with the radius.
+A cluster has 500 particles within|2|calculate|The ratio of the counts is divided by the ratio of the radii.
+A square is cut into 4|3|calculate|The dimension is taken to be 3/4 of 2.
+# julia|Repeated formulas and Julia sets|julia|Calculate the first steps of an orbit again|Find the repelling cycles of one Julia set
+Start at z = 0 and repeat|1|calculate|A negative value of c is believed to lead to an escape.
+Which quantity changes from pixel|1|recall|The two pictures are believed to change the same quantity.
+A picture program stops as soon|2|explain|1=The limit is believed to come from the computer.
+Two starting points lie extremely close|2|interpret|1=The two sets are exchanged.
+For z ↦ z², what is the Fatou set|2|apply|1=The Julia set is given.
+How does the filled Julia set differ|1|recall|1=The filled set is believed to contain the outside.
+The orbit of zero escapes for some value|2|apply|1=The set is believed to stay in one piece for every c.
+What does Sullivan’s theorem|3|recall|3=The theorem on cycles of components is confused with a statement on their form.
+Which statements describe the Julia set|1|recall|Stability is believed to belong to the Julia set.
+For z² + c, one step multiplies|2|calculate|A point that stays in place is believed to attract its neighbors.
+For z² with c = 0, choose|1|interpret|Any distance below 1 is believed to belong to the Julia set.
+Repeat z ↦ z² + i|2|calculate|The square of −1 + i is taken term by term, which gives 1 − 1.
+The map z ↦ z² −|2|calculate|The value of the point is given for the factor 2z.
+Prove that the Julia set of|2|explain|The circle is believed to be calm because its points stay on it.
+# mandelbrot|The Mandelbrot set|mandelbrot|Test three values of c by hand again|Describe the values of c with an attracting cycle of three points
+What does one point of the Mandelbrot|1|recall|1=The set of parameters is confused with a filled Julia set.
+What did Douady and Hubbard prove|2|recall|1=The gaps in coarse pictures are believed to be real.
+The boundary of the Mandelbrot set has|2|recall|2=The area of the set is confused with the dimension of its boundary.
+For which marked value of c does zero|2|interpret|The heart-shaped body, where the orbit settles at one point, is chosen.
+Match each value of c with the fate|1|calculate|A bounded orbit is believed to settle at one point.
+Which statements about the Mandelbrot set are|2|recall|Local connectivity is believed to be proved together with connectivity.
+For which real values of c|2|judge|The set is believed to be symmetric about zero.|Calculate four or five values.
+For c = 1/4 the equation|3|calculate|c is calculated as z + z².
+Two pictures use the same formula|2|explain|The Mandelbrot set is believed to be one of the Julia sets.
+# newton|Newton’s method|newton|Calculate one Newton step again|Find a cycle of Newton’s method for another polynomial
+What do the three colors in the picture|1|interpret|2=The color is read as speed or escape and not as a destination.
+What is true at every border point|3|recall|1=Borders are believed to separate two countries, as on a map.
+For z³ − 2z + 2, a start at 0|2|apply|1=The method is believed to arrive from every start.
+Solve x² − 9 = 0 with Newton|1|calculate|The function value is not divided by the slope.
+Color a Newton fractal. Put the steps|1|apply|The pixel is believed to be the value of the function.
+Newton’s method for x³ − 2x|2|calculate|The sign of the slope at 0 is lost, which gives −1.
+Newton’s method is applied to x²|3|explain|The method is believed to find some solution after enough steps.
+# attractors|Chaos and attractors|attractors|Find the resting value of the logistic map again|Follow the doubling of cycles as r grows
+What makes an attractor|1|recall|3=Strange is read in its everyday meaning and not as a word for the shape.
+Where does the window of three|3|recall|3=The window is looked for near the main body.
+In the logistic map with r = 2, the value|1|calculate|The factor 1 − x is left out.
+A pond follows the rule that next year|2|design|The factor r is believed to be the value that returns.
+The map x ↦ r x|2|calculate|A resting value is believed to attract its neighbors in every case.
+In a chaotic system a small|2|calculate|The difference is believed to grow by the same amount in each step, to 0.01.
+The Hénon map shrinks every area|2|calculate|A stretched figure is believed to grow in area.
+# measurepic|Measure pictures and patterns|estimate|Read a slope from two box counts again|Test a box counter on a shape with a known dimension
+You estimate the dimension of a coast|2|judge|One count is believed to give a dimension.
+A carpet stops after two cuts|2|interpret|The two ways of counting are believed to give the same number.
+Why does a box-counting program need|1|explain|2=Test patterns are believed to improve the measured picture.
+A cluster has 40 dots within|1|calculate|1=The factor of the counts is given as the dimension.
+Which method answers which question|2|recall|All methods are believed to measure a dimension.
+Two patterns have the same dimension|1|recall|1=The number of copies is believed to describe the gaps.
+A gliding box finds 0, 0, 0 and 8|2|calculate|3=The mean of the squares is divided by the mean and not by its square.
+A gliding box finds 1, 3, 1 and 3|1|calculate|The square of the mean is confused with the mean of the squares.
+Every pattern keeps five of nine|2|design|A block of neighbors is believed to be the most even pattern.
+A photograph is covered with boxes|3|interpret|The largest count is believed to be the most reliable.
+A gliding box finds 0, 4,|2|calculate|An even pattern is believed to have the lacunarity 0.
+# records|Weights and records|multifractal|Read a slope of 0.5 again|Calculate a spectrum for three weights
+What does the generalized dimension at q|2|recall|1=The value q = 0 is believed to pick out the fullest box.
+The curve of generalized dimensions is flat|2|interpret|1=A flat curve is believed to mean the absence of a fractal.
+DFA gives α = 0.5|1|interpret|3=A slope of 0.5 is believed to mean alternating values.
+Why does DFA fit a line|2|explain|1=The windows are believed to be there to save work.
+Which slope belongs to a record without|1|interpret|The smallest slope is believed to mean no memory.
+Put the steps of detrended fluctuation|2|recall|The lines are fitted before the values are added up.
+In every step a segment is|3|calculate|The weights are added without squares, which gives 0.
+In windows of 16 values the|2|calculate|The distances are divided and no logarithm is taken.
+# evidence|Judge a claim about fractals|evidence|Count the decades of a graph again|Plan a test of a claim about a power law
+A graph with two logarithmic axes|2|judge|1=A straight line over a short range is believed to be a proof.
+A paper reports the dimension of a crack|2|judge|Many digits are believed to show care.
+What did experiments with the triangular|2|interpret|1=Every striking shape is believed to have a use.
+What did the new analysis of albatross|1|recall|1=A hypothesis is believed to hold for all animals or for none.
+Does the statement describe an observation|1|judge|An explanation is taken for a measured fact.
+What supports the idea that scaling|2|judge|1=A resemblance is believed to show an intention.
+When does Z-order in memory help|2|apply|1=The order is believed to be useful for reading single rows.
+Z-order mixes the binary digits of|2|calculate|The digits of the two numbers are written one after the other and not mixed.
+A report says: “The crack has|3|judge|A good fit in one range is believed to prove a law.

@@ -1,0 +1,77 @@
+# evidence|Evidence about language|data|Compare what a corpus shows with what a grammar claims again|Test a claim about meaning on a new sentence > semantics#structure
+What is a corpus?|1|recall|1=The language of one ideal speaker is taken for a collection of evidence.
+What does a descriptive grammar do?|1|explain|1=Description is confused with advice about correct speech.
+Match each level of study with|1|apply|Phonetics and phonology are exchanged, because both deal with sounds.
+Why do linguists treat signed languages|2|explain|1=Signs are believed to be pictures of their meaning.
+A corpus of 2.5 million words|1|calculate|The raw count is compared without regard to the size of the corpus.
+A corpus of 10 million words|3|judge|Absence from a sample is taken for proof of impossibility.
+# acoustics|Acoustics of speech|vowels|Move the tongue on the vowel chart again and watch both formants|Separate speech sounds in a spectrogram > neural#speech-numbers
+A voice vibrates 125 times a|1|calculate|1=The frequency is copied and called a duration.
+What helps to tell vowels apart|2|recall|1=Loudness is believed to carry the identity of a vowel.
+A speaker keeps the tongue at|2|interpret|1=The first and the second formant are exchanged.
+A uniform tube that is closed|3|calculate|All whole multiples are used, as for a string, which gives 1000 Hz.
+A uniform tube closed at one|2|calculate|The wavelength is taken to be twice the length, as in a tube that is open at both ends.
+The chart places vowels by their|2|interpret|The front and the back of the mouth are exchanged.
+# consonants|Consonants|consonants|Combine voicing, place and manner again|Find the features that a sound change removes > etymology#sounds
+Which feature separates [b] from [m]?|1|interpret|1=Voicing is chosen, although both sounds are voiced.
+Which set of sounds is a|2|apply|1=A set is chosen by its letters and not by a shared property.
+Match each sound with its description.|2|apply|Place and manner are matched without attention to voicing.
+Turn on the three properties that|1|apply|[d] is confused with [t], which differs only in voicing.
+# phonology|Phonemes and allophones|phonemes|Check the neighbors of each sound again|Order the rules that link a stored form with speech > language#rules
+Two words differ by one sound|1|explain|1=A difference of sound is taken for a difference of sentence structure.
+Two similar sounds never occur in|2|explain|1=Every audible difference is counted as a separate phoneme.
+The words *pat* and *bat* differ|1|recall|The term is confused with a homophone, which sounds the same.
+In this language [t] and [d]|1|interpret|The symbol between slashes is chosen and not the sound that is spoken.
+# rules|Rules and constraints|rules|Apply the rules in the other order and compare the results|Predict the winner when two constraints change places > language#constraints
+A language devoices final stops and|2|apply|1=Devoicing is applied first, when the b is not yet final.
+English *panic* and *-ed* combine to|2|apply|The boundary mark is erased before the rule that needs it.
+In optimality theory, how is the|2|explain|1=Violations are added as if all constraints had the same weight.
+The English plural ending is stored|2|apply|Rule 2 is applied to *bus* although a vowel now stands between the two sounds.
+The constraints are ranked from left|2|interpret|The candidate that changes nothing is believed to win automatically.
+# change|Language change and families|change|Compare the sound correspondences of the two word lists again|Reconstruct an ancestor from its descendants > etymology#reconstruction
+What is the best evidence that|2|judge|1=Any similarity between two words is counted as evidence of a common origin.
+What do the word pairs show?|2|interpret|Nearly identical words are taken for the oldest relatives.
+Match each Latin word with its|2|apply|Words are matched by meaning alone, and the regular change of the first sound goes unnoticed.
+Four languages come from one ancestor.|3|judge|Features that were kept from the ancestor are counted as evidence for a branch.
+# morphology|Structure of words|words|Build the two trees of the ambiguous word again|Find words whose parts were misread by speakers > etymology#boundaries
+In the regular plural cats, what|1|interpret|1=An ending is believed to change the part of speech.
+Which grouping of “unlockable” describes a|2|interpret|1=The two groupings of the word are exchanged.
+Build the word *unlockable* so that|2|apply|The prefix is attached first, as in the other reading.
+What is a suffix?|1|recall|1=Prefix and suffix are exchanged.
+Does the piece make a new|2|apply|Every added piece is believed to make a new word.
+Match each method of building words|2|apply|Infixation is confused with prefixation.
+Choose the word in which *un-*|1|interpret|Every *un-* is read as “not.”
+In an invented language *nakata* means|1|apply|The words are treated as wholes and not compared part by part.
+# productivity|Productive patterns|productivity|Compare the suffixes by their rare words again|Judge how surprising a new word is > inference#information
+Why do words that occur once|3|explain|1=Rarity is explained by length and not by recent formation.
+A suffix occurs 10,000 times in|1|calculate|The two numbers are divided the wrong way round.
+Baayen’s measure of productivity divides the|2|calculate|Only the words that occur once are compared, which gives 2.
+Can speakers of present English use|2|judge|An ending in frequent words is believed to be productive.
+# automata|Finite automata|automata|Trace the states of the machine again|Compile a pattern into a machine > compiler#loop
+What must a deterministic automaton remember|2|design|1=The machine is believed to need a count and not only odd or even.
+What makes an automaton deterministic?|1|recall|1=Deterministic is taken to mean that there is only one state.
+A pattern allows an optional prefix,|2|calculate|“Optional” is not counted as a choice of its own.
+This machine starts at state 0|1|interpret|The states are followed in numerical order and not along the arrows.
+What can a nondeterministic finite automaton|2|explain|1=Guessing is believed to add recognizing power, and not only convenience.
+How many states does the smallest|3|design|1=The start is not counted as a state that must be told apart.
+A nondeterministic automaton with 5 states|1|calculate|The number of states is doubled and not used as an exponent.
+This machine may choose between two|2|interpret|The first possible arrow is followed, and the input seems to be rejected.
+# transducers|Transducers and weights|transduction|Add the paths that give the same output again|Find the best path through a hidden sequence > inference#sequences
+A weighted transducer has two paths|2|calculate|1=The single best path is taken for the best output.
+A path in a weighted automaton|1|calculate|1=The probabilities are added along the path.
+What does a transducer do that|1|explain|3=A starting state is believed to belong to one kind of machine only.
+The cost of an arc is|2|calculate|The costs are multiplied, although logarithms turn products into sums.
+Inserting, deleting or replacing one letter|2|calculate|A replacement is counted as a deletion and an insertion.
+# writing|Writing systems and tokens|writing|Sort the writing systems by what a sign stands for again|Cut a word into units that a model can use > neural#attention
+What does a sign in an|1|recall|3=The word abjad is taken for another word for alphabet.
+“Maps and maps” is changed to|1|calculate|1=Tokens are counted where types are asked for.
+Why can a character on the|2|explain|2=Every visible character is believed to be one stored unit.
+Sort the scripts by what a|2|apply|Every script with signs for syllables is put into one class.
+In lower case, *the cat saw|1|calculate|Repeated words are counted as new types.
+Byte-pair encoding starts with single letters|2|apply|Whole words are merged because *hug* is the most frequent word.
+# limits|Limits of finite memory|limits|Ask what a machine must remember halfway through the string|Compare the levels of the Chomsky hierarchy > semantics#hierarchy
+Which pattern requires unbounded counting beyond|2|interpret|3=Any rule about neighbors seems to need unlimited memory.
+Why can a finite automaton not|2|explain|1=The limit is looked for in the symbols and not in the memory.
+Which kind of memory lets a|1|recall|2=A counter with a fixed end is believed to be enough for any depth.
+Can a finite automaton recognize the|2|apply|A pattern with infinitely many strings is believed to need infinite memory.
+Prove that no finite automaton accepts|3|explain|The proof tries a few machines, although it has to rule out every one.

@@ -1,0 +1,11 @@
+# idea|What a round trip leaves behind
+Stand at the North Pole and hold a stick straight ahead of you. Walk down to the equator, then a quarter of the way around the Earth, and back to the pole. Never turn the stick relative to the ground, not even when you change direction. When you are back, the stick points 90° away from where it began. You never turned it. The curved surface did.
+Something similar happens to a quantum state. Its wave has a <em>phase</em>, which says where in its cycle it is. Change the conditions slowly, for example the direction of a magnetic field, and bring them back. The state is the old one, but its phase has shifted. Part of the shift comes from the time that has passed. The rest depends only on the path. This rest is the <strong>Berry phase</strong>, named after Michael Berry, who described it in general form in 1984.
+# example|A worked example
+Let the spin of an electron follow a magnetic field whose direction goes once around a cone. The Berry phase is half of the solid angle, the piece of the sphere inside the path. If the field runs along the equator, the path encloses half of the sphere, a solid angle of 360° in the same units in which the whole sphere has 720°. The phase is 180°, and the wave returns upside down.
+# try|Widen the cone
+Predict the phase for a narrow cone, for the equator and for a cone that is opened all the way.
+LAB
+# check|A distinction to remember
+The Berry phase cannot be seen in one state alone, because a phase has no meaning without a comparison. Experiments split a beam, send one part along the path and let both meet again.
+? Two teams guide a spin around the same cone, and one of them takes three times as long. Which part of the phase differs?|Only the part that comes from the passing of time. The Berry phase is the same for both, as long as both move slowly enough.

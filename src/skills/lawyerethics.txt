@@ -1,0 +1,37 @@
+# client|Clients and their decisions|relationship|List the decisions that belong to a client|Separate discipline from malpractice in two cases of your own > lawyerethics#relationship
+A civil defendant offers 40,000 dollars to settle. The plaintiff’s lawyer thinks the offer is insulting and wants to go to trial. What must the lawyer do?|2|apply|1=Settlement is treated as a matter of strategy.
+A stranger at a dinner asks a lawyer about a claim, receives a confident answer and relies on it. No fee is mentioned. Why might a court find that the stranger was a client?|2|apply|1=Any talk with a lawyer is believed to make somebody a client.
+Sort each case by what the national rules say about leaving a client.|2|interpret|Permission to withdraw is confused with a duty to withdraw.
+In a criminal case the decision whether to testify belongs to the [[client;accused;defendant]].|1|recall|Decisions during a trial are all believed to belong to the lawyer.
+# secret|Secrets and their limits|confidentiality|Compare the three protections in the table again|Test a danger without a crime in both systems > lawyerethics#confidentiality
+A lawyer finds in a public newspaper archive that a client was once bankrupt. The fact matters to the case. May the lawyer mention it to a friend?|2|interpret|3=The privilege is taken for the whole duty of confidentiality.
+A client used a lawyer’s documents in a fraud that will soon cost investors millions. No one will be physically hurt. The client refuses to stop. What may the lawyer reveal?|2|apply|2=The national exception for financial injury is believed to exist everywhere.
+Sort each item by whether the attorney-client privilege can cover it.|2|recall|Telling a fact to a lawyer is believed to make the fact secret.
+A company’s lawyer interviews a driver about an accident. Later the company decides to give the notes to the police. The driver objects. Who controls the privilege?|2|judge|1=Everyone who speaks to the lawyer is believed to be a client.
+# loyalty|Loyalty and consent|conflicts|Walk through the four steps for consent|Compare a screened lawyer in both systems > lawyerethics#conflicts
+A lawyer represents a bank in a tax matter. A new client asks the lawyer to sue the same bank over an unrelated fall on its stairs. Is there a conflict under the Model Rules?|2|apply|1=Unrelated matters are believed to be safe for current as well as former clients.
+Which conflict cannot be solved by consent?|2|judge|1=Informed consent is believed to solve every conflict.
+Put the steps for accepting work in spite of a conflict in a sensible order.|2|apply|A signature is believed to replace the lawyer’s own judgment.
+A lawyer played a leading part for a tenant in a lawsuit. She then joins the firm that represents the landlord in the same lawsuit, and she is screened at once. The tenant refuses consent. May the new firm continue?|3|apply|2=Screening is believed to have the same effect everywhere.
+# feesmoney|Fees and trust accounts|money|Work the 90,000-dollar settlement in both orders again|Set up a trust account problem with four clients > lawyerethics#money
+A case settles for 60,000 dollars. Costs are 6,000. The contract gives the lawyer one third of what remains after costs. How many dollars does the client receive? [[#36000]]|2|calculate|The fee is taken from the whole settlement in spite of the contract.
+A trust account holds 20,000 dollars that belong to other clients. A new client’s check for 9,000 is deposited, and the lawyer at once pays that client 7,000. The check bounces. How many dollars of the other clients’ money are missing? [[#7000]]|2|calculate|The deposited check is counted as money before the bank has collected it.
+A lawyer and a client disagree about 5,000 dollars of a settlement held in trust. Everything else is agreed. What should happen to the 5,000?|2|apply|1=The lawyer’s claim is believed to be stronger because the lawyer holds the money.
+For which work is a contingent fee forbidden under the Model Rules?|1|recall|Contingent fees are believed to be limited to injury cases.
+# candor|Truth in court|court|Say what changes when the lawyer only suspects a lie|Argue a perjury problem under both sets of rules > lawyerethics#court
+A client’s sworn testimony turns out to be false. The client refuses to correct it, and withdrawing would not undo the harm. The national rules require disclosure to the court. What does California require?|3|judge|2=Keeping the secret is believed to mean doing nothing.
+A lawyer finds a recent decision of the state’s highest court that defeats the argument. The other side has not mentioned it. What must the lawyer do?|2|apply|1=The duty to disclose law is confused with the freedom to keep back harmful facts.
+Sort each payment to a witness by whether the national rules allow it.|2|interpret|Every payment to a witness is believed to be bribery.
+The opposing party, who has a lawyer, telephones and wants to discuss settlement alone. The lawyer who answers should|1|apply|1=The party’s own invitation is believed to be consent.
+# reach|Reaching clients lawfully|public|Sort five ways of reaching a client|Compare the national and the California words on live contact > lawyerethics#public
+After a train crash a lawyer wants new clients for profit. Which step breaks the national rule?|2|judge|1=A letter to an injured person is believed to be as bad as a call.
+Which people may a lawyer approach live for paid work under the national rules?|2|apply|The rule is believed to forbid all personal contact.
+A law graduate has passed the bar exam but has not yet been sworn in. A neighbor asks the graduate to draft a will for pay. What is the best answer?|2|apply|1=Passing the exam is believed to be the same as admission.
+# watch|Misconduct and reporting|profession|Decide which of four faults must be reported|Explain the limits of a junior lawyer’s defense > lawyerethics#profession
+A lawyer learns the following facts about a colleague at another firm, none of them from a client. Which must be reported under the national rules?|2|judge|1=Every breach of a rule is believed to need a report.
+A partner orders a junior lawyer to shred a contract that the other side has asked to see. The junior does it. Who has broken the rules?|2|apply|1=An order from a supervisor is believed to excuse a clear violation.
+A judge who discusses a pending case with only one side takes part in an [[ex parte]] communication.|1|explain|Private talks with a judge are believed to be harmless if they are honest.
+# differ|National and California answers|compare|Cover one column of the table and fill it in|Choose the difference that matters in a new set of facts > lawyerethics#compare
+Match each subject with California’s special answer.|2|interpret|California’s rules are believed to be stricter in every respect.
+A lawyer in California represents a business. The owner says that he used a contract the lawyer drafted to cheat lenders, that he will do it again next week and that nobody will be hurt physically. In five or six sentences, compare what the lawyer may reveal under the Model Rules and in California, and say what the lawyer should do.|2|design|A duty of secrecy is believed to allow continued help.
+The national ethics exam, the MPRE, is taken in a state whose own rule differs. Which answer earns the mark?|1|recall|1=A national exam is believed to follow local rules.

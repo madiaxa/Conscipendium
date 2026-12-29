@@ -1,0 +1,334 @@
+/* The page Lesson Paths. Only paths.html loads this file. paths.py writes the lists and paths.js filters them and draws one path at a time. */
+@font-face{font-family:"Young Serif";src:url("fonts/youngserif.woff2") format("woff2");font-display:swap}
+.paths{--field:#ad3225;--deep:#7d2016;--cream:#fff3dc;--sun:#ffcf5c;--night:#111735;--side:max(5vw,calc(50vw - 670px))}
+body[data-palette=sea] .paths{--field:#075e96;--deep:#053f66}
+body[data-palette=forest] .paths{--field:#126449;--deep:#0a4130}
+body[data-palette=plum] .paths{--field:#7a327b;--deep:#522053}
+body[data-palette=sand] .paths{--field:#864115;--deep:#5a2a0c}
+body.dark .paths{--field:#8f281d;--deep:#5e170f}
+body.dark[data-palette=sea] .paths{--field:#064a77;--deep:#04304e}
+body.dark[data-palette=forest] .paths{--field:#0e4f3a;--deep:#083226}
+body.dark[data-palette=plum] .paths{--field:#612862;--deep:#3e1840}
+body.dark[data-palette=sand] .paths{--field:#6b3411;--deep:#442009}
+body.extra-contrast[data-palette] .paths{--field:#000;--deep:#000;--night:#000;--cream:#fff}
+body[data-page=paths]{overflow-x:clip}
+body[data-page=paths]:not([data-font]),body[data-page=paths][data-font=Original]{--serif:"Young Serif",Georgia,serif}
+main.paths{padding-top:0;width:90%;margin-inline:auto}
+:is(.surface,.viewHead){margin-inline:calc(50% - 50vw);padding-inline:var(--side)}
+:is(.surface,.viewHead) :focus-visible{outline-color:var(--sun)}
+
+/* Above the ground */
+.surface{position:relative;isolation:isolate;overflow:clip;color:var(--cream);background:linear-gradient(var(--deep),var(--field));padding-block:1.6rem clamp(3rem,4.4vw,4rem)}
+.surface .libraryTabs{border-color:#fff3dc55;margin-bottom:clamp(1.8rem,3.6vw,3rem)}
+.surface .libraryTabs a{color:var(--cream)}
+.surface .libraryTabs a:is(:hover,[aria-current]){color:var(--sun)}
+.surface .libraryTabs [aria-current]{box-shadow:0 2px var(--sun)}
+.surface h1{font:400 min(clamp(2.7rem,5.6vw,4.7rem),10.6vw)/1.02 var(--serif);letter-spacing:-.03em;color:var(--cream);margin:0 0 1.2rem;max-width:11em}
+.surface h1 small{display:block;font:600 1.1rem/1.4 var(--sans);letter-spacing:0;margin-bottom:.8rem}
+.surface h1 em{font-style:normal;color:var(--sun)}
+.surface .dek{font:400 clamp(1.08rem,1.5vw,1.24rem)/1.55 var(--sans);max-width:34em}
+.surface .dek a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
+.surface .dek a:hover{color:var(--sun)}
+/* The petals of the logo rise as a sun behind the horizon. */
+.surface .bloom{position:absolute;z-index:-1;width:min(62vw,47rem);aspect-ratio:1;right:max(-4vw,-4rem);bottom:0;translate:0 46%;fill:var(--cream)}
+.bloom .outer{fill-opacity:.075}.bloom .inner{fill:var(--sun);fill-opacity:.15}.bloom .line{fill-opacity:.13;stroke:var(--cream);stroke-width:1}.bloom circle{fill:var(--sun)}
+.surface:after{content:"";position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-4rem;height:7rem;border-radius:50%;background:var(--field)}
+.largeText .bloom{opacity:.35}
+.pathNow{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;align-items:center;width:fit-content;margin-top:1.6rem;padding:.8rem 1.2rem;border:2px solid var(--sun);border-radius:14px;background:var(--deep);font:400 1rem/1.5 var(--sans)}
+.pathNow[hidden]{display:none}
+.pathNow div{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.pathNow a{color:var(--sun);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Three ways to choose */
+.pathModes{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem;font:600 1rem/1.3 var(--sans);scroll-margin-top:calc(var(--header) + 1rem)}
+.pathModes[hidden]{display:none}
+.pathModes a{display:flex;align-items:center;min-height:46px;padding:.5rem 1.2rem;border:1px solid #fff3dc99;border-radius:2rem;color:var(--cream)}
+.pathModes a:hover{border-color:var(--sun);color:var(--sun)}
+.pathModes [aria-current]{background:var(--cream);border-color:var(--cream);color:#5a1a10}
+.pathModes [aria-current]:hover{color:#5a1a10}
+.pathModes b{margin-left:.5em;font-variant-numeric:tabular-nums}
+.pathModes b:empty{display:none}
+/* With one path open, the poster shrinks to its links. */
+.onePath .surface{padding-block:1.6rem 1.1rem}
+.onePath .surface .libraryTabs{margin-bottom:0}
+.onePath .surface :is(h1,.dek,.pathNow,.pathModes,.bloom){display:none}
+.onePath .surface:after{display:none}
+
+/* Browse: the filters beside one long list */
+#browse{font-family:var(--sans)}
+.finder{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start;padding-top:2.6rem;scroll-margin-top:var(--header)}
+.pathFilters{position:sticky;top:calc(var(--header) + 1rem);max-height:calc(100vh - var(--header) - 2rem);overflow:auto;padding:4px 6px 4px 4px;font-size:.95rem}
+.pathFilters[hidden]{display:none}
+.pathFilters[hidden]+.pathList{grid-column:1/-1}
+.pathFilters>label,.pathFilters legend,.mineAdd label{display:block;font-weight:600;font-size:.95rem;padding:0;margin:0 0 .45rem}
+.pathFilters input,.mineAdd input{display:block;width:100%;min-height:46px;border:1px solid var(--muted);border-radius:9px;background:var(--paper);color:var(--ink);padding:.6rem .8rem;font:400 1rem var(--sans)}
+.pathFilters fieldset{border:0;padding:0;margin:1.2rem 0 0;min-width:0}
+.filterBank{display:flex;flex-wrap:wrap;gap:.35rem}
+.filterBank button{border:1px solid var(--line);border-radius:2rem;padding:.42rem .8rem;min-height:36px;font-size:.92rem;color:var(--ink)}
+.filterBank button:hover{border-color:var(--red)}
+.filterBank [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.filterSubjects [data-filter]{display:grid}
+.filterSubjects button{display:flex;justify-content:space-between;gap:.8rem;text-align:left;padding:.4rem .7rem;min-height:34px;border-radius:8px;color:var(--body);font-weight:400}
+.filterSubjects button:hover{background:var(--soft);color:var(--ink)}
+.filterSubjects [aria-pressed=true]{background:var(--tint);color:var(--red);font-weight:600}
+.filterSubjects b{font-weight:400;font-variant-numeric:tabular-nums;color:var(--muted)}
+.pathList{min-width:0;scroll-margin-top:calc(var(--header) + 1rem)}
+.pathCount{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;min-height:36px;color:var(--muted)}
+.pathCount p{margin:0;font:400 .98rem/1.5 var(--sans)}
+.pathCount button{color:var(--red);font-weight:600;padding:.4rem 0}
+.noPaths{font:400 1.05rem/1.6 var(--sans)}
+.pathGroup{margin:0 0 3.6rem}
+
+/* The broad path that opens each subject */
+.broadCard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:1.4rem 2.4rem;align-items:center;padding:1.7rem 1.9rem;margin:.7rem 0 .4rem;border-radius:14px;background:var(--field);color:var(--cream)}
+.broadCard h2{font-size:clamp(1.7rem,2.5vw,2.2rem)}
+.broadCard :is(h2 a,p){color:var(--cream)}
+.broadCard h2 a:hover{color:var(--sun)}
+main .broadCard p{font:400 1.02rem/1.5 var(--sans);margin:.6rem 0 0;max-width:34em}
+main .broadCard .broadKind{font-weight:600;font-size:.92rem;margin:0 0 .35rem}
+.broadCard :focus-visible{outline-color:var(--sun)}
+.sketch{display:block;width:100%;height:auto;max-height:12rem;overflow:visible;fill:none;stroke:var(--cream);stroke-width:1.7;stroke-linecap:round}
+.sketch :is(circle,rect){fill:var(--field);stroke-width:1.5}
+.sketch .begun{fill:var(--deep);stroke:var(--sun)}
+.sketch .done{fill:var(--sun);stroke:var(--sun)}
+.slim .broadCard{display:block;background:none;padding:0 0 .7rem;border-bottom:2px solid var(--ink);border-radius:0}
+.slim .broadCard :is(.sketch,.broadKind,p){display:none}
+.slim .broadCard h2{font-size:1.4rem}
+.slim .broadCard h2 a{color:var(--ink)}
+
+/* A focused path: what it is on the left, where it goes on the right */
+.trail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:.8rem 2.4rem;padding:1.35rem 0 1.4rem;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--header) + 1rem)}
+.trail[hidden],.pathGroup[hidden]{display:none}
+.trail h3{font:400 1.34rem/1.22 var(--serif);margin:0}
+.trail h3 a{color:var(--ink)}
+.trail h3 a:hover{color:var(--red)}
+main .trail p{font:400 1rem/1.5 var(--sans);color:var(--body);margin:.4rem 0 0;max-width:34em}
+main .trail .trailStops{font-size:.92rem;line-height:1.55;margin:.7rem 0 0;max-width:none}
+.trailStops a{color:var(--body)}
+.trailStops a:hover{color:var(--red);text-decoration:underline}
+main .trail .trailFacts{font-size:.92rem;color:var(--muted);margin:.35rem 0 0;max-width:none}
+.trailFacts strong{font-weight:600}
+.trail .trailFacts strong{color:var(--ink)}
+.trailState{font-weight:600}
+.trail .trailState{color:var(--red)}
+.line{display:flex;max-width:100%;padding-right:2px;height:16px;margin-top:.45rem;align-items:center}
+.line i{position:relative;flex:1 1 0;min-width:15px;height:3px;background:var(--red)}
+.line i:after{content:"";position:absolute;right:0;top:50%;translate:0 -50%;width:13px;height:13px;border:3px solid var(--red);border-radius:50%;background:var(--paper)}
+.line .tutorial:after{border-radius:3px}
+.line .begun:after{background:linear-gradient(90deg,var(--red) 50%,var(--paper) 50%)}
+.line .done:after{background:var(--red)}
+
+.forYou:not([hidden]){margin-top:2.4rem}
+.forYou h2{font-size:1.7rem}
+#forYouList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin-top:1rem}
+#forYouList a{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.25rem;border-radius:13px;background:var(--tint);color:var(--body);font:400 .96rem/1.45 var(--sans)}
+#forYouList a:hover{box-shadow:inset 0 0 0 2px var(--red)}
+#forYouList strong{font:400 1.25rem/1.2 var(--serif);color:var(--ink)}
+#forYouList small{font-size:.9rem;color:var(--muted);margin-top:auto}
+
+.paths ol{list-style:none;margin:0;padding:0}
+.paths h2[tabindex]:focus{outline:none}
+
+/* One path */
+.viewHead{background:var(--field);color:var(--cream);padding-block:1.4rem 2.6rem;font-family:var(--sans)}
+.viewHead :is(a,p,h2){color:var(--cream)}
+.viewHead a:not(.viewStart):hover{color:var(--sun)}
+.viewBack{display:inline-block;font-weight:600;padding:.5rem 0}
+main .viewKind{font:600 1rem/1.4 var(--sans);margin:1.3rem 0 .5rem}
+.viewKind a{text-decoration:underline;text-underline-offset:3px}
+.paths .viewHead h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1.04;max-width:18em}
+main .viewAbout{font:400 clamp(1.08rem,1.5vw,1.24rem)/1.55 var(--sans);margin:1rem 0 0;max-width:36em}
+main .viewFacts{font:600 1rem/1.5 var(--sans);margin:.9rem 0 0;max-width:none}
+.viewButtons{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;font:600 1rem/1.3 var(--sans)}
+.viewButtons :is(a,button){display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.25rem;border-radius:9px;text-align:left;max-width:100%}
+.viewButtons button{border:1px solid currentColor;color:var(--cream)}
+.viewButtons button:hover{color:var(--sun)}
+.viewStart{background:var(--sun);color:#33220a!important}
+.viewStart:hover{box-shadow:0 0 0 3px var(--cream)}
+.viewBody{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:clamp(2rem,5vw,5rem);align-items:start;padding-top:2.6rem;font-family:var(--sans)}
+.stopLines li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 1.2rem;margin:0;padding:0 0 2rem 3.4rem}
+.stopLines li:not(:last-child):before{content:"";position:absolute;left:14.5px;top:20px;bottom:-14px;width:3px;background:var(--red)}
+.stopLines li>div>a{font:400 1.34rem/1.25 var(--serif);color:var(--ink)}
+.stopLines li>div>a:hover{color:var(--red)}
+main .stopLines p{font:400 1rem/1.55 var(--sans);color:var(--body);margin:.35rem 0;max-width:38em}
+.stopLines small{font-size:.92rem;color:var(--muted)}
+.earlyMark{font-size:.88rem;color:var(--muted);align-self:start;padding-top:.35rem}
+.dropStop{align-self:start;color:var(--red);font-weight:600;font-size:.92rem;min-height:36px;padding:.2rem .3rem}
+.dropStop:hover{text-decoration:underline}
+.dot{position:absolute;width:44px;height:44px;border-radius:50%;opacity:1;z-index:1}
+.stopLines .dot{left:-6px;top:-9px}
+.dot:before{content:"";width:24px;height:24px;border-radius:50%;border:3px solid var(--red);background:var(--paper)}
+.tutorial>.dot:before{border-radius:5px}
+.begun>.dot:before{background:linear-gradient(90deg,var(--red) 50%,var(--paper) 50%)}
+.done>.dot:before{background:var(--red)}
+.done>.dot:after{content:"";position:absolute;width:5px;height:10px;border:solid var(--paper);border-width:0 3px 3px 0;transform:translateY(-1px) rotate(42deg)}
+.dot:hover:before,.asked>.dot:before{box-shadow:0 0 0 6px var(--tint),0 0 0 8px var(--red)}
+.viewSide section{padding:0 0 1.2rem;margin:0 0 1.2rem;border-bottom:1px solid var(--line)}
+.viewSide section:last-child{border:0}
+.viewSide h3{font:600 1.02rem/1.4 var(--sans);margin:0 0 .4rem}
+main .viewSide :is(p,li){font:400 .97rem/1.6 var(--sans);color:var(--body);margin:0 0 .5rem}
+.viewSide ul{list-style:none;padding:0;margin:0}
+.viewSide .range{margin:.3rem 0 .8rem}
+.viewCheck{display:flex;gap:.7rem;align-items:flex-start;font:500 .97rem/1.45 var(--sans);margin:.8rem 0;cursor:pointer}
+.viewCheck input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:var(--red)}
+
+/* The branches of a broad path. Each row of stops reads from left to right and may wrap. */
+.path{font-family:var(--sans)}
+.path[hidden],.pathView[hidden],.mine[hidden]{display:none}
+.branches{padding-top:1.4rem}
+.pathBranch{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:1.2rem 2.6rem;padding:1.7rem 0 .5rem calc(var(--d)*1.7rem);border-top:1px solid var(--line);scroll-margin-top:calc(var(--header) + 1rem)}
+.pathBranch:first-child{border-top:0}
+.branchHead h3{font:400 1.34rem/1.2 var(--serif);margin:0;color:var(--ink)}
+main .branchHead p{font:400 .98rem/1.5 var(--sans);color:var(--body);margin:.45rem 0;max-width:34em}
+.branchHead small{font-size:.9rem;color:var(--muted)}
+.pathBranch ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.8rem,1fr));align-items:start}
+.stop{position:relative;margin:0;padding:34px 1.1rem 1.4rem 0;font-size:.98rem;line-height:1.35;scroll-margin-block:calc(var(--header) + 2rem)}
+.stop:before{content:"";position:absolute;left:0;right:0;top:12px;height:3px;background:var(--red)}
+.stop:last-child:before{right:auto;width:12px}
+.stop .dot{left:-10px;top:-9px}
+.stop>a{display:block;font-weight:600;color:var(--ink)}
+.stop>a:hover{color:var(--red)}
+.stop small{display:block;font-size:.9rem;color:var(--muted);margin-top:.2rem}
+.stopState{display:block;color:var(--red);font-weight:600;font-size:.9rem}
+.stopState:empty{display:none}
+.stop.asked>a{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.narrower{border-top:1px solid var(--line);padding-top:1.6rem;margin-top:1rem}
+.narrower h3{font:400 1.5rem/1.2 var(--serif);margin:0 0 .8rem}
+main .narrower p{display:flex;flex-wrap:wrap;gap:.55rem;margin:0;max-width:none}
+.narrower a{border:1px solid var(--muted);border-radius:2rem;padding:.5rem 1rem;color:var(--ink);font:500 .96rem/1.35 var(--sans)}
+.narrower a:hover{border-color:var(--red);color:var(--red)}
+.mapConnections{padding-top:1.2rem}
+
+/* A path of the reader’s own */
+.mine{padding-top:2.8rem;font-family:var(--sans);scroll-margin-top:var(--header)}
+main .mine p{font-family:var(--sans)}
+main .mineLead{font-size:1.1rem;line-height:1.6;margin:.8rem 0 1.4rem}
+.mineAdd{max-width:34rem;margin-bottom:1.6rem}
+#mineHits button{display:flex;justify-content:space-between;gap:1rem;width:100%;text-align:left;padding:.7rem .6rem;border-bottom:1px solid var(--line);font-weight:600;color:var(--red)}
+#mineHits button:hover{background:var(--tint)}
+#mineHits small{color:var(--muted);font-weight:400;white-space:nowrap}
+#mineBody .viewButtons{margin-bottom:2.2rem}
+#mineBody .viewButtons button{color:var(--ink)}
+#mineBody .viewStart{background:var(--field);color:var(--cream)!important}
+main .mineEmpty{color:var(--muted);max-width:36em}
+.pathNotes{margin-top:2.6rem;border-top:1px solid var(--line);padding:2rem 0 1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1rem 2.6rem;color:var(--body)}
+main .pathNotes p{font:400 .98rem/1.6 var(--sans);margin:0}
+
+.extra-contrast .paths :is(.broadCard,.viewHead){background:#000}
+.extra-contrast .pathModes [aria-current]{color:#000}
+@media(max-width:960px){
+ .planner:not([hidden]),.viewBody{grid-template-columns:minmax(0,1fr)}
+ .finder{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding-top:1.8rem}
+ .pathFilters{position:static;max-height:none}
+ .filterSubjects [data-filter]{display:flex;overflow-x:auto;gap:.35rem;padding:3px 3px .5rem;scrollbar-width:thin}
+ .filterSubjects button{flex:none;border:1px solid var(--line);border-radius:2rem;min-height:40px;align-items:center}
+ .pathBranch{grid-template-columns:minmax(0,1fr);gap:1rem;padding-left:calc(var(--d)*.8rem)}
+}
+.largeText :is(.planner:not([hidden]),.viewBody,.finder,.pathBranch){grid-template-columns:minmax(0,1fr)}
+.largeText .pathFilters{position:static;max-height:none}
+@media(max-width:760px){
+ .broadCard,.trail{grid-template-columns:minmax(0,1fr)}
+ .broadCard{padding:1.4rem 1.25rem}
+ .surface .bloom{width:120vw;right:-66vw;translate:0 40%}
+ /* On a phone a branch runs downward. */
+ .pathBranch ol{display:block}
+ .stop{padding:0 0 1.5rem 2.7rem}
+ .stop:before,.stop:last-child:before{left:10.5px;right:auto;top:12px;width:3px;height:100%}
+ .stop:last-child:before{height:0}
+ .stopLines li{padding-left:2.8rem}
+}
+.largeText :is(.broadCard,.trail){grid-template-columns:minmax(0,1fr)}
+
+/* The route planner */
+.planner:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(1.8rem,5vw,5rem);align-items:start;padding-block:clamp(2.8rem,6vw,5rem);scroll-margin-top:var(--header);font-family:var(--sans)}
+.paths h2{border:0;padding:0;margin:0;font:400 clamp(2rem,3.6vw,3rem)/1.1 var(--serif);letter-spacing:-.015em}
+.plannerAsk>p{font:400 1.1rem/1.6 var(--sans);color:var(--body);margin:1rem 0 1.4rem}
+.goals{display:flex;flex-wrap:wrap;gap:.55rem}
+.goals button{border:1px solid var(--muted);border-radius:2rem;padding:.6rem 1rem;font-size:.96rem;color:var(--ink);text-align:left}
+.goals button:hover{border-color:var(--red);color:var(--red)}
+.goals [aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--cream)}
+.goals [aria-pressed=true]:hover{color:var(--sun)}
+.plannerSet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem 2rem;margin-top:1.6rem;font-size:.94rem;font-weight:500}
+.plannerSet select{display:block;width:100%;margin-top:.5rem;min-height:44px;padding:0 .7rem;border:1px solid var(--muted);border-radius:9px;background:var(--paper);color:var(--ink)}
+.plannerSet .range{margin:0}
+.plannerWay>p{font:400 1.1rem/1.6 var(--sans);max-width:none;margin:0}
+#route{list-style:none;margin:1.4rem 0;padding:0}
+#route li{--step:min(calc(var(--i)*2.2rem),calc(var(--i)*5vw));position:relative;margin:0 0 0 var(--step);padding:0 0 .8rem 2.4rem}
+/* Each step goes deeper than the last. */
+#route li:before{content:"";position:absolute;left:0;top:1.15rem;width:1.3rem;height:1.3rem;border-radius:50%;border:3px solid var(--red);background:var(--paper);z-index:1}
+#route li.tutorial:before{border-radius:4px}
+#route li.done:before{background:var(--red)}
+#route li:not(:last-child):after{content:"";position:absolute;left:.62rem;top:2.4rem;bottom:-1.9rem;width:min(2.2rem,5vw);border:solid var(--red);border-width:0 0 3px 3px;border-radius:0 0 0 12px}
+#route a{display:grid;gap:.1rem;padding:.75rem 1.1rem;border-radius:12px;background:var(--tint);color:var(--ink)}
+#route small{color:var(--red);font-weight:600;font-size:.88rem}
+#route strong{font:400 1.2rem/1.25 var(--serif)}
+#route span{color:var(--body);font-size:.94rem}
+#route .done a{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+#route .first a{background:var(--field);color:var(--cream)}
+#route .first :is(small,span){color:var(--cream)}
+#route a:hover{box-shadow:inset 0 0 0 2px var(--red)}
+#route .first a:hover{box-shadow:inset 0 0 0 2px var(--sun)}
+#routeLinks a{font-weight:600}
+/* A long route runs straight down, with one line for each page. */
+#route.long li{--step:0rem;padding-bottom:.45rem}
+#route.long li:not(:last-child):after{width:0;border-width:0 0 0 3px;border-radius:0}
+#route.long a{grid-template-columns:minmax(0,1fr) auto;column-gap:1rem;align-items:baseline;padding:.55rem 1rem}
+#route.long small{grid-column:1/-1}
+#route.long strong{font-size:1.08rem}
+@media(min-width:961px){body:not(.largeText) .plannerAsk{position:sticky;top:calc(var(--header) + 1.5rem)}}
+
+/* The details of one page */
+.stopCard{font:400 1rem/1.55 var(--sans)}
+.stopCard p{margin:0 0 12px}
+.stopWhere{color:var(--muted);font-size:.9rem}
+.stopCard dl{display:grid;gap:6px;margin:16px 0}
+.stopCard dl div{display:grid;grid-template-columns:7em 1fr;gap:10px}
+.stopCard dt{color:var(--muted);font-weight:400}.stopCard dd{margin:0}
+.stopButtons{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}
+.stopButtons :is(a,button){min-height:44px}
+.stopCard h4{font:600 1rem/1.4 var(--sans);margin:20px 0 8px}
+.stopNext{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.stopNext button{display:grid;justify-items:start;text-align:left;justify-content:start;gap:1px;width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 14px}
+.stopNext button:hover{border-color:var(--red)}
+.stopNext :is(small,span){color:var(--muted);font-size:.86rem;font-weight:400}
+.stopNext strong{font-weight:600;font-size:1rem}
+
+/* Arrivals. Each ends by itself and none repeats. */
+@media screen{
+ @keyframes dpOpen{from{transform:rotate(0) scale(.55,.5);opacity:0}}
+ @keyframes dpStep{from{opacity:0;transform:translate(-1.4rem,-1rem)}}
+ body:not(.lessMotion) .surface .bloom ellipse{animation:dpOpen 1.5s calc(var(--i)*70ms) cubic-bezier(.2,.8,.25,1) backwards}
+ body:not(.lessMotion) #route li{animation:dpStep .45s min(calc(var(--i)*80ms),.8s) cubic-bezier(.2,.8,.25,1) backwards}
+}
+@media print{:is(.surface,.broadCard,.viewHead),:is(.surface,.broadCard,.viewHead) *{background:none!important;color:#000!important}.sketch{stroke:#000}.surface .bloom,.planner,.mine,.libraryTabs,.pathModes,.pathFilters,.forYou,.viewButtons,.viewBack{display:none!important}.finder,.viewBody{display:block}.trail,.pathBranch{break-inside:avoid}}
+
+/* What connects to a broad path */
+.mapTools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.mapTools button{display:inline-flex;gap:.6em;align-items:center;min-height:40px;padding:.45em .88em;border:1px solid var(--muted);border-radius:2rem;background:var(--paper);color:var(--ink);font-weight:500}
+.mapTools b{font:600 .86rem var(--sans);font-variant-numeric:tabular-nums;color:var(--red)}
+.mapTools button:hover{border-color:var(--red)}
+.mapTools [aria-expanded=true]{background:var(--field);border-color:var(--field);color:var(--cream)}
+.mapTools [aria-expanded=true] b{color:var(--cream)}
+.mapShelf{padding:1rem 1.25rem;margin-top:1rem;background:var(--paper);border-radius:14px;overflow-wrap:anywhere}
+.mapShelf p{margin:0 0 .65rem;color:var(--body);font-size:1rem}
+.mapShelf ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem 1.4rem;list-style:none;padding:0 .4rem 0 0;margin:0;max-height:22rem;overflow:auto}
+.mapShelf li{margin:0;border-top:1px solid var(--line);padding:.65rem 0}
+.mapShelf li>a{font:600 1rem/1.4 var(--sans)}
+.mapShelf li button{display:block;text-align:left;font-size:.92rem;color:var(--body);min-height:30px;padding:.2rem .2rem .2rem .95rem;position:relative}
+.mapShelf li button:before{content:"";position:absolute;left:2px;top:.72em;border:2px solid var(--red);width:.52em;height:.52em;border-radius:50%}
+.mapShelf li button:hover,#routeCompanions button:hover{text-decoration:underline}
+#routeCompanions{margin-top:.65rem;overflow-wrap:anywhere}
+#routeCompanions p{font-size:.94rem;margin:0;color:var(--muted)}
+#routeCompanions button{font-weight:600;color:var(--red);text-align:left;padding:.45rem 0;min-height:36px}
+.stopCard{overflow-wrap:anywhere}
+.stopResources{margin:.4rem 0;padding:.65rem .85rem;background:var(--soft);border:0;border-radius:9px}
+.stopResources summary{font-weight:600;cursor:pointer}
+.stopResources ul{padding-left:1.1rem;margin:.45rem 0}
+.stopResources a{display:inline-block;padding:.22rem 0}
+.plannerAsk,.plannerWay,.plannerSet label,.plannerSet select{min-width:0;max-width:100%}
+@media(max-width:600px){
+ .stopCard dl div{grid-template-columns:1fr;gap:0}
+ #route.long a{grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+ .mapTools button{font-size:.92rem}
+}
+@media print{.mapConnections,#routeCompanions{display:none}}

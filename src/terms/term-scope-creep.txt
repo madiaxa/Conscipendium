@@ -1,0 +1,13 @@
+# idea|Just one more small thing
+“While you are at it, could the button also …” It is a reasonable wish and takes only half a day. So do the next one and the one after that. Nobody ever decided to make the project twice as large. One day it simply is, and the date has not moved. This slow growth is <strong>scope creep</strong>.
+The <em>scope</em> is the agreed list of what a project will deliver. It creeps because each addition is judged alone. “Half a day” sounds harmless. Nobody adds up the forty other half days or the time for testing that each addition brings.
+The remedy is not to refuse everything. Write down the scope, put every wish on a list and give it a price: what leaves the plan, or how far does the date move?
+# example|A worked example
+A game is planned for 20 weeks. Ten good ideas are added, and each needs three days. That is 30 working days, or six weeks that nobody planned.
+# try|Say yes to small wishes
+Predict what one wish a week does to a project of 20 weeks.
+LAB
+One person works five days a week here, and wishes come in until the end.
+# check|A distinction to remember
+A change of plan is not always scope creep. If the extra work is estimated, agreed and paid for by cutting something or moving the date, the scope has been managed.
+? A customer asks for an extra page and accepts that the delivery moves by a week. Is this scope creep?|No. It is a decision that both sides made with open eyes. Creep happens when the work grows and the plan pretends that it has not.

@@ -1,0 +1,59 @@
+# dof|Degrees of freedom|dof|Count the joints of the arm again|Count the motions of a whole machine > robotics#chains
+How many freedoms does a|3|calculate|2=The freedoms of the four hinges are added, and the closed loop is forgotten.
+A free solid body in|1|recall|Only the directions of travel are counted, without the turns.
+A hand must reach any|1|recall|Three joints are believed to be enough, because space has three directions.
+How many freedoms does the|2|apply|Each joint is believed to have one freedom.
+# kinematics|Frames and reach|reach|Move the two links to the target again|Follow a chain with several branches > robotics#chains
+Which target distance is unreachable|2|calculate|3=Any distance shorter than one link is believed to be out of reach.
+Why is a target 2|2|explain|3=The limits of the elbow are blamed and not the lengths of the links.
+Two links of 30 cm|2|calculate|Every distance below the sum of the lengths is believed to be within reach.
+Move the two joints so|2|design|The elbow angle is measured from the horizontal instead of from the first link.
+An upper arm of 30|2|calculate|The elbow angle alone is used for the direction of the forearm.|First find the direction of the forearm against the horizontal.
+A camera sits at x|2|calculate|The two positions are added without turning the vector.
+A pointer first points forward. Each turn is a quarter turn|3|apply|The order of two turns is thought not to matter.
+# torque|Jacobian and joint torque|dynamics|Add the turning effects of the arm again|Choose an actuator for the torque > robotics#actuators
+What happens to the two-link|2|explain|1=A stretched arm is believed to move its hand most freely.
+A 0.5 kg point load|1|calculate|1=The arm is left out, and the weight is given as the torque.
+An arm is held out|2|calculate|The total mass is placed at the end of the arm.
+For an arm with the|3|calculate|The determinant is believed to depend on the shoulder angle too.
+A forearm of 0.25 m|2|calculate|The length of the arm is used at every angle.
+The tip of a beam with a load F at its end moves by|2|calculate|The bending is thought to grow in proportion to the length.
+# actuators|Actuators and heat|actuators|Place the torque and the speed on the chart again|Compare torque and power in a car engine > engine#torque
+A gearbox ratio doubles while|3|calculate|1=The inertia is believed to grow in proportion to the ratio, like the torque.
+Why can a joint overheat|2|explain|1=No movement is believed to mean no loss.
+A motor gives 0.05 N·m|2|calculate|The loss in the gearbox is forgotten, which gives 10 N·m.
+A motor winding of 0.5|2|calculate|Twice the load is believed to cause twice the heat.
+The line shows the largest|2|interpret|A point is accepted if its torque and its speed are each below the largest value of the motor.
+# grasp|Grasping and touch|grasp|Squeeze the carton with less friction again|Plan for a load that shifts > robotics#project
+Two fingers hold a 6|2|calculate|1=The weight is multiplied by the friction coefficient, and the two contacts are forgotten.
+All pressure regions report exactly|2|judge|2=An empty reading is replaced by a plausible value.
+Why can a perfectly centered|2|explain|2=Friction is believed to depend only on the total weight.
+A gripper lets a wet|1|apply|Oil is believed to help, because it closes the gaps between the surfaces.
+Two pads hold a box|2|calculate|One pad is left out, or the friction is multiplied instead of divided.
+A gripper must take cartons between 50 and 60 mm wide. It|2|calculate|The clearance is added on one side only.
+# sensing|Sensors and estimation|estimate|Shift the trust between prediction and reading again|Update a belief with evidence in general > probability#bayes
+A prediction of 20 cm|1|calculate|3=The measurement is believed to replace the prediction.
+A 4096-count circular encoder goes|3|calculate|1=The jump of the counter from its end to its beginning is not noticed.
+Match each sensor with what|1|recall|A gyroscope is believed to measure the angle itself.
+An encoder on a motor|2|calculate|The gearbox is ignored, which gives 0.36 degrees.
+A predicted position of 20|3|calculate|The weight is turned around, so the less certain value counts more.
+# control|Feedback and contact|control|Raise the gain of the loop again|Compare the damping with a mass on a spring > mechanical#vibrations
+A second-order joint has damping|1|recall|3=The boundary case is confused with the slow return above it.
+A feedback controller holds an|1|recall|The command is believed to have worked without another measurement.
+A target moves at 0.2|1|calculate|1=Milliseconds are changed to seconds with the wrong power of ten.
+Match each part of a|1|recall|The integral part is believed to prevent overshoot.
+A joint is held by|2|calculate|Any feedback is believed to bring the error to zero.
+A hand is controlled like|2|calculate|A stiff controller is believed to be safer, because it is more exact.
+A joint returns to its|2|design|The strongest damping is believed to give the fastest return.
+# locomotion|Walking and wheels|walking|Move the center of mass over the feet again|Turn a base with two driven wheels > robotics#wheels
+Equal-radius wheels roll at equal|2|explain|1=Two turning wheels are believed to carry the robot forward in every case.
+In the linear inverted pendulum model,|2|recall|A robot that leans over its foot is believed to be safe at any speed.
+The left wheel of a|2|calculate|The angle is found with half of the track.
+In the linear inverted pendulum model the|2|calculate|The foot is placed directly below the center of mass, although the body still moves.
+A robot stands still on|1|interpret|The center of mass is believed to have to lie above one of the feet.
+A foot moves 0.3 m in 0.6 s along a smooth path whose|2|calculate|The average speed is taken for the largest speed.
+# integration|Tasks, safety and testing|planner|Trace the pickup through its states again|Investigate the causes of an accident > apollo13#cause
+A robot moves a box|1|recall|A command that was sent is taken for a step that is complete.
+A person must reach into|2|judge|A machine without movement is believed to be harmless.
+Does the check show that|2|interpret|A simulation that agrees with itself is believed to agree with the robot.
+A warehouse robot placed 50|3|judge|A row of successes is taken for proof that no failure can happen.

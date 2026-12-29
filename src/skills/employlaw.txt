@@ -1,0 +1,29 @@
+# classify|Classifying a worker|status|Run three workers through conditions A, B and C|Compare the state and federal results for a freelance musician > employlaw#status
+A bakery in California lets a freelance baker choose her hours and methods. She sells cakes under her own name to many others too. The bakery wants to call her a contractor. Which condition of the ABC test is its main problem?|2|apply|1=Freedom from control is believed to be enough.
+Under California’s ABC test, who must prove what?|2|recall|3=The presumption is turned around.
+Sort each fact by the status it supports under the federal economic reality test.|2|interpret|The words in the contract are believed to decide.
+A California delivery app sets no hours and lets couriers refuse any request, but it closes the account of anyone who works for a competitor. How does this affect Proposition 22?|3|judge|1=Conditions are counted like votes.
+# wages|Overtime, breaks and last wages|pay|Work a week of long days under both laws again|Calculate a penalty for late final wages > employlaw#pay
+Outside California an employee who is not exempt earns 20 dollars an hour and works 46 hours in one week. Only federal law applies. How many dollars is the week’s pay? [[#980]]|2|calculate|Overtime is paid on all hours of a long week.
+An employee in California who is not exempt earns 20 dollars an hour and works 13 hours on one day and nothing else that week. How many dollars is owed for the day? [[#320]]|2|calculate|Double pay after 12 hours is forgotten.
+A shop calls its cashiers “managers” and pays them a weekly salary. They spend nearly all day at the register. They work 50 hours a week. Are they owed overtime under federal law?|2|apply|1=A salary is believed to end the right to overtime.
+A California employer willfully pays final wages 50 days late. The employee’s daily wage was 160 dollars. How many dollars is the largest waiting-time penalty? [[#4800]]|2|calculate|The penalty is believed to run without a limit.
+# equal|Discrimination, proof and harassment|bias|Name the three steps of proof and who acts in each|Decide who pays for a coworker’s harassment > employlaw#bias
+Put the steps for proving intentional discrimination by circumstantial evidence in order.|2|recall|The employer is believed to have to prove its innocence at the start.
+A delivery firm requires all applicants to be 1.80 meters tall. The rule excludes most women, and the work does not need such height. Nobody intended to exclude women. What is the best claim under Title VII?|2|apply|3=Every discrimination claim is believed to need a bad motive.
+A supervisor harasses an employee for months but takes no action against her job. The company has a good complaint system and has trained everyone. She never used it and gives no reason. What is the company’s best argument in a federal case?|3|apply|2=Harm to the job is believed to be necessary for every harassment claim.
+Match each ground with the strength of the causal link or duty that federal law asks for.|2|interpret|One test is believed to serve every ground.
+# time|Leave and the right to return|leave|Check the three numbers for federal leave from memory|Find an employee whom only California’s act protects > employlaw#leave
+An employer has 80 workers in one building. An employee has worked there for two years, but only 15 hours a week. She needs surgery. Why does the federal leave act not help her?|2|apply|3=The length of service is believed to be the only condition for the employee.
+A California shop has 20 employees. A full-time worker of four years asks for five weeks to care for a seriously ill sister. What is the best answer?|2|apply|3=The federal list of relatives is believed to bind the states.
+An employee who returns from federal family and medical leave must receive the same job or an [[equivalent;equal]] one.|1|recall|Any open job is believed to be enough.
+# fired|Claims after a dismissal|ending|Sort five dismissals into lawful and unlawful|Explain the two steps of proof after a report in California > employlaw#ending
+A job has no fixed term and no written promise. For which dismissal does the employee have the best claim?|2|judge|2=An unfair reason is believed to be an unlawful one.
+In California an employee reported a safety violation and was dismissed a week later. Under the state’s rule on reports, what must the employer show after the employee proves that the report contributed?|3|judge|2=The steps for discrimination cases are applied to reports.
+Sort the evidence by whether it supports an implied promise to dismiss only for good cause, as California’s Supreme Court has described it.|2|interpret|Loyalty over many years is believed to create a right to the job.
+A nurse in California tells the state about missing medicine. Five days later the clinic dismisses her for being late once. In five or six sentences, state the issue and the rule and argue to a conclusion.|2|explain|At-will employment is believed to answer every claim.
+# signed|Clauses in employment contracts|agreements|Compare a noncompete with a promise of secrecy|Test an arbitration agreement against five conditions > employlaw#agreements
+A designer signed a one-year noncompete in another state and now works for a rival in California. How does California treat the clause?|2|apply|1=The test of reasonableness is believed to apply everywhere.
+Which clause is California most likely to enforce?|2|judge|2=A short noncompete is believed to be safe.
+An agreement that sends a dispute to a private decision maker instead of a court is an agreement to [[arbitrate;arbitration]].|1|recall|Arbitration is confused with mediation, in which nobody decides.
+An employee signed an arbitration agreement on her first day. Later she sues for sexual harassment. She wants a court. What does federal law say?|2|apply|1=A signed agreement is believed to have no exceptions.

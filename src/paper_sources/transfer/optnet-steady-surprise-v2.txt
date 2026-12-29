@@ -1,0 +1,15 @@
+# Is the gain specific to noisy labels?
+## Separate the two questions
+A model can beat ordinary training on corrupt labels while doing worse on clean ones. A second issue is whether the history of a loss helps beyond simply dropping the examples with high current loss. The archived runs allow both checks with identical starting seeds. Keep the endpoint fixed at epoch 12.
+|Corruption probability   Steady minus plain    Steady minus small loss
+|0.40                       +3.08 ± 0.53          +0.88 ± 0.55
+|0                          −0.02 ± 0.06          −0.02 ± 0.06
+These are percentage-point differences, averaged over five paired seeds with sample SD. Each of the five noisy runs favors steady weighting in both comparisons. The clean gap changes sign. A near-zero sample mean cannot guarantee harmlessness on a rare class.
+## Read the controls closely
+A Bernoulli draw with probability 0.4 decides whether to change each label. The realized share varies. The replacement always differs from the original label. The small-loss arm receives the generating probability and begins dropping examples only after the two warm-up epochs. It uses the current network’s own losses. Full Co-teaching exchanges selected examples between two networks. The experiment compares against a single-network selection rule inspired by that work.
+The best epoch of plain training was selected by looking at test accuracy. That number is useful as a hindsight comparison. Choosing when to stop on a live task would require a validation set. The fixed-epoch contrasts above avoid using the test set to choose an epoch.
+## What drives the weight
+A large mean divided by a small spread can describe an unfamiliar correct example as well as a mislabeled one. Both statistics are updated before computing the weight. At a fixed mean the rule rewards volatility. Even a correct, consistently difficult subgroup may lose influence as the classifier becomes more confident elsewhere.
+## A falsifiable next comparison
+Tested on uniformly changed digits. Preserve a separate clean validation set and report performance by digit and by original class frequency. Give a history-free rule and a mean-only rule equal tuning budgets. If either matches the joint rule under structured mistakes, the spread statistic has earned no place in the more complicated method.
+~Run python3 -B optnet_review.py. See steady minus plain and steady minus small_loss. The results reuse the original test data and do not constitute another training run.

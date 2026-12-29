@@ -1,0 +1,123 @@
+<p class="lead">A sensor sends several readings. Only one is trustworthy. Another sensor does the same. A colored stamp on the report usually gives away the right answer. How do you teach a network to compare the readings when it can get almost every training question right by looking at the stamp?</p>
+<p class="note">You’ll write a small recurrent classifier by hand in Rust. Start with <a href="introduction-to-rust.html">Rust</a>, arrays, loops and <a href="neural-networks.html#backprop">the chain rule</a>. The <a href="make-a-neural-network-from-scratch-in-rust.html">digit tutorial</a> teaches a fully trainable hidden layer. Here we freeze the feature extractor, train three output rows and investigate what happens when the data change. All examples are synthetic. The <a href="optimizing-neural-networks.html#exploration">research behind this experiment</a> has not been peer reviewed.</p>
+<div class="lab pad"><h3>Catch a shortcut before writing any code</h3><p>Both models below learned from the same examples with seed 42. One saw each report with both stamps. The other saw each report twice. Hold the measurements still and read the two predictions in each row. Which model would you trust if the color convention changed?</p><div id="rsCase"></div><div id="rsCaseRead" class="valueBox" role="status"></div><p class="note">These are the trained Rust weights evaluated in this page. The arrows compare two separate predictions. Try task 1 with y = 1.5. A probability above 50% selects class 1.</p></div>
+# problem|Two jobs for the same sensors|I · Read a stream
+<div class="tableView" role="region" tabindex="0" aria-label="Architecture of the stream classifier"><table><thead><tr><th>Stage</th><th>What flows to the next stage</th><th>What changes</th></tr></thead><tbody><tr><th>Memory</th><td>Two triples become three differences.</td><td>Two slots reset for each report.</td></tr><tr><th>Hidden layer</th><td>Three differences and a stamp become twenty features.</td><td>The weights here stay fixed. Training creates a second view.</td></tr><tr><th>Prediction</th><td>One specialist and one shared row produce a probability.</td><td>Each row learns twenty weights.</td></tr><tr><th>Learning</th><td>Label and prediction give a gradient and a new error trace.</td><td>The trace adjusts future steps. A small store preserves past examples.</td></tr></tbody></table></div>
++ start|Create the project
+Use a folder where the name signals is free. You need only the standard library. Check that your installed <a href="https://doc.rust-lang.org/book/ch01-03-hello-cargo.html">Cargo</a> supports the 2024 edition. The recorded runs used rustc 1.99.1.
+```sh|In a terminal
+rustc --version
+cargo new --bin --edition 2024 --vcs none signals
+cd signals
+```
+Replace the starter text in src/main.rs with listing 1 and append listings 2 through 9 in order. The file is incomplete until you reach main in listing 8. Rust allows functions to refer to types defined later in the same module. Save the file after each listing. Compare with the <a href="assets/papers/optnet_stream.rs">complete source</a> if you get stuck.
++ target|Work one case on paper
+A genuine reading is a triple of numbers. Subtract sensor B’s triple from sensor A’s to get (x, y, z). The report includes a task number. Job 0 asks whether x + y − z is positive. Job 1 asks whether x − y + z is positive. Both return zero for an exact tie.
+For A = (0.7, 0.6, 0.1) and B = (0.2, −0.4, 0.1) the difference is (0.5, 1, 0). The first score is 1.5 and the second is −0.5. The very same measurements need opposite answers. A classifier that receives no task information must sometimes fail. A pair of specialists can disagree while sharing the useful fact that increasing x raises both scores.
+Now add 0.2 to both first coordinates. Nothing changes in the difference. Subtraction builds that guarantee into the input. For a task about whether A alone exceeds a safety limit we would have discarded necessary information. Write down the change that should preserve a label before choosing this representation.
+> At x = 0, y = z, both scores are zero. For identical triples both labels are therefore zero. Our model has no bias and may predict a tie on such boundary cases.
++ sample|Generate reports with two kinds of noise
+Use a 64-bit state to generate repeatable draws. Wrapping arithmetic keeps the low 64 bits at overflow. Dividing the high 32 bits by 2³² gives a number in [0,1). Two runs with the same seed take the same draws. The generator is for this simulation only.
+Give the true reading a cue of 0.9. Add a distractor rated 0.6 and any remaining distractors at 0.2. Move the true reading to a random position in each sensor’s block. Each event holds a slot number, its cue and three measurements. A Vec can hold reports of different lengths.
+The stamp is a signed input. During training it agrees with the clean answer 95% of the time. Independently corrupt the training label with probability 0.15. Generate the stamp first. Otherwise it could reveal the annotation error. The learning code gets the noisy label and never sees the clean answer.
+@@rust1@@
+> A gap of 3 produces eight events, four per sensor. Each slot has exactly one 0.9. A gap of zero produces two events.
+# state|Choose what to remember
++ memory|Write a recurrent cell
+A recurrent cell reads one event and changes its state. For each slot keep three measurements and the strongest cue so far. Copy a new measurement only if its cue strictly beats the record. Equal scores keep the earlier item. Construct the state inside remember so a second report always starts empty.
+All three write rules use the same equation. For mix = 0 keep the old value. For mix = 1 replace it. A fractional mix moves partway toward the new value.
+= next = old + mix × (new − old)
+Suppose the first reading in a coordinate is 4 with cue 0.9 and the next is 10 with cue 0.6. Best retains 4. Last accepts both cues and ends at 10. Blend starts at zero, reaches 3.6 and then reaches 7.44. You can spot an accidental overwrite by trying those numbers. They are deliberately larger than the simulated readings.
+@@rust2@@
+The pattern &amp;Event copies a small value from a borrowed slice. The zip pairs a mutable coordinate with one incoming number. The function returns the difference only after both blocks finish. Its state has eight numbers even when the input grows. Our generator keeps the events in a vector for convenience. An actual stream could feed the loop one event at a time.
+! We supplied the cue. A model that estimates reliability would need another input, a training objective and a test of its mistakes. This cell demonstrates a recurrent update. It cannot perform the open-ended retrieval of a language model.
++ encode|Build a fixed hidden layer
+Keep a direct path for x, y, z and the stamp. Create sixteen more features by walking around those four inputs in pairs, including the last paired with the first. Try all four sign choices on each pair. For the pair (0.5, 1), the sums are 1.5, 0.5, −0.5 and −1.5. A rectified linear unit sets negative results to zero. Each of these units is a neuron with two fixed nonzero weights.
+The low two bits of i select the first coordinate. The expression i &amp; 4 checks the bit with place value four. If it is set, flip the first sign. The mask 8 controls the other sign. This creates four pairs times four sign choices. Sort their indices so we can silence all but the six strongest responses without losing which feature is which. Stable sorting settles equal scores by earlier index. At most ten of twenty values survive when we include the direct path.
+Divide every component by the Euclidean length so that an unusually large reading cannot dominate just by scale. If the length is zero, the tiny floor prevents division by zero. This normalization is a design choice. Scale could matter for another problem.
+@@rust3@@
+Prepare a second view by reversing only the stamp and encoding again. A sign change can alter which hidden units win. Flipping the stamp coordinate of an already encoded vector would leave the old winners in place. The label stays fixed because the generator never uses the stamp to compute truth.
+> Setting keep to zero leaves the normalized direct path. Setting mask to true hides the stamp in both views. Setting flip to false repeats the same input twice and preserves the number of computations.
+# classify|Combine a specialist and a shared prediction|II · Teach the network
++ predict|Define the weights and the forward pass
+Use a row of twenty weights for each task, followed by one shared row. For task 0 add rows 0 and 2. For task 1 add rows 1 and 2. Multiply this effective row by the code and sum. The resulting score is the logit. One report uses forty of the sixty prediction weights and also determines which row receives the next update.
+This is a small example of conditional computation with an explicit route. In a <a href="neural-networks.html#experts">mixture of experts</a> with a learned router, the network has to choose a route. Giving the route here lets us ask what happens when otherwise incompatible tasks have private weights.
+If two nonzero features are 0.6 and 0.8 and the corresponding effective weights are 1 and −0.5, the logit is 0.2. The sigmoid turns it into a probability of about 0.55. Compute the exponential of a nonpositive number in either branch. This keeps a very negative logit from asking the computer for exp(1000).
+@@rust4@@
+Default creates zeros for all rows and both traces. It is safe to start this output layer at zero. The fixed hidden units already compute different functions and the task rows receive different examples. Identically initialized trainable hidden neurons on identical paths could remain identical.
+The slow rows are additional training state. They never enter logit. Config is Copy so we can make a one-field change and inherit the remaining settings with ..MODEL. Keep these switches in one place to compare variants under the same data draws.
++ derivative|Derive the correction before programming it
+For label y and logit a, the negative log probability of the right class is log(1 + exp(a)) − ya. For a large positive a, factor exp(a) out of the logarithm. A single expression now works on both sides of zero.
+= loss = max(a, 0) − ya + log(1 + exp(−|a|))
+The <a href="https://doc.rust-lang.org/std/primitive.f64.html">ln_1p method</a> handles the final logarithm even for a tiny argument. Differentiating the original expression gives exp(a)/(1 + exp(a)) − y, or sigmoid(a) − y. The derivative of a with respect to an active weight equals the corresponding input h. Multiply them and average the two views.
+= derivative for weight i = ½[(p₁ − y)h₁ᵢ + (p₂ − y)h₂ᵢ]
+At zero weights both predictions equal 0.5. For a positive label and a feature equal to 0.6 in both views, the derivative is −0.3. Descent increases that weight. If the two values were equal and opposite their first derivatives would cancel. This helps explain why changing the stamp can break the shortcut.
+@@rust5@@
+Each item also keeps a short history. With each visit the moving mean takes 30% of the distance to the new loss. The variance update accounts for movement of that mean. A persistently high loss with small variation reduces the example’s influence after two visits. A rare but correctly labeled example may look just as difficult. Compare with robust set to false before trusting the rule.
+Notice that gradient returns three different quantities. The signed derivative sets direction, the loss measures the cost of the label and the mean absolute prediction error updates a signal for later cases. The history and signal are controls on the optimizer. We do not differentiate through those controls.
+# signal|Let an error affect the whole layer
++ modulation|Compute a shared learning gain
+A neuromodulator can influence how readily connections change. In this simplified analogy each expert keeps a trace of past absolute errors. Every active weight in its row and the shared row uses the same multiplier. Spreading halfway toward the neighbor makes both experts read the layer average. Their own features and gradients still set the direction of each change.
+<div class="lab pad"><h3>Warn the other specialist</h3><p>Set the share to zero. Raise the other trace. Then share half. Can the idle expert change the next step without supplying its gradient?</p><div id="rsGain"></div><div id="rsGainRead" role="status" class="valueBox"></div></div>
+Take traces 0.1 and 0.9. Their average is 0.5. Subtract the threshold 0.35, clip below zero and multiply by four. Adding one gives a gain of 1.6. The specialist rate rises from 0.18 to 0.288. The shared row takes 40% of that rate to limit interference. With trust one and derivative −0.3, the specialist increases by 0.0864 before the slow pull.
+@@rust6@@
+Use the old traces first. Only after applying the gradient do we move the active trace 20% toward the observed error. That order keeps the warning causal. The inactive specialist retains its weights and its trace. A stale warning can keep the gain high long after a change. The trace lies between zero and one, so the chosen gain never exceeds 3.6.
+Calculate the gap after the gradient but before moving either partner. Move the fast value 0.2% toward the slow one and the slow value 0.02% back toward the fast one. If the fast weight has reached 1 and the slow one is 0, the result is 0.998 and 0.0002. A sign mistake makes them diverge. The slow copy can preserve old behavior or impede a useful change.
+> The same gradient is valid for both active rows because their weights add inside logit. The 0.4 multiplier changes the optimizer. A finite-difference check of the loss should still see the full derivative in both rows.
+# replay|Train one task after the other
++ practice|Keep a small store of earlier examples
+An epoch means one pass over a task’s examples. Generate 160 reports once per task and revisit them eight times in the same order. Each item owns its history. Recreating the history on every visit would prevent trust from ever changing.
+Keep the first 32 task 0 pairs when task 0 ends. During task 1, follow positions 0, 4, 8 and so on with a replay update. The index counts through forty replays per epoch and wraps around the 32 entries. After eight epochs each saved item gets ten more visits. Using the first entries is convenient for these independent draws. An ordered stream could make that sample severely biased.
+@@rust7@@
+The two tasks cost 2 × 160 × 8 = 2,560 ordinary updates. Task 1 adds 320 more. With replay off we spend the same number of updates repeating current cases. Repeats also advance those cases’ histories, so this comparison measures a training policy, including that side effect.
+The saved codes alone need 32 × 2 × 20 × 8 = 10,240 bytes, before labels, task IDs, histories and allocation. In this small problem the raw readings could be cheaper. Storing features saves running the encoder again. If the encoder changes, yesterday’s feature number six might mean something different today.
+! A saved feature vector may reveal information about the original data. This example uses generated numbers only.
+# evaluate|Measure a model that has stopped learning|III · Test the design
++ score|Make two tests that disagree about the shortcut
+Test on a fresh stream with twelve distractors per slot and clean labels. Compute accuracy separately for the old and new task. The function hit gives half credit for exactly tied scores. Evaluate only the original view. Reading the edited version as well would change the deployment rule.
+Use the same seed for both test conditions so the triples, positions and labels match. Changing agreement from 95% to 5% reverses the association in expectation. Running the generator from the beginning for each configuration also keeps the training cases aligned.
+@@rust8@@
+The two numbers after reversed give the old and new task accuracies in percent. The familiar pair uses the original stamp convention. Dividing the total by five converts a count out of 500 into a percentage. The linear comparison removes the stamp, the nonlinear features and several learning controls. It tests whether that whole package is worth its cost. It cannot tell us which part caused a difference.
++ tests|Check every weight
+The last listing belongs in the same file. Rust includes this module during <a href="https://doc.rust-lang.org/book/ch11-01-writing-tests.html">testing</a>. The test check_every_partial changes one weight at a time by a tiny amount in both directions, recomputes the loss, and divides the difference by twice the change. The unused row must give zero. Use independent clones so every comparison starts from the same weights.
+@@rust9@@
+```sh|Run inside signals
+cargo test
+cargo run --release
+cargo run --release -- 43
+```
+> Expect five passing tests. The first run uses 42. The second supplies 43 after Cargo’s separator. The program prints results and exits. It trains again each time and writes no checkpoint.
+```out|Reference run · seed 42 · percent correct
+combined     reversed  76.8  96.6   familiar  76.8  96.6
+linear       reversed  94.6  97.2   familiar  94.6  97.2
+no edits     reversed  11.2   5.2   familiar  94.0  94.8
+no replay    reversed  89.4  96.8   familiar  89.4  96.8
+one head     reversed  51.8  90.6   familiar  51.8  90.6
+last cue     reversed  66.6  84.2   familiar  66.6  84.2
+blend        reversed  62.6  69.6   familiar  62.6  69.6
+mask stamp   reversed  89.0  97.6   familiar  89.0  97.6
+```
+If a gradient differs by a factor of two, check the half weights on the two views. If every reversed result follows familiar accuracy even without edits, check whether the stamp really enters raw. If all results are 50%, check the sign of the logit and whether the weights you update belong to the model you later test. Preserve the first failing seed.
+# change|Make the next decision
++ compare|Decide which mechanisms belong
+The combined network is an experiment. For seed 42 the linear version does better on both reversed tasks. Across twelve fresh seeds the combined version averaged 89.18% and the masked linear version 91.50%. The rules really are linear in the differences. When you know exactly which input is irrelevant, start by removing it.
+<div class="tableView" role="region" tabindex="0" aria-label="How the fourteen studies enter the design"><table><thead><tr><th>Research question</th><th>Decision in this program</th></tr></thead><tbody><tr><th>Memory gates and confidence writes</th><td>Use two recurrent cells. Compare Best, Last and Blend.</td></tr><tr><th>Relative comparisons and edited backgrounds</th><td>Subtract the triples. Compare editing the stamp, repeating it and masking it.</td></tr><tr><th>Pattern separation and dendritic branches</th><td>Use competition between fixed rectified pairs. Try keep = 16 and keep = 0. The grouped branch experiment did not establish a gain.</td></tr><tr><th>Steady surprise and slow partners</th><td>Track each item’s loss and keep a slow row. Turn each off separately to expose costs.</td></tr><tr><th>Latent replay</th><td>Freeze the encoding and replay actual codes. The earlier paper sampled summaries.</td></tr><tr><th>Fatigue, surprise cuts and falling votes</th><td>The task selects its specialist. There is no router queue, token cache or vote to optimize. None of these studies established a reason to add one here.</td></tr><tr><th>Layer modulation and the combined comparison</th><td>Let past error change the next rate. Keep a simpler competitor and report the outcomes on both jobs.</td></tr></tbody></table></div>
+These studies borrow ideas from <a href="https://arxiv.org/abs/1912.01100">latent replay</a>, <a href="https://arxiv.org/abs/1705.07241">diffusing learning signals</a>, <a href="https://arxiv.org/abs/2002.10585">learned control of plasticity</a> and <a href="https://arxiv.org/abs/1701.06538">sparse expert routing</a>. The fixed gates and traces here are teaching choices. The task supplies the routes and the measurement cues. The three new <a href="optimizing-neural-networks.html#exploration-stream">papers</a> explain the controls, variability and limits.
++ repeat|Repeat the studies or change one assumption
+To reproduce all three comparisons, put <a href="assets/papers/optnet_trials.rs">optnet_trials.rs</a>, <a href="assets/papers/optnet_stream.rs">optnet_stream.rs</a> and <a href="assets/papers/optnet_summary.py">optnet_summary.py</a> together in an empty scratch folder outside signals. Use Python 3.9 or later for the summary. The redirection creates or replaces optnet-trials.csv in that folder. Keep the <a href="assets/papers/optnet-trials.csv">recorded results</a> separately.
+```sh|In the scratch folder on macOS or Linux
+rustc --edition 2024 -O optnet_trials.rs -o trials
+./trials > optnet-trials.csv
+python3 -B optnet_summary.py
+```
+The first comparison reverses one or both tasks and scores each new example before learning from it. The second keeps the trained model fixed and changes the write rule. The third trains every variant from scratch. In the summary, wins always count the reference model named in the heading. A positive difference favors that model.
+Return to signals. The generator swaps the true reading into one random position. With twelve distractors the strong decoy comes later only when the true one stays first. Replace the two lines beginning with let index and stream.swap in listing 1 with this loop. It chooses the last remaining event uniformly and repeats for each shorter prefix.
+```file|Optional experiment · replace the swap inside sample
+        for end in (1..=gap).rev() {
+            let pick = (r.next() * (end + 1) as f64) as usize;
+            stream.swap(start + end, start + pick);
+        }
+```
+Predict what will happen to Last when the strong decoy now follows the true item about half the time. Run the tests and both seeds again. The extra draws change subsequent examples. Compare Best and Last within the new generator and use fresh seeds for a formal test. Restore the original swap before matching the reference table.
+? How can I check the shuffle experiment?|On seed 42 with the shuffle, the reversed scores were 87.6% and 91.6% for Best in the combined row, against 53.4% and 61.4% for Last. The earlier last-write result depended heavily on the placement of the distractor. This is a follow-up demonstration using a development seed.
+? What would justify keeping the complex version?|Choose a task where the measurements interact, for instance a rule involving the product xy. Decide what improvement would justify extra memory before training. Give both variants the same data and tuning budget. Keep a final set of unseen streams for the decision, including streams with unreliable cues.
