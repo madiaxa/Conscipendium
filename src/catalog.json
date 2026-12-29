@@ -1,6 +1,4 @@
 {
-  "version": "0.0.6",
-  "versionDay": "2026-12-29",
   "categories": {
     "art": "Art and design",
     "economics": "Economics",
@@ -405,7 +403,7 @@
         "mathematics"
       ],
       "created": "2026-12-23",
-      "updated": "2026-12-29T00:40:10Z",
+      "updated": "2026-12-29T18:46:34Z",
       "description": "Read the mirror diagrams of uniform tilings, slice a stack of cubes and prove how solids fill space. Explore tilings on curved surfaces and in higher dimensions.",
       "aliases": "tessellation tiling tile tilings mosaic Euclidean plane regular semiregular Archimedean uniform Penrose quasicrystal aperiodic monotile hat spectre einstein Wang tiles domino problem Truchet Voronoi Delaunay Escher Alhambra girih zellige wallpaper group crystallographic orbifold honeycomb polyhedron space-filling hyperbolic spherical elliptic Schwarz triangle Heesch rep-tile polyomino pentagon Thurston Nil Sol Wythoff Coxeter uniform tiling tetrahedral octahedral cubic honeycombs three-dimensional space filling volume slice polygrams star polygons F⁴ finite contacts rational mirrors marked tiles compact cross sections projective spaces cylinder aperiodic stacks",
       "related": [
@@ -3599,7 +3597,7 @@
         "data-science"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-29T00:06:28Z",
+      "updated": "2026-12-29T18:46:34Z",
       "firstStamp": "2026-12-25T16:49:24Z",
       "review": [
         "neural#loss",
@@ -5645,7 +5643,7 @@
         "readlaw"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T07:03:14Z",
+      "updated": "2026-12-29T18:24:39Z",
       "requires": [
         "baressay"
       ],
@@ -5832,7 +5830,7 @@
         "formcontract"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T07:11:35Z",
+      "updated": "2026-12-29T18:18:54Z",
       "requires": [
         "ownland",
         "formcontract"
@@ -5977,7 +5975,7 @@
           "A very general tuple must work simultaneously for all degrees and multiplicity lists. A countable union accounts for all the exceptional sets."
         ]
       ],
-      "updated": "2026-12-29T07:38:52Z",
+      "updated": "2026-12-29T18:46:34Z",
       "firstStamp": "2026-12-29T07:33:49Z"
     },
     {
@@ -6172,7 +6170,7 @@
         "baressay"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T17:58:37Z",
+      "updated": "2026-12-29T18:25:05Z",
       "requires": [
         "startlawsuit"
       ],
@@ -6471,7 +6469,7 @@
         "accused"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:06:27Z",
+      "updated": "2026-12-29T18:25:30Z",
       "requires": [
         "baressay"
       ],
@@ -6594,7 +6592,7 @@
         "makewill"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:10:35Z",
+      "updated": "2026-12-29T18:22:31Z",
       "requires": [
         "makewill"
       ],
@@ -6664,7 +6662,7 @@
         "barchoice"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:14:15Z",
+      "updated": "2026-12-29T18:28:51Z",
       "requires": [
         "barplan",
         "performancetest",
@@ -6707,7 +6705,7 @@
         "compiler#loop"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:18:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6738,7 +6736,7 @@
         "compiler#scanner"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:18:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6768,7 +6766,7 @@
         "logic#decision"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:18:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6798,7 +6796,7 @@
         "dynamics#state"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:18:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6831,7 +6829,7 @@
         "probability#bayes"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:20:40Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6864,8 +6862,76 @@
         "gametheory#auction"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:42Z",
+      "updated": "2026-12-29T18:18:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
+    },
+    {
+      "id": "familylaw",
+      "key": "familylaw",
+      "name": "Family Law",
+      "url": "family-law.html",
+      "topic": "Property and family",
+      "cats": [
+        "society"
+      ],
+      "description": "Change one fact about two parents and see what a court may weigh. Then find the state that may decide for a family spread over three.",
+      "aliases": "california bar exam marriage annulment void voidable common law marriage putative spouse divorce dissolution alimony spousal support child support custody visitation best interests home state jurisdiction uccjea uifsa parentage paternity adoption termination of parental rights premarital agreement prenuptial separation agreement domestic partnership",
+      "related": [
+        "californiabar",
+        "communityproperty"
+      ],
+      "created": "2026-12-29",
+      "updated": "2026-12-29T18:22:31Z",
+      "requires": [
+        "communityproperty"
+      ],
+      "firstStamp": "2026-12-29T18:19:30Z"
+    },
+    {
+      "id": "legalresearch",
+      "key": "legalresearch",
+      "name": "Legal Research",
+      "url": "legal-research.html",
+      "topic": "Practice and the exam",
+      "cats": [
+        "society"
+      ],
+      "description": "Turn a person’s trouble into a question, find the statute and the cases that answer it, test every source and say how sure you are.",
+      "aliases": "California bar exam NextGen legal research statutes cases secondary sources treatise Witkin practice guide citator Shepard’s KeyCite search terms Boolean invented citations hallucination AI ChatGPT verify citations SB 574 research log security deposit",
+      "related": [
+        "readlaw",
+        "californiabar"
+      ],
+      "created": "2026-12-29",
+      "updated": "2026-12-29T18:21:33Z",
+      "requires": [
+        "readlaw"
+      ],
+      "firstStamp": "2026-12-29T18:21:33Z"
+    },
+    {
+      "id": "counselclient",
+      "key": "counselclient",
+      "name": "Client Counseling and Negotiation",
+      "url": "client-counseling-and-negotiation.html",
+      "topic": "Practice and the exam",
+      "cats": [
+        "society"
+      ],
+      "description": "Interview a client, explain the choices in plain words, leave the decisions where they belong and prepare a negotiation that ends in a clear agreement.",
+      "aliases": "California bar exam NextGen client interview counseling advising negotiation dispute resolution settlement offer mediation BATNA ZOPA reservation point interests positions open questions informed consent settlement agreement 664.6 term sheet",
+      "related": [
+        "lawyerethics",
+        "californiabar",
+        "legalresearch"
+      ],
+      "created": "2026-12-29",
+      "updated": "2026-12-29T18:24:12Z",
+      "requires": [
+        "lawyerethics",
+        "baressay"
+      ],
+      "firstStamp": "2026-12-29T18:24:12Z"
     }
   ],
   "tutorials": [
@@ -8219,7 +8285,7 @@
         "recall"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:14:15Z",
+      "updated": "2026-12-29T18:25:30Z",
       "result": "A dated plan for each requirement of a California law license, matched to the exam that you will sit.",
       "time": "About an hour to make the plan. The studies and reviews take years.",
       "needs": [
@@ -9106,7 +9172,7 @@
         "project"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-29T07:43:53Z",
+      "updated": "2026-12-29T18:42:24Z",
       "aliases": "info information who made built with ai models astra opus privacy data reading time offline timeline milestones history updates",
       "related": [
         "optics",
@@ -9129,7 +9195,7 @@
         "project"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T07:43:53Z",
+      "updated": "2026-12-29T18:57:35Z",
       "aliases": "news announcements research papers discoveries findings version changelog what is new updates additions release notes",
       "related": [
         "optnet",
@@ -15582,7 +15648,8 @@
         "sellland",
         "communityproperty",
         "makewill",
-        "trusts"
+        "trusts",
+        "familylaw"
       ]
     },
     {
@@ -15614,7 +15681,9 @@
         "performancetest",
         "barplan",
         "barchoice",
-        "mockbar"
+        "mockbar",
+        "legalresearch",
+        "counselclient"
       ]
     },
     {
@@ -17665,7 +17734,8 @@
             "sellland",
             "communityproperty",
             "makewill",
-            "trusts"
+            "trusts",
+            "familylaw"
           ],
           "leads": [
             "checks",
@@ -17696,6 +17766,8 @@
             "lawyerethics",
             "performancetest",
             "barchoice",
+            "legalresearch",
+            "counselclient",
             "barplan",
             "mockbar"
           ],

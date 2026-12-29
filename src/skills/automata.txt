@@ -4,7 +4,7 @@ A complete DFA with 5 states and 3 letters needs [[#15]] state-letter table entr
 A detector stores the longest suffix that is a prefix of 101. What remains after reading 1010?|2|interpret|A completed match clears all memory.
 How should a DFA for words ending in 11 change to detect words containing 11, if only its matched state accepts?|2|apply|A match is forgotten on later input.
 Where does a Mealy machine specify its output?|2|explain|Moore and Mealy outputs are interchanged.
-# choices|Nondeterminism and combinations|choices|Trace all active states after each symbol|Design a machine checking two conditions > automata#products
+# choices|Nondeterminism and combinations|subsets|Trace all active states after each symbol|Design a machine checking two conditions > automata#products
 An NFA has one accepting run and two rejecting runs on a word. What happens?|1|recall|Runs are counted as votes.
 An NFA with six states yields at most [[#64]] subsets including the empty one.|2|calculate|The empty subset is excluded.
 A start state has a free ε move to an accepting state. Which word is guaranteed accepted?|2|interpret|An ε move consumes an ordinary letter.

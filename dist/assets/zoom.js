@@ -46,7 +46,7 @@ function zoomGlobe(list,size){
 }
 const zoomCloud=(x,y,s,move)=>zoomMove(move,-move/3,0,[[34,46,'#0d3a4a',.2],[0,0,'#fffaf0',.95]].map(([dx,dy,fill,o])=>'<g transform="translate('+(x+dx)+' '+(y+dy)+') scale('+s+')" fill="'+fill+'" opacity="'+o+'"><circle cx="-62" cy="10" r="34"/><circle cx="-18" cy="-14" r="48"/><circle cx="38" cy="-4" r="42"/><circle cx="82" cy="14" r="28"/><rect x="-92" y="8" width="198" height="36" rx="18"/></g>').join(''))
 const zoomPetals=(size,fill)=>zoomMany(6,i=>'<ellipse rx="'+zoomFix(size*.39)+'" ry="'+size+'" transform="rotate('+30*i+')" '+fill+'/>')
-const zoomWater=(x,y,size,turn)=>'<g transform="translate('+zoomFix(x)+' '+zoomFix(y)+') rotate('+zoomFix(turn)+') scale('+size+')"><path d="M0 0L-58 45M0 0L58 45" stroke="#fff3dc" stroke-width="17"/><circle r="50" fill="#e4553f"/><path d="M-37-20A42 42 0 0 1-8-41" stroke="#ffb7a0" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="-62" cy="48" r="28" fill="#fff3dc"/><circle cx="62" cy="48" r="28" fill="#fff3dc"/></g>'
+const zoomWater=(x,y,size,turn)=>'<g transform="translate('+zoomFix(x)+' '+zoomFix(y)+') rotate('+zoomFix(turn)+') scale('+size+')"><path d="M0 0L-58 45M0 0L58 45" stroke="#fff3dc" stroke-width="17"/><circle r="50" fill="#2188dc"/><path d="M-37-20A42 42 0 0 1-8-41" stroke="#9eeaff" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="-62" cy="48" r="28" fill="#fff3dc"/><circle cx="62" cy="48" r="28" fill="#fff3dc"/></g>'
 
 const zoomScenes=[
  // The Earth above the horizon of the Moon.
@@ -95,7 +95,7 @@ const zoomScenes=[
   +'<clipPath id="'+id+'c"><circle r="345"/></clipPath><ellipse cx="20" cy="30" rx="352" ry="352" fill="#0b2c40" opacity=".28"/><g clip-path="url(#'+id+'c)"><g transform="rotate(180)"><rect x="-400" y="-400" width="800" height="430" fill="url(#'+id+'s)"/>'+zoomDot(-120,-88,52,'#fff3cb')
   +'<path d="M-400 34V-20Q-300-74-210-40T-40-34 90-60 210-30 400-56V34Z" fill="#8a7a9a"/><rect x="-400" y="24" width="800" height="400" fill="url(#'+id+'w)"/><g stroke="#ffe2a6" stroke-width="8" stroke-linecap="round" opacity=".8"><path d="M-190 60H-60M-160 92H-90M-150 124H-60M-130 160H-100"/></g>'
   +'<path d="M70 60Q150 0 250 6L420-20V420H240Q180 160 70 60Z" fill="#35586a"/><path d="M196 10 206-120H242L252 10Z" fill="#fffaf0"/><path d="M200-42 203-82H245L248-42Z" fill="#d2452f"/><path d="M204-120H244V-150H204Z" fill="#26305a"/><path d="M196-150H252L224-180Z" fill="#d2452f"/><path d="M212-142H236V-126H212Z" fill="#ffcf5c"/></g><circle r="345" fill="url(#'+id+'b)"/></g>'
-  +'<circle r="341" fill="none" stroke="#fffaf0" stroke-width="7" opacity=".7"/><path d="M-270-150A310 310 0 0 1-120-284" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity=".9"/><circle cx="-292" cy="-94" r="14" fill="#fff" opacity=".9"/><path d="M130 282A310 310 0 0 0 268 156" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".5"/>',
+  +'<circle r="341" fill="none" stroke="#94eaff" stroke-width="7" opacity=".7"/><path d="M-270-150A310 310 0 0 1-120-284" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity=".9"/><circle cx="-292" cy="-94" r="14" fill="#fff" opacity=".9"/><path d="M130 282A310 310 0 0 0 268 156" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".5"/>',
  // A single-celled alga.
  id=>zoomField('url(#'+id+'a)')+zoomMany(90,i=>zoomMove(20*zoomChance(i)-10,-34*zoomChance(i+300),0,zoomDot(2400*zoomChance(i+40)-1200,1700*zoomChance(i+80)-850,3+13*zoomChance(i+120)**2,'#d9f3df',' opacity=".3"')))
   +zoomMove(0,0,5,'<path d="M330-262C400-350 390-420 470-450S600-560 700-520M352-240C450-280 480-350 560-330S700-400 800-360" fill="none" stroke="#e7f2c4" stroke-width="13" stroke-linecap="round"/><g transform="rotate(-38)"><ellipse rx="452" ry="302" fill="#c8e08d"/><ellipse rx="428" ry="278" fill="url(#'+id+'b)"/>'
@@ -105,14 +105,14 @@ const zoomScenes=[
   +zoomMany(40,i=>zoomDot(620*zoomChance(i+500)-330,330*zoomChance(i+540)-165,5,'#5c7a2f',' opacity=".55"'))+'<circle r="116" fill="#8fd0d6" stroke="#e9f8ef" stroke-width="8"/><path d="M-78-42A90 90 0 0 1-30-82" stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none"/></g>'),
  // Water molecules among the ions of dissolved salt.
  id=>zoomField('url(#'+id+'a)')+zoomMany(70,i=>{const x=310*(i%10)-1400+110*zoomChance(i+3),y=300*Math.floor(i/10)-900+110*zoomChance(i+33);return Math.hypot(x,y)<330?'':zoomMove(40*zoomChance(i)-20,40*zoomChance(i+9)-20,0,'<g opacity="'+(.35+.6*zoomChance(i+50)).toFixed(2)+'">'+(i%9===4?zoomDot(x,y,64,'#e0a63c')+'<path d="M'+zoomFix(x-20)+' '+zoomFix(y)+'h40m-20-20v40" stroke="#4d3207" stroke-width="9"/>':i%9===7?zoomDot(x,y,92,'#5fae8e')+'<path d="M'+zoomFix(x-24)+' '+zoomFix(y)+'h48" stroke="#0e3d2d" stroke-width="10"/>':zoomWater(x,y,.8+.5*zoomChance(i+70),360*zoomChance(i+90)))+'</g>')})
-  +zoomMove(0,0,-14,'<g transform="rotate(16)"><path d="M0 0L-236 184M0 0L236 184" stroke="#fff3dc" stroke-width="58"/><circle r="206" fill="#c43f2c"/><circle cx="-10" cy="-10" r="190" fill="#e4553f"/><path d="M-150-72A168 168 0 0 1-34-162" stroke="#ffb7a0" stroke-width="26" fill="none" stroke-linecap="round"/><g><circle cx="-256" cy="200" r="112" fill="#d9c7a8"/><circle cx="-262" cy="193" r="102" fill="#fff3dc"/><circle cx="256" cy="200" r="112" fill="#d9c7a8"/><circle cx="250" cy="193" r="102" fill="#fff3dc"/></g></g>'),
+  +zoomMove(0,0,-14,'<g transform="rotate(16)"><path d="M0 0L-236 184M0 0L236 184" stroke="#fff3dc" stroke-width="58"/><circle r="206" fill="#095ba9"/><circle cx="-10" cy="-10" r="190" fill="#2188dc"/><path d="M-150-72A168 168 0 0 1-34-162" stroke="#9eeaff" stroke-width="26" fill="none" stroke-linecap="round"/><g><circle cx="-256" cy="200" r="112" fill="#d9c7a8"/><circle cx="-262" cy="193" r="102" fill="#fff3dc"/><circle cx="256" cy="200" r="112" fill="#d9c7a8"/><circle cx="250" cy="193" r="102" fill="#fff3dc"/></g></g>'),
  // The logo of the library.
  id=>'<rect class="zmBrand" x="-1500" y="-1500" width="3000" height="3000"/>'+zoomMove(0,0,40,zoomPetals(760,'fill="#fff3dc" fill-opacity=".07"'))+zoomMove(0,0,-60,zoomPetals(520,'fill="#ffcf5c" fill-opacity=".14"'))+zoomMove(0,0,60,zoomPetals(320,'fill="#fff3dc" fill-opacity=".2" stroke="#fff3dc" stroke-width="7"')+zoomMany(12,i=>zoomDot(362*Math.sin(i*Math.PI/6),-362*Math.cos(i*Math.PI/6),12,'#ffcf5c')))
 ]
 // Each row names the gradients of one picture: letter, kind and stops.
 const zoomInks=[
  [['a','l','#0b1030','#39407a'],['b','r','#8fd0ee66','#8fd0ee00']],[['a','l','#4d9cc6','#1c5488'],['b','r','#8fd0eeaa','#8fd0ee00']],[['a','l','#1c6f8c','#14506f']],[['a','l','#17697f','#0f4c66']],
- [['a','l','#f2a25f','#2f7f96'],['b','r','#ffffff00','#0b2c4066'],['s','l','#f08a5b','#ffe2a6'],['w','l','#2f94a0','#0f4c66']],[['a','l','#2c8a7d','#0f4a57'],['b','r','#eef5b9','#b9d77f']],[['a','l','#1b3f78','#0d1e46']],[]
+ [['a','l','#8fdfff','#124fa5'],['b','r','#219eff16','#005abaac'],['s','l','#288cdf','#b7f2ff'],['w','l','#19abef','#074ba0']],[['a','l','#2c8a7d','#0f4a57'],['b','r','#eef5b9','#b9d77f']],[['a','l','#1b3f78','#0d1e46']],[]
 ]
 const zoomDefs=(i,id)=>'<defs>'+zoomInks[i].map(([key,kind,...stops])=>{const tag=kind==='l'?'linearGradient':'radialGradient';return '<'+tag+' id="'+id+key+'"'+(kind==='l'?' x2="0" y2="1"':'')+'>'+stops.map((c,k)=>'<stop offset="'+k+'" stop-color="'+c.slice(0,7)+'"'+(c.length>7?' stop-opacity="'+(parseInt(c.slice(7),16)/255).toFixed(2)+'"':'')+'/>').join('')+'</'+tag+'>'}).join('')+'</defs>'
 const zoomScene=(i,id)=>zoomDefs(i,id)+zoomScenes[i](id)
@@ -190,3 +190,134 @@ if(zmSteps.length&&zmSteps[0].getBoundingClientRect){
   $$('.cascade').forEach(el=>seen.observe(el))
  }
 }
+
+// The opening. One lens travels through the seven pictures of the story, from the Moon to a molecule, and rests at each.
+// Its drawings have ids of their own, so their gradients stay apart from the story and the print gallery.
+// The middle and half the width of the view on each picture.
+const heroViews=[[0,85,480],[-61,35,415],[0,0,405],[0,0,405],[0,0,405],[0,0,405],[0,0,405]]
+const heroGlows=['#5b5fae','#2f7fc4','#2a9bb0','#3aa79a','#2c8be8','#4fa66a','#3a62c8']
+const heroRest=6200,heroSmooth=t=>t*t*(3-2*t)
+function heroView(at){
+ const i=Math.min(heroViews.length-2,Math.floor(at)),t=heroSmooth(at-i)
+ return heroViews[i].map((v,k)=>v+(heroViews[i+1][k]-v)*t)
+}
+// Milliseconds from one stop to another. The way back from the molecule passes every picture, slowly enough not to flicker.
+const heroTime=way=>1500+800*Math.abs(way)
+// Where the Moon or the drop is on the tilted orbit. depth is above zero on the near side.
+function heroOrbit(turn){
+ const x=318*Math.cos(turn),y=104*Math.sin(turn),tilt=-24*Math.PI/180
+ return {x:x*Math.cos(tilt)-y*Math.sin(tilt),y:x*Math.sin(tilt)+y*Math.cos(tilt),depth:Math.sin(turn)}
+}
+function bindPreview(steps){
+ const dial=$('#atlasRange'),lens=$('#atlasLens'),jump=$('#atlasLink'),play=$('#atlasPlay'),hero=$('#atlas'),ring=$('#atlasRing'),wait=$('#atlasWait'),canvas=$('#atlasStars')
+ const last=steps.length-1,asks=$$('#atlasAsk .atAsk'),sizes=$$('#atlasRing .atSize')
+ const still=()=>reduceMotion()||typeof requestAnimationFrame!=='function'
+ lens.innerHTML='<g id="atlasCamera">'+steps.map((_,i)=>'<clipPath id="atlasClip'+i+'"><circle r="'+zoomReach+'"/></clipPath><g class="atScene"><g clip-path="url(#atlasClip'+i+')">'+zoomScene(i,'atlas'+i)+'</g>'+(i?'<circle r="'+zoomReach+'" class="zmRim"/>':'')+'</g>').join('')+'</g>'
+ const camera=$('#atlasCamera'),layers=$$('#atlasLens .atScene').map(el=>({el,movers:Array.from(el.querySelectorAll('[data-move]'),m=>[m,...m.dataset.move.split(',').map(Number)])}))
+ const moon=$('#atlasMoon'),drop=$('#atlasDrop'),near=$('#atlasBefore'),far=$('#atlasBehind')
+ let at=0,stop=0,dive=null,playing=true,tour=true,rested=2600,clock=0,then=0,frame=0,inView=true,held=false,speed=0,lean=[0,0],aim=[0,0],size=[0,0,0,0]
+ // Stars lie on rays from the middle of the lens. A journey inward carries them outward.
+ const stars=Array.from({length:190},(_,i)=>({turn:2*Math.PI*zoomChance(i+5),far:zoomChance(i+305),bright:.3+.7*zoomChance(i+605),r:.6+1.3*zoomChance(i+905)**3}))
+ const measure=()=>{
+  if(!hero.offsetWidth)return
+  const dpr=Math.min(1.5,window.devicePixelRatio||1),box=hero.getBoundingClientRect(),eye=lens.getBoundingClientRect()
+  size=[box.width,box.height,eye.left-box.left+eye.width/2,eye.top-box.top+eye.height/2]
+  canvas.width=box.width*dpr;canvas.height=box.height*dpr
+  canvas.getContext('2d').setTransform(dpr,0,0,dpr,0,0)
+ }
+ const sky=()=>{
+  const [w,h,x,y]=size
+  if(!w)return
+  const pen=canvas.getContext('2d'),reach=Math.hypot(Math.max(x,w-x),Math.max(y,h-y)),low=Math.log(90),span=Math.log(reach)-low
+  pen.clearRect(0,0,w,h);pen.lineCap='round';pen.strokeStyle='#fff6dc'
+  for(const s of stars){
+   const u=(((s.far+at*.42+clock*.0000045)%1)+1)%1,r=Math.exp(low+span*u),tail=Math.max(.5,Math.min(70,r*Math.abs(speed)*130))
+   const c=Math.cos(s.turn),d=Math.sin(s.turn),px=x+c*r+lean[0]*u*14,py=y+d*r+lean[1]*u*14
+   pen.globalAlpha=s.bright*Math.min(1,u*5,(1-u)*7)*(.8+.2*Math.sin(clock*.0012+s.turn*9))
+   pen.lineWidth=s.r*(.7+u);pen.beginPath();pen.moveTo(px,py);pen.lineTo(px+c*tail,py+d*tail);pen.stroke()
+  }
+  pen.globalAlpha=1
+ }
+ const paint=()=>{
+  const [cx,cy,half]=heroView(at),sway=still()?0:.22*Math.sin(clock*.00055)
+  camera.setAttribute('transform','scale('+(400/half).toFixed(4)+') translate('+(-cx).toFixed(2)+' '+(-cy).toFixed(2)+')')
+  layers.forEach(({el,movers},i)=>{
+   const scale=zoomSize(at,i)
+   el.style.display=scale?'':'none'
+   if(!scale)return
+   el.setAttribute('transform','scale('+scale.toFixed(5)+')')
+   for(const [m,x,y,turn] of movers){const k=at-i+sway;m.setAttribute('transform','translate('+(x*k).toFixed(2)+' '+(y*k).toFixed(2)+') rotate('+(turn*k).toFixed(2)+')')}
+  })
+  ring.setAttribute('transform','rotate('+(40*at).toFixed(2)+')')
+  sizes.forEach((el,i)=>{el.style.opacity=Math.max(0,1-Math.abs(at-i)*.42).toFixed(2);el.classList.toggle('on',Math.abs(at-i)<.5)})
+  for(const [el,start,grow] of [[moon,3.5,1],[drop,.36,1.5]]){
+   const p=heroOrbit(start+clock*.00017+at*.5),home=p.depth>0?near:far
+   if(el.parentNode!==home&&home.append)home.append(el)
+   el.setAttribute('transform','translate('+(p.x+lean[0]*9).toFixed(1)+' '+(p.y+lean[1]*9).toFixed(1)+') scale('+(grow*(1+.24*p.depth)).toFixed(3)+')')
+  }
+  wait.style.setProperty('--wait',tour&&playing&&!still()&&!dive?Math.min(1,rested/heroRest).toFixed(3):'0')
+  sky()
+ }
+ const wake=()=>{if(!frame&&inView&&!still()){then=0;frame=requestAnimationFrame(tick)}}
+ function tick(now){
+  frame=0
+  const step=then?Math.min(50,now-then):16,was=at
+  then=now
+  if(dive){
+   dive.spent+=step
+   const t=Math.min(1,dive.spent/dive.time)
+   at=dive.from+(dive.to-dive.from)*heroSmooth(t)
+   if(t===1)dive=null
+  }
+  speed=(at-was)/step
+  if(playing){
+   clock+=step
+   lean=lean.map((v,k)=>v+(aim[k]-v)*.06)
+   if(tour&&!dive&&!held){rested+=step;if(rested>heroRest)show(stop<last?stop+1:0)}
+  }
+  paint()
+  if(inView&&!still()&&(playing||dive))frame=requestAnimationFrame(tick)
+ }
+ const show=i=>{
+  stop=i;rested=0;dial.value=String(i)
+  const step=steps[i],title=step.querySelector('h3').textContent,far=step.querySelector('.zmSize').textContent
+  dial.setAttribute('aria-valuetext',title+', '+far)
+  jump.textContent=title+' ↘'
+  jump.setAttribute('aria-label','Start at '+title+', '+far)
+  jump.href='#'+step.id
+  asks.forEach((el,k)=>el.classList.toggle('on',k===i))
+  $('#atlasGlow').style.color=heroGlows[i]
+  $('#atlasPrev').disabled=i===0
+  $('#atlasNext').disabled=i===last
+  if(still()){at=i;dive=null;speed=0;paint()}
+  else if(at!==i){dive={from:at,to:i,spent:0,time:heroTime(i-at)};wake()}
+ }
+ // A reader who chooses a stop keeps it. The play button starts the tour again.
+ const choose=i=>{tour=false;jump.setAttribute('aria-live','polite');show(Math.max(0,Math.min(last,i)))}
+ dial.oninput=()=>choose(Number(dial.value))
+ $('#atlasPrev').onclick=()=>choose(stop-1)
+ $('#atlasNext').onclick=()=>choose(stop+1)
+ lens.onclick=()=>choose(stop<last?stop+1:0)
+ play.onclick=()=>{
+  playing=!playing
+  if(playing){tour=true;rested=heroRest*.7;jump.setAttribute('aria-live','off')}
+  play.setAttribute('aria-label',playing?'Pause the animation':'Play the animation')
+  hero.classList.toggle('atStopped',!playing)
+  paint();wake()
+ }
+ for(const el of [$('#atlasAsk'),jump]){
+  el.onpointerenter=()=>{held=true}
+  el.onpointerleave=()=>{held=false}
+  if(el.addEventListener){el.addEventListener('focusin',()=>{held=true});el.addEventListener('focusout',()=>{held=false})}
+ }
+ hero.onpointermove=e=>{if(e.pointerType==='mouse')aim=[e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1]}
+ const settle=()=>{play.hidden=still();if(still()){at=stop;dive=null;speed=0}measure();paint();wake()}
+ show(0)
+ $('.atlasDial').hidden=false
+ settle()
+ addEventListener('resize',settle)
+ if(typeof MutationObserver==='function')new MutationObserver(settle).observe(body,{attributes:true,attributeFilter:['class']})
+ if(typeof ResizeObserver==='function')new ResizeObserver(()=>{measure();sky()}).observe(hero)
+ if(typeof IntersectionObserver==='function')new IntersectionObserver(all=>{inView=all[all.length-1].isIntersecting;wake()}).observe(hero)
+}
+if(zmSteps.length&&$('#atlasRange'))bindPreview(zmSteps.filter(el=>el.id))

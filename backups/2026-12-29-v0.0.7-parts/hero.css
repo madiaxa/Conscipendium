@@ -1,0 +1,49 @@
+.atlas{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(1rem,3vw,3rem);align-items:center;min-height:min(calc(100svh - var(--header) - 3.4rem),53rem);padding-block:clamp(1.4rem,2.4vw,2.4rem);background:linear-gradient(115deg,#0a1a30,var(--night) 70%)}
+#atlasStars{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.atlas :focus-visible,.atlasBar :focus-visible{outline-color:var(--sun)}
+.atlasCopy,.atlasScope{min-width:0}
+.atlasLabel{font:600 .86rem/1.5 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:#a6d7ff;margin:0}
+.atlas h1{font:400 clamp(3.5rem,7.4vw,6.6rem)/1 var(--serif);color:var(--cream);letter-spacing:-.048em;margin:.9rem 0 1.2rem}
+.atWord{display:inline-block;white-space:nowrap}
+.atWord i{font-style:normal;display:inline-block;transform-origin:50% 80%}
+.atWord b{font-weight:400;color:var(--sun);display:inline-block;transform-origin:50% 82%}
+.atlasLead{max-width:27em;font-size:clamp(1.05rem,1.4vw,1.22rem);line-height:1.52;text-wrap:pretty;margin:0;color:#dfecf8}
+/* All seven questions share one cell, so the text below never jumps. */
+.atlasAsk{position:relative;display:grid;max-width:33rem;margin:1.7rem 0 1.9rem}
+.atAsk{grid-area:1/1;visibility:hidden;opacity:0;padding-left:1.25rem;color:#fff}
+.atAsk.on{visibility:visible;opacity:1}
+.atAsk strong{display:block;font:400 clamp(1.45rem,2.2vw,1.95rem)/1.2 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+.atAsk span{color:var(--sun);font:600 1rem/1.4 var(--sans)}
+.atAsk>span{display:inline-block;margin-top:.5rem}
+.atAsk:hover>span{text-decoration:underline;text-underline-offset:.25em}
+.atlasAsk:before,.atWait{content:"";position:absolute;left:0;top:0;width:3px;height:100%;border-radius:2px;background:#ffffff2e}
+.atWait{background:var(--sun);transform-origin:0 0;transform:scaleY(var(--wait,0))}
+.atlas .startActions{margin-top:0}
+.atlas .startActions a{display:inline-flex;align-items:center;gap:.8rem;border:1px solid #96b4cf;border-radius:.5rem;color:#fff;font:600 1rem/1.3 var(--sans);padding:.9rem 1.2rem}
+.atlas .startActions a:first-child{background:var(--sun);border-color:transparent;color:#112744}
+.atlas .startActions a:hover{background:#fff;color:#112744}
+.atlas #resumeRecent,.atlas #resumeRecent small{color:#bce5ff}
+.atlas #activeRoute:not(:empty){background:var(--paper);color:var(--ink);padding:.75rem}
+.atlasScope{display:grid;justify-items:center}
+.atlasSky{display:block;width:100%;max-width:min(43rem,calc(100svh - var(--header) - 11.5rem));overflow:visible}
+#atlasGlow{color:#5b5fae;pointer-events:none}
+#atlasLens{overflow:hidden;cursor:zoom-in}
+.atPath,.atRim,.atShine,.atTicks{fill:none;pointer-events:none}
+.atPath{stroke:#95ccf4;stroke-opacity:.55;stroke-width:1.2}
+.atRim{stroke:var(--cream);stroke-width:4}
+.atShine{stroke:#fff;stroke-opacity:.5;stroke-width:7;stroke-linecap:round}
+.atTicks{stroke:#95ccf4;stroke-opacity:.75;stroke-width:6;stroke-dasharray:1.1 4.39787}
+.atLong{stroke:var(--cream);stroke-opacity:.95;stroke-width:11;stroke-dasharray:2 42.3314}
+.atSize{fill:#c9e7ff;font:600 15px var(--sans);text-anchor:middle}
+.atSize.on{fill:var(--sun)}
+.atPoint{fill:var(--sun)}
+.atlasDial:not([hidden]){display:flex;align-items:center;justify-content:center;gap:.8rem;text-align:center;margin-top:.3rem;width:100%}
+.atlasDial>div{width:min(21rem,58%)}
+.atlasDial label{display:flex;align-items:center;gap:.75rem;font-size:.8rem;color:#bcdaf4}
+.atlasDial input{flex:1;min-width:0;width:0;cursor:pointer;accent-color:var(--sun);height:30px;margin:0}
+.atlasDial button{color:white;border-radius:50%;border:1px solid #8aa5c2;width:44px;height:44px;flex:none}
+.atlasDial .ico{width:20px;height:20px}
+.atPause,.atPlay{display:contents}
+.atlas:not(.atStopped) .atPlay,.atStopped .atPause{display:none}
+#atlasLink{font:400 1.15rem/1.35 var(--serif);color:#fff}
+#atlasLink:hover,.atlasBar :is(a,button):hover,.atlasDial button:enabled:hover{color:var(--sun)}

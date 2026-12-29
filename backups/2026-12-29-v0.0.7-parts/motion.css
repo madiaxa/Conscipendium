@@ -1,0 +1,17 @@
+/* The opening arrives once: the words grow as a lens would show them, and the orbit draws itself. zoom.js moves the rest. */
+@media screen{
+ @keyframes atGrow{from{opacity:0;transform:scale(.15)}}
+ @keyframes atOpen{from{opacity:0;transform:scale(.72)}}
+ @keyframes atDraw{from{stroke-dashoffset:1}}
+ body:not(.lessMotion) :is(.atlasLabel,.atWord:first-child,.atlasLead,.atlasAsk,.atlas .startActions){animation:cpArrive .6s ease-out backwards}
+ body:not(.lessMotion) .atlasLead{animation-delay:.45s}
+ body:not(.lessMotion) .atlasAsk{animation-delay:.6s}
+ body:not(.lessMotion) .atlas .startActions{animation-delay:.75s}
+ body:not(.lessMotion) .atWord i{animation:atGrow .6s calc(.18s + var(--i)*.07s) cubic-bezier(.2,1.3,.4,1) backwards}
+ body:not(.lessMotion) .atWord b{animation:atGrow .7s .75s cubic-bezier(.2,1.7,.4,1) backwards}
+ body:not(.lessMotion) .atGlass{animation:atOpen 1.1s cubic-bezier(.2,.9,.3,1) backwards}
+ body:not(.lessMotion) .atPath{stroke-dasharray:1;animation:atDraw 1.5s .3s ease-out backwards}
+ body:not(.lessMotion) .atAsk{transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s}
+ body:not(.lessMotion) .atAsk.on{transform:none;transition:opacity .5s .3s,transform .5s .3s,visibility 0s .3s}
+ body:not(.lessMotion) #atlasGlow{transition:color 1.8s}
+}

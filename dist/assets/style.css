@@ -1595,6 +1595,8 @@ button.shelfAll{color:var(--red)}
 .relItem{padding:1.15rem 0;border-top:1px solid var(--line)}
 .relItem h4{margin:.2rem 0 .35rem;font:500 1.24rem/1.28 var(--serif);color:var(--ink)}
 .relItem p{margin:0}
+.relItem .proofLink{display:block;margin:.5rem 0;color:var(--muted);font-size:.92rem;line-height:1.55;overflow-wrap:anywhere}
+.relItem .proofLink a{font-weight:600}
 .relItem .relWhen b{color:var(--red);font-weight:600}
 .relItem .relWhen b.open{color:var(--neg)}
 .relItem .relWhen b.no{color:var(--ink)}

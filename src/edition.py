@@ -36,7 +36,21 @@ def hundred(catalog):
  p=next(p for p in catalog['lessons'] if p['id']==catalog['hundredth'])
  return '<div class="hundred"><b aria-hidden="true">100</b><div><strong>One hundred lessons</strong><p>The hundredth is <a href="'+p['url']+'">'+p['name']+'</a>. Thank you for reading, testing and asking the next question.</p></div><button type="button" class="primary" data-action="celebrate">Celebrate</button></div>'
 
+def release():
+ """The version of the site. VERSION.txt, beside src, is the only place that says it. Every page takes the number, the day and the summary from there."""
+ lines=(Path(__file__).resolve().parent.parent/'VERSION.txt').read_text(encoding='utf8').splitlines()
+ found=dict((part.strip() for part in line.split(':',1)) for line in lines if ':' in line and line[0]!='#')
+ number,day,summary=(found.get(k,'') for k in ('version','released','summary'))
+ assert re.fullmatch(r'\d+\.\d+\.\d+',number),'VERSION.txt needs a line such as version: 0.1.0'
+ assert re.fullmatch(r'\d{4}-\d\d-\d\d',day) and date.fromisoformat(day),'VERSION.txt needs a line such as released: 2026-12-29'
+ assert summary,'VERSION.txt needs a line that begins with summary: and says what is new'
+ anchor='v'+number.replace('.','-')
+ notes=(Path(__file__).resolve().parent/'releases.txt').read_text(encoding='utf8')
+ assert 'id="'+anchor+'"' in notes,'Version '+number+' has no entry in src/releases.txt. Copy the newest relVersion there and give it the id '+anchor
+ return {'version':number,'versionDay':day,'versionAnchor':anchor,'versionSummary':html.escape(summary,quote=False)}
+
 def prepare(catalog):
+ catalog.update(release())
  lessons=catalog['lessons']
  terms=catalog['glossary']
  tutorials=catalog['tutorials']
@@ -168,7 +182,7 @@ def counts(text,catalog):
  arrived=sorted(catalog['lessons'],key=born)
  newest=arrived[-1]
  text=text.replace('{{fresh}}',' '.join(p['id'] for p in arrived[-6:]))
- text=text.replace('{{version}}',catalog['version']).replace('{{versionDay}}',when(catalog['versionDay'])).replace('{{hundred}}',hundred(catalog))
+ text=text.replace('{{version}}',catalog['version']).replace('{{versionDay}}',when(catalog['versionDay'])).replace('{{versionAnchor}}',catalog['versionAnchor']).replace('{{versionSummary}}',catalog['versionSummary']).replace('{{hundred}}',hundred(catalog))
  text=text.replace('{{newest}}','<a href="'+newest['url']+'">'+newest['name']+'</a>').replace('{{newestDay}}',when(newest['created']))
  assert '{{' not in text
  return text

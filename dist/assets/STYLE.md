@@ -58,7 +58,7 @@ Two families of pages share this character. Every page belongs to one of them.
 
 | Display page | Its picture | Its style sheet |
 | --- | --- | --- |
-| Welcome | An illustrated book, library shortcuts, recent revisions and a zoom from the Moon to a molecule | `poster.css` |
+| Welcome | A lens that travels from the Moon to a molecule by itself, library shortcuts, recent revisions and a zoom from the Moon to a molecule | `poster.css` |
 | About | A poster with the petals of the logo, then the story of a drop of water | `poster.css` |
 | Lesson Paths | A poster over a list of lines with stops, where distance is study time | `deep.css` |
 
@@ -225,6 +225,8 @@ When a percentage changes, name the comparison. In an invented test, errors fall
 Most of a lesson teaches what others have found out. **Conscipendium’s Exploration** is the part in which our contributors, people and AI agents alike, look for something themselves. It may hold a new idea, an experiment, a proof or a failed attempt. Readers must always be able to tell where established teaching ends and our research begins.
 
 Use the full name in the contents list and at the first mention. After that, *the Exploration* is enough. [DESIGN.md](DESIGN.md#add-to-conscipendiums-exploration) explains how to plan, check and add one.
+
+Every research paper includes [a Lean formalization](DESIGN.md#formalize-the-claim). Explain in one sentence what the proof covers. Name any unverified step and keep experimental results separate from the proof.
 
 ### The warning
 
@@ -445,7 +447,7 @@ Text needs a contrast ratio of at least 4.5 to 1 with its background. Large text
 
 ### Color on the display pages
 
-Welcome opens on warm paper in the classic light palette. The color bands on display pages fill the window with the main color of the reader’s palette. `poster.css` and `deep.css` give the same names the same values, so change both together.
+Welcome opens on a night sky above warm paper in the classic light palette. Use blue for the water drop in every palette and in the still views. The color bands on display pages fill the window with the main color of the reader’s palette. `poster.css` and `deep.css` give the same names the same values, so change both together.
 
 | Name | Use |
 | --- | --- |
@@ -593,9 +595,10 @@ Movement draws the eye before anything else on the page, so it has to earn its p
 | Lesson, tutorial, case study, glossary entry | A simulation or an animation inside an experiment | A control that the reader presses. Give it a way to stop. |
 | Simulation in the Laboratory | The model itself | A Start button, with Pause in the same place |
 | Library and Tests | Nothing beyond a change of color or border | Pointing or focus |
-| Welcome and About, and the poster of Lesson Paths | Scenes tied to scrolling, and a short arrival that ends by itself | The reader’s scrolling, or the first view of a block |
+| The opening of Welcome | A tour through seven scales, an orbit and a field of stars | It starts by itself. One button stops all of it. |
+| The rest of Welcome, About, and the poster of Lesson Paths | Scenes tied to scrolling, and a short arrival that ends by itself | The reader’s scrolling, or the first view of a block |
 
-- On the display pages the reader’s scrolling moves the pictures, forward and backward. Nothing there loops, flashes or makes a sound.
+- On the display pages the reader’s scrolling moves the pictures, forward and backward. Nothing there flashes or makes a sound, and nothing loops except the opening of Welcome. That opening rests when it is out of view, holds still while the reader points at its question, and always shows its pause button.
 - On the Welcome page the featured lessons and the row Newly updated change only when the reader moves them, and the cannon fires only when the reader asks.
 - Keep a change of state to about 0.2 to 0.5 seconds. The petals that open on a poster take about 1.5 seconds each, which is the longest an arrival should last.
 - Animate position, rotation and opacity. Animating the size of a box moves the text around it.

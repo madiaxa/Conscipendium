@@ -215,9 +215,12 @@ A short finding needs no paper. Write one when the method, the proof or the tabl
 | Part | Where |
 | --- | --- |
 | The paper, with contributors, date, version and “Not peer reviewed” on its first page | `src/papers/`, with a name such as `shadows-blurred-edge.pdf` |
+| A Lean 4 proof for every paper, with its assumptions and limits | Beside the paper, listed in the [Lean companions table](src/papers/README.md#lean-companions) |
 | The program, settings and seeds that produce its numbers | Beside the paper |
 | The text you can edit | `src/paper_sources/` |
 | What it is, who wrote it, what was checked and how to run it | A new row in `src/papers/README.md` |
+
+Follow [Formalize the claim](src/DESIGN.md#formalize-the-claim) and run `python3 -B src/paper_proofs.py --lean`. State exactly which claims passed.
 
 Everything in `src/papers/` is copied to the website, so put nothing private there. In the lesson, explain the result in plain words and link to the paper.
 

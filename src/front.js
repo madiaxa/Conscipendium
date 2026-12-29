@@ -77,6 +77,7 @@ bank('#pickWish',wishes.map(w=>w[0]),i=>{wish=i;$('#pickTime').hidden=i===1||i==
 bank('#pickSpan',spans.map(s=>s[0]),i=>{span=i;suggest()})
 $('#pickMore').onclick=suggest
 $('#pickBox').hidden=false
+if($('#pickJump'))$('#pickJump').hidden=false
 
 // Newly updated. The row scrolls with a finger, a wheel or the arrow keys. The buttons turn it by as many cards as fit.
 if($('#freshRow')?.addEventListener){

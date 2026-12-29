@@ -1,0 +1,26 @@
+# interview|Interviewing a client|interview|Practice the funnel from wide questions to narrow ones|Interview a friend about a small dispute with open questions only
+Sort the questions by kind.|1|recall|A closed question and a leading question are thought to be the same.
+A tenant says, “I want to sue my landlord.” What should the lawyer ask early on?|2|apply|1=The first demand is thought to be the client’s goal.
+A client answered “No” to “Did you sign a contract?” and the lawyer wrote “no contract.” What went wrong?|3|judge|3=A contract is thought to exist only on signed paper.
+Which points belong at the end of a first interview? Choose all that apply.|2|apply|Getting rid of harmful evidence is thought to protect the client.
+# explain|Explaining choices|explain|Compare two choices by result, time, cost and risk|Explain a one-in-three chance in one honest sentence
+A claim is worth $80,000 and the chance to win is one in four. The trial costs $12,000 in any case. The average result of a trial is $[[#8000]].|2|apply|The full value of the claim is thought to be the value of a trial.
+A lawyer writes, “It is unlikely that you will lose.” Which change helps the reader most, according to the experiment in the lesson?|2|explain|1=A definition elsewhere is thought to fix how a word is read.
+A client could win a lawsuit but would lose the only job in town in that field. May the lawyer mention this?|2|judge|1=Legal advice is thought to exclude practical effects.
+The average result of a trial is plus $5,000. An offer of $3,000 is on the table. Why might it be wise to accept?|3|explain|2=The larger average is thought to be the only sensible choice, or an offer to be binding on the client.
+# decisions|Who decides|decisions|Learn the four decisions that belong to a client|Explain informed consent without the word consent
+Who has the final word under the model rules?|1|recall|A lawyer is thought to decide everything once hired.
+A defense lawyer receives a written plea offer that ends on Friday and finds it poor. What must the lawyer do?|2|apply|1=A lawyer’s view of an offer is thought to replace the client’s choice.
+A California lawyer signs a settlement because the client “would surely agree.” The client had not been asked. What is the problem?|2|judge|3=Being hired for a lawsuit is thought to include the power to end it.
+A father pays the fees of his adult daughter’s lawyer and wants her to accept an offer. Whose decision counts?|2|explain|1=Payment is thought to buy the right to decide.
+# bargaining|Preparing a negotiation|bargaining|Write down interests, alternative and limit for a small deal|Find three terms other than money for a dispute you know
+Match each word with its meaning.|1|recall|A BATNA is thought to be the lowest offer one would accept.
+A seller will take no less than $400 for a bicycle. A buyer will pay no more than $520. The zone of possible agreement is $[[#120]] wide.|2|apply|The zone is thought to run from zero to the buyer’s limit.
+Which statement by a lawyer in a negotiation breaks the rule on truthfulness?|3|judge|2=Every overstatement in bargaining is thought to be forbidden.
+The other driver has a lawyer in the same dispute. She calls you directly and wants to discuss the case. What should you do?|2|apply|1=A person who calls is thought to have given up the protection.
+Two sisters share one orange tree on a border. Each demands “all of the oranges.” One makes juice, the other sells marmalade made from the peel. Explain how preparation could turn this into an agreement.|3|explain|Equal demands are thought to leave only a split down the middle.
+# agreement|Writing the agreement|agreement|Go through the seven questions for a settlement|Rewrite a vague promise as a term with name, amount and date
+Which sentence is the best term for a settlement?|2|judge|2=Good intentions are thought to be enforceable terms.
+Two companies agree by e-mail on every term and write, “Nothing is binding until both sign the final contract.” Nobody signs. Is there a contract?|2|explain|1=Agreement on terms alone is thought to be enough.
+A one-page deal is signed at a mediation in California. Which added sentence best protects its later use in court?|3|apply|1=A clause about arbitration is thought to show that a mediated deal is binding.
+Put the end of a negotiation in a sensible order.|2|apply|Authority is thought to be a question for after the deal.

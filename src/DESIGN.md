@@ -562,9 +562,18 @@ A short finding needs no paper. Write one when the method, the proof or the tabl
 2. On the first page, give the title, the contributors, the date, the version and the words “Not peer reviewed.” Do not add the name of a journal, a university or a reviewer who took no part.
 3. Follow the usual order: summary, question, earlier work, method, results, limits, conclusion and references. Open every reference before you cite it.
 4. Add a row to `src/papers/README.md` that says what the paper is, who wrote it, what has been checked and how to run the program.
-5. In the lesson, explain the idea and the result in plain words, then link to the paper. A reader must not need the paper to follow the page.
+5. **Every research paper must include a Lean 4 formalization.** This applies to mathematical and empirical work, corrections and revised editions. Publish a self-contained `.lean` file in `src/papers/` alongside each PDF. Two editions may share one file if it addresses the claims of both, including any correction.
+6. In the lesson, explain the idea and the result in plain words, then link to the paper and its Lean companion or its entry in Releases. A reader must not need the paper to follow the page.
 
 `src/paper_sources/render.py` shows how the earlier papers were set. The papers behind the lesson Tiling the Planes came first and set the pattern for the warnings.
+
+### Formalize the claim
+
+Pick a result the paper relies on. Define the objects in Lean and state the hypotheses explicitly. For a mathematical paper, formalize the main argument and identify any remaining lemmas or steps outside the proof. For an experiment, prove a property of the method or check a reported comparison from the recorded inputs. A proof about an idealized update does not establish an accuracy gain on new data. Include the assumptions, units, rounding convention and source of any constants. Do not assume the conclusion, introduce unproved axioms or leave proof holes.
+
+- Add a row for **each PDF** to the Lean companions table in `src/papers/README.md`. Follow its four columns exactly. Name a theorem, describe its scope in plain words and record the compiler version, dependencies, check date and outcome. Add the current PDF as the title link in a Releases entry. The builder places the Lean source and scope beside it and links earlier editions.
+- Run `python3 -B src/paper_proofs.py --lean` from the project root before publication. It checks the index and the archived trial inputs and runs Lean on each registered file. For one file, run `lean src/papers/Nagata.lean` with the corresponding filename. The current target is Lean 4.37.1 with the bundled libraries.
+- The normal build checks coverage and entry points. It cannot certify proofs. If the compiler has not run successfully, say **compiler verification pending**. Reserve “formally verified” for the precise statement that passed. Leave the independent review, replication and peer review status separate. Recheck the formalization whenever the method, proof or data changes.
 
 ### Check, correct and review
 
@@ -872,9 +881,10 @@ Keep every address and every section id once it is public. Other pages, test que
 `front.py` holds the text and the order of the blocks, and `front.js` runs them.
 
 - **Newest and updated lessons.** The builder picks the six newest lessons and the twelve most recently revised lessons whose update falls on a later UTC date than their creation. A same-day edit changes the footer but does not qualify as a later revision here. `FRESH` in `front.py` sets the twelve, and `check.py` expects the same number.
-- **Newly updated** is a row of title cards that the reader moves. `title_card` draws a card from the drawing, subject, name and length of a page, so a new lesson needs nothing more. Place the row directly after the illustrated opening and the eight library shortcuts. Keep the subject directory before the zoom so readers can reach a lesson quickly. The opening artwork is a transparent WebP in `src/images/welcome-book.webp`.
-- **Follow one subject further** lists every map with one way through it. `walk` finds that way from the branches in the catalog, with at most five stops.
-- **Make something of your own** shows three tutorials. Their ids stand in `render`.
+- **Newly updated** is a row of title cards that the reader moves. `title_card` draws a card from the drawing, subject, name and length of a page, so a new lesson needs nothing more. Place the row directly after the illustrated opening and the eight library shortcuts. Keep the subject directory before the zoom so readers can reach a lesson quickly. Keep the water drop blue in both stories and on the About progress marker.
+- **The opening** is a lens that travels through the seven pictures of the zoom by itself. `bindPreview` in `zoom.js` runs it. It rests about six seconds at each stop, and `ASKS` in `front.py` gives the question beside the lens, in the order of `ZOOM`. `heroViews` frames each picture and `heroGlows` colors the light behind it, so a new step in the zoom needs a row in all three. The slider, the arrows and a click on the lens end the tour at the chosen stop. The last button stops all movement in the opening, and it has to stay, because the tour repeats. The opening also rests when it is out of view. With less motion the pictures change without a journey. Keep the ids apart from those of the scrolling and still drawings, and link each stop to its `scale-` anchor.
+- **Follow a lesson path** lists every map with one way through it. `walk` finds that way from the branches in the catalog, with at most five stops.
+- **Build your first project** shows three tutorials. Their ids stand in `render`.
 - **Featured lessons.** Draw a cover of 720 by 400 units, save it as `src/cover-<name>.svg` and add a line to `FEATURED` in `front.py` with a question the lesson answers. Give the gradients in the cover their own ids, because all covers share one page. Keep the row to about seven, and take one out when you add one.
 - **Random Page** samples lessons, tutorials and case studies and skips the last page the reader opened.
 
@@ -894,19 +904,25 @@ The `pages` array of the catalog holds pages that describe the site and do not t
 
 **Totals.** In the text, `{{lessons}}`, `{{tutorials}}`, `{{paths}}`, `{{glossary}}` and `{{categories}}` become the current totals, so the numbers never go out of date.
 
-**The timeline.** It draws one seed for every lesson. When you add or move a stop, change its date in `stopDays` in the script as well. The timeline is short on purpose, with one sentence for each stop. In it, `{{since:2026-12-17}}` is the number of today’s lessons that existed by that date, `{{share:2026-12-17}}` is the same as a percentage, and `{{newest}}` and `{{newestDay}}` name the newest lesson.
+**The timeline.** It draws one seed for every lesson. The script reads each date from the timeline’s `time` element. Keep the undated current stop last and match each seed color to its key in `poster.css`. The timeline is short on purpose, with one sentence for each stop. In it, `{{since:2026-12-17}}` is the number of today’s lessons that existed by that date, `{{share:2026-12-17}}` is the same as a percentage, and `{{newest}}` and `{{newestDay}}` name the newest lesson.
 
 **The license.** Keep `LICENSE` beside `src`. The builder copies it to `dist/LICENSE.txt`. The footer links to it on each page. Keep separate notices with third-party material and identify exceptions in About.
 
-**The version.** `{{version}}` and `{{versionDay}}` come from the top of `catalog.json`, and so does the number at the foot of every page. Only the project owner decides when the number changes. When it does, change both values there and add an entry for it to `releases.txt`. The id of the entry is the number with hyphens, such as `v0-0-6`. The foot of every page links to that id, so `check.py` stops when the entry is missing. `hundredth` in the same place names the hundredth lesson.
+**The version.** `VERSION.txt`, beside `src`, is the only place that says which version this is. It holds the number, the day and one sentence on what is new. The foot of every page, About and the box at the top of Releases take them from there. Only the project owner decides when the number changes. To change it:
+
+1. Edit the three lines in `VERSION.txt`.
+2. Copy the newest `relVersion` in `src/releases.txt`, describe the changes and give it the new number, day and id. The id is the number with hyphens, such as `v0-1-0`. Leave the older entries as they are, because they record the past.
+3. Run `python3 -B src/build.py`. It stops and says what is missing if the two files disagree.
+
+`{{version}}`, `{{versionDay}}`, `{{versionAnchor}}` and `{{versionSummary}}` stand for the values on About and Releases. Never type the current number anywhere else. `hundredth` in `catalog.json` names the hundredth lesson.
 
 **Releases.** `src/releases.txt` holds the announcements, the newest first. It is a quiet page.
 
 - *A paper or finding.* Copy a `relItem` into the group of its lesson. Give the date, the standing, the title as a link to the file in `src/papers`, and one to three sentences with the result and its limits. `data-standing` is `tested`, `no` or `proof`, and the filter in `releases.js` uses it. Take the standing and the numbers from the Exploration of the lesson, and change both places together. [The status of a finding](STYLE.md#the-status-of-a-finding) explains the labels. Keep the warning above the list.
 - *A version.* Copy a `relVersion` and say what a reader can now do. Leave out files and tests.
-- *The two boxes at the top* name the newest paper and the newest version. Update them with the lists, then stamp the page.
+- *The two boxes at the top* name the newest paper and the newest version. Update the first with its list, then stamp the page. The second fills itself from `VERSION.txt`.
 
-**Keeping it current.** Replace a stop when the collection takes a new direction, and keep the list to about five. When you change how the site is built or what it stores, update `src/about.txt`.
+**Keeping it current.** Replace a stop when the collection takes a new direction, and keep the list to about six. When you change how the site is built or what it stores, update `src/about.txt`.
 
 ## Lesson Paths
 

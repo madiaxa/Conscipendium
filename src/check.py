@@ -1,6 +1,6 @@
 import re,html,json,sys
 from datetime import datetime,timedelta,timezone
-import edition,paths,stamp
+import edition,paths,stamp,paper_proofs
 from pathlib import Path
 from html.parser import HTMLParser
 class Page(HTMLParser):
@@ -26,6 +26,7 @@ class Page(HTMLParser):
 root=Path(__file__).resolve().parent
 out=root.parent/'dist'
 catalog=json.loads((root/'catalog.json').read_text())
+catalog.update(edition.release())
 library=json.loads((out/'assets/catalog.js').read_text().split('=',1)[1].strip()[:-1])
 terms=json.loads((out/'assets/search.js').read_text().split('=',1)[1].strip()[:-1])
 pages={}
@@ -147,6 +148,15 @@ if new:print('Not stamped yet. Run python3 -B src/stamp.py',' '.join(new))
 for p in catalog['pages']:assert '{{' not in (out/p['url']).read_text(),p['id']
 assert (out/'LICENSE.txt').read_bytes()==(root.parent/'LICENSE').read_bytes()
 assert all('LICENSE.txt' in page.hrefs for page in pages.values())
+# Paper coverage and copying are independent of running the Lean kernel.
+proofs=paper_proofs.inventory()
+paper_proofs.check_trials()
+paper_proofs.check_samples()
+announcements=(out/'releases.html').read_text()
+for pdf,(source,_) in proofs.items():
+ for filename in (pdf,source):
+  assert f'href="assets/papers/{filename}"' in announcements,filename
+  assert (root/'papers'/filename).read_bytes()==(out/'assets/papers'/filename).read_bytes(),filename
 about=(out/'about.html').read_text()
 assert 'Astra 6.3' in about and 'Opus 5.6' in about and str(len(catalog['lessons']))+' lessons in '+str(len(catalog['categories']))+' subjects' in about
 for name in pages:assert (out/name).read_text().count('<nav class="siteLinks"')==1 and (out/name).read_text().count('class="logo"')==1,name
@@ -162,6 +172,7 @@ for name,*values in rows:
  for theme,value in zip(themes,values):assert name+':'+value+';' in theme,(name,value)
 print(len(pages),'pages checked,',sum(len(p['parts']) for p in library),'sections.')
 welcome=(out/'index.html').read_text()
+assert all(f'id="scale-{i}"' in welcome for i in range(7)) and 'id="atlasRange"' in welcome
 assert 'data-action="random"' in welcome and 'href="lessons.html"' in welcome
 # Recently created shows the six newest lessons, and Newly updated the twelve that were revised last after the day they were created.
 created=re.findall('data-created="([^"]+)"',welcome);revised=re.findall('data-updated="([^"]+)"',welcome);known={p['id']:p for p in catalog['lessons']}
@@ -169,7 +180,7 @@ assert len(set(created))==6 and len(revised)==len(set(revised))==12
 assert [edition.born(known[k]) for k in created]==sorted(map(edition.born,catalog['lessons']),reverse=True)[:6]
 assert [known[k]['updated'] for k in revised]==sorted((p['updated'] for k,p in known.items() if p['updated'][:10]>p['created']),reverse=True)[:12]
 row=welcome.split('id="freshRow"')[1].split('freshFoot')[0];assert row.count('class="titleCard"')==row.count('class="illustration"')==12,'Every lesson in Newly updated shows its title card'
-release='v'+catalog['version'].replace('.','-')
+release=catalog['versionAnchor']
 assert 'href="#'+release+'"' in (out/'releases.html').read_text().split('id="papers"')[0]
 assert 'Version '+catalog['version'] in about and all('>v'+catalog['version']+'</a>' in (out/name).read_text() for name in pages)
 assert about.count('class="abStep"')==8 and welcome.count('class="slide"')>3 and all(p['url'] in welcome for p in catalog['lessons']) and about.count('class="puzzleArt"')==4 and '@@' not in about

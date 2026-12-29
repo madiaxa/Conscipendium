@@ -1,0 +1,27 @@
+# fmmarriage|Marriage and other partnerships|marriage|Sort four real reasons into void and voidable|Compare the putative spouse with an unmarried partner
+Tara lied to Finn that she wanted children. She had already decided never to have any. Finn learns this after the wedding and leaves at once. What can he most likely seek?|2|apply|2=Every defect makes a marriage void.
+A couple lives together in Texas for 15 years. They buy a home together. They always tell friends that they do not believe in marriage. Are they informally married?|2|apply|1=Living together long enough creates a marriage.
+Sort these facts by their usual effect on a marriage.|1|recall|A marriage under a threat is void from the start and cannot be confirmed.
+# fmseparation|Ending a marriage|separation|Say what power a court needs for each of three decisions|Read the residence rule of one state
+Jo moves to Idaho, makes a home there and files for divorce after the required time. Jo’s spouse Max has no link with Idaho, but receives proper notice. What can the Idaho court do?|2|apply|1=A valid divorce always settles the money too.
+A spouse spends seven weeks in a motel in another state, gets a divorce there and flies home the next day. The spouse never looked for a home or work there. Why may the home state question the divorce, if the other spouse never took part?|2|interpret|1=States are free to refuse any divorce from another state.
+Match each decision with the power that a court needs.|1|recall|One court that can end a marriage can decide everything.
+# fmsupport|Support|support|Calculate a share of support from two incomes|Explain why old payments cannot be reduced
+A state’s table gives $1,800 a month for the children. One parent’s net income is $7,000 and the other’s is $3,000. By income alone, the share of the first parent is $[[#1260]].|2|calculate|Each parent always pays half of child support.
+Dev must pay $500 a month in child support. Dev loses work on 1 February, gives notice of a request for change on 1 June and gets a hearing in July. Payments are due on the first day. How far back can the court lower the amount?|3|apply|1=The order changes by itself when income falls.
+A parent was refused three court-ordered visits and stops paying child support in response. What is the best evaluation?|2|judge|1=Child support is the price of visits.
+Which statements describe support for a spouse in most states? Choose all that apply.|1|recall|Every divorced spouse has a right to support.
+# fmcustody|Custody and visits|custody|Repeat the state experiment with nobody left in State A|Defend the parent who wants to move
+A child has lived in Utah for three years. Four weeks ago her father took her to Nevada and filed for custody there. Her mother is still in Utah. No court has acted before. Which state has priority?|2|apply|1=The state where the child is present decides custody.
+A judge gives custody to a father because his house has a pool and two spare rooms, while the mother rents a small flat. Both are caring parents, and the child has always lived with the mother. What is the best criticism?|2|judge|1=Mothers have a legal preference in custody cases.
+A fit mother lets a grandfather visit once a month. He asks for every weekend. A judge says, “Children enjoy grandparents, so I grant it.” Why is the order open to attack?|2|apply|1=The Constitution forbids every order for visits by grandparents.
+Put the questions about jurisdiction over a first custody case in order.|1|recall|All states with some connection have equal power over custody.
+A court order in State A gave Kim custody of a boy of nine. Kim has lived with him in State B for two years. The other parent, Lou, still lives in A. Lou has just learned that Kim leaves the boy alone at night. In five to seven sentences, advise Lou on the right court for a lasting change, any faster help, the standard and the facts to prove.|3|judge|After two years in a new state its courts automatically take over.
+# fmparentage|Becoming a parent in law|parentage|Name every person who could be a parent in one assisted birth|Compare guardianship with adoption
+A state wants to end a mother’s rights forever because of neglect. The judge says that neglect is “slightly more likely than not.” What is wrong?|2|apply|3=The criminal standard of proof applies to every termination of parental rights.
+Why did the Supreme Court protect Peter Stanley, but not the father who asked too late in the New York adoption case?|2|explain|1=Marriage is the only way for a father to have constitutional protection.
+Match each path with its usual result.|1|recall|A guardian becomes the legal parent of the child.
+# fmagreements|Agreements within a family|agreements|Test one premarital agreement in Virginia and in California|Mark the terms of an agreement that cannot bind a judge
+Under the uniform act a wife attacks a premarital agreement. She signed freely after reading a full list of her husband’s property. The terms are extremely one-sided. What is the likely result in Virginia?|2|apply|1=Unfair terms alone defeat a premarital agreement under the act.
+Divorcing parents agree in writing that the father keeps the house and pays no child support. Both have lawyers. What must a judge do with the agreement?|2|apply|1=Parents with lawyers can waive support for their child.
+A separation agreement that becomes part of the court’s judgment and loses its separate life as a contract is [[merged]] into the judgment.|1|recall|A separation agreement always stays only a contract.

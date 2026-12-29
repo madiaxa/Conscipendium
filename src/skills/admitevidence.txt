@@ -24,7 +24,7 @@ In federal court, a conviction faces a much stricter test if more than [[#10]] y
 # experts|Opinion evidence|experts|Go through the four conditions for an expert again|Test an opinion that rests on inadmissible reports
 Who must show what before an expert testifies in federal court?|2|explain|1=An expert is thought to be reliable until the opponent proves otherwise.
 Sort the opinions by whether an ordinary witness may give them.|2|apply|Ordinary witnesses are thought to be barred from every opinion.
-In a federal criminal trial an expert is asked about a driver whose car held hidden drugs. Which statement is barred?|3|apply|2=Any statement that bears on knowledge is thought to be barred.
+In a federal criminal trial an expert is asked about a driver whose car held hidden drugs. Which statement is barred?|3|apply|1=Any statement that bears on knowledge is thought to be barred.
 # documents|Documents and objects|documents|Compare proof of an event with proof of a writing’s content|Authenticate a message without its phone
 A tenant testifies, “I paid the rent on the first of May.” The landlord objects that a receipt exists. What result in federal court?|2|apply|1=The best evidence rule is thought to demand the strongest proof of every fact.
 What must a party show to authenticate a text message in federal court?|2|explain|2=One fixed form of proof is thought to be required.

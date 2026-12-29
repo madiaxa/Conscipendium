@@ -224,7 +224,7 @@ function scene(p,id,w=900,h=560){
   const puff=during(p,.75,1.25)*(1-during(p,2.75,3.4)),cloudX=track([[0,430],[1.15,430],[2,1420],[3.4,1450],[7,1450]],p)[0]
   if(puff>0)g+='<g opacity="'+puff.toFixed(2)+'" transform="translate('+n1(cloudX)+' 140) scale('+n1(.55+.55*during(p,.75,2))+')">'+[[-78,12,34],[-40,-8,44],[8,-22,52],[56,-4,42],[92,14,30],[8,16,44]].map(([x,y,r])=>dot(x,y,r,tone([[0,'#ffffff'],[1.2,'#fbfdfd'],[2,'#a7b6c2'],[3,'#c9d4da']],p))).join('')+rect(-104,12,216,32,tone([[0,'#ffffff'],[1.2,'#eef4f6'],[2,'#94a5b3'],[3,'#c9d4da']],p),' rx="16"')+'</g>'
   // The drop itself.
-  if(p<5.75){const [x,y]=track(dropPath,p),r=8/Math.sqrt(zoom)+1,q=1-during(p,5.45,5.75);g+=dot(x,y,r*2.5,'#ffffff',.3*q)+'<path transform="translate('+n1(x)+' '+n1(y)+') scale('+(r/8).toFixed(2)+')" d="M0-13C6-4 9 0 9 5A9 9 0 0 1-9 5C-9 0-6-4 0-13Z" fill="#e4442e" stroke="#fff" stroke-width="2.4" opacity="'+q.toFixed(2)+'"/>'}
+  if(p<5.75){const [x,y]=track(dropPath,p),r=8/Math.sqrt(zoom)+1,q=1-during(p,5.45,5.75);g+=dot(x,y,r*2.5,'#ffffff',.3*q)+'<path transform="translate('+n1(x)+' '+n1(y)+') scale('+(r/8).toFixed(2)+')" d="M0-13C6-4 9 0 9 5A9 9 0 0 1-9 5C-9 0-6-4 0-13Z" fill="var(--water)" stroke="#fff" stroke-width="2.4" opacity="'+q.toFixed(2)+'"/>'}
   s+='<g opacity="'+(1-space).toFixed(2)+'">'+world(.35,far)+world(1,g)+'</g>'
  }
  if(space>0){
@@ -319,7 +319,7 @@ if(steps.length&&steps[0].getBoundingClientRect().height!==undefined){
 
 // One seed for every lesson, oldest in the middle. The golden angle leaves no gaps, however many arrive.
 const golden=Math.PI*(3-Math.sqrt(5)),stops=$$('#abGrowth li'),arrivals=lessons.map(p=>p.created).sort()
-const stopDays=['2026-12-14','2026-12-17','2026-12-22','2026-12-23']
+const stopDays=stops.slice(0,-1).map(el=>el.querySelector('time').dateTime)
 const reached=[...stopDays.map(day=>arrivals.filter(d=>d<=day).length),lessons.length]
 const seedSize=100/Math.sqrt(lessons.length)
 const seedRadius=i=>seedSize*(.42+.24*i/lessons.length)

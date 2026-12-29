@@ -60,11 +60,20 @@ ZOOM=[
  ('0.3 nm across','A molecule of water','Two hydrogen atoms and one oxygen atom. Pull these molecules away from the salt around them, and you can drink the sea. How is it done?','water','membranes','Take the salt out'),
 ]
 
+# One short question for each stop of the opening, in the order of ZOOM. Each links to the same section as its row there.
+ASKS=['How do you land a ship on the Moon?','Which coasts once touched?','What holds an airplane up?','How long is a coastline?','Why does light bend in a drop of water?','How does a cell capture energy?','How do you take the salt out of the sea?']
+
+def asks(pages):
+ # Without a script the first question stays. zoom.js shows the one that belongs to the picture in the lens.
+ assert len(ASKS)==len(ZOOM),'The opening needs one question for each picture in ZOOM'
+ rows=''.join(f"""<a class="atAsk{'' if i else ' on'}" href="{pages[row[3]]['url']}#{row[4]}"><strong>{ask}</strong><span>{row[5]} <span aria-hidden="true">→</span></span></a>""" for i,(ask,row) in enumerate(zip(ASKS,ZOOM)))
+ return f'<div class="atlasAsk" id="atlasAsk">{rows}<i class="atWait" id="atlasWait" aria-hidden="true"></i></div>'
+
 def zoom(pages,total):
  steps=''
- for size,title,question,key,section,link in ZOOM:
+ for i,(size,title,question,key,section,link) in enumerate(ZOOM):
   assert any(part[0]==section for part in pages[key]['parts']),'The zoom names an unknown section: '+key+'#'+section
-  steps+=f'''<div class="zmStep"><div class="zmCaption"><div class="zmStill"></div><span class="zmSize">{size}</span><h3>{title}</h3><p>{question}</p><a href="{pages[key]['url']}#{section}">{link} <span aria-hidden="true">→</span></a></div></div>'''
+  steps+=f'''<div class="zmStep" id="scale-{i}" tabindex="-1"><div class="zmCaption"><div class="zmStill"></div><span class="zmSize">{size}</span><h3>{title}</h3><p>{question}</p><a href="{pages[key]['url']}#{section}">{link} <span aria-hidden="true">→</span></a></div></div>'''
  steps+=f'''<div class="zmStep"><div class="zmCaption"><div class="zmStill"></div><h3>Another question</h3><p>However closely you look, there is one more question inside. This library holds {total} lessons, and each begins with one. Which will you open?</p><a href="lessons.html">See every lesson <span aria-hidden="true">→</span></a></div></div>'''
  return f'''<div class="zoomIntro"><div><h2 id="zoom">From the Moon to a molecule</h2><p>Scroll to look closer. Every lens opens on a smaller world and a new question. The drawings are not to scale.</p></div><a href="#tryLab">Skip the zoom <span aria-hidden="true">↓</span></a></div>
 <div class="zmStory" id="zmStory"><div class="zmFrame" aria-hidden="true"><svg id="zmStage" viewBox="-1000 -450 1600 900" preserveAspectRatio="xMidYMid slice"></svg><div class="zmRule"><div id="zmTicks"></div><i id="zmPin"></i></div></div><div class="zmSteps">{steps}</div></div>'''
@@ -111,7 +120,7 @@ def routes(c,pages):
   way=''.join(f"""<li style="--i:{i}"><a href="{pages[k]['url']}">{pages[k]['name']}</a></li>""" for i,k in enumerate(walk(path)))
   total=len({k for b in path['branches'] for k in b['pages']})
   a+=f"""<article class="route" data-name="{escape(path['name'])}"><h3>{path['name']}</h3><p>{path['about']}</p><ol>{way}</ol><a class="routeAll" href="paths.html#{path['id']}">See all {total} stops on this path <span aria-hidden="true">→</span></a></article>"""
- return f"""<section class="routes seaBand" id="routes" aria-labelledby="follow"><h2 id="follow">Follow one subject further</h2><p>Each broad path suggests an order for lessons and tutorials. Here is one way through. There are also <a href="paths.html">{len(paths.trails(c))} focused paths</a>, such as <a href="paths.html#path/neural-networks">Neural Networks</a> and <a href="paths.html#path/dynamical-systems">Dynamical Systems</a>.</p><div class="bank" id="routePick" role="group" aria-label="Choose a map" hidden></div><div id="routeList">{a}</div></section>"""
+ return f"""<section class="routes seaBand" id="routes" aria-labelledby="follow"><h2 id="follow">Follow a lesson path</h2><p>Each broad path suggests an order for lessons and tutorials. Here is one way through. There are also <a href="paths.html">{len(paths.trails(c))} focused paths</a>, such as <a href="paths.html#path/neural-networks">Neural Networks</a> and <a href="paths.html#path/dynamical-systems">Dynamical Systems</a>.</p><div class="bank" id="routePick" role="group" aria-label="Choose a map" hidden></div><div id="routeList">{a}</div></section>"""
 
 def directory(c,draw):
  # Every lesson on one page, folded by subject. It works without JavaScript and grows with the catalog.
@@ -146,19 +155,38 @@ def render(header,footer,c,pages,draw,read):
   if len(shown)==3 or p['cats'][0] in shown:continue
   shown.append(p['cats'][0])
   events+=f"""<a class="recentItem" href="{p['url']}">{draw(p['id'])}<div class="rcInfo"><div class="rcMeta"><b>{p['category']}</b><span>{p['when']}</span></div><h3>{p['name']}</h3><p>{p['question']}</p><small>{p['length'].split(' · ')[0]} <span aria-hidden="true">→</span></small></div></a>"""
- if events:events=f"""<div class="frontHeading"><div><h2 id="events">Ideas in real events</h2><p>Each case study follows one event and uses what the lessons teach.</p></div><a href="lessons.html#cases">All {len(c['cases'])} case studies <span aria-hidden="true">→</span></a></div>
+ if events:events=f"""<div class="frontHeading"><div><h2 id="events">What happened next?</h2><p>Each case study follows one event and uses what the lessons teach.</p></div><a href="lessons.html#cases">All {len(c['cases'])} case studies <span aria-hidden="true">→</span></a></div>
 <div class="recents eventCards cascade">{events}</div>"""
  return header+f'''<main id="overview" class="welcome">
-<div class="poster">
-<div class="opening">
-<h1>What will you <em>explore</em> today?</h1>
-<p class="dek">A free library of hands-on lessons. Measure a coastline, bend a ray of light or build a neural network.</p>
-<div class="startActions"><a class="primary" href="lessons.html">Browse lessons <span aria-hidden="true">→</span></a><button class="secondary" data-action="random"><i data-icon="shuffle"></i>Random page</button></div>
+<div class="atlas" id="atlas">
+<canvas id="atlasStars" aria-hidden="true"></canvas>
+<div class="atlasCopy">
+<p class="atlasLabel">A free library of interactive lessons</p>
+<h1 aria-label="Look closer."><span class="atWord" aria-hidden="true">Look</span> <span class="atWord atGrow" aria-hidden="true">{''.join(f'<i style="--i:{i}">{x}</i>' for i,x in enumerate('closer'))}<b>.</b></span></h1>
+<p class="atlasLead">Travel from the Moon to a molecule. Every stop asks a question, and a lesson helps you answer it.</p>
+{asks(pages)}
+<div class="startActions"><a href="#zoom">Start the zoom <span aria-hidden="true">↓</span></a><a href="#directory">Browse {len(c['lessons'])} lessons <span aria-hidden="true">→</span></a></div>
 <a id="resumeRecent" hidden></a>
-<div class="frontNumbers"><a href="lessons.html"><strong>{len(c['lessons'])}</strong> lessons</a><a href="#directory"><strong>{len(c['categories'])}</strong> subjects</a><a href="lessons.html#tutorials"><strong>{len(c['tutorials'])}</strong> tutorials</a>{f'<a href="lessons.html#cases"><strong>{len(c["cases"])}</strong> case studies</a>' if c['cases'] else ''}</div>
 </div>
-<img class="bookScene" src="assets/images/welcome-book.webp" width="1536" height="1024" alt="" fetchpriority="high">
-</div>
+<section class="atlasScope" aria-label="Preview the zoom">
+<svg class="atlasSky" viewBox="-320 -300 640 640" aria-hidden="true">
+<g id="atlasGlow"><radialGradient id="atlasHalo"><stop offset=".3" stop-color="currentColor" stop-opacity=".62"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
+<circle r="470" fill="url(#atlasHalo)"/></g>
+<g id="atlasOrbit"><ellipse class="atPath" rx="318" ry="104" transform="rotate(-24)" pathLength="1"/><g id="atlasBehind"></g></g>
+<g class="atGlass"><circle r="246" fill="#0a1730"/>
+<clipPath id="scopeWindow"><circle r="232"/></clipPath>
+<g clip-path="url(#scopeWindow)"><svg id="atlasLens" x="-232" y="-232" width="464" height="464" viewBox="-400 -400 800 800"><circle r="400" fill="#3087be"/><path d="M-330-190L-160-360 32-305 82-169-53-60-229-96ZM-190-45L57-62 121 36 4 225-95 334-123 83Z" fill="#95bb84"/></svg></g>
+<circle class="atRim" r="233"/><path class="atShine" d="M-196-92A216 216 0 0 1-92-196"/>
+<g id="atlasRing"><circle class="atTicks" r="252"/><circle class="atTicks atLong" r="254"/>{''.join(f'<text class="atSize" transform="rotate({-40*i})" y="290">{row[0].split(" of shore")[0].replace(" away","").replace(" across","").replace(" up","").replace("A few hundred meters","300 m")}</text>' for i,row in enumerate(ZOOM))}</g>
+<path class="atPoint" d="M0 262l7 11h-14Z"/></g>
+<g id="atlasBefore"><g id="atlasMoon" transform="translate(-268 -150)"><circle r="23" fill="#e4e6ef"/><path d="M0-23A23 23 0 0 1 0 23 30 30 0 0 0 0-23Z" fill="#8f95b5" opacity=".6"/><g fill="#b8bed7"><circle cx="-9" cy="3" r="7"/><circle cx="4" cy="-12" r="4"/><circle cx="8" cy="9" r="3"/></g></g>
+<path id="atlasDrop" transform="translate(268 150) scale(1.5)" d="M0-13C6-4 9 0 9 5A9 9 0 0 1-9 5C-9 0-6-4 0-13Z" fill="var(--water)" stroke="white" stroke-width="1.6"/></g>
+</svg>
+<div class="atlasDial" role="group" aria-label="Choose a starting point for the story" hidden><button type="button" id="atlasPrev" aria-label="Zoom out"><i data-icon="left"></i></button>
+<div><a id="atlasLink" href="#zoom" aria-live="off"></a><label><span>Moon</span><input id="atlasRange" type="range" min="0" max="{len(ZOOM)-1}" value="0" aria-label="Preview a scale" aria-controls="atlasLens atlasLink atlasAsk"><span>Molecule</span></label></div>
+<button type="button" id="atlasNext" aria-label="Zoom in"><i data-icon="right"></i></button><button type="button" id="atlasPlay" aria-label="Pause the animation" hidden><span class="atPause"><i data-icon="pause"></i></span><span class="atPlay"><i data-icon="play"></i></span></button></div>
+</section></div>
+<div class="atlasBar"><a href="#directory">{len(c['categories'])} subjects</a><a href="paths.html#planner">Plan a route</a><a href="#pickBox" id="pickJump" hidden>Find a suggestion</a><button type="button" data-action="random"><i data-icon="shuffle"></i> Random page</button></div>
 <nav aria-label="Explore Conscipendium" class="startNav">
 <a href="lessons.html"><i data-icon="book"></i>Lessons</a>
 <a href="paths.html"><i data-icon="branch"></i>Lesson Paths</a>
@@ -170,24 +198,26 @@ def render(header,footer,c,pages,draw,read):
 <a href="lessons.html#glossary"><i data-icon="term"></i>Glossary</a>
 </nav>
 {fresh(dated,draw)}
-<section class="pickBox" id="pickBox" aria-labelledby="pickName" hidden><div class="freshHead"><h2 id="pickName">Something for today</h2><a href="paths.html#planner">Plan a learning route <span aria-hidden="true">→</span></a></div><div class="pickAsk"><div><small id="wishName">I would like to</small><div class="bank" id="pickWish" role="group" aria-labelledby="wishName"></div></div><div id="pickTime"><small id="spanName">I have time for</small><div class="bank" id="pickSpan" role="group" aria-labelledby="spanName"></div></div></div><ul id="pickList"></ul><div class="pickFoot"><button type="button" class="secondary" id="pickMore"><i data-icon="shuffle"></i>Show three more</button><span id="pickSaid" role="status"></span></div></section>
-<div class="frontHeading"><div><h2 id="directory">Browse by subject</h2><p>Search all six formats or open a subject to see its lessons.</p></div><a href="lessons.html">Filter by time or sort <span aria-hidden="true">→</span></a></div>
+<section class="atlasIndex" aria-labelledby="directory">
+<div class="frontHeading"><div><h2 id="directory">Browse by subject</h2><p>Search across the library or open one of {len(c['categories'])} subjects.</p></div><a href="lessons.html">Filter by time or sort <span aria-hidden="true">→</span></a></div>
 <div class="frontSearch" id="frontSearch" hidden><label for="frontQuery"><i data-icon="search"></i>Find a title</label><input type="search" id="frontQuery" placeholder="Try water, antenna or Apollo" autocomplete="off" aria-controls="frontResults"><button id="frontClear" type="button" hidden>Clear</button><span role="status" id="frontCount"></span></div>
 <div class="directory cascade" id="frontShelves">{directory(c,draw)}</div>
 <ul id="frontResults" hidden></ul>
+</section>
+<section class="pickBox" id="pickBox" aria-labelledby="pickName" hidden><div class="freshHead"><h2 id="pickName">Choose by goal and time</h2><a href="paths.html#planner">Plan a learning route <span aria-hidden="true">→</span></a></div><div class="pickAsk"><div><small id="wishName">I would like to</small><div class="bank" id="pickWish" role="group" aria-labelledby="wishName"></div></div><div id="pickTime"><small id="spanName">I have time for</small><div class="bank" id="pickSpan" role="group" aria-labelledby="spanName"></div></div></div><ul id="pickList"></ul><div class="pickFoot"><button type="button" class="secondary" id="pickMore"><i data-icon="shuffle"></i>Show three more</button><span id="pickSaid" role="status"></span></div></section>
 {zoom(pages,len(c['lessons']))}
-<section class="tryLab nightBand" id="tryLab" aria-labelledby="tryName" hidden><div class="tryText"><p class="eyeline">Try one now</p><h2 id="tryName">A cannon above the sky</h2><p>Imagine a cannon on a tower 640 km high, where no air slows the ball. A slow ball drops nearby. Can you make one that never lands?</p><div id="tryVars"></div><div class="tryButtons"><button type="button" class="primary" id="tryFire">Fire</button><button type="button" class="secondary" id="tryClear">Clear the sky</button></div><p id="tryRead" role="status">Guess a speed first. Then fire and compare.</p><a href="{link('moon')}#conic">Follow the ball to the Moon →</a></div>
+<section class="tryLab nightBand" id="tryLab" aria-labelledby="tryName" hidden><div class="tryText"><p class="eyeline">Try one now</p><h2 id="tryName">Can you launch a ball into orbit?</h2><p>Imagine a cannon on a tower 640 km high, where no air slows the ball. A slow ball drops nearby. Can you make one that never lands?</p><div id="tryVars"></div><div class="tryButtons"><button type="button" class="primary" id="tryFire">Fire</button><button type="button" class="secondary" id="tryClear">Clear the sky</button></div><p id="tryRead" role="status">Guess a speed first. Then fire and compare.</p><a href="{link('moon')}#conic">Follow the ball to the Moon →</a></div>
 <svg id="tryView" viewBox="0 0 640 430" role="img" aria-label="The round Earth with a cannon on a tower, and the paths of the balls fired from it"><rect width="640" height="430" fill="#111735"/>{stars()}<circle cx="320" cy="170" r="118" fill="#7fb2e6" opacity=".14"/><circle cx="320" cy="170" r="102.8" fill="#3b73a8"/><path d="M250 120q34-34 62-22t10 34-34 20-8 34-30-10-0-56ZM352 176q30-14 46 8t-14 44-34 4-12-32 14-24Z" fill="#7fa870"/><path d="M320 68V57" stroke="#fff" stroke-width="4"/><path d="M313 57h15" stroke="#ff9b83" stroke-width="5" stroke-linecap="round"/><g id="tryTrails"></g><polyline id="tryPath" points=""/><g id="tryBall" transform="translate(320 56.9)"><circle r="5" fill="#fff"/></g></svg></section>
 <div class="softBand featured"><div><h2 id="featured">{COUNT[sum(f[0] in pages for f in FEATURED)]} questions to start with</h2><p>Turn through the covers and open the one you would like to answer.</p></div>
 {carousel(pages,read)}
 </div>
-{hundred(c)}
-{events}
 {routes(c,pages)}
-<div class="frontHeading"><div><h2 id="created">Recently created</h2></div><a href="releases.html">Papers and site updates <span aria-hidden="true">→</span></a></div>
-<div class="recents cascade">{created}</div>
-<section class="fieldBand makeBand" aria-labelledby="make">{bloom()}<div class="freshHead"><div><h2 id="make">Make something of your own</h2><p>Try a first project in code, design or music.</p></div><a href="lessons.html#tutorials">All {len(c['tutorials'])} tutorials <span aria-hidden="true">→</span></a></div>
+{events}
+<div class="frontHeading"><div><h2 id="created">Latest additions</h2></div><a href="releases.html">Papers and site updates <span aria-hidden="true">→</span></a></div>
+<div class="recents arrivalList cascade">{created}</div>
+<section class="fieldBand makeBand" aria-labelledby="make">{bloom()}<div class="freshHead"><div><h2 id="make">Build your first project</h2><p>Try a first project in code, design or music.</p></div><a href="lessons.html#tutorials">All {len(c['tutorials'])} tutorials <span aria-hidden="true">→</span></a></div>
 <div class="makeCards cascade">{made}</div></section>
+{hundred(c)}
 <p class="promise">No account and no ads. Your progress stays in this browser. <a href="about.html">About Conscipendium</a></p>
 </main>'''+footer
 

@@ -2134,6 +2134,33 @@ run('index',`
 assert.equal(zoomScenes.length,zoomInks.length);assert.equal(zoomScenes.length,zoomPowers.length)
 assert.equal(fs.readFileSync('dist/index.html','utf8').split('class="zmStep"').length-1,zoomScenes.length)
 zoomScenes.forEach((_,i)=>assert(!/NaN|undefined|Infinity/.test(zoomStill(i,'t'+i)),'Bad number in picture '+i))
+// The dial links into the actual story, from the Moon through the molecule.
+const scaleSteps=Array.from(fs.readFileSync('dist/index.html','utf8').matchAll(/class="zmStep" id="(scale-[0-9]+)"/g),
+ m=>({id:m[1],querySelector:q=>({textContent:q})}))
+const dial=$('#atlasRange')
+assert.equal(dial.max??String(scaleSteps.length-1),String(scaleSteps.length-1))
+assert.equal(scaleSteps.length,zoomScenes.length-1)
+assert.equal(heroViews.length,scaleSteps.length);assert.equal(heroGlows.length,scaleSteps.length)
+assert.equal(fs.readFileSync('dist/index.html','utf8').split('class="atAsk').length-1,scaleSteps.length)
+bindPreview(scaleSteps)
+scaleSteps.forEach((_,i)=>assert($('#atlasLens').innerHTML.includes(zoomScene(i,'atlas'+i))))
+for(let i=0;i<scaleSteps.length;i++){
+ dial.value=String(i)
+ dial.oninput()
+ assert.equal($('#atlasLink').href,'#scale-'+i)
+ assert.equal($('#atlasPrev').disabled,i===0)
+ assert.equal($('#atlasNext').disabled,i===scaleSteps.length-1)
+}
+$('#atlasPrev').onclick()
+assert.equal(dial.value,'5')
+$('#atlasNext').onclick()
+assert.equal(dial.value,'6')
+$('#atlasLens').onclick()
+assert.equal(dial.value,'0')
+// The lens frames each stop as planned, and the journey back passes fewer than three pictures in a second at its fastest.
+heroViews.forEach((v,i)=>heroView(i).forEach((x,k)=>assert(Math.abs(x-v[k])<1e-9)))
+assert(1.5*6/(heroTime(6)/1000)<3)
+for(let turn=0;turn<7;turn+=.1){const p=heroOrbit(turn);assert(Math.abs(p.x)<310&&Math.abs(p.y)<200)}
 let before=-1
 for(let p=0;p<zoomScenes.length;p+=.01){const at=zoomCamera(Math.min(p,zoomScenes.length-1)),sizes=zoomScenes.map((_,i)=>zoomSize(at,i));assert(at>=before);before=at;assert(sizes.some(s=>s>=1),'A gap in the zoom at '+p);assert(sizes.filter(Boolean).length<=3)}
 `)
@@ -3365,4 +3392,69 @@ for(const [i,word] of ['Only the zero','Unique solution','Kernel dimension 2','i
  says('acResult',word)
  for(const a of [0,1,2]){tune('acSliceParam0',a);assert(!$('#acDots').innerHTML.includes('NaN'))}
 }
+`)
+
+// Automata and strategic decisions
+const machineControls=`
+const adjust=(id,v)=>{const el=$('#'+id);el.value=String(v);el.oninput()}
+const includesText=(id,t)=>{const s=$('#'+id).textContent;assert(s.includes(t),id+' '+s+' expected '+t)}
+`
+run('abstract-machines',machineControls+`
+includesText('mcRead','[7]')
+adjust('mcSetParam0',5);includesText('mcRead','[14]')
+adjust('mcSetParam1',1);includesText('mcRead','[-14]')
+adjust('mcSetParam0',0);includesText('mcRead','[]')
+includesText('costRead','124 versus 120')
+adjust('costSetParam0',32);includesText('costRead','6 searching')
+`)
+run('automata',machineControls+`
+includesText('dfaResult','3, 5')
+assert.equal(($('#dfaRun').innerHTML.match(/>On</g)||[]).length,2)
+for(let n=0;n<=8;n++)for(let i=0;i<2**n;i++){
+ const word=n?i.toString(2).padStart(n,'0'):''
+ adjust('dfaBits',word)
+ includesText('dfaResult',word.endsWith('101')?'Accept.':'Reject.')
+}
+adjust('dfaBits','10x');includesText('dfaResult','Enter up to')
+assert.equal($('#dfaRun').innerHTML,'')
+`)
+run('computability',machineControls+`
+includesText('bbRead','State A. Head at 0. Marks 2')
+adjust('bbSetParam0',6);includesText('bbRead','H (halted). Head at 0. Marks 4')
+adjust('bbSetParam1',1);includesText('bbRead','State A. Head at 0. Marks 4')
+adjust('bbSetParam0',0);includesText('bbRead','Marks 0')
+`)
+run('cellular-automata',machineControls+`
+includesText('caRead','Positions -8, 8.')
+for(let t=0;t<=15;t++){
+ adjust('caSetParam1',t)
+ includesText('caRead',', '+2**t.toString(2).split('0').join('').length+' marked.')
+}
+for(let r=0;r<256;r++)for(let i=0;i<8;i++)assert.equal(nextRow([i>>2,(i>>1)&1,i&1],r,false)[1],(r>>i)&1)
+for(let n=0;n<256;n++){
+ const row=Array.from({length:8},(_,i)=>(n>>i)&1)
+ assert.equal(nextRow(row,184,true).join('').split('1').length,row.join('').split('1').length)
+}
+adjust('caSetParam0',170);adjust('caSetParam1',1);adjust('caSetParam2',-15)
+includesText('caRead','0 marked.')
+adjust('caSetParam3',1);includesText('caRead','Positions 15.')
+`)
+run('rational-agents',machineControls+`
+includesText('agRead','67.60. Maximum fee 15.60')
+assert($('#agCounts').innerHTML.includes('<td>24.00</td><td>14.00</td><td>38.00</td>'))
+adjust('agSetParam1',20);includesText('agRead','fee 0.00')
+adjust('agSetParam1',0);adjust('agSetParam2',100);includesText('agRead','fee 30.00')
+adjust('agSetParam0',0);includesText('agCases','impossible')
+for(const prior of [0,15,30,50,100])for(const a of [0,50,100])for(const b of [0,50,100]){
+ adjust('agSetParam0',prior);adjust('agSetParam1',a);adjust('agSetParam2',b)
+ assert(!/NaN|Infinity/.test($('#agCases').textContent+$('#agRead').textContent))
+}
+`)
+run('algorithmic-game-theory',machineControls+`
+includesText('routeRead','equilibrium 100.0%')
+adjust('routeSetParam1',30);includesText('routeRead','Stable flow. Ring at equilibrium 50.0% with mean travel 45.00')
+adjust('routeSetParam1',90);includesText('routeRead','equilibrium 0.0%')
+includesText('bidRead','Kim pays 6 and gains 1')
+adjust('bidSetParam0',6);includesText('bidRead','Jo wins')
+adjust('bidSetParam1',16);adjust('bidSetParam0',12);includesText('bidRead','Kim pays 10 and gains -3')
 `)

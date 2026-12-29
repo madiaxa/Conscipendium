@@ -15,7 +15,8 @@ def normalize(s):
  return re.sub('[^a-z0-9α-ω]+',' ',re.sub('[\u0300-\u036f]','',unicodedata.normalize('NFKD',s.lower()))).strip()
 # Subjects that were merged keep their old address, such as lessons.html#logic.
 assert all(old not in categories and new in categories for old,new in catalog["movedCategories"].items())
-import projects,learning,assess,edition,front,paths,topics
+import projects,learning,assess,edition,front,paths,topics,paper_proofs
+proof_index=paper_proofs.inventory()
 lessons=catalog["lessons"]
 library=edition.prepare(catalog)
 places=paths.index(catalog)
@@ -292,6 +293,7 @@ def write_page(url,s,slug):
   s=s.replace('</head>','<link rel="stylesheet" href="assets/topics.css"></head>')
  if slug in ('index','about'):s=s.replace('</head>','<link rel="stylesheet" href="assets/poster.css"></head>')
  if slug=='about':s=front.artwork(s,illustration)
+ if slug=='releases':s=paper_proofs.release_links(s,proof_index)
  # Lessons and tutorials open with their own drawing beside the title.
  if slug in by_id and by_id[slug]['kind'] in ('lesson','tutorial','case'):
   s,n=re.subn(r'(<h1>.*?</h1><div class="timing".*?</div>)',lambda m:'<div class="masthead"><div>'+m[1]+'</div>'+illustration(slug)+'</div>',s,count=1,flags=re.S)
@@ -328,7 +330,7 @@ def write_page(url,s,slug):
  else:s=re.sub(r'(<main[^>]*>)',lambda m:m[1]+bar,s,count=1)
  s=s.replace('<body>',f'<body data-page="{slug}">').replace('"mark.svg"','"assets/mark.svg"').replace('"style.css"','"assets/style.css"')
  s=s.replace('<script defer src="app.js"></script>',''.join('<script defer src="assets/'+k+'.js"></script>' for k in scripts))
- s=s.replace('</main>',edition.site_links.replace('VERSION',catalog['version']).replace('ANCHOR',catalog['version'].replace('.','-'))+'</main>')
+ s=s.replace('</main>',edition.site_links.replace('VERSION',catalog['version']).replace('vANCHOR',catalog['versionAnchor'])+'</main>')
  if slug in ('about','releases','index','paths','topics','projects'):s=s.replace('<a href="'+url+'">','<a href="'+url+'" aria-current="page">')
  emit(out/url,s)
 testpage=home.split('<main class="home"')[0].replace('Lesson library','Tests').replace('Skip to lessons','Skip to tests').replace('Find a hands-on lesson by subject or by the time you have available.','Test your understanding with interactive, written and multiple-choice questions and worked explanations.')

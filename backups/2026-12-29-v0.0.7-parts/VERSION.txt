@@ -1,0 +1,6 @@
+version: 0.0.7
+released: 2026-12-29
+summary: A Welcome page that moves, a full course for the California Bar exam, and fourteen lessons on graphs and topology.
+
+# This file is the only place that says which version of Conscipendium this is.
+# To release a new one, change the three lines above, add an entry to src/releases.txt and run: python3 -B src/build.py

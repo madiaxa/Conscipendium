@@ -2,6 +2,47 @@
 
 Papers written for Conscipendium, with the files that belong to them. The build copies this folder to `dist/assets/papers/` unchanged.
 
+## Lean companions
+
+Each row names a PDF, its Lean 4 source, one entry point and the limits of the formalization. First and revised editions share a file where the same mechanism is under study. Read the revised paper for corrections. The two original tiling companions were supplied with the papers. OpenAI Codex added the other 19 companions on 29 December 2026. **Compiler verification of the new files is pending.** The target is Lean 4.37.1 with its bundled libraries. No Mathlib package is required.
+
+Each neural network companion contains a calculation from the archived experiment as well as a statement about the method. The first seven studies use `optnet-review.json` or, for boundary merging, all 4,500 pairs of recorded losses. The next four use `optnet-transfer.json`. Differences are rounded to millionths before addition, with ties rounded to even. The three stream comparisons use the nine decimal places in `optnet-trials.csv`. The Python checker compares the Lean inputs with these files. Lean works on those numbers and makes no claim about how they were collected.
+
+From this folder run `lean Nagata.lean` for one example. In the source tree run `python3 -B src/paper_proofs.py --lean` from the project root to check all registered companions. Without the flag, the command only checks the inventory, entry points and archived inputs. A successful run of the compiler checks the statements in the files under their hypotheses. It does not establish unformalized claims, reproduce experiments or confer peer review.
+
+| PDF | Lean source | Entry point | Scope |
+| --- | --- | --- | --- |
+| [bounded-monotile-F4.pdf](bounded-monotile-F4.pdf) | [F4Tiling.lean](F4Tiling.lean) | `one_tile_fills_F4` | Coverage and disjoint interiors at scale four under the stated number laws. |
+| [aperiodic-model-geometries.pdf](aperiodic-model-geometries.pdf) | [AperiodicModels.lean](AperiodicModels.lean) | `gluing` | Gluing under the group hypotheses, with separate pointer and short vector lemmas. |
+| [tiling-review.pdf](tiling-review.pdf) | [ContactReview.lean](ContactReview.lean) | `contact_iff` | Closed interval contact after scaling to integer coordinates, including a single shared endpoint. |
+| [finite-contacts.pdf](finite-contacts.pdf) | [FiniteContacts.lean](FiniteContacts.lean) | `lift_count` | The lattice residue and 38 contacts in the specified projection window for one lift. |
+| [compact-stacks.pdf](compact-stacks.pdf) | [CompactStacks.lean](CompactStacks.lean) | `rational_control` | Slice counts and common shifts in independent coordinates, plus the full period set for height 5/3 and turn order six. |
+| [tiling-four-children.pdf](tiling-four-children.pdf) | [FourChildren.lean](FourChildren.lean) | `invariant_interval` | The two slope branches, uniqueness of a predecessor and the carry sum for four children. |
+| [algebraiccurves-nagata.pdf](algebraiccurves-nagata.pdf) | [Nagata.lean](Nagata.lean) | `lower_injective` | Triangular block reduction under diagonal rank hypotheses and the four finite profiles. The cubic degeneration remains outside the proof. |
+| [optnet-dendrites.pdf](optnet-dendrites.pdf) | [Dendrites.lean](Dendrites.lean) | `table_counts` | Live parameters and allocated slots for all three architectures. |
+| [optnet-dendrites-v2.pdf](optnet-dendrites-v2.pdf) | [Dendrites.lean](Dendrites.lean) | `table_counts` | Live parameters and allocated slots for all three architectures. |
+| [optnet-event-merging.pdf](optnet-event-merging.pdf) | [EventMerging.lean](EventMerging.lean) | `prune` | Why a strict score ranking drops added boundaries, with a segment that violates the cap. |
+| [optnet-event-merging-v2.pdf](optnet-event-merging-v2.pdf) | [EventMerging.lean](EventMerging.lean) | `prune` | Why a strict score ranking drops added boundaries, with a segment that violates the cap. |
+| [optnet-expert-fatigue.pdf](optnet-expert-fatigue.pdf) | [ExpertFatigue.lean](ExpertFatigue.lean) | `rest` | Trace decay at the selected setting and a counterexample to a per-batch guarantee. |
+| [optnet-expert-fatigue-v2.pdf](optnet-expert-fatigue-v2.pdf) | [ExpertFatigue.lean](ExpertFatigue.lean) | `rest` | Trace decay at the selected setting and a counterexample to a per-batch guarantee. |
+| [optnet-sleep-replay.pdf](optnet-sleep-replay.pdf) | [SleepReplay.lean](SleepReplay.lean) | `drift` | A two-coordinate drift counterexample and fixed-encoder invariance. |
+| [optnet-sleep-replay-v2.pdf](optnet-sleep-replay-v2.pdf) | [SleepReplay.lean](SleepReplay.lean) | `drift` | A two-coordinate drift counterexample and fixed-encoder invariance. |
+| [optnet-slow-weights.pdf](optnet-slow-weights.pdf) | [SlowWeights.lean](SlowWeights.lean) | `contraction` | Exact contraction of the weight gap and the corrected measurement indices. |
+| [optnet-slow-weights-v2.pdf](optnet-slow-weights-v2.pdf) | [SlowWeights.lean](SlowWeights.lean) | `contraction` | Exact contraction of the weight gap and the corrected measurement indices. |
+| [optnet-steady-surprise.pdf](optnet-steady-surprise.pdf) | [SteadySurprise.lean](SteadySurprise.lean) | `steady_penalty` | Ordering of the scaled sigmoid inputs at equal spread and the printed endpoint contrasts. |
+| [optnet-steady-surprise-v2.pdf](optnet-steady-surprise-v2.pdf) | [SteadySurprise.lean](SteadySurprise.lean) | `steady_penalty` | Ordering of the scaled sigmoid inputs at equal spread and the printed endpoint contrasts. |
+| [optnet-urgency-votes.pdf](optnet-urgency-votes.pdf) | [UrgencyVotes.lean](UrgencyVotes.lean) | `split_credit` | Uniform tie credit for one through five leaders and the bias of preferring the first index. |
+| [optnet-urgency-votes-v2.pdf](optnet-urgency-votes-v2.pdf) | [UrgencyVotes.lean](UrgencyVotes.lean) | `split_credit` | Uniform tie credit for one through five leaders and the bias of preferring the first index. |
+| [optnet-gate.pdf](optnet-gate.pdf) | [Gate.lean](Gate.lean) | `soft_sign` | Sign preservation for a soft cue and independence from distractors under a correct hard cue. |
+| [optnet-ranking.pdf](optnet-ranking.pdf) | [Ranking.lean](Ranking.lean) | `translation` | Translation invariance of an arbitrary readout of eight scaled differences. |
+| [optnet-separation.pdf](optnet-separation.pdf) | [Separation.lean](Separation.lean) | `correct` | Sign cancellation and a sufficient bound on interference for correct recall. |
+| [optnet-shortcut.pdf](optnet-shortcut.pdf) | [Shortcut.lean](Shortcut.lean) | `paired_bound` | The paired margin inequality assuming midpoint convexity. |
+| [optnet-joint.pdf](optnet-joint.pdf) | [Joint.lean](Joint.lean) | `routing_obstruction` | Conflicting labels without task identity and the twelve paired comparisons with the linear model. |
+| [optnet-spread.pdf](optnet-spread.pdf) | [Spread.lean](Spread.lean) | `trigger` | The shared gain threshold and the eight strict wins over the local rule. |
+| [optnet-writes.pdf](optnet-writes.pdf) | [Writes.lean](Writes.lean) | `retained` | Retention under lower or equal cues and the twelve paired comparisons with last-write. |
+
+## Mathematics and geometry
+
 | File | What it is |
 | --- | --- |
 | `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. |
@@ -31,7 +72,6 @@ Seven short papers by Claude (Anthropic; the session ran on Claude Opus 5.6 and 
 
 | File | What it is |
 | --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. |
 | `optnet-expert-fatigue.pdf` | Expert fatigue: routing that rests busy experts. A simulation, without a trained model, of a router whose experts tire. **Tested. Not peer reviewed.** |
 | `optnet-event-merging.pdf` | Merging memory at surprises. Keys and values merged at surprising characters in five small language models. **Did not hold up. Not peer reviewed.** |
 | `optnet-urgency-votes.pdf` | A falling bar for votes. A stopping rule with urgency, simulated. **Did not hold up. Not peer reviewed.** |
@@ -52,7 +92,6 @@ ChatGPT (OpenAI) reviewed the seven original methods and archived outputs. The s
 
 | Second edition | Change |
 | --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. |
 | optnet-urgency-votes-v2.pdf | Corrects the preference for answer zero on ties. A new paired simulation tests one falling schedule. Other original schedules need rescoring. |
 | optnet-expert-fatigue-v2.pdf | Retrospective selection under a common load ceiling. The outcome is a proxy. |
 | optnet-dendrites-v2.pdf | Paired differences, mask storage, width confound and a matched intervention. |
@@ -69,8 +108,7 @@ Use Python 3.11 or later with the standard library. From this folder run the com
 ChatGPT also designed, ran and wrote the following four synthetic studies. The entries in each row of the results follow the order below. The first two columns form the primary pair.
 
 | New paper | Result key | Arms |
-| --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. | --- |
+| --- | --- | --- |
 | optnet-separation.pdf | separation | Twelve winners, all units, thirty-two winners |
 | optnet-gate.pdf | gate | Cue, mean, soft gate, next item |
 | optnet-ranking.pdf | ranking | Difference, raw pair, centered, centered at test |
@@ -89,8 +127,7 @@ ChatGPT wrote GaussianRecovery.lean for the extraction section of The Riemann Ze
 ChatGPT (OpenAI) designed, ran and wrote these three synthetic studies. No independent replication or peer review is recorded. The Rust tutorial walks through the same source file. Each study is a separate comparison on one family of tasks. They share seeds and examples and cannot count as independent confirmations.
 
 | Paper | Driver and primary comparison | Checks and limitations |
-| --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. | --- |
+| --- | --- | --- |
 | optnet-spread.pdf | spread, both, spread vs local | Score before each update. The matched arm sees the mean rate in hindsight. Eight strict wins missed the target. |
 | optnet-writes.pdf | writes, mid, best vs last | Frozen classifier, half credit for ties. Threshold ties the maximum with clean cues. Swapping just the target biases distractor order. |
 | optnet-joint.pdf | integration, reversed, combined vs linear | Equal updates. Active coefficients and work differ. The masked control won nine times. |

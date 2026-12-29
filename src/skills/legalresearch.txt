@@ -1,0 +1,25 @@
+# question|Research questions|question|Name the five facts to settle before you search|Turn two complaints from daily life into research questions
+A client asks, “Can my landlord raise my rent like this?” Which fact is most needed before you can choose the law to search?|2|explain|3=Feelings about a dispute are thought to decide the law.
+A word or phrase with a fixed meaning in law is called a term of [[art]].|1|recall|Any difficult word is thought to have a special legal meaning.
+A search for deposit AND landlord brings 4,000 results. What is the best next step?|2|apply|3=Many results are thought to mean that the law is unclear.
+Noor’s landlord returned nothing after a move. Sort the facts by whether they are likely to change which rule applies or what it gives.|3|apply|Every detail that a client mentions is thought to belong in the search.
+# secondary|Secondary sources|secondary|Read the table of secondary sources again|Choose a first source for a field you do not know
+Sort the sources into law and writing about law.|1|recall|A Restatement is thought to be a statute.
+A brief cites a legal encyclopedia for a deadline that a state statute sets. What should the writer do?|2|judge|1=More secondary sources are thought to equal the law.
+You know nothing about maritime salvage and have one hour. Which first step is likely to save the most time?|2|apply|2=A case database is thought to be the natural first step.
+# primary|Finding primary law|primary|Go through the five kinds of primary law in order again|Find the rule behind a phrase that a statute hands to an agency
+A statute says that employers must provide “adequate ventilation as prescribed by the board.” Where do you look next?|2|apply|1=An undefined word is thought to be a question for a dictionary first.
+You have a good case on a statute. Which search leads forward in time?|2|explain|1=The citations inside a case are thought to show what happened after it.
+You find a California Court of Appeal opinion marked “Not to be published.” It fits your facts. What may you generally do with it in another case?|2|recall|2=A label is thought to be enough to allow the citation.
+A California regulation, a statute and a decision all concern one question. Put these steps in a sensible order for a question that a statute covers.|2|apply|Cases are thought to be the natural first step for every question.
+# checking|Checking authority|checking|Recall the five tests in order|Check three citations from a real document
+Put the five tests of an authority in the order in which this method applies them.|1|recall|Later history is thought to come before the question of whether the source exists.
+A computer tool supplies a case and adds, “I have verified this citation.” What does that sentence prove?|2|judge|1=A tool’s own assurance is thought to be a check.
+A citator shows a red mark beside a decision you want to use. What is the right next step?|3|apply|1=A sign is thought to replace reading.
+Which statements about the California rules on citations in force from 1 January 2027 are accurate? Choose all that apply.|2|apply|The statute is thought to forbid the tools themselves.
+An opinion from 1995 applies a statute that has been amended several times since. You want to rely on the opinion for events in 2026. Explain what you must check and how you would report it.|3|explain|An opinion from a high court is thought to stay good whatever happens to the statute.
+# stopping|Ending a search|stopping|List the signs that a search is finished|Write three sentences that separate known, likely and unchecked
+Three websites state the same rule and all link to one article. How many independent confirmations do you have?|2|explain|1=Repetition is thought to be confirmation.
+After 40 minutes your searches have found nothing on a question. What does this method suggest?|2|apply|1=No result is thought to mean no right.
+Which report states the certainty of research most honestly?|3|judge|3=Effort is thought to measure certainty.
+Match each column of a research log with what it is for.|2|recall|A log is thought to be a list of good cases only.

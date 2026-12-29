@@ -20,69 +20,137 @@ body:not([data-font]),body[data-font=Original]{--serif:"Young Serif",Georgia,ser
 .eyeline{font:600 1rem/1.4 var(--sans);letter-spacing:0;text-transform:none}
 .eyeline:before{content:none}
 
-/* A book opens on the library. Preserve the reader's palette and contrast settings. */
+/* The opening and the scrolling lens share the same seven drawings. */
+body{--water:#167ce1}
 body[data-page=index]:not(.dark,.extra-contrast,[data-palette=sand]){
- --paper:#fcfaf4;--ink:#152b3a;--body:#374655;--soft:#f5f2e9;--muted:#59636a;--line:#dad8cf
+ --paper:#fbfaf6;--ink:#122b43;--body:#30495c;--soft:#f0f2ef;--muted:#526375;--line:#ced8da
 }
-body[data-page=index][data-palette=classic]:not(.dark,.extra-contrast){--red:#b83321}
+body[data-page=index][data-palette=classic]:not(.dark,.extra-contrast){--red:#125b96;--tint:#e8f3fb;--field:#143957;--deep:#0e213d}
 [data-page=index] .brand .logo{color:var(--red)}
 @media(min-width:980px){[data-page=index] .bar{width:min(90%,1232px)}}
-.poster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3%;align-items:center;padding-block:clamp(2.4rem,4vw,4.2rem)}
-.poster h1{font:400 min(5.52vw,4.74rem)/1.07 var(--serif);letter-spacing:-.037em;margin:0 0 1.35rem;text-wrap:balance;color:var(--ink)}
-.poster h1 em{color:var(--red);font-style:italic}
-.poster .dek{font-size:clamp(1.05rem,1.44vw,1.25rem);line-height:1.55;max-width:27em;text-wrap:pretty}
-.bookScene{display:block;width:100%;height:auto}
-.dark .bookScene{filter:drop-shadow(0 0 1px #fff8)}
-.poster .startActions :is(a,button){min-height:3.1rem;padding:.75rem 1.35rem;border-radius:100px;font-size:1rem;font-weight:600}
-.poster .primary span{font:400 1.4em/1 var(--sans);margin-left:.35rem}
-.poster .secondary{background:transparent;border-color:color-mix(in srgb,var(--ink) 38%,var(--paper))}
-.poster .secondary:hover{border-color:var(--red)}
-.poster .frontNumbers{gap:.6rem 0;margin-top:1.65rem;font-variant-numeric:tabular-nums}
-.poster .frontNumbers a{font-size:.95rem;align-items:center;gap:.26em}
-.poster .frontNumbers strong{font:650 1em/1.25 var(--sans)}
-.poster .frontNumbers a+a:before{content:"";width:3px;height:3px;border-radius:50%;background:currentColor;margin-inline:.85em}
-.poster .frontNumbers a:hover{color:var(--red)}
-.welcome .promise{margin:2rem 0;line-height:1.65}
-.welcome .promise a{white-space:nowrap}
-.startNav{display:grid;border-block:1px solid var(--line);grid-template-columns:repeat(8,minmax(0,1fr));gap:0;padding:1.2rem 0;margin:0}
-.startNav a{position:relative;flex-direction:column;justify-content:center;text-align:center;padding:.55rem .25rem;gap:.6rem;font:550 .96rem/1.25 var(--sans);border-radius:6px}
-.startNav a+a:before{content:"";position:absolute;left:0;top:12%;height:76%;border-left:1px solid var(--line)}
-.startNav .ico{width:28px;height:28px;stroke-width:1.55}
+.atlas,.atlasBar{margin-inline:calc(50% - 50vw);padding-inline:var(--side);color:#f4f8ff;background:var(--night)}
+.atlas{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(1rem,3vw,3rem);align-items:center;min-height:min(calc(100svh - var(--header) - 3.4rem),53rem);padding-block:clamp(1.4rem,2.4vw,2.4rem);background:linear-gradient(115deg,#0a1a30,var(--night) 70%)}
+#atlasStars{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.atlas :focus-visible,.atlasBar :focus-visible{outline-color:var(--sun)}
+.atlasCopy,.atlasScope{min-width:0}
+.atlasLabel{font:600 .86rem/1.5 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:#a6d7ff;margin:0}
+.atlas h1{font:400 clamp(3.5rem,7.4vw,6.6rem)/1 var(--serif);color:var(--cream);letter-spacing:-.048em;margin:.9rem 0 1.2rem}
+.atWord{display:inline-block;white-space:nowrap}
+.atWord i{font-style:normal;display:inline-block;transform-origin:50% 80%}
+.atWord b{font-weight:400;color:var(--sun);display:inline-block;transform-origin:50% 82%}
+.atlasLead{max-width:27em;font-size:clamp(1.05rem,1.4vw,1.22rem);line-height:1.52;text-wrap:pretty;margin:0;color:#dfecf8}
+/* All seven questions share one cell, so the text below never jumps. */
+.atlasAsk{position:relative;display:grid;max-width:33rem;margin:1.7rem 0 1.9rem}
+.atAsk{grid-area:1/1;visibility:hidden;opacity:0;padding-left:1.25rem;color:#fff}
+.atAsk.on{visibility:visible;opacity:1}
+.atAsk strong{display:block;font:400 clamp(1.45rem,2.2vw,1.95rem)/1.2 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+.atAsk span{color:var(--sun);font:600 1rem/1.4 var(--sans)}
+.atAsk>span{display:inline-block;margin-top:.5rem}
+.atAsk:hover>span{text-decoration:underline;text-underline-offset:.25em}
+.atlasAsk:before,.atWait{content:"";position:absolute;left:0;top:0;width:3px;height:100%;border-radius:2px;background:#ffffff2e}
+.atWait{background:var(--sun);transform-origin:0 0;transform:scaleY(var(--wait,0))}
+.atlas .startActions{margin-top:0}
+.atlas .startActions a{display:inline-flex;align-items:center;gap:.8rem;border:1px solid #96b4cf;border-radius:.5rem;color:#fff;font:600 1rem/1.3 var(--sans);padding:.9rem 1.2rem}
+.atlas .startActions a:first-child{background:var(--sun);border-color:transparent;color:#112744}
+.atlas .startActions a:hover{background:#fff;color:#112744}
+.atlas #resumeRecent,.atlas #resumeRecent small{color:#bce5ff}
+.atlas #activeRoute:not(:empty){background:var(--paper);color:var(--ink);padding:.75rem}
+.atlasScope{display:grid;justify-items:center}
+.atlasSky{display:block;width:100%;max-width:min(43rem,calc(100svh - var(--header) - 11.5rem));overflow:visible}
+#atlasGlow{color:#5b5fae;pointer-events:none}
+#atlasLens{overflow:hidden;cursor:zoom-in}
+.atPath,.atRim,.atShine,.atTicks{fill:none;pointer-events:none}
+.atPath{stroke:#95ccf4;stroke-opacity:.55;stroke-width:1.2}
+.atRim{stroke:var(--cream);stroke-width:4}
+.atShine{stroke:#fff;stroke-opacity:.5;stroke-width:7;stroke-linecap:round}
+.atTicks{stroke:#95ccf4;stroke-opacity:.75;stroke-width:6;stroke-dasharray:1.1 4.39787}
+.atLong{stroke:var(--cream);stroke-opacity:.95;stroke-width:11;stroke-dasharray:2 42.3314}
+.atSize{fill:#c9e7ff;font:600 15px var(--sans);text-anchor:middle}
+.atSize.on{fill:var(--sun)}
+.atPoint{fill:var(--sun)}
+.atlasDial:not([hidden]){display:flex;align-items:center;justify-content:center;gap:.8rem;text-align:center;margin-top:.3rem;width:100%}
+.atlasDial>div{width:min(21rem,58%)}
+.atlasDial label{display:flex;align-items:center;gap:.75rem;font-size:.8rem;color:#bcdaf4}
+.atlasDial input{flex:1;min-width:0;width:0;cursor:pointer;accent-color:var(--sun);height:30px;margin:0}
+.atlasDial button{color:white;border-radius:50%;border:1px solid #8aa5c2;width:44px;height:44px;flex:none}
+.atlasDial .ico{width:20px;height:20px}
+.atPause,.atPlay{display:contents}
+.atlas:not(.atStopped) .atPlay,.atStopped .atPause{display:none}
+#atlasLink{font:400 1.15rem/1.35 var(--serif);color:#fff}
+#atlasLink:hover,.atlasBar :is(a,button):hover,.atlasDial button:enabled:hover{color:var(--sun)}
+.atlasBar{border-top:1px solid #ffffff30;display:flex;gap:1rem 2.2rem;flex-wrap:wrap;align-items:center;background:#102440}
+.atlasBar :is(a,button){color:#c9e7ff;font-size:.96rem;font-weight:550;line-height:1.4;padding:.95rem 0}
+.atlasBar button{margin-left:auto}
+.startNav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-bottom:1px solid var(--line);padding:1.15rem 0;gap:.6rem}
+.startNav a{flex-direction:column;text-align:center;justify-content:center;padding:.55rem .25rem;gap:.6rem;font:550 .96rem/1.25 var(--sans);border-radius:.5rem}
+.startNav .ico{width:27px;height:27px;stroke-width:1.55}
 .startNav a:hover{background:var(--tint)}
+.welcome .promise{margin:2rem 0;line-height:1.65}
+.atlasIndex{margin:clamp(3rem,6vw,5rem) 0}
+.atlasIndex .shelfCard{border-width:0 0 1px;border-radius:0}
+.atlasIndex .directory{gap:0 2rem}
+.atlasIndex .frontSearch{border-radius:8px}
+.welcome .pickBox:not([hidden]){border:0;background:var(--soft);border-radius:0;margin-inline:calc(50% - 50vw);padding:clamp(2rem,4vw,3.6rem) var(--side)}
+.welcome #pickList a{background:var(--paper);border-radius:6px;border-top:3px solid var(--red)}
+.welcome .recentItem{border-radius:6px}
+.welcome .arrivalList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:0 2rem}
+.arrivalList .recentItem{display:grid;grid-template-columns:min(25%,8rem) minmax(0,1fr);align-items:center;border:0;border-radius:0;border-top:1px solid var(--line);padding:1rem 0;background:none}
+.arrivalList .illustration{border:0;border-radius:5px;height:auto}
+.arrivalList .rcInfo{padding:0 0 0 1.15rem}
+.arrivalList h3{font-size:clamp(1.18rem,1.8vw,1.45rem);margin:.35rem 0 0}
+.arrivalList .rcMeta{flex-wrap:wrap;gap:.35rem .8rem}
+.atlasDial button:focus-visible,.atlasDial input:focus-visible{outline-offset:3px}
+/* The opening arrives once: the words grow as a lens would show them, and the orbit draws itself. zoom.js moves the rest. */
+@media screen{
+ @keyframes atGrow{from{opacity:0;transform:scale(.15)}}
+ @keyframes atOpen{from{opacity:0;transform:scale(.72)}}
+ @keyframes atDraw{from{stroke-dashoffset:1}}
+ body:not(.lessMotion) :is(.atlasLabel,.atWord:first-child,.atlasLead,.atlasAsk,.atlas .startActions){animation:cpArrive .6s ease-out backwards}
+ body:not(.lessMotion) .atlasLead{animation-delay:.45s}
+ body:not(.lessMotion) .atlasAsk{animation-delay:.6s}
+ body:not(.lessMotion) .atlas .startActions{animation-delay:.75s}
+ body:not(.lessMotion) .atWord i{animation:atGrow .6s calc(.18s + var(--i)*.07s) cubic-bezier(.2,1.3,.4,1) backwards}
+ body:not(.lessMotion) .atWord b{animation:atGrow .7s .75s cubic-bezier(.2,1.7,.4,1) backwards}
+ body:not(.lessMotion) .atGlass{animation:atOpen 1.1s cubic-bezier(.2,.9,.3,1) backwards}
+ body:not(.lessMotion) .atPath{stroke-dasharray:1;animation:atDraw 1.5s .3s ease-out backwards}
+ body:not(.lessMotion) .atAsk{transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s}
+ body:not(.lessMotion) .atAsk.on{transform:none;transition:opacity .5s .3s,transform .5s .3s,visibility 0s .3s}
+ body:not(.lessMotion) #atlasGlow{transition:color 1.8s}
+}
+.zmStep[id],#pickBox{scroll-margin-top:var(--header)}
+.extra-contrast :is(.atlas,.atlasBar){background:#000}
+.largeText .atlas,.largeText .atlasBar{display:block}
+.largeText .atlasScope{max-width:34rem;margin:1.5rem auto 0}
+.largeText .atlasBar a{margin-right:1rem;display:inline-block}
 @media(max-width:980px){
- .startNav{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:1rem}
- .startNav a:nth-child(5):before{display:none}
- .poster .frontNumbers a{font-size:.86rem}
- .poster .frontNumbers a+a:before{margin-inline:.48em}
- .poster .startActions :is(a,button){font-size:.92rem;padding-inline:.95rem}
+ .startNav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .atlas .startActions a{font-size:.93rem;padding:.85rem .9rem}
 }
 @media(max-width:800px){
- .poster{grid-template-columns:minmax(0,1fr);gap:1.8rem;text-align:center;padding-block:2.2rem 1.8rem}
- .poster h1{font-size:min(10.7vw,4.3rem);margin:0 auto 1rem;max-width:8.2em}
- .poster .dek{margin:auto;text-wrap:balance}
- .poster :is(.startActions,.frontNumbers){justify-content:center;margin-top:1.25rem}
- .poster #resumeRecent,.poster #activeRoute{text-align:left}
- .bookScene{width:min(94%,27rem);margin:auto}
- .startNav{padding:1rem 0;row-gap:.5rem}
- .startNav a{font-size:.85rem}
- .startNav .ico{width:24px;height:24px}
+ .atlas{grid-template-columns:minmax(0,1fr);text-align:center;min-height:0;padding:1.8rem var(--side) 1.5rem}
+ .atlasAsk{margin-inline:auto}
+ .atAsk{padding:0}
+ .atlasAsk:before{content:none}
+ .atWait{left:25%;top:auto;bottom:-.7rem;width:50%;height:3px;transform-origin:0 0;transform:scaleX(var(--wait,0))}
+ .atlas h1{font-size:clamp(2.9rem,11vw,4rem);margin:.6rem 0}
+ .atlasLead{margin:auto;text-wrap:balance}
+ .atlas .startActions{justify-content:center;margin-top:1.15rem}
+ .atlasScope{width:min(100%,27rem);margin:1.2rem auto 0}
+ .atlasDial:not([hidden]){flex-wrap:wrap}
+ .atlasDial>div{order:-1;width:100%;max-width:22rem;flex:0 0 100%;margin:auto}
+ .atlasBar{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;text-align:center}
+ .atlasBar :is(a,button){margin:0;font-size:.9rem;padding:.8rem 0}
 }
-@media(max-width:480px){
- .poster .frontNumbers{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.3rem}
- .poster .frontNumbers a:nth-child(odd){justify-self:end}
- .poster .frontNumbers a+a:before{display:none}
- .poster .frontNumbers a{font-size:.82rem}
- .startNav a{font-size:.8rem;justify-content:start}
+@media(max-width:520px){
+ .atlasLabel{font-size:.72rem}
+ .atlasDial:not([hidden]){gap:.55rem}
+ .atlasDial label{gap:.4rem}
+ .atlas .startActions a{font-size:.87rem;padding:.8rem;gap:.4rem}
+ .startNav{gap:.4rem}
+ .startNav a{font-size:.82rem}
 }
-@media(max-width:380px){
- .poster .startActions :is(a,button){font-size:.86rem;padding-inline:.75rem}
- .startNav{grid-template-columns:repeat(2,minmax(0,1fr))}
- .startNav a:nth-child(odd):before{display:none}
- .startNav a{flex-direction:row;align-items:center;justify-content:center;gap:.4rem}
-}
-.largeText .poster h1{font-size:clamp(2rem,5vw,4rem)}
-.largeText .poster .frontNumbers{gap:.6rem 1rem}
-.largeText .poster .frontNumbers a+a:before,.largeText .startNav a+a:before{display:none}
+@media(max-width:380px){.startNav{grid-template-columns:repeat(2,minmax(0,1fr))}.startNav a{flex-direction:row}}
+@media print{.atlasScope,#atlasStars,.atlasAsk,.atlasBar,.atlas .startActions{display:none}.atlas{display:block}.atlas :is(h1,p){color:#000}}
 
 /* About and the petals on the tutorial band */
 [data-page="about"] #overview{position:relative;isolation:isolate;margin-inline:calc(50% - 50vw);padding-inline:var(--side);color:var(--cream);background:linear-gradient(168deg,var(--field) 34%,var(--deep));overflow:hidden}
@@ -332,7 +400,7 @@ body[data-page=index][data-palette=classic]:not(.dark,.extra-contrast){--red:#b8
 .abSeedFrame{position:sticky;top:calc(var(--header) + 4vh);margin:0;text-align:center}
 #abSeeds{display:block;width:100%;height:auto;max-height:calc(100dvh - var(--header) - 11rem)}
 #abSeeds circle{transition:r .35s cubic-bezier(.3,1.5,.6,1)}
-#abSeeds .s0{fill:var(--red)}#abSeeds .s1{fill:#d98a1f}#abSeeds .s2{fill:#23808f}#abSeeds .s3{fill:var(--neg)}#abSeeds .s4{fill:#a4568c}
+#abSeeds .s0{fill:var(--red)}#abSeeds .s1{fill:#d98a1f}#abSeeds .s2{fill:#23808f}#abSeeds .s3{fill:var(--neg)}#abSeeds .s4{fill:#a4568c}#abSeeds .s5{fill:#2279c0}
 .abSeedFrame figcaption{font:400 1rem/1.5 var(--sans);color:var(--muted);margin-top:.6rem}
 #abSeedCount{display:block;font:400 2.2rem/1.15 var(--serif);color:var(--ink)}
 .abGrowth{display:block}
@@ -344,7 +412,7 @@ body[data-page=index][data-palette=classic]:not(.dark,.extra-contrast){--red:#b8
 .abGrowth h3{font-size:1.6rem}
 .abGrowth p{font-size:1.08rem;line-height:1.55;max-width:26em}
 .abKey{display:inline-block;width:.85rem;height:.85rem;border-radius:50%;margin-right:.55rem;vertical-align:-.03em;background:var(--red)}
-li:nth-child(2) .abKey{background:#d98a1f}li:nth-child(3) .abKey{background:#23808f}li:nth-child(4) .abKey{background:var(--neg)}li:nth-child(5) .abKey{background:#a4568c}
+li:nth-child(2) .abKey{background:#d98a1f}li:nth-child(3) .abKey{background:#23808f}li:nth-child(4) .abKey{background:var(--neg)}li:nth-child(5) .abKey{background:#a4568c}li:nth-child(6) .abKey{background:#2279c0}
 @media screen{
  body[data-page="about"] .abGrow.live li{min-height:62vh;display:flex;flex-direction:column;justify-content:center;padding:0;opacity:.45;transition:opacity .3s}
  body[data-page="about"] .abGrow.live li.near{opacity:1}
@@ -405,7 +473,7 @@ li:nth-child(2) .abKey{background:#d98a1f}li:nth-child(3) .abKey{background:#238
 #abReturn{display:block;width:100%;height:auto;max-height:60vh}
 #abReturn ellipse{fill:none;stroke:var(--sun);stroke-width:4}
 #abReturn .thin{fill:none;stroke:var(--cream);stroke-width:3;stroke-linecap:round}
-#abReturn .drop{fill:var(--cream)}
+#abReturn .drop{fill:var(--water);stroke:white;stroke-width:1.5}
 .abEndFrame p{font:400 clamp(1.4rem,2.6vw,2rem)/1.3 var(--serif);max-width:none;margin:1.4rem 0 0}
 .abThread,.abArt{display:none}
 @media screen{
@@ -431,7 +499,7 @@ li:nth-child(2) .abKey{background:#d98a1f}li:nth-child(3) .abKey{background:#238
 }
 @media screen and (min-width:1240px){
  .abThread{display:block;position:fixed;z-index:3;right:1.5rem;top:calc(var(--header) + 5vh);height:calc(90vh - var(--header));width:3px;border-radius:3px;background:#8a8f9f80}
- .abThread i{position:absolute;left:50%;top:calc(var(--p,0)*100%);width:17px;height:17px;margin:-9px 0 0 -10.5px;box-sizing:content-box;border:2px solid #fff;background:#e4442e;border-radius:0 50% 50%;rotate:45deg}
+ .abThread i{position:absolute;left:50%;top:calc(var(--p,0)*100%);width:17px;height:17px;margin:-9px 0 0 -10.5px;box-sizing:content-box;border:2px solid #fff;background:var(--water);border-radius:0 50% 50%;rotate:45deg}
 }
 /* The four ways in become a pile of large cards when there is room for them. */
 @media screen and (min-height:561px){
@@ -465,4 +533,4 @@ li:nth-child(2) .abKey{background:#d98a1f}li:nth-child(3) .abKey{background:#238
 .largeText .abTell{grid-template-columns:minmax(0,1fr)}
 @media screen{.largeText .abTell.live .abTellFrame{position:static;height:auto}.largeText .abTell.live li{min-height:0;margin:0 0 2rem;opacity:1}}
 @media print{.abTell.abNight{background:none}.abNight :is(h3,p){color:#000}.abMotion,.abEnd{display:none!important}}
-@media print{.poster,.fieldBand,.softBand,[data-page="about"] #overview{background:none;color:#000;margin:0;padding:1rem 0;--cream:#000;--sun:#000}.bloom,.zmFrame,.zoomIntro>a{display:none!important}.zmStill{display:block!important}.zmStep{break-inside:avoid}.abGoal{color:#000;background:none!important;border:1px solid}.abGoal span{color:#000}}
+@media print{.atlas,.fieldBand,.softBand,[data-page="about"] #overview{background:none;color:#000;margin:0;padding:1rem 0;--cream:#000;--sun:#000}.bloom,.zmFrame,.zoomIntro>a{display:none!important}.zmStill{display:block!important}.zmStep{break-inside:avoid}.abGoal{color:#000;background:none!important;border:1px solid}.abGoal span{color:#000}}
