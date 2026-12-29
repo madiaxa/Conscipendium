@@ -1,16 +1,14 @@
 """Generate the linked Conscipendium pages and shared assets using only Python 3."""
 from pathlib import Path
 from zeta import table
-import ast, json, re, html, math
+import ast, json, re, html, math, unicodedata
 src=Path(__file__).resolve().parent
 out=src.parent/'dist'
 out.mkdir(exist_ok=True)
 def read(name):
- s=(src/name).read_text(encoding='utf8')
- return s
+ return (src/name).read_text(encoding='utf-8')
 catalog=json.loads(read("catalog.json"))
 categories=catalog["categories"]
-import unicodedata
 def normalize(s):
  return re.sub('[^a-z0-9α-ω]+',' ',re.sub('[\u0300-\u036f]','',unicodedata.normalize('NFKD',s.lower()))).strip()
 # Subjects that were merged keep their old address, such as lessons.html#logic.

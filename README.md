@@ -1,2 +1,2 @@
 # Conscipendium
-Wikipedia, but for learning
+Like Wikipedia, but for learning.

@@ -16,10 +16,10 @@ ROW = re.compile(
 
 def inventory(root=ROOT):
     result = {}
-    for pdf, source, theorem, scope in ROW.findall((root/'README.md').read_text()):
+    for pdf, source, theorem, scope in ROW.findall((root/'README.md').read_text(encoding='utf-8')):
         if pdf in result:
             raise ValueError(f'Duplicate Lean entry for {pdf}')
-        code = (root/source).read_text()
+        code = (root/source).read_text(encoding='utf-8')
         if not re.search(r'^theorem\s+' + re.escape(theorem) + r'\b', code, re.M):
             raise ValueError(f'{pdf} needs theorem {theorem} in {source}')
         if re.search(r'\b(sorry|admit|native_decide|axiom)\b', code):
@@ -55,7 +55,7 @@ def release_links(page, proofs):
 def study_samples(root):
     """Use decimal parsing so binary floats cannot move a rounding boundary."""
     def read(stem):
-        return json.loads((root/f'optnet-{stem}.json').read_text(), parse_float=Decimal)
+        return json.loads((root/f'optnet-{stem}.json').read_text(encoding='utf-8'), parse_float=Decimal)
     review = read('review')
     archive = review['archive']
     for name, field in [
@@ -89,7 +89,7 @@ def check_samples(root=ROOT):
     for name, label, values in study_samples(root):
         scale = 1 if name == 'EventMerging' else 1000000
         data = [round(x*scale) for x in values]
-        code = (root/(name+'.lean')).read_text()
+        code = (root/(name+'.lean')).read_text(encoding='utf-8')
         if f'def observations : List Int := {data}' not in code:
             raise ValueError(f'{name}.lean disagrees with {label}')
         result = f'observations.length = {len(data)} ∧ positives = {sum(x>0 for x in data)} ∧ observations.sum = {sum(data)}'
@@ -99,7 +99,7 @@ def check_samples(root=ROOT):
 
 def check_trials(root=ROOT):
     """Compare the exact Lean numerals to the CSV in seed order."""
-    with (root/'optnet-trials.csv').open() as stream:
+    with (root/'optnet-trials.csv').open(encoding='utf-8') as stream:
         rows = list(csv.DictReader(stream))
     for name, study, condition, a, b in [
         ('Spread', 'spread', 'both', 'spread', 'local'),
@@ -113,7 +113,7 @@ def check_trials(root=ROOT):
             if [i for i,_ in values] != list(range(1000,1012)):
                 raise ValueError(f'Unexpected seeds for {study} {arm}')
             return [v for _,v in values]
-        code = (root/(name+'.lean')).read_text().split('def trials :',1)[1].split(']',1)[0]
+        code = (root/(name+'.lean')).read_text(encoding='utf-8').split('def trials :',1)[1].split(']',1)[0]
         pairs = [(int(x),int(y)) for x,y in re.findall(r'\((\d+), (\d+)\)', code)]
         if pairs != list(zip(column(a),column(b))):
             raise ValueError(f'{name}.lean disagrees with optnet-trials.csv')
@@ -122,7 +122,7 @@ def check_trials(root=ROOT):
         screen = '' if wins >= 9 and total >= 24*10**9 else '¬ '
         result = (f'trials.length = 12 ∧ wins = {wins} ∧ total = {total} ∧ '
                   f'{screen}(wins ≥ 9 ∧ total ≥ 12*2*1000000000)')
-        if result not in ' '.join((root/(name+'.lean')).read_text().split()):
+        if result not in ' '.join((root/(name+'.lean')).read_text(encoding='utf-8').split()):
             raise ValueError(f'Incorrect paired outcome in {name}.lean')
 
 

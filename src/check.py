@@ -25,28 +25,30 @@ class Page(HTMLParser):
 
 root=Path(__file__).resolve().parent
 out=root.parent/'dist'
-catalog=json.loads((root/'catalog.json').read_text())
+def read(path):
+ return path.read_text(encoding='utf-8')
+catalog=json.loads(read(root/'catalog.json'))
 catalog.update(edition.release())
-library=json.loads((out/'assets/catalog.js').read_text().split('=',1)[1].strip()[:-1])
-terms=json.loads((out/'assets/search.js').read_text().split('=',1)[1].strip()[:-1])
+library=json.loads(read(out/'assets/catalog.js').split('=',1)[1].strip()[:-1])
+terms=json.loads(read(out/'assets/search.js').split('=',1)[1].strip()[:-1])
 pages={}
 for p in sorted(out.glob('*.html')):
  if p.name in catalog['movedPages']:continue
- t=p.read_text()
+ t=read(p)
  assert '<style>' not in t and '<script>' not in t and 'data:image' not in t and 'with practice' not in t.lower(),p.name
  try:pages[p.name]=Page(t)
  except Exception as e:raise ValueError(p.name) from e
-index=(out/'lessons.html').read_text()
+index=read(out/'lessons.html')
 assert index.count('class="entry"')==len(catalog['lessons'])
 assert index.count('class="entry tutorialCard"')==len(catalog['tutorials'])
 assert len(pages)==len(library)+6
 assert index.count('class="entry caseCard"')==len(catalog['cases'])
-for old,new in catalog['movedPages'].items():assert new in pages and 'href="'+new+'"' in (out/old).read_text(),old
+for old,new in catalog['movedPages'].items():assert new in pages and 'href="'+new+'"' in read(out/old),old
 for p in catalog['tutorials']:
- text=(out/p['url']).read_text()
+ text=read(out/p['url'])
  assert text.count('data-step="')>2 and p['time'] in text and '{{' not in text and '```' not in text,p['id']
  assert set(re.findall('data-fill="(.*?)"',text))==set(p.get('fills',{})),p['id']
-practice_links={(f.stem,line[2:].split('|')[0].strip()) for f in (root/'skills').glob('*.txt') for line in f.read_text().splitlines() if line.startswith('# ')}
+practice_links={(f.stem,line[2:].split('|')[0].strip()) for f in (root/'skills').glob('*.txt') for line in read(f).splitlines() if line.startswith('# ')}
 with_skills={k for k,slug in practice_links}
 for entry in library:
  if entry['id'] not in with_skills:
@@ -62,7 +64,7 @@ for name,p in pages.items():
    assert lesson in pages[file].ids and (lesson,skill) in practice_links,(name,href)
   elif anchor:assert anchor in pages[file].ids,(name,href)
 for p in library:
- name=p['url'];s=(out/name).read_text()
+ name=p['url'];s=read(out/name)
  assert p['words']>0 and 'data-words="'+str(p['words'])+'"' in s
  assert 'name="dateCreated" content="'+p['created']+'"' in s
  assert '<time datetime="'+p['updated']+'"' in s
@@ -81,7 +83,7 @@ articles=catalog['lessons']+catalog['tutorials']+catalog['cases']
 late=stamp.unstamped(articles)
 assert not late,'The text of these pages changed after their last update time. Run python3 -B src/stamp.py '+' '.join(late)
 # Section headings are titles, not questions (STYLE.md). Older pages still have some, so this only lists the newer ones.
-asked={p['id']:len(re.findall(r'<h[23][^>]*>[^<]*\?</h[23]>',(out/p['url']).read_text())) for p in articles if p['created']>='2026-12-23'}
+asked={p['id']:len(re.findall(r'<h[23][^>]*>[^<]*\?</h[23]>',read(out/p['url']))) for p in articles if p['created']>='2026-12-23'}
 if any(asked.values()):print('Headings phrased as questions, which should be titles:',', '.join(k+' '+str(n) for k,n in asked.items() if n))
 # The title of a tutorial completes “How to …” without saying it (STYLE.md, Tutorial titles).
 odd=[p['name'] for p in catalog['tutorials'] if re.match(r'(?!bring\b)(how|why|what|the|an?|introduction|basics|essence|\w+ing)\b',p['name'],re.I)]
@@ -90,17 +92,17 @@ if odd:print('Tutorial titles that do not complete “How to …”:','; '.join(
 recent={p['id'] for p in articles if p['created']>='2026-12-24'}
 leaning=[]
 for name in ('questions.txt','exercises.txt'):
- for number,line in enumerate((root/name).read_text(encoding='utf8').splitlines(),1):
+ for number,line in enumerate(read(root/name).splitlines(),1):
   if line.split('#')[0] in recent and re.search(r'\b(this|the|our|your) (lesson|tutorial|case study|article)\b|\b(earlier|previous|last|next) section\b|Conscipendium',line,re.I):leaning.append(name+' line '+str(number))
 if leaning:print('Questions that lean on the page they belong to:',', '.join(leaning))
 # Every multiple-choice question offers at least four answers (DESIGN.md, Questions for the Tests page).
 short={}
-for line in (root/'questions.txt').read_text(encoding='utf8').splitlines():
+for line in read(root/'questions.txt').splitlines():
  if line.count('|')<6:short[line.split('#')[0]]=short.get(line.split('#')[0],0)+1
 if short:print('Multiple-choice questions with fewer than four answers:',', '.join(k+' '+str(n) for k,n in short.items()))
 # Each question should have a skill, a difficulty, a kind of reasoning and a likely misconception in src/skills (DESIGN.md).
-described=json.loads((out/'assets/questions.js').read_text(encoding='utf8').split(',skillBank=',1)[1].split(',testCounts=',1)[0])
-numbers=json.loads((out/'assets/questions.js').read_text(encoding='utf8').split(',testCounts=',1)[1].strip()[:-1])
+described=json.loads(read(out/'assets/questions.js').split(',skillBank=',1)[1].split(',testCounts=',1)[0])
+numbers=json.loads(read(out/'assets/questions.js').split(',testCounts=',1)[1].strip()[:-1])
 missing={k:n-len(described.get(k,{'questions':{}})['questions']) for k,n in numbers.items()}
 print('Questions described in src/skills:',sum(numbers.values())-sum(missing.values()),'of',sum(numbers.values()))
 half=[k for k in missing if missing[k] and k in described]
@@ -109,7 +111,7 @@ fresh=[p['id'] for p in articles if p['created']>='2026-12-27' and missing.get(p
 if fresh:print('New pages whose questions have no description in src/skills:',', '.join(fresh))
 # A right answer that is longer than every wrong one gives itself away. A quarter would be chance.
 long={}
-for line in (root/'questions.txt').read_text(encoding='utf8').splitlines():
+for line in read(root/'questions.txt').splitlines():
  key,(right,*wrong)=line.split('#')[0],line.split('|')[2:-1]
  a=long.setdefault(key,[0,0]);a[1]+=1;a[0]+=all(len(right)>len(w) for w in wrong)
 told=sorted((k for k,(a,b) in long.items() if b>=10 and a/b>.6),key=lambda k:-long[k][0]/long[k][1])
@@ -118,7 +120,7 @@ if told:print('Lessons whose right answers are the longest in more than 60% of t
 thin=[]
 for p in articles:
  if p['id'] not in recent or p['created']>='2026-12-29':continue
- article=(out/p['url']).read_text().split('<article',1)[1].split('</article>')[0]
+ article=read(out/p['url']).split('<article',1)[1].split('</article>')[0]
  short=p in catalog['tutorials']
  links=set(re.findall(r'href="(https?://[^"#]+)',article));strong={u for u in links if not re.search(r'//[^/]*(wiki|fandom)',u)}
  if len(links)<(4 if short else 8) or len(strong)<(3 if short else 5):thin.append(p['id']+' '+str(len(links))+' ('+str(len(strong))+' not from a wiki)')
@@ -131,7 +133,7 @@ minimum={'lesson':(12,8),'case':(12,8),'tutorial':(8,5)}
 unsourced=[];bare_sections=[]
 for p in articles:
  if p['created']<'2026-12-29':continue
- article=(out/p['url']).read_text().split('<article',1)[1].split('</article>')[0]
+ article=read(out/p['url']).split('<article',1)[1].split('</article>')[0]
  works={};listed=re.search(r'<ol class="references">(.*?)</ol>',article,re.S)
  for key,text in re.findall(r'<li id="source-([^"]+)">(.*?)</li>',listed[1] if listed else '',re.S):
   text=edition.uncited(text);links=re.findall(r'href="([^"#]+)',text);outside=[u for u in links if u.startswith('https:')]
@@ -145,33 +147,33 @@ for p in articles:
 if bare_sections:print('Long sections of new pages without a citation:',', '.join(bare_sections))
 new=[p['id'] for p in articles if p['id'] not in stamp.recorded() and stamp.fingerprint(p['id'])]
 if new:print('Not stamped yet. Run python3 -B src/stamp.py',' '.join(new))
-for p in catalog['pages']:assert '{{' not in (out/p['url']).read_text(),p['id']
+for p in catalog['pages']:assert '{{' not in read(out/p['url']),p['id']
 assert (out/'LICENSE.txt').read_bytes()==(root.parent/'LICENSE').read_bytes()
 assert all('LICENSE.txt' in page.hrefs for page in pages.values())
 # Paper coverage and copying are independent of running the Lean kernel.
 proofs=paper_proofs.inventory()
 paper_proofs.check_trials()
 paper_proofs.check_samples()
-announcements=(out/'releases.html').read_text()
+announcements=read(out/'releases.html')
 for pdf,(source,_) in proofs.items():
  for filename in (pdf,source):
   assert f'href="assets/papers/{filename}"' in announcements,filename
   assert (root/'papers'/filename).read_bytes()==(out/'assets/papers'/filename).read_bytes(),filename
-about=(out/'about.html').read_text()
+about=read(out/'about.html')
 assert 'Astra 6.3' in about and 'Opus 5.6' in about and str(len(catalog['lessons']))+' lessons in '+str(len(catalog['categories']))+' subjects' in about
-for name in pages:assert (out/name).read_text().count('<nav class="siteLinks"')==1 and (out/name).read_text().count('class="logo"')==1,name
+for name in pages:assert read(out/name).count('<nav class="siteLinks"')==1 and read(out/name).count('class="logo"')==1,name
 # A style for one element, such as #curve, must not reach a section with the same id. Write #curve:not(section) instead.
-bare={k for rule in re.findall(r'([^{}]*)\{',re.sub(r'/\*.*?\*/','',(root/'style.css').read_text(),flags=re.S)) for k in re.findall(r'(?<![\w-])#([A-Za-z][\w-]*)(?![\w-]|:not\(section\))',rule)}
-taken={(p['id'],k) for p in library if (root/(p['id']+'.txt')).is_file() for k in re.findall(r'^# ([\w-]+)\|',(root/(p['id']+'.txt')).read_text(encoding='utf8'),re.M) if k in bare}
+bare={k for rule in re.findall(r'([^{}]*)\{',re.sub(r'/\*.*?\*/','',read(root/'style.css'),flags=re.S)) for k in re.findall(r'(?<![\w-])#([A-Za-z][\w-]*)(?![\w-]|:not\(section\))',rule)}
+taken={(p['id'],k) for p in library if (root/(p['id']+'.txt')).is_file() for k in re.findall(r'^# ([\w-]+)\|',read(root/(p['id']+'.txt')),re.M) if k in bare}
 assert not taken,'style.css styles these section ids by accident: '+', '.join(sorted(p+'#'+k for p,k in taken))
 # The color table in the style guide must agree with the style sheet.
-css=(root/'style.css').read_text();themes=[css.split(':root{',1)[1].split('}')[0],css.split('body.dark{',1)[1].split('}')[0]]
-rows=re.findall(r'^\| `(--\w+)` \|.*?\| `(#\w+)` \| `(#\w+)` \|$',(root/'STYLE.md').read_text(),re.M)
+css=read(root/'style.css');themes=[css.split(':root{',1)[1].split('}')[0],css.split('body.dark{',1)[1].split('}')[0]]
+rows=re.findall(r'^\| `(--\w+)` \|.*?\| `(#\w+)` \| `(#\w+)` \|$',read(root/'STYLE.md'),re.M)
 assert len(rows)>5
 for name,*values in rows:
  for theme,value in zip(themes,values):assert name+':'+value+';' in theme,(name,value)
 print(len(pages),'pages checked,',sum(len(p['parts']) for p in library),'sections.')
-welcome=(out/'index.html').read_text()
+welcome=read(out/'index.html')
 assert all(f'id="scale-{i}"' in welcome for i in range(7)) and 'id="atlasRange"' in welcome
 assert 'data-action="random"' in welcome and 'href="lessons.html"' in welcome
 # Recently created shows the six newest lessons, and Newly updated the twelve that were revised last after the day they were created.
@@ -181,22 +183,22 @@ assert [edition.born(known[k]) for k in created]==sorted(map(edition.born,catalo
 assert [known[k]['updated'] for k in revised]==sorted((p['updated'] for k,p in known.items() if p['updated'][:10]>p['created']),reverse=True)[:12]
 row=welcome.split('id="freshRow"')[1].split('freshFoot')[0];assert row.count('class="titleCard"')==row.count('class="illustration"')==12,'Every lesson in Newly updated shows its title card'
 release=catalog['versionAnchor']
-assert 'href="#'+release+'"' in (out/'releases.html').read_text().split('id="papers"')[0]
-assert 'Version '+catalog['version'] in about and all('>v'+catalog['version']+'</a>' in (out/name).read_text() for name in pages)
+assert 'href="#'+release+'"' in read(out/'releases.html').split('id="papers"')[0]
+assert 'Version '+catalog['version'] in about and all('>v'+catalog['version']+'</a>' in read(out/name) for name in pages)
 assert about.count('class="abStep"')==8 and welcome.count('class="slide"')>3 and all(p['url'] in welcome for p in catalog['lessons']) and about.count('class="puzzleArt"')==4 and '@@' not in about
 for p in library:
  if p['id'] in ('fractal','iterate'):
   assert p['words']>=6000
-  article=(out/p['url']).read_text().split('<article>')[1].split('</article>')[0]
+  article=read(out/p['url']).split('<article>')[1].split('</article>')[0]
   prose=re.sub(r'<[^>]*>',' ',article)
   count=len(re.findall(r"\b[^\W\d_]+(?:[’-][^\W\d_]+)*\b",prose))
   print(p['name'],p['words'],'words,',count,'alphabetic words in article')
   assert count>=6000
-for name in pages:assert (out/name).read_text().count('data-action="settings"')==1,name
+for name in pages:assert read(out/name).count('data-action="settings"')==1,name
 # Case studies have a fixed frame, so that a reader knows what to expect (DESIGN.md, Add a case study).
-counts=json.loads((out/'assets/questions.js').read_text().split(',testCounts=',1)[1].strip()[:-1])
+counts=json.loads(read(out/'assets/questions.js').split(',testCounts=',1)[1].strip()[:-1])
 for p in catalog['cases']:
- text=(out/p['url']).read_text();article=text.split('<article>')[1].split('</article>')[0];k=p['id']
+ text=read(out/p['url']);article=text.split('<article>')[1].split('</article>')[0];k=p['id']
  lacks=[f for f in ('question','when','where','ideas') if not p.get(f)]
  assert not lacks,k+' needs these fields in catalog.json: '+', '.join(lacks)
  assert 2<=len(p['ideas'])<=6,k+' should name two to six lesson sections in ideas'
@@ -208,14 +210,14 @@ for p in catalog['cases']:
  main=edition.uses(p)[0]
  assert any(k in g['parts'] and main in g['parts'] for g in catalog['tests']),k+' belongs in the test of its main lesson, '+main
  for lesson in edition.uses(p):
-  page=(out/next(q['url'] for q in library if q['id']==lesson)).read_text()
+  page=read(out/next(q['url'] for q in library if q['id']==lesson))
   assert 'class="caseLinks"' in page and 'href="'+p['url']+'"' in page,(k,lesson)
 # Glossary. Each entry has an article in src/terms, and an experiment needs both a line LAB and a script.
 stubs=[]
 for q in catalog['glossary']:
  article=root/'terms'/(q['id']+'.txt')
  if not article.is_file():stubs.append(q['name']);continue
- text=article.read_text(encoding='utf8')
+ text=read(article)
  assert bool(re.search('^LAB$',text,re.M))==bool(edition.term_script(q)),q['id']+' needs both a line LAB and a script, or neither'
  for key in ('idea','example','check'):assert re.search('^# '+key+r'\|',text,re.M),q['id']+' needs a section '+key
  assert '<svg' in text or edition.term_script(q),q['id']+' needs a drawing or an experiment'
@@ -235,18 +237,18 @@ for key,title,a,b,*_ in projects.pairs:
  for ref in [a,b]:
   case=next(p for p in catalog['cases'] if ref.startswith(p['id']+'#'))
   assert 'projects.html#'+key in pages[case['url']].hrefs,key
-play=(out/'topics.html').read_text()
+play=read(out/'topics.html')
 assert 'id="simModes"' in play and 'id="benchFind"' in play
 print(len(topics.plans),'guided simulations,',len(projects.briefs),'projects,',len(projects.pairs),'comparisons,',len(projects.extensions),'tutorial challenges.')
 for key,(face,sims) in topics.SIMS.items():
- js=(out/'assets/topics'/(key+'.js')).read_text()
+ js=read(out/'assets/topics'/(key+'.js'))
  assert key in catalog['categories'] and len(sims)>=3,key
  for sim in sims:assert play.count('id="'+sim[0]+'"')==1 and "'"+sim[0]+"'(k){" in js,sim[0]
 assert set(topics.SIMS)==set(catalog['categories'])
 missing=topics.missing({p['id']:p for p in library})
 assert not missing,'Update the simulation links in topics.py for '+', '.join(missing)
 # Check dynamic links too. The HTML walk above cannot see the simulation panel.
-directory=json.loads((out/'assets/topics.js').read_text().split('const topicData=',1)[1].split(';\n',1)[0])
+directory=json.loads(read(out/'assets/topics.js').split('const topicData=',1)[1].split(';\n',1)[0])
 by_id={p['id']:p for p in library}
 for topic in directory:
  for sim in topic['sims']:
@@ -260,7 +262,7 @@ for topic in directory:
 limited={by_id[q['id']]['url']:q['onlyOn'] for q in catalog['glossary'] if 'onlyOn' in q}
 for p in library:
  if p['kind'] not in ('lesson','tutorial','case'):continue
- for url in re.findall(r'<a class="termLink"[^>]* href="([^"]+)"',(out/p['url']).read_text()):
+ for url in re.findall(r'<a class="termLink"[^>]* href="([^"]+)"',read(out/p['url'])):
   if url in limited:assert p['id'] in limited[url],(p['id'],url)
 # If a word has two senses on one page, verify the actual first link and the reverse address.
 for q in catalog['glossary']:
@@ -268,22 +270,22 @@ for q in catalog['glossary']:
   page=by_id[k]['url']
   target=by_id[q['id']]['url']
   assert page+'#'+anchor in pages[target].hrefs,(target,page,anchor)
-  linked_section=(out/page).read_text().split('<section id="'+anchor+'"',1)[1].split('</section>',1)[0]
+  linked_section=read(out/page).split('<section id="'+anchor+'"',1)[1].split('</section>',1)[0]
   assert re.search(r'<a class="termLink"[^>]* href="'+re.escape(target)+'"',linked_section),(page,anchor,target)
 # Lesson Paths. Every lesson and tutorial stands on one map, and every page there offers a next step.
 lost=paths.missing(catalog)
 assert not lost,'Put these pages on a Lesson Path (DESIGN.md, Lesson Paths): '+', '.join(lost)
-maps=(out/'paths.html').read_text()
+maps=read(out/'paths.html')
 places=paths.index(catalog)
 for entry in catalog['lessons']:
  if 'chapters' not in entry:continue
- article=(out/entry['url']).read_text()
+ article=read(out/entry['url'])
  assert article.count('class="chapterGuide"')==1 and article.count('class="chapterCheck"')==len(entry['chapters']),entry['id']
  for anchor,title,*_ in entry['chapters']:
   assert 'href="#'+anchor+'">'+html.escape(title)+'</a>' in article,(entry['id'],anchor)
 for k in places:
  assert maps.count(' id="'+k+'"')==1,k
- text=(out/next(p['url'] for p in library if p['id']==k)).read_text()
+ text=read(out/next(p['url'] for p in library if p['id']==k))
  assert text.count('class="pathNext"')==1 and 'href="paths.html#'+k+'"' in text,k
  if not paths.choices(k,places):print('Nothing follows',k,'on its map. Add "leads" to its branch.')
 print(len(catalog['paths']),'maps,',len(places),'pages on them.')
