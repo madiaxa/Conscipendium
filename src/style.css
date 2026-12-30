@@ -1603,3 +1603,75 @@ button.shelfAll{color:var(--red)}
 .relVersion{padding:1.6rem 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--header) + 1rem)}
 .relVersion h3{margin:.15rem 0 .7rem}
 .relVersion ul{margin:0}
+
+/* Review status stays legible in every palette and without color. */
+.reviewBadge {
+  display: inline-block;
+  width: fit-content;
+  padding: .2em .65em;
+  border: 1px solid;
+  border-radius: .38em;
+  font: 650 .81rem/1.35 var(--sans);
+  letter-spacing: .015em;
+  vertical-align: middle;
+}
+.reviewBadge[data-status="preprint"] {
+  color: #911c25;
+  background: #ffe3e4;
+  border-color: #d2585d;
+}
+.reviewBadge[data-status="attested"] {
+  color: #594100;
+  background: #ffed99;
+  border-color: #ba8b00;
+}
+.reviewBadge[data-status="verified"] {
+  color: #0c5932;
+  background: #d5f5df;
+  border-color: #389461;
+}
+.entry .reviewBadge, .rcInfo .reviewBadge { margin-block: .5rem .2rem }
+.masthead:has(.pageReview) .timing { margin-bottom: .75rem }
+.pageReview, #reviewControls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-bottom: 1.25rem;
+  color: var(--body);
+  font: 500 .92rem/1.5 var(--sans);
+}
+.pageReview span + span { flex: 1 1 14rem }
+#reviewControls {
+  align-items: baseline;
+  column-gap: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+#reviewControls label, #reviewControls li {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+}
+#reviewControls label { flex-wrap: wrap }
+#reviewControls select {
+  padding: .5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+#reviewControls details { flex: 1 1 16rem; margin: 0; padding: 0; border: 0 }
+#reviewControls summary { width: fit-content; gap: .5rem; font: inherit; color: var(--red) }
+#reviewControls ul { padding: 0; margin: 0 }
+#reviewControls li { margin: .65rem 0 }
+#reviewControls p { margin: 0; font: inherit; color: var(--muted) }
+#reviewCount:empty { display: none }
+@media (max-width: 500px) {
+  #reviewControls li { flex-direction: column; gap: .25rem }
+}
+@media print {
+  #reviewControls { display: none }
+  .reviewBadge[data-status] { color: black; border-color: black; background: white }
+}

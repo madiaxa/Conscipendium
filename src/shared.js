@@ -239,7 +239,7 @@ function celebrate(){
 }
 const kindNames={lesson:'Lessons',tutorial:'Tutorials',case:'Case studies',sim:'Simulations',project:'Projects',test:'Tests',term:'Glossary'};
 const kindLabels={lesson:'Lesson',tutorial:'Tutorial',case:'Case study',sim:'Simulation',project:'Project',test:'Test',term:'Glossary',page:'About this site'};
-const browseLabel=p=>[kindLabels[p.kind],p.category||subjects[p.cats[0]],p.kind==='sim'?'':p.time||p.length.split(' · ')[0].replace(' read','')].filter(Boolean).join(' · ');
+const browseLabel=p=>[kindLabels[p.kind],p.reviewStatus?.replace(/^./,c=>c.toUpperCase()),p.category||subjects[p.cats[0]],p.kind==='sim'?'':p.time||p.length.split(' · ')[0].replace(' read','')].filter(Boolean).join(' · ');
 const fileName=p=>normalized(p.name).replace(/^(the|an?) /,'');
 // Browse and Search open the same panel. An empty field shows ways in, a subject or a format lists its titles from A to Z, and words search titles and the text of every page.
 const partIcons={lesson:'book',tutorial:'tools',case:'case',sim:'play',project:'tools',test:'quiz',term:'term',section:'section',page:'info'};
@@ -450,6 +450,12 @@ function search(){openBrowse('start','all','',true)}
 let drawCategory,redrawSaved;
 if(body.dataset.page==='lessons'){
  const readLimit=$('#maxRead'),order=$('#wordOrder'),shelf=$('.shelf'),cards=$$('.entry').filter(el=>el.dataset.order!==undefined)
+ const reviewFilter = $('#reviewFilter')
+ const reviewCards = {
+  tutorials: $$('#tutorialList .entry'),
+  cases: $$('#caseList .entry')
+ }
+ const matchesReview = el => !reviewFilter.value || el.dataset.review === reviewFilter.value
  const intro=$('.intro').textContent
  // The Saved view reuses the cards of the library. Terms and other pages get a small card of their own.
  const savedList=$('#savedList')
@@ -488,6 +494,17 @@ if(body.dataset.page==='lessons'){
  $('#caseList').hidden=view!=='cases'
  $('#termList').hidden=view!=='glossary'
  savedList.hidden=view!=='saved'
+ $('#reviewControls').hidden = view !== 'all' && !reviewCards[view]
+ const reviewCount = $('#reviewCount')
+ reviewCount.textContent = ''
+ if (reviewCards[view]) {
+  const items = reviewCards[view]
+  for (const el of items) el.hidden = !matchesReview(el)
+  const visible = items.filter(el => !el.hidden).length
+  reviewCount.textContent = visible
+   ? visible + ' of ' + items.length + ' ' + title.toLowerCase()
+   : 'No matches. Choose another review status.'
+ }
  if(view==='saved')drawSaved()
  if(view!=='all')return
  const n=Number(readLimit.value)
@@ -500,13 +517,13 @@ if(body.dataset.page==='lessons'){
  const wanted=normalized(findLesson.value||'').split(' ').filter(Boolean)
  cards.sort((a,b)=>compare(a,b)||a.dataset.order-b.dataset.order)
  cards.forEach(el=>{
-  el.hidden=(active!=='all'&&!el.dataset.topic.split(' ').includes(active))||(n>0&&+el.dataset.minutes>n)||!wanted.every(w=>el.dataset.find.includes(w))
+  el.hidden=!matchesReview(el)||(active!=='all'&&!el.dataset.topic.split(' ').includes(active))||(n>0&&+el.dataset.minutes>n)||!wanted.every(w=>el.dataset.find.includes(w))
   if(!el.hidden)count++
   shelf.appendChild(el)
  })
  $('#matchCount').textContent=count+' of '+cards.length+' lessons'
  $('#noLessons').hidden=count!==0
- $('#clearTime').hidden=active==='all'&&n===0&&sign===0&&!other&&!wanted.length
+ $('#clearTime').hidden=active==='all'&&n===0&&sign===0&&!other&&!wanted.length&&!reviewFilter.value
  const guides=active==='all'?[]:library.filter(p=>p.kind==='tutorial'&&p.cats.includes(active))
  const cross=$('#subjectFormats')
  if(cross){
@@ -522,8 +539,8 @@ if(body.dataset.page==='lessons'){
  $('#subjectGuides').innerHTML=(guides.length===1?'Tutorial':'Tutorials')+' in this subject: '+guides.map(p=>'<a href="'+p.url+'">'+esc(p.name)+'</a>').join(' · ')
  }
  $$('.subjects button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.topic;drawCategory()})
- readLimit.onchange=order.onchange=findLesson.oninput=drawCategory
- $('#clearTime').onclick=()=>{findLesson.value='';readLimit.value='0';order.value='default';location.hash='all';drawCategory()}
+ reviewFilter.onchange=readLimit.onchange=order.onchange=findLesson.oninput=drawCategory
+ $('#clearTime').onclick=()=>{reviewFilter.value='';findLesson.value='';readLimit.value='0';order.value='default';location.hash='all';drawCategory()}
  // The glossary filter looks at names and other forms of a term, not at whole entries.
  const terms=$$('.termCard'),findTerm=$('#termFind'),termSubject=$('#termSubject')
  const drawTerms=()=>{

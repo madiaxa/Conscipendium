@@ -34,6 +34,7 @@ theorem repeatedSize (p total first : Nat) (others : List Nat)
     (uniqueSize : ∀ k ∈ others, k % p ≠ 0 → k = first) :
     first ∈ others := by
   obtain ⟨k, hk, h⟩ := anotherHit p total first others partition whole hit
-  exact (uniqueSize k hk h) ▸ hk
+  rw [← uniqueSize k hk h]
+  exact hk
 
 end CosetSlices

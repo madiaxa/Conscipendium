@@ -5,6 +5,7 @@ This guide covers how Conscipendium sounds and looks. [DESIGN.md](DESIGN.md) cov
 | To do this | Read |
 | --- | --- |
 | Check a draft in ten minutes | [The short version](#the-short-version) |
+| Interpret a review label | [Review status](#review-status) |
 | See what every page must reach | [The quality bar](#the-quality-bar) |
 | Write a complete explanation or a chapter | [Writing for every depth](#writing-for-every-depth) |
 | Fix a sentence, a heading or a term | [Words](#words) |
@@ -41,17 +42,35 @@ Use these twelve checks on a lesson draft. For a tutorial, case study or glossar
 11. In a lesson, move nothing until the reader asks.
 12. Try the page with a keyboard, at 360 pixels, in the dark theme and with text at 175%.
 
+## Review status
+
+A developer selects one label for each lesson, tutorial and case study. The label tells readers how far independent review has gone. The [quality bar](#the-quality-bar) determines whether a page is ready for publication. Both apply to the same edition.
+
+| Label | Color | Minimum teaching words | What the developer must confirm |
+| --- | --- | ---: | --- |
+| **Preprint** | Red | 3,000 | No independent human or AI contributor has yet analyzed the page. This is the starting label. Keep it while review is incomplete. |
+| **Attested** | Yellow | 5,000 | Another AI contributor and at least two distinct human readers have each analyzed and explicitly approved the page. |
+| **Verified** | Green | 7,200 | Another AI agent and human subject experts have thoroughly analyzed and approved the page. At least three distinct human readers attest to its quality. |
+
+The author cannot count toward any of these requirements. An expert may count among the three readers if they also read the whole page and attest to its teaching quality. Count that person once. Three general readers cannot supply specialist approval. An author rerunning a prompt, a spell check, a vote or a passing build supplies no independent approval.
+
+Use the highest level for which the developer can confirm **all** conditions. A 9,000-word page with no review is a Preprint. A 6,200-word page approved by an independent AI and two readers qualifies for Attested if it passes the other checks. Even with unanimous approval, 7,199 teaching words fall short of Verified.
+
+Always print the label in words. Keep it readable without color, on paper and in every palette. Do not use it to imply peer review of an Exploration, formal verification of a proof, accreditation or a guarantee of accuracy. See [how to set the label](DESIGN.md#select-a-review-status).
+
 ## The quality bar
 
 The project owner raised this bar on 30 December 2026, after a case study about the tornado outbreak of 10 and 11 December 2021 was published that covered the warnings and left out the weather. It applies to every page. **A page that misses one line of this section is a draft, whatever else is good about it.**
 
-These numbers are floors and not targets. A page that reaches one by repeating itself fails the bar as surely as a page that is too short. If a page is under a floor, find out what the reader still cannot learn from it and teach that.
+A private draft keeps its Preprint label even below 3,000 words. Before publication use the greatest of the format minimum, the [review minimum](#review-status) and any higher scope requirement. The reading-time estimate includes material excluded from the teaching count. Use `quality.py` for the decision.
+
+These numbers set minimum requirements. A page that reaches one by repeating itself fails the bar as surely as a page that is too short. If a page is under a floor, find out what the reader still cannot learn from it and teach that.
 
 `quality.py` reads this table, so the numbers here are the numbers it enforces. Keep the short names in the first column.
 
 | Requirement | What is counted | Lesson | Case study | Tutorial |
 | --- | --- | --- | --- | --- |
-| `words` | Words that teach. Sources, code and links added by the build do not count. | 3000 | 3000 | 1500 |
+| `words` | Words that teach. Sources, code and links added by the build do not count. | 3000 | 3000 | 3000 |
 | `sections` | Titled sections, without the sources | 9 | 10 | 6 |
 | `thin-section` | Fewest words in a section | 120 | 120 | 80 |
 | `long-section` | Most words in a section before it needs headings inside it | 500 | 500 | 600 |
@@ -70,9 +89,29 @@ These numbers are floors and not targets. A page that reaches one by repeating i
 | `figures` | Drawings, charts, maps and photographs | 2 | 3 | 2 |
 | `timeline` | Dated entries in the timeline | 0 | 8 | 0 |
 | `questions` | Questions on the Tests page | 20 | 15 | 0 |
-| `compared` | Reference works whose coverage was compared with the page | 3 | 3 | 0 |
+| `compared` | Distinct reference works whose coverage was compared with the page | 3 | 3 | 0 |
+| `skills` | Minimum named skills, with a maximum of twelve | 3 | 3 | 0 |
+| `per-skill` | Questions for each skill | 4 | 4 | 0 |
+| `beyond-recall` | Questions for each skill requiring reasoning beyond recall | 2 | 2 | 0 |
+| `step-checks` | Explicit checks of step results, written with `> ` | 0 | 0 | 3 |
+
+Write checkpoints as `? Question|Worked answer`. A menu, hint or expandable source note cannot stand in for a checkpoint. A tutorial uses `> ` to show a result that readers can verify for themselves. “You are finished” tells them nothing. “The new file opens after you close and restart the editor” gives them a test.
 
 A case study of a real event, person, place or product also needs two outside images. [Outside images](#outside-images) says which ones are allowed.
+
+### Evidence of learning
+
+Test each promise in the title and opening. In the working notes, pair it with the section that teaches it, a plausible wrong answer, a task in a different setting and the observation that separates success from a lucky guess. If a promise has no task, add one or narrow the promise. Never discard a hard part merely to make the test easier.
+
+| Format | What the author must demonstrate | What sends it back |
+| --- | --- | --- |
+| Lesson | Work the final problem from the stated prerequisites. Change an assumption so the original method fails. Explain which step breaks and what to do instead. | A reader can copy the preceding example and change a number without choosing a method. |
+| Tutorial | Start from the stated tools and empty inputs. Follow every branch. Show the expected result after a risky step, a recognizable failure and a tested way to recover. | Success depends on a file, setting, permission or prior attempt the reader was never told about. |
+| Case study | Reconstruct what was knowable at the decision time. Compare two plausible choices, the evidence for each and what later evidence changed. | The explanation uses hindsight, confuses an observation with a cause or leaves out the mechanism. |
+
+For example, a reader who knows that doubling a post doubles its shadow might be copying a ratio. Move the light from the distant Sun to a lamp near the post. Ask for a prediction and a sketch. A good answer identifies the changing ray angle and explains why the old shortcut fails. “The number changed” earns no credit.
+
+For every assessed skill, require at least two questions beyond recall. One must demand a choice or explanation in an unfamiliar situation. Check the answer without seeing the key, then try to defend every distractor. If two choices are defensible, revise the question. Test the feedback for an incorrect answer and a near miss. Count a repeated problem with new names or numbers only once toward coverage.
 
 ### Reliable sources
 
@@ -141,11 +180,20 @@ Any one of these sends a page back to draft, even when `quality.py` passes it.
 3. A required part of the subject that is missing without a stated reason.
 4. A page mostly about something other than its title.
 5. Text that repeats a point, lists trivia or inflates sentences to reach a floor.
-6. A review by the same person or agent, in the same session, that wrote the page.
+6. A claim of independent approval based on the author’s work, absent consent or review of a different edition.
+7. A wrong answer key, an example that cannot be reproduced, a misleading scale or an experiment that silently accepts an impossible input.
+8. A required task that depends on color, pointer precision, sound alone or an unexplained prerequisite.
+9. A safety warning that comes after the hazard, a consequential recommendation outside its evidence or an unlicensed asset.
 
 ### A second reader
 
-Nobody approves their own page. Before publication, someone who did not write it opens the sources of at least ten claims, chosen across the page and including every central one. That reader also writes the ten expectations from the title before reading the text. An AI agent may do this in a new session that starts from the page and not from the author’s notes. Record the result on the `reviewed` line of the scope file. This is a check and not peer review, and the page may not call it that.
+For **Attested**, use a fresh AI contributor who did not write the page. Before seeing the author’s reasoning, the contributor lists ten expectations from the title, tests each against the text and checks every central claim plus enough others to cover at least ten claims across the page. Open the supporting passages, check the stated conditions and independently work the hardest example. A second summary of the page cannot do this job.
+
+Each human reader reads the entire page, explains the central mechanism in their own words and attempts the final task without coaching. Ask where they first needed information that was missing. Correct that passage and repeat the test with a different example before asking for approval. A completed task alone does not imply approval.
+
+For **Verified**, the independent AI and the human experts must examine the complete argument, including assumptions, calculations, source passages, competing explanations, edge cases, interactive results and assessment keys. Match expertise to every consequential field. Reproduce the principal results independently and try to disprove them. All three or more readers must be able to judge the revised edition. Unresolved objections block promotion.
+
+The site stores only the developer’s selection. It collects no signatures, reviewer identities, counts or votes. If approvals cannot be confirmed, keep the page at the level the developer can support. Follow the [revision procedure](DESIGN.md#select-a-review-status) after a correction.
 
 ## Character
 
@@ -762,7 +810,7 @@ The second version is longer. It has a person, numbers that the reader can check
 
 ## Final read
 
-Use the checks that fit the change. A new or expanded page also has to meet [the quality bar](#the-quality-bar), including its second reader. For a new page, make separate passes so that a spelling correction does not distract you from a missing idea.
+Use the checks that fit the change. A new or expanded page also has to meet [the quality bar](#the-quality-bar), including the review requirements for its selected label. For a new page, make separate passes so that a spelling correction does not distract you from a missing idea.
 
 1. **Ear.** Read it aloud. Mark each place where you stumble or run out of breath.
 2. **Skim.** Read only the title, the headings and the names of the experiments. They should tell the story of the page.

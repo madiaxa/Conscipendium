@@ -40,9 +40,15 @@ code += "\nif (activeSheet === 'projects.html') {\n" + read('projects.js') + "\n
 code+='\n'+scoped((assets/'paths.js').read_text())
 code+="\nsignal.addEventListener('abort',()=>clearTimeout(toastTimer));\nif(isTest){\n"+read('figures.js')+"\n"+read('tests.js')+"\nreturn {sync}}\nif(!page)return {sync,category:drawCategory};\nswitch(page.id){\n"
 extra={'neural':"halt();clearTimeout(timer);observer?.disconnect();URL.revokeObjectURL($('#download').href)",'music':'stop();audio?.close?.()','xen':'mute();context?.close?.()'}
+shared_labs = {
+    page['id']: page.get('labScripts', [])
+    for page in json.loads(read('catalog.json'))['lessons']
+}
 for f in sorted(labdir.glob('*.js')):
  name=f.stem
  js=scoped(f.read_text())
+ for companion in shared_labs.get(name, []):
+  js += '\n' + scoped((labdir / (companion + '.js')).read_text(encoding='utf8'))
  if name.startswith('term-'):
   js = read('terms/kit.js') + '\n' + js
  if name=='neural':

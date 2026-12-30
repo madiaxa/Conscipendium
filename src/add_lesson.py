@@ -58,7 +58,7 @@ def add(folder,data,stamp):
  entry,place,slug=data['entry'],data['place'],data['entry']['id']
  file=folder/'catalog.json'
  catalog=json.loads(file.read_text(encoding='utf8'))
- catalog['lessons'].append({**entry,'created':stamp[:10],'updated':stamp})
+ catalog['lessons'].append({**entry,'reviewStatus':'preprint','created':stamp[:10],'updated':stamp})
  # The lesson gets a place on a map, a test and a link back from the page it is related to.
  if place['branch']:paths.place(catalog,slug,place['after'],place['branch'],place['why'])
  else:paths.place(catalog,slug,place['after'])
@@ -93,6 +93,9 @@ def main():
  slug,stamp=data['entry']['id'],edition.now()
  with tempfile.TemporaryDirectory() as place:
   copy=Path(place)/'src'
+  # The trial needs the same edition and license as the live build.
+  for name in ('VERSION.txt', 'LICENSE'):
+   shutil.copyfile(src.parent/name, copy.parent/name)
   shutil.copytree(src,copy,ignore=shutil.ignore_patterns('__pycache__','.DS_Store'))
   try:name,total=add(copy,data,stamp)
   except (AssertionError,KeyError,ValueError,StopIteration) as e:stop('The lesson has no place on the map yet. '+str(e))

@@ -39,6 +39,7 @@ class Starter(unittest.TestCase):
         catalog = self.catalog()
         p = catalog['lessons'][-1]
         self.assertEqual(p['id'], 'shadow-length')
+        self.assertEqual(p['reviewStatus'], 'preprint')
         edition.validate_update(p)
         before = paths.index(original)['optics'][1]['pages']
         _, branch, i = paths.index(catalog)[p['id']]
@@ -66,6 +67,12 @@ require('./shadow-length.js')
 """], cwd=self.src, check=True)
         self.generate(self.example, False)
         self.assertEqual(catalog, self.catalog())
+
+    def test_all_starters_are_preprints(self):
+        (self.src / 'optics.txt').write_text('# signal|Light as radiation', encoding='utf8')
+        for args in (['--tutorial'], ['--case', 'optics#signal']):
+            preview = self.generate([*self.example[:3], *args, '--dry-run'])
+            self.assertIn('"reviewStatus": "preprint"', preview)
 
     def test_conflicts(self):
         original = self.catalog()

@@ -56,7 +56,7 @@ Take a sheet of paper and answer five questions, in this order.
 2. **Which problem would prove it?** Write the last problem of the lesson first, with its answer. It should need the idea in a new situation. Here, a sailor above the water looks for the lamp of a lighthouse, so the reader must notice that there are two distances to add.
 3. **Which ideas does the answer use?** Put them in the order in which each needs the last. That list is your contents. If it has more than about twelve ideas, you have two lessons.
 4. **What would a sensible newcomer get wrong?** Many expect that eyes four times as high see four times as far. They see twice as far. This mistake is what your experiment should reveal.
-5. **How do you know?** Find a strong source for each claim and open it. A new lesson needs at least twelve outside sources, eight of them strong, such as an original paper, a textbook or an official record. In the text, a [numbered citation](src/DESIGN.md#numbered-citations) leads from the claim to its source. A wiki can lead you to a source, but it does not count as strong.
+5. **How do you know?** Find a strong source for each claim and open it. A new lesson needs at least twenty outside sources, fourteen of them strong, such as an original paper, a textbook or an official record. In the text, a [numbered citation](src/DESIGN.md#numbered-citations) leads from the claim to its source. A wiki can lead you to a source, but it does not count as strong.
 
 ### Choose how to begin
 
@@ -88,6 +88,7 @@ Here `atmosphere` is the key of the subject Earth science, and `--after optics` 
 
 | File | What you change in it |
 | --- | --- |
+| `src/scope/shadows.txt` | The subject, coverage and primary evidence. Create it by hand after importing a generated lesson. |
 | `src/shadows.txt` | The text |
 | `src/shadows.js` | The program behind the experiment |
 | `src/shadows.svg` | The drawing for the card and the top of the page |
@@ -96,7 +97,7 @@ Here `atmosphere` is the key of the subject Earth science, and `--after optics` 
 | `src/skills/shadows.txt` | What each question measures: its skill, difficulty, reasoning and likely misconception |
 | `src/catalog.json`, the list `tests` | The test that your lesson joins. Add its id to `parts`. |
 
-The generator fills in all of these for you, except the file in `src/skills`. [DESIGN.md](src/DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
+The generator fills in all of these for you, except the files in `src/skills` and `src/scope`. [DESIGN.md](src/DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
 
 ### Write the text
 
@@ -132,7 +133,11 @@ A multiple-choice question has at least four different answers. Each stands on o
 shadows#triangle|Question|Right answer|Wrong answer|Wrong answer|Wrong answer|Reason
 ```
 
-Most new lessons join an existing test and bring 12 to 20 questions. A lesson with a test of its own needs 60.
+A lesson needs at least 20 questions across three to twelve skills. Give each skill four or more questions, including at least two that go beyond recall. A lesson with a test of its own needs 60.
+
+### Choose a review label
+
+Every lesson, tutorial and case study starts as a red **Preprint**. A developer selects `reviewStatus` in `src/catalog.json`. The site does not record reviews. Publication requires 3,000 teaching words for Preprint, 5,000 for yellow **Attested** and 7,200 for green **Verified**. Length alone earns no approval. Read the [review criteria](src/STYLE.md#review-status) and [selection procedure](src/DESIGN.md#select-a-review-status) before changing the field.
 
 ### Build, look and repair
 
@@ -141,6 +146,7 @@ After each round of changes, run these commands with the id of your lesson.
 ```sh
 python3 -B src/stamp.py shadows
 python3 -B src/build.py
+python3 -B src/quality.py --strict shadows
 python3 -B src/check.py
 ```
 

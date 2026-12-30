@@ -263,7 +263,7 @@ function review(p,library=[]){
  if(!p.sources.trim())stop(3,'Name your sources, or say that you worked the result out yourself.')
  for(const t of citeFaults(p))stop(3,t)
  const works=sourceLines(article(p)).length
- if(works&&works<20)note(3,'You cite '+works+(works===1?' source':' sources')+'. A new lesson needs at least 20, and 14 of them strong, before it is published.')
+ if(works<20)note(3,'You cite '+works+(works===1?' source':' sources')+'. Publication requires at least 20 numbered sources, including 14 strong works.')
  const asked=new Set(),rows=rowsOf(p.questions).map((l,i)=>[i+1,readQuestion(l,ids)])
  for(const [n,q] of rows){
   if(q.fault)stop(5,'Question '+n+' '+q.fault+'.')
@@ -274,7 +274,7 @@ function review(p,library=[]){
  if(!p.test)stop(5,'Choose the test that your questions join.')
  else if(p.test==='new'){if(good<60)stop(5,'A test of its own needs at least 60 questions. You have '+good+'. Write more, or join a test that exists.')}
  else if(good<7)stop(5,'Write at least 7 questions, so that the shortest test can choose among them. You have '+good+'.')
- else if(good<12)note(5,'You have '+good+' questions. With fewer than 12, a reader soon meets the same ones again.')
+ else if(good<20)note(5,'You have '+good+' questions. Publication requires at least 20 questions and four per skill.')
  ids.forEach((k,i)=>{if(good&&!rows.some(r=>r[1].section===k))note(5,'No question asks about section '+(i+1)+'.')})
  // Links can only lead to pages that exist.
  const everything=[p.lead,p.outcome,p.assumes,p.invented,p.next,p.sources,p.transfer,p.transferAnswer,...p.sections.flatMap(s=>[s.text,s.ask,s.answer])]
@@ -391,7 +391,7 @@ function questionLines(p){
  const ids=p.sections.map(sectionId),rows=rowsOf(p.questions).map(l=>readQuestion(l,ids)).filter(q=>!q.fault),write=q=>p.id.trim()+'#'+q.line.map(tidy).join('|')
  return {choice:rows.filter(q=>q.kind==='choice').map(write),written:rows.filter(q=>q.kind!=='choice').map(write)}
 }
-// Everything in one file. src/new_lesson.py reads it.
+// The importer assigns Preprint when it reads this file.
 function pack(p){
  const q=questionLines(p)
  return {format:'conscipendium-lesson',version:1,entry:entry(p),files:{txt:article(p),js:script(p),svg:drawing(p)},questions:q.choice,exercises:q.written,place:{test:p.test,after:p.follows,branch:tidy(p.branch),why:tidy(p.why)},plan:p}
@@ -485,7 +485,7 @@ function show(){
   const own=found.filter(f=>f.part===i),el=$('#mlState'+i)
   el.innerHTML=own.length?'<ul>'+own.slice(0,6).map(f=>'<li><b>'+(f.level==='stop'?'To fix. ':'To consider. ')+'</b>'+escapeText(f.text)+'</li>').join('')+(own.length>6?'<li>'+(own.length-6)+' more</li>':'')+'</ul>':'✓ This part is complete.'
  }
- $('#mlReview').innerHTML=(stops.length?'<b>'+stops.length+(stops.length===1?' thing':' things')+' to fix before the lesson can join the site.</b>':'<b>✓ The lesson is ready to save.</b>')+(found.length?'<ul>'+found.map(f=>'<li>'+(f.level==='stop'?'<b>To fix.</b> ':'To consider. ')+'<a href="#'+(f.part===6?'mlPart3':'mlPart'+f.part)+'">'+parts[f.part]+'</a>. '+escapeText(f.text)+'</li>').join('')+'</ul>':'')
+ $('#mlReview').innerHTML=(stops.length?'<b>'+stops.length+(stops.length===1?' thing':' things')+' to fix before importing this draft.</b>':'<b>✓ Your draft is ready to save.</b> Imported drafts start as Preprints. Publication requires 3,000 teaching words and the full quality checks.')+(found.length?'<ul>'+found.map(f=>'<li>'+(f.level==='stop'?'<b>To fix.</b> ':'To consider. ')+'<a href="#'+(f.part===6?'mlPart3':'mlPart'+f.part)+'">'+parts[f.part]+'</a>. '+escapeText(f.text)+'</li>').join('')+'</ul>':'')
  const valid=/^[a-z][a-z0-9-]*$/.test(plan.id.trim()),labFine=!stops.some(f=>f.part===4)
  fill('slug',valid?plan.id.trim():'your-lesson');fill('page',nameOf(plan))
  drawTable(labFine);preview(labFine)

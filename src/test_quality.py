@@ -1,6 +1,10 @@
 """Check the quality bar without building the site: python3 -B src/test_quality.py"""
 import unittest
+from unittest.mock import patch
+from contextlib import redirect_stdout
+from io import StringIO
 
+import edition
 import quality
 
 BAR = {name: numbers['case'] for name, numbers in quality.limits().items()}
@@ -28,7 +32,6 @@ class QualityBar(unittest.TestCase):
         self.record = {
             'subject': 'An invented storm with its weather, its course, its damage and its study.',
             'kind': 'natural-event', 'primary': 'a, b, c, d, e', 'compared': 'One; Two; Three',
-            'reviewed': '2026-12-31 | A reader | Ten claims opened',
             **{part: part for part in self.parts},
         }
 
@@ -52,11 +55,67 @@ class QualityBar(unittest.TestCase):
         page = case({part: 400 for part in self.parts})
         self.assertIn('stretched', faults(page, {**self.record, 'setting': 'harm', 'places': 'harm'}))
 
-    def test_missing_scope_and_reviewer(self):
+    def test_missing_scope_and_duplicate_comparisons(self):
         page = case({part: 400 for part in self.parts})
         self.assertEqual(faults(page, None), {'scope'})
-        del self.record['reviewed']
-        self.assertEqual(faults(page, self.record), {'reviewed'})
+        self.record['compared'] = 'One; TWO; two'
+        self.assertEqual(faults(page, self.record), {'compared'})
+
+    def test_manual_selection_only(self):
+        for kind in edition.REVIEW_KINDS:
+            entry = {'kind': kind, 'id': 'example', 'words': 90000}
+            with self.assertRaises(ValueError):
+                edition.validate_status(entry)
+            for status in ('preprint', 'attested', 'verified'):
+                entry['reviewStatus'] = status
+                edition.validate_status(entry)
+                self.assertEqual(entry['reviewStatus'], status)
+                self.assertIn('>' + status.title() + '<', edition.review_badge(status))
+            for invalid in ('published', None, ['preprint']):
+                with self.assertRaises(ValueError):
+                    edition.validate_status({**entry, 'reviewStatus': invalid})
+        with self.assertRaises(ValueError):
+            edition.validate_status({'kind': 'term', 'id': 'example', 'reviewStatus': 'preprint'})
+
+    def test_repairs_do_not_excuse_promotions(self):
+        selected = {'one': 'preprint', 'two': 'attested', 'three': 'verified'}
+        faults = {key: [('words', 'too short')] for key in selected}
+        with patch.object(quality, 'selected_statuses', return_value=selected), \
+             patch.object(quality, 'repair_list', return_value=list(selected)), \
+             redirect_stdout(StringIO()):
+            self.assertEqual(set(quality.summarize(faults)), {'two', 'three'})
+
+    def test_publication_minimums(self):
+        page = case({'example': 100})
+        page.titles = {}
+        for kind in edition.REVIEW_KINDS:
+            bar = {name: row[kind] for name, row in quality.limits().items()}
+            for status, minimum in [('preprint', 3000), ('attested', 5000), ('verified', 7200)]:
+                page.kind, page.status = kind, status
+                page.words = minimum - 1
+                self.assertIn('words', dict(quality.text_faults(page, bar, 0)))
+                page.words = minimum
+                self.assertNotIn('words', dict(quality.text_faults(page, bar, 0)))
+                self.assertIn('words', dict(quality.text_faults(page, bar, 10000)))
+
+    def test_no_credit_for_a_menu_disguised_as_a_question(self):
+        page = case({'one': 10})
+        page.sections['one'] = '<details><summary>Choices</summary>Other links</details>' * 10
+        self.assertIn('checkpoints', dict(quality.activity_faults(page, BAR)))
+        page.sections['one'] = '<details><summary><span>Why?</span></summary><p>Because.</p></details>' * 5
+        self.assertNotIn('checkpoints', dict(quality.activity_faults(page, BAR)))
+
+    def test_every_skill_needs_reasoning_and_full_coverage(self):
+        page = case({'one': 10})
+        skills = {'skills': [['a'], ['b'], ['c']],
+                  'questions': {i: [i % 3, 1, 'recall'] for i in range(15)}}
+        self.assertEqual(set(dict(quality.assessment_faults(page, skills, BAR))), {'beyond-recall'})
+        for i in range(6):
+            skills['questions'][i][2] = 'apply'
+        self.assertEqual(list(quality.assessment_faults(page, skills, BAR)), [])
+        del skills['questions'][0], skills['questions'][3]
+        self.assertEqual(set(dict(quality.assessment_faults(page, skills, BAR))),
+                         {'skill-coverage', 'per-skill', 'beyond-recall'})
 
     def test_words_leave_out_code_and_citations(self):
         text = '<p>Two words<sup class="cited" id="cited-a-1"><a>[1]</a></sup></p><pre>not these</pre>'

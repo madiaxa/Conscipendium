@@ -133,7 +133,13 @@ if __name__ == '__main__':
     proofs = inventory()
     check_trials()
     check_samples()
-    files = sorted({name for name,_ in proofs.values()})
+    # In-article results have Lean sources even when there is no separate PDF.
+    article_files = {'RelatorPeeling.lean', 'CosetSlices.lean', 'QuarticAction.lean'}
+    for name in article_files:
+        source = (ROOT / name).read_text(encoding='utf-8')
+        if re.search(r'\b(sorry|admit|native_decide|axiom)\b', source):
+            raise ValueError(f'Check for unproved steps in {name}')
+    files = sorted({name for name, _ in proofs.values()} | article_files)
     print(f'{len(proofs)} PDFs, {len(files)} companions. Index and trial inputs agree.')
     if args.lean:
         try:

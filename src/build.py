@@ -152,9 +152,10 @@ home+='<main class="home" id="overview"><div class="anchors">'+''.join('<span id
 def subject_count(key):return '<span class="count">'+str(sum(key in p['cats'] for p in lessons))+'</span>'
 # Subjects are listed alphabetically so a reader can find one. Pages about the site itself come last.
 for key,name in sorted(categories.items(),key=lambda c:(c[0]=='project',c[1].lower())):home+='<button data-topic="'+key+'" aria-pressed="false"><span>'+name+'</span>'+subject_count(key)+'</button>'
+home = home.replace('<div id="lessonList">', edition.review_controls() + '<div id="lessonList">')
 home+=edition.filters
 for index,p in enumerate(lessons):
- home+='<div class="entry" data-minutes="'+str(p['minutes'])+'" data-order="'+str(index)+'" data-words="'+str(p['words'])+'" data-topic="'+" ".join(p['cats'])+'" data-name="'+html.escape(p['name'])+'" data-updated="'+p['updated']+'" data-find="'+html.escape(normalize(p['name']+' '+p['topic']+' '+p['aliases']+' '+p['description']))+'"><a href="'+p['url']+'">'+illustration(p['id'])+'<div class="topic">'+p['category']+(' · '+p['path'] if p.get('path',p['category'])!=p['category'] else '')+'</div><h2>'+p['name']+'</h2><div class="timing">'+p['length']+'</div><p>'+p['description']+'</p></a><details><summary>Contents</summary>'
+ home+='<div class="entry" data-minutes="'+str(p['minutes'])+'" data-order="'+str(index)+'" data-words="'+str(p['words'])+'" data-topic="'+" ".join(p['cats'])+'" data-review="'+p['reviewStatus']+'" data-name="'+html.escape(p['name'])+'" data-updated="'+p['updated']+'" data-find="'+html.escape(normalize(p['name']+' '+p['topic']+' '+p['aliases']+' '+p['description']))+'"><a href="'+p['url']+'">'+illustration(p['id'])+'<div class="topic">'+p['category']+(' · '+p['path'] if p.get('path',p['category'])!=p['category'] else '')+'</div>'+edition.review_badge(p['reviewStatus'])+'<h2>'+p['name']+'</h2><div class="timing">'+p['length']+'</div><p>'+p['description']+'</p></a><details><summary>Contents</summary>'
  for key,name,body in p['parts']:home+='<a href="'+p['url']+'#'+key+'">'+html.escape(name)+'</a>'
  home+='</details></div>'
 home+='</div></div></div>'+edition.directories(catalog,by_id)+edition.tutorial_cards(catalog,illustration)+edition.case_cards(catalog,by_id,illustration)+'<div id="savedList" hidden></div></main>'+template[template.index('<dialog'):]
@@ -185,7 +186,7 @@ for file in sorted((src/'images').glob('*')):
 compact=[]
 search={}
 for p in library:
- q={k:p[k] for k in ['id','key','name','category','url','kind','length','topic','aliases','was','cats','minutes','words','created','updated','path','study','time','steps'] if k in p}
+ q={k:p[k] for k in ['id','key','name','category','url','kind','reviewStatus','length','topic','aliases','was','cats','minutes','words','created','updated','path','study','time','steps'] if k in p}
  q['parts']=[[k,title] for k,title,t in p['parts']]
  compact.append(q)
  search[p['id']]={k:' '.join(dict.fromkeys(normalize(t).split())) for k,title,t in p['parts']}
@@ -314,7 +315,14 @@ def write_page(url,s,slug):
  if slug=='releases':s=paper_proofs.release_links(s,proof_index)
  # Lessons and tutorials open with their own drawing beside the title.
  if slug in by_id and by_id[slug]['kind'] in ('lesson','tutorial','case'):
-  s,n=re.subn(r'(<h1>.*?</h1><div class="timing".*?</div>)',lambda m:'<div class="masthead"><div>'+m[1]+'</div>'+illustration(slug)+'</div>',s,count=1,flags=re.S)
+  status = by_id[slug]['reviewStatus']
+  review = ('<div class="pageReview">' + edition.review_badge(status)
+            + '<span>' + edition.REVIEW_LEVELS[status][1] + '</span></div>')
+  s, n = re.subn(
+      r'(<h1>.*?</h1><div class="timing".*?</div>)',
+      lambda m: '<div class="masthead"><div>' + m[1] + review + '</div>' + illustration(slug) + '</div>',
+      s, count=1, flags=re.S,
+  )
   assert n==1,slug
  s=s.replace('__ACCOUNTS__',html.escape(read('accounts.py').rstrip('\n'),quote=False))
  # Source listings are inserted after words were counted, so they do not lengthen the reading time.
@@ -338,6 +346,10 @@ def write_page(url,s,slug):
   if js.strip():
    emit(labdir/(slug+'.js'),"'use strict';\n"+js)
    scripts+=['lessons/'+slug]
+  # Combined lessons load the same experiment files as their individual chapters.
+  for companion in by_id[slug].get('labScripts', []):
+   assert companion in by_id and companion != slug
+   scripts.append('lessons/' + companion)
  if slug in connections:s=learning.insert(s,slug,connections[slug],by_id[slug])
  # Keep the active route in reach even on a detour through a test, simulation or definition.
  bar='<nav id="activeRoute" aria-label="Your learning route" hidden></nav>'

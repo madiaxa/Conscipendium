@@ -54,8 +54,8 @@ The computer calculates what you typed and not what you meant. Here are the resu
 > Your own three numbers agree with the table. For the horizon, a height of 100 m gives 3.57 × 10, which is 35.7 km.
 # questions|Write the test and choose a place|Connect
 + write-questions|Write questions that a guesser would miss
-Every test on the site needs <strong>at least 60 questions</strong>, so that a second try does not repeat the first. A test can cover several lessons. A short lesson joins the test of a related one, and 12 to 20 good questions are a sensible share. A lesson that wants a test of its own has to bring all 60.
-Four habits keep the questions fair.
+Every test on the site needs <strong>at least 60 questions</strong>, so that a second try does not repeat the first. A test can cover several lessons. A lesson that joins an existing test needs at least 20 questions for publication. Give each skill four or more questions, including two beyond recall. A lesson that wants a test of its own has to bring all 60.
+Five habits keep the questions fair.
 <ul><li>Write the question so that <strong>an expert who has never seen your lesson could answer it</strong>. Put the numbers and the situation in the question. “How far can Ines see?” needs your page. “How far away is the horizon for eyes 2 meters above the sea?” does not.</li><li>Ask about something that the lesson explains, and name the section. The site leads the reader back there.</li><li>Give every choice question four different answers, one right and three wrong. With only two or three, a guess succeeds too often.</li><li>Make each wrong answer a mistake that somebody would really make. “Purple” is not a wrong answer to anything.</li><li>Explain <em>why</em> in the last box. Most of the learning in a test happens there.</li></ul>
 If you cannot find enough questions, the lesson probably explains too little. Add an idea or an example, and the questions will follow.
 + place-lesson|Choose where the lesson stands on the map
@@ -115,12 +115,14 @@ python3 -B src/add_lesson.py {{slug}}.lesson.json
 ```
 It writes three new files, adds your questions to two lists and enters the lesson in the catalog, in a test and on a map. It also adds a link back from the page that comes before yours. The lesson records the moment of the change to the second in Coordinated Universal Time (UTC), the common clock from which every time zone is counted. Readers see it at the foot of the page, with the date the lesson was created below it.
 + build-site|Build and check the site
-The first command writes all pages into the folder <strong>dist</strong>. The second checks links, sections and counts.
+The importer sets <code>reviewStatus</code> to <code>preprint</code>. Only a developer can change that selection in <code>src/catalog.json</code>. The first command writes all pages into <strong>dist</strong>. The second checks the draft. The third lists what still needs work. The short horizon example is a draft.
+Create <code>src/scope/{{slug}}.txt</code> to map the subject and <code>src/skills/{{slug}}.txt</code> to describe each question. A Preprint needs 3,000 teaching words for publication. The generator estimates reading length, including material that the quality check leaves out.
 ```sh|In the project folder
 python3 -B src/build.py
-python3 -B src/check.py
+python3 -B src/check.py --draft
+python3 -B src/quality.py {{slug}}
 ```
-> Both commands end without the word Error. The folder dist now contains {{page}}.html.
+> The folder dist contains {{page}}.html. Before publication, repair every fault and run <code>python3 -B src/quality.py --strict {{slug}}</code> and <code>python3 -B src/check.py</code> again.
 # review|Test it on a person|Improve
 + use-page|Use the page like a reader
 Open <strong>dist/index.html</strong> in a browser and find your lesson without typing its address. Try the search, the library and the map. Then test what a builder cannot test.

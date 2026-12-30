@@ -46,3 +46,29 @@
  bank('#rsName',names.map(n=>n[0]),i=>{name=i;draw()},1)
  bank('#rsKnown',['None','Signs from Ptolemy','Signs from Ptolemy and Cleopatra'],i=>{known=i;draw()})
 })();
+;(function(){
+ // A word is its consonants, a picture that is not spoken, and the reading that the two leave.
+ const pics=[
+  ['No picture',''],
+  ['An animal','<path d="M8 40V26Q8 20 16 20H36L42 10L50 18L44 26V40M16 40V30M36 40V30M8 26L2 18"/>'],
+  ['A boat','<path d="M4 34Q28 52 52 34ZM28 36V8L44 28H28"/>'],
+  ['A foot','<path d="M20 6V36H12V46H46Q46 36 32 34V6"/>'],
+  ['Walking legs','<path d="M28 6L14 46H4M28 6L40 28L36 46H50"/>'],
+  ['A short stroke','<path d="M28 10V46"/>']
+ ]
+ const house='<path d="M24 46H6V10H50V46H34"/>'
+ const words=[
+  ['B and T in English',['It could be bat, boat, boot, beat, bite or bit. The letters alone do not decide.','The picture leaves one common word, bat.','The picture leaves one common word, boat.','The picture leaves one common word, boot.','No common word with B and T is about walking. Either the letters or the picture was misread.','A stroke says nothing in this English example.']],
+  ['The house sign in Egyptian',['The sign gives the sounds P and R. It could be the word for house or a part of another word.','No reading in this example. The picture does not fit.','No reading in this example. The picture does not fit.','No reading in this example. The picture does not fit.','It is the word for going out. The house gives only the sounds P and R, and the legs give the kind of meaning.','It is the word for house. The stroke says that the sign means what it shows.']]
+ ]
+ let word=0,pic=0
+ function draw(){
+  const at=(x,art)=>'<g transform="translate('+x+' 40) scale(2.1)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art+'</g>'
+  const big=(x,s)=>'<text x="'+x+'" y="142" text-anchor="middle" font-size="110" font-weight="600" fill="var(--ink)">'+s+'</text>'
+  $('#rsSpell').innerHTML=(word?at(150,house):big(130,'B')+big(240,'T'))+(pic?at(400,pics[pic][1]):'')
+  $('#rsSpell').setAttribute('aria-label',(word?'The plan of a house':'The letters B and T')+(pic?', followed by a picture: '+pics[pic][0].toLowerCase():', with no picture'))
+  $('#rsMeans').textContent=words[word][1][pic]
+ }
+ bank('#rsWord',words.map(w=>w[0]),i=>{word=i;draw()})
+ bank('#rsPic',pics.map(p=>p[0]),i=>{pic=i;draw()})
+})();

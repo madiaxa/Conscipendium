@@ -3,6 +3,7 @@
 Build the site first. Then run one of these:
  python3 -B src/quality.py               a summary of every page with faults
  python3 -B src/quality.py ID [ID ...]   every fault of these pages
+ python3 -B src/quality.py --strict ID   fail for any fault, even on the repair list
  python3 -B src/quality.py --settle      take repaired pages off the repair list
 """
 from collections import Counter
@@ -97,6 +98,7 @@ class Page:
         self.id = entry['id']
         self.kind = entry['kind']
         self.questions = questions
+        self.status = entry["reviewStatus"]
         text = read(DIST / entry['url'])
         self.article = text.split('<article', 1)[1].split('</article>', 1)[0]
         found = re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>', self.article, re.S)
@@ -134,9 +136,9 @@ def names(keys):
 
 def text_faults(page, bar, own_floor):
     """Length, sections and paragraphs. Yields the name of a requirement and what is wrong."""
-    floor = max(bar['words'], own_floor)
+    floor = max(bar['words'], own_floor, edition.REVIEW_LEVELS[page.status][0])
     if page.words < floor:
-        yield 'words', f'{page.words:,} words that teach, needs {floor:,}'
+        yield 'words', f'{page.words:,} words that teach, needs {floor:,} for this {page.status.title()}'
     if len(page.sections) < bar['sections']:
         yield 'sections', f'{len(page.sections)} sections, needs {bar["sections"]}'
     thin = [key for key, size in page.sizes.items() if size < bar['thin-section'] and key not in CLOSING]
@@ -185,11 +187,14 @@ def source_faults(page, bar):
 
 
 def activity_faults(page, bar):
-    article = page.article
+    article = ''.join(page.sections.values())
     images = len(re.findall(r'<img\b', article))
     counted = {
         'experiments': len(re.findall(r'class="lab[ "]', article)),
-        'checkpoints': len(re.findall(r'<details\b', article)),
+        'checkpoints': len(re.findall(
+            r'<details><summary><span>.+?</span></summary><p>.+?</p></details>', article
+        )),
+        'step-checks': article.count('class="callout expect"'),
         'figures': images + len(re.findall(r'<svg\b', article)),
         'timeline': max((part.split('</ol>')[0].count('<li>')
                          for part in article.split('<ol class="timeline">')[1:]), default=0),
@@ -249,27 +254,58 @@ def scope_faults(page, bar, record, parts_of):
         yield 'primary', 'primary sources that are not in the numbered list: ' + names(strangers)
     elif len(set(primary)) < bar['primary']:
         yield 'primary', f'{len(set(primary))} primary sources, needs {bar["primary"]}'
-    compared = [work for work in record.get('compared', '').split(';') if work.strip()]
+    compared = {' '.join(work.casefold().split()) for work in record.get('compared', '').split(';') if work.strip()}
     if len(compared) < bar['compared']:
         yield 'compared', f'{len(compared)} reference works compared, needs {bar["compared"]}'
-    if not re.fullmatch(r'\d{4}-\d\d-\d\d \| [^|]+ \| [^|]+', record.get('reviewed', '')):
-        yield 'reviewed', 'no second reader has signed the scope file'
+
+
+def assessment_faults(page, skills, bar):
+    """A question count alone can hide a whole skill tested only by recall."""
+    if page.kind == 'tutorial':
+        return
+    rows = list(skills.get('questions', {}).values())
+    if len(rows) != page.questions:
+        yield 'skill-coverage', f'{len(rows)} of {page.questions} questions have skill descriptions'
+    topics = skills.get('skills', [])
+    if not bar['skills'] <= len(topics) <= 12:
+        yield 'skills', f"{len(topics)} skills, needs {bar['skills']} to 12"
+    for index, skill in enumerate(topics):
+        tasks = [row[2] for row in rows if row[0] == index]
+        if len(tasks) < bar['per-skill']:
+            yield 'per-skill', f"{skill[0]} has {len(tasks)} questions, needs {bar['per-skill']}"
+        applied = len(tasks) - tasks.count('recall')
+        if applied < bar['beyond-recall']:
+            yield 'beyond-recall', f"{skill[0]} needs {bar['beyond-recall']} questions beyond recall"
+
+
+def selected_statuses():
+    catalog = json.loads(read(SRC / 'catalog.json'))
+    return {page['id']: page.get('reviewStatus') for group in ('lessons', 'tutorials', 'cases')
+            for page in catalog[group]}
 
 
 def measure():
     """Every fault on the site, as {page id: [(requirement, what is wrong), ...]}. Pages without faults are kept."""
     library = json.loads(read(DIST / 'assets/catalog.js').split('=', 1)[1].strip()[:-1])
-    counts = json.loads(read(DIST / 'assets/questions.js').split(',testCounts=', 1)[1].strip()[:-1])
+    questions = read(DIST / 'assets/questions.js')
+    counts = json.loads(questions.split(',testCounts=', 1)[1].strip()[:-1])
+    skills = json.loads(questions.split(',skillBank=', 1)[1].split(',testCounts=', 1)[0])
+    selected = selected_statuses()
+    published = {p['id']: p.get('reviewStatus') for p in library if p['kind'] in KINDS}
+    if selected != published:
+        sys.exit('Review labels changed. Run python3 -B src/build.py before checking.')
     table, parts_of = limits(), required_parts()
     result = {}
     for entry in library:
         if entry['kind'] not in KINDS:
             continue
+        edition.validate_status(entry)
         page = Page(entry, counts.get(entry['id'], 0))
         bar = {name: numbers[page.kind] for name, numbers in table.items()}
         record = scope(page.id)
         own_floor = int((record or {}).get('words', '0').replace(',', ''))
         faults = [*text_faults(page, bar, own_floor), *source_faults(page, bar), *activity_faults(page, bar)]
+        faults += assessment_faults(page, skills.get(page.id, {}), bar)
         if page.kind != 'tutorial':
             faults += scope_faults(page, bar, record, parts_of)
         result[page.id] = faults
@@ -283,12 +319,14 @@ def repair_list():
 
 def summarize(result):
     """Print the size of the remaining work. Return the pages that must pass and do not."""
-    waiting = set(repair_list())
+    # A developer selecting Attested or Verified always requests the full checks.
+    selected = selected_statuses()
+    waiting = {key for key in repair_list() if selected.get(key, 'preprint') == 'preprint'}
     strangers = waiting - set(result)
     if strangers:
         print('The repair list names pages that do not exist:', names(sorted(strangers)))
     faulty = {key: faults for key, faults in result.items() if faults}
-    print('Quality bar:', len(result) - len(faulty), 'of', len(result), 'pages meet it.',
+    print('Quality bar:', len(result) - len(faulty), 'of', len(result), 'pages pass automated checks.',
           len(waiting & set(faulty)), 'older pages are on the repair list.')
     tally = Counter(rule for faults in faulty.values() for rule in {rule for rule, _ in faults})
     print('Pages with each fault:', ', '.join(f'{rule} {number}' for rule, number in tally.most_common()))
@@ -297,7 +335,7 @@ def summarize(result):
         print('Pages below their word floor:', ', '.join(short))
     ready = sorted(waiting & set(result) - set(faulty))
     if ready:
-        print('Repaired. Run python3 -B src/quality.py --settle to take these off the list:', ', '.join(ready))
+        print('Automated checks passed. Check these pages manually before --settle:', ', '.join(ready))
     return {key: faults for key, faults in faulty.items() if key not in waiting}
 
 
@@ -314,13 +352,18 @@ def main(arguments):
         settle(result)
         print(before - len(repair_list()), 'pages left the repair list.', len(repair_list()), 'remain.')
         return
+    strict = arguments[:1] == ['--strict']
+    if strict:
+        arguments = arguments[1:] or list(result)
     unknown = [key for key in arguments if key not in result]
     if unknown:
         sys.exit('No lesson, case study or tutorial has the id ' + ', '.join(unknown))
     for key in arguments:
-        print(key + ':', 'meets the bar' if not result[key] else str(len(result[key])) + ' faults')
+        print(key + ':', 'passes the automated checks' if not result[key] else str(len(result[key])) + ' faults')
         for rule, message in result[key]:
             print('  ' + rule + ': ' + message)
+    if strict and any(result[key] for key in arguments):
+        sys.exit(1)
     if not arguments:
         summarize(result)
         for key, faults in sorted(result.items(), key=lambda item: -len(item[1])):

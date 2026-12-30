@@ -144,3 +144,15 @@ Run in this directory with Rust (edition 2024) and Python 3.9 or later. Tested o
 The driver fixes comparisons before scoring. Seed 42 was for development. Seeds 1000 through 1011 generate training and switch streams. Offline tests use the seed plus 100000. The 888 records cover every arm and condition. For spread, mean_rate is the nominal specialist step before the gradient. Other studies leave that field at zero. Scores are percentages. Differences use paired runs before rounding. A screening rule of two points and nine strict wins is exploratory. There is no correction for the many secondary comparisons. The architecture encodes task identity, nuisance edits and a reliability cue by design.
 
 From src/paper_sources/stream run `swift ../transfer/render.swift` on macOS to typeset just these papers. The earlier transfer directory has its own set of manuscripts.
+
+## Algebraic Structures
+
+These three arguments appear in the lesson itself. Their Lean 4.37.1 drafts await type checking and human review. They cover restricted statements. No general solution is claimed.
+
+| File | Entry point | Scope |
+| --- | --- | --- |
+| [RelatorPeeling.lean](RelatorPeeling.lean) | `triangular` | A sequence of allowed moves deletes two nested lists of conjugates. The free-group normal-closure argument is given in prose. |
+| [CosetSlices.lean](CosetSlices.lean) | `anotherHit` and `repeatedSize` | Modulo a divisor of the total, a nonzero summand needs another. The lesson derives the sum from coset intersections and explains when sizes determine indices. |
+| [QuarticAction.lean](QuarticAction.lean) | `composition`, `faithful`, `reversible` and `associative` | Arithmetic of eight square motions. The degree and splitting-field proof is in the lesson. |
+
+Run `python3 -B structure_checks.py` here to replay the finite examples. From the project root, `python3 -B src/paper_proofs.py --lean` includes the three drafts alongside the paper companions.

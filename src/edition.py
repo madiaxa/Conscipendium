@@ -49,6 +49,47 @@ def release():
  assert 'id="'+anchor+'"' in notes,'Version '+number+' has no entry in src/releases.txt. Copy the newest relVersion there and give it the id '+anchor
  return {'version':number,'versionDay':day,'versionAnchor':anchor,'versionSummary':html.escape(summary,quote=False)}
 
+# Developers select the status in catalog.json. Only the publishing checks use the floors.
+REVIEW_LEVELS = {
+    'preprint': (3000, 'Independent review is pending.'),
+    'attested': (5000, 'An independent AI contributor and at least two human readers approved this edition.'),
+    'verified': (7200, 'An independent AI agent and human experts thoroughly reviewed and approved this edition. At least three human readers attest to its quality.'),
+}
+REVIEW_KINDS = ('lesson', 'tutorial', 'case')
+
+
+def validate_status(page):
+    status = page.get('reviewStatus')
+    if page['kind'] in REVIEW_KINDS:
+        if not isinstance(status, str) or status not in REVIEW_LEVELS:
+            raise ValueError(f"{page['id']} needs reviewStatus in catalog.json. Choose " + ', '.join(REVIEW_LEVELS))
+    elif 'reviewStatus' in page:
+        raise ValueError(f"{page['id']} is outside the review system")
+
+
+def review_badge(status):
+    explanation = REVIEW_LEVELS[status][1]
+    return (f'<span class="reviewBadge" data-status="{status}" '
+            f'title="{explanation}">{status.title()}</span>')
+
+
+def review_controls():
+    options = ['<option value="">All statuses</option>']
+    rows = []
+    for status, (minimum, explanation) in REVIEW_LEVELS.items():
+        options.append(f'<option value="{status}">{status.title()}</option>')
+        rows.append(f'<li>{review_badge(status)}<span>{explanation} '
+                    f'The publication minimum is {minimum:,} teaching words.</span></li>')
+    return (
+        '<div id="reviewControls">'
+        '<label>Review status <select id="reviewFilter">' + ''.join(options) + '</select></label>'
+        '<details><summary>What do the labels mean?</summary><ul>' + ''.join(rows) + '</ul>'
+        '<p>The label describes review of the page. It does not certify original research. '
+        'Drafts may still be below the publication minimum.</p></details>'
+        '<span id="reviewCount" role="status"></span></div>'
+    )
+
+
 def prepare(catalog):
  catalog.update(release())
  lessons=catalog['lessons']
@@ -61,6 +102,7 @@ def prepare(catalog):
   if p in lessons or p in cases:validate_update(p)
   assert date.fromisoformat(p['created'])<=moment(p['updated']).date(),p['id']+' was updated before it was created'
   p['kind']='term' if p in terms else 'tutorial' if p in tutorials else 'case' if p in cases else 'page' if p in pages else 'lesson'
+  validate_status(p)
   p['terms']=[]
   # A page is still found by the names it had before. Glossary aliases are a list of their own.
   if 'was' in p:p['aliases']=' '.join([p['aliases'],*p['was']])
@@ -196,7 +238,7 @@ def directories(catalog,lookup):
 
 site_links='<nav class="siteLinks" aria-label="Site"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="lessons.html#tutorials">Tutorials</a><a href="lessons.html#cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved">Saved</a><a href="about.html">About</a><a href="contributing.html">Contributing</a><a href="releases.html">Releases</a><a rel="license" href="LICENSE.txt">BSD 3-Clause</a><a href="releases.html#vANCHOR">vVERSION</a></nav>'
 tabs="""<nav class="libraryTabs" aria-label="Explore"><a href="lessons.html#all" data-view="all" aria-current="page">Lessons</a><a href="lessons.html#tutorials" data-view="tutorials">Tutorials</a><a href="lessons.html#cases" data-view="cases">Case Studies</a><a href="paths.html">Lesson Paths</a><a href="topics.html">Laboratory</a><a href="projects.html">Projects</a><a href="lessons.html#glossary" data-view="glossary">Glossary</a><a href="tests.html">Tests</a><a href="lessons.html#saved" data-view="saved">Saved</a></nav><div id="lessonList">"""
-filters="""</div><div class="results"><div class="timebar"><label class="findBox">Find <input type="search" id="lessonFind" autocomplete="off" placeholder="Title or topic"></label><label>Reading time <select id="maxRead"><option value="0">Any length</option><option value="15">Up to 15 min</option><option value="20">Up to 20 min</option><option value="30">Up to 30 min</option><option value="45">Up to 45 min</option><option value="60">Up to 1 hour</option></select></label><label>Sort <select id="wordOrder"><option value="default">Library order</option><option value="name">A to Z</option><option value="new">Recently updated</option><option value="asc">Shortest first</option><option value="desc">Longest first</option></select></label><button class="secondary" id="clearTime" hidden>Reset filters</button><span id="matchCount" role="status"></span></div><p id="noLessons" hidden>No lessons fit these filters. Try a longer duration or reset the filters.</p><div id="subjectFormats" role="group" aria-label="Browse other formats in this subject" hidden></div><p id="subjectGuides" class="clockNote" hidden></p><div class="shelf">"""
+filters="""</div><div class="results"><div class="timebar"><label class="findBox">Find <input type="search" id="lessonFind" autocomplete="off" placeholder="Title or topic"></label><label>Reading time <select id="maxRead"><option value="0">Any length</option><option value="15">Up to 15 min</option><option value="20">Up to 20 min</option><option value="30">Up to 30 min</option><option value="45">Up to 45 min</option><option value="60">Up to 1 hour</option></select></label><label>Sort <select id="wordOrder"><option value="default">Library order</option><option value="name">A to Z</option><option value="new">Recently updated</option><option value="asc">Shortest first</option><option value="desc">Longest first</option></select></label><button class="secondary" id="clearTime" hidden>Reset filters</button><span id="matchCount" role="status"></span></div><p id="noLessons" hidden>No lessons fit these filters. Try a different review status or reset the filters.</p><div id="subjectFormats" role="group" aria-label="Browse other formats in this subject" hidden></div><p id="subjectGuides" class="clockNote" hidden></p><div class="shelf">"""
 
 # Numbered citations. DESIGN.md, "Numbered citations", explains the two marks for authors.
 cite_mark=re.compile(r'\[\^([a-z][a-z0-9-]*)(?:, ([^\[\]<>]+))?\]')
@@ -314,7 +356,7 @@ def tutorial_page(s,p):
 def tutorial_cards(catalog,draw):
  a='<div id="tutorialList" hidden><div class="shelf">'
  for p in catalog['tutorials']:
-  a+='<div class="entry tutorialCard"><a href="'+p['url']+'">'+draw(p['id'])+'<div class="topic">Tutorial · '+p['category']+'</div><h2>'+p['name']+'</h2><div class="timing">'+p['time']+' · '+str(p['steps'])+' steps</div><p>'+p['description']+'</p></a><details><summary>Contents</summary>'
+  a+='<div class="entry tutorialCard" data-review="' + p['reviewStatus'] + '"><a href="'+p['url']+'">'+draw(p['id'])+'<div class="topic">Tutorial · '+p['category']+'</div>'+review_badge(p['reviewStatus'])+'<h2>'+p['name']+'</h2><div class="timing">'+p['time']+' · '+str(p['steps'])+' steps</div><p>'+p['description']+'</p></a><details><summary>Contents</summary>'
   for key,name,body in p['parts']:a+='<a href="'+p['url']+'#'+key+'">'+html.escape(name)+'</a>'
   a+='</details></div>'
  return a+'</div></div>'
@@ -381,7 +423,7 @@ def case_cards(catalog,lookup,draw):
  if not catalog['cases']:return a+'<p>The first case studies are on their way.</p></div>'
  a+='<div class="shelf">'
  for p in catalog['cases']:
-  a+='<div class="entry caseCard"><a href="'+p['url']+'">'+draw(p['id'])+'<div class="topic">Case study · '+p['category']+'</div><h2>'+p['name']+'</h2><div class="timing">'+p['when']+' · '+p['length'].split(' · ')[0]+'</div><p>'+p['description']+'</p><p class="caseWith">Goes with '+' and '.join(lookup[k]['name'] for k in uses(p)[:2])+'</p></a><details><summary>Contents</summary>'
+  a+='<div class="entry caseCard" data-review="' + p['reviewStatus'] + '"><a href="'+p['url']+'">'+draw(p['id'])+'<div class="topic">Case study · '+p['category']+'</div>'+review_badge(p['reviewStatus'])+'<h2>'+p['name']+'</h2><div class="timing">'+p['when']+' · '+p['length'].split(' · ')[0]+'</div><p>'+p['description']+'</p><p class="caseWith">Goes with '+' and '.join(lookup[k]['name'] for k in uses(p)[:2])+'</p></a><details><summary>Contents</summary>'
   for key,name,body in p['parts']:a+='<a href="'+p['url']+'#'+key+'">'+html.escape(name)+'</a>'
   a+='</details></div>'
  return a+'</div></div>'

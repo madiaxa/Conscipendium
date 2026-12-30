@@ -118,7 +118,7 @@ scope_text="""# Fill in every line before you write the page. DESIGN.md explains
 subject: Say in one full sentence what the title of this page means.
 kind: """+('natural-event, failure, language, artifact, study, result or social-event' if args.case else 'lesson')+"\n"
 if any((src/(slug+'.'+ext)).exists() for ext in files) or scope_file.exists():p.error('A source file already exists.')
-entry=dict(id=slug,key=slug,url=slug+'.html',name=args.title,topic='Worked example',description='Predict the shadow of a post and test the result with a slider.',cats=[args.category],aliases='shadow sunlight angle',related=['contribute'],created=now[:10],updated=now)
+entry=dict(id=slug,reviewStatus='preprint',key=slug,url=slug+'.html',name=args.title,topic='Worked example',description='Predict the shadow of a post and test the result with a slider.',cats=[args.category],aliases='shadow sunlight angle',related=['contribute'],created=now[:10],updated=now)
 if args.tutorial:entry.update(topic='Worked example',result='A measured shadow and a prediction to compare it with.',time='About 20 minutes',fills={'height':'100'},needs=['A straight stick','A tape measure','Sunshine'],description='Measure the shadow of a stick and work out how high the Sun is.')
 if args.case:
  entry.update(topic='Worked example',description='A librarian measures the size of the Earth with a shadow and a well.',aliases='Eratosthenes circumference Earth shadow',related=[],question='How can a shadow in one city show the size of the whole Earth?',when='About 240 BC',where='Alexandria and Syene, Egypt',ideas=[[ref,'Say what the case shows about this section'] for ref in args.case])

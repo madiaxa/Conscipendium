@@ -1,7 +1,7 @@
 """Layout, artwork and dated selections for the welcome page."""
 from html import escape
 import paths
-from edition import born,hundred,moment
+from edition import born,hundred,moment,review_badge
 from random import Random
 import re
 
@@ -81,7 +81,7 @@ def zoom(pages,total):
 def title_card(p,draw,when='',extra=''):
  """The title card of a page: its drawing, its subject, its name and the time it takes. Every row of cards on Welcome uses it."""
  length=p.get('time') or p['length'].split(' · ')[0].replace(' read','')
- return f"""<a class="titleCard" href="{p['url']}"{extra}>{draw(p['id'])}<span class="tcText"><small>{p['category']}</small><strong>{p['name']}</strong><span class="tcFoot">{when}<span>{length}</span></span></span></a>"""
+ return f"""<a class="titleCard" href="{p['url']}"{extra}>{draw(p['id'])}<span class="tcText"><small>{p['category']}</small><strong>{p['name']}</strong>{review_badge(p['reviewStatus'])}<span class="tcFoot">{when}<span>{length}</span></span></span></a>"""
 
 # The number of lessons in Newly updated.
 FRESH=12
@@ -144,7 +144,7 @@ def render(header,footer,c,pages,draw,read):
  created=''
  for p in newest:
   d=moment(p['created'])
-  created+=f"""<a class="recentItem" href="{p['url']}" data-created="{p['id']}">{draw(p['id'])}<div class="rcInfo"><div class="rcMeta"><b>{p['category']}</b><time datetime="{p['created']}">{d.day} {d.strftime('%b %Y')}</time></div><h3>{p['name']}</h3></div></a>"""
+  created+=f"""<a class="recentItem" href="{p['url']}" data-created="{p['id']}">{draw(p['id'])}<div class="rcInfo"><div class="rcMeta"><b>{p['category']}</b><time datetime="{p['created']}">{d.day} {d.strftime('%b %Y')}</time></div><h3>{p['name']}</h3>{review_badge(p['reviewStatus'])}</div></a>"""
  # Older lessons that were revised. Updates carry a UTC time. Use the editorial order only for ties, then reverse catalog order.
  dated=sorted((p for p in reversed(c['lessons']) if p['updated'][:10]>p['created']),key=lambda p:(p['updated'],p.get('recentOrder',0)),reverse=True)[:FRESH]
  # Three first projects for the last band.
@@ -154,7 +154,7 @@ def render(header,footer,c,pages,draw,read):
  for p in sorted(c['cases'],key=lambda p:p['updated'],reverse=True):
   if len(shown)==3 or p['cats'][0] in shown:continue
   shown.append(p['cats'][0])
-  events+=f"""<a class="recentItem" href="{p['url']}">{draw(p['id'])}<div class="rcInfo"><div class="rcMeta"><b>{p['category']}</b><span>{p['when']}</span></div><h3>{p['name']}</h3><p>{p['question']}</p><small>{p['length'].split(' · ')[0]} <span aria-hidden="true">→</span></small></div></a>"""
+  events+=f"""<a class="recentItem" href="{p['url']}">{draw(p['id'])}<div class="rcInfo"><div class="rcMeta"><b>{p['category']}</b><span>{p['when']}</span></div><h3>{p['name']}</h3>{review_badge(p['reviewStatus'])}<p>{p['question']}</p><small>{p['length'].split(' · ')[0]} <span aria-hidden="true">→</span></small></div></a>"""
  if events:events=f"""<div class="frontHeading"><div><h2 id="events">What happened next?</h2><p>Each case study follows one event and uses what the lessons teach.</p></div><a href="lessons.html#cases">All {len(c['cases'])} case studies <span aria-hidden="true">→</span></a></div>
 <div class="recents eventCards cascade">{events}</div>"""
  return header+f'''<main id="overview" class="welcome">

@@ -28,6 +28,9 @@ inductive Path (ops : Laws G) : G × G → G × G → Prop where
   | swap (a b) : Path ops (a, b) (b, a)
   | chain {p q r} : Path ops p q → Path ops q r → Path ops p r
 
+theorem joinPaths {p q r : G × G} (first : Path g p q) (last : Path g q r) :
+    Path g p r := @Path.chain G g p q r first last
+
 theorem undo (w x : G) : conjugate g (g.inv w) (conjugate g w x) = x := by
   unfold conjugate
   rw [g.involution, ← g.assoc (g.inv w) (g.mul w x) (g.inv w),
@@ -36,15 +39,15 @@ theorem undo (w x : G) : conjugate g (g.inv w) (conjugate g w x) = x := by
 
 theorem appendConjugate (a b w : G) :
     Path g (a, b) (a, g.mul b (conjugate g w a)) := by
-  have restore := Path.change g (conjugate g w a) (g.mul b (conjugate g w a)) (g.inv w)
+  have restore := @Path.change G g (conjugate g w a) (g.mul b (conjugate g w a)) (g.inv w)
   rw [undo] at restore
-  exact Path.chain (Path.change g a b w)
-    (Path.chain (Path.append g (conjugate g w a) b) restore)
+  exact joinPaths g (@Path.change G g a b w)
+    (joinPaths g (@Path.append G g (conjugate g w a) b) restore)
 
 -- Invert the donor by swapping twice. The target stays fixed.
 theorem invertFirst (a b : G) : Path g (a, b) (g.inv a, b) :=
-  Path.chain (Path.swap g a b)
-    (Path.chain (Path.invert g b a) (Path.swap g b (g.inv a)))
+  joinPaths g (@Path.swap G g a b)
+    (joinPaths g (@Path.invert G g b a) (@Path.swap G g b (g.inv a)))
 
 theorem peel (a b w : G) :
     Path g (a, g.mul b (conjugate g w a)) (a, b) := by
@@ -55,7 +58,7 @@ theorem peel (a b w : G) :
   rw [invConj, g.assoc b, g.rightInv, g.rightOne] at middle
   have restore := invertFirst g (g.inv a) b
   rw [g.involution] at restore
-  exact Path.chain (invertFirst g a _) (Path.chain middle restore)
+  exact joinPaths g (invertFirst g a _) (joinPaths g middle restore)
 
 def decorate (a b : G) : List G → G
   | [] => b
@@ -64,15 +67,15 @@ def decorate (a b : G) : List G → G
 theorem eraseSuffix (a b : G) (ws : List G) :
     Path g (a, decorate g a b ws) (a, b) := by
   induction ws with
-  | nil => exact Path.stay g _
-  | cons w ws ih => exact Path.chain (peel g a (decorate g a b ws) w) ih
+  | nil => exact @Path.stay G g _
+  | cons w ws ih => exact joinPaths g (peel g a (decorate g a b ws) w) ih
 
 theorem triangular (x y : G) (us vs : List G) :
     let r := decorate g y x us
     Path g (r, decorate g r y vs) (x, y) := by
   let r := decorate g y x us
-  exact Path.chain (eraseSuffix g r y vs)
-    (Path.chain (Path.swap g r y)
-      (Path.chain (eraseSuffix g y x us) (Path.swap g y x)))
+  exact joinPaths g (eraseSuffix g r y vs)
+    (joinPaths g (@Path.swap G g r y)
+      (joinPaths g (eraseSuffix g y x us) (@Path.swap G g y x)))
 
 end RelatorPeeling

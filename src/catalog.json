@@ -34,6 +34,7 @@
   "lessons": [
     {
       "id": "temperament",
+      "reviewStatus": "preprint",
       "key": "temperament",
       "name": "Regular Temperaments and Tuning Searches",
       "url": "regular-temperaments.html",
@@ -59,6 +60,7 @@
     },
     {
       "id": "ratios",
+      "reviewStatus": "preprint",
       "key": "ratios",
       "name": "Ratios, Rates and Percentages",
       "url": "ratios-rates-and-percentages.html",
@@ -89,6 +91,7 @@
     },
     {
       "id": "measurement",
+      "reviewStatus": "preprint",
       "key": "measurement",
       "name": "Measurement and Uncertainty",
       "url": "measurement-and-uncertainty.html",
@@ -122,6 +125,7 @@
     },
     {
       "id": "rustc",
+      "reviewStatus": "preprint",
       "key": "rustc",
       "name": "The Rust Compiler",
       "url": "the-rust-compiler.html",
@@ -145,6 +149,7 @@
     },
     {
       "id": "tensor",
+      "reviewStatus": "preprint",
       "key": "tensor",
       "name": "Tensors and Multilinear Algebra",
       "url": "tensors-and-multilinear-algebra.html",
@@ -177,6 +182,7 @@
     },
     {
       "id": "tensorcost",
+      "reviewStatus": "preprint",
       "key": "tensorcost",
       "name": "Tensor Rank and Arithmetic Tensor Geometry",
       "url": "tensor-rank-and-arithmetic-tensor-geometry.html",
@@ -199,6 +205,7 @@
     },
     {
       "id": "fieldalgebras",
+      "reviewStatus": "preprint",
       "key": "fieldalgebras",
       "name": "Algebras Over Fields",
       "url": "algebras-over-fields.html",
@@ -228,6 +235,7 @@
     },
     {
       "id": "algebra",
+      "reviewStatus": "preprint",
       "key": "algebra",
       "name": "Algebra, Functions and Mathematical Modeling",
       "url": "algebra-functions-and-mathematical-modeling.html",
@@ -252,6 +260,7 @@
     },
     {
       "id": "trig",
+      "reviewStatus": "preprint",
       "key": "trig",
       "name": "The Basics of Trigonometry",
       "url": "basics-of-trigonometry.html",
@@ -279,6 +288,7 @@
     },
     {
       "id": "ellipse",
+      "reviewStatus": "preprint",
       "key": "ellipse",
       "name": "Creating the Ellipse",
       "url": "creating-the-ellipse.html",
@@ -302,6 +312,7 @@
     },
     {
       "id": "probability",
+      "reviewStatus": "preprint",
       "key": "probability",
       "name": "Introduction to Probability",
       "url": "probability.html",
@@ -343,6 +354,7 @@
     },
     {
       "id": "heat",
+      "reviewStatus": "preprint",
       "key": "heat",
       "name": "Heat, Work and Entropy",
       "url": "heat-work-and-entropy.html",
@@ -371,6 +383,7 @@
     },
     {
       "id": "ethics",
+      "reviewStatus": "preprint",
       "key": "ethics",
       "name": "Introduction to Ethics",
       "url": "introduction-to-ethics.html",
@@ -395,6 +408,7 @@
     },
     {
       "id": "tiling",
+      "reviewStatus": "preprint",
       "key": "tiling",
       "name": "Tiling the Planes",
       "url": "tiling-the-planes.html",
@@ -421,6 +435,7 @@
     },
     {
       "id": "rendering",
+      "reviewStatus": "preprint",
       "key": "rendering",
       "name": "How Computers Store and Render 2D and 3D Objects",
       "url": "how-computers-store-and-render-2d-and-3d-objects.html",
@@ -445,6 +460,7 @@
     },
     {
       "id": "pnp",
+      "reviewStatus": "preprint",
       "key": "pnp",
       "name": "The P vs. NP Problem",
       "url": "p-vs-np.html",
@@ -474,6 +490,7 @@
     },
     {
       "id": "immune2",
+      "reviewStatus": "preprint",
       "key": "immune2",
       "name": "Immunology II",
       "url": "immunology-ii.html",
@@ -496,6 +513,7 @@
     },
     {
       "id": "dynamicweb",
+      "reviewStatus": "preprint",
       "key": "dynamicweb",
       "name": "Making a Dynamic Website",
       "url": "making-a-dynamic-website.html",
@@ -520,6 +538,7 @@
     },
     {
       "id": "water",
+      "reviewStatus": "preprint",
       "key": "water",
       "name": "Water Purification and Desalination",
       "url": "water-purification-and-desalination.html",
@@ -544,6 +563,7 @@
     },
     {
       "id": "ecology",
+      "reviewStatus": "preprint",
       "key": "ecology",
       "name": "Ecology and the Architecture of Ecosystems",
       "url": "ecology-and-the-architecture-of-ecosystems.html",
@@ -571,6 +591,7 @@
     },
     {
       "id": "climate",
+      "reviewStatus": "preprint",
       "key": "climate",
       "name": "Climate and the Earth System",
       "url": "climate-and-the-earth-system.html",
@@ -597,6 +618,7 @@
     },
     {
       "id": "advrust",
+      "reviewStatus": "preprint",
       "key": "advrust",
       "name": "Advanced Rust",
       "url": "advanced-rust.html",
@@ -622,6 +644,7 @@
     },
     {
       "id": "relationships",
+      "reviewStatus": "preprint",
       "key": "relationships",
       "name": "Statistical Relationships",
       "url": "statistical-relationships.html",
@@ -656,6 +679,7 @@
     },
     {
       "id": "cell",
+      "reviewStatus": "preprint",
       "key": "cell",
       "name": "The Cell: How Matter Becomes Life",
       "url": "the-cell.html",
@@ -684,6 +708,7 @@
     },
     {
       "id": "stealth",
+      "reviewStatus": "preprint",
       "key": "stealth",
       "name": "Stealth Technology",
       "url": "stealth-technology.html",
@@ -711,6 +736,7 @@
     },
     {
       "id": "rust",
+      "reviewStatus": "preprint",
       "key": "rust",
       "name": "Introduction to Rust",
       "url": "introduction-to-rust.html",
@@ -744,6 +770,7 @@
     },
     {
       "id": "nuclear",
+      "reviewStatus": "preprint",
       "key": "nuclear",
       "name": "Nuclear Fission & Fusion",
       "url": "nuclear-fission-and-fusion.html",
@@ -774,6 +801,7 @@
     },
     {
       "id": "database",
+      "reviewStatus": "preprint",
       "key": "database",
       "name": "Databases and the Cloud",
       "url": "databases-and-the-cloud.html",
@@ -803,6 +831,7 @@
     },
     {
       "id": "gamedesign",
+      "reviewStatus": "preprint",
       "key": "gamedesign",
       "name": "Creating a Video Game",
       "url": "creating-a-video-game.html",
@@ -830,6 +859,7 @@
     },
     {
       "id": "tokipona",
+      "reviewStatus": "preprint",
       "name": "Toki Pona 101",
       "url": "toki-pona-101.html",
       "topic": "A language of 129 words",
@@ -852,6 +882,7 @@
     },
     {
       "id": "marketing",
+      "reviewStatus": "preprint",
       "key": "marketing",
       "name": "The Marketing Scheme",
       "url": "the-marketing-scheme.html",
@@ -886,6 +917,7 @@
     },
     {
       "id": "story",
+      "reviewStatus": "preprint",
       "key": "story",
       "name": "Storytelling I: Composing",
       "url": "storytelling-i.html",
@@ -913,6 +945,7 @@
     },
     {
       "id": "worlds",
+      "reviewStatus": "preprint",
       "key": "worlds",
       "name": "Storytelling II: Worldbuilding",
       "url": "storytelling-ii.html",
@@ -941,6 +974,7 @@
     },
     {
       "id": "organize",
+      "reviewStatus": "preprint",
       "key": "organize",
       "name": "Organization and Execution",
       "url": "organization-and-execution.html",
@@ -969,6 +1003,7 @@
     },
     {
       "id": "flags",
+      "reviewStatus": "preprint",
       "key": "flags",
       "name": "Semiotics and Vexillology",
       "url": "semiotics-and-vexillology.html",
@@ -997,6 +1032,7 @@
     },
     {
       "id": "engine",
+      "reviewStatus": "preprint",
       "name": "The Engine",
       "topic": "Car and jet engines",
       "url": "the-engine.html",
@@ -1027,6 +1063,7 @@
     },
     {
       "id": "os",
+      "reviewStatus": "preprint",
       "name": "The Operating System",
       "topic": "Kernels, booting and userland",
       "url": "the-operating-system.html",
@@ -1057,6 +1094,7 @@
     },
     {
       "id": "random",
+      "reviewStatus": "preprint",
       "key": "random",
       "name": "Pseudo-Random Number Generation",
       "url": "pseudo-random-number-generation.html",
@@ -1090,6 +1128,7 @@
     },
     {
       "id": "designdoc",
+      "reviewStatus": "preprint",
       "key": "designdoc",
       "name": "The Design Document",
       "url": "the-design-document.html",
@@ -1124,6 +1163,7 @@
     },
     {
       "id": "light",
+      "reviewStatus": "preprint",
       "key": "light",
       "name": "Artificial Light",
       "url": "artificial-light.html",
@@ -1154,6 +1194,7 @@
     },
     {
       "id": "damage",
+      "reviewStatus": "preprint",
       "key": "damage",
       "name": "Damage Assessment",
       "url": "damage-assessment.html",
@@ -1181,6 +1222,7 @@
     },
     {
       "id": "attention",
+      "reviewStatus": "preprint",
       "key": "attention",
       "name": "The Attention Model",
       "url": "the-attention-model.html",
@@ -1216,6 +1258,7 @@
     },
     {
       "id": "storage",
+      "reviewStatus": "preprint",
       "key": "storage",
       "name": "Data Storage",
       "url": "data-storage.html",
@@ -1249,6 +1292,7 @@
     },
     {
       "id": "immune",
+      "reviewStatus": "preprint",
       "key": "immune",
       "name": "Immunology I",
       "url": "immunology-i.html",
@@ -1272,6 +1316,7 @@
     },
     {
       "id": "communication",
+      "reviewStatus": "preprint",
       "key": "communication",
       "name": "Communication",
       "url": "communication.html",
@@ -1303,6 +1348,7 @@
     },
     {
       "id": "internet",
+      "reviewStatus": "preprint",
       "key": "internet",
       "name": "How the Internet Works",
       "url": "how-the-internet-works.html",
@@ -1332,6 +1378,7 @@
     },
     {
       "id": "perspective",
+      "reviewStatus": "preprint",
       "key": "perspective",
       "name": "Perspective in Art",
       "url": "perspective-in-art.html",
@@ -1359,6 +1406,7 @@
     },
     {
       "id": "curves",
+      "reviewStatus": "preprint",
       "key": "curves",
       "name": "Parametric Curves",
       "url": "parametric-curves.html",
@@ -1386,6 +1434,7 @@
     },
     {
       "id": "animation",
+      "reviewStatus": "preprint",
       "key": "animation",
       "name": "Introduction to Animation",
       "url": "introduction-to-animation.html",
@@ -1414,6 +1463,7 @@
     },
     {
       "id": "sound",
+      "reviewStatus": "preprint",
       "key": "sound",
       "name": "The Physics of Sound",
       "url": "the-physics-of-sound.html",
@@ -1451,6 +1501,7 @@
     },
     {
       "id": "evolution",
+      "reviewStatus": "preprint",
       "key": "evolution",
       "name": "How Evolution Works",
       "url": "how-evolution-works.html",
@@ -1482,6 +1533,7 @@
     },
     {
       "id": "cipher",
+      "reviewStatus": "preprint",
       "key": "cipher",
       "name": "Cryptography",
       "url": "cryptography.html",
@@ -1520,6 +1572,7 @@
     },
     {
       "id": "plates",
+      "reviewStatus": "preprint",
       "key": "plates",
       "name": "Plate Tectonics, Earthquakes and Geography",
       "url": "plate-tectonics.html",
@@ -1545,6 +1598,7 @@
     },
     {
       "id": "optics",
+      "reviewStatus": "preprint",
       "key": "optics",
       "name": "Optics",
       "url": "optics.html",
@@ -1581,6 +1635,7 @@
     },
     {
       "id": "knowing",
+      "reviewStatus": "preprint",
       "key": "knowing",
       "name": "How We Know What We Know",
       "url": "how-we-know-what-we-know.html",
@@ -1616,6 +1671,7 @@
     },
     {
       "id": "compiler",
+      "reviewStatus": "preprint",
       "key": "compiler",
       "name": "Programming a Computer",
       "url": "programming-a-computer.html",
@@ -1653,6 +1709,7 @@
     },
     {
       "id": "iterate",
+      "reviewStatus": "preprint",
       "key": "iterate",
       "name": "Iterative Design",
       "url": "iterative-design.html",
@@ -1688,6 +1745,7 @@
     },
     {
       "id": "market",
+      "reviewStatus": "preprint",
       "key": "market",
       "name": "The Stock Market",
       "url": "the-stock-market.html",
@@ -1710,6 +1768,7 @@
     },
     {
       "id": "checks",
+      "reviewStatus": "preprint",
       "key": "checks",
       "name": "Checks and Balances",
       "url": "checks-and-balances.html",
@@ -1730,6 +1789,7 @@
     },
     {
       "id": "matter",
+      "reviewStatus": "preprint",
       "key": "matter",
       "url": "the-architecture-of-matter.html",
       "name": "The Architecture of Matter",
@@ -1769,6 +1829,7 @@
     },
     {
       "id": "mind",
+      "reviewStatus": "preprint",
       "key": "mind",
       "url": "the-machinery-of-the-mind.html",
       "name": "The Machinery of the Mind",
@@ -1813,6 +1874,7 @@
     },
     {
       "id": "datasci",
+      "reviewStatus": "preprint",
       "key": "datasci",
       "url": "introduction-to-data-science.html",
       "name": "Introduction to Data Science",
@@ -1858,6 +1920,7 @@
     },
     {
       "id": "classify",
+      "reviewStatus": "preprint",
       "key": "classify",
       "name": "Teaching Machines to Classify",
       "url": "teaching-machines-to-classify.html",
@@ -1931,6 +1994,7 @@
     },
     {
       "id": "tda",
+      "reviewStatus": "preprint",
       "key": "tda",
       "url": "topological-data-analysis.html",
       "name": "Topological Data Analysis",
@@ -1959,6 +2023,7 @@
     },
     {
       "id": "gaussian",
+      "reviewStatus": "preprint",
       "key": "gaussian",
       "url": "gaussian-integers.html",
       "name": "Gaussian Integers and Their Primes",
@@ -1985,6 +2050,7 @@
     },
     {
       "id": "numtheory",
+      "reviewStatus": "preprint",
       "key": "numtheory",
       "name": "Number Theory",
       "url": "number-theory.html",
@@ -2024,6 +2090,7 @@
     },
     {
       "id": "zeta",
+      "reviewStatus": "preprint",
       "key": "zeta",
       "name": "The Riemann Zeta Function",
       "url": "riemann-zeta-function.html",
@@ -2060,6 +2127,7 @@
     },
     {
       "id": "geometry",
+      "reviewStatus": "preprint",
       "key": "geometry",
       "url": "axioms-of-geometries.html",
       "name": "Axioms of Geometries",
@@ -2097,6 +2165,7 @@
     },
     {
       "id": "power",
+      "reviewStatus": "preprint",
       "key": "power",
       "url": "electricity-generation.html",
       "name": "Electricity Generation",
@@ -2133,6 +2202,7 @@
     },
     {
       "id": "timekeeping",
+      "reviewStatus": "preprint",
       "key": "timekeeping",
       "url": "the-measurement-of-time.html",
       "name": "The Measurement of Time",
@@ -2168,6 +2238,7 @@
     },
     {
       "id": "calculus",
+      "reviewStatus": "preprint",
       "name": "The Essence of Calculus I",
       "topic": "Limits, derivatives and integrals",
       "url": "calculus.html",
@@ -2206,6 +2277,7 @@
     },
     {
       "id": "fields",
+      "reviewStatus": "preprint",
       "key": "fields",
       "name": "The Essence of Calculus II",
       "topic": "Integration, series and vector fields",
@@ -2235,6 +2307,7 @@
     },
     {
       "id": "surface",
+      "reviewStatus": "preprint",
       "key": "surface",
       "url": "calculus-iii.html",
       "name": "The Essence of Calculus III",
@@ -2265,6 +2338,7 @@
     },
     {
       "id": "vote",
+      "reviewStatus": "preprint",
       "key": "vote",
       "url": "creating-the-vote.html",
       "name": "Creating the Vote",
@@ -2286,6 +2360,7 @@
     },
     {
       "id": "fractal",
+      "reviewStatus": "preprint",
       "key": "fractal",
       "url": "analyzing-fractals.html",
       "name": "Analyzing Fractals",
@@ -2313,6 +2388,7 @@
     },
     {
       "id": "blueprint",
+      "reviewStatus": "preprint",
       "key": "blueprint",
       "name": "The Blueprint",
       "topic": "Technical drawing",
@@ -2339,6 +2415,7 @@
     },
     {
       "id": "robotics",
+      "reviewStatus": "preprint",
       "key": "robotics",
       "url": "robotics.html",
       "name": "Robotics and its Muse",
@@ -2371,6 +2448,7 @@
     },
     {
       "id": "logic",
+      "reviewStatus": "preprint",
       "key": "logic",
       "name": "Logical Frameworks",
       "topic": "Logic and computability",
@@ -2400,6 +2478,7 @@
     },
     {
       "id": "language",
+      "reviewStatus": "preprint",
       "key": "language",
       "name": "Mathematical and Computational Linguistics I",
       "topic": "Sound, words and structure",
@@ -2429,6 +2508,7 @@
     },
     {
       "id": "semantics",
+      "reviewStatus": "preprint",
       "key": "semantics",
       "name": "Mathematical and Computational Linguistics II",
       "topic": "Syntax, meaning and inference",
@@ -2457,6 +2537,7 @@
     },
     {
       "id": "inference",
+      "reviewStatus": "preprint",
       "key": "inference",
       "name": "Mathematical and Computational Linguistics III",
       "topic": "Learning and optimization",
@@ -2494,6 +2575,7 @@
     },
     {
       "id": "etymology",
+      "reviewStatus": "preprint",
       "key": "etymology",
       "name": "Etymology and the Lives of Words",
       "url": "etymology.html",
@@ -2519,6 +2601,7 @@
     },
     {
       "id": "propaganda",
+      "reviewStatus": "preprint",
       "key": "propaganda",
       "name": "Propaganda and its Many Forms",
       "url": "propaganda-and-its-many-forms.html",
@@ -2544,6 +2627,7 @@
     },
     {
       "id": "populism",
+      "reviewStatus": "preprint",
       "name": "The Populist Phenomenon",
       "topic": "Political sociology",
       "url": "populism.html",
@@ -2569,6 +2653,7 @@
     },
     {
       "id": "weather",
+      "reviewStatus": "preprint",
       "name": "Meteorology and Fluid Dynamics I",
       "topic": "Atmospheric physics",
       "url": "atmospheric-physics.html",
@@ -2600,6 +2685,7 @@
     },
     {
       "id": "flows",
+      "reviewStatus": "preprint",
       "name": "Meteorology and Fluid Dynamics II",
       "topic": "Rotating fluids",
       "url": "atmospheric-dynamics.html",
@@ -2638,6 +2724,7 @@
     },
     {
       "id": "forecast",
+      "reviewStatus": "preprint",
       "name": "Meteorology and Fluid Dynamics III",
       "topic": "Weather prediction",
       "url": "weather-prediction.html",
@@ -2706,6 +2793,7 @@
     },
     {
       "id": "decisions",
+      "reviewStatus": "preprint",
       "name": "Multiple-Criteria Decision Analysis",
       "topic": "Applied mathematics",
       "url": "decision-analysis.html",
@@ -2748,6 +2836,7 @@
     },
     {
       "id": "proofs",
+      "reviewStatus": "preprint",
       "name": "Axioms and Proofs",
       "topic": "Foundations of mathematics",
       "url": "axioms-and-proofs.html",
@@ -2784,6 +2873,7 @@
     },
     {
       "id": "vectors",
+      "reviewStatus": "preprint",
       "name": "Vectors, Matrices and Hilbert Spaces",
       "topic": "Linear and functional analysis",
       "url": "vector-spaces.html",
@@ -2824,6 +2914,7 @@
     },
     {
       "id": "color",
+      "reviewStatus": "preprint",
       "name": "Color Theory",
       "topic": "Visual perception",
       "url": "color-theory.html",
@@ -2852,6 +2943,7 @@
     },
     {
       "id": "economy",
+      "reviewStatus": "preprint",
       "name": "Capitalism as it Functions",
       "topic": "Political economy",
       "url": "capitalism.html",
@@ -2884,6 +2976,7 @@
     },
     {
       "id": "rights",
+      "reviewStatus": "preprint",
       "name": "Copyright and The Public Domain",
       "topic": "Intellectual property",
       "url": "copyright.html",
@@ -2913,6 +3006,7 @@
     },
     {
       "id": "cpu",
+      "reviewStatus": "preprint",
       "name": "The Processing Unit",
       "topic": "Computer architecture",
       "url": "processing-unit.html",
@@ -2948,6 +3042,7 @@
     },
     {
       "id": "flight",
+      "reviewStatus": "preprint",
       "key": "flight",
       "url": "learn-to-fly-i.html",
       "name": "Learn to Fly I",
@@ -2979,6 +3074,7 @@
     },
     {
       "id": "aircraft",
+      "reviewStatus": "preprint",
       "key": "aircraft",
       "url": "learn-to-fly-ii.html",
       "name": "Learn to Fly II",
@@ -3008,6 +3104,7 @@
     },
     {
       "id": "rocketry",
+      "reviewStatus": "preprint",
       "key": "rocketry",
       "url": "learn-to-fly-iii.html",
       "name": "Learn to Fly III: Rocket Science",
@@ -3038,6 +3135,7 @@
     },
     {
       "id": "moon",
+      "reviewStatus": "preprint",
       "key": "moon",
       "url": "learn-to-fly-iv.html",
       "name": "Learn to Fly IV: To the Moon",
@@ -3066,6 +3164,7 @@
     },
     {
       "id": "reuse",
+      "reviewStatus": "preprint",
       "key": "reuse",
       "url": "learn-to-fly-v.html",
       "name": "Learn to Fly V: Sustainability and Reuse",
@@ -3093,6 +3192,7 @@
     },
     {
       "id": "mechanical",
+      "reviewStatus": "preprint",
       "name": "The Mechanical Engineering Toolbox",
       "topic": "Mechanical engineering",
       "url": "mechanical-engineering.html",
@@ -3136,6 +3236,7 @@
     },
     {
       "id": "joining",
+      "reviewStatus": "preprint",
       "name": "Joining in Mechanical Engineering",
       "topic": "Joining methods",
       "url": "joining-in-mechanical-engineering.html",
@@ -3162,6 +3263,7 @@
     },
     {
       "id": "xen",
+      "reviewStatus": "preprint",
       "name": "Xenharmonic Architecture",
       "topic": "Tuning theory",
       "url": "xenharmonic-architecture.html",
@@ -3186,6 +3288,7 @@
     },
     {
       "id": "music",
+      "reviewStatus": "preprint",
       "name": "Reading and Composing Music in 12edo",
       "topic": "Music theory and composition",
       "url": "composing-in-12edo.html",
@@ -3213,6 +3316,7 @@
     },
     {
       "id": "neural",
+      "reviewStatus": "preprint",
       "name": "Neural Networks",
       "topic": "Machine learning",
       "url": "neural-networks.html",
@@ -3301,6 +3405,7 @@
     },
     {
       "id": "contribute",
+      "reviewStatus": "preprint",
       "name": "Contributing to Conscipendium",
       "topic": "Author handbook",
       "url": "contributing.html",
@@ -3322,11 +3427,12 @@
       ],
       "description": "Plan a lesson for a first-time reader. Choose an outcome, a control and helpful feedback, then try the page with a few people.",
       "created": "2026-12-13",
-      "updated": "2026-12-26T03:22:28Z",
+      "updated": "2026-12-30T17:50:50Z",
       "previousUpdated": "2026-12-23T06:39Z"
     },
     {
       "id": "chess",
+      "reviewStatus": "preprint",
       "key": "chess",
       "name": "Introduction to Chess",
       "topic": "Rules, calculation and planning",
@@ -3349,6 +3455,7 @@
     },
     {
       "id": "advancedchess",
+      "reviewStatus": "preprint",
       "key": "advancedchess",
       "name": "Advanced Chess",
       "topic": "Board awareness and attack",
@@ -3369,6 +3476,7 @@
     },
     {
       "id": "farming",
+      "reviewStatus": "preprint",
       "key": "farming",
       "name": "Agriculture and Crop Rotation",
       "topic": "Soil, crops and harvests",
@@ -3394,6 +3502,7 @@
     },
     {
       "id": "factory",
+      "reviewStatus": "preprint",
       "key": "factory",
       "name": "Machine Industry and the Factory",
       "topic": "Machine tools and production",
@@ -3418,6 +3527,7 @@
     },
     {
       "id": "rhythm",
+      "reviewStatus": "preprint",
       "key": "rhythm",
       "name": "Rhythm and Beat",
       "topic": "Beat, meter and groove",
@@ -3443,6 +3553,7 @@
     },
     {
       "id": "culture",
+      "reviewStatus": "preprint",
       "key": "culture",
       "name": "How Culture Spreads",
       "topic": "Ideas, customs and networks",
@@ -3469,6 +3580,7 @@
     },
     {
       "id": "comedy",
+      "reviewStatus": "preprint",
       "key": "comedy",
       "name": "The Essence of Comedy",
       "topic": "Humor, timing and jokes",
@@ -3493,6 +3605,7 @@
     },
     {
       "id": "gametheory",
+      "reviewStatus": "preprint",
       "key": "gametheory",
       "name": "Game Theory",
       "topic": "Strategy and cooperation",
@@ -3519,6 +3632,7 @@
     },
     {
       "id": "stars",
+      "reviewStatus": "preprint",
       "key": "stars",
       "name": "The Life of Stars",
       "topic": "Astronomy",
@@ -3544,6 +3658,7 @@
     },
     {
       "id": "shannon",
+      "reviewStatus": "preprint",
       "key": "shannon",
       "name": "Shannon Entropy and Information Theory",
       "topic": "Information and codes",
@@ -3575,6 +3690,7 @@
     },
     {
       "id": "optnet",
+      "reviewStatus": "preprint",
       "key": "optnet",
       "name": "Optimizing Neural Networks",
       "topic": "Machine learning",
@@ -3650,6 +3766,7 @@
     },
     {
       "id": "sets",
+      "reviewStatus": "preprint",
       "key": "sets",
       "name": "Sets, Functions and Relations",
       "url": "sets-functions-and-relations.html",
@@ -3683,6 +3800,7 @@
     },
     {
       "id": "groups",
+      "reviewStatus": "preprint",
       "key": "groups",
       "name": "Group Theory",
       "url": "group-theory.html",
@@ -3718,6 +3836,7 @@
     },
     {
       "id": "rings",
+      "reviewStatus": "preprint",
       "key": "rings",
       "name": "Rings and Modules",
       "url": "rings-and-modules.html",
@@ -3748,6 +3867,7 @@
     },
     {
       "id": "galois",
+      "reviewStatus": "preprint",
       "key": "galois",
       "name": "Galois Theory",
       "url": "galois-theory.html",
@@ -3777,6 +3897,7 @@
     },
     {
       "id": "forms",
+      "reviewStatus": "preprint",
       "key": "forms",
       "name": "Linear Algebra II",
       "url": "linear-algebra-ii.html",
@@ -3803,6 +3924,7 @@
     },
     {
       "id": "unitary",
+      "reviewStatus": "preprint",
       "key": "unitary",
       "name": "Definite Unitary Groups and Algebraic Modular Forms",
       "url": "definite-unitary-groups-and-algebraic-modular-forms.html",
@@ -3832,6 +3954,7 @@
     },
     {
       "id": "thetalift",
+      "reviewStatus": "preprint",
       "key": "thetalift",
       "name": "Theta Correspondence and the Seesaw",
       "url": "theta-correspondence-and-the-seesaw.html",
@@ -3858,6 +3981,7 @@
     },
     {
       "id": "siegelweil",
+      "reviewStatus": "preprint",
       "key": "siegelweil",
       "name": "The Siegel–Weil Formula and the Length of a Lift",
       "url": "siegel-weil-formula-and-the-length-of-a-lift.html",
@@ -3884,6 +4008,7 @@
     },
     {
       "id": "poincare",
+      "reviewStatus": "preprint",
       "key": "poincare",
       "name": "Poincaré Series and Bessel Periods",
       "url": "poincare-series-and-bessel-periods.html",
@@ -3910,6 +4035,7 @@
     },
     {
       "id": "finitegl",
+      "reviewStatus": "preprint",
       "key": "finitegl",
       "name": "Characters of Finite Matrix Groups",
       "url": "characters-of-finite-matrix-groups.html",
@@ -3935,6 +4061,7 @@
     },
     {
       "id": "slopes",
+      "reviewStatus": "preprint",
       "key": "slopes",
       "name": "Slopes of Lattices and Arakelov Geometry",
       "url": "slopes-of-lattices-and-arakelov-geometry.html",
@@ -3961,6 +4088,7 @@
     },
     {
       "id": "heckel",
+      "reviewStatus": "preprint",
       "key": "heckel",
       "name": "Hecke Characters and Their L-Values",
       "url": "hecke-characters-and-their-l-values.html",
@@ -3989,6 +4117,7 @@
     },
     {
       "id": "galoisrep",
+      "reviewStatus": "preprint",
       "key": "galoisrep",
       "name": "Galois Representations",
       "url": "galois-representations.html",
@@ -4018,6 +4147,7 @@
     },
     {
       "id": "selmer",
+      "reviewStatus": "preprint",
       "key": "selmer",
       "name": "Selmer Groups and Euler Systems",
       "url": "selmer-groups-and-euler-systems.html",
@@ -4045,6 +4175,7 @@
     },
     {
       "id": "shimura",
+      "reviewStatus": "preprint",
       "key": "shimura",
       "name": "Shimura Varieties and p-adic Hodge Theory",
       "url": "shimura-varieties-and-p-adic-hodge-theory.html",
@@ -4070,6 +4201,7 @@
     },
     {
       "id": "langlands",
+      "reviewStatus": "preprint",
       "key": "langlands",
       "name": "The Langlands Program",
       "url": "langlands-program.html",
@@ -4096,6 +4228,7 @@
     },
     {
       "id": "reptheory",
+      "reviewStatus": "preprint",
       "key": "reptheory",
       "name": "Representations of Finite Groups",
       "topic": "Representation theory",
@@ -4124,6 +4257,7 @@
     },
     {
       "id": "harmonic",
+      "reviewStatus": "preprint",
       "key": "harmonic",
       "name": "Fourier Analysis on Groups",
       "topic": "Harmonic analysis",
@@ -4150,6 +4284,7 @@
     },
     {
       "id": "modularforms",
+      "reviewStatus": "preprint",
       "key": "modularforms",
       "name": "Modular Forms",
       "topic": "Modular forms",
@@ -4179,6 +4314,7 @@
     },
     {
       "id": "numberfields",
+      "reviewStatus": "preprint",
       "key": "numberfields",
       "name": "Algebraic Number Theory",
       "topic": "Algebraic number theory",
@@ -4204,6 +4340,7 @@
     },
     {
       "id": "commutative",
+      "reviewStatus": "preprint",
       "key": "commutative",
       "name": "Commutative Algebra",
       "topic": "Commutative algebra",
@@ -4227,6 +4364,7 @@
     },
     {
       "id": "varieties",
+      "reviewStatus": "preprint",
       "key": "varieties",
       "name": "Algebraic Geometry",
       "topic": "Algebraic geometry",
@@ -4251,6 +4389,7 @@
     },
     {
       "id": "ellipticcurves",
+      "reviewStatus": "preprint",
       "key": "ellipticcurves",
       "name": "Elliptic Curves",
       "topic": "Elliptic curves",
@@ -4276,6 +4415,7 @@
     },
     {
       "id": "categories",
+      "reviewStatus": "preprint",
       "key": "categories",
       "name": "Categories and Homological Algebra",
       "topic": "Homological algebra",
@@ -4304,6 +4444,7 @@
     },
     {
       "id": "topology",
+      "reviewStatus": "preprint",
       "key": "topology",
       "name": "Topology",
       "url": "topology.html",
@@ -4335,6 +4476,7 @@
     },
     {
       "id": "algtopology",
+      "reviewStatus": "preprint",
       "key": "algtopology",
       "name": "Homology and Cohomology",
       "url": "homology-and-cohomology.html",
@@ -4366,6 +4508,7 @@
     },
     {
       "id": "manifolds",
+      "reviewStatus": "preprint",
       "key": "manifolds",
       "name": "Smooth Manifolds",
       "url": "smooth-manifolds.html",
@@ -4400,6 +4543,7 @@
     },
     {
       "id": "liegroups",
+      "reviewStatus": "preprint",
       "key": "liegroups",
       "name": "Lie Groups",
       "url": "lie-groups.html",
@@ -4437,6 +4581,7 @@
     },
     {
       "id": "riemannian",
+      "reviewStatus": "preprint",
       "key": "riemannian",
       "name": "Riemannian Geometry",
       "url": "riemannian-geometry.html",
@@ -4465,6 +4610,7 @@
     },
     {
       "id": "riemannsurfaces",
+      "reviewStatus": "preprint",
       "key": "riemannsurfaces",
       "name": "Riemann Surfaces",
       "url": "riemann-surfaces.html",
@@ -4494,6 +4640,7 @@
     },
     {
       "id": "realanalysis",
+      "reviewStatus": "preprint",
       "key": "realanalysis",
       "name": "Real Analysis",
       "url": "real-analysis.html",
@@ -4526,6 +4673,7 @@
     },
     {
       "id": "odes",
+      "reviewStatus": "preprint",
       "key": "odes",
       "name": "Ordinary Differential Equations",
       "url": "ordinary-differential-equations.html",
@@ -4559,6 +4707,7 @@
     },
     {
       "id": "complexanalysis",
+      "reviewStatus": "preprint",
       "key": "complexanalysis",
       "name": "Complex Analysis",
       "url": "complex-analysis.html",
@@ -4589,6 +4738,7 @@
     },
     {
       "id": "measuretheory",
+      "reviewStatus": "preprint",
       "key": "measuretheory",
       "name": "Measure Theory",
       "url": "measure-theory.html",
@@ -4614,6 +4764,7 @@
     },
     {
       "id": "functional",
+      "reviewStatus": "preprint",
       "key": "functional",
       "name": "Functional Analysis",
       "url": "functional-analysis.html",
@@ -4643,6 +4794,7 @@
     },
     {
       "id": "pdes",
+      "reviewStatus": "preprint",
       "key": "pdes",
       "name": "Partial Differential Equations",
       "url": "partial-differential-equations.html",
@@ -4672,6 +4824,7 @@
     },
     {
       "id": "numerical",
+      "reviewStatus": "preprint",
       "key": "numerical",
       "name": "Numerical Analysis",
       "url": "numerical-analysis.html",
@@ -4702,6 +4855,7 @@
     },
     {
       "id": "stochastic",
+      "reviewStatus": "preprint",
       "key": "stochastic",
       "name": "Probability with Measures",
       "url": "probability-with-measures.html",
@@ -4731,6 +4885,7 @@
     },
     {
       "id": "discrete",
+      "reviewStatus": "preprint",
       "key": "discrete",
       "name": "Counting and Graphs",
       "url": "counting-and-graphs.html",
@@ -4762,6 +4917,7 @@
     },
     {
       "id": "arithmetic",
+      "reviewStatus": "preprint",
       "key": "arithmetic",
       "name": "Whole Numbers, Fractions and Negative Numbers",
       "url": "whole-numbers-fractions-and-negatives.html",
@@ -4783,6 +4939,7 @@
     },
     {
       "id": "shapes",
+      "reviewStatus": "preprint",
       "key": "shapes",
       "name": "Shapes, Area and Volume",
       "url": "shapes-area-and-volume.html",
@@ -4805,6 +4962,7 @@
     },
     {
       "id": "motion",
+      "reviewStatus": "preprint",
       "key": "motion",
       "name": "Motion, Force and Energy",
       "url": "motion-force-and-energy.html",
@@ -4840,6 +4998,7 @@
     },
     {
       "id": "lagrangian",
+      "reviewStatus": "preprint",
       "key": "lagrangian",
       "name": "Analytical Mechanics",
       "url": "analytical-mechanics.html",
@@ -4872,6 +5031,7 @@
     },
     {
       "id": "electromagnetism",
+      "reviewStatus": "preprint",
       "key": "electromagnetism",
       "name": "Electromagnetism",
       "url": "electromagnetism.html",
@@ -4907,6 +5067,7 @@
     },
     {
       "id": "relativity",
+      "reviewStatus": "preprint",
       "key": "relativity",
       "name": "Special Relativity",
       "url": "special-relativity.html",
@@ -4937,6 +5098,7 @@
     },
     {
       "id": "statmech",
+      "reviewStatus": "preprint",
       "key": "statmech",
       "name": "Statistical Mechanics",
       "url": "statistical-mechanics.html",
@@ -4974,6 +5136,7 @@
     },
     {
       "id": "pathintegral",
+      "reviewStatus": "preprint",
       "key": "pathintegral",
       "name": "Path Integrals",
       "url": "path-integrals.html",
@@ -5006,6 +5169,7 @@
     },
     {
       "id": "dirac",
+      "reviewStatus": "preprint",
       "key": "dirac",
       "name": "Relativistic Quantum Mechanics",
       "url": "relativistic-quantum-mechanics.html",
@@ -5035,6 +5199,7 @@
     },
     {
       "id": "quantumfields",
+      "reviewStatus": "preprint",
       "key": "quantumfields",
       "name": "Quantum Field Theory I: Free Fields",
       "url": "quantum-field-theory-i.html",
@@ -5063,6 +5228,7 @@
     },
     {
       "id": "feynman",
+      "reviewStatus": "preprint",
       "key": "feynman",
       "name": "Quantum Field Theory II: Interactions and Diagrams",
       "url": "quantum-field-theory-ii.html",
@@ -5091,6 +5257,7 @@
     },
     {
       "id": "renormalization",
+      "reviewStatus": "preprint",
       "key": "renormalization",
       "name": "Quantum Field Theory III: Loops and Renormalization",
       "url": "quantum-field-theory-iii.html",
@@ -5117,6 +5284,7 @@
     },
     {
       "id": "gaugetheory",
+      "reviewStatus": "preprint",
       "key": "gaugetheory",
       "name": "Quantum Field Theory IV: Gauge Theories and the Standard Model",
       "url": "quantum-field-theory-iv.html",
@@ -5143,6 +5311,7 @@
     },
     {
       "id": "amplitudes",
+      "reviewStatus": "preprint",
       "key": "amplitudes",
       "name": "Quantum Mechanics I: States and Amplitudes",
       "url": "quantum-mechanics-i.html",
@@ -5172,6 +5341,7 @@
     },
     {
       "id": "wavemech",
+      "reviewStatus": "preprint",
       "key": "wavemech",
       "name": "Quantum Mechanics II: Waves, Wells and Tunnels",
       "url": "quantum-mechanics-ii.html",
@@ -5203,6 +5373,7 @@
     },
     {
       "id": "spin",
+      "reviewStatus": "preprint",
       "key": "spin",
       "name": "Quantum Mechanics III: Angular Momentum and Hydrogen",
       "url": "quantum-mechanics-iii.html",
@@ -5233,6 +5404,7 @@
     },
     {
       "id": "approximation",
+      "reviewStatus": "preprint",
       "key": "approximation",
       "name": "Quantum Mechanics IV: Approximation Methods",
       "url": "quantum-mechanics-iv.html",
@@ -5261,6 +5433,7 @@
     },
     {
       "id": "identical",
+      "reviewStatus": "preprint",
       "key": "identical",
       "name": "Identical Particles and Second Quantization",
       "url": "identical-particles.html",
@@ -5291,6 +5464,7 @@
     },
     {
       "id": "quantumrigor",
+      "reviewStatus": "preprint",
       "key": "quantumrigor",
       "name": "The Mathematics of Quantum Mechanics",
       "url": "mathematics-of-quantum-mechanics.html",
@@ -5322,6 +5496,7 @@
     },
     {
       "id": "qsymmetry",
+      "reviewStatus": "preprint",
       "key": "qsymmetry",
       "name": "Symmetry in Quantum Mechanics",
       "url": "symmetry-in-quantum-mechanics.html",
@@ -5351,6 +5526,7 @@
     },
     {
       "id": "scattering",
+      "reviewStatus": "preprint",
       "key": "scattering",
       "name": "Quantum Scattering",
       "url": "quantum-scattering.html",
@@ -5379,6 +5555,7 @@
     },
     {
       "id": "entanglement",
+      "reviewStatus": "preprint",
       "key": "entanglement",
       "name": "Entanglement and Quantum Information",
       "url": "entanglement-and-quantum-information.html",
@@ -5406,6 +5583,7 @@
     },
     {
       "id": "openquantum",
+      "reviewStatus": "preprint",
       "key": "openquantum",
       "name": "Open Quantum Systems",
       "url": "open-quantum-systems.html",
@@ -5434,6 +5612,7 @@
     },
     {
       "id": "geometricphase",
+      "reviewStatus": "preprint",
       "key": "geometricphase",
       "name": "Geometric Phases and Topological Matter",
       "url": "geometric-phases-and-topological-matter.html",
@@ -5464,6 +5643,7 @@
     },
     {
       "id": "manybody",
+      "reviewStatus": "preprint",
       "key": "manybody",
       "name": "Quantum Many-Body Theory",
       "url": "quantum-many-body-theory.html",
@@ -5496,6 +5676,7 @@
     },
     {
       "id": "dynamics",
+      "reviewStatus": "preprint",
       "key": "dynamics",
       "name": "Dynamical Systems",
       "url": "dynamical-systems.html",
@@ -5524,6 +5705,7 @@
     },
     {
       "id": "bifurcations",
+      "reviewStatus": "preprint",
       "key": "bifurcations",
       "name": "Bifurcations and Stability",
       "url": "bifurcations-and-stability.html",
@@ -5551,6 +5733,7 @@
     },
     {
       "id": "logisticmap",
+      "reviewStatus": "preprint",
       "key": "logisticmap",
       "name": "The Logistic Map and Its Bifurcation Diagram",
       "url": "logistic-map.html",
@@ -5579,6 +5762,7 @@
     },
     {
       "id": "chaos",
+      "reviewStatus": "preprint",
       "key": "chaos",
       "name": "Chaos and Predictability",
       "url": "chaos-and-predictability.html",
@@ -5607,6 +5791,7 @@
     },
     {
       "id": "readlaw",
+      "reviewStatus": "preprint",
       "key": "readlaw",
       "name": "Reading Cases and Statutes",
       "url": "reading-cases-and-statutes.html",
@@ -5629,6 +5814,7 @@
     },
     {
       "id": "startlawsuit",
+      "reviewStatus": "preprint",
       "key": "startlawsuit",
       "name": "Civil Procedure I: Jurisdiction and Pleading",
       "url": "civil-procedure-i-jurisdiction-and-pleading.html",
@@ -5651,6 +5837,7 @@
     },
     {
       "id": "runbusiness",
+      "reviewStatus": "preprint",
       "key": "runbusiness",
       "name": "Business Associations",
       "url": "business-associations.html",
@@ -5673,6 +5860,7 @@
     },
     {
       "id": "baressay",
+      "reviewStatus": "preprint",
       "key": "baressay",
       "name": "The Bar Exam Essay",
       "url": "the-bar-exam-essay.html",
@@ -5697,6 +5885,7 @@
     },
     {
       "id": "graphs",
+      "reviewStatus": "preprint",
       "key": "graphs",
       "name": "Graph Theory",
       "url": "graph-theory.html",
@@ -5723,6 +5912,7 @@
     },
     {
       "id": "ownland",
+      "reviewStatus": "preprint",
       "key": "ownland",
       "name": "Real Property I: Ownership",
       "url": "real-property-i-ownership.html",
@@ -5745,6 +5935,7 @@
     },
     {
       "id": "formcontract",
+      "reviewStatus": "preprint",
       "key": "formcontract",
       "name": "Contracts I: Formation",
       "url": "contracts-i-formation.html",
@@ -5769,6 +5960,7 @@
     },
     {
       "id": "provecrime",
+      "reviewStatus": "preprint",
       "key": "provecrime",
       "name": "Criminal Law",
       "url": "criminal-law.html",
@@ -5792,6 +5984,7 @@
     },
     {
       "id": "remedies",
+      "reviewStatus": "preprint",
       "key": "remedies",
       "name": "Remedies",
       "url": "remedies.html",
@@ -5815,6 +6008,7 @@
     },
     {
       "id": "sellland",
+      "reviewStatus": "preprint",
       "key": "sellland",
       "name": "Real Property II: Sales and Mortgages",
       "url": "real-property-ii-sales-and-mortgages.html",
@@ -5839,6 +6033,7 @@
     },
     {
       "id": "coloring",
+      "reviewStatus": "preprint",
       "key": "coloring",
       "name": "Graph Coloring",
       "url": "graph-coloring.html",
@@ -5865,6 +6060,7 @@
     },
     {
       "id": "enforcecontract",
+      "reviewStatus": "preprint",
       "key": "enforcecontract",
       "name": "Contracts II: Performance and Breach",
       "url": "contracts-ii-performance-and-breach.html",
@@ -5889,6 +6085,7 @@
     },
     {
       "id": "accused",
+      "reviewStatus": "preprint",
       "key": "accused",
       "name": "Criminal Procedure",
       "url": "criminal-procedure.html",
@@ -5912,6 +6109,7 @@
     },
     {
       "id": "algebraiccurves",
+      "reviewStatus": "preprint",
       "key": "algebraiccurves",
       "name": "Algebraic Curves",
       "url": "algebraic-curves.html",
@@ -5980,6 +6178,7 @@
     },
     {
       "id": "graphproblems",
+      "reviewStatus": "preprint",
       "key": "graphproblems",
       "name": "Problems on Graphs",
       "url": "problems-on-graphs.html",
@@ -6007,6 +6206,7 @@
     },
     {
       "id": "negligence",
+      "reviewStatus": "preprint",
       "key": "negligence",
       "name": "Torts I: Negligence",
       "url": "torts-i-negligence.html",
@@ -6031,6 +6231,7 @@
     },
     {
       "id": "graphenum",
+      "reviewStatus": "preprint",
       "key": "graphenum",
       "name": "Graph Enumeration",
       "url": "graph-enumeration.html",
@@ -6057,6 +6258,7 @@
     },
     {
       "id": "randomgraphs",
+      "reviewStatus": "preprint",
       "key": "randomgraphs",
       "name": "Random Graphs",
       "url": "random-graphs.html",
@@ -6084,6 +6286,7 @@
     },
     {
       "id": "extremal",
+      "reviewStatus": "preprint",
       "key": "extremal",
       "name": "Extremal Graph Theory",
       "url": "extremal-graph-theory.html",
@@ -6110,6 +6313,7 @@
     },
     {
       "id": "lawyerethics",
+      "reviewStatus": "preprint",
       "key": "lawyerethics",
       "name": "Professional Responsibility",
       "url": "professional-responsibility.html",
@@ -6132,6 +6336,7 @@
     },
     {
       "id": "powers",
+      "reviewStatus": "preprint",
       "key": "powers",
       "name": "Constitutional Law I: Government Power",
       "url": "constitutional-law-i-government-power.html",
@@ -6155,6 +6360,7 @@
     },
     {
       "id": "winlawsuit",
+      "reviewStatus": "preprint",
       "key": "winlawsuit",
       "name": "Civil Procedure II: Discovery to Judgment",
       "url": "civil-procedure-ii-discovery-to-judgment.html",
@@ -6178,6 +6384,7 @@
     },
     {
       "id": "othertorts",
+      "reviewStatus": "preprint",
       "key": "othertorts",
       "name": "Torts II: Intent, Products and Reputation",
       "url": "torts-ii-intent-products-and-reputation.html",
@@ -6202,6 +6409,7 @@
     },
     {
       "id": "coloringalg",
+      "reviewStatus": "preprint",
       "key": "coloringalg",
       "name": "Algorithms for Graph Coloring",
       "url": "algorithms-for-graph-coloring.html",
@@ -6228,6 +6436,7 @@
     },
     {
       "id": "communityproperty",
+      "reviewStatus": "preprint",
       "key": "communityproperty",
       "name": "Community Property",
       "url": "community-property.html",
@@ -6250,6 +6459,7 @@
     },
     {
       "id": "graphsurfaces",
+      "reviewStatus": "preprint",
       "key": "graphsurfaces",
       "name": "Topological Graph Theory",
       "url": "topological-graph-theory.html",
@@ -6277,6 +6487,7 @@
     },
     {
       "id": "geometricgraph",
+      "reviewStatus": "preprint",
       "key": "geometricgraph",
       "name": "Geometric Graph Theory",
       "url": "geometric-graph-theory.html",
@@ -6304,6 +6515,7 @@
     },
     {
       "id": "graphdrawing",
+      "reviewStatus": "preprint",
       "key": "graphdrawing",
       "name": "Graph Drawing",
       "url": "graph-drawing.html",
@@ -6328,6 +6540,7 @@
     },
     {
       "id": "topspaces",
+      "reviewStatus": "preprint",
       "key": "topspaces",
       "name": "Topological Spaces",
       "url": "topological-spaces.html",
@@ -6356,6 +6569,7 @@
     },
     {
       "id": "topologyfields",
+      "reviewStatus": "preprint",
       "key": "topologyfields",
       "name": "The Branches of Topology",
       "url": "branches-of-topology.html",
@@ -6387,6 +6601,7 @@
     },
     {
       "id": "employlaw",
+      "reviewStatus": "preprint",
       "key": "employlaw",
       "name": "Employment Law",
       "url": "employment-law.html",
@@ -6409,6 +6624,7 @@
     },
     {
       "id": "civilrights",
+      "reviewStatus": "preprint",
       "key": "civilrights",
       "name": "Constitutional Law II: Individual Rights",
       "url": "constitutional-law-ii-individual-rights.html",
@@ -6432,6 +6648,7 @@
     },
     {
       "id": "makewill",
+      "reviewStatus": "preprint",
       "key": "makewill",
       "name": "Wills and Succession",
       "url": "wills-and-succession.html",
@@ -6454,6 +6671,7 @@
     },
     {
       "id": "admitevidence",
+      "reviewStatus": "preprint",
       "key": "admitevidence",
       "name": "Evidence I: Relevance and Witnesses",
       "url": "evidence-i-relevance-and-witnesses.html",
@@ -6477,6 +6695,7 @@
     },
     {
       "id": "discretemath",
+      "reviewStatus": "preprint",
       "key": "discretemath",
       "name": "Discrete Mathematics",
       "url": "discrete-mathematics.html",
@@ -6504,6 +6723,7 @@
     },
     {
       "id": "performancetest",
+      "reviewStatus": "preprint",
       "key": "performancetest",
       "name": "The Performance Test",
       "url": "the-performance-test.html",
@@ -6529,6 +6749,7 @@
     },
     {
       "id": "barplan",
+      "reviewStatus": "preprint",
       "key": "barplan",
       "name": "Preparing for the Bar Exam",
       "url": "preparing-for-the-bar-exam.html",
@@ -6550,6 +6771,7 @@
     },
     {
       "id": "algebraicgraph",
+      "reviewStatus": "preprint",
       "key": "algebraicgraph",
       "name": "Algebraic Graph Theory",
       "url": "algebraic-graph-theory.html",
@@ -6578,6 +6800,7 @@
     },
     {
       "id": "trusts",
+      "reviewStatus": "preprint",
       "key": "trusts",
       "name": "Trusts",
       "url": "trusts.html",
@@ -6600,6 +6823,7 @@
     },
     {
       "id": "hearsay",
+      "reviewStatus": "preprint",
       "key": "hearsay",
       "name": "Evidence II: Hearsay and Privilege",
       "url": "evidence-ii-hearsay-and-privilege.html",
@@ -6623,6 +6847,7 @@
     },
     {
       "id": "barchoice",
+      "reviewStatus": "preprint",
       "key": "barchoice",
       "name": "The Multiple-Choice Bar Exam",
       "url": "the-multiple-choice-bar-exam.html",
@@ -6646,6 +6871,7 @@
     },
     {
       "id": "mockbar",
+      "reviewStatus": "preprint",
       "key": "mockbar",
       "name": "The Full Practice Exam",
       "url": "the-full-practice-exam.html",
@@ -6680,6 +6906,7 @@
     },
     {
       "id": "machines",
+      "reviewStatus": "preprint",
       "key": "machines",
       "name": "Theoretical Computer Science and Abstract Machines",
       "url": "abstract-machines.html",
@@ -6705,11 +6932,12 @@
         "compiler#loop"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "automata",
+      "reviewStatus": "preprint",
       "key": "automata",
       "name": "Automata Theory and Finite-State Machines",
       "url": "automata.html",
@@ -6736,11 +6964,12 @@
         "compiler#scanner"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "computability",
+      "reviewStatus": "preprint",
       "key": "computability",
       "name": "Computability and the Busy Beaver Problem",
       "url": "computability.html",
@@ -6766,11 +6995,12 @@
         "logic#decision"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "cellular",
+      "reviewStatus": "preprint",
       "key": "cellular",
       "name": "Cellular Automata",
       "url": "cellular-automata.html",
@@ -6796,11 +7026,12 @@
         "dynamics#state"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "agents",
+      "reviewStatus": "preprint",
       "key": "agents",
       "name": "Rational Agents and Strategic Games",
       "url": "rational-agents.html",
@@ -6829,11 +7060,12 @@
         "probability#bayes"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "algorithmicgames",
+      "reviewStatus": "preprint",
       "key": "algorithmicgames",
       "name": "Algorithmic Game Theory",
       "url": "algorithmic-game-theory.html",
@@ -6862,11 +7094,12 @@
         "gametheory#auction"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T08:53:26Z",
+      "updated": "2026-12-30T17:50:50Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
       "id": "familylaw",
+      "reviewStatus": "preprint",
       "key": "familylaw",
       "name": "Family Law",
       "url": "family-law.html",
@@ -6889,6 +7122,7 @@
     },
     {
       "id": "legalresearch",
+      "reviewStatus": "preprint",
       "key": "legalresearch",
       "name": "Legal Research",
       "url": "legal-research.html",
@@ -6911,6 +7145,7 @@
     },
     {
       "id": "counselclient",
+      "reviewStatus": "preprint",
       "key": "counselclient",
       "name": "Client Counseling and Negotiation",
       "url": "client-counseling-and-negotiation.html",
@@ -6935,6 +7170,7 @@
     },
     {
       "id": "structures",
+      "reviewStatus": "preprint",
       "key": "structures",
       "name": "Algebraic Structures",
       "url": "algebraic-structures.html",
@@ -6942,8 +7178,8 @@
         "mathematics"
       ],
       "topic": "Abstract algebra",
-      "description": "Turn the same two cards into a group, a field and a lattice. Classify every binary rule and build a free algebra.",
-      "aliases": "universal algebra magma rack quandle quasigroup loop semigroup monoid ring field lattice Boolean Heyting semiring module vector space algebra category Lie group Hopf algebra",
+      "description": "Build and compare groups, rings, lattices, modules and algebras. Test their laws on finite tables and follow three attempts at open problems.",
+      "aliases": "universal algebra magma rack quandle quasigroup loop semigroup monoid ring field lattice Boolean Heyting semiring module vector space algebra category Lie group Hopf algebra Andrews Curtis Herzog Schönheim Inverse Galois problem Lie rings division rings group theory linear algebra near-ring graded ring map of lattices bialgebra composition algebra",
       "related": [
         "groups",
         "rings",
@@ -6952,13 +7188,30 @@
         "categories"
       ],
       "created": "2026-12-30",
-      "updated": "2026-12-30T08:17:19Z",
-      "firstStamp": "2026-12-30T08:13:49Z"
+      "updated": "2026-12-30T17:38:32Z",
+      "firstStamp": "2026-12-30T08:13:49Z",
+      "labScripts": [
+        "sets",
+        "groups",
+        "rings",
+        "vectors",
+        "galois",
+        "numberfields",
+        "commutative",
+        "reptheory",
+        "tensor",
+        "fieldalgebras",
+        "liegroups",
+        "functional",
+        "harmonic",
+        "categories"
+      ]
     }
   ],
   "tutorials": [
     {
       "id": "paperstack",
+      "reviewStatus": "preprint",
       "key": "paperstack",
       "name": "Measure the Thickness of a Sheet of Paper",
       "url": "measure-paper-thickness.html",
@@ -6994,6 +7247,7 @@
     },
     {
       "id": "publishpaper",
+      "reviewStatus": "preprint",
       "key": "publishpaper",
       "name": "Publish a Research Paper",
       "was": [
@@ -7026,6 +7280,7 @@
     },
     {
       "id": "makelesson",
+      "reviewStatus": "preprint",
       "key": "makelesson",
       "name": "Make a Conscipendium Lesson",
       "url": "make-a-conscipendium-lesson.html",
@@ -7035,7 +7290,7 @@
         "computer-science"
       ],
       "created": "2026-12-23",
-      "updated": "2026-12-30T08:35:34Z",
+      "updated": "2026-12-30T17:50:50Z",
       "description": "Fill in a lesson generator, try your experiment and add the finished lesson to the site. A complete example shows every step.",
       "aliases": "lesson generator author write contribute create tutorial teach page builder template experiment quiz questions formula slider horizon",
       "related": [
@@ -7059,6 +7314,7 @@
     },
     {
       "id": "rustnet",
+      "reviewStatus": "preprint",
       "key": "rustnet",
       "name": "Make a Neural Network from Scratch in Rust",
       "url": "make-a-neural-network-from-scratch-in-rust.html",
@@ -7099,6 +7355,7 @@
     },
     {
       "id": "dataset",
+      "reviewStatus": "preprint",
       "key": "dataset",
       "name": "Create a Dataset for a Neural Network",
       "url": "create-a-dataset-for-a-neural-network.html",
@@ -7133,6 +7390,7 @@
     },
     {
       "id": "gentoo",
+      "reviewStatus": "preprint",
       "key": "gentoo",
       "name": "Install Gentoo Linux",
       "url": "install-gentoo-linux.html",
@@ -7177,6 +7435,7 @@
     },
     {
       "id": "conlang",
+      "reviewStatus": "preprint",
       "key": "conlang",
       "name": "Create a Conlang",
       "url": "create-a-conlang.html",
@@ -7208,6 +7467,7 @@
     },
     {
       "id": "website",
+      "reviewStatus": "preprint",
       "key": "website",
       "name": "Create a Personal Website",
       "url": "create-a-personal-website.html",
@@ -7256,6 +7516,7 @@
     },
     {
       "id": "discipline",
+      "reviewStatus": "preprint",
       "key": "discipline",
       "name": "Build Self-Discipline",
       "url": "build-self-discipline.html",
@@ -7298,6 +7559,7 @@
     },
     {
       "id": "publish",
+      "reviewStatus": "preprint",
       "key": "publish",
       "name": "Publish your Music",
       "url": "publish-your-music.html",
@@ -7342,6 +7604,7 @@
     },
     {
       "id": "flute",
+      "reviewStatus": "preprint",
       "key": "flute",
       "name": "Play the Flute I: All the Notes",
       "url": "play-the-flute-i.html",
@@ -7369,6 +7632,7 @@
     },
     {
       "id": "prompt",
+      "reviewStatus": "preprint",
       "key": "prompt",
       "name": "Prompt AI Models",
       "url": "prompt-ai-models.html",
@@ -7401,6 +7665,7 @@
     },
     {
       "id": "logo",
+      "reviewStatus": "preprint",
       "key": "logo",
       "name": "Design your Logo",
       "url": "design-your-logo.html",
@@ -7431,6 +7696,7 @@
     },
     {
       "id": "learntoki",
+      "reviewStatus": "preprint",
       "name": "Learn Toki Pona",
       "url": "learn-toki-pona.html",
       "topic": "A five-week plan",
@@ -7465,6 +7731,7 @@
     },
     {
       "id": "workethic",
+      "reviewStatus": "preprint",
       "name": "Build Work Ethic",
       "url": "build-work-ethic.html",
       "topic": "Reliability and care",
@@ -7507,6 +7774,7 @@
     },
     {
       "id": "bevy",
+      "reviewStatus": "preprint",
       "key": "bevy",
       "name": "Create a Video Game in Bevy",
       "url": "create-a-video-game-in-bevy.html",
@@ -7542,6 +7810,7 @@
     },
     {
       "id": "iced",
+      "reviewStatus": "preprint",
       "key": "iced",
       "name": "Make a GUI with Iced and Rust",
       "url": "make-a-gui-with-iced-and-rust.html",
@@ -7571,6 +7840,7 @@
     },
     {
       "id": "business",
+      "reviewStatus": "preprint",
       "key": "business",
       "name": "Open a Business in the United States",
       "url": "open-a-business-in-the-united-states.html",
@@ -7610,6 +7880,7 @@
     },
     {
       "id": "antenna",
+      "reviewStatus": "preprint",
       "key": "antenna",
       "name": "Build a Radio Antenna",
       "url": "build-a-radio-antenna.html",
@@ -7641,6 +7912,7 @@
     },
     {
       "id": "speaker",
+      "reviewStatus": "preprint",
       "key": "speaker",
       "name": "Make a Speaker",
       "url": "make-a-speaker.html",
@@ -7674,6 +7946,7 @@
     },
     {
       "id": "dynamo",
+      "reviewStatus": "preprint",
       "key": "dynamo",
       "name": "Create a Dynamo",
       "url": "create-a-dynamo.html",
@@ -7707,6 +7980,7 @@
     },
     {
       "id": "sunclock",
+      "reviewStatus": "preprint",
       "key": "sunclock",
       "name": "Make a Sundial",
       "url": "make-a-sundial.html",
@@ -7738,6 +8012,7 @@
     },
     {
       "id": "survey",
+      "reviewStatus": "preprint",
       "key": "survey",
       "name": "Survey Wild Plants",
       "url": "survey-wild-plants.html",
@@ -7768,6 +8043,7 @@
     },
     {
       "id": "rustllm",
+      "reviewStatus": "preprint",
       "key": "rustllm",
       "name": "Create an LLM in Rust",
       "url": "create-an-llm-in-rust.html",
@@ -7812,6 +8088,7 @@
     },
     {
       "id": "kite",
+      "reviewStatus": "preprint",
       "key": "kite",
       "name": "Fly a Kite",
       "url": "fly-a-kite.html",
@@ -7848,6 +8125,7 @@
     },
     {
       "id": "chase",
+      "reviewStatus": "preprint",
       "key": "chase",
       "name": "Chase Tornadoes Safely & Responsibly",
       "url": "chase-tornadoes.html",
@@ -7885,6 +8163,7 @@
     },
     {
       "id": "buildcar",
+      "reviewStatus": "preprint",
       "key": "buildcar",
       "name": "Build a Car From Scratch",
       "url": "build-a-car.html",
@@ -7921,6 +8200,7 @@
     },
     {
       "id": "meme",
+      "reviewStatus": "preprint",
       "key": "meme",
       "name": "Create and Spread a Meme",
       "url": "create-and-spread-a-meme.html",
@@ -7958,6 +8238,7 @@
     },
     {
       "id": "flstudio",
+      "reviewStatus": "preprint",
       "key": "flstudio",
       "name": "Make a Song in FL Studio",
       "url": "make-a-song-in-fl-studio.html",
@@ -7987,6 +8268,7 @@
     },
     {
       "id": "cube",
+      "reviewStatus": "preprint",
       "key": "cube",
       "name": "Solve a Rubik’s Cube",
       "url": "solve-a-rubiks-cube.html",
@@ -8019,6 +8301,7 @@
     },
     {
       "id": "unitprice",
+      "reviewStatus": "preprint",
       "key": "unitprice",
       "name": "Compare Prices at the Store",
       "url": "compare-prices-at-the-store.html",
@@ -8052,6 +8335,7 @@
     },
     {
       "id": "bread",
+      "reviewStatus": "preprint",
       "key": "bread",
       "name": "Bake a Loaf of Bread",
       "url": "bake-a-loaf-of-bread.html",
@@ -8082,6 +8366,7 @@
     },
     {
       "id": "mapping",
+      "reviewStatus": "preprint",
       "key": "mapping",
       "name": "Draw a Map of Your Neighborhood",
       "url": "draw-a-map-of-your-neighborhood.html",
@@ -8117,6 +8402,7 @@
     },
     {
       "id": "argument",
+      "reviewStatus": "preprint",
       "key": "argument",
       "name": "Take Apart an Argument",
       "url": "take-apart-an-argument.html",
@@ -8150,6 +8436,7 @@
     },
     {
       "id": "recall",
+      "reviewStatus": "preprint",
       "key": "recall",
       "name": "Remember What You Learn",
       "url": "remember-what-you-learn.html",
@@ -8178,6 +8465,7 @@
     },
     {
       "id": "flipbook",
+      "reviewStatus": "preprint",
       "key": "flipbook",
       "name": "Make a Flip Book",
       "url": "make-a-flip-book.html",
@@ -8206,6 +8494,7 @@
     },
     {
       "id": "ruststream",
+      "reviewStatus": "preprint",
       "key": "ruststream",
       "name": "Make a Conscipendium-Style Neural Network in Rust",
       "was": [
@@ -8246,6 +8535,7 @@
     },
     {
       "id": "investing",
+      "reviewStatus": "preprint",
       "key": "investing",
       "url": "make-long-term-investments.html",
       "name": "Make Long-Term Investments",
@@ -8289,6 +8579,7 @@
     },
     {
       "id": "californiabar",
+      "reviewStatus": "preprint",
       "key": "californiabar",
       "name": "Become a Lawyer in California",
       "url": "become-a-lawyer-in-california.html",
@@ -8320,6 +8611,7 @@
     },
     {
       "id": "ridge",
+      "reviewStatus": "preprint",
       "key": "ridge",
       "name": "Create a 3D Game in Bevy",
       "url": "create-a-3d-game-in-bevy.html",
@@ -8350,6 +8642,7 @@
   "cases": [
     {
       "id": "kamchatka",
+      "reviewStatus": "preprint",
       "key": "kamchatka",
       "name": "The 2025 Kamchatka Earthquake",
       "url": "kamchatka-earthquake-2025.html",
@@ -8394,6 +8687,7 @@
     },
     {
       "id": "tornado2021",
+      "reviewStatus": "preprint",
       "key": "tornado2021",
       "name": "The Tornado Outbreak of December 10–11, 2021",
       "url": "tornado-outbreak-december-2021.html",
@@ -8443,6 +8737,7 @@
     },
     {
       "id": "setun",
+      "reviewStatus": "preprint",
       "key": "setun",
       "name": "The Setun and the Setun-70",
       "url": "setun-computer.html",
@@ -8483,6 +8778,7 @@
     },
     {
       "id": "flashcrash",
+      "reviewStatus": "preprint",
       "key": "flashcrash",
       "name": "The 2010 Flash Crash",
       "url": "flash-crash-2010.html",
@@ -8522,6 +8818,7 @@
     },
     {
       "id": "gpt1",
+      "reviewStatus": "preprint",
       "key": "gpt1",
       "name": "GPT-1",
       "url": "gpt-1.html",
@@ -8569,6 +8866,7 @@
     },
     {
       "id": "mustang",
+      "reviewStatus": "preprint",
       "key": "mustang",
       "name": "The P-51 Mustang",
       "url": "p-51-mustang.html",
@@ -8614,6 +8912,7 @@
     },
     {
       "id": "apollo13",
+      "reviewStatus": "preprint",
       "key": "apollo13",
       "name": "Apollo 13",
       "url": "apollo-13.html",
@@ -8659,6 +8958,7 @@
     },
     {
       "id": "fermat",
+      "reviewStatus": "preprint",
       "key": "fermat",
       "name": "Fermat’s Last Theorem and Its Proof",
       "topic": "Number theory and proof",
@@ -8697,6 +8997,7 @@
     },
     {
       "id": "neuralese",
+      "reviewStatus": "preprint",
       "key": "neuralese",
       "name": "Neuralese and Claude",
       "url": "neuralese-and-claude.html",
@@ -8743,6 +9044,7 @@
     },
     {
       "id": "campaign1960",
+      "reviewStatus": "preprint",
       "key": "campaign1960",
       "name": "Campaign Trail 1960",
       "url": "campaign-trail-1960.html",
@@ -8787,6 +9089,7 @@
     },
     {
       "id": "napster",
+      "reviewStatus": "preprint",
       "key": "napster",
       "name": "Limewire & Napster",
       "url": "limewire-and-napster.html",
@@ -8827,6 +9130,7 @@
     },
     {
       "id": "sunflower",
+      "reviewStatus": "preprint",
       "key": "sunflower",
       "name": "The Sunflower Lemma",
       "url": "the-sunflower-lemma.html",
@@ -8866,6 +9170,7 @@
     },
     {
       "id": "tornado2025",
+      "reviewStatus": "preprint",
       "key": "tornado2025",
       "name": "Tornado Outbreak of November 7, 2025",
       "url": "tornado-outbreak-november-2025.html",
@@ -8911,6 +9216,7 @@
     },
     {
       "id": "labubu",
+      "reviewStatus": "preprint",
       "key": "labubu",
       "name": "Rise & Fall of the Labubu",
       "url": "rise-and-fall-of-the-labubu.html",
@@ -8955,6 +9261,7 @@
     },
     {
       "id": "photocraft",
+      "reviewStatus": "preprint",
       "key": "photocraft",
       "name": "Photoshop & Photocraft",
       "url": "photoshop-and-photocraft.html",
@@ -8999,6 +9306,7 @@
     },
     {
       "id": "pepperedmoth",
+      "reviewStatus": "preprint",
       "key": "pepperedmoth",
       "name": "The Peppered Moth",
       "url": "the-peppered-moth.html",
@@ -9044,6 +9352,7 @@
     },
     {
       "id": "rosetta",
+      "reviewStatus": "preprint",
       "key": "rosetta",
       "name": "The Rosetta Stone",
       "url": "the-rosetta-stone.html",
@@ -9085,6 +9394,7 @@
     },
     {
       "id": "hammond",
+      "reviewStatus": "preprint",
       "key": "hammond",
       "name": "The Hammond Organ",
       "url": "the-hammond-organ.html",
@@ -9130,6 +9440,7 @@
     },
     {
       "id": "deepblue",
+      "reviewStatus": "preprint",
       "key": "deepblue",
       "name": "Deep Blue and Kasparov",
       "url": "deep-blue-and-kasparov.html",
@@ -9171,6 +9482,7 @@
     },
     {
       "id": "cleverhans",
+      "reviewStatus": "preprint",
       "key": "cleverhans",
       "name": "Clever Hans",
       "url": "clever-hans.html",
@@ -9212,6 +9524,7 @@
     },
     {
       "id": "etruscan",
+      "reviewStatus": "preprint",
       "key": "etruscan",
       "name": "The Etruscan Language",
       "url": "the-etruscan-language.html",

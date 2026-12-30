@@ -1,7 +1,7 @@
 # The repair list. DESIGN.md explains it under "The repair list".
 # These pages existed when the quality bar was raised on 30 December 2026. check.py reports their faults and continues.
 # Pages leave the list with: python3 -B src/quality.py --settle
-# Never add a page. A page that is not listed here must meet the whole bar.
+# Never add a page. Only listed Preprints can defer repairs. Attested and Verified always face the full check.
 accused
 admitevidence
 advancedchess

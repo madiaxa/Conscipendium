@@ -22,9 +22,19 @@ document.querySelector=s=>{
  }
  return el
 }
-let entries=Array.from(fs.readFileSync('dist/lessons.html','utf8').matchAll(/class="entry" data-minutes="(\\d+)" data-order="(\\d+)" data-words="(\\d+)" data-topic="([^"]*)"/g),r=>({dataset:{minutes:r[1],order:r[2],words:r[3],topic:r[4]}})),saved=''
+let entries=Array.from(fs.readFileSync('dist/lessons.html','utf8').matchAll(/class="entry" data-minutes="(\\d+)" data-order="(\\d+)" data-words="(\\d+)" data-topic="([^"]*)" data-review="([^"]*)"/g),r=>({dataset:{minutes:r[1],order:r[2],words:r[3],topic:r[4],review:r[5]}})),saved=''
 let termCards=Array.from(fs.readFileSync('dist/lessons.html','utf8').matchAll(/class="termCard" data-topic="([^"]*)" data-find="([^"]*)"/g),r=>({dataset:{topic:r[1],find:r[2]}}))
-document.querySelectorAll=q=>q==='.entry'?entries:q==='.termCard'?termCards:buttons.get(q)||[]
+const reviewDirectoryHtml=fs.readFileSync('dist/lessons.html','utf8')
+const formatCards=kind=>Array.from(reviewDirectoryHtml.matchAll(
+ new RegExp('class="entry '+kind+'Card" data-review="([^"]+)"','g')
+),match=>({dataset:{review:match[1]}}))
+const simulatedDirectoryCards={
+ '.entry':entries,
+ '.termCard':termCards,
+ '#tutorialList .entry':formatCards('tutorial'),
+ '#caseList .entry':formatCards('case')
+}
+document.querySelectorAll=q=>simulatedDirectoryCards[q]||buttons.get(q)||[]
 const modes=fs.readFileSync('dist/capitalism.html','utf8').match(/id="pathMode">(.+?)<\\/div>/)[1]
 document.querySelector('#pathMode').innerHTML=modes
 document.createElement=()=>({click:noop,validity:{valid:true}})
@@ -63,12 +73,36 @@ for(const slug of ['all',...Object.keys(subjects)])for(const r of [0,15,20,30,45
  assert.deepEqual(entries.filter(e=>!e.hidden).map(e=>lessons[e.dataset.order].id),expected)
  assert.equal($('#noLessons').hidden,expected.length>0)
 }
+for (const status of ['attested','verified','preprint']) {
+ location.hash='#all'
+ $('#maxRead').value='0'
+ $('#wordOrder').value='default'
+ $('#reviewFilter').value=status
+ $('#reviewFilter').onchange()
+ assert.deepEqual(entries.filter(e=>!e.hidden).map(e=>lessons[e.dataset.order].id),
+                  lessons.filter(p=>p.reviewStatus===status).map(p=>p.id))
+ assert.equal($('#clearTime').hidden,false)
+}
+$('#clearTime').onclick()
+assert.equal($('#reviewFilter').value,'')
+assert.equal(entries.filter(e=>!e.hidden).length,lessons.length)
 for(const v of ['glossary','tutorials','cases']){
  location.hash='#'+v;drawCategory()
+ assert.equal($('#reviewControls').hidden,v==='glossary')
  assert.equal($('#lessonList').hidden,true)
  assert.equal($('#tutorialList').hidden,v!=='tutorials')
  assert.equal($('#caseList').hidden,v!=='cases')
  assert.equal($('#termList').hidden,v!=='glossary')
+ if (v==='glossary') continue
+ const kind=v==='tutorials'?'tutorial':'case'
+ const cards=simulatedDirectoryCards['#'+kind+'List .entry']
+ for (const status of ['attested','verified','preprint','']) {
+  $('#reviewFilter').value=status
+  $('#reviewFilter').onchange()
+  const expected=library.filter(p=>p.kind===kind&&(!status||p.reviewStatus===status))
+  assert.equal(cards.filter(el=>!el.hidden).length,expected.length)
+  assert.equal($('#reviewCount').textContent.includes('No matches'),expected.length===0)
+ }
 }
 $('#clearTime').onclick();
 const findTerms=(text,topic='all')=>{
@@ -2039,7 +2073,10 @@ for(const [f,v,w] of [['-h^2',{h:3},-9],['2^-1',{},.5],['2^3^2',{},512],['8/2/2'
 }
 for(const f of ['2h','','h+','foo(h)','sqrt h','(h','h)','1..2','alert(1)','h;h','constructor(h)'])assert.throws(()=>parse(f,['h']),Error,f)
 const sample=firstPlan()
-assert.deepEqual(review(sample,library),[]);assert(review(blank(),library).filter(f=>f.level==='stop').length>12)
+assert.deepEqual(review(sample,library).filter(f=>f.level==='stop'),[])
+assert(review(sample,library).some(f=>f.text.includes('20 questions')))
+assert(review(sample,library).some(f=>f.text.includes('20 numbered sources')))
+assert(review(blank(),library).filter(f=>f.level==='stop').length>12)
 const flaw=(change,text)=>{const p=copyOf(sample);change(p);assert(review(p,library).some(f=>f.text.includes(text)),text)}
 flaw(p=>{p.id='optics'},'is taken');flaw(p=>{p.title='Optics'},'exists already');flaw(p=>{p.inputs[0].min=-1},'gives no number at h = -1');flaw(p=>{p.inputs[0].start=1.5},'cannot show')
 flaw(p=>{p.sections[1].id='edge'},'used already');flaw(p=>{p.test='new'},'at least 60 questions');flaw(p=>{p.questions+='\\nedge|a|b|b|c|d|e'},'same answer twice');flaw(p=>{p.questions+='\\nedge|a|b|c|d|e'},'A choice question has seven');flaw(p=>{p.lead+=' [x](nowhere.html)'},'no page called nowhere.html')
@@ -2050,8 +2087,8 @@ assert.equal(rich('**a** <b> "c" & \`x<y "z"\` [d](optics.html) [e](javascript:x
 // Run the generated script against the helpers of the site.
 eval(script(sample));reports('horizon-read','16.0 km');adjust('horizon-controlsParam0',100);reports('horizon-read','35.7 km')
 for(let i=0;i<3;i++){press('horizon-guess',i);reports('horizon-guess-read',i===guessParts(sample)[1]?'Yes.':'Not quite.')}
-const two=copyOf(sample);two.inputs[1]={symbol:'w',name:'Width (m)',min:-2,max:2,step:.5,start:0};two.lab.formula='h*w-2';assert.deepEqual(review(two,library),[]);eval(script(two));reports('horizon-read','−2.0 km')
-two.kind='cases';two.cases='A|yes|no|because "it" is\\nB|no|yes|maybe|r\\nC|1|2|3|4|r';assert.deepEqual(review(two,library),[]);eval(script(two));press('horizonPick',0);reports('horizonRead','because “it” is')
+const two=copyOf(sample);two.inputs[1]={symbol:'w',name:'Width (m)',min:-2,max:2,step:.5,start:0};two.lab.formula='h*w-2';assert.deepEqual(review(two,library).filter(f=>f.level==='stop'),[]);eval(script(two));reports('horizon-read','−2.0 km')
+two.kind='cases';two.cases='A|yes|no|because "it" is\\nB|no|yes|maybe|r\\nC|1|2|3|4|r';assert.deepEqual(review(two,library).filter(f=>f.level==='stop'),[]);eval(script(two));press('horizonPick',0);reports('horizonRead','because “it” is')
 // A saved file gives the same lesson again, and unknown content is dropped.
 assert.deepEqual(readPlan(JSON.parse(JSON.stringify(pack(sample).plan))),sample);assert.deepEqual(readPlan({title:4,sections:'x',inputs:null,extra:1,id:{}}),{...blank(),title:'4'})
 assert.equal(scale(3.57,35.7).join(),'0,40')
@@ -3488,3 +3525,41 @@ includesText('reserveRead','No reserve earns 0.333, and the best reserve, 0.50, 
 adjust('reserveSetParam1',1);adjust('reserveSetParam0',50);includesText('reserveRead','earns 0.250 on average')
 for(let bidders=1;bidders<=10;bidders++)for(let i=0;i<=100;i++)assert(revenue(i/100,bidders)<=revenue(.5,bidders)+1e-12)
 `)
+
+// The combined page runs all its chapter experiments in a single document.
+const pageDefaults = base;
+base += `
+element('#orderShape').addEventListener = (name, action) => {
+    element('#orderShape')[name] = action;
+};
+document.getElementById = id => element('#' + id);
+function makeNode() {
+    return {
+        createTBody: makeNode, insertRow: makeNode, insertCell: makeNode,
+        append: noop, setAttribute: noop, addEventListener: noop,
+        click: noop, validity: { valid: true }
+    }
+}
+document.createElement = makeNode;
+`
+run('algebraic-structures', `
+    assert.match(element('#binaryReport').textContent, /abelian group/);
+    const report = element('#orderResult');
+    const picker = element('#orderShape');
+    const compareLaws = picker.change;
+    assert.match(report.textContent, /60 triples/);
+    picker.value = 'pentagon';
+    compareLaws();
+    assert.match(report.textContent, /yet/);
+    picker.value = 'chain';
+    compareLaws();
+    assert.match(report.textContent, /125 triples/);
+    assert.match(report.textContent, /75 triples/);
+    const readouts = Array.from(objects.keys()).filter(name => name.endsWith('Read'));
+    assert(readouts.length >= 62);
+    for (const name of readouts) {
+        const output = element(name);
+        assert(output.textContent || output.innerHTML, name + ' did not initialize');
+    }
+`)
+base = pageDefaults;

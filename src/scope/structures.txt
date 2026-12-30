@@ -1,0 +1,15 @@
+subject: Algebraic Structures develops operations, equations, morphisms and classification in five families and applies them to three open questions.
+kind: lesson
+words: 78190
+foundations: laws, sets-functions, trees
+mechanism: groups, rings, lattices, modules, algebras
+worked: green, crossings, lattice-map, degree-book, coproduct
+limits: domains, composition, semantics, hybrid
+evidence: universal, groups-sylow, galois-correspondence, stone
+applications: words, pathsums, reptheory-vibration, harmonic-walks
+mistakes: without-unit, unilateral, module-tests, failures
+advanced: antipode, categories-derived, exploration-ac, exploration-hs, exploration-ig
+transfer: transfer
+primary: joyce, cantor, shuffle, birkhoff
+compared: Wikipedia, Algebraic structure and all five linked families; Milne, Group Theory and Fields and Galois Theory; Burris and Sankappanavar, A Course in Universal Algebra; The Stacks Project, Commutative Algebra; Baez, The Octonions
+# Independent review required. No author signature substitutes for it.

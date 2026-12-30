@@ -4,6 +4,9 @@ import Std
    and i to i^e, with e in {1,-1}. The field-degree argument is external. -/
 namespace QuarticAction
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 800000
+
 abbrev Label := Fin 4
 abbrev Motion := Label × Bool
 
@@ -18,15 +21,26 @@ def inverse (m : Motion) : Motion :=
 
 theorem composition :
     ∀ m n : Motion, ∀ j : Label, act (compose m n) j = act m (act n j) := by
+  intro m n
+  obtain ⟨mShift, mFlip⟩ := m
+  obtain ⟨nShift, nFlip⟩ := n
+  revert mShift mFlip nShift nFlip
   decide
 
 theorem reversible :
     ∀ m : Motion, compose (inverse m) m = (0, false) ∧
       compose m (inverse m) = (0, false) := by
+  intro m
+  obtain ⟨mShift, mFlip⟩ := m
+  revert mShift mFlip
   decide
 
 theorem faithful :
     ∀ m n : Motion, act m 0 = act n 0 → act m 1 = act n 1 → m = n := by
+  intro m n
+  obtain ⟨mShift, mFlip⟩ := m
+  obtain ⟨nShift, nFlip⟩ := n
+  revert mShift mFlip nShift nFlip
   decide
 
 theorem distinctOrders :

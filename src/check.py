@@ -43,6 +43,22 @@ assert index.count('class="entry"')==len(catalog['lessons'])
 assert index.count('class="entry tutorialCard"')==len(catalog['tutorials'])
 assert len(pages)==len(library)+6
 assert index.count('class="entry caseCard"')==len(catalog['cases'])
+# Compare the selected status, the shared catalog, the directory card and the page itself.
+selected = {p['id']: p['reviewStatus'] for group in ('lessons', 'tutorials', 'cases') for p in catalog[group]}
+cards = re.findall(r'<div class="entry[^"]*"[^>]* data-review="([^"]+)"[^>]*><a href="([^"]+)">(.*?)</a><details>', index, re.S)
+assert len(cards) == len(selected), 'Every reviewed format needs a directory card with a status'
+card_by_url = {url: (status, body) for status, url, body in cards}
+for entry in library:
+    edition.validate_status(entry)
+    body = read(out / entry['url'])
+    if entry['id'] not in selected:
+        assert 'class="reviewBadge"' not in body, entry['id']
+        continue
+    status = selected[entry['id']]
+    badge = edition.review_badge(status)
+    label, card = card_by_url[entry['url']]
+    assert entry['reviewStatus'] == label == status, entry['id']
+    assert card.count(badge) == body.count(badge) == 1, entry['id']
 for old,new in catalog['movedPages'].items():assert new in pages and 'href="'+new+'"' in read(out/old),old
 for p in catalog['tutorials']:
  text=read(out/p['url'])
@@ -297,7 +313,7 @@ for key,faults in failing.items():
  for rule,message in faults:print('  '+rule+': '+message)
 # This comes last, so that one unfinished page does not hide the other checks. With --draft it is only a reminder.
 short='New pages need more numbered sources before they are published (STYLE.md, Citations): '+'; '.join(unsourced)
-missed='These pages miss the quality bar in STYLE.md and are not on the repair list: '+', '.join(failing)+'. The faults are listed above.'
+missed='These pages miss the quality bar in STYLE.md and have no repair exemption: '+', '.join(failing)+'. The faults are listed above.'
 if '--draft' in sys.argv:
  if unsourced:print(short)
  if failing:print(missed)

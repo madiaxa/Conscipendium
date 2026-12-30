@@ -29,6 +29,7 @@ For a first lesson, [plan the final problem](#from-an-idea-to-a-finished-page), 
 | Write step-by-step instructions | [Add a tutorial](#add-a-tutorial) |
 | Show an idea at work in a real event | [Add a case study](#add-a-case-study) |
 | Make sure that a page covers its own subject | [Required parts of a subject](#required-parts-of-a-subject) and [the scope file](#the-scope-file) |
+| Choose Preprint, Attested or Verified | [Select a review status](#select-a-review-status) |
 | See how far a page is from the standard | [The quality bar](STYLE.md#the-quality-bar) and [the repair list](#the-repair-list) |
 | Use a photograph, a map or a scan | [Outside images](#outside-images) |
 | Define a term for search and review | [Add a glossary entry](#add-a-glossary-entry) |
@@ -79,7 +80,7 @@ Brevity comes last because its cost is hidden. A writer who already understands 
 
 Two rules follow.
 
-- **Every page has a floor, and no page has a ceiling.** No lesson or case study is published below 3,000 words that teach. [The quality bar](STYLE.md#the-quality-bar) gives the other floors. A page under a floor is missing something the reader needs, so add the missing part of the subject and never padding. Do not cut a page to reach a word count. The reading time on a card tells the reader what to expect. It is not a limit.
+- **Every page has a floor, and no page has a ceiling.** No lesson, tutorial or case study is published below 3,000 words that teach. Attested requires 5,000 and Verified requires 7,200. [The quality bar](STYLE.md#the-quality-bar) gives the other floors. A page under a floor is missing something the reader needs, so add the missing part of the subject and never padding. Do not cut a page to reach a word count. The reading time on a card tells the reader what to expect. It is not a limit.
 - **Long is not the same as clear.** A sentence that repeats, praises, hedges or wanders makes the reader work for nothing. Removing it helps comprehension, so remove it.
 
 ### What the difference looks like
@@ -134,7 +135,7 @@ Work in this order. Each stage leaves something on paper, so that a weak idea fa
 | 8. Draft | Write the sections. Begin with the first idea and leave the opening until last. | A complete draft | You can read it aloud without explaining anything. |
 | 9. First use | [Review the first use of each idea](#review-the-first-use-of-each-idea). | A list of gaps, repaired | Every term is explained before it is needed. |
 | 10. Questions | Write the test questions from the ideas and the mistakes. | Fair questions with reasons | A specialist could answer them without the page. |
-| 11. Second reader | Give the page to [somebody who did not write it](STYLE.md#a-second-reader). | A signed line in the scope file | Every fault they found is repaired. |
+| 11. Review | Run the [acceptance checks](#acceptance-checks). For promotion, arrange [independent review](STYLE.md#a-second-reader). | A developer selects the supported label. | Every blocking defect is fixed and retested. |
 | 12. Finish | Stamp the finished page, build, run `quality.py` on it, then work through the [acceptance checks](#acceptance-checks). | A page and a note of what was not tested | The page meets the bar, and each relevant check has a result or a stated gap. |
 
 A long list at stage 3 is a reason to look for a second outcome. Split the lesson if each outcome gives the reader something useful on its own. Keep a long chain together when the last step needs the whole argument.
@@ -380,7 +381,7 @@ Tutorials live in the `tutorials` array of `src/catalog.json` and use the same `
 | `needs` | A list of what to have ready |
 | `fills` | Optional. Names and starting values for settings, such as `{"disk":"nvme0n1"}` |
 
-Tutorials add three line prefixes, `+ `, `> ` and `! `, and can substitute values from `fills`. Lessons and case studies also support fenced code. A tutorial needs at least three numbered steps to pass `check.py`.
+Tutorials add three line prefixes, `+ `, `> ` and `! `, and can substitute values from `fills`. Lessons and case studies also support fenced code. A tutorial needs at least three numbered steps and three explicit `> ` checks of results. Every irreversible action needs a warning and a way to verify the target before proceeding.
 
 ````text
 + find-disk|Find the disk
@@ -461,7 +462,6 @@ harm: none because this invented line shows the form and a real page would give 
 compared: First handbook, chapter 4; Second review article, 2023; Official report, 2022
 left out: Insurance settlements, because no public total exists.
 primary: survey, radar, sounding
-reviewed: 2026-12-31 | Name of the second reader | Ten claims opened, one corrected
 ```
 
 - `subject` says in one sentence what an encyclopedia would say the title means. Do not mention the lesson.
@@ -469,21 +469,34 @@ reviewed: 2026-12-31 | Name of the second reader | Ten claims opened, one correc
 - `words` is optional. It sets a higher floor for a broad subject. A whole language, a war or a field of science needs far more than 3,000 words.
 - `compared` names the reference works whose coverage you compared, separated by semicolons.
 - `primary` lists the short names of primary sources from the numbered list.
-- `reviewed` has the date, the reader and the result, separated by vertical bars. Leave the line out until somebody other than the author has done it.
+- Keep approvals out of the scope file. The developer selects [review status](#select-a-review-status) in the catalog.
 
-A scope file is a claim and not a proof. A program can see that a section named `mechanism` exists and is long enough. Only a reader can see whether it explains the mechanism. The [second reader](STYLE.md#a-second-reader) checks each line against the page.
+A scope file is a claim and not a proof. A program can see that a section named `mechanism` exists and is long enough. Only a reader can see whether it explains the mechanism. The author checks each line against the page. Independent reviewers repeat the check before approval.
+
+### Select a review status
+
+The site is private. A developer sets `reviewStatus` by hand on the entry in `src/catalog.json`. The only values are `preprint`, `attested` and `verified`. Keep `kind`, the subject list `cats` and the optional list of refresher links `review` unchanged. A case study has its own label even when every related lesson is Verified.
+
+1. **Start with Preprint.** Use `"reviewStatus": "preprint"` for every new lesson, tutorial or case study. Both the starter and the importer supply it. An imported file cannot set its own approval level. Leave this field off glossary entries, tests, projects, site information and simulations.
+2. **Check the edition.** Build the current source. Compare the page with the [review criteria and word floors](STYLE.md#review-status). Use the words in teaching sections. References, source listings, graphics and generated cross-links cannot close a gap. A higher scope floor still applies. If the page falls short, repair what the reader cannot yet do.
+3. **Select manually.** Confirm the required approvals directly for this edition. Change just the value on that page. A candidate for Attested needs another AI contributor and two or more human readers. Verified requires thorough approval by another AI agent and human experts, with at least three human readers attesting. No review log, identity field or signature is required. The site never infers a promotion from length, age, a passing check or inclusion in a collection.
+4. **Test before sharing.** Rebuild and run `python3 -B src/quality.py --strict ID` with the page id, then `python3 -B src/check.py`. Check the text and color on the card and the page. Filter by status, switch formats, try a combination with no matches and reset. Revert a premature promotion manually. A build is a preview and can show an unfinished Preprint.
+5. **Reconsider after changes.** New conclusions, changed assumptions, revised evidence, new problem solutions, different experiment behavior and substantial rewrites require fresh approval. Set the changed edition back to Preprint in the same edit unless the appropriate reviewers already approved it. A spelling fix that leaves meaning intact may keep its status. When a material error surfaces, stop distribution of the affected edition, correct it, identify the change near the affected claim and retest dependent examples, questions and links.
+
+The first migration marks every existing page in these three formats Preprint. A status-only edit leaves the original content dates in place. The build rejects a missing or unknown selection. The checker compares the catalog, the directory and the article. It can check word counts and structure but cannot judge an expert’s qualifications or verify anyone’s approval.
 
 ### The repair list
 
-`src/quality-debt.txt` lists the older pages that do not meet the bar yet. `check.py` reports them and continues, so repairs on one page never stop work on another. A page that is not on the list must meet the whole bar, or `check.py` stops.
+`src/quality-debt.txt` lists the older pages that do not meet the bar yet. For listed Preprints, `check.py` reports quality faults and continues. A listed page marked Attested or Verified must pass the full bar. A repair exemption never makes a page ready to publish. A page that is not on the list must meet the whole bar, or `check.py` stops.
 
 ```sh
 python3 -B src/quality.py                # every page, sorted by the number of faults
 python3 -B src/quality.py etruscan       # one page, with every fault
+python3 -B src/quality.py --strict trig  # exit with failure for any fault, even on the list
 python3 -B src/quality.py --settle       # take repaired pages off the list
 ```
 
-Build first, because the program reads `dist`. Never add a page to the list. A page that has left it stays under the full check.
+Build first, because the program reads `dist`. Run `--strict` without page ids to audit the whole collection without exemptions. Use `--settle` only after checking the proposed removals by hand. Never add a page to the list. A page that has left it stays under the full check.
 
 ### Files of a case study
 
@@ -500,6 +513,7 @@ This shortened example uses an existing case. When you add your own, use the new
 ```json
 {
   "id": "apollo13",
+  "reviewStatus": "preprint",
   "key": "apollo13",
   "name": "Apollo 13",
   "url": "apollo-13.html",
@@ -750,7 +764,7 @@ The addresses are `tests.html#practice/calculus`, with any mode and page id, and
 | misconception | The wrong idea behind the most likely mistake, as a full sentence. `3=` in front says that the third wrong answer of a multiple-choice question shows it. |
 | hint | Optional. A first step that does not give the answer away. Practice shows it before its own hints. |
 
-Give a page three to twelve skills, each with at least four questions. An examination needs two, and practice needs a few more. If a section teaches something that no question asks about, write the question. A skill with only recall questions is not tested yet.
+Give each lesson and case study three to twelve skills. Describe every question. Each skill needs at least four questions, including at least two beyond recall. An examination needs two, and practice needs a few more. If a section teaches something that no question asks about, write the question. Check that a question marked as reasoning actually requires it.
 
 `build.py` stops at a line that matches no question, and `check.py` counts the questions without a description. Until a page has its file, each of its sections counts as a skill and the results suggest reading the section again. If you change the beginning of a question, change its line here as well.
 
@@ -1245,7 +1259,7 @@ python3 -B src/check.py
 node src/verify.cjs
 ```
 
-After a change to `edition.py`, also run `python3 -B src/test_citations.py`. After a change to `quality.py` or to one of the two tables it reads, run `python3 -B src/test_quality.py`.
+After a change to `edition.py`, also run `python3 -B src/test_citations.py`. After a change to status or quality rules, run `python3 -B src/test_quality.py`. Keep the status minimums in `edition.REVIEW_LEVELS`, the guide and the boundary tests in agreement.
 
 | Command | What it does | What it cannot tell you |
 | --- | --- | --- |
@@ -1268,7 +1282,8 @@ A command that stops with an error leaves the result unverified. Fix the first r
 | --- | --- | --- |
 | Links and structure | Missing internal targets, duplicate HTML ids, broken case references, and [citations](#numbered-citations) without a source or sources without a citation | Open outside sources. Check the meaning of automatic glossary links. Markdown links inside the two guides need a separate check. |
 | Teaching and evidence | A case missing [required elements](#what-checkpy-will-require) | For pages created from 23 December 2026 onward, the checker lists question headings. Starting with pages created on 24 December, it also flags some references to the lesson in question files and counts outside addresses. From 29 December 2026 a page below its [source minimum](STYLE.md#citations) stops the check, and long sections without a citation are listed. Review older pages by hand. |
-| Quality | Any fault against [the quality bar](STYLE.md#the-quality-bar) on a page that is not on [the repair list](#the-repair-list). With `--draft` it is a reminder. | The number of faults on the repair list. A scope file that claims more than its sections teach, a source that does not support its sentence, padding and errors of fact need a [second reader](STYLE.md#a-second-reader). |
+| Review status | A missing or invalid value, a badge that disagrees with the catalog or a review label on an ineligible page | The developer confirms independence, approval and continued relevance after edits. |
+| Quality | Any fault against [the quality bar](STYLE.md#the-quality-bar) except on a Preprint already on [the repair list](#the-repair-list). With `--draft` it is a reminder. | The number of faults on the repair list. A scope file that claims more than its sections teach, a source that does not support its sentence, padding and errors of fact need a [second reader](STYLE.md#a-second-reader). |
 | Tests | Invalid question addresses, too few distinct choices or a [page below its minimum](#how-a-test-is-put-together) | A topic below 60 questions prints a warning. Check whether each answer and explanation stands alone. |
 | Dates | Invalid lesson or case times and certain [unstamped text changes](#dates-and-times) | A missing first text stamp prints a reminder. Check scripts and drawings yourself. |
 | Appearance | A mismatch between a recognized color row in STYLE.md and its Classic values in `style.css` | Try the [settings and keyboard checks](STYLE.md#test-the-settings). The checker cannot judge legibility or focus. |
@@ -1411,6 +1426,7 @@ Each lesson has one entry in `src/catalog.json`. The builder uses it for the hom
 ```json
 {
   "id": "shadows",
+  "reviewStatus": "preprint",
   "key": "shadows",
   "name": "How Shadows Change",
   "url": "shadows.html",
@@ -1426,6 +1442,7 @@ Each lesson has one entry in `src/catalog.json`. The builder uses it for the hom
 
 | Field | What it does |
 | --- | --- |
+| `reviewStatus` | Developer-selected [review status](#select-a-review-status) for lessons, tutorials and case studies |
 | `id` | Names the source files and identifies the page everywhere. It never changes. |
 | `key` | Stores the bookmark and progress in the reader’s browser. It never changes. |
 | `url` | The file name of the finished page. Change it only as [Rename a page](#rename-a-page) describes. |
@@ -1629,6 +1646,21 @@ Each of these choices will look odd to somebody one day. Read the reason before 
 
 Work through this list before you call a page finished, whether you are a person or an AI agent. Do the parts that match your change.
 
+### Decide whether a page passes
+
+Use separate passes for evidence, teaching and operation. Never average the results. One failed requirement blocks release even when every other check passes.
+
+| Pass | Evidence to inspect | Acceptance test |
+| --- | --- | --- |
+| Truth | For each central claim, locate the section, exact passage in two independent works, conditions and strongest counterexample. | Remove one source. The remaining evidence still supports the exact wording. Trace shared data back to its origin. |
+| Coverage | Compare the title, scope, prerequisites, examples and assessment side by side. | Every dependency is introduced in order and every stated outcome has a worked application and an unfamiliar task. |
+| Reproduction | Recalculate with independent arithmetic or a second implementation. Give inputs, units, rounding and a tolerance chosen before the test. | The result agrees within the stated tolerance. Resolve disagreements before changing that tolerance. |
+| Function | Test every instructional control at its default, boundaries and invalid inputs, then reset and revisit. | The output, explanation and graphic agree. Invalid input produces a useful recovery message and no stale result. |
+| Access | Complete the task with keyboard alone, at 360 pixels, at 175% text, in each palette and with reduced motion. | Focus stays visible. Every essential change and chart has a text equivalent. No instruction depends on hover or color. |
+| Correction | Repeat the failed test on the corrected version. Inspect every dependent answer, caption, figure and linked application. | The original failure stays fixed and an adjacent valid case still works. Add a regression test when repeatable. |
+
+For a factual or safety error, stop distribution immediately and tell the owner what is affected. For a missing explanation, inaccessible control or ambiguous answer, keep the edition in draft until repaired. A purely cosmetic issue may wait only if it violates no requirement. At handoff, give the page id, failed example, expected and observed behavior, fix and retest result. Leave unrun tests explicitly open. Store no reviewer details in the site.
+
 ### After every change
 
 Read the changed passage with the paragraphs before and after it. Use the [short style review](STYLE.md#the-short-version), then follow the row that fits. Combine rows for a change that affects several parts.
@@ -1647,10 +1679,10 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 
 **The bar**
 
-- Run `python3 -B src/quality.py ID` and repair every fault. A new page has none.
+- Run `python3 -B src/quality.py --strict ID` and repair every fault. No exemption applies to this check.
 - Read the title alone and write ten things a stranger would expect to learn. Find each one on the page.
 - Compare every line of the [scope file](#the-scope-file) with the sections it names. A section that mentions a part does not cover it.
-- Have a [second reader](STYLE.md#a-second-reader) sign the scope file.
+- Confirm the [selected label](#select-a-review-status) and its word floor. Meet every requirement for [independent approval](STYLE.md#a-second-reader) before promotion.
 
 **The explanation**
 

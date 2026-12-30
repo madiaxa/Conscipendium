@@ -14,3 +14,26 @@ What extra condition makes an inner product|2|interpret|Finite dimension is mist
 # universal|Universal properties|universal|Evaluate a word on two chosen group elements|Describe the relation needed to produce a cyclic group
 Which construction shows that fields cannot be|2|interpret|The product of fields is assumed to inherit all field axioms.
 What must a map from generators into|2|interpret|A universal extension is assumed to be a bijection.
+# table|Words and translations|trees|Trace each multiplication through the input slots|Compare a reversible crossing with a Latin square
+The free magma has|2|calculate|Independent choices of brackets are overlooked.
+In the monoid of all transformations of|2|calculate|Only bijective right factors are counted.
+Which summaries can be merged associatively to|2|judge|Chunk weights or ordering are discarded.
+For x ▷ y = 2y −|2|calculate|The second input is treated as the reflected point.
+For x ⋆ y = x −|2|calculate|Left and right division are conflated.
+# scalars|Units and division|without-unit|Check whether an identity works for every element|Build a field of four elements by taking a quotient
+Which statements hold for finite-support sequences over|2|judge|Local units are taken for a global unit.
+For minimum as addition and ordinary addition|2|calculate|The ordinary additive and multiplicative units are interchanged.
+Which commutative rings are integral domains?|2|judge|Primeness of the modulus or absence of zero divisors is overlooked.
+In the field of four elements with|2|calculate|The field is treated like the integers modulo four.
+# order|Order and implication|lattice-map|Try the two five-element lattices|Compute implication on three comparable elements
+Which properties hold in the five-element diamond|2|judge|Modularity is taken to imply distribution.
+In the free join-semilattice on four generators|2|calculate|The empty join is counted without a designated bottom.
+Which statements hold in every Heyting algebra?|2|judge|Boolean rules are imposed on every implication.
+# actions|Maps and invariance|operators|Test an invariant subgroup before forming the quotient|Use a nilpotent part to raise a matrix to a power
+Which subgroups of the integer plane are|2|judge|Normality is taken to imply stability.
+Over the reals A has rows (2,1)|2|calculate|The nilpotent part of a Jordan block is lost.
+# products|Grading and coproducts|degree-book|Count homogeneous monomials before taking a quotient|Test the counit and antipode on generators
+With x and y of degree one,|2|calculate|The homogeneous relation is applied in only one degree.
+Over the rationals take a primitive polynomial|2|calculate|The mixed tensor terms are omitted.
+For the polynomial bialgebra with group-like generator|2|judge|An inverse is assumed to exist in the original algebra.
+For the split algebra u² = 1|2|calculate|Nondegeneracy is mistaken for positive definiteness.
