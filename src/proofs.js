@@ -1,3 +1,16 @@
+;(() => {
+ sliders('#apBelt',[['Buttons delivered',0,100,1,84],['Proposed pairs',0,50,1,40]],(b,p)=>{
+  const row=(y,label,value,max,ok)=>{
+   const w=5
+   return svgTag(40,y,label,'ink')+svgTag(575,y,ok?'Pass':'Fail',ok?'ink':'red','end')+
+    '<rect x="40" y="'+(y+13)+'" width="'+(w*value)+'" height="20" fill="var(--'+(ok?'ink':'red')+')"/>'+
+    '<path d="M'+(40+w*max)+' '+(y+6)+'v34" stroke="var(--muted)" stroke-width="4"/>'
+  }
+  $('#apBeltView').innerHTML=row(40,'Buttons · '+2*p+' of '+b,p*2,b,2*p===b)+row(131,'Pairs · '+p+' of 40',2*p,80,p<=40)
+  $('#apBeltResult').textContent=(2*p===b?'All buttons accounted for.':2*p<b?(b-2*p)+' left over.':(2*p-b)+(2*p-b===1?' extra button needed.':' extra buttons needed.'))+' '+(p<=40?(40-p)+(p===39?' free place.':' free places.'):(p-40)+(p===41?' extra place needed.':' extra places needed.'))+' '+(p<=40&&2*p===b?'Certificate accepted.':'Certificate rejected.')
+ })
+})();
+
 ;(function(){
 sliders('#bagSize',[['Buttons in the bag',0,16,1,8]],n=>{
  let drawing=''

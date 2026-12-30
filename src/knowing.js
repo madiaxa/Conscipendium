@@ -1,3 +1,19 @@
+;(() => {
+ sliders('#kxMissing',[['Nonborrowers passing with lamps (x)',0,100,1,60],['Borrowers passing without lamps (y)',0,100,1,80]],(x,y)=>{
+  function row(top,label,known,missing){
+   const end=60+known*2.5
+   return svgTag(60,top,label+' · '+(known+missing)+' of 200','ink')+
+    '<rect x="60" y="'+(top+16)+'" height="26" width="500" fill="var(--node)"/>'+
+    '<rect x="60" y="'+(top+16)+'" height="26" width="'+known*2.5+'" fill="var(--ink)"/>'+
+    (missing?'<rect x="'+end+'" y="'+(top+16)+'" height="26" width="'+missing*2.5+'" fill="none" stroke="var(--red)" stroke-width="3"/>':'')+
+    svgTag(60,top+68,known+' observed + '+missing+' hypothetical','muted')
+  }
+  $('#kxPotential').innerHTML=row(30,'All with lamps',80,x)+row(137,'All without lamps',60,y)
+  const gap=(20+x-y)/2
+  $('#kxDifference').textContent=(80+x)+' passes with lamps and '+(60+y)+' without. Difference of '+gap+' percentage '+(Math.abs(gap)===1?'point.':'points.')+' The observed counts remain 80 and 60.'
+ })
+})();
+
 ;(function(){
  askSeries('kxValid',[
   ['If the pump runs, the light is on. The light is off. So the pump is not running.',0,'With a running pump the light would be on. This is modus tollens.'],

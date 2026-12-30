@@ -24,6 +24,7 @@ The schema A → (B →|2|apply|Only single letters are believed to be allowed i
 Derive P → P from the|3|apply|The goal is taken for an axiom because it looks obvious.|Start with the instance of S that ends in P → P.
 Turn on the formulas that are|2|interpret|Affirming the conclusion, ((P → Q) ∧ Q) → P, is believed to be valid.
 # quantifiers|Equality, quantifiers and counterexamples|quantifiers|Negate a few statements with quantifiers again|Negate the definition of a limit > realanalysis
+A tray has room for 20 pairs. Which|2|apply|1=Independent witnesses are used for capacity and exact coverage.
 What refutes a universal statement about|1|recall|2=Not finding a proof is taken for a refutation.
 Which number shows that “every integer|1|apply|1=An example that agrees with the claim is chosen.
 Which equality law gives a =|1|recall|1=The names of the three laws are confused.
@@ -37,6 +38,7 @@ The claim “n² + n +|2|calculate|A long run of confirmed cases is taken for a 
 Which statements about the integers are|2|judge|“For every x there is a y” is read as if one y served every x.
 Every even number from 4 to|1|explain|A majority of cases is believed to decide.
 # induction|Induction and arithmetic|induction|Find the missing domino again|Prove a formula for a sum of squares > discrete#recurrences
+A transfer reduces r by one and increases|2|calculate|1=Groups and pairs are treated as the same unit.
 Why does the inductive step alone|1|explain|2=The step is believed to assume the claim for all numbers.
 With a + S(b) = S(a + b),|1|calculate|1=The successor is moved to the wrong side and one is lost.
 How is 3 written with S|1|recall|3=One S too few is written.
@@ -51,6 +53,8 @@ Prove by induction that 1 +|2|explain|The formula for k + 1 is written down as t
 Addition satisfies a + 0 =|2|apply|0 + n = n is believed to be one of the two defining rules.
 This argument claims that in every|3|judge|The base case or the assumption is blamed, although the step fails only from 1 to 2.|Try the step with exactly two horses.
 # strategy|Choosing and checking a proof|strategy|Match claims with plans of proof again|Find a second proof for a theorem you know
+A product of listed primes plus one turns|2|judge|1=A factor of the original product is thought to escape the list.
+You can fill orders of 18, 19, 20|2|apply|1=An induction step is used without enough starting cases.
 You want to prove “if n²|2|judge|3=The converse is proved in place of the claim.
 What must a proof by cases|1|recall|1=Exactly two cases are believed to be required.
 In the proof about √2, what|1|recall|1=The claim itself is assumed.

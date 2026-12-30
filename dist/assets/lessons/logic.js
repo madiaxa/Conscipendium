@@ -1,4 +1,57 @@
 'use strict';
+;(() => {
+ let n=2, constraint=0
+ function census(){
+  let eligible=0, success=0, example
+  for(let bits=0;bits<2**(n*n);bits++){
+   const ids=Array.from({length:n},(_,i)=>i)
+   const reaches=(i,j)=>!!(bits & (1<<(n*i+j)))
+   if(!ids.every(i=>ids.some(j=>reaches(i,j))))continue
+   if(constraint && !ids.every(i=>reaches(i,i)===(constraint===1)))continue
+   eligible++
+   if(ids.some(j=>ids.every(i=>reaches(i,j))))success++
+   else if(!example)example=reaches
+  }
+  let g=svgTag(70,24,'Callers','muted','middle')+svgTag(538,24,'Recipients','muted','middle')
+  if(example){
+   const y=i=>135+55*(i-(n-1)/2)
+   for(let i=0;i<n;i++){
+    g+=svgTag(70,y(i)+6,String(i+1),'ink','middle')+svgTag(538,y(i)+6,String(i+1),'ink','middle')
+    for(let j=0;j<n;j++)if(example(i,j))g+=svgArrow(100,y(i),505,y(j),'red',3)
+   }
+  }else g+=svgTag(310,125,'No countermodel at this size','ink','middle')
+  $('#lfMap').innerHTML=g
+  const links=[]
+  if(example)for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(example(i,j))links.push((i+1)+' → '+(j+1))
+  $('#lfCount').textContent=eligible+(eligible===1?' eligible map, ':' eligible maps, ')+success+' with a common recipient, '+(eligible-success)+' countermodels.'+(example?' One failure has links '+links.join(', ')+'.':'')
+ }
+ bank('#lfSize',['One station','Two stations','Three stations'],i=>{n=i+1;census()},1)
+ bank('#lfRule',['Allow self links','Require self links','Forbid self links'],i=>{constraint=i;census()})
+ let repeat=false, initial=3
+ function trace(){
+  let a=initial,b=0,pc='A',g=''
+  const log=[]
+  for(;;){
+   const state=pc+'('+a+', '+b+')'
+   const seen=log.includes(state)
+   log.push(state)
+   if(seen||pc==='H')break
+   if(pc==='A'){
+    if(a===0)pc=repeat?'A':'H'
+    else{a--;pc='B'}
+   }else{b++;pc='A'}
+  }
+  log.forEach((state,i)=>{
+   const x=60+(i%5)*125,y=55+65*Math.floor(i/5)
+   g+=svgTag(x,y-21,'Step '+i,'muted','middle')+svgTag(x,y,state,i===log.length-1?'red':'ink','middle')
+  })
+  $('#lfTrace').innerHTML=g
+  $('#lfResult').textContent=(log.length-1)+(log.length===2?' transition. ':' transitions. ')+(repeat?'Repeated configuration. The run loops.':'H reached. The run stops.')+' '+log.join(' → ')
+ }
+ bank('#lfZero',['Halt on zero','Return to A'],i=>{repeat=!!i;trace()})
+ sliders('#lfStart',[['Initial first counter',0,6,1,3]],v=>{initial=v;trace()})
+})();
+
 ;(function(){
 const ids=['a','b','c'],pairs=ids.flatMap(a=>ids.map(b=>'H('+a+','+b+')'))
 let facts=[],omit=-1

@@ -143,7 +143,6 @@ iterate
 joining
 kamchatka
 kite
-knowing
 labubu
 lagrangian
 langlands
@@ -153,7 +152,6 @@ learntoki
 legalresearch
 liegroups
 light
-logic
 logisticmap
 logo
 machines
@@ -207,7 +205,6 @@ power
 powers
 probability
 prompt
-proofs
 propaganda
 provecrime
 publish
@@ -247,7 +244,6 @@ scattering
 sellland
 selmer
 semantics
-sets
 setun
 shannon
 shapes

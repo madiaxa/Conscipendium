@@ -1,0 +1,15 @@
+subject: Assess what observations warrant about knowledge, scientific explanations, causal effects and choices under uncertainty.
+kind: lesson
+words: 14000
+foundations: knowledge, regress, luck
+mechanism: arguments, patterns, update
+worked: records, repeatedreadings, precision
+limits: limits, bounds
+evidence: trials, selection, change
+applications: cause, design, decision
+mistakes: missing, minds, measurement
+advanced: rivalsfirst, realism, chance
+transfer: verdict, transfer-review
+primary: hume, get, lind, ecl, open
+compared: Hume, Enquiry Concerning Human Understanding; National Academies, Reproducibility and Replicability in Science; OpenIntro Statistics; Stanford Encyclopedia of Philosophy, The Analysis of Knowledge
+left out: The formal calculus of causal graphs and interval procedures for clustered trials need additional probability theory. The examples identify these design limits without estimating an actual school policy effect.

@@ -1,4 +1,5 @@
 # sets|Sets and functions|collections|Sort elements and subsets again|Count the surjections between two finite sets > discrete#inclusion
+A map sends a and b to 1|2|apply|1=A singleton is assumed to grow regardless of its fiber.
 Let A = {1, 2, {3}}.|1|recall|1=An element of an element is taken for an element.
 How many subsets does a set|1|calculate|1=6² is computed in place of 2⁶.
 What is P(∅), the power set|1|recall|1=The power set of the empty set is believed to be empty.
@@ -12,6 +13,7 @@ From a set with 3 elements|2|calculate|Base and exponent change places, which gi
 Prove that A ∩ (B ∪|2|explain|Only one of the two inclusions is proved.
 The table is supposed to show|1|interpret|A value that occurs only once is changed, which leaves the double 2.
 # relations|Relations, quotients and orders|relations|Test a relation for its three properties again|Construct the rational numbers as classes of pairs > rings#localization
+Direct trips are A to B and B|2|interpret|1=Joining directed trips is confused with reversing them.
 Which relation on the set of|1|apply|2=A relation that is symmetric but not transitive is chosen.
 How many equivalence relations are there|2|calculate|1=Only the partitions into two parts are counted.|Count the ways to divide three elements into groups.
 Let [x] be the class of|2|explain|1=It is not checked that 4 does not divide 6.
@@ -25,6 +27,7 @@ On the integers let x ~|2|calculate|The five remainders are believed to form fiv
 In the divisors of 12 ordered|2|interpret|All six divisors are believed to form one chain.
 The relation on {1, 2, 3}|2|design|Pairs with 3 are added, although 3 may form a class of its own.
 # infinity|Countable and uncountable sets|diagonal|Change the diagonal of a list again|Compare the size of ℝ with that of all functions from ℝ to ℝ
+On two copies of the natural numbers both|2|calculate|1=The forward map is used on both classes.
 Which of these sets is uncountable?|2|recall|2=Every set of infinite objects is believed to be uncountable.
 In Cantor’s diagonal argument, why is|1|explain|1=The new sequence is believed to be longer.
 What does the Schröder–Bernstein theorem conclude|2|recall|1=Equal size is confused with equality.
@@ -35,6 +38,7 @@ Pairs (m, n) of natural numbers|2|calculate|The count is stopped at the beginnin
 Let A = {1, 2, 3}|1|calculate|The elements that do belong to their image are collected.
 Prove that the union of two|2|explain|The second set is placed after the whole first one, so its elements never get a finite position.
 # foundations|Axioms and paradoxes|paradox|Ask Russell’s question about the set of all sets again|Find where a familiar proof uses the axiom of choice
+Why does the union of a chain of|2|explain|1=Finiteness is mistaken for agreement on shared inputs.
 How does ZFC set theory avoid|2|explain|1=The paradox is blamed on sets as elements.
 Suppose a set R holds exactly|2|explain|One of the two cases is believed to be free of contradiction.
 For which tasks is the axiom|3|judge|Every infinite family is believed to need the axiom, even if a rule names the elements.

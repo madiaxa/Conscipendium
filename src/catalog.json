@@ -1645,9 +1645,9 @@
         "data-science"
       ],
       "created": "2026-12-17",
-      "updated": "2026-12-23T18:00:09Z",
-      "description": "Update a belief, edit a causal diagram and replicate a lamp trial. Decide what evidence would distinguish rival explanations.",
-      "aliases": "epistemology rationalism empiricism philosophy of science logic Bayesian induction abduction experimental design replication paradigm shifts falsifiability causal inference",
+      "updated": "2026-12-30T18:46:55Z",
+      "description": "Audit a library study from the first loan record to a spending decision. Compare explanations, update probabilities and test how missing outcomes change the result.",
+      "aliases": "epistemology rationalism empiricism philosophy of science logic Bayesian induction abduction experimental design replication paradigm shifts falsifiability causal inference epistemic luck Gettier missing data measurement publication bias replicability uncertainty counterfactual",
       "related": [
         "proofs",
         "datasci",
@@ -1667,7 +1667,51 @@
         "propaganda",
         "ethics"
       ],
-      "previousUpdated": "2026-12-17"
+      "previousUpdated": "2026-12-17",
+      "chapters": [
+        [
+          "knowledge",
+          "Trace the evidence",
+          "Distinguish a true report from a dependable method.",
+          "Two reports agree but share one spreadsheet. What has the agreement checked?",
+          "It may check copying errors after the spreadsheet was made. The original record could still contain a shared error."
+        ],
+        [
+          "arguments",
+          "Test an explanation",
+          "Distinguish valid deduction from evidence that shifts a belief.",
+          "Why might a second warning reduce the probability of a fault?",
+          "Among switches that already warned, another warning may be more likely for good switches with a shared sensor problem."
+        ],
+        [
+          "cause",
+          "Design the comparison",
+          "Separate missing potential outcomes from sampling error.",
+          "Where does random assignment help, and where can that protection be lost?",
+          "It creates comparable groups in expectation at assignment. Comparing only students who chose to return can select different groups afterward."
+        ],
+        [
+          "trials",
+          "Read a reported result",
+          "Check a control, a measurement and a selected headline.",
+          "How can an unchanged effect move below the significance threshold?",
+          "A larger standard error makes the same estimate less unusual under a no-effect model. Compare estimates and uncertainties directly."
+        ],
+        [
+          "trust",
+          "Decide under uncertainty",
+          "Write a recommendation with conditions for revising it.",
+          "Could a reliable lamp trial settle whether to fund longer hours instead?",
+          "Only if we also have relevant evidence about the alternative, costs and what the library values. A comparison against usual service leaves the other option open."
+        ],
+        [
+          "verdict",
+          "Audit a museum study",
+          "Transfer the reasoning to a different sample and different outcome.",
+          "If survey completion depends on the outcome, what should be checked first?",
+          "Find who was eligible but absent, how inclusion was decided and whether a different route to those people changes the comparison."
+        ]
+      ]
     },
     {
       "id": "compiler",
@@ -2458,8 +2502,8 @@
         "computer-science",
         "philosophy"
       ],
-      "aliases": "logic hilbert entscheidungsproblem gödel goedel incompleteness completeness first order proof systems formal systems decidability",
-      "description": "Write first-order proofs, build a complete theory of order and locate the limits of mechanical reasoning.",
+      "aliases": "logic hilbert entscheidungsproblem gödel goedel incompleteness completeness first order proof systems formal systems decidability tableau soundness compactness natural deduction modal logic unification cut elimination self reference",
+      "description": "Test a radio network with countermodels and deductions. Construct complete theories, encode a machine and find the limits of proof search.",
       "related": [
         "proofs",
         "semantics",
@@ -2473,8 +2517,53 @@
         "sets"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-23T07:26:31Z",
-      "previousUpdated": "2026-12-17"
+      "updated": "2026-12-30T18:46:55Z",
+      "previousUpdated": "2026-12-17",
+      "chapters": [
+        [
+          "problem",
+          "Specify a world",
+          "Translate the watch rule and enumerate its countermodels.",
+          "One caller reaches every post. Does that supply one recipient for all callers?",
+          "No. A row of links from one caller says nothing about the other rows. The director needs a full column."
+        ],
+        [
+          "deduction",
+          "Issue a certificate",
+          "Track local names and refute inconsistent clauses.",
+          "Which part of the radio argument would fail if a new caller could choose a different staffed recipient?",
+          "Without uniqueness there is no equality allowing replacement of the new recipient by the previously selected one."
+        ],
+        [
+          "completeness",
+          "Build and compare theories",
+          "Explain a term model and eliminate a quantified variable.",
+          "Why can a consistent list of infinitely many premises have only infinite models?",
+          "Require at least n objects for each natural n. Every finite sublist can be satisfied, yet no fixed finite size meets every demand."
+        ],
+        [
+          "decision",
+          "Locate the obstruction",
+          "Translate machine behavior into logical validity.",
+          "What can you conclude after checking a million proofs without finding the target?",
+          "Only that those candidates failed. Completeness promises some finite proof of a valid sentence, without a general computable cutoff for giving up."
+        ],
+        [
+          "alternatives",
+          "Choose a framework",
+          "Identify how the meaning of a connective changes a verdict.",
+          "When does checking all next states include a check of the present state?",
+          "When the present state has an arrow to itself. The universal condition alone gives no such guarantee."
+        ]
+      ],
+      "requires": [
+        "proofs",
+        "sets"
+      ],
+      "review": [
+        "proofs#meaning",
+        "sets#relations"
+      ]
     },
     {
       "id": "language",
@@ -2845,7 +2934,7 @@
         "philosophy"
       ],
       "key": "proofs",
-      "aliases": "proof logic peano arithmetic modus ponens axioms induction deduction counterexample converse implication contrapositive proof induction theorem successor axioms truth table Lean 4 formalization formalisation dependent type theory tactics kernel proof assistant witness recursion Lean theorem prover",
+      "aliases": "proof logic peano arithmetic modus ponens axioms induction deduction counterexample converse implication contrapositive proof induction theorem successor axioms truth table Lean 4 formalization formalisation dependent type theory tactics kernel proof assistant witness recursion Lean theorem prover loop invariant variant induction hypothesis least counterexample proof obligations specification",
       "related": [
         "vectors",
         "calculus",
@@ -2863,12 +2952,63 @@
         "realanalysis",
         "discrete"
       ],
-      "description": "Prove that groups of four can be split into pairs. Write the argument in Lean 4, use induction to verify a program and test whether a theorem says enough.",
+      "description": "Audit a warehouse promise from the first premise to the Lean proof. Design an invariant, prove termination and check whether the theorem protects the shipment.",
       "created": "2026-12-13",
-      "updated": "2026-12-24T08:08:22Z",
+      "updated": "2026-12-30T18:46:55Z",
       "previousUpdated": "2026-12-17",
       "requires": [
         "algebra"
+      ],
+      "chapters": [
+        [
+          "language",
+          "Identify the promise",
+          "Separate assumptions, definitions and conclusions.",
+          "Can a true conclusion certify the argument that produced it?",
+          "No. A faulty rule can give a true result by accident. Test whether the inference could preserve true premises and yield a false conclusion."
+        ],
+        [
+          "grammar",
+          "Build a derivation",
+          "Justify each line and audit its dependencies.",
+          "What would one false instance of a proposed axiom schema show?",
+          "It would prevent a calculus using every instance from being sound for that interpretation."
+        ],
+        [
+          "equality",
+          "Choose the right evidence",
+          "Prove arithmetic claims and reason about changing counts.",
+          "What is missing from an invariant that only counts items?",
+          "A swap of one label for another can preserve the count. Prove preservation of each original identity separately."
+        ],
+        [
+          "strategy",
+          "Find a plan of proof",
+          "Strengthen an induction or isolate an impossible case.",
+          "Why are four starting orders useful for cartons of four and seven?",
+          "Adding four stays within one remainder class. Four consecutive orders give a start in every class."
+        ],
+        [
+          "leanstart",
+          "Read proof terms",
+          "Match a proof state to a mathematical obligation.",
+          "Why might a correct witness still leave a goal on screen?",
+          "The proposed value has been supplied, but the required property of that value must still be proved."
+        ],
+        [
+          "leanlists",
+          "Verify a specification",
+          "Diagnose a weak theorem before repairing its proof.",
+          "What separates a proof of correct length from a proof of correct output?",
+          "Permuting or replacing entries can leave the length unchanged. State an additional condition on the contents and their order."
+        ],
+        [
+          "practice",
+          "Defend a new claim",
+          "Write and check both directions of a proposed guarantee.",
+          "Why induct on the last summand in the associativity problem?",
+          "Addition unfolds on its right input. Removing the last successor exposes the smaller equality needed by the induction hypothesis."
+        ]
       ]
     },
     {
@@ -3775,8 +3915,8 @@
         "mathematics",
         "philosophy"
       ],
-      "description": "Send guests to hotel rooms, build new objects by forgetting a difference and prove that some infinite collections are larger than others.",
-      "aliases": "set theory element subset union intersection power set Cartesian product injective surjective bijection one-to-one onto composition inverse equivalence relation equivalence class partition quotient set well-defined cardinality countable uncountable Cantor diagonal argument Hilbert hotel Schröder-Bernstein partial order well-order Zorn’s lemma axiom of choice Russell paradox ZFC continuum hypothesis",
+      "description": "Trace a library inventory through sets, maps and equivalence classes. Build a bijection between a square and a side and find the limits of ordinary length.",
+      "aliases": "set theory element subset union intersection power set Cartesian product injective surjective bijection one-to-one onto composition inverse equivalence relation equivalence class partition quotient set well-defined cardinality countable uncountable Cantor diagonal argument Hilbert hotel Schröder-Bernstein partial order well-order Zorn’s lemma axiom of choice Russell paradox ZFC continuum hypothesis fibers preimages closure Schroeder Bernstein powersets diagonalization choice measurable",
       "related": [
         "proofs",
         "logic",
@@ -3791,11 +3931,48 @@
         "discretemath"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:47:36Z",
+      "updated": "2026-12-30T18:46:55Z",
       "firstStamp": "2026-12-25T22:11:54Z",
       "requires": [
         "algebra",
         "proofs"
+      ],
+      "chapters": [
+        [
+          "collections",
+          "Read an inventory",
+          "Represent selections and prove claims about membership.",
+          "Every report flags some sheet. Must there be one sheet flagged in every report?",
+          "No. Two reports flagging different single sheets suffice. The index may determine which sheet supplies the evidence."
+        ],
+        [
+          "functions",
+          "Recover a selection",
+          "Tell which information an image loses.",
+          "Which sets survive a forward and backward trip through a function?",
+          "Exactly the unions of whole fibers. Selecting one input brings every input with the same value back with it."
+        ],
+        [
+          "relations",
+          "Group equivalent objects",
+          "Prove a rule is independent of the representative.",
+          "Two routes end at different rooms of one mutually reachable class. Can you continue from either room?",
+          "Yes, if arbitrary finite travel is allowed. Travel inside the class first. A fixed limit on steps could change the answer."
+        ],
+        [
+          "allocations",
+          "Match finite and infinite sets",
+          "Count labelings and build a matching from two injections.",
+          "A number encoding a point misses a location on the segment. Has equality of sizes failed?",
+          "Only this particular encoding fails to be onto. An injection in the other direction lets the matching theorem finish the proof."
+        ],
+        [
+          "choice",
+          "Justify a selection",
+          "Identify where choice enters and test an assignment of length.",
+          "Why does the union of a chain of partial selections preserve earlier choices?",
+          "Any two pairs in the union occur together in the larger of two comparable graphs. A single graph never assigns conflicting values."
+        ]
       ]
     },
     {
@@ -7209,6 +7386,45 @@
     }
   ],
   "tutorials": [
+    {
+      "id": "reed",
+      "reviewStatus": "preprint",
+      "key": "reed",
+      "name": "Make an Operating System in Rust",
+      "url": "make-an-operating-system-in-rust.html",
+      "topic": "Bare-metal systems",
+      "cats": [
+        "computer-science",
+        "engineering"
+      ],
+      "description": "Build Reed, an x86-64 kernel with a serial shell, scheduled jobs and a file store. Boot it in QEMU and test the whole machine from Python.",
+      "aliases": "rust os kernel operating system rustc bare metal no_std x86-64 multiboot uart com1 qemu memory paging scheduler shell ram filesystem",
+      "related": [
+        "os",
+        "advrust",
+        "rust",
+        "compiler",
+        "cpu"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30T18:44:46Z",
+      "time": "12 to 18 hours",
+      "needs": [
+        "A Unix-like host with a terminal and text editor",
+        "rustup, Python 3 and QEMU for x86-64",
+        "Rust functions, enums, borrowing and slices"
+      ],
+      "result": "A bootable Multiboot image, a working command shell and repeatable tests for its services and boot sequence.",
+      "requires": [
+        "rust"
+      ],
+      "review": [
+        "os#power",
+        "advrust#unsafe",
+        "os#turns"
+      ],
+      "firstStamp": "2026-12-30T18:44:46Z"
+    },
     {
       "id": "paperstack",
       "reviewStatus": "preprint",
@@ -17480,6 +17696,15 @@
           "leads": [
             "dynamics",
             "fractal"
+          ]
+        },
+        {
+          "id": "a-kernel-in-rust",
+          "name": "A kernel in Rust",
+          "why": "Bring up a virtual PC and test the services of a bare-metal Rust kernel.",
+          "after": "advrust",
+          "pages": [
+            "reed"
           ]
         }
       ]

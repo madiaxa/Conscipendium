@@ -1,0 +1,15 @@
+subject: Construct proofs from stated rules, diagnose invalid arguments and translate specifications into Lean declarations.
+kind: lesson
+words: 14000
+foundations: language, starting, obligations
+mechanism: grammar, schemas, builder
+worked: arithmetic, induction, lemma
+limits: limits, kernel
+evidence: meaning, contradiction, prime
+applications: invariant, leanlists, proofspec
+mistakes: dependencies, packages, audit
+advanced: strengthen, generalize, leanlaws
+transfer: practice, transfer-review
+primary: euclid, natural, lt
+compared: Richard Hammack, Book of Proof; Theorem Proving in Lean 4; Software Foundations, Logical Foundations
+left out: Metatheorems on completeness and incompleteness are developed separately in Logical Frameworks. This lesson uses Lean as a proof language and leaves implementation of the kernel to a systems course.

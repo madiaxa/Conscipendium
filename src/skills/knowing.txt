@@ -1,4 +1,5 @@
 # knowledge|Knowledge and reasons|knowledge|Ask again whether a true belief was lucky|Judge how a source has worked before > knowing#trust
+A register gives two loans to a passing|2|interpret|1=Loan records are counted in place of people.
 In Russell’s example, a person reads|2|interpret|1=The stopped clock is believed to be always wrong.
 A library compares its borrowers’ exam|2|interpret|3=A statement that is true by its wording is believed to need the records.
 A clock stopped exactly twelve hours|1|apply|1=Luck is believed to make the belief false.
@@ -62,6 +63,7 @@ You test 1,000 machines, and 10|2|interpret|A false alarm rate of 10% is believe
 Of 1,000 parts, 1% are faulty.|2|calculate|A test that is right 90% of the time is believed to be right in 90% of its reports.
 The odds of a fault are|3|calculate|The two ratios are added, which gives 8 to 9.
 # cause|Causes and associations|cause|Draw the arrows between the variables again|Adjust for a common cause > datasci#correlation
+Of 100 users 80 pass and of 100|2|calculate|1=The observed group gap is substituted for the two full population outcomes.
 Using a study lamp and passing|3|interpret|1=Selecting people is believed to be the same as assigning them.
 A reading lamp changes reading time,|3|explain|2=Holding a variable fixed is believed to be always an improvement.
 Passing rates are 80% with a|1|calculate|1=Percentage points are confused with percent.
@@ -74,6 +76,7 @@ Ice cream sales and swimming accidents|1|interpret|One of the two effects is tak
 Regular and irregular students chose for|2|calculate|The difference between the totals is believed to be the effect of the lamp.
 Match each role with its example.|2|recall|Every third variable is believed to be a confounder.
 # design|Designing a study|design|Plan who gets what by chance again|Work out how large a sample must be > datasci#experiments
+Two groups each have 100 students. A has|2|calculate|1=Missing results are set to failures in both groups without justification.
 In the usage of the U.S.|2|recall|1=Running the same calculation again is believed to be a replication.
 What does random assignment do?|2|explain|1=Assignment by chance is believed to make groups exactly equal.
 The sample grows ten times. What|2|calculate|1=The error is believed to shrink in step with the sample.
@@ -86,6 +89,7 @@ With 25 students a pass rate|2|calculate|Twice the sample is believed to give ha
 By lot, 100 students are offered|1|calculate|Only the students who used the lamp are believed to count.
 A school wants to know whether|3|design|One school before and after the change is believed to be a sufficient comparison.
 # chance|Chance findings|chance|Count true and false discoveries again|Work with many tests at once > datasci#tests
+Two independent trials estimate the same gain. Only|2|judge|1=Different significance decisions are read as opposite effects.
 A laboratory tests 10 useless treatments,|2|calculate|The chance of a false success is believed to stay at 5%.
 A field tests 1,000 ideas, of|2|calculate|Five percent of the published results are believed to be false.
 A field’s tests confirm 45% of|3|interpret|Half of the tested ideas are believed to be false as soon as half of the results are.

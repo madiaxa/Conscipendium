@@ -1,0 +1,15 @@
+subject: Compare collections by explicit functions and determine which information survives a quotient or a change of size.
+kind: lesson
+words: 14000
+foundations: collections, inventory, indexes
+mechanism: functions, fibers, inverses
+worked: routes, allocations, schedule
+limits: diagonal, paradox
+evidence: matching, expansions
+applications: bounds, quotients
+mistakes: fibers, descent
+advanced: partial, stages
+transfer: transfer
+primary: sb, pairs, finite, cohen2
+compared: William Weiss, An Introduction to Set Theory; John Hunter, An Introduction to Real Analysis; Avigad et al., Logic and Proof
+left out: Forcing, transfinite arithmetic and the construction of Lebesgue measure require separate courses beyond the comparison and representation problems here.

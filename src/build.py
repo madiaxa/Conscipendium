@@ -42,6 +42,17 @@ def render_lesson(p):
  article=False
  source=edition.glossary_article(p) if p['kind']=='term' else read(p['id']+'.txt')
  # Display the exact implementation exercised by the Rust studies, in order.
+ if p['id'] == 'reed':
+  # Copy buttons serve the same files used by the kernel tests.
+  def reed_listing(match):
+   filename, first, last, caption = match.groups()
+   lines = read('reed/' + filename).splitlines()
+   stop = len(lines) if last == 'end' else int(last)
+   assert 1 <= int(first) <= stop <= len(lines), filename
+   code = '\n'.join(lines[int(first)-1:stop])
+   return f'```file|{caption}\n{code}\n```'
+  source = re.sub(r'^@@reed ([\w.]+) (\d+) (end|\d+) (.+)@@$', reed_listing, source, flags=re.M)
+  assert '@@reed' not in source
  if p['id']=='ruststream':
   parts=read('papers/optnet_stream.rs').split('// part: ')[1:]
   tags=re.findall(r'^@@rust(\d+)@@$',source,re.M)

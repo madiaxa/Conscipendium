@@ -1,3 +1,29 @@
+;(() => {
+ const sheets=['a','b','c','d'], messages=['M','N','P'], carried=[0,0,1,2]
+ const members=mask=>sheets.filter((_,i)=>mask & (1<<i))
+ const label=items=>items.length?'{'+items.join(', ')+'}':'∅'
+ bank('#stPick',Array.from({length:16},(_,m)=>label(members(m))),mask=>{
+  const chosen=members(mask)
+  const found=new Set(carried.filter((_,i)=>chosen.includes(sheets[i])))
+  const back=sheets.filter((_,i)=>found.has(carried[i]))
+  let g=''
+  const y=i=>65+i*48, mid=i=>89+i*48
+  carried.forEach((m,i)=>{
+   if(chosen.includes(sheets[i]))g+=svgArrow(110,y(i),277,mid(m),'red',3)
+   if(found.has(m))g+=svgArrow(343,mid(m),510,y(i),'ink',2)
+  })
+  ;[chosen,messages.filter((_,i)=>found.has(i)),back].forEach((items,i)=>{
+   const x=[72,310,548][i]
+   g+=svgTag(x,25,['Sheets','Messages','Returned'][i],'muted','middle')
+   ;(i===1?messages:sheets).forEach((item,j)=>{
+    g+=svgTag(x,(i===1?mid:y)(j)+6,items.includes(item)?item:'–','ink','middle')
+   })
+  })
+  $('#stTrip').innerHTML=g
+  $('#stBack').textContent=label(chosen)+' reaches '+label(messages.filter((_,i)=>found.has(i)))+' and returns '+label(back)+'. '+(chosen.length===back.length?'Exact recovery.':'The search adds '+back.find(x=>!chosen.includes(x))+'.')
+ },5)
+})();
+
 ;(function(){
 // Guests and rooms
 let many=3

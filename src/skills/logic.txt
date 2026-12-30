@@ -1,4 +1,5 @@
 # language|Languages, structures and models|syntax|Change the small model again|Write axioms that force an infinite model > logic#dense
+Two callers each reach at least one of|2|calculate|1=All eligible maps are counted as failures.
 What turns P(x) into a sentence|1|recall|2=A negation is believed to bind a variable.
 What is the arity of the|1|recall|1=The number of symbols is counted and not the number of places.
 What does a signature list?|1|recall|1=The language is confused with a theory in it.
@@ -8,6 +9,7 @@ The domain is {1, 2, 3}|2|interpret|∀x∃y is judged by the infinite set of al
 In ∀x (P(x, y) → ∃y|2|interpret|Both occurrences of y are believed to be bound by the same quantifier.
 A language has one binary relation|2|calculate|Unordered pairs are counted, although R(a, b) and R(b, a) are separate facts.
 # deduction|Deduction and completeness|deduction|Go through the first-order proof on paper again|Prove a sentence with two alternating quantifiers
+Which proposed substitution fails the occurs check for|2|judge|1=Any function application is thought to create a cycle.
 What does semantic completeness of first-order|1|recall|2=Completeness of the proof system is confused with completeness of a theory.
 A valid derivation from true premises|1|recall|1=Soundness is confused with the existence of a procedure.
 “Everyone here speaks French” and “Ada|1|apply|1=A step about “some” is used for a claim about “every.”
@@ -19,12 +21,14 @@ A theory has arbitrarily large finite|3|explain|One model for each n is believed
 Resolution combines the clauses ¬P(x) ∨|2|apply|The variable is kept in the result, which would claim Q for every object.
 Can the two terms be made|3|apply|x and f(x) are believed to be equal after a substitution, as if a fixed point were allowed.
 # theories|Complete and incomplete theories|dense|Compare two theories by their models again|Find a complete theory with models of very different size
+A first order theory with equality requires at|2|interpret|1=Finite satisfiability is confused with having a finite model for the whole theory.
 Which numbers have another one between|1|recall|1=The gaps between neighboring integers are overlooked.
 Match each meaning of “complete” or|2|recall|Gödel’s completeness and incompleteness theorems are believed to contradict each other.
 A theory says only that there|2|calculate|The two ways to color one of the objects are counted as different, which gives 4.
 The theory of dense linear orders|3|judge|Agreement on all first-order sentences is taken for isomorphism.
 By Cantor’s theorem any two countable|2|recall|The orders are only believed to have the same number of elements.
 # computation|Decision problems and the lambda calculus|decision|Follow the search for a proof again|Reduce the halting problem to a question about programs > pnp#machines
+Why can a machine encoding tolerate extra transitions|2|explain|1=Successor is assumed to have its intended interpretation in every structure.
 What would a general decision procedure|2|explain|1=A search that succeeds on valid inputs is taken for a decision procedure.
 A search lists all valid proofs|2|judge|1=An unsuccessful search is taken for a refutation.
 What did the Entscheidungsproblem ask for?|1|recall|3=A question about a method is confused with a search for axioms.

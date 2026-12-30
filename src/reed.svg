@@ -1,0 +1,5 @@
+<rect x="50" y="28" width="300" height="169" rx="12" stroke="var(--ink)" fill="var(--paper)" stroke-width="3"/>
+<path d="M50 57H350M69 42h7m8 0h7m8 0h7" stroke="var(--muted)" stroke-width="4"/>
+<g fill="var(--ink)" font-family="monospace" font-size="18"><text x="74" y="87">Reed ready</text><text x="74" y="119">&gt; jobs</text><text x="74" y="149">2 1 3</text></g>
+<path d="M230 87h60m-60 29h30m-30 29h90" stroke="var(--neg)" stroke-width="12"/>
+<path d="M75 168l9 7-9 7m19 0h12" fill="none" stroke="var(--red)" stroke-width="3"/>

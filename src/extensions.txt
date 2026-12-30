@@ -38,3 +38,4 @@ ruststream|Disable one optional component and keep the training budget fixed.|Co
 investing|Stress-test a fictional savings schedule with a year of missed deposits.|Keep the return assumption fixed and reconcile the change in contributions separately from growth.
 californiabar|Construct two fictional timelines for completing the steps.|Link each dependency to the relevant official source and mark every date that still needs confirmation.
 ridge|Add a best time that survives R until the window closes.|Finish twice, first quickly and then slowly. The shorter time must remain visible.
+reed|Implement a job that copies an ASCII note to an uppercase destination one byte per turn. Specify what happens if a second command changes a file during the job.|Test an empty note, a full directory, a source edit after launch and a mixed-case body. The shell must still accept input while the copy advances.

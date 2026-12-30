@@ -1,0 +1,15 @@
+subject: Determine when truth in models, formal derivability and a terminating decision method agree for a specified language.
+kind: lesson
+words: 14000
+foundations: contract, syntax, assignment
+mechanism: deduction, proofwatch, calculi
+worked: census, branch, unify
+limits: machine, internal, decision
+evidence: completeness, extension, compact
+applications: finite, dense, eliminate
+mistakes: strategies, incomplete
+advanced: alternatives, incompleteness
+transfer: transfer-review
+primary: turing, counter, wgodel, henkin
+compared: Open Logic Text; forall x Calgary; Weiss and D'Mello, Fundamentals of Model Theory
+left out: A complete proof of machine universality and the representability of recursive functions in arithmetic each require a separate development. Their use is identified in the reductions.

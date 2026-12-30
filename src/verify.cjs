@@ -417,6 +417,10 @@ assert(results('collateral').includes('capitalism.html'))
 
 run('axioms-and-proofs',`
 const adjust=(name,n)=>{$(name).value=n;$(name).oninput()}
+for(const [b,p,answer] of [[84,40,'4 left over'],[84,42,'2 extra places'],[80,40,'accepted'],[0,0,'accepted'],[79,39,'rejected']]){
+ adjust('#apBeltParam0',b);adjust('#apBeltParam1',p)
+ assert($('#apBeltResult').textContent.includes(answer))
+}
 for(let n=0;n<=16;n++){
  adjust('#bagSizeParam0',n)
  assert.equal(($('#bagView').innerHTML.match(/r="10"/g)||[]).length,2*n)
@@ -566,6 +570,16 @@ for(const g of groups){
  assert(Math.abs(sites.reduce((s,_,i)=>s+area(cell(sites,i)),0)-2400*2200)<1)}
 `)
 run('logical-frameworks',`
+assert($('#lfCount').textContent.includes('9 eligible maps, 7 with a common recipient, 2 countermodels'))
+$$('#lfSize button')[2].onclick()
+assert($('#lfCount').textContent.includes('343 eligible maps, 169 with a common recipient, 174 countermodels'))
+$$('#lfRule button')[2].onclick()
+assert($('#lfCount').textContent.includes('27 countermodels'))
+assert($('#lfResult').textContent.includes('7 transitions. H reached'))
+$$('#lfZero button')[1].onclick()
+assert($('#lfResult').textContent.includes('Repeated configuration'))
+$('#lfStartParam0').value=0;$('#lfStartParam0').oninput()
+assert($('#lfResult').textContent.includes('1 transition.'))
 assert($('#orderOut').textContent)
 const previousTerm=$('#lambdaState').textContent
 $('#lambdaStep').onclick();assert.notEqual($('#lambdaState').textContent,previousTerm)
@@ -1059,6 +1073,9 @@ for(const i of [0,2,3])adjust('photoVarsParam'+i,0)
 reports('photoRead','undefined');endpoints()
 `)
 run('how-we-know-what-we-know',activityTools+`
+reports('kxDifference','Difference of 0 percentage points')
+adjust('kxMissingParam0',100);adjust('kxMissingParam1',0);reports('kxDifference','Difference of 60 percentage points')
+adjust('kxMissingParam0',0);adjust('kxMissingParam1',100);reports('kxDifference','Difference of -40 percentage points')
 reports('beliefRead','30.769%')
 $('#beliefAgain').onclick();reports('beliefRead','64.000%')
 adjust('beliefVarsParam1',0);adjust('beliefVarsParam2',0);reports('beliefRead','undefined')
@@ -2931,7 +2948,23 @@ endpoints()
 for(const q of ['Yoneda lemma','group cohomology'])assert(results(q).includes('categories-and-homological-algebra.html'),q)
 `)
 // begin sets
+run('make-an-operating-system-in-rust',activityTools+`
+reports('reedMapRead','0x1fffff uses directory entry 0')
+adjust('reedMapParam0',0);reports('reedMapRead','No translation is present')
+adjust('reedTurnsParam0',3);reports('reedTurnRead','1, 0, 2')
+adjust('reedTurnsParam0',9);reports('reedTurnRead','0, 0, 0')
+press('reedTrace',3);reports('reedTraceRead','console')
+endpoints()
+`)
 run('sets-functions-and-relations',activityTools+`
+let exactTrips=0
+for(let mask=0;mask<16;mask++){
+ press('stPick',mask)
+ const exact=$('#stBack').textContent.includes('Exact recovery.')
+ assert.equal(exact,!!(mask&1)===!!(mask&2))
+ if(exact)exactTrips++
+}
+assert.equal(exactTrips,8)
 reports('stRoomsRead','Neither injective');press('stRoom1',2);reports('stRoomsRead','Bijective');press('stMany',0);reports('stRoomsRead','Injective and not surjective');press('stMany',2);press('stRoom3',0);reports('stRoomsRead','Surjective and not injective')
 reports('stWellRead','Not a function');adjust('stWellParam1',4);reports('stWellRead','Well-defined')
 adjust('stWalkParam0',8);reports('stWalkRead','Number 8 in the list is 3/2')

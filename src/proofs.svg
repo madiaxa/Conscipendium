@@ -1,1 +1,9 @@
-<text x="122" y="54" font-family="Georgia,serif" text-anchor="middle" fill="var(--ink)" font-size="24">P → Q</text><text x="239" y="54" font-family="Georgia,serif" text-anchor="middle" fill="var(--ink)" font-size="24">P</text><path d="M72 68H267" stroke="var(--neg)" stroke-width="2" /><text x="168" y="103" font-family="Georgia,serif" text-anchor="middle" fill="var(--red)" font-size="28">Q</text><text x="293" y="103" font-family="Georgia,serif" text-anchor="middle" fill="var(--ink)" font-size="24">Q → R</text><path d="M127 121H350" stroke="var(--neg)" stroke-width="2" /><text x="239" y="167" font-family="Georgia,serif" text-anchor="middle" fill="var(--red)" font-size="35">R</text><path d="M216 181H262" stroke="var(--red)" stroke-width="2" />
+<g stroke="var(--ink)" stroke-width="3"><rect x="145" y="20" width="110" height="70" rx="15" fill="var(--node)"/><rect x="42" y="144" width="124" height="60" rx="15"/><rect x="234" y="144" width="124" height="60" rx="15"/><path d="M200 90V115H104V135M200 115H296V135M95 126L104 135L113 126M287 126L296 135L305 126"/></g>
+<circle cx="180" cy="40" r="12" stroke="var(--red)" stroke-width="3"/><path d="M176 40h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="220" cy="40" r="12" stroke="var(--red)" stroke-width="3"/><path d="M216 40h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="180" cy="70" r="12" stroke="var(--red)" stroke-width="3"/><path d="M176 70h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="220" cy="70" r="12" stroke="var(--red)" stroke-width="3"/><path d="M216 70h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="80" cy="174" r="17" stroke="var(--red)" stroke-width="3"/><path d="M76 174h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="128" cy="174" r="17" stroke="var(--red)" stroke-width="3"/><path d="M124 174h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="272" cy="174" r="17" stroke="var(--red)" stroke-width="3"/><path d="M268 174h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="320" cy="174" r="17" stroke="var(--red)" stroke-width="3"/><path d="M316 174h1m6 0h1" stroke="var(--ink)" stroke-width="4"/>
