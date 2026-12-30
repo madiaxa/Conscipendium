@@ -1578,31 +1578,275 @@ button.shelfAll{color:var(--red)}
 .references li:target{box-shadow:-3px 0 var(--red)}
 @media print{.backs{display:none}}
 
-/* Releases. Announcements stand in one column, with the date and the standing of each paper above its title. */
-.relNow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.8rem 0 0;font-family:var(--sans)}
-.relNow a{display:block;padding:1.2rem 1.3rem;border-radius:13px;background:var(--tint);color:var(--ink)}
-.relNow a:hover strong{color:var(--red)}
-.relNow small,.relWhen{display:block;font:500 .92rem/1.45 var(--sans);color:var(--muted)}
-.relNow strong{display:block;margin:.3rem 0 .35rem;font:500 1.36rem/1.22 var(--serif)}
-.relNow span{font-size:1rem;line-height:1.5;color:var(--body)}
-.relFilter{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:1.4rem 0 .4rem}
-.relFilter[hidden],.relItem[hidden],.relGroup[hidden]{display:none}
-.relFilter .bank{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
-.relFilter .bank button{min-height:42px;padding:.5rem .95rem;border:1px solid var(--line);border-radius:2rem;font:550 .94rem var(--sans)}
-.relFilter .bank button:hover{border-color:var(--red)}
-.relFilter .bank button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.relFilter [role=status]{color:var(--muted);font:.92rem var(--sans)}
-.relItem{padding:1.15rem 0;border-top:1px solid var(--line)}
-.relItem h4{margin:.2rem 0 .35rem;font:500 1.24rem/1.28 var(--serif);color:var(--ink)}
-.relItem p{margin:0}
-.relItem .proofLink{display:block;margin:.5rem 0;color:var(--muted);font-size:.92rem;line-height:1.55;overflow-wrap:anywhere}
-.relItem .proofLink a{font-weight:600}
-.relItem .relWhen b{color:var(--red);font-weight:600}
-.relItem .relWhen b.open{color:var(--neg)}
-.relItem .relWhen b.no{color:var(--ink)}
-.relVersion{padding:1.6rem 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--header) + 1rem)}
-.relVersion h3{margin:.15rem 0 .7rem}
-.relVersion ul{margin:0}
+/* Releases. A color field like the other main pages, then papers as cards and versions on a time line.
+   build.py puts the opening inside .surface, and directory.css gives the field its colors. */
+.layout:has(main.releases) {
+    display: block;
+    width: 100%;
+}
+main.releases {
+    --side: max(5vw, calc(50vw - 520px));
+    max-width: 1040px;
+}
+@media (min-width: 961px) {
+    .layout:has(main.releases) aside,
+    .releases #reopen {
+        display: none;
+    }
+    .releases .tools {
+        margin-left: auto;
+    }
+}
+/* Young Serif draws small old-style figures, which make 0.0.8 read like letters. */
+main.releases :is(h1, h2, h3, h4, .relNow strong) {
+    font-variant-numeric: lining-nums;
+}
+.releases .surface {
+    margin-bottom: 1.5rem;
+}
+.releases .surface :is(.crumbs, .crumbs a, .tools button, .lead, .timing) {
+    color: var(--cream);
+}
+.releases .surface :is(.crumbs a, .tools button):hover {
+    color: var(--sun);
+}
+.releases .surface .lead {
+    max-width: 34em;
+}
+/* Large text must not break the letters of the reading button onto two lines. */
+.releases .tools button {
+    width: auto;
+    min-width: 30px;
+    white-space: nowrap;
+}
+.releases .surface .timing {
+    font-size: .92rem;
+}
+.relNow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+    margin: 2rem 0 0;
+    font-family: var(--sans);
+}
+.releases .relNow a {
+    display: block;
+    padding: 1.3rem 1.4rem 1.5rem;
+    border: 1px solid #fff3dc66;
+    border-radius: 1.25rem;
+    background: var(--deep);
+    color: var(--cream);
+}
+.releases .relNow a:hover {
+    border-color: var(--sun);
+}
+.relNow small {
+    display: block;
+    font: 600 .92rem/1.45 var(--sans);
+    color: var(--sun);
+}
+.relNow strong {
+    display: block;
+    margin: .5rem 0;
+    font: 400 1.6rem/1.18 var(--serif);
+}
+.relNow span {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.relJump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin-top: 1.5rem;
+}
+.releases .relJump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: .4rem 1rem;
+    border: 1px solid #fff3dc66;
+    border-radius: 2rem;
+    color: var(--cream);
+    font: 600 .94rem var(--sans);
+}
+.releases .relJump a:hover {
+    border-color: var(--sun);
+    color: var(--sun);
+}
+.relFilter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .6rem 1rem;
+    margin: 1.4rem 0 .4rem;
+}
+.relFilter[hidden],
+.relItem[hidden],
+.relGroup[hidden] {
+    display: none;
+}
+.relFilter .bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 0;
+}
+.relFilter .bank button {
+    min-height: 42px;
+    padding: .5rem .95rem;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    font: 550 .94rem var(--sans);
+}
+.relFilter .bank button:hover {
+    border-color: var(--red);
+}
+.relFilter .bank button[aria-pressed=true] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+}
+.relFilter [role=status] {
+    color: var(--muted);
+    font: .92rem var(--sans);
+}
+.relGroup:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+    margin-top: 2.4rem;
+}
+.relGroup > :is(h3, p) {
+    flex-basis: 100%;
+    margin: 0;
+}
+.relItem,
+.relKey li {
+    border: 1px solid var(--line);
+    border-radius: 1.25rem;
+    box-shadow: 0 5px 0 var(--tint);
+}
+.relItem {
+    flex: 1 1 20rem;
+    min-width: 0;
+    padding: 1.2rem 1.3rem;
+}
+.relWhen {
+    display: block;
+    font: 500 .92rem/1.45 var(--sans);
+    color: var(--muted);
+}
+.relItem h4 {
+    margin: .4rem 0 .5rem;
+    font: 400 1.32rem/1.25 var(--serif);
+    color: var(--ink);
+}
+.relItem p {
+    margin: 0;
+}
+.relItem .proofLink {
+    display: block;
+    margin: .6rem 0;
+    color: var(--muted);
+    font-size: .92rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+.relItem .proofLink a {
+    font-weight: 600;
+}
+.relItem .relWhen b {
+    color: var(--red);
+    font-weight: 600;
+}
+.relItem .relWhen b.open {
+    color: var(--neg);
+}
+.relItem .relWhen b.no {
+    color: var(--ink);
+}
+main section > .relKey {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 1.1rem;
+    max-width: none;
+    padding: 0;
+    list-style: none;
+}
+.relKey li {
+    margin: 0;
+    padding: 1rem 1.2rem;
+}
+.relKey strong {
+    display: block;
+}
+.relVersion {
+    position: relative;
+    margin-left: .45rem;
+    padding: 0 0 2.4rem 1.6rem;
+    border-left: 2px solid var(--line);
+    scroll-margin-top: calc(var(--header) + 1rem);
+}
+.relVersion::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: .25rem;
+    width: 10px;
+    height: 10px;
+    border: 3px solid var(--red);
+    border-radius: 50%;
+    background: var(--paper);
+}
+.relVersion h3 {
+    margin: .15rem 0 .8rem;
+    font: 400 1.7rem/1.2 var(--serif);
+}
+.relVersion ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+h2 + .relVersion ul {
+    padding: 1.2rem 1.3rem 1.2rem 2.4rem;
+    border: 1px solid var(--line);
+    border-radius: 1.25rem;
+    box-shadow: 0 5px 0 var(--tint);
+}
+h2 + .relVersion::before {
+    background: var(--red);
+}
+@media (min-width: 961px) {
+    .relVersion {
+        display: grid;
+        grid-template-columns: 11rem minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+        column-gap: 1.5rem;
+        align-content: start;
+    }
+    .relVersion ul {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        max-width: var(--measure);
+    }
+}
+@media (max-width: 700px) {
+    h2 + .relVersion ul {
+        padding: 1rem .8rem 1rem 2rem;
+    }
+}
+@media print {
+    .releases .surface {
+        background: transparent;
+    }
+    .releases .surface :is(h1, .lead, .timing, .relNow a, .relNow small) {
+        color: black;
+    }
+    .releases :is(.bloom, .relJump, .tools) {
+        display: none;
+    }
+}
 
 /* Review status stays legible in every palette and without color. */
 .reviewBadge {

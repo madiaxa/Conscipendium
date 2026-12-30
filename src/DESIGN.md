@@ -994,7 +994,7 @@ The `pages` array of the catalog holds pages that describe the site and do not t
 
 `{{version}}`, `{{versionDay}}`, `{{versionAnchor}}` and `{{versionSummary}}` stand for the values on About and Releases. Never type the current number anywhere else. `hundredth` in `catalog.json` names the hundredth lesson.
 
-**Releases.** `src/releases.txt` holds the announcements, the newest first. It is a quiet page.
+**Releases.** `src/releases.txt` holds the announcements, the newest first. It opens on the color field of the other main pages, with the two newest items and links to its three sections. `releases_header` in `build.py` builds that field. Below it, papers stand as cards and versions on a time line. It has no contents list on a wide screen. The list stays in the menu on a narrow one.
 
 - *A paper or finding.* Copy a `relItem` into the group of its lesson. Give the date, the standing, the title as a link to the file in `src/papers`, and one to three sentences with the result and its limits. `data-standing` is `tested`, `no` or `proof`, and the filter in `releases.js` uses it. Take the standing and the numbers from the Exploration of the lesson, and change both places together. [The status of a finding](STYLE.md#the-status-of-a-finding) explains the labels. Keep the warning above the list.
 - *A version.* Copy a `relVersion` and say what a reader can now do. Leave out files and tests.

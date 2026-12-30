@@ -219,6 +219,8 @@ Two families of pages share this character. Every page belongs to one of them.
 
 Each display page is built on one picture that explains what the page is for. Before you give another page a look of its own, name its picture and what a reader would learn from it. If you cannot, keep the page quiet.
 
+The library lists, Tests, the Laboratory, Projects and Releases stand between the two. They open on a color field with the petals of the logo and a display heading, then continue as quiet pages. Releases shows its two newest items on the field, then sets papers in cards and versions on a time line.
+
 Do not carry the style of one family into the other. A lesson with a poster on top would compete with its own subject.
 
 ## Words
@@ -639,7 +641,7 @@ Color never carries meaning alone. Add a label, a pattern, a symbol or a differe
 - Each page has one h1. A section heading is an h2 and a heading inside a section is an h3. Do not skip a level to get a smaller size.
 - Use `font-variant-numeric: tabular-nums` for numbers that change or stand in a column.
 - Leave space around a thing to show that it is separate. Use a border only when space is not enough. Put more space above a heading than below it, so that it belongs to what follows.
-- Headings on the display pages use Young Serif, a free font stored in `src/fonts` with its license. It gives way when a reader chooses another typeface. Keep it to these pages. Do not add another font without a reason that a reader would notice.
+- Headings on the display pages use Young Serif, a free font stored in `src/fonts` with its license. It gives way when a reader chooses another typeface. Keep it to these pages and the ones that open on a color field. Do not add another font without a reason that a reader would notice.
 
 ## Layout
 
@@ -651,7 +653,7 @@ Color never carries meaning alone. Add a label, a pattern, a symbol or a differe
 | Header | It stays at the top. A link to a section must not land beneath it, which `scroll-margin-top` prevents. |
 | Panel of Browse and Search | It opens at the top of the window, in the place of the control that opened it. The field comes first, then the formats, then the subjects beside the results. Below 48 rem the subjects become a row, and below 700 pixels the panel fills the screen. The width counts in rem, so large text brings the narrow layout too. |
 | Corners | About 13 pixels on an experiment or a card, and 6 to 9 on what stands inside it |
-| Shadow | None on a quiet page, except on a dialog and on the selected part of a switch |
+| Shadow | None on a quiet page, except on a dialog, on the selected part of a switch and as the soft lower edge of a card on a page that opens on a color field |
 | Order | The order on a phone is the order in the source. Do not use CSS to move a result above the control that changes it. |
 
 ## Components

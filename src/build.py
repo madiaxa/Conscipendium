@@ -305,6 +305,15 @@ def directory_header(page):
     page = page.replace('class="home"', 'class="home paths catalogPage"', 1)
     return page.replace('</head>', '<link rel="stylesheet" href="assets/directory.css"></head>')
 
+def releases_header(page):
+    """Set the opening of Releases on the color field of the other main pages. The article layout stays for its tools."""
+    opening = '<section id="overview" data-name="Overview">'
+    start = page.index(opening) + len(opening)
+    end = page.index('</section>', start)
+    page = page[:start] + '<div class="surface">' + front.bloom() + page[start:end] + '</div>' + page[end:]
+    page = page.replace('<main>', '<main class="paths releases">', 1)
+    return page.replace('</head>', '<link rel="stylesheet" href="assets/directory.css"></head>')
+
 def write_page(url,s,slug):
  scripts=['catalog','shared']
  if slug == 'paths':
@@ -323,7 +332,7 @@ def write_page(url,s,slug):
   s=s.replace('</head>','<link rel="stylesheet" href="assets/topics.css"></head>')
  if slug in ('index','about'):s=s.replace('</head>','<link rel="stylesheet" href="assets/poster.css"></head>')
  if slug=='about':s=front.artwork(s,illustration)
- if slug=='releases':s=paper_proofs.release_links(s,proof_index)
+ if slug=='releases':s=releases_header(paper_proofs.release_links(s,proof_index))
  # Lessons and tutorials open with their own drawing beside the title.
  if slug in by_id and by_id[slug]['kind'] in ('lesson','tutorial','case'):
   status = by_id[slug]['reviewStatus']

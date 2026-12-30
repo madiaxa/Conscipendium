@@ -19,7 +19,7 @@ Read INTRODUCTION.md! Alternatively, learn how to contribute in our lesson "Cont
 ## Why the name?
 Conscipendium comes from the Latin prefix "conscire" (meaning "to be aware of" or "to know together") and the word "compendium" (a concise summary).
 
-## OPEN ALPHA | v0.0.7
+## OPEN ALPHA | v0.0.8
 Conscipendium is in very early development. Most lessons, tutorials, case studies, and research papers published by Conscipendium have not been fact checked by experts. Conscipendium provides no guarantees (read the license!) and is provided as is.
 
 ## Review status and quality checks · 30 December 2026
