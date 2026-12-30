@@ -1,0 +1,14 @@
+subject: Poincare series and their coefficients, Petersson's formula with Kloosterman sums, and Whittaker and Bessel periods with the series that represent them.
+kind: lesson
+foundations: averaging, series
+mechanism: reproduce, bessel
+worked: kloosterman, gross
+limits: series, traps
+evidence: gross, size
+applications: size, lift, proof
+mistakes: traps
+advanced: whittaker, lift
+transfer: transfer
+compared: Henri Cohen, An introduction to modular forms, sections 3 to 5; Dorian Goldfeld, Topics in analytic number theory, section 14.3; James Cogdell, Lectures on L-functions, converse theorems, and functoriality for GL(n), lecture 4; Andrew Knightly and Charles Li, Kuznetsov's trace formula and the Hecke eigenvalues of Maass forms, section 1
+left out: Kuznetsov's formula itself and Poincare series of weight 2, because both need functions that are not holomorphic. The lesson names them and gives a source.
+primary: petersson, kloosterman, deligne

@@ -26,4 +26,28 @@ sliders('#swSize',[['Coefficients (in hundreds)',1,200,1,1]],k=>{
  const [c,e]=mean[k]
  $('#swSizeRead').innerHTML='After '+commas(100*k)+' coefficients, <b>the mean square of the cusp form is '+round(c,4)+'</b>. The L-values give 0.4218. For the Eisenstein series, whose coefficients are the divisor sums, the mean square is '+round(e,2)+(k<20?'.':' and still growing.')
 })
+const primes=[2,3,5,7,11,13,17,19,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97]
+const solutions=(n,q)=>{let s=0;for(let x=0;x<q;x++)for(let y=0;y<q;y++)if((x*x+x*y+6*y*y-n)%q===0)s++;return s}
+const chi=p=>p%23===0?0:[1,2,3,4,6,8,9,12,13,16,18].includes(p%23)?1:-1
+function density(n,p){
+ // The count is stable modulo p to the power a + 1, where a is the exponent of p in n.
+ let q=p
+ for(let m=n;m%p===0;m/=p)q*=p
+ const s=solutions(n,q)
+ return [q,s,s/q]
+}
+let shown=[]
+sliders('#swDens',[['Number n',1,60,1,59],['How many primes besides 23',0,24,1,6]],(n,k)=>{
+ if(shown[0]!==n)shown=[n,density(n,23),primes.map(p=>density(n,p))]
+ const [,own,all]=shown,partial=[Math.PI/Math.sqrt(23)*own[2]]
+ for(const d of all)partial.push(partial.at(-1)*d[2])
+ let truth=0
+ for(let d=1;d<=n;d++)if(n%d===0)truth+=chi(d)
+ truth*=2/3
+ const rows=[[23,own],...primes.slice(0,Math.min(k,8)).map((p,i)=>[p,all[i]])]
+ $('#swDensTable').innerHTML='<thead><tr><th>Prime</th><th>Modulus</th><th>Solutions</th><th>Density</th></tr></thead><tbody>'+rows.map(([p,[q,s,d]])=>'<tr><th>'+p+'</th><td>'+commas(q)+'</td><td>'+commas(s)+'</td><td>'+round(d,3)+'</td></tr>').join('')+'</tbody>'
+ const top=Math.max(1,truth,...partial)*1.15,X=i=>50+i*22.5,Y=v=>205-165*v/top
+ $('#swDensPlot').innerHTML=svgSeg(40,205,600,205,'muted',1.5)+svgSeg(40,Y(truth),600,Y(truth),'neg',2.5)+partial.slice(0,k+1).map((v,i)=>'<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="6" fill="var(--red)"/>').join('')+svgTag(320,240,'primes included, 0 to 24','muted','middle')+svgTag(596,Y(truth)-10,'average '+round(truth,2),'ink','end')
+ $('#swDensRead').innerHTML='For n = '+n+' the product with '+k+(k===1?' prime':' primes')+' besides 23 is <b>'+round(partial[k],3)+'</b>. The true average is <b>'+round(truth,3)+'</b>. '+(truth?'':'<b>One density is 0</b>, or will be when its prime is included, so no lattice of the genus has a vector of squared length '+n+'.')
+})
 })();

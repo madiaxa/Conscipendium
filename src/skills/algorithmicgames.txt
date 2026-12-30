@@ -33,3 +33,10 @@ What is the benchmark for external regret in a repeated cost game?|2|interpret|T
 If all players have tiny average external regret, what outcome is directly controlled?|3|judge|An average guarantee is applied to the final round.
 In applicant-proposing deferred acceptance with strict priorities, what does a full school do on a better proposal?|2|apply|A tentative offer is treated as final.
 With fixed capacities and strict rankings, why can an applicant and a school that previously rejected them not form a blocking pair in deferred acceptance?|3|explain|Only the applicant's preference is checked.
+# design|Revenue, matching and voting|revenue|Compute the revenue of a posted price for a uniform value|Compare the median and the average as voting rules > algorithmicgames#voting
+What does the virtual value of a bidder subtract|2|interpret|The virtual value is thought to be an estimate of rivals' bids.
+Applicants propose in deferred acceptance, and all|2|judge|A stable result is thought to protect both sides from strategy.
+A voting rule always names one winner, can|2|judge|Majority rule is thought to escape the theorem.
+One bidder's value is uniform between 0 and 80|2|calculate|The average value is confused with the result of a maximization, or the full value is charged.
+Two advertising places bring 100 and 90 clicks|2|calculate|Only the number of clicks is compared.
+Five people report their favorite temperatures|1|calculate|The average is computed in place of the median.

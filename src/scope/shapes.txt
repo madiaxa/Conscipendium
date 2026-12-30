@@ -1,0 +1,14 @@
+subject: Angles, lengths, areas, surfaces and volumes of basic flat and solid shapes, with a reason for every formula.
+kind: lesson
+foundations: angles, area
+mechanism: solids, pyramid
+worked: right, polygons
+limits: surface, mistakes
+evidence: scaling, circles
+applications: scaling, polygons
+mistakes: mistakes
+advanced: pyramid, surface
+transfer: transfer
+compared: OpenStax, Prealgebra 2e, chapter 9; Wu, Pre-Algebra; Euclid, Elements, Books I and XII
+left out: Curved geometry and coordinates of solids, which other lessons treat, and congruence proofs, because this lesson is about measuring.
+primary: angles, double, pythagoras, circles, prism, measurement, method, linear, dimension

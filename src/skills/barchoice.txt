@@ -25,3 +25,9 @@ Match each cause of a mistake with its repair.|2|recall|Rereading is used as the
 # next|The two exams|next|Compare the two forms of question in the table|Plan practice for the exam that you will take
 A question on the national exam from July 2028 has six choices and asks for two. You are sure of one and have doubts about the rest. What is the best plan?|2|apply|1=One wrong mark is thought to cancel a right one.
 How many multiple-choice questions does the present multistate day have, and how many count?|2|recall|1=Every question is thought to count.
+# scoring|Guesses and scores|scoring|Trace one answer from the raw score to the state total|Estimate how much luck a score contains > measurement
+On 30 questions you can|1|calculate|1=The removed choice is still counted.
+Which step adds most|2|calculate|3=Each removed choice is believed to be worth the same.
+Why can nobody tell you|2|explain|2=A scaled score is taken for a count of right answers.
+Two forms are taken by|3|interpret|1=The weaker average is blamed on the people.
+An officer stops a driver|2|apply|1=What the officer thinks is confused with what the driver can see.

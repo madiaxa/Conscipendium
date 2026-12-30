@@ -1,0 +1,225 @@
+<p class="lead">Drive a gold cube across a rooftop and touch three checkpoints in order. Your first trip teaches the route. Your second is a race against your own time.</p>
+Ridge Run uses a fixed camera and a three-dimensional world. You can see the sides of the blocks and the shadows they cast. Steering stays on the floor, so you can solve contact with two measurements. You should be comfortable editing a Rust function and running a terminal command.
+# install|Open a window|Setup
++ tools|Check the toolchain
+Install stable Rust with rustup and follow Bevy’s platform instructions for your graphics driver, linker and Linux development libraries. Cargo downloads packages on the first build. Leave room for a large target directory.[^rust][^setup][^linux]
+```sh|In a directory where you keep projects
+rustc --version
+cargo new ridge_run --edition 2021
+cd ridge_run
+cargo add bevy@=0.16.1
+```
+The equals sign pins Bevy. Keep Cargo.lock with the project. Examples from a different engine release can use different names, even for getting one entity out of a query.[^cargo][^migration]
++ window|Try the smallest application
+Replace src/main.rs with this smoke test. Run <code>cargo run</code> in the folder containing Cargo.toml. Close the window before editing again.
+```file|Temporary src/main.rs
+use bevy::prelude::*;
+
+fn main() {
+    App::new().add_plugins(DefaultPlugins).run();
+}
+```
+> A clear window opens. A blank background is expected until you add a camera. If compilation fails, start with the first error. A missing operating system library is a different problem from an unknown Rust type.
+# scene|Put the roof under the player|Construction
++ model|Set the scale and declare the pieces
+Replace the smoke test with the following listing. Append each subsequent Rust block to the same file, in order. Wait to compile until all four blocks are in place.
+An entity is an ID. A component attaches data to that ID. Courier and Beacon carry no fields, so their presence alone identifies an entity. A resource holds one shared value. Here the race needs just one clock and one index. A system is a function the engine schedules and supplies with the data its parameters request.[^ecs]
+```file|1 · src/main.rs · The application
+use bevy::prelude::*;
+
+const EDGE: f32 = 5.5;
+const SPEED: f32 = 4.0;
+const START: Vec3 = Vec3::new(0.0, 0.5, 4.0);
+const GATES: [Vec3; 3] = [
+    Vec3::new(-4.0, 0.5, 2.0),
+    Vec3::new(3.0, 0.5, -1.0),
+    Vec3::new(-2.0, 0.5, -4.0),
+];
+
+#[derive(Component)]
+struct Courier;
+
+#[derive(Component)]
+struct Beacon;
+
+#[derive(Resource, Default)]
+struct Race {
+    next: usize,
+    seconds: f32,
+}
+
+fn main() {
+    App::new()
+        .add_plugins(DefaultPlugins)
+        .init_resource::<Race>()
+        .add_systems(Startup, setup)
+        .add_systems(Update, race)
+        .run();
+}
+```
+Startup runs setup once. Update runs race on each frame. The first target uses index zero. When the index reaches three, there are no targets left.
++ camera|Aim the camera and the light
+A mesh describes a surface. A material describes how that surface reflects light. A transform places it. The asset collections own the meshes and materials, and the entities hold handles that refer to them.[^scene][^mesh]
+```file|2 · Append the scene
+fn setup(
+    mut commands: Commands,
+    mut meshes: ResMut<Assets<Mesh>>,
+    mut materials: ResMut<Assets<StandardMaterial>>,
+) {
+    commands.spawn((
+        Camera3d::default(),
+        Transform::from_xyz(0.0, 15.0, 14.0).looking_at(Vec3::ZERO, Vec3::Y),
+    ));
+    commands.spawn((
+        DirectionalLight {
+            shadows_enabled: true,
+            ..default()
+        },
+        Transform::from_xyz(4.0, 8.0, 3.0).looking_at(Vec3::ZERO, Vec3::Y),
+    ));
+    commands.spawn((
+        Mesh3d(meshes.add(Cuboid::new(12.0, 0.2, 12.0))),
+        MeshMaterial3d(materials.add(Color::srgb(0.12, 0.32, 0.36))),
+        Transform::from_xyz(0.0, -0.1, 0.0),
+    ));
+    commands.spawn((
+        Courier,
+        Mesh3d(meshes.add(Cuboid::new(1.0, 1.0, 1.0))),
+        MeshMaterial3d(materials.add(Color::srgb(1.0, 0.76, 0.14))),
+        Transform::from_translation(START),
+    ));
+    commands.spawn((
+        Beacon,
+        Mesh3d(meshes.add(Cuboid::new(0.6, 1.0, 0.6))),
+        MeshMaterial3d(materials.add(Color::srgb(1.0, 0.30, 0.22))),
+        Transform::from_translation(GATES[0]),
+    ));
+}
+```
+The floor is 0.2 units thick and centered at −0.1, so its top lies at zero. The courier’s center is half a unit higher. The camera looks from positive Z toward the origin, with Y pointing up. Moving toward negative Z therefore looks like moving up the screen. Try drawing a side view to see why the near edge looks wider.
+# motion|Turn keys into distance|Play
++ speed|Predict the first second
+A displacement is a direction multiplied by speed and elapsed time. At 4 units per second a frame lasting 0.025 seconds moves the cube 0.1 units. With two keys held, the vector (1, 0, −1) has length √2. Dividing by that length keeps diagonal speed fair. The zero vector needs its own treatment because dividing by zero would spoil the position.[^clock]
+<div class="lab pad"><h3>Frame budget</h3><label>Frames per second <input id="ridgeRate" type="range" min="20" max="120" value="60"></label><output id="ridgeResult" aria-live="polite"></output></div>
++ contact|Check both edges
+The center may travel only 6 − 0.5 = 5.5 units from the middle. Two blocks touch when their projections overlap along both horizontal axes. Their half widths sum to 0.5 + 0.3 = 0.8. The test assumes equal ground height and no rotation. It samples the end of a frame, so a very large step could skip a target. For faster games split movement into smaller steps or test the whole swept segment.
+```file|3 · Append movement and scoring
+fn bounded_step(position: f32, direction: f32, seconds: f32) -> f32 {
+    (position + direction * SPEED * seconds).clamp(-EDGE, EDGE)
+}
+
+fn overlaps(dx: f32, dz: f32) -> bool {
+    dx.abs() <= 0.8 && dz.abs() <= 0.8
+}
+
+fn race(
+    keys: Res<ButtonInput<KeyCode>>,
+    time: Res<Time>,
+    mut run: ResMut<Race>,
+    mut players: Query<&mut Transform, With<Courier>>,
+    mut targets: Query<(&mut Transform, &mut Visibility), (With<Beacon>, Without<Courier>)>,
+    mut windows: Query<&mut Window>,
+) {
+    let Ok(mut player) = players.single_mut() else {
+        return;
+    };
+    let Ok((mut beacon, mut visible)) = targets.single_mut() else {
+        return;
+    };
+    let Ok(mut window) = windows.single_mut() else {
+        return;
+    };
+
+    if keys.just_pressed(KeyCode::KeyR) {
+        *run = Race::default();
+        player.translation = START;
+        beacon.translation = GATES[0];
+        *visible = Visibility::Inherited;
+    }
+    if run.next == GATES.len() {
+        return;
+    }
+
+    let mut direction = Vec3::ZERO;
+    if keys.pressed(KeyCode::KeyA) {
+        direction.x -= 1.0;
+    }
+    if keys.pressed(KeyCode::KeyD) {
+        direction.x += 1.0;
+    }
+    if keys.pressed(KeyCode::KeyW) {
+        direction.z -= 1.0;
+    }
+    if keys.pressed(KeyCode::KeyS) {
+        direction.z += 1.0;
+    }
+    direction = direction.normalize_or_zero();
+
+    let dt = time.delta_secs();
+    run.seconds += dt;
+    let position = &mut player.translation;
+    position.x = bounded_step(position.x, direction.x, dt);
+    position.z = bounded_step(position.z, direction.z, dt);
+
+    let gap = *position - beacon.translation;
+    if overlaps(gap.x, gap.z) {
+        run.next += 1;
+        if let Some(next_gate) = GATES.get(run.next) {
+            beacon.translation = *next_gate;
+        } else {
+            *visible = Visibility::Hidden;
+            window.title = format!("Finished in {:.2} s | R to retry", run.seconds);
+            return;
+        }
+    }
+    window.title = format!(
+        "Ridge Run | {}/{} | {:.2} s | WASD | R to restart",
+        run.next,
+        GATES.len(),
+        run.seconds
+    );
+}
+```
+Both queries can change a Transform. Without the exclusion, a single entity could match both and Bevy could reject the system. Without&lt;Courier&gt; proves they cannot overlap. Each single_mut call expects exactly one match. If the window opens but the timer never starts, check for a missing or duplicate player, beacon or window.[^query]
+Held keys move continuously. A single press resets the resource, both positions and the hidden flag. Reset runs before the finish guard so the last checkpoint never traps the player.
+# verify|Test the finish line|Verification
++ tests|Run two boundary tests
+```file|4 · Append the tests
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn travel_and_edges() {
+        assert_eq!(bounded_step(0.0, 1.0, 0.25), 1.0);
+        assert_eq!(bounded_step(5.4, 1.0, 0.25), EDGE);
+        assert_eq!(bounded_step(-5.4, -1.0, 0.25), -EDGE);
+    }
+
+    #[test]
+    fn corners_count_as_contact() {
+        assert!(overlaps(-0.8, 0.8));
+        assert!(!overlaps(0.0, 0.81));
+    }
+}
+```
+```sh|From ridge_run
+cargo fmt
+cargo test
+cargo run
+```
+> Expect two passing tests. Hold A, then W until the first beacon jumps. Steer toward the other two. The window title should stop at your final time and the last beacon should disappear. Press R to restore the first beacon and a running clock.
++ tune|Make one controlled change
+Write down your best time over three runs. Swap the first and last entries of GATES and repeat. Can you explain the difference using the distance from START to each first target? Reversing the route preserves the lengths between checkpoints. Corner contact, turns and reaction time can still change the result.
+# sources|Sources and verification
+On 30 December 2026 the two geometry tests passed with rustc outside Bevy. Cargo could not reach the registry to download Bevy 0.16.1. The complete application and graphical checks remain unverified.
+~ rust|Rust Project, <a href="https://www.rust-lang.org/tools/install">Install Rust</a>.
+~ setup|Bevy, <a href="https://bevy.org/learn/quick-start/getting-started/setup/">Setup</a>.
+~ linux|Bevy contributors, <a href="https://github.com/bevyengine/bevy/blob/v0.16.1/docs/linux_dependencies.md">Linux dependencies</a>.
+~ cargo|Cargo Book, <a href="https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html">Specifying dependencies</a>.
+~ migration|Bevy, <a href="https://bevy.org/learn/migration-guides/0-15-to-0-16/">Migration to 0.16</a>.
+~ ecs|Bevy, <a href="https://docs.rs/bevy_ecs/0.16.1/bevy_ecs/">Entity component system</a>.
+~ scene|Bevy, <a href="https://github.com/bevyengine/bevy/blob/v0.16.1/examples/3d/3d_scene.rs">3D scene example</a>.
+~ mesh|Bevy, <a href="https://docs.rs/bevy/0.16.1/bevy/prelude/struct.Mesh3d.html">Mesh3d</a>.
+~ clock|Bevy, <a href="https://docs.rs/bevy_time/0.16.1/bevy_time/struct.Time.html">Time and delta_secs</a>.
+~ query|Bevy, <a href="https://docs.rs/bevy_ecs/0.16.1/bevy_ecs/system/struct.Query.html">Query access and disjoint filters</a>.

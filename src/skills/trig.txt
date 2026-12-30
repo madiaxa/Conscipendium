@@ -53,3 +53,8 @@ Why is a survey using|2|explain|1=The sum of the angles is believed to matter an
 The elevation angle to the|1|calculate|The height of the eye is not added.
 From a point on level|3|calculate|The two distances are treated as one distance from the first point.|Write the distance to the foot as h divided by a tangent, once for each angle.
 A surveyor wants the height|2|design|One angle alone is believed to give the height.
+# phase|Phase and shift|phase|Add a sine and a cosine in the experiment again|Predict tides from many waves > sound
+You write 3 sin t + 4 cos t|2|calculate|1=The two amplitudes are added.
+How far is the graph of 2 sin(3t|3|calculate|1=The phase is taken for the shift, without dividing by the number in front of t.
+In a triangle, sides of 5 and 8|2|calculate|1=The Pythagorean theorem is used although the angle is not right.
+A star has a parallax|1|calculate|1=The angle is taken for the distance.

@@ -1,0 +1,14 @@
+subject: Shimura varieties are spaces whose points are lattices with extra structure, their cohomology carries Galois representations, and p-adic Hodge theory describes those representations at the prime p itself.
+kind: lesson
+foundations: modular, datum
+mechanism: eichler, cohomology
+worked: filtered, siegel
+limits: mistakes, polygons
+evidence: special, polygons
+applications: proof, ball
+mistakes: mistakes
+advanced: derham, filtered
+transfer: transfer, eichler
+compared: J. S. Milne, Introduction to Shimura varieties; Olivier Brinon and Brian Conrad, Notes on p-adic Hodge theory; Laurent Berger, An introduction to the theory of p-adic representations
+left out: Integral models at primes of bad reduction, compactifications and the integral theory of prisms, because each needs schemes, which no lesson here provides yet.
+primary: deligne, faltings, tate, colmez-fontaine, mazur

@@ -16,4 +16,17 @@ sliders('#bidSet',[['Kim reports',0,25,1,7],['Jo values the block at',7,22,1,12]
  const wins=bid+6>jo,price=wins?jo-6:0
  $('#bidRead').textContent=(wins?'Kim and Lee win. Lee pays '+Math.max(0,jo-bid)+'.':'Jo wins and pays '+(bid+6)+'.')+' Kim pays '+price+' and gains '+(wins?7-price:0)+'. True total value '+(wins?13:jo)+'.'
 })
+
+// Expected revenue of a second-price auction with a reserve. Values are independent and uniform between 0 and 1.
+// The integral of the virtual value 2v - 1 of the highest bidder, from the reserve up to 1.
+const revenue=(reserve,bidders)=>{
+ const share=2*bidders/(bidders+1)
+ return share*(1-reserve**(bidders+1))-(1-reserve**bidders)
+}
+sliders('#reserveSet',[['Reserve price (%)',0,100,1,0],['Bidders',1,10,1,2]],(percent,bidders)=>{
+ const reserve=percent/100
+ const points=Array.from({length:101},(_,i)=>[i/100,revenue(i/100,bidders)])
+ graph('#reservePlot',[['Revenue',points,'ink'],['Chosen',[[reserve,0],[reserve,revenue(reserve,bidders)]],'red']],[0,1,0,1],'Reserve price','Expected revenue')
+ $('#reserveRead').textContent='Bidders: '+bidders+'. A reserve of '+round(reserve,2)+' earns '+round(revenue(reserve,bidders),3)+' on average and leaves the hour unsold in '+round(100*reserve**bidders,1)+'% of auctions. No reserve earns '+round(revenue(0,bidders),3)+', and the best reserve, 0.50, earns '+round(revenue(.5,bidders),3)+'.'
+})
 })();

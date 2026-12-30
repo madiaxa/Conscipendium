@@ -260,7 +260,7 @@
         "mathematics"
       ],
       "description": "Measure a tower from the ground. Follow a point around a circle to see how the same three ratios describe a slope, a turn and a wave.",
-      "aliases": "sine cosine tangent radians angles unit circle opposite adjacent hypotenuse inverse trigonometric functions law of sines cosines triangle waves SOHCAHTOA",
+      "aliases": "sine cosine tangent radians angles unit circle opposite adjacent hypotenuse inverse trigonometric functions law of sines cosines triangle waves SOHCAHTOA identities addition formulas amplitude phase period parallax",
       "related": [
         "ratios",
         "algebra",
@@ -271,7 +271,7 @@
         "shapes"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T19:29:31Z",
+      "updated": "2026-12-30T08:55:29Z",
       "firstStamp": "2026-12-25T19:29:31Z",
       "requires": [
         "shapes"
@@ -287,7 +287,7 @@
         "mathematics"
       ],
       "description": "Draw a precise oval with two pins and a string. Locate its foci, check a measured outline and estimate how much edging it needs.",
-      "aliases": "ellipses foci focus directrix eccentricity semimajor semiminor area perimeter elliptic integral Ramanujan string compass tangent trammel conic section",
+      "aliases": "ellipses foci focus directrix eccentricity semimajor semiminor area perimeter elliptic integral Ramanujan string compass tangent trammel conic section Dandelin spheres Kepler orbit planet Earth WGS 84",
       "related": [
         "trig",
         "curves",
@@ -297,7 +297,7 @@
         "optics"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T19:29:31Z",
+      "updated": "2026-12-30T08:55:29Z",
       "firstStamp": "2026-12-25T19:29:31Z"
     },
     {
@@ -2424,7 +2424,7 @@
         "etymology"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-24T08:19:00Z",
+      "updated": "2026-12-30T08:19:04Z",
       "previousUpdated": "2026-12-17"
     },
     {
@@ -3821,7 +3821,7 @@
         "gaussian"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:00:44Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "vectors",
@@ -3849,7 +3849,7 @@
         "calculus"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:00:44Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "numtheory",
@@ -3875,7 +3875,7 @@
         "numtheory"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:04:48Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "zeta",
@@ -3901,7 +3901,7 @@
         "fields"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:04:48Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "complexanalysis",
@@ -3927,7 +3927,7 @@
         "zeta"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:04:48Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "reptheory"
@@ -3952,7 +3952,7 @@
         "numtheory"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T08:58:49Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "vectors",
@@ -3978,7 +3978,7 @@
         "numtheory"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:02:45Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "gaussian",
@@ -4007,7 +4007,7 @@
         "fieldalgebras"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T08:58:49Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "galois",
@@ -4035,7 +4035,7 @@
         "zeta"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T09:02:45Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "groups",
@@ -4062,7 +4062,7 @@
         "numtheory"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T08:58:49Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "complexanalysis"
@@ -4088,7 +4088,7 @@
         "numtheory"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:38:51Z",
+      "updated": "2026-12-30T08:58:49Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "modularforms"
@@ -4791,7 +4791,7 @@
         "mathematics"
       ],
       "description": "Cut a pizza into a rectangle, move four triangles and slice a ball to find out where the formulas for area and volume come from.",
-      "aliases": "geometry basics angle triangle angle sum perimeter area rectangle parallelogram trapezoid Pythagorean theorem Pythagoras square root similar figures scale factor scaling circle circumference pi radius volume prism cylinder pyramid cone volume of a sphere ball surface area Cavalieri principle liter square meter",
+      "aliases": "geometry basics angle triangle angle sum perimeter area rectangle parallelogram trapezoid Pythagorean theorem Pythagoras square root similar figures scale factor scaling circle circumference pi radius volume prism cylinder pyramid cone volume of a sphere ball surface area Cavalieri principle liter square meter polygon tiling honeycomb hexagon shoelace formula pyramid one third net cone Schwarz lantern",
       "related": [
         "arithmetic",
         "trig",
@@ -4800,7 +4800,7 @@
         "calculus"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T22:47:36Z",
+      "updated": "2026-12-30T08:55:29Z",
       "firstStamp": "2026-12-25T22:44:03Z"
     },
     {
@@ -5533,7 +5533,7 @@
         "physics"
       ],
       "description": "Trace the branches of an equilibrium, then predict whether oscillations appear gradually or with a jump.",
-      "aliases": "bifurcation theory fold pitchfork transcritical flip Hopf Neimark Sacker global hysteresis",
+      "aliases": "bifurcation theory fold pitchfork transcritical flip Hopf Neimark Sacker global hysteresis Lyapunov function normal form period doubling Feigenbaum buckling early warning signals tipping point",
       "related": [
         "dynamics",
         "logisticmap",
@@ -5546,7 +5546,7 @@
       "review": [
         "dynamics#linear"
       ],
-      "updated": "2026-12-29T06:39:20Z",
+      "updated": "2026-12-30T08:55:29Z",
       "firstStamp": "2026-12-29T06:39:20Z"
     },
     {
@@ -6631,14 +6631,14 @@
         "society"
       ],
       "description": "Read the call first, find the fact that decides, judge each choice by its reason and turn every missed question into a repair.",
-      "aliases": "California bar exam uniform bar MBE multiple choice NextGen select two pacing test strategy error log",
+      "aliases": "California bar exam uniform bar MBE multiple choice NextGen select two pacing test strategy error log scaled score raw score equating guessing expected value pretest questions",
       "related": [
         "californiabar",
         "readlaw",
         "performancetest"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:16:12Z",
+      "updated": "2026-12-30T08:55:29Z",
       "requires": [
         "readlaw"
       ],
@@ -6688,8 +6688,8 @@
         "computer-science",
         "mathematics"
       ],
-      "description": "Trace a parcel calculator, prove a translation correct and count the work of finding a receipt on different machines.",
-      "aliases": "theoretical computer science abstract machine virtual machine algorithm stack register random access RAM time space complexity invariant binary search semantics compiler",
+      "description": "Compare a stack, a tape and pure substitution as models of a computer, prove a translation correct and see which limits hold for every program.",
+      "aliases": "theoretical computer science abstract machine virtual machine algorithm stack register random access RAM time space complexity invariant binary search semantics compiler lambda calculus Turing machine Church Turing thesis Krivine SECD JVM complexity P NP time hierarchy beta reduction universal machine",
       "related": [
         "compiler",
         "cpu",
@@ -6705,7 +6705,7 @@
         "compiler#loop"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:18:50Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6718,8 +6718,8 @@
         "computer-science",
         "mathematics"
       ],
-      "description": "Build a four-state detector for overlapping signals, prove it minimal and discover which languages demand a stack.",
-      "aliases": "automata theory finite state machine FSM DFA NFA nondeterministic deterministic regex regular expressions Myhill Nerode pumping lemma formal languages Moore Mealy transducer Chomsky hierarchy pushdown",
+      "description": "Build a four-state detector for overlapping signals, prove it minimal, turn patterns into machines and find the languages that demand a stack.",
+      "aliases": "automata theory finite state machine FSM DFA NFA nondeterministic deterministic regex regular expressions Myhill Nerode pumping lemma formal languages Moore Mealy transducer Chomsky hierarchy pushdown Kleene theorem Thompson backtracking context-free grammar statechart model checking TCP Hopcroft minimization",
       "related": [
         "machines",
         "compiler",
@@ -6736,7 +6736,7 @@
         "compiler#scanner"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:18:50Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6749,8 +6749,8 @@
         "computer-science",
         "mathematics"
       ],
-      "description": "Run a two-state Turing machine, turn a halting test against itself and prove why no program computes every Busy Beaver deadline.",
-      "aliases": "computability theory recursion theory busy beaver BB Turing machine universal Church thesis halting problem diagonalization undecidable decidable reductions Radó computably enumerable oracle degrees",
+      "description": "Run small Turing machines, turn a halting test against itself and follow the proof that settled the fifth Busy Beaver value.",
+      "aliases": "computability theory recursion theory busy beaver BB Turing machine universal Church thesis halting problem diagonalization undecidable decidable reductions Radó computably enumerable oracle degrees Gödel incompleteness Rice theorem BB(5) BB(6) Antihydra ZFC Coq Hilbert tenth problem enumerable",
       "related": [
         "automata",
         "machines",
@@ -6766,7 +6766,7 @@
         "logic#decision"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:18:50Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6779,8 +6779,8 @@
         "computer-science",
         "mathematics"
       ],
-      "description": "Experiment with all 256 elementary rules, explain a disappearing pattern and see how a row of simple cells can compute.",
-      "aliases": "cellular automaton automata Conway Life Wolfram rule 90 rule 110 rule 30 rule 184 traffic XOR Sierpinski Garden of Eden reversibility universal computation",
+      "description": "Decode all 256 elementary rules, follow a glider in the Game of Life and see how simple cells compute and imitate a gas.",
+      "aliases": "cellular automaton automata Conway Life Wolfram rule 90 rule 110 rule 30 rule 184 traffic XOR Sierpinski Garden of Eden reversibility universal computation glider gun Gosper R-pentomino lattice gas FHP HPP excitable media Greenberg Hastings von Neumann self-reproduction omniperiodic",
       "related": [
         "automata",
         "computability",
@@ -6796,7 +6796,7 @@
         "dynamics#state"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:18:50Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6810,8 +6810,8 @@
         "economics",
         "computer-science"
       ],
-      "description": "Price a forecast, decide when a sender can be believed and test whether a coalition can hold together.",
-      "aliases": "rational agent utility decision theory game theory Bayesian Nash private information signaling policy artificial intelligence expected utility value information Shapley coalition evolutionary correlated equilibrium",
+      "description": "Derive expected utility, test it against the choices of Allais and Ellsberg, price a forecast and find when a costly signal can be believed.",
+      "aliases": "rational agent utility decision theory game theory Bayesian Nash private information signaling policy artificial intelligence expected utility value information Shapley coalition evolutionary correlated equilibrium von Neumann Morgenstern axioms Allais paradox Ellsberg prospect theory Spence education Akerlof lemons money pump",
       "related": [
         "gametheory",
         "probability",
@@ -6829,7 +6829,7 @@
         "probability#bayes"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:20:40Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6843,8 +6843,8 @@
         "games",
         "economics"
       ],
-      "description": "Route a crowd to the beach, price a shortcut, check an equilibrium and run an auction for two hours in a hall.",
-      "aliases": "algorithmic game theory computational social choice Nash PPAD price of anarchy stability mechanism design VCG congestion games Braess Wardrop Rosenthal potential regret matching deferred acceptance",
+      "description": "Route a crowd to the beach, choose a reserve price, match applicants to schools and see why every voting rule invites strategy.",
+      "aliases": "algorithmic game theory computational social choice Nash PPAD price of anarchy stability mechanism design VCG congestion games Braess Wardrop Rosenthal potential regret matching deferred acceptance Myerson optimal auction reserve price virtual value generalized second-price Arrow Gibbard Satterthwaite top trading cycles kidney exchange Condorcet",
       "related": [
         "agents",
         "gametheory",
@@ -6862,7 +6862,7 @@
         "gametheory#auction"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-29T18:18:50Z",
+      "updated": "2026-12-30T08:53:26Z",
       "firstStamp": "2026-12-29T18:16:42Z"
     },
     {
@@ -6932,6 +6932,28 @@
         "baressay"
       ],
       "firstStamp": "2026-12-29T18:24:12Z"
+    },
+    {
+      "id": "structures",
+      "key": "structures",
+      "name": "Algebraic Structures",
+      "url": "algebraic-structures.html",
+      "cats": [
+        "mathematics"
+      ],
+      "topic": "Abstract algebra",
+      "description": "Turn the same two cards into a group, a field and a lattice. Classify every binary rule and build a free algebra.",
+      "aliases": "universal algebra magma rack quandle quasigroup loop semigroup monoid ring field lattice Boolean Heyting semiring module vector space algebra category Lie group Hopf algebra",
+      "related": [
+        "groups",
+        "rings",
+        "fieldalgebras",
+        "liegroups",
+        "categories"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30T08:17:19Z",
+      "firstStamp": "2026-12-30T08:13:49Z"
     }
   ],
   "tutorials": [
@@ -7013,7 +7035,7 @@
         "computer-science"
       ],
       "created": "2026-12-23",
-      "updated": "2026-12-29T04:13:09Z",
+      "updated": "2026-12-30T08:35:34Z",
       "description": "Fill in a lesson generator, try your experiment and add the finished lesson to the site. A complete example shows every step.",
       "aliases": "lesson generator author write contribute create tutorial teach page builder template experiment quiz questions formula slider horizon",
       "related": [
@@ -8295,6 +8317,34 @@
       ],
       "routeVia": [],
       "firstStamp": "2026-12-29T04:20:53Z"
+    },
+    {
+      "id": "ridge",
+      "key": "ridge",
+      "name": "Create a 3D Game in Bevy",
+      "url": "create-a-3d-game-in-bevy.html",
+      "cats": [
+        "computer-science",
+        "art"
+      ],
+      "topic": "3D game development",
+      "description": "Build a timed rooftop race with a fixed camera, keyboard steering, checkpoints and a restart key in Rust.",
+      "aliases": "Ridge Run game engine Bevy ECS Rust 3D meshes collision WASD",
+      "related": [
+        "bevy",
+        "rust",
+        "gamedesign"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30T08:17:19Z",
+      "result": "A three-checkpoint race with a timer and two automated tests.",
+      "time": "60–90 minutes plus compilation",
+      "needs": [
+        "Stable Rust and Cargo",
+        "A desktop with 3D graphics support",
+        "Internet access for the first build"
+      ],
+      "firstStamp": "2026-12-30T08:13:49Z"
     }
   ],
   "cases": [
@@ -9030,7 +9080,7 @@
         ]
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T16:51:40Z",
+      "updated": "2026-12-30T09:06:31Z",
       "firstStamp": "2026-12-25T16:51:40Z"
     },
     {
@@ -9116,7 +9166,7 @@
         ]
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T16:51:40Z",
+      "updated": "2026-12-30T09:06:31Z",
       "firstStamp": "2026-12-25T16:51:40Z"
     },
     {
@@ -9157,8 +9207,45 @@
         ]
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-25T16:58:39Z",
+      "updated": "2026-12-30T08:39:00Z",
       "firstStamp": "2026-12-25T16:51:40Z"
+    },
+    {
+      "id": "etruscan",
+      "key": "etruscan",
+      "name": "The Etruscan Language",
+      "url": "the-etruscan-language.html",
+      "cats": [
+        "linguistics",
+        "society"
+      ],
+      "topic": "Ancient inscriptions",
+      "description": "Read the script, sounds, grammar, words and longest texts of Etruscan, and judge what scholars know and still dispute.",
+      "aliases": "Etruscan Tyrsenian epigraphy morphology grammar syntax phonology writing system Swadesh list Pyrgi Vulci alphabet numerals dice case endings verbs loanwords names Raetic Lemnian Liber Linteus Zagreb Tabula Capuana Tabula Cortonensis Cippus Perusinus",
+      "related": [
+        "rosetta",
+        "etymology"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30T09:02:18Z",
+      "question": "How can we read a dedication when much of the language is lost?",
+      "when": "Late eighth century BCE to Roman times",
+      "where": "Etruria, central Italy",
+      "ideas": [
+        [
+          "language#writing",
+          "Recover reading direction before assigning sounds."
+        ],
+        [
+          "language#words",
+          "Compare endings across names and gift formulas."
+        ],
+        [
+          "language#change",
+          "Separate inherited patterns from borrowing."
+        ]
+      ],
+      "firstStamp": "2026-12-30T08:13:49Z"
     }
   ],
   "pages": [
@@ -15051,6 +15138,23 @@
       "updated": "2026-12-26T08:36:04Z",
       "wiki": "https://en.wikipedia.org/wiki/Self-adjoint_operator",
       "firstStamp": "2026-12-26T08:36:04Z"
+    },
+    {
+      "id": "term-swadesh-list",
+      "key": "term-swadesh-list",
+      "name": "Swadesh list",
+      "url": "glossary-swadesh-list.html",
+      "cats": [
+        "linguistics"
+      ],
+      "topic": "Glossary",
+      "description": "A Swadesh list is a set of basic meanings used to collect comparable vocabulary from different languages.",
+      "aliases": "Swadesh lists",
+      "related": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30T08:13:49Z",
+      "wiki": "https://en.wikipedia.org/wiki/Swadesh_list",
+      "firstStamp": "2026-12-30T08:13:49Z"
     }
   ],
   "tests": [
@@ -15069,7 +15173,8 @@
         "semantics",
         "inference",
         "etymology",
-        "rosetta"
+        "rosetta",
+        "etruscan"
       ]
     },
     {
@@ -15432,7 +15537,8 @@
         "fieldalgebras",
         "groups",
         "rings",
-        "galois"
+        "galois",
+        "structures"
       ]
     },
     {
@@ -15956,6 +16062,7 @@
           "why": "Study symmetry by itself, then use it to decide which equations have a formula.",
           "after": "sets",
           "pages": [
+            "structures",
             "groups",
             "rings",
             "galois"
@@ -17441,7 +17548,8 @@
           "pages": [
             "designdoc",
             "gamedesign",
-            "bevy"
+            "bevy",
+            "ridge"
           ],
           "leads": [
             "random",

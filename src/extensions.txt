@@ -37,3 +37,4 @@ flipbook|Draw a second ending with the same frame count and a softer landing.|Me
 ruststream|Disable one optional component and keep the training budget fixed.|Compare the same held-out sequences over repeated seeds and report one case where the change hurts.
 investing|Stress-test a fictional savings schedule with a year of missed deposits.|Keep the return assumption fixed and reconcile the change in contributions separately from growth.
 californiabar|Construct two fictional timelines for completing the steps.|Link each dependency to the relevant official source and mark every date that still needs confirmation.
+ridge|Add a best time that survives R until the window closes.|Finish twice, first quickly and then slowly. The shorter time must remain visible.

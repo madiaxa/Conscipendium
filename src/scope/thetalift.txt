@@ -1,0 +1,14 @@
+subject: The theta correspondence between forms on two groups, from Jacobi's theta function and the Weil representation to lifts, towers and the seesaw identity.
+kind: lesson
+foundations: kernel, symmetry, weil
+mechanism: pairs, seesaw
+worked: jacobi, second
+limits: metaplectic, traps
+evidence: jacobi, second
+applications: seesaw, proof
+mistakes: traps
+advanced: metaplectic, tower
+transfer: transfer
+compared: Stephen Kudla, Notes on the local theta correspondence, chapters I to IV; Dipendra Prasad, A brief survey on the theta correspondence; Wee Teck Gan, Explicit constructions of automorphic forms, sections 2 and 3
+left out: The proof of the Howe duality theorem and the exceptional theta correspondences, because each needs a course of its own. The text states the theorem and names who proved it.
+primary: weil, howe, gantakeda, rallis, sunzhu

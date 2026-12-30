@@ -16,3 +16,9 @@ A deterministic synchronous rule on a finite ring must eventually do what?|2|int
 Under the Life rule of birth at three and survival at two or three, what follows an isolated horizontal triple on an empty plane?|2|apply|Births are computed after removing dying cells.
 Why is car count conserved when each car simultaneously moves one site right only if empty on a ring?|2|explain|Conservation is equated with constant speed.
 Why do two distinct constant rows mapping to the same infinite row fail the finite-difference collision test for a Garden of Eden?|3|judge|Ordinary noninjectivity replaces finite-difference noninjectivity.
+# patterns|Moving patterns and physical models|life|Follow a glider through four generations on squared paper|Build a gate from two crossing streams > cellular#universal
+A glider in Conway's Game of Life repeats its|1|calculate|The four generations are counted as four cells.
+A steady stream of gliders crosses an input|2|interpret|The surviving gliders are thought to copy the input.
+Why did the lattice gas with six directions|3|explain|The square model is thought to violate a conservation law.
+In the simplest traffic automaton on a ring|2|calculate|More cars are thought to give more flow at every density.
+A reversible automaton computes the next bit|2|calculate|The next bit is copied in place of combining it with f.

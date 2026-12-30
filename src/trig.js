@@ -24,4 +24,10 @@
   $('#tgWave').innerHTML=line(42,14,42,140)+line(42,140,330,140)+line(42,80,330,80,'muted',dash)+label(18,27,'10')+label(18,86,'5')+label(18,145,'0')+label(46,164,'0 s')+label(186,164,'12 s')+label(321,164,'24 s')+'<path d="'+path+'" fill="none" stroke="var(--neg)" stroke-width="2.5"/>'+line(x(t),140,x(t),y(t),'red',dash)+dot(x(t),y(t))
   $('#tgHeight').textContent='At '+t+' s the seat is '+fmt(height(t))+' m high. First peak '+(5+r)+' m at '+period/4+' s. Frequency '+fmt(1/period)+' Hz.'
  })
+ sliders('#tgSum',[['Height of the cosine wave a',-5,5,.5,3],['Height of the sine wave b',-5,5,.5,4]],(a,b)=>{
+  const turns=Array.from({length:121},(_,i)=>3*i),size=Math.hypot(a,b),peak=(Math.atan2(b,a)/rad+360)%360
+  const wave=f=>turns.map(d=>[d,f(d*rad)])
+  plotChart('#tgSumPlot',[['a cos θ',wave(t=>a*Math.cos(t)),'neg'],['b sin θ',wave(t=>b*Math.sin(t)),'muted'],['sum',wave(t=>a*Math.cos(t)+b*Math.sin(t)),'red']],[0,360,-8,8],'angle θ (degrees)','height',size?[[peak,size,'peak','red']]:[])
+  $('#tgSumRead').textContent=size?'The sum is one wave with amplitude '+round(size,3)+' and its peak at '+round(peak,2)+'°. The two heights add to '+round(Math.abs(a)+Math.abs(b),1)+', and the peak '+(a&&b?'stays below that because the parts peak at different angles.':'equals that because only one part is left.'):'Both parts are zero, so the sum is zero at every angle.'
+ })
 })();

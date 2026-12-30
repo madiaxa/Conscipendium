@@ -1,0 +1,14 @@
+subject: Arakelov geometry treats ordinary size as one more prime, so that a lattice has a degree, a slope and a canonical filtration, and slopes limit what maps and short vectors can exist.
+kind: lesson
+foundations: product, degree
+mechanism: slope, filtration
+worked: minkowski, polygon
+limits: mistakes, inequality
+evidence: heights, minkowski
+applications: heights, proof
+mistakes: mistakes
+advanced: fields, inequality
+transfer: transfer, polygon
+compared: Bill Casselman, Stability of lattices and the partition of arithmetic quotients; Oded Regev, Lattices in computer science; Renaud Coulangeon and Gabriele Nebe, Slopes of Euclidean lattices, tensor product and group actions
+left out: Arithmetic intersection numbers on surfaces and the arithmetic Riemann–Roch theorem, because they need schemes and Green functions.
+primary: arakelov, grayson, harder-narasimhan, bombieri-vaaler, regev-sd, chen-yuan

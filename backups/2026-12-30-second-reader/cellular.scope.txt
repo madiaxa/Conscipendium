@@ -1,0 +1,14 @@
+subject: A cellular automaton is a grid of simple machines that all apply the same local rule at the same time, studied for its patterns, its power to compute and its use as a model.
+kind: lesson
+foundations: local, planes
+mechanism: codes, parity
+worked: parity, life
+limits: global
+evidence: life
+applications: physics
+mistakes: mistakes
+advanced: universal
+transfer: transfer
+compared: Stanford Encyclopedia of Philosophy, Cellular Automata; Wolfram, Statistical Mechanics of Cellular Automata, 1983; Wikipedia, Cellular automaton
+left out: Continuous-valued and quantum automata and the Ising model, because each needs physics that this lesson does not assume.
+primary: gard, martin, cook, omni

@@ -16,3 +16,10 @@ With one three-way key comparison per step, binary search of 63 sorted distinct 
 A scan costs 25 comparisons per query. An index costs 60 once and 5 per query. The first whole number of queries giving strict savings is [[#4]].|2|calculate|Breaking even is counted as saving.
 Why can binary search use few comparisons yet many head moves on a tape?|2|interpret|Every model is assumed to have direct addresses.
 A loop counts to the unsigned integer given by n input bits. How can the largest iteration count grow with n?|3|judge|Numeric value replaces encoding length.
+# equivalence|Equivalence of machine models|agreement|Write down what a snapshot holds in each of the four models|Work out the limits that hold for every model > machines#complexity
+In the lambda calculus, what does (λx.λy.x) a b|2|calculate|The last argument is taken because it was read last.
+One expression in the untyped lambda calculus|3|interpret|Uniqueness of a normal form is taken to mean that every order reaches it.
+Two machine models can each simulate the other.|2|judge|Equal computing power is confused with equal speed.
+Why is the Church–Turing thesis called a thesis|2|explain|Agreement between formal models is taken as a proof about informal methods.
+A Turing machine adds one to a binary number.|2|calculate|The move that turns back from the blank is left out.
+Four items have 24 possible orders.|3|calculate|The number of items is counted in place of the number of orders.

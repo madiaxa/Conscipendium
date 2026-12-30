@@ -148,7 +148,7 @@ def illustration(kind):
  return a+'</svg></div>'
 home=template[:template.index('<div class="layout">')].replace('Neural networks · Conscipendium','Conscipendium · Lesson library').replace('Skip to lesson','Skip to lessons').replace('aria-label="Open contents"','aria-label="Browse lessons"')
 home=re.sub('<meta name="description".*?>','<meta name="description" content="Find a hands-on lesson by subject or by the time you have available.">',home)
-home+='<main class="home" id="overview"><div class="anchors">'+''.join('<span id="'+k+'"></span>' for k in ['all','tutorials','cases','series','glossary','saved',*categories])+'</div><h1>Lesson library</h1><p class="intro">Explore '+str(len(lessons))+' hands-on lessons across '+str(len(categories))+' subjects, or follow one of '+str(len(catalog['tutorials']))+' step-by-step tutorials.</p>'+edition.tabs+'<div class="subjects" role="group" aria-label="Subjects"><button data-topic="all" aria-pressed="true"><span>All lessons</span><span class="count">'+str(len(lessons))+'</span></button>'
+home+='<main class="home" id="overview"><div class="anchors">'+''.join('<span id="'+k+'"></span>' for k in ['all','tutorials','cases','series','glossary','saved',*categories])+'</div><h1>Lessons</h1><p class="intro">Explore '+str(len(lessons))+' hands-on lessons across '+str(len(categories))+' subjects, or follow one of '+str(len(catalog['tutorials']))+' step-by-step tutorials.</p>'+edition.tabs+'<div class="subjects" role="group" aria-label="Subjects"><button data-topic="all" aria-pressed="true"><span>All lessons</span><span class="count">'+str(len(lessons))+'</span></button>'
 def subject_count(key):return '<span class="count">'+str(sum(key in p['cats'] for p in lessons))+'</span>'
 # Subjects are listed alphabetically so a reader can find one. Pages about the site itself come last.
 for key,name in sorted(categories.items(),key=lambda c:(c[0]=='project',c[1].lower())):home+='<button data-topic="'+key+'" aria-pressed="false"><span>'+name+'</span>'+subject_count(key)+'</button>'
@@ -164,7 +164,7 @@ labdir.mkdir(exist_ok=True,parents=True)
 def encode(obj):return json.dumps(obj,ensure_ascii=False,separators=(',',':'))
 def emit(path,s):path.write_text(s,encoding='utf8')
 (out/'LICENSE.txt').write_bytes((src.parent/'LICENSE').read_bytes())
-for name in ['mark.svg','style.css','DESIGN.md','STYLE.md','tests.css','tests.js','figures.js','paths.css','poster.css','deep.css','topics.css']:emit(assets/name,read(name)+('\n'+read('fieldwork.css') if name=='style.css' else ''))
+for name in ['mark.svg','directory.css','DESIGN.md','STYLE.md','tests.css','tests.js','figures.js','paths.css','poster.css','deep.css','topics.css']:emit(assets/name,read(name))
 emit(assets/'chessboard.js',read('chessboard.js'))
 # Papers and the files that belong to them are copied unchanged. DESIGN.md says how a lesson cites one.
 fonts=assets/'fonts'
@@ -263,7 +263,7 @@ for k,row in connections.items():
  for slug,name,a in row['skills']:
   search[k][a]+=' '+normalize(name)
 emit(assets/'search.js','window.searchTerms='+encode(search)+';\n')
-emit(assets/'style.css',read('style.css')+'\n'+read('learning.css'))
+emit(assets/'style.css','\n'.join(read(name) for name in ('style.css', 'learning.css', 'fieldwork.css')))
 emit(assets/'questions.js','const testData='+encode(catalog['tests'])+',questionBank='+encode(bank)+',exerciseBank='+encode(exercises)+',skillBank='+encode({k:v for k,v in skillbank.items() if v})+',testCounts='+encode({key:amount(key) for key in tested})+';\n')
 # A topic with fewer questions repeats itself too soon. DESIGN.md gives the rule.
 for g in catalog['tests']:
@@ -277,8 +277,28 @@ def fluid_part(name):
  for part in re.split(r'(?m)^// == ',read('fluid.js')+'\n'+read('fluid-page.js')):
   if part.startswith(name+' ==\n'):return part.split('\n',1)[1].strip('\n')
  raise ValueError('No part of the simulator is called '+name)
+def directory_header(page):
+    """Keep the laboratory's hideable intro and the directory's live title intact."""
+    start = page.index('<div id="topicIntro">' if '<div id="topicIntro">' in page else '<h1>')
+    navigation = page.index('<nav class="libraryTabs"', start)
+    end = page.index('</nav>', navigation) + len('</nav>')
+    banner = (
+        '<div class="surface">'
+        + front.bloom()
+        + page[navigation:end]
+        + page[start:navigation]
+        + '</div>'
+    )
+    page = page[:start] + banner + page[end:]
+    page = page.replace('class="home"', 'class="home paths catalogPage"', 1)
+    return page.replace('</head>', '<link rel="stylesheet" href="assets/directory.css"></head>')
+
 def write_page(url,s,slug):
  scripts=['catalog','shared']
+ if slug == 'paths':
+  s = s.replace('</head>', '<link rel="stylesheet" href="assets/directory.css"></head>')
+ elif slug in ('lessons', 'topics', 'projects', 'tests'):
+  s = directory_header(s)
  if slug in ('topics','dynamics','bifurcations','logisticmap','chaos'):scripts.append('orbit')
  if slug=='projects':scripts.append('projects')
  if slug in ('chess','advancedchess','deepblue'):scripts.append('chessboard')

@@ -1,0 +1,14 @@
+subject: A Galois representation turns the symmetries of algebraic numbers into matrices, whose traces at the primes count solutions of equations and agree with coefficients of modular forms.
+kind: lesson
+foundations: permutations, frobenius
+mechanism: ramification, tate
+worked: cubic, chebotarev
+limits: mistakes, ramification
+evidence: chebotarev, curve
+applications: forms, proof, unitary
+mistakes: mistakes
+advanced: deformation, unitary
+transfer: transfer, curve
+compared: Gebhard Böckle, Deformations of Galois representations; Vladimir Dokchitser, ℓ-adic representations and their associated invariants; Richard Taylor, Galois representations
+left out: Local deformation rings, the conjecture of Fontaine and Mazur and Serre’s conjecture on representations modulo ℓ, because they need p-adic Hodge theory, which has its own lesson.
+primary: deligne-serre, serre-1972, mazur, taylor-wiles, guerberoff

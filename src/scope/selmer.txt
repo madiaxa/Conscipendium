@@ -1,0 +1,14 @@
+subject: A Selmer group collects everything that passes all local tests for solutions of an equation, and Euler systems are families of special elements that bound its size from above.
+kind: lesson
+foundations: local, descent
+mechanism: bound, euler
+worked: worked, selmergroup
+limits: mistakes, selmergroup
+evidence: bsd, heegner
+applications: denominators, proof
+mistakes: mistakes
+advanced: iwasawa, cohomology
+transfer: transfer, bsd
+compared: Karl Rubin, Euler systems and Kolyvagin systems; Bjorn Poonen, The Selmer group, the Shafarevich–Tate group, and the weak Mordell–Weil theorem; Romyar Sharifi, Iwasawa theory
+left out: The construction of Kato’s Euler system and Selmer complexes, because they need the K-theory of modular curves and derived categories.
+primary: birch-sd, gross-zagier, mazur-wiles, kato, skinner-urban, ribet

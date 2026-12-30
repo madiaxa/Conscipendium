@@ -1,0 +1,9 @@
+# idea|Compare the same meanings
+Morris Swadesh chose everyday concepts for comparing languages. A researcher picks one published version, states the intended senses and records each language’s ordinary expression for each sense. Lists of 100 and 200 concepts have different numbering.
+# example|Two kinds of bark
+A tree’s covering and a dog’s call share a spelling in English. Only the covering belongs in the tree-bark slot. A word for a log could be related to the right answer and still miss the sense.
+# try|Choose a denominator
+Suppose six forms show evidence of common inheritance among ten comparable pairs. Move the number of missing pairs. Which fraction answers the question about comparable items?
+LAB
+# check|A limit on the comparison
+A cognate is a word inherited from a shared ancestor. Similar spelling alone can reflect chance or borrowing. Establish recurring sound correspondences before counting cognates. Even a well-supported percentage cannot by itself date a language split. Missing words can cluster in particular topics.

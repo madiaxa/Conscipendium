@@ -263,7 +263,7 @@ function review(p,library=[]){
  if(!p.sources.trim())stop(3,'Name your sources, or say that you worked the result out yourself.')
  for(const t of citeFaults(p))stop(3,t)
  const works=sourceLines(article(p)).length
- if(works&&works<12)note(3,'You cite '+works+(works===1?' source':' sources')+'. A new lesson needs at least 12, and 8 of them strong, before it is published.')
+ if(works&&works<20)note(3,'You cite '+works+(works===1?' source':' sources')+'. A new lesson needs at least 20, and 14 of them strong, before it is published.')
  const asked=new Set(),rows=rowsOf(p.questions).map((l,i)=>[i+1,readQuestion(l,ids)])
  for(const [n,q] of rows){
   if(q.fault)stop(5,'Question '+n+' '+q.fault+'.')

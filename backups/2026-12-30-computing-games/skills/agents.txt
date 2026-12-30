@@ -1,0 +1,35 @@
+# utility|Preferences under uncertainty|utility|Compare expected utility with expected money|Find the probability where two venues tie > agents#utility
+Which preference condition requires that every pair of options can be compared, allowing ties?|1|recall|Comparability is confused with consistency across triples.
+An agent ranks A above B and B above C. Transitivity requires which ranking?|1|interpret|Pairwise rankings are treated as unrelated.
+A lottery pays 16 or 100 with equal probability. For square-root utility its expected utility is [[#7]].|2|calculate|The square root is taken after averaging the prizes.
+A venue pays 90 in sunshine and 10 in rain. A hall pays 50 for sure. The two tie at a rain probability of [[#50]] percent.|2|calculate|The gain on a dry day is compared to the full rainy payoff.
+Which transformation always preserves expected utility rankings for all lotteries over nonnegative prizes when u is utility?|2|apply|Any rising transformation is assumed safe for lotteries.
+A robot chose the action with highest expected utility under accurate probabilities and suffered a rare loss. What follows?|3|judge|An outcome is taken as proof about the prior choice.
+# information|Signals and their value|information|Separate rainy warnings from all warnings|Compare the value of inspection after each report > agents#transfer
+Of 40 warnings, 10 coincide with rain. The observed percentage rainy among warnings is [[#25]].|1|calculate|All rainy days are used as denominator.
+Rain occurs on 20% of days. A warning occurs on half the rainy days and a quarter of dry days. Warnings occur on [[#30]] percent of all days.|2|calculate|Conditional rates are added without weights.
+A free forecast raises the optimal expected score from 47 to 55. If costs subtract points directly, its break-even fee is [[#8]] points.|2|calculate|The full forecast-assisted score is treated as its value.
+A binary warning is equally likely in rain and sunshine, and both reports occur. What does a warning do to the probability of rain?|2|interpret|A warning is assumed meaningful because of its label.
+A sensor always reverses two weather labels and the agent knows this. How useful is the observation before deciding?|3|apply|Accuracy as labeled is confused with information.
+Why might a perfectly accurate forecast have zero decision value even before booking?|3|judge|Accuracy is assumed to guarantee a change of action.
+# strategy|Policies and information sets|strategy|Write a plan for each observable message|Test whether both sender types will comply > agents#signals
+What is a policy for an agent with memory?|1|recall|Policy is confused with utility.
+A decision maker sees one of three messages and has two actions per message. There are [[#8]] complete pure plans.|2|calculate|Actions are multiplied by messages.
+A player must specify an action at two distinct information sets with three and four actions respectively. There are [[#12]] pure strategies.|2|calculate|Contingent choices are added.
+A simultaneous game has public payoffs but players cannot see each other's current moves. Which description fits?|2|interpret|Payoff knowledge is mistaken for observation of moves.
+A proposed strategy prescribes different actions at two nodes in the same information set. Why is that invalid?|2|apply|An unobserved event is used to choose an action.
+When are randomizing over full plans and behavioral randomization guaranteed equivalent in outcome possibilities in finite extensive games?|3|explain|Remembering one's past is confused with observing all opponents.
+# signals|Incentives to reveal information|signals|Try changing a single message for one sender type|Construct beliefs for two positive-probability reports > agents#signals
+In a Bayesian game, what can a player's type represent?|1|recall|A type is mistaken for a chosen action.
+A sender always prefers a hall. A warning leads to the hall and silence to a field. Messages are free. What does the sender prefer on a dry day?|2|interpret|The sender is assumed to share the recipient's objective.
+The prior chance of rain is 35%. Both sender types use the same positive probability of a warning. The posterior rain probability after a warning is [[#35]] percent.|2|calculate|Sender randomization is assumed to reveal type.
+Why does ordinary conditional probability fail to fix beliefs after an impossible message?|2|judge|An impossible message is assigned a posterior of zero.
+Which deviation tests a proposed Bayesian Nash equilibrium for a privately informed player?|3|explain|Joint improvement replaces individual incentives.
+A sender observes whether it rains and always prefers a hall. The receiver prefers a field at the prior. Construct an uninformative equilibrium with two free messages both used.|3|design|A biased sender is assumed able to force a preferred action.
+# joint|Coordination and coalitions|joint|Compute each deviation conditional on a recommendation|Check whether a proposed division lies in the core > agents#coalitions
+A mediator assigns exactly one of two players a prize of 8 by fair coin. The other gets 2. Each expected payoff is what?|1|interpret|The smaller payoff is left out.
+Two independent players claim a slot with probabilities 0.6 and 0.5. The probability of a clash is [[#30]] percent.|2|calculate|Individual chances are added.
+If claiming pays 4 against yielding and 0 against claiming, its expected payoff when the rival claims with probability 0.25 is [[#3]].|2|calculate|The rival's claim chance is used as its yield chance.
+A recommendation tells a player to yield. What comparison tests obedience in correlated equilibrium?|2|interpret|Conditional deviations are replaced by unconditional ones.
+Three interchangeable partners produce 0 alone, 6 in pairs and 15 together. Each Shapley value is [[#5]].|3|calculate|The final contribution is assigned to each partner.
+Three players can share 12, but any pair can secure 9. Explain why no allocation lies in the core.|3|explain|Equal sharing is assumed always stable.

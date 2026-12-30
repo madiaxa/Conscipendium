@@ -15,3 +15,8 @@ Hieroglyphs in the rings of Ramesses|2|explain|1=The names are believed to matte
 Put the steps toward reading hieroglyphs|2|recall|The stone is believed to have been read as soon as it was found.
 A stone carries the same decree|2|judge|A bilingual text is believed to be a dictionary.
 Scholars had a Greek translation of|3|explain|The delay is explained by a lack of effort and not by a wrong assumption.
+# system|How the signs work together|system|Read the table with the three jobs of a sign again|Write five English words without vowels and add a picture to each > rosetta#proof
+Why did the priests of 196|1|explain|1=The purpose of the text today is taken for its purpose then.
+An Egyptian word ends with|1|recall|2=Signs with the same sound are confused with signs that have no sound.
+A decipherment was built with|2|judge|1=Repeating the same evidence is taken for a new test.
+A scholar matches a group|2|judge|1=Knowing a meaning is confused with being able to read.

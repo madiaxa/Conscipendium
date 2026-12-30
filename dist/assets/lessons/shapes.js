@@ -70,4 +70,19 @@ sliders('#shBall',[['Height of the cut in parts of r',0,1,.05,.3]],h=>{
  $('#shBallPlot').innerHTML=g
  $('#shBallRead').innerHTML='<b>Both cuts have the area '+tidy(1-h*h,4)+' × πr².</b> Left: a disk whose squared radius is 1 − '+tidy(h*h,4)+' = '+tidy(1-h*h,4)+' in units of r². Right: the full disk, 1, without a hole of '+tidy(h*h,4)+'.'
 })
+// Regular polygons that share a perimeter of 24 cm
+sliders('#shPoly',[['Number of sides',3,40,1,4]],n=>{
+ const side=24/n,far=side/2/Math.sin(Math.PI/n),near=side/2/Math.tan(Math.PI/n),area=12*near,S=28,cx=310,cy=150
+ const corners=Array.from({length:n},(_,i)=>{const t=Math.PI/2+Math.PI/n+2*Math.PI*i/n;return [cx+far*S*Math.cos(t),cy+far*S*Math.sin(t)]})
+ $('#shPolyPlot').innerHTML=path(corners,'node','red',3)+ring(cx,cy,24/(2*Math.PI)*S,'','muted')+svgSeg(cx,cy,cx,cy+near*S,'ink',2,'5 4')+svgTag(cx+8,cy+near*S/2,'q')
+ $('#shPolyRead').innerHTML='<b>Area '+tidy(area,2)+' cm².</b> Each of the '+n+' sides is '+tidy(side,2)+' cm long and the apothem q is '+tidy(near,3)+' cm. The gray circle has the same perimeter and holds 45.84 cm².'
+})
+// Boxes around a pyramid, seen from the side
+sliders('#shStep',[['Number of steps',1,40,1,4]],n=>{
+ const W=360,H=240,cx=310,y0=20;let g=''
+ for(let i=1;i<=n;i++)g+='<rect x="'+(cx-W*i/n/2).toFixed(1)+'" y="'+(y0+H*(i-1)/n).toFixed(1)+'" width="'+(W*i/n).toFixed(1)+'" height="'+(H/n).toFixed(1)+'" fill="var(--node)" stroke="var(--red)" stroke-width="'+(n>20?1:2)+'"/>'
+ $('#shStepPlot').innerHTML=g+path([[cx,y0],[cx+W/2,y0+H],[cx-W/2,y0+H]],'','ink',3)
+ const sum=n*(n+1)*(2*n+1)/6
+ $('#shStepRead').innerHTML='<b>The staircase fills '+tidy(sum/n**3,4)+' of the box.</b> That is '+commas(sum)+'/'+commas(n**3)+', which is '+tidy(sum/n**3-1/3,4)+' more than one third.'
+})
 })();

@@ -43,3 +43,8 @@ Why can a measured oval|2|judge|1=Five points are believed to prove that a drawn
 A template with semiaxes 15|2|calculate|Half of the chord is given.
 A carpenter has cut an|3|design|Matching width and height are taken for proof of the shape.
 A tunnel has the shape|2|calculate|Half of the gap at the long side is used at every height.|Find how wide the ellipse is at this height.
+# orbits|Orbits and slices|orbits|Move the planet through equal times again|Find the position at a given time > fields
+An orbit has a semimajor axis|1|calculate|1=The distance to the focus is taken for the nearest distance.
+Where does a planet move|1|recall|1=The planet is believed to be faster on the wide part of its path.
+A small planet has a semimajor|2|calculate|1=The period is believed to grow in step with the axis.
+Two balls fit inside a cone|3|explain|1=The points of contact are placed on the rim.

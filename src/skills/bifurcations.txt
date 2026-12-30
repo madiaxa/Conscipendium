@@ -18,3 +18,13 @@ What crosses the imaginary axis at an ordinary Hopf onset?|1|explain|A continuou
 For ρ′ = 0.09ρ − ρ³ the positive constant radius is|2|calculate|The squared radius is reported as the amplitude.
 A saddle’s outgoing path returns to that same saddle. What connection is this?|2|interpret|A long excursion is assumed to require different endpoints.
 Reducing excess drive by four repeatedly doubles a large period. Which scaling fits best?|3|judge|All diverging periods are assumed to share the same law.
+# lyapunov|Stability and normal forms|lyapunov|Follow V along a solution in the experiment again|Reduce a field to its lowest terms > bifurcations#derive
+Which property makes V = x²|1|explain|2=A quantity that stays constant is believed to prove attraction.
+For x′ = −x³ + x⁵ and V = x²|3|calculate|1=The sign near zero is assumed to hold everywhere.
+At an equilibrium the slope of the field|2|interpret|2=The slope in the parameter is overlooked.
+For x′ = h + x² the resting|2|calculate|1=The rate is taken to be proportional to the distance from the fold.
+# doubling|Period doubling and imperfection|doubling|Raise the parameter through the first flip again|Explain why many maps share one ratio > logisticmap#two
+The logistic map x → rx(1 − x) has|2|calculate|2=The slope is set to zero and not to −1.
+Three thresholds for period doubling|2|calculate|1=The quotient of the gaps is taken upside down.
+A fixed point flips, and|1|recall|1=The two names are exchanged.
+A strip that is already|3|interpret|1=The behavior of the perfect strip is expected.

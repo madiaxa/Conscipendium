@@ -1,0 +1,14 @@
+subject: A rational agent chooses the action with the best expected result given what it knows, and strategic games study several such agents whose choices affect one another.
+kind: lesson
+foundations: utility, strategy
+mechanism: axioms, signals
+worked: information
+limits: paradoxes
+evidence: axioms, paradoxes
+applications: costly
+mistakes: mistakes
+advanced: joint, coalitions
+transfer: transfer
+compared: Stanford Encyclopedia of Philosophy, Normative Theories of Rational Choice; Russell and Norvig, Artificial Intelligence, chapters on agents and decisions; Osborne and Rubinstein, A Course in Game Theory, table of contents
+left out: Bargaining, repeated games and learning by reinforcement, because Game Theory and other lessons treat them or need more space than one section.
+primary: ells, kt, spence, lemons

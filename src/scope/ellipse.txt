@@ -1,0 +1,14 @@
+subject: The ellipse as a curve that can be drawn, sliced from a cone, described by equations, measured and found in the orbits of planets.
+kind: lesson
+foundations: pins, foci
+mechanism: coordinates, cone
+worked: series, position
+limits: measure, mistakes
+evidence: orbits
+applications: earth, orbits
+mistakes: mistakes
+advanced: series, focusline
+transfer: template
+compared: OpenStax, College Algebra 2e, section 8.1; University of British Columbia, Mathematics 309, chapters 3 and 4; Cooper, A few eccentric notes on conic sections
+left out: The theory of elliptic functions and projective conics, because they need tools that this lesson does not assume.
+primary: comet, villarino, shankar, pain, wgs

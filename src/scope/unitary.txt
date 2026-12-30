@@ -1,0 +1,14 @@
+subject: Unitary groups of positive definite Hermitian lattices, the classes and masses of their genera, and automorphic forms on them as functions on a finite set with Hecke operators.
+kind: lesson
+foundations: lattices, genus, definite
+mechanism: mass, hecke, forms
+worked: ranktwo, rankthree
+limits: strong, traps
+evidence: rankthree, elliptic
+applications: elliptic, proof
+mistakes: traps
+advanced: congruence, strong
+transfer: transfer
+compared: Matthew Greenberg and John Voight, Lattice methods for algebraic modular forms on classical groups; Assaf, Fretwell, Ingalls, Logan, Secord and Voight, Definite orthogonal modular forms; John Voight, Quaternion Algebras, chapters 25 and 41
+left out: The endoscopic classification of the forms and the general mass formula with all local factors, because both need theory beyond this lesson. The text gives masses that are computed from complete lists.
+primary: gross, kneser, hoffmann, schiemann, mazur

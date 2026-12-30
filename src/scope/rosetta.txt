@@ -1,0 +1,14 @@
+subject: The Rosetta Stone, what it says and where it comes from, and the decipherment of Egyptian hieroglyphs that began with it.
+kind: study
+question: setting, belief
+people: demotic, test
+method: test, misfit
+data: decree, older
+mechanism: system
+criticism: belief, unsettled
+replication: proof
+legacy: proof, lesson
+open: unsettled
+compared: Budge, The Rosetta Stone, 1913; Robinson, The Last Man Who Knew Everything, chapters 10 and 15, 2023; British Museum, collection record EA24; Scalf, The Rosetta Stone, 2023
+left out: The full text of the decree, because it is linked. Egyptian grammar, because it would need a lesson of its own.
+primary: fordham, demotic, bm, polis, canopus

@@ -2745,16 +2745,18 @@ for(const q of ['Weil representation','seesaw identity'])assert(results(q).inclu
 run('siegel-weil-formula-and-the-length-of-a-lift',activityTools+`
 reports('swAvgRead','0, 2, 2');reports('swAvgRead','2/3 × 2 = 1.333');reports('swLeechRead','720 vectors of squared length 2 force 179,280');adjust('swLeechParam0',0);reports('swLeechRead','196,560')
 adjust('swSizeParam0',200);reports('swSizeRead','0.42')
+adjust('swDensParam1',24);reports('swDensRead','besides 23 is <b>1.326</b>');adjust('swDensParam0',5);reports('swDensRead','One density is 0')
 endpoints()
 assert(results('Siegel-Weil').includes('siegel-weil-formula-and-the-length-of-a-lift.html'))
 `)
 run('poincare-series-and-bessel-periods',activityTools+`
 adjust('pcHoroParam1',24);reports('pcHoroRead','−24.00');adjust('pcTauParam0',20);reports('pcTauRead','p₁(1) is 2.84')
+adjust('pcKloosParam1',199);reports('pcKloosRead','all 45 dots')
 endpoints()
 for(const q of ['Kloosterman sum','Bessel period'])assert(results(q).includes('poincare-series-and-bessel-periods.html'),q)
 `)
 run('characters-of-finite-matrix-groups',activityTools+`
-reports('fgFillRead','the group has 48 elements');reports('fgLabelRead','has dimension 16 and is cuspidal')
+reports('fgFillRead','the group has 48 elements');reports('fgLabelRead','has dimension 16 and is cuspidal');reports('fgRowRead','add up to <b>0</b>')
 endpoints()
 assert(results('cuspidal representation').includes('characters-of-finite-matrix-groups.html'))
 `)
@@ -3406,6 +3408,11 @@ adjust('mcSetParam1',1);includesText('mcRead','[-14]')
 adjust('mcSetParam0',0);includesText('mcRead','[]')
 includesText('costRead','124 versus 120')
 adjust('costSetParam0',32);includesText('costRead','6 searching')
+for(let n=0;n<=31;n++){
+ adjust('tmSetParam0',n);adjust('tmSetParam1',12)
+ includesText('tmRead','which is '+(n+1)+'.')
+}
+adjust('tmSetParam0',7);includesText('tmRead','Stopped after 8 moves. The tape reads 1000')
 `)
 run('automata',machineControls+`
 includesText('dfaResult','3, 5')
@@ -3417,12 +3424,23 @@ for(let n=0;n<=8;n++)for(let i=0;i<2**n;i++){
 }
 adjust('dfaBits','10x');includesText('dfaResult','Enter up to')
 assert.equal($('#dfaRun').innerHTML,'')
+for(let n=0;n<=8;n++)for(let i=0;i<2**n;i++){
+ const word=n?i.toString(2).padStart(n,'0'):''
+ adjust('pdaBits',word)
+ includesText('pdaResult',word==='0'.repeat(n/2)+'1'.repeat(n/2)?'Accept.':'Reject')
+}
+adjust('pdaBits','2');includesText('pdaResult','Enter up to')
 `)
 run('computability',machineControls+`
 includesText('bbRead','State A. Head at 0. Marks 2')
 adjust('bbSetParam0',6);includesText('bbRead','H (halted). Head at 0. Marks 4')
 adjust('bbSetParam1',1);includesText('bbRead','State A. Head at 0. Marks 4')
 adjust('bbSetParam0',0);includesText('bbRead','Marks 0')
+for(const [states,steps,marks] of [[2,6,4],[3,21,5],[4,107,13],[5,47176870,4098]]){
+ const run=runToEnd(tables[states])
+ assert.equal(run.steps,steps)
+ assert.equal(run.marks,marks)
+}
 `)
 run('cellular-automata',machineControls+`
 includesText('caRead','Positions -8, 8.')
@@ -3438,6 +3456,11 @@ for(let n=0;n<256;n++){
 adjust('caSetParam0',170);adjust('caSetParam1',1);adjust('caSetParam2',-15)
 includesText('caRead','0 marked.')
 adjust('caSetParam3',1);includesText('caRead','Positions 15.')
+includesText('lifeRead','Glider, generation 0. Live cells: 5')
+adjust('lifeAge',40);includesText('lifeRead','generation 40. Live cells: 5')
+let methuselah=start(patterns[2][1])
+for(let i=0;i<1103;i++)methuselah=nextGeneration(methuselah)
+assert.equal(methuselah.size,116)
 `)
 run('rational-agents',machineControls+`
 includesText('agRead','67.60. Maximum fee 15.60')
@@ -3449,6 +3472,10 @@ for(const prior of [0,15,30,50,100])for(const a of [0,50,100])for(const b of [0,
  adjust('agSetParam0',prior);adjust('agSetParam1',a);adjust('agSetParam2',b)
  assert(!/NaN|Infinity/.test($('#agCases').textContent+$('#agRead').textContent))
 }
+includesText('eduRead','Only the more productive group studies. The signal is believed, and rightly. Both groups would be better off')
+adjust('eduSetParam0',.5);includesText('eduRead','Both groups study')
+adjust('eduSetParam0',2);includesText('eduRead','Nobody studies')
+adjust('eduSetParam0',1.05);adjust('eduSetParam1',80);includesText('eduRead','gains from the signal')
 `)
 run('algorithmic-game-theory',machineControls+`
 includesText('routeRead','equilibrium 100.0%')
@@ -3457,4 +3484,7 @@ adjust('routeSetParam1',90);includesText('routeRead','equilibrium 0.0%')
 includesText('bidRead','Kim pays 6 and gains 1')
 adjust('bidSetParam0',6);includesText('bidRead','Jo wins')
 adjust('bidSetParam1',16);adjust('bidSetParam0',12);includesText('bidRead','Kim pays 10 and gains -3')
+includesText('reserveRead','No reserve earns 0.333, and the best reserve, 0.50, earns 0.417')
+adjust('reserveSetParam1',1);adjust('reserveSetParam0',50);includesText('reserveRead','earns 0.250 on average')
+for(let bidders=1;bidders<=10;bidders++)for(let i=0;i<=100;i++)assert(revenue(i/100,bidders)<=revenue(.5,bidders)+1e-12)
 `)

@@ -1,0 +1,23 @@
+# script|Script and sound|script|Separate the written sign from its interpretation|Propose a test for a damaged letter
+Which step converts Etruscan signs into a|2|interpret|A change of alphabet is mistaken for a change of language.
+A model alphabet contains a letter absent|2|interpret|A copied alphabet is treated as a list of sounds in ordinary use.
+Which change would exemplify syncope in an|2|interpret|A change in vowel position is confused with a change in grammatical role.
+Etruscan writers dropped the borrowed letters B|2|explain|A gap in the letters is taken for a gap in the writing skill and not in the sounds.
+In southern Etruscan spelling sigma writes s|2|interpret|One letter is assumed to have the same sound in every city.
+An Etruscan verb is spelled farice in|2|interpret|An early and a late spelling are taken for two different words.
+# grammar|Roles and endings|grammar|Mark the person, action and object on the jar|Recover a relationship from a name ending
+What relation does larθal most likely express|2|interpret|The parent and the child are reversed.
+Why translate mini as me on a|2|interpret|The speaker of a formula is assumed to be a human donor.
+What do the final letters of turce|2|interpret|A past ending is read as a marker of person or place.
+In the Etruscan phrase cn śuθi, “this|3|interpret|Every noun is expected to carry an object ending, as in Latin.
+In 30 Etruscan past-tense clauses with a|2|calculate|A strong preference is reported as a rule without exceptions.
+Etruscan forms 19 as “one from twenty.”|1|recall|A numeral is expected to be built by addition.
+# pyrgi|Evidence for meaning|pyrgi|Compare the shared event on the gold sheets|Identify a word whose sense changes with the context
+What supports aligning the Pyrgi texts before|2|interpret|Parallel accounts are assumed to be literal translations.
+Why hesitate before using a word meaning|2|interpret|A narrower social role is equated with the broader meaning.
+What most helps distinguish a number of|2|interpret|A number is interpreted without checking the genre.
+# methods|Methods and kinship|methods|Give a word a meaning from its settings|Separate a language family from a genetic ancestry
+On two Etruscan dice the word ci,|2|calculate|A disputed value is treated as settled without the rule behind it.
+A word occurs in many Etruscan epitaphs|3|judge|A meaning is taken from a similar foreign word and not from the uses.
+Etruscan and Raetic share genitives in s|3|explain|A shared alphabet is taken as proof of a shared family.
+Ancient DNA shows that most Etruscans had|3|judge|Ancestry is assumed to decide which language a people speaks.

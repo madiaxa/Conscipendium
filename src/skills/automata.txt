@@ -16,3 +16,10 @@ For words ending in 00, which continuation distinguishes the empty prefix from p
 Which language requires unbounded memory to recognize exactly?|2|interpret|A fixed pattern is confused with equal arbitrary counts.
 In a pumping argument against regularity, who may choose the legal repeated segment after a long word is fixed?|3|explain|One failed decomposition is considered sufficient.
 Design a stack recognizer for any number of zeros followed by exactly that many ones, including the empty word.|3|design|Equal totals are checked without checking order.
+# languages|Expressions, machines and stacks|regex|Remove one state from the machine for an even number of ones|Trace a stack on a word that fails in the middle > automata#stack
+What does Kleene's theorem state|1|recall|Patterns are thought to be stronger because they look more flexible.
+State p leads to k on R,|2|apply|The loop is used exactly once.
+Why does recognizing even-length palindromes|3|explain|The machine is thought to see the end of the word in advance.
+A pattern matcher tries one path at a time|2|judge|Going back is thought to affect answers and not time.
+A complete DFA must report whether the fourth|2|calculate|The guessing machine is counted in place of the deterministic one.
+Three independent parts of a device have 3, 4|1|calculate|The numbers of states are added.

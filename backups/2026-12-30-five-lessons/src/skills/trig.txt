@@ -1,0 +1,55 @@
+# ratios|Ratios in a right triangle|sides|Choose the ratio for each pair of sides again|Resolve a force into two parts > vectors
+Two right triangles share an|1|explain|1=Equal angles are believed to force equal heights.
+A person knows a cable|1|apply|2=The tangent is used although the run is not known.
+Which side stays the hypotenuse|1|recall|1=The hypotenuse is taken for the side opposite whichever angle is chosen.
+A 2 m horizontal run|1|calculate|The 8 m added to the run are added to the rise as well.
+For a right triangle with|1|calculate|The run is divided by the rise.
+Match each ratio to its|1|recall|Sine and cosine trade places.
+A 6 m ladder leans|2|calculate|The cosine is used, because the ladder is confused with the ground.|The wall is opposite the angle at the ground. Its foot is adjacent.
+Set the ramp so that|2|design|The slope of 1 in 12 is read as an angle of 12°.
+# exact|Exact values|exact|Read the two special triangles again|Find exact values with the addition formula > trig#combine
+Which acute angle has a|1|recall|2=The angles of the triangle with sides 1, 2 and √3 are mixed up.
+A 10 m line inclined|1|calculate|The cosine of 30° is used for the rise.
+An equilateral triangle with sides|2|calculate|The area is found as half the product of two sides.|Draw the height. It cuts the triangle into two right triangles.
+Match each expression with its|1|recall|The values for 30° and 60° are exchanged.
+# radians|Radians and arcs|turns|Roll the radius along the rim again|Find out why derivatives need radians > calculus#rules
+A turn sweeps an arc|1|recall|3=A radian is confused with a quarter turn.
+An arc of 18 cm|1|calculate|The arc is multiplied by the radius.
+Match degree measures to radians.|1|recall|180° is taken to be 2π.
+A sector of a circle|2|calculate|The angle in degrees is put into the formula for radians.|Turn 72° into a part of a full turn.
+# circle|The unit circle|circle|Move the point around the circle again|Write points of the circle as complex numbers > gaussian
+A unit circle point is|1|interpret|2=The sine is read from the horizontal axis.
+Why is tan 270° undefined?|2|explain|1=The sine and the cosine of 270° are mixed up.
+A unit circle point has|2|calculate|The root is taken with a plus sign, although the point lies below the axis.
+Select all angles whose sine|1|interpret|The zeros of the cosine are chosen.
+Match each angle to its|1|recall|The coordinates are given as (sine, cosine).
+An angle between 90° and|2|calculate|The sign of the cosine in the second quadrant is lost.|Find the size of the cosine first, then its sign.
+# inverse|Inverse functions and equations|inverse|Find both angles with the same sine again|Give a robot arm two ways to reach a point > robotics
+Which pair solves sin θ|2|calculate|1=The second solution for the cosine is given.
+What extra information does atan2(y,|2|explain|The quotient y/x is believed to keep the quadrant.
+In degrees the principal value of arccos(−1/2)|2|calculate|The angle is reported as 60° or −60°.
+In degrees the principal value of arctan(−1)|1|calculate|135° is given, which lies outside the range of the arctangent.
+Select every solution of 2|3|calculate|Dividing by the sine loses the solutions where it is zero.|Bring everything to one side and take out a common factor.
+# identities|Combining angles|combine|Add two turns in the experiment again|Prove an identity with rotation matrices > vectors#matrix
+Which expression always equals sin(2θ)?|1|recall|1=A factor inside the sine is moved in front of it.
+Exactly, sin 75° = (√6|2|calculate|The sine of a sum is taken for the sum of the sines.|Write 75° as 45° + 30°.
+If sin θ = 1/5,|2|calculate|The square is forgotten, which gives 2/5.|Use a formula that contains only the sine.
+The largest value of 3|3|apply|The amplitudes 3 and 4 are added.|Compare with R cos(x − φ) and expand it.
+# waves|Waves|waves|Change the wheel and watch the wave again|Take a wave apart into pure tones > sound
+If a wheel doubles its|2|explain|1=The size of the wheel is believed to change the time for a turn.
+A wave repeats every 4|1|calculate|The period is given as the frequency.
+A seat moves between heights|1|calculate|The full distance between the heights is taken for the amplitude.
+Set the amplitude and the|2|interpret|The distance from the lowest to the highest point is taken for the amplitude.
+The height h(t) = 5|2|calculate|The number in front of t is taken for the period.|A full turn of the angle is 2π.
+# oblique|Triangles without a right angle|oblique|Compare the two laws on the same triangle again|Measure a triangle on a sphere > surface
+Which information directly suits the|1|recall|1=Three angles are believed to fix the size of a triangle.
+Given two sides and an|2|explain|2=The two solutions are blamed on the sum of the angles.
+Sides 3 and 5 meet|1|calculate|The Pythagorean theorem is used although the angle is not right.
+Side a = 4 faces|1|calculate|The sines are put on the wrong sides of the equation.
+Two sides of a triangle|2|calculate|The product of the sides is halved without the sine.|The height above one side is the other side times the sine.
+A triangle has sides of|3|calculate|The largest angle is looked for opposite the shortest side.|The largest angle faces the longest side. Use the cosine law.
+# survey|Surveying|survey|Measure the tower from two places again|Judge how an angle error grows with distance > measurement
+Why is a survey using|2|explain|1=The sum of the angles is believed to matter and not the difference of their tangents.
+The elevation angle to the|1|calculate|The height of the eye is not added.
+From a point on level|3|calculate|The two distances are treated as one distance from the first point.|Write the distance to the foot as h divided by a tangent, once for each angle.
+A surveyor wants the height|2|design|One angle alone is believed to give the height.

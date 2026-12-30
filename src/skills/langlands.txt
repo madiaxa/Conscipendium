@@ -5,6 +5,8 @@ Which property of the L-function|2|recall|1=The Euler product is believed to nee
 Match each object on the Galois side|2|recall|The level and the central character are exchanged.
 Count the solutions of x² ≡|1|calculate|A solution and its negative are counted as one.|List the squares modulo p.
 Explain what the two sides of|2|explain|The two sides are believed to be equal by definition.
+The neighbor operator on two classes of|1|calculate|1=The difference is taken in the wrong order.
+What takes the place of an automorphic form|2|recall|1=The version over finite fields is confused with the one over ℂ.
 # functoriality|Functoriality and transfers|functoriality|Calculate the eigenvalues of a symmetric power again|Find the transfer that belongs to a tensor product
 A form on GL₂ has at p the scaled|2|calculate|1=The middle eigenvalue is left out.
 The 5th symmetric power|1|calculate|The dimension is taken to be 5.
@@ -12,9 +14,11 @@ What happens under base change|3|judge|Base change is believed to change the ran
 A matrix with the eigenvalues α|2|calculate|The trace is squared without the subtraction of 1.|Expand t².
 Let V be the 2-dimensional representation|2|calculate|The product is split into two pieces of dimension 3.
 A form f on GL₂ over|2|apply|The eigenvalues are squared at split primes too.
+A form on GL₂ of weight 2 has the eigenvalue|2|calculate|3=The division by √p is forgotten.
 # groups|Dual groups and known results|lgroup|Find the dual group of a small group again|Sort open and proved cases of functoriality
 Which group is the complex dual group|2|recall|1=The dual group is believed to be the group itself.
 Which of these statements is a theorem|2|recall|2=Functoriality is believed to be proved in general.
 Suppose that the full Langlands correspondence|3|judge|1=Purity of Galois eigenvalues is confused with the position of zeros.
 Which statements are proved in 2026|2|recall|Artin’s conjecture is believed to follow from class field theory in general.
 Match each group with its complex|2|recall|All classical groups are believed to be their own duals.
+At a prime p an elliptic curve over ℚ gets a|2|interpret|2=A node is confused with good reduction.

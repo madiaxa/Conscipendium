@@ -33,3 +33,10 @@ If claiming pays 4 against yielding and 0 against claiming, its expected payoff 
 A recommendation tells a player to yield. What comparison tests obedience in correlated equilibrium?|2|interpret|Conditional deviations are replaced by unconditional ones.
 Three interchangeable partners produce 0 alone, 6 in pairs and 15 together. Each Shapley value is [[#5]].|3|calculate|The final contribution is assigned to each partner.
 Three players can share 12, but any pair can secure 9. Explain why no allocation lies in the core.|3|explain|Equal sharing is assumed always stable.
+# foundations|Axioms, paradoxes and costly signals|axioms|Measure the utility of one prize by finding a point of indifference|Find the range of signals that separates two types > agents#costly
+In the proof of the von Neumann–Morgenstern|2|interpret|Utility is taken to be a price or a feeling that is known in advance.
+A person bets on a ball drawn from an urn|2|interpret|The pattern is explained by a belief about the number of black balls.
+Why can education separate two groups|3|explain|The signal is thought to work because it raises output.
+An agent is indifferent between a prize x and a|1|calculate|The chance is reported without converting it to the scale.
+Car quality is spread evenly from 0 to 2,|2|calculate|The average over all cars is used in place of the cars on offer.
+A high wage is 9 and a low one 5.|2|calculate|The cost is compared with the wage and not with the increase in the wage.

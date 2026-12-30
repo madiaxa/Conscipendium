@@ -1,0 +1,16 @@
+# laws|Operation laws|laws|Try all eight triples on the cards|Construct an associative operation without an identity
+How many inputs does a constant take|2|interpret|A constant is assumed to take a dummy input.
+A finite operation table has each symbol|2|interpret|Unique solutions are confused with an identity or associativity.
+What additional law turns a right rack|2|interpret|Self-distribution and idempotence are confused.
+Which structure is guaranteed by associativity and|2|interpret|The existence of inverses is assumed without evidence.
+# rings|Rings and orders|rings|Find the least common multiple among the divisors|Compare a lattice complement with a relative pseudocomplement
+Which product refutes the integral domain property|2|interpret|The factors are checked individually without reducing their product.
+What is the join of 4 and|2|interpret|A lower bound is chosen in place of an upper bound.
+In the three-element Heyting chain with middle|2|interpret|An implication is evaluated as if every chain were Boolean.
+# modules|Scalar actions and products|modules|Write down the input and output sets of each operation|Find a Cauchy sequence whose limit is missing
+Why can an integer module with a|2|interpret|Uniqueness of expansion is overlooked.
+What distinguishes a real inner product from|2|interpret|The result of a bilinear map is assumed to be a vector.
+What extra condition makes an inner product|2|interpret|Finite dimension is mistaken for a requirement of completeness.
+# universal|Universal properties|universal|Evaluate a word on two chosen group elements|Describe the relation needed to produce a cyclic group
+Which construction shows that fields cannot be|2|interpret|The product of fields is assumed to inherit all field axioms.
+What must a map from generators into|2|interpret|A universal extension is assumed to be a bijection.

@@ -1,0 +1,6 @@
+<path fill="var(--neg)" d="M30 131 176 53 370 110 218 199 30 143Z"/>
+<path fill="var(--tint)" stroke="var(--neg)" d="M30 131 176 53 370 110 218 187Z"/>
+<path stroke="var(--red)" stroke-width="4" stroke-dasharray="6 9" d="M124 127 196 90 268 121"/>
+<path fill="var(--red)" d="M100 81 129 68 158 79 158 124 129 138 100 127Z"/>
+<path stroke="var(--paper)" stroke-width="3" d="M100 81 129 93 158 79M129 93V138"/>
+<circle fill="var(--ink)" cx="268" cy="111" r="14"/>

@@ -1,0 +1,14 @@
+subject: Hecke characters are multiplicative functions on the ideals of a number field, and their L-functions take values that become fractions after division by a period.
+kind: lesson
+foundations: characters, series
+mechanism: functional, tate
+worked: conductors, functional
+limits: mistakes, size
+evidence: divisors, size
+applications: denominators, proof
+mistakes: mistakes
+advanced: tate, anticyclotomic
+transfer: transfer, periods
+compared: Bjorn Poonen, Number theory II (notes by Eva Belmont); Guido Kings and Johannes Sprang, Algebraicity of critical Hecke L-values; J. S. Milne, Class Field Theory
+left out: Construction of p-adic L-functions of Katz and the proof of the algebraicity theorem over general CM fields, because they need Hilbert modular varieties.
+primary: hecke, hurwitz, damerell, deligne, finis, ribet

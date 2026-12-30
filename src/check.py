@@ -289,7 +289,18 @@ for k in places:
  assert text.count('class="pathNext"')==1 and 'href="paths.html#'+k+'"' in text,k
  if not paths.choices(k,places):print('Nothing follows',k,'on its map. Add "leads" to its branch.')
 print(len(catalog['paths']),'maps,',len(places),'pages on them.')
+# The quality bar (STYLE.md). Pages on the repair list are reported. Every other page has to meet the whole bar.
+import quality
+failing=quality.summarize(quality.measure())
+for key,faults in failing.items():
+ print('Below the quality bar:',key)
+ for rule,message in faults:print('  '+rule+': '+message)
 # This comes last, so that one unfinished page does not hide the other checks. With --draft it is only a reminder.
 short='New pages need more numbered sources before they are published (STYLE.md, Citations): '+'; '.join(unsourced)
-if unsourced and '--draft' in sys.argv:print(short)
-else:assert not unsourced,short
+missed='These pages miss the quality bar in STYLE.md and are not on the repair list: '+', '.join(failing)+'. The faults are listed above.'
+if '--draft' in sys.argv:
+ if unsourced:print(short)
+ if failing:print(missed)
+else:
+ assert not unsourced,short
+ assert not failing,missed

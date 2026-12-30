@@ -28,6 +28,8 @@ For a first lesson, [plan the final problem](#from-an-idea-to-a-finished-page), 
 | Plan or extend a series, such as the one for the California Bar exam | [Plan a series of lessons](#plan-a-series-of-lessons) |
 | Write step-by-step instructions | [Add a tutorial](#add-a-tutorial) |
 | Show an idea at work in a real event | [Add a case study](#add-a-case-study) |
+| Make sure that a page covers its own subject | [Required parts of a subject](#required-parts-of-a-subject) and [the scope file](#the-scope-file) |
+| See how far a page is from the standard | [The quality bar](STYLE.md#the-quality-bar) and [the repair list](#the-repair-list) |
 | Use a photograph, a map or a scan | [Outside images](#outside-images) |
 | Define a term for search and review | [Add a glossary entry](#add-a-glossary-entry) |
 | Add research of our own | [Add to Conscipendium’s Exploration](#add-to-conscipendiums-exploration) |
@@ -77,7 +79,7 @@ Brevity comes last because its cost is hidden. A writer who already understands 
 
 Two rules follow.
 
-- **No page has a target length.** Do not cut to reach a word count, and do not add words to reach one. The reading time on a card tells the reader what to expect. It is not a limit.
+- **Every page has a floor, and no page has a ceiling.** No lesson or case study is published below 3,000 words that teach. [The quality bar](STYLE.md#the-quality-bar) gives the other floors. A page under a floor is missing something the reader needs, so add the missing part of the subject and never padding. Do not cut a page to reach a word count. The reading time on a card tells the reader what to expect. It is not a limit.
 - **Long is not the same as clear.** A sentence that repeats, praises, hedges or wanders makes the reader work for nothing. Removing it helps comprehension, so remove it.
 
 ### What the difference looks like
@@ -102,7 +104,7 @@ Ask what the reader will have at the end. That settles the kind of page before y
 | --- | --- | --- | --- |
 | Understand why something behaves as it does | A **lesson** | An idea that they can use in a new case | A question, experiments, a transfer problem and a place on a Lesson Path |
 | Do or make something | A **tutorial** | A finished object or a working result | Numbered steps, a check for each risky step and an honest time. Photographs are encouraged. |
-| See where an idea mattered | A **case study** | A judgment about one real event | A timeline, real numbers, open questions and, for a real event or product, at least one outside image |
+| See where an idea mattered | A **case study** | A judgment about one real event | A timeline, real numbers, open questions and, for a real event or product, at least two outside images |
 | Recall what a word means | A **glossary entry** | A definition that they can apply | A drawing or an experiment, an example and a likely mistake |
 | Solve an open problem independently | A **project** | A result a second person can check | A brief, relevant tools and background, constraints, a rubric, an optional worked approach and another question |
 | Play with a system, with no lesson to finish | A **simulation** in the Laboratory | A feeling for how it responds | A goal to try, a result in words and a link to the lesson behind it |
@@ -112,7 +114,7 @@ Ask what the reader will have at the end. That settles the kind of page before y
 - If a lesson has no question that a newcomer would ask, it may be a glossary entry.
 - If an experiment is worth returning to after the lesson is understood, it may also deserve a place among the simulations.
 - If you have found out something yourself, it goes into [Conscipendium’s Exploration](#add-to-conscipendiums-exploration) at the end of a lesson, not into the lesson itself.
-- If two kinds fit, make the smaller one first.
+- If two kinds fit, choose the one whose [required parts](#required-parts-of-a-subject) you can cover completely.
 
 # Part 2. Teaching
 
@@ -125,13 +127,15 @@ Work in this order. Each stage leaves something on paper, so that a weak idea fa
 | 1. Aim | Write one sentence: “After this page the reader can …” Use a verb that you could watch, such as *predict*, *sort* or *work out*. | One outcome | You could see whether a reader had reached it. |
 | 2. Final problem | Write a new problem that tests the outcome, with its full answer. | A transfer problem | It needs a choice of method, not only a calculation. |
 | 3. Ideas | List every idea that the answer uses, in the order in which each needs the last. | An ordered list of ideas | Each link follows from the one before, or from a skill you will name at the top. |
-| 4. Sources | Find the strong source behind each claim. Give each work a short name for its citations. | A list of claims with passages | No claim rests on memory, and the page meets its [minimum](STYLE.md#citations). |
-| 5. Mistakes | For each idea, write what a sensible newcomer would wrongly expect. | One likely mistake for each idea | You know what the experiment has to reveal. |
-| 6. Experiments | Begin with the one or two that carry the hardest ideas. Sketch them on paper. | A question, controls and a surprise for each | You can say what a reader learns that a drawing would not show. |
-| 7. Draft | Write the sections. Begin with the first idea and leave the opening until last. | A complete draft | You can read it aloud without explaining anything. |
-| 8. First use | [Review the first use of each idea](#review-the-first-use-of-each-idea). | A list of gaps, repaired | Every term is explained before it is needed. |
-| 9. Questions | Write the test questions from the ideas and the mistakes. | Fair questions with reasons | A specialist could answer them without the page. |
-| 10. Finish | Stamp the finished page, build, then work through the [acceptance checks](#acceptance-checks). | A page and a note of what was not tested | Each relevant check has a result or a stated gap. |
+| 4. Scope | Compare three serious treatments of the subject and write the [scope file](#the-scope-file). | A place for every required part | A stranger who knows only the title would find what they expect. |
+| 5. Sources | Find the strong source behind each claim. Give each work a short name for its citations. | A list of claims with passages | No claim rests on memory, and the page meets its [minimum](STYLE.md#citations). |
+| 6. Mistakes | For each idea, write what a sensible newcomer would wrongly expect. | One likely mistake for each idea | You know what the experiment has to reveal. |
+| 7. Experiments | Begin with the one or two that carry the hardest ideas. Sketch them on paper. | A question, controls and a surprise for each | You can say what a reader learns that a drawing would not show. |
+| 8. Draft | Write the sections. Begin with the first idea and leave the opening until last. | A complete draft | You can read it aloud without explaining anything. |
+| 9. First use | [Review the first use of each idea](#review-the-first-use-of-each-idea). | A list of gaps, repaired | Every term is explained before it is needed. |
+| 10. Questions | Write the test questions from the ideas and the mistakes. | Fair questions with reasons | A specialist could answer them without the page. |
+| 11. Second reader | Give the page to [somebody who did not write it](STYLE.md#a-second-reader). | A signed line in the scope file | Every fault they found is repaired. |
+| 12. Finish | Stamp the finished page, build, run `quality.py` on it, then work through the [acceptance checks](#acceptance-checks). | A page and a note of what was not tested | The page meets the bar, and each relevant check has a result or a stated gap. |
 
 A long list at stage 3 is a reason to look for a second outcome. Split the lesson if each outcome gives the reader something useful on its own. Keep a long chain together when the last step needs the whole argument.
 
@@ -183,13 +187,13 @@ Before drafting, write down the final task and the first unfamiliar step in it. 
 
 | What you find during review | What to do |
 | --- | --- |
-| A short page states facts but a newcomer cannot reproduce the result | Expand the missing explanation, example and check. A narrow topic can be complete in a few sections. |
+| A short page states facts but a newcomer cannot reproduce the result | Expand the missing explanation, example and check. If the topic is too narrow for the [floors](STYLE.md#the-quality-bar), join it to the lesson it belongs to. |
 | A section asks the reader to learn two separate operations | Give each operation a titled section with a stable id. Carry a common example across the boundary. |
 | Readers follow different questions through the same model, experiment or proof | Give each destination a named chapter with its own entry point and worked check. Keep one continuous page when this preserves the shared work. |
 | A second outcome needs a different starting skill and can be assessed independently | Split it into a linked lesson. Give each lesson its own lead, prerequisites, examples, experiment, transfer task, sources and practice. Put sequential work on the same branch and optional specialties on side branches. |
 | A proposed split leaves one page without a meaningful task, or forces readers to keep switching pages to finish one calculation | Keep the calculation together. Use headings, a chapter guide and direct links. |
 
-At **12,000 words**, or whenever readers have to scan more than twenty headings, review the boundaries explicitly. At **20,000 words**, test a second entry point with someone who needs only the later material. For a page below **3,000 words**, check especially for omitted steps and untested claims. These are review prompts. The decision rests on what the reader can do. A shorter explanation can be deeper if it replaces repetition with a worked case.
+At **12,000 words**, or whenever readers have to scan more than twenty headings, review the boundaries explicitly. At **20,000 words**, test a second entry point with someone who needs only the later material. The two upper numbers are review prompts, and the decision rests on what the reader can do. The lower number is a rule. A lesson below **3,000 words** is not published. If its subject is too narrow to fill them without repetition, it belongs inside a larger lesson or in the glossary.
 
 For example, *Neural Networks* follows a shared working model from switches to speech. Chapters let a reader inspect model files directly, while the weights, glossary, experiments and saved work stay together. *Optimizing Neural Networks* asks a different question, whether an apparent improvement survives a fair comparison. That warrants its own lesson, requirements and assessment.
 
@@ -312,7 +316,7 @@ Answer these before you write any code. If you cannot fill in a line, the experi
 
 Readers use a lesson to decide what is true, and most lessons have had no independent expert review. Good citations let a reader do part of that review. They also protect the author, because a claim that cannot be found in any strong source is often wrong.
 
-Use the [source minimums and criteria in STYLE.md](STYLE.md#citations) for new and expanded pages. A lesson or case study needs at least 12 works, 8 of them strong, and a tutorial 8, 5 of them strong. A page that advises on health, law, money or safety needs 12 whatever its kind. Count works, then check the support for each claim. A page with many historical, medical or legal claims needs more.
+Use the [source minimums and criteria in STYLE.md](STYLE.md#citations) for new and expanded pages. A lesson needs at least 20 works, 14 of them strong. A case study needs 25, 18 of them strong and 5 of them primary. A tutorial needs 12, 8 of them strong. A tutorial that advises on health, law, money or safety needs as many as a lesson. Count works, then check the support for each claim. A page with many historical, medical or legal claims needs more.
 
 1. **List the claims that need support** while you draft: numbers that somebody measured, dates, quotations, credited theorems and inventions, health, money and safety advice, and everything that surprised you.
 2. **Look for the origin.** A wiki article or a news report is a good place to begin. Follow its references to the paper, the book or the record, and cite that.
@@ -321,7 +325,7 @@ Use the [source minimums and criteria in STYLE.md](STYLE.md#citations) for new a
 5. **Cite the claim where it stands** with a [numbered citation](#numbered-citations), and describe the work once in `# sources` with the claim it supports.
 6. **Keep the explanation complete.** A citation shows where an idea comes from. It never replaces a step the reader needs.
 
-If a claim has no strong source, weaken it to what you can show, say openly that it is unconfirmed, or leave it out. For pages created from 29 December 2026, `check.py` stops when the numbered list is below the minimum, and it does not count wikis or forums as strong. It also lists long sections without a citation. It cannot tell whether a source is good or supports the sentence, so that part is yours.
+If a claim has no strong source, weaken it to what you can show, say openly that it is unconfirmed, or leave it out. Unless a page is on [the repair list](#the-repair-list), `check.py` stops when its numbered list is below the minimum. It does not count wikis, forums, blogs or news sites as strong. It cannot tell whether a source is good or supports the sentence, so that part is yours.
 
 ## Review the first use of each idea
 
@@ -410,7 +414,9 @@ Read “How to” in front of the title. The two must make one phrase, as in “
 
 ## Add a case study
 
-A lesson teaches an idea that works in many places. A case study follows one real event, machine or decision closely enough to see the idea at work there. It supports a lesson and does not replace it.
+A lesson teaches an idea that works in many places. A case study follows one real event, machine, language or decision closely enough to see the idea at work there. It supports a lesson and does not replace it.
+
+**The case comes first and the lesson second.** A case study is the full account of what its title names. A reader who has no interest in the lesson must still find there everything a good reference work would tell them. The first version of the page about the tornadoes of December 2021 covered warnings and lead time and left out the weather, because its author started from the lesson and took from the event only what fitted. Start from the event. Cover its [required parts](#required-parts-of-a-subject), and then show which ideas from the lessons were at work.
 
 Choose a case that a lesson makes easier to understand, and that makes the lesson easier to remember. A good case has a decision or a surprise in it, and records that others can check. The question to ask is whether the idea did real work there. If the case only mentions the idea, choose another.
 
@@ -422,12 +428,70 @@ python3 -B src/new_lesson.py shadow-of-the-earth "The Shadow That Measured the E
 
 This creates a draft. It does not add questions or change the test topic. Before checking the case, replace the example, add the [questions](#questions) and stamp the page.
 
+### Required parts of a subject
+
+A case study chooses the row that fits its subject and covers **every** part in it. `quality.py` reads this table. A lesson uses the last row.
+
+| Kind | Use it for | Parts that the page must cover |
+| --- | --- | --- |
+| `natural-event` | A storm, an earthquake, an eruption, a flood or an epidemic | `setting` conditions beforehand, `mechanism` the physical or biological cause, `chronology` how it unfolded, `measurements` strength, size and how they were measured, `places` the course through each main place, `forecast` prediction and warning, `harm` people, buildings and nature, `response` rescue and recovery, `context` comparison with similar events, `open` what is disputed or unknown |
+| `failure` | An accident, a crash or a rescue | `system` what it was and how it worked, `setting` the state beforehand, `chronology` how it unfolded, `mechanism` the chain of causes, `measurements` the recorded data, `decisions` what people knew and chose, `harm` the losses, `investigation` who examined it and how, `aftermath` what changed, `open` what is disputed or unknown |
+| `language` | A language or a writing system | `history` time, place and speakers, `relatives` origin and classification, `corpus` the surviving evidence, `writing` signs and spelling, `phonology` sounds and sound changes, `morphology` nouns, pronouns, verbs and word formation, `syntax` word order and clauses, `vocabulary` known words, numerals and loans, `texts` passages read word by word, `methods` how meanings are established, `open` what is disputed or unknown |
+| `artifact` | A machine, a product, a program or an object | `origin` the need and the makers, `design` parts and construction, `mechanism` how it works, `measurements` performance, size and cost, `versions` changes over time, `use` who used it and for what, `reception` success, criticism and rivals, `legacy` what followed, `open` what is disputed or unknown |
+| `study` | An experiment, a discovery or a scientific dispute | `question` what was unknown, `people` who worked on it, `method` how it was tested, `data` what was found, `mechanism` the explanation, `criticism` objections and errors, `replication` later tests, `legacy` what followed, `open` what is disputed or unknown |
+| `result` | A theorem, a conjecture or a technical idea | `statement` the exact claim and its terms, `history` who asked and who answered, `examples` cases worked by hand, `argument` why it holds or is believed, `limits` conditions and counterexamples, `consequences` what it settles, `applications` where it is used, `open` what is disputed or unknown |
+| `social-event` | An election, a movement, a market or a work of culture | `setting` conditions beforehand, `people` the main actors and their aims, `chronology` how it unfolded, `mechanism` the causes and their evidence, `measurements` votes, prices, audiences and other counts, `voices` those affected and those who disagreed, `outcome` what happened next, `legacy` lasting effects, `open` what is disputed or unknown |
+| `lesson` | Every lesson | `foundations` terms and prerequisites, `mechanism` why it works, `worked` a full example, `limits` conditions and counterexamples, `evidence` how it is known, `applications` where it is used, `mistakes` common wrong ideas, `advanced` the harder case or the open question, `transfer` a new problem |
+
+If no row fits, use the nearest one and write `none because` with the reason beside a part that does not exist. “Not enough time” and “outside the angle” are not reasons. “The language has no surviving verse” is one.
+
+### The scope file
+
+Every lesson and case study has a scope file, `src/scope/ID.txt`. `new_lesson.py` creates an empty one. Write it before the first paragraph, because its purpose is to catch a page about the wrong thing while that is cheap to repair. Each line has a name, a colon and a value.
+
+```text
+subject: The outbreak of 71 tornadoes over the central United States on 10 and 11 December 2021, its weather and its effects.
+kind: natural-event
+words: 6000
+setting: setting, pattern
+mechanism: lid, turning
+chronology: timeline, storm
+forecast: outlook, minutes
+harm: none because this invented line shows the form and a real page would give the losses.
+compared: First handbook, chapter 4; Second review article, 2023; Official report, 2022
+left out: Insurance settlements, because no public total exists.
+primary: survey, radar, sounding
+reviewed: 2026-12-31 | Name of the second reader | Ten claims opened, one corrected
+```
+
+- `subject` says in one sentence what an encyclopedia would say the title means. Do not mention the lesson.
+- `kind` is a name from the table above. Each part then names the ids of the sections that cover it. The sections of a part need 250 words together, and no section may stand for more than two parts.
+- `words` is optional. It sets a higher floor for a broad subject. A whole language, a war or a field of science needs far more than 3,000 words.
+- `compared` names the reference works whose coverage you compared, separated by semicolons.
+- `primary` lists the short names of primary sources from the numbered list.
+- `reviewed` has the date, the reader and the result, separated by vertical bars. Leave the line out until somebody other than the author has done it.
+
+A scope file is a claim and not a proof. A program can see that a section named `mechanism` exists and is long enough. Only a reader can see whether it explains the mechanism. The [second reader](STYLE.md#a-second-reader) checks each line against the page.
+
+### The repair list
+
+`src/quality-debt.txt` lists the older pages that do not meet the bar yet. `check.py` reports them and continues, so repairs on one page never stop work on another. A page that is not on the list must meet the whole bar, or `check.py` stops.
+
+```sh
+python3 -B src/quality.py                # every page, sorted by the number of faults
+python3 -B src/quality.py etruscan       # one page, with every fault
+python3 -B src/quality.py --settle       # take repaired pages off the list
+```
+
+Build first, because the program reads `dist`. Never add a page to the list. A page that has left it stays under the full check.
+
 ### Files of a case study
 
 - `ID.txt`: the article, in the same grammar as a lesson.
-- `ID.js`: its script. At least one experiment. An empty function is not enough.
+- `scope/ID.txt`: its [scope file](#the-scope-file), written first.
+- `ID.js`: its script. At least two experiments. An empty function is not enough.
 - `ID.svg`: the inside of a 400 by 224 drawing for the card.
-- `src/images/ID-….jpg`: at least one outside image if the case is about a real event, person, place or product. For other cases it is encouraged.
+- `src/images/ID-….jpg`: at least two outside images if the case is about a real event, person, place or product. For other cases it is encouraged.
 
 ### Catalog entry, in the list `cases` of catalog.json
 
@@ -466,12 +530,12 @@ This shortened example uses an existing case. When you add your own, use the new
 
 1. **Lead** (`<p class="lead">`): a scene and the question. Then `<p class="note">`: what the reader needs, with a link to the main lesson, and which numbers are measured, estimated or invented.
 2. **The situation.** Who was involved, what they knew at the time and what they wanted. Do not give away the result.
-3. **A timeline** (required, at least five entries). A mark makes it. Neighboring lines form one list:
+3. **A timeline** (required, at least eight entries). A mark makes it. Neighboring lines form one list:
    `@ 13 April, 21:08|An oxygen tank fails.`
    Give the time zone where it matters.
-4. **The idea at work.** One to three sections. Recall each idea in a sentence or two, with a link to its lesson section, and then use it on real numbers from the case. Show the calculation.
+4. **The account of the subject.** Most of the page. Cover every [required part](#required-parts-of-a-subject) in the order that explains it best, causes before consequences. Where an idea from a lesson is at work, recall it in a sentence or two, with a link to its lesson section, and then use it on real numbers from the case. Show the calculation.
 5. **An experiment** (required, `<div class="lab pad">`). The reader predicts, then changes a real quantity or makes the decision that people faced.
-6. **The record itself** (required for a real event, person, place or product). At least one outside image, placed where the reader needs it and not collected at the end. Ask what it shows before you explain it. [Outside images](#outside-images) covers rights and credit.
+6. **The record itself** (required for a real event, person, place or product). At least two outside images, placed where the reader needs them and not collected at the end. Ask what it shows before you explain it. [Outside images](#outside-images) covers rights and credit.
 7. **What the evidence does not settle.** Competing explanations, missing data, and what was learned only later. Do not judge people by what they could not have known.
 8. **`# lesson|...`** (required id): what the case shows about the lesson's idea, and one place where the case is special and should not be generalized. End with a checkpoint that applies the idea to a different case.
 9. **`# sources|Sources and further reading`** (required id): write one [source line](#numbered-citations) for each work and cite it in the text. Prefer primary sources, such as an official report, a data set or an original paper. Meet the [case study minimum](STYLE.md#citations). Give the date of any figure that may still change.
@@ -480,17 +544,17 @@ All other section ids and titles are yours. Titles are short descriptions, not q
 
 ### Length of a case study
 
-As long as the case needs. Most need 3,000 to 6,000 words. Nothing checks the length.
+At least 3,000 words that teach, without the sources, and as many more as the subject needs. Set a higher floor with the `words` line of the scope file. A single afternoon may be complete in 4,000 words. A language, a war or an election is not. `quality.py` checks the floor.
 
 ### Questions
 
-A case study has no test of its own. Write at least eight questions about it, in questions.txt, exercises.txt or figures.js, with addresses such as `apollo13#lesson`, and add its id to the end of `parts` in the test topic of its main lesson. Ask about ideas and reasons, not dates. Name the event in the question, and give any fact that a specialist would need to look up. The rule in [Questions for the Tests page](#questions-for-the-tests-page) applies.
+A case study has no test of its own. Write at least fifteen questions about it, spread over its required parts, in questions.txt, exercises.txt or figures.js, with addresses such as `apollo13#lesson`, and add its id to the end of `parts` in the test topic of its main lesson. Ask about ideas and reasons, not dates. Name the event in the question, and give any fact that a specialist would need to look up. The rule in [Questions for the Tests page](#questions-for-the-tests-page) applies.
 
 ### What check.py will require
 
 The build resolves every lesson and section in `ideas`. Then `check.py` looks for the case fields, two to six references, one timeline with at least five entries, an experiment, the sections `lesson` and `sources`, at least three distinct external links from the sources section onward, and at least eight questions. The case and its main lesson must share a test topic.
 
-Three links clear one structural check. The full [citation requirements](STYLE.md#citations) still apply. Question headings trigger a warning on newer pages. Review headings and the need for [outside evidence](#outside-images) yourself.
+Those are the oldest and weakest limits. [The quality bar](STYLE.md#the-quality-bar) is far stricter, and it stops the check for every page that is not on [the repair list](#the-repair-list). Question headings trigger a warning on newer pages. Review headings and the need for [outside evidence](#outside-images) yourself.
 
 ## Add to Conscipendium’s Exploration
 
@@ -1181,12 +1245,13 @@ python3 -B src/check.py
 node src/verify.cjs
 ```
 
-After a change to `edition.py`, also run `python3 -B src/test_citations.py`.
+After a change to `edition.py`, also run `python3 -B src/test_citations.py`. After a change to `quality.py` or to one of the two tables it reads, run `python3 -B src/test_quality.py`.
 
 | Command | What it does | What it cannot tell you |
 | --- | --- | --- |
 | `build.py` | Makes the whole of `dist` from `src`. It stops at a broken address, a missing section or a question in the wrong form. | Whether a page reads well |
 | `check.py` | With `--draft`, too few sources on a new page are a reminder and not an error. Checks links, ids, counts, stamps, the place of each lesson and tutorial on a map and the color table in STYLE.md. It fails on errors, and lists weaker problems on newer pages. | Whether a source supports a claim |
+| `quality.py` | Measures pages against [the quality bar](STYLE.md#the-quality-bar) and their [scope files](#the-scope-file). `check.py` runs it too. | Whether a section says what its scope file claims |
 | `verify.cjs` | Runs selected experiments and checks the question bank in a simulated page. It needs Node 22 or newer. | How anything looks |
 
 Run the first two after a change to the site. Run the third after you change a script, a question or a shared part of the site. Run the checks without Python optimization, because they use assertions. No command replaces looking at the page in a browser.
@@ -1203,6 +1268,7 @@ A command that stops with an error leaves the result unverified. Fix the first r
 | --- | --- | --- |
 | Links and structure | Missing internal targets, duplicate HTML ids, broken case references, and [citations](#numbered-citations) without a source or sources without a citation | Open outside sources. Check the meaning of automatic glossary links. Markdown links inside the two guides need a separate check. |
 | Teaching and evidence | A case missing [required elements](#what-checkpy-will-require) | For pages created from 23 December 2026 onward, the checker lists question headings. Starting with pages created on 24 December, it also flags some references to the lesson in question files and counts outside addresses. From 29 December 2026 a page below its [source minimum](STYLE.md#citations) stops the check, and long sections without a citation are listed. Review older pages by hand. |
+| Quality | Any fault against [the quality bar](STYLE.md#the-quality-bar) on a page that is not on [the repair list](#the-repair-list). With `--draft` it is a reminder. | The number of faults on the repair list. A scope file that claims more than its sections teach, a source that does not support its sentence, padding and errors of fact need a [second reader](STYLE.md#a-second-reader). |
 | Tests | Invalid question addresses, too few distinct choices or a [page below its minimum](#how-a-test-is-put-together) | A topic below 60 questions prints a warning. Check whether each answer and explanation stands alone. |
 | Dates | Invalid lesson or case times and certain [unstamped text changes](#dates-and-times) | A missing first text stamp prints a reminder. Check scripts and drawings yourself. |
 | Appearance | A mismatch between a recognized color row in STYLE.md and its Classic values in `style.css` | Try the [settings and keyboard checks](STYLE.md#test-the-settings). The checker cannot judge legibility or focus. |
@@ -1540,7 +1606,9 @@ Each of these choices will look odd to somebody one day. Read the reason before 
 | One edition, built from `src` | The single file fell behind after every change. | Somebody who tests and maintains it |
 | Sections, never sessions | Readers know their own day better than an author does. | Nothing so far |
 | Titles of tutorials complete “How to …”, and titles of lessons name their subject | A tutorial is something the reader does. A lesson explains something. The project owner decided this on 29 December 2026, after seeing the rule on lessons too. | Nothing so far |
-| No target length | A short page that skips a step costs the reader more than a long one. | Nothing so far |
+| Floors for length, sources, sections and activities, and no ceiling | Short pages turned out to lack parts of their subject. The project owner set a floor of 3,000 words for every lesson and case study on 30 December 2026 and asked for vastly stricter requirements everywhere else. This replaced “No target length.” | The project owner |
+| Every lesson and case study has a scope file | A case study about a tornado outbreak was published without its weather. A list of required parts, written before the draft, makes such a gap visible. | A better way to catch a page that misses its subject |
+| Older pages stand on a repair list | A stricter rule must not stop work on every page at once. The list may shrink and never grow. | An empty list |
 | Paths in place of a series | A reader who finishes a page wants a choice, not a queue. | Evidence that readers get lost in the maps |
 | Each page stands on the maps once | One place keeps the page’s progress and its “Next” link clear. The field `leads` covers the second place. | A page that two maps truly need |
 | Outside images are welcome, and required in case studies of real events and products | A photograph or a record lets readers judge the evidence themselves. The project owner decided this on 25 December 2026. | Nothing so far |
@@ -1577,6 +1645,13 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 
 **Choose the evidence of learning.** For a lesson, solve the transfer problem. For a tutorial, follow the steps from the stated starting point and check the finished result. For a case study, defend a decision using only the evidence available at the time. For a glossary term, distinguish a new example from a near miss.
 
+**The bar**
+
+- Run `python3 -B src/quality.py ID` and repair every fault. A new page has none.
+- Read the title alone and write ten things a stranger would expect to learn. Find each one on the page.
+- Compare every line of the [scope file](#the-scope-file) with the sections it names. A section that mentions a part does not cover it.
+- Have a [second reader](STYLE.md#a-second-reader) sign the scope file.
+
 **The explanation**
 
 - Read the page once against the four priorities at the start of this document. For a revision, confirm that every item on your list of what the page teaches is still there.
@@ -1587,7 +1662,7 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 **The evidence**
 
 - Open every outside link. Confirm that each source says what the page claims, and that a new page has the number of strong sources it needs. Click a few citation numbers and the arrows that lead back.
-- Check that every outside image has its creator, source and license in the caption, and that a case study of a real event, person, place or product has at least one.
+- Check that every outside image has its creator, source and license in the caption, and that a case study of a real event, person, place or product has at least two.
 - Read each test question as an expert who has never seen the site. Repair any that needs the page.
 - If the page has an Exploration, check that the warning stands before the first result, that every finding has a status and that the credits are complete.
 - Confirm that the finished page ends with its last update and, below it, the date it was created.
@@ -1615,3 +1690,9 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 - Separate an author’s review from a trial with a reader, and a calculation from a specialist’s opinion.
 - Distinguish the finished site in `dist` from the editable project in `src`.
 - Leave publication and distribution decisions to the project owner.
+
+## Human-readable code is required
+
+All code must be completely human readable. This includes source files, generated code delivered to a browser, scripts, styles, markup, drawings, tests, examples and snippets in articles. Keep the readable version in the project and ship it without minification, obfuscation or packed executable strings. Fix generation in the template so the next run preserves the improvement.
+
+Use the conventions in STYLE.md. Review the actual output as well as its source. A contributor must be able to trace an input to its result, locate the rule that changes it and change that rule safely without a decoder or a reformatter. Reject changes that fail this review.

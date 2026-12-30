@@ -111,6 +111,7 @@ def main():
    temp.write_bytes((copy/part).read_bytes())
    temp.replace(src/part)
  print('Added',slug,'to src. The test',name,'now has',total,'questions.')
- print('Next: python3 -B src/build.py and then python3 -B src/check.py --draft. Without --draft the check also asks for the sources that a published lesson needs.')
+ print('Next: python3 -B src/build.py and then python3 -B src/check.py --draft. Without --draft the check also asks for everything that a published lesson needs.')
+ print('Then write src/scope/'+slug+'.txt, which says what the lesson covers. DESIGN.md explains it under “The scope file.” List what is missing with: python3 -B src/quality.py '+slug)
 
 if __name__=='__main__':main()

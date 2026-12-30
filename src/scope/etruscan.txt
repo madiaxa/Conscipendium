@@ -1,0 +1,17 @@
+subject: The Etruscan language of ancient central Italy, its writing system, sounds, grammar, vocabulary, texts, relatives and the history of its study.
+kind: language
+words: 11200
+history: speakers, timeline
+relatives: relatives, origins
+corpus: evidence, corpus
+writing: script, spelling
+phonology: phonology, soundchange
+morphology: grammar, pronouns, verbs, wordformation
+syntax: syntax
+vocabulary: vocabulary, numerals, loans, names
+texts: pyrgi, linen, longtexts
+methods: methods
+open: open
+compared: Belfiore, Etrusco, Palaeohispanica 20, 2020; Wallace, Zikh Rasna, 2008, through the chapter list in Bryn Mawr Classical Review 2009.12.33; Rix, Etruscan, in The Ancient Languages of Europe, 2008, through its summary; Wikipedia, Etruscan language, December 2026
+left out: A full list of divine names and the bronze liver of Piacenza, because they belong to religion more than to language and no strong open source was read. Etruskische Texte itself could not be opened, so inscriptions are quoted through the studies in the list.
+primary: pyrgi-museum, maec, capua, livy, dionysius, suetonius-augustus

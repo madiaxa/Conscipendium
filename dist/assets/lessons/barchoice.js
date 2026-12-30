@@ -44,4 +44,11 @@
   const left=180*60-seconds*n,rest=100-n
   $('#barchoicePlanRead').textContent=left<=0?'The three hours are gone before the other '+rest+' questions begin.':'Used: '+round(seconds*n/60,1)+' minutes. Left: '+round(left/60,1)+' minutes for '+rest+' questions, or '+Math.round(left/rest)+' seconds each. The even pace is 108.'
  })
+ // Known answers, expected right guesses and expected misses among 200 questions
+ sliders('#barchoiceGuess',[['Questions you are sure of',0,200,5,120],['Choices left on each of the others',2,4,1,3]],(sure,left)=>{
+  const open=200-sure,luck=open/left,W=580,x1=20+W*sure/200,x2=x1+W*luck/200
+  const box=(x,w,fill)=>'<rect x="'+x.toFixed(1)+'" y="40" width="'+Math.max(0,w).toFixed(1)+'" height="52" style="fill:'+fill+'"/>'
+  $('#barchoiceGuessPlot').innerHTML=box(20,x1-20,'var(--red)')+box(x1,x2-x1,'var(--muted)')+box(x2,600-x2,'var(--node)')+'<rect x="20" y="40" width="580" height="52" fill="none" stroke="var(--ink)" stroke-width="2"/>'+svgTag(20,26,'Sure, then guessed right, then missed')+svgTag(20,122,'0')+svgTag(568,122,'200')
+  $('#barchoiceGuessRead').innerHTML='<b>'+round(sure+luck,1)+' right answers expected.</b> You are sure of '+sure+'. The other '+open+' bring '+round(luck,1)+' on average, give or take about '+round(Math.sqrt(open/left*(1-1/left)),1)+'.'
+ })
 })();

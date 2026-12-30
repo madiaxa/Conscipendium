@@ -70,17 +70,74 @@ for(const sim of sims){
  assert.equal(notes.value,sim.id)
  assert.equal(tabs.filter(t=>t['aria-pressed']==='true').length,1)
 }
-const mount=new Function('document','$','pref',asset('projects'))
-function review(id){
- const checks=[{},{},{}],output={}
- const fieldset={querySelectorAll:()=>checks,querySelector:()=>output,closest:()=>({id})}
- mount({querySelectorAll:()=>[fieldset]},()=>({}),pref)
- return {checks,output}
+const mount = new Function('document', 'pref', asset('projects'));
+
+function control(value = '') {
+    const events = new Map();
+    return {
+        value,
+        focus() {},
+        addEventListener(type, listener) {
+            events.set(type, listener);
+        },
+        fire(type) {
+            events.get(type)();
+        }
+    };
 }
-let a=review('three-seasons')
-a.checks[1].checked=true
-a.checks[1].onchange()
-assert.equal(review('three-seasons').checks[1].checked,true)
-assert.equal(review('paper-gauge').checks[1].checked,false)
-assert.match(a.output.textContent,/1 of 3/)
-console.log('Laboratory modes, shared models and project reviews passed')
+
+function review(id) {
+    const checks = Array.from({ length: 3 }, () => control());
+    const output = {};
+    const meter = {};
+    const card = {
+        dataset: {},
+        textContent: 'Three seasons or an illusion?',
+        querySelector: () => meter
+    };
+    const fieldset = {
+        querySelectorAll: () => checks,
+        querySelector: () => output,
+        closest: () => ({ id })
+    };
+    const search = control();
+    const status = control('all');
+    const reset = control();
+    const controls = {
+        '#briefSearch': search,
+        '#briefStatus': status,
+        '#clearBriefs': reset,
+        '#briefCount': {},
+        '.briefTools': {},
+        [`[data-score="${id}"]`]: { closest: () => card }
+    };
+    const document = {
+        querySelector: selector => controls[selector],
+        querySelectorAll: selector => selector === 'nav.briefGrid a' ? [card] : [fieldset]
+    };
+    mount(document, pref);
+    return { checks, output, card, search, status, reset, meter };
+}
+
+const project = review('three-seasons');
+project.checks[1].checked = true;
+project.checks[1].fire('change');
+assert.equal(review('three-seasons').checks[1].checked, true);
+assert.equal(review('paper-gauge').checks[1].checked, false);
+assert.match(project.output.textContent, /1 of 3/);
+assert.equal(project.meter.value, 1);
+project.status.value = 'complete';
+project.status.fire('change');
+assert.equal(project.card.hidden, true);
+for (const index of [0, 2]) {
+    project.checks[index].checked = true;
+    project.checks[index].fire('change');
+}
+assert.equal(project.card.hidden, false);
+project.search.value = 'forecast';
+project.search.fire('input');
+assert.equal(project.card.hidden, true);
+project.reset.fire('click');
+assert.equal(project.card.hidden, false);
+assert.equal(review('three-seasons').meter.value, 3);
+console.log('Laboratory modes, shared models, project filters and saved reviews passed');

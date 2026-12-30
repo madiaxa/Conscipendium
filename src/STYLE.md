@@ -5,6 +5,7 @@ This guide covers how Conscipendium sounds and looks. [DESIGN.md](DESIGN.md) cov
 | To do this | Read |
 | --- | --- |
 | Check a draft in ten minutes | [The short version](#the-short-version) |
+| See what every page must reach | [The quality bar](#the-quality-bar) |
 | Write a complete explanation or a chapter | [Writing for every depth](#writing-for-every-depth) |
 | Fix a sentence, a heading or a term | [Words](#words) |
 | Write a button, an answer or an error message | [Words in the interface](#words-in-the-interface) |
@@ -39,6 +40,112 @@ Use these twelve checks on a lesson draft. For a tutorial, case study or glossar
 10. Make the lettering in a drawing large enough to read on a phone.
 11. In a lesson, move nothing until the reader asks.
 12. Try the page with a keyboard, at 360 pixels, in the dark theme and with text at 175%.
+
+## The quality bar
+
+The project owner raised this bar on 30 December 2026, after a case study about the tornado outbreak of 10 and 11 December 2021 was published that covered the warnings and left out the weather. It applies to every page. **A page that misses one line of this section is a draft, whatever else is good about it.**
+
+These numbers are floors and not targets. A page that reaches one by repeating itself fails the bar as surely as a page that is too short. If a page is under a floor, find out what the reader still cannot learn from it and teach that.
+
+`quality.py` reads this table, so the numbers here are the numbers it enforces. Keep the short names in the first column.
+
+| Requirement | What is counted | Lesson | Case study | Tutorial |
+| --- | --- | --- | --- | --- |
+| `words` | Words that teach. Sources, code and links added by the build do not count. | 3000 | 3000 | 1500 |
+| `sections` | Titled sections, without the sources | 9 | 10 | 6 |
+| `thin-section` | Fewest words in a section | 120 | 120 | 80 |
+| `long-section` | Most words in a section before it needs headings inside it | 500 | 500 | 600 |
+| `paragraph` | Most words in one paragraph | 160 | 160 | 140 |
+| `works` | Different outside works in the numbered list | 20 | 25 | 12 |
+| `strong` | Of these, works that are not a wiki, a forum, a news site or a blog | 14 | 18 | 8 |
+| `words-per-work` | A long page needs one work for each group of this many words, up to 40 works | 500 | 350 | 500 |
+| `publishers` | Different publishers, journals or archives behind the works | 8 | 10 | 5 |
+| `primary` | Primary sources named in the scope file | 3 | 5 | 0 |
+| `one-work` | Largest share of all citations that may go to one work, in percent | 30 | 25 | 40 |
+| `words-per-citation` | Words of the page for each citation in the text, at most | 250 | 120 | 250 |
+| `uncited-section` | Words a section may have before it needs a citation | 250 | 150 | 250 |
+| `source-note` | Fewest words in a source line, with what the work supports | 12 | 12 | 12 |
+| `experiments` | Experiments that the reader operates | 2 | 2 | 0 |
+| `checkpoints` | Questions in the text with a worked answer | 5 | 5 | 3 |
+| `figures` | Drawings, charts, maps and photographs | 2 | 3 | 2 |
+| `timeline` | Dated entries in the timeline | 0 | 8 | 0 |
+| `questions` | Questions on the Tests page | 20 | 15 | 0 |
+| `compared` | Reference works whose coverage was compared with the page | 3 | 3 | 0 |
+
+A case study of a real event, person, place or product also needs two outside images. [Outside images](#outside-images) says which ones are allowed.
+
+### Reliable sources
+
+The [citation rules](#citations) say how to cite. These say what a page may rest on.
+
+- **Go to the origin.** Every measured number, date, quotation and cause leads to the work that established it. A survey, a textbook or an encyclopedia may stand beside the origin and never in its place.
+- **Use a primary source for the center of the story.** For an event, that is the official report, the data or the record made at the time. For a language, it is the published inscriptions and the standard grammar. For a theorem, it is the paper that proved it. For a machine, it is the patent, the manual or the maker’s documents.
+- **Use the leading specialist work.** Find out which books and papers the specialists themselves cite. A page that ignores the standard work on its subject is not ready.
+- **Support a central claim twice.** The answer to the main question of a page, and every disputed or surprising claim, needs two independent works. Two articles that repeat one press release are one work.
+- **Use the current state of knowledge.** Look for a correction, a retraction and a newer edition of each work. Give the date of any figure that may still change.
+- **Never use** an answer from an AI model, a content farm, a page without a named author or institution, or a work that you could not open. A link that you did not open is a false citation.
+- **Say so when the evidence is thin.** If a required subject has no strong source, the page says who looked, where and what remains unknown. It does not fill the gap with a guess.
+
+### Informational breadth
+
+A reader who finishes a page should not meet a main part of its subject for the first time somewhere else.
+
+- **Compare before you draft.** List the headings of at least three serious treatments of the subject, such as a specialist handbook, a review article and an official report. Every heading that two of them share belongs on the page. Record the works you compared and what you left out, with the reason, in the [scope file](DESIGN.md#the-scope-file).
+- **Cover every part that the kind of subject requires.** [The table of required parts](DESIGN.md#required-parts-of-a-subject) lists them for events, languages, machines, theorems and other subjects.
+- **Give each part its substance.** A part needs its own facts, an example and its evidence. One sentence that mentions phonology does not cover the phonology of a language.
+- **Include the numbers.** Give sizes, dates, rates, counts and uncertainty wherever the subject has them. Say how they were obtained.
+- **Include the disagreement.** Name the competing explanations, who holds them and what evidence would decide.
+- **Include the edges.** Say what came before, what followed, where the idea fails and what nobody knows yet.
+
+### Subject before angle
+
+An angle is the idea that a page uses its subject to teach, such as lead time in a page about a storm. The subject is what the title names. **The subject comes first, and it gets most of the page.**
+
+- **Keep the promise of the title.** Imagine that a stranger reads only the title and writes down ten things they expect to learn. The page answers all ten or says why one cannot be answered.
+- **Explain what happened, and why it happened, before you evaluate how people responded.** The physical, linguistic, mathematical or technical account stands before any section about warnings, policy, reception or lessons.
+- **Give no single part more than 35% of a case study.** At least 70% of the words belong to the required parts of the subject.
+- **Match every link.** Each lesson section named in `ideas` must teach something that the case truly uses. Open both pages side by side and point to the sentences that match. If you cannot, change the link.
+- **Match the card.** The title, the description, the question, the drawing and the experiments describe the same subject as the text.
+
+| Title | Off the subject | On the subject |
+| --- | --- | --- |
+| The December 2021 tornado outbreak | How many minutes of warning each town had | The large-scale pattern, the moisture, the instability, the shear, the storms, each major tornado, the damage and then the warnings |
+| The Etruscan language | How scholars tried to decipher it | The writing system, the sounds, the forms of words, the sentence, the vocabulary, the texts, the relatives and then the history of its study |
+| A famous bridge failure | What engineers should learn from it | The bridge, the wind, the motion, the failure, the investigation and then the lesson |
+
+### Sectioning
+
+- **One section, one part of the subject.** If the title of a section needs *and* to be honest, look for two sections.
+- **Titles that carry the page.** The titles alone, read in order, give a correct summary of the subject. Do not use *Introduction*, *Overview*, *Background*, *Discussion*, *Analysis*, *Conclusion*, *Summary*, *Miscellaneous* or *More* as a whole title.
+- **Two to eight words in a title.** Use the words that a reader would search for.
+- **Headings inside a long section.** Above the limit in the table, divide a section with `## ` headings. A section above 1,500 words becomes two sections.
+- **No stubs.** A section below the floor joins its neighbor or grows until it teaches something.
+- **An order that builds.** No section uses an idea that a later section explains.
+
+### Depth and accuracy
+
+- Every key idea has a mechanism, a worked example with real values and a case where it fails.
+- Every formula has its symbols, its units, its conditions and one calculation that the reader can repeat.
+- Every calculation has been done a second time by another method or by a program.
+- Every name, date, place and quotation has been compared with the source, character by character.
+- Every experiment uses real values where they exist, says which values are invented and matches the text.
+- Every drawing has been compared with the facts it shows, including labels, directions and scale.
+- A statement about the present, such as a record, a price or an office holder, gives its date.
+
+### What fails at once
+
+Any one of these sends a page back to draft, even when `quality.py` passes it.
+
+1. A citation to a work that nobody opened, or that does not say what the page claims.
+2. An invented fact, quotation, measurement or source that is not marked as invented.
+3. A required part of the subject that is missing without a stated reason.
+4. A page mostly about something other than its title.
+5. Text that repeats a point, lists trivia or inflates sentences to reach a floor.
+6. A review by the same person or agent, in the same session, that wrote the page.
+
+### A second reader
+
+Nobody approves their own page. Before publication, someone who did not write it opens the sources of at least ten claims, chosen across the page and including every central one. That reader also writes the ten expectations from the title before reading the text. An AI agent may do this in a new session that starts from the page and not from the author’s notes. Record the result on the `reviewed` line of the scope file. This is a check and not peer review, and the page may not call it that.
 
 ## Character
 
@@ -333,11 +440,12 @@ A reader should be able to check what a page says. A small number after a claim 
 
 | Page | Outside works, at least | Of these, strong |
 |---|---|---|
-| Lesson or case study | 12 | 8 |
-| Tutorial | 8 | 5 |
-| Page of any kind that advises on health, law, money or safety | 12 | 8 |
+| Lesson | 20 | 14 |
+| Case study | 25 | 18 |
+| Tutorial | 12 | 8 |
+| Tutorial that advises on health, law, money or safety | 20 | 14 |
 
-These are minimums for every page created from 29 December 2026. A long page, or one with many facts about people and events, needs more. When you expand an older page, bring it up to the same number and give it numbered citations. A page about law cites the statute, rule or decision itself, and a page about money cites the regulator or the original study.
+These are minimums for every page, old or new. [The quality bar](#the-quality-bar) adds rules for primary sources, for the number of publishers and for long pages, which need more works. When you change more than a sentence or two of an older page, bring it up to the bar and give it numbered citations. A page about law cites the statute, rule or decision itself, and a page about money cites the regulator or the original study.
 
 | Strong | A way in, but not strong |
 |---|---|
@@ -349,18 +457,18 @@ These are minimums for every page created from 29 December 2026. A long page, or
 
 - **Cite where the claim stands.** Put a number after the sentence that gives a measured number, a date, a quotation, a named theorem or a surprising or disputed claim. If the source supports only a part of the sentence, put the number after that part. The list at the end does not replace this.
 - **Put the number after the punctuation,** with no space before it. Use two numbers when two works support the claim independently. More than three in a row are hard to use, so choose the best.
-- **Cite each time.** One number at the end of a paragraph does not cover the sentences before it. A section that states facts from outside and has no number is unfinished.
+- **Cite each time.** One number at the end of a paragraph does not cover the sentences before it. A section that states facts from outside and has no number is unfinished. A case study has at least one citation for every 120 words, and a lesson one for every 250.
 - **Give the place in a long work,** such as a page, chapter or section, inside the citation.
 - **Write a full entry in the list:** author, title as the link, publisher or journal, and year. Then say what the source supports: “Chapter 2, for the chain rule.” Every entry in the numbered list is cited in the text. Other recommended reading stands in a paragraph of its own and does not count.
 - **Name the work in the sentence when it matters who says so,** as in “Tenney argued in 1983 that …”, and add the number as well. A link in the text names what it opens, never “here” or “source”.
 - **Open every source and find the statement in it** before you cite it. Never cite from memory, and never cite a source because another page does.
 - Prefer a lasting address: a DOI, an arXiv number, a library record or the publisher’s page. A printed book needs its author, title, edition and year even if you link to a record of it.
-- Do not lean on one source. A page that takes most of its facts from a single place needs a second, independent one.
+- Do not lean on one source. No work may carry more than a quarter of the citations in a case study, or 30% in a lesson.
 - State the standing of a new or extraordinary result in the text: published, refereed, checked by a computer, announced only, disputed or withdrawn. Give the date on which you looked.
 - Mark what you worked out or invented yourself. It needs no citation, but the reader must know. A larger piece of our own work belongs in [an Exploration](#conscipendiums-exploration).
 - A paper written for Conscipendium does not count toward the minimum, and it is not a strong source until it has been peer reviewed.
 
-Count distinct works. A paper, its abstract and a second copy of the paper count once. So do two pages of one website that repeat the same facts. A link to a photograph counts only if the record supports a claim in the text. `check.py` counts the entries in the numbered list and refuses a new page that has too few. It cannot tell a strong source from a weak one beyond a few known wikis and forums. You decide whether the works support the claims.
+Count distinct works. A paper, its abstract and a second copy of the paper count once. So do two pages of one website that repeat the same facts. A link to a photograph counts only if the record supports a claim in the text. `quality.py` counts the entries in the numbered list, and `check.py` refuses a new page that has too few. It cannot tell a strong source from a weak one beyond a few known wikis and forums. You decide whether the works support the claims.
 
 ## Test questions
 
@@ -654,7 +762,7 @@ The second version is longer. It has a person, numbers that the reader can check
 
 ## Final read
 
-Use the checks that fit the change. For a new page, make separate passes so that a spelling correction does not distract you from a missing idea.
+Use the checks that fit the change. A new or expanded page also has to meet [the quality bar](#the-quality-bar), including its second reader. For a new page, make separate passes so that a spelling correction does not distract you from a missing idea.
 
 1. **Ear.** Read it aloud. Mark each place where you stumble or run out of breath.
 2. **Skim.** Read only the title, the headings and the names of the experiments. They should tell the story of the page.
@@ -665,3 +773,9 @@ Use the checks that fit the change. For a new page, make separate passes so that
 7. **Hands.** Put the mouse away and work every experiment with the keyboard.
 
 Finish with the [acceptance checks](DESIGN.md#acceptance-checks) for the kind of change you made.
+
+## Readable code
+
+All code must be completely human readable, including short examples and generated output. Use consistent indentation, meaningful names, visible block boundaries and one logical step per line. Break long expressions, selectors and markup at natural boundaries. Give repeated values and independent tasks names. Keep mathematical symbols when the nearby explanation defines them.
+
+Explain nonobvious decisions, units, invariants and failure cases where they matter. Remove dead branches and stale comments. Never compress or disguise code to save space. Run the language formatter where available, then read the result. Check that a newcomer can follow a normal example and a boundary case by hand.

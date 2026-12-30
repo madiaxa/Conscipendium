@@ -1,0 +1,14 @@
+subject: The multiple-choice part of the United States bar exam, how to read and answer its questions, how it is scored and how to learn from practice.
+kind: lesson
+foundations: call, facts
+mechanism: judging, scoring
+worked: worked, facts
+limits: guessing, scoring
+evidence: errors, pace
+applications: pace, next
+mistakes: errors
+advanced: guessing, next
+transfer: transfer
+compared: National Conference of Bar Examiners, Preparing for the MBE; Official Examinees’ Guide to the NextGen UBE; State Bar of California, Exam Content and Instructions by Question Type
+left out: The law of the seven subjects, which other lessons teach, and commercial courses, because we found no independent comparison of them.
+primary: scores, scales, pretest, mean, guide, kruger, butler, pashler, cepeda, rohrer, morissette, gant, terry

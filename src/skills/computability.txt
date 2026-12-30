@@ -16,3 +16,10 @@ One working state and a separate halt give two binary input rows. Each row selec
 A search found a record and classified every other table except one. What could still invalidate the claimed maximum?|2|judge|A timeout is taken as a nonhalting proof.
 What would a computable upper bound on all blank-tape halting times by state count supply?|3|explain|Only an exact maximum is thought useful.
 Why can a fixed program computing f(n) be fitted into n states with n encoded for sufficiently large n?|3|interpret|Program size is confused with execution time.
+# proof|Enumeration and the limits of proof|goedel|List a set in two different orders and ask when membership is settled|Explain how a halting proof would prove consistency > computability#goedel
+A program prints all members of an infinite set|2|judge|Every enumerable set is taken to be decidable or none is.
+A decider proves that a Turing machine never halts|3|interpret|The proof is thought to track the position of the head.
+If ZFC is consistent, why can it not prove|3|explain|The obstacle is thought to be the size of the machine.
+A game starts at 8 and repeatedly adds half|2|judge|A very long run is taken as a proof about all later steps.
+A sequence starts at 8. Each step adds half|1|calculate|Half of an odd number is rounded up.
+A machine has 2 states, a tape limited to 3|2|calculate|The head position is left out of the count.

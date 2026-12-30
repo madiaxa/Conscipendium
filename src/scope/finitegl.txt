@@ -1,0 +1,14 @@
+subject: The irreducible complex representations of the general linear groups over finite fields, their labels, dimensions and characters, and the theory of Deligne and Lusztig.
+kind: lesson
+foundations: group, classes
+mechanism: borel, cusp, labels
+worked: table, classes
+limits: traps, generic
+evidence: table, count
+applications: proof, generic
+mistakes: traps
+advanced: drinfeld, tori
+transfer: transfer
+compared: Amritanshu Prasad, Representations of GL(2) and SL(2) over finite fields, chapters 2 to 4; Pavel Etingof and others, Introduction to representation theory, section 4.24; Dipendra Prasad, Notes on representations of finite groups of Lie type, sections 4 to 8
+left out: Green's polynomials and the character values for repeated factors in rank three and more, because each needs symmetric functions. Representations in characteristic p are named as a limit only.
+primary: green, schur, steinberg, dl

@@ -1,0 +1,45 @@
+# definition|The definition with two foci|pins|Pull the thread around the two pins again|Replace the sum by a difference and see what curve results
+What stays fixed as a|1|recall|1=The ellipse is confused with the hyperbola, where the difference is fixed.
+A thread fixed at its|2|explain|2=The case of a thread exactly as long as the distance is confused with a shorter one.
+A fixed-end thread of length|1|calculate|The thread length is taken for the semimajor axis.
+A loop surrounds two pins|2|calculate|The part of the loop between the pins is left out.
+The foci of an ellipse|2|calculate|The distances are subtracted.|Add the two distances for the known point.
+# foci|Axes, foci and eccentricity|foci|Place the pins for a given width and height again|Compare the orbits of a planet and a comet > fields
+At fixed thread length between|1|recall|1=The pins are believed to flatten the curve as they approach each other.
+If both semiaxes are doubled,|2|explain|1=Eccentricity is believed to measure size and not shape.
+Semiaxes of 10 cm and|1|calculate|The squares of the semiaxes are added and not subtracted.
+An ellipse has a =|1|calculate|The eccentricity is taken for c/b.
+Match each quantity to its|1|recall|The distance from the center to a focus is confused with the distance between the foci.
+A satellite is between 7,000|3|calculate|The two distances are taken from the center of the orbit.|The nearest and farthest distances add up to the major axis.
+Move the pins until the|2|design|The pins are put at the ends of the major axis.
+# equation|The equation|coordinates|Test points in the equation again|Read the axes of a quadratic form from its matrix > forms
+Which point is outside x²/25|1|calculate|A point is judged by its distance from the center alone.
+The upper rim of x²/100|1|calculate|The root is not multiplied by the semiaxis 5.
+Select all points on x²/9|1|calculate|The corner (3, 2) of the surrounding rectangle is believed to lie on the curve.
+For (x − 3)²/4 +|1|interpret|1=The larger denominator is believed to belong to the shorter axis.
+The center of (x +|1|interpret|The signs inside the parentheses are kept.
+The curve 4x² + 9y²|3|calculate|The constants added inside the parentheses are not multiplied by 4 or 9.|Collect the terms with x and with y, then complete two squares.
+# parameter|The two-circle construction|circles|Turn the ruler over the two circles again|Follow a planet that sweeps equal areas > fields
+To construct (a cos t,|1|recall|1=The two circles are exchanged.
+Why do equal changes in|2|explain|The parameter t is believed to measure distance along the curve.
+For x = 8 cos|1|calculate|The sine and the cosine of 60° are exchanged.
+Why can the width of|2|explain|2=Turning is believed to change the lengths of the axes.
+The point (6 cos t,|3|calculate|The parameter t is taken for the direction of the point as seen from the center.|Find x and y first. The direction has the tangent y/x.
+# lines|Directrix, tangent and reflection|tangentline|Send a ray from one focus to the other again|Find the tangent plane of a curved surface > surface
+Which line pairs with the|2|recall|1=The directrix is placed at the focus.
+A horizontal ellipse centered at|1|calculate|a is multiplied by e, which gives the focus.
+An ellipse with a =|2|calculate|a² is divided by b.
+A ray from one focus|1|recall|1=Rays are believed to meet in the center, as in a circle.
+The tangent to x²/49 +|1|apply|The equation of the tangent is given with the denominator 49.
+The tangent to x²/18 +|3|calculate|The slope is taken from the radius to the point.|In the equation replace one x by the coordinate of the point, and one y as well.
+# size|Area and perimeter|measure|Compare the polygon with the rim again|Meet curves that came from this integral > ellipticcurves
+Why does an inscribed polygon|2|explain|1=The polygon is believed to lie partly outside the ellipse.
+Which quantity tends to 4a|2|interpret|3=The perimeter is believed to shrink to one length of the major axis.
+An ellipse 12 cm wide|1|calculate|The full width and height are used as semiaxes.
+An ellipse occupies about [[#78.54~0.02]]|2|calculate|The share is believed to depend on how flat the ellipse is.
+For semiaxes 9 and 3,|2|calculate|The square is forgotten, which gives 0.5.
+# checking|Checking a real shape|template|Check the window template at more places again|Fit a curve to points with errors > gaussian
+Why can a measured oval|2|judge|1=Five points are believed to prove that a drawn curve is an ellipse.
+A template with semiaxes 15|2|calculate|Half of the chord is given.
+A carpenter has cut an|3|design|Matching width and height are taken for proof of the shape.
+A tunnel has the shape|2|calculate|Half of the gap at the long side is used at every height.|Find how wide the ellipse is at this height.

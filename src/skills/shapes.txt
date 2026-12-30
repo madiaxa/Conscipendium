@@ -43,3 +43,11 @@ Two bodies stand on a|2|explain|1=Equal sections are believed to give an equal s
 A cone has a base|2|calculate|The slanted height is used in place of the vertical height.|Find the vertical height with a right triangle.
 A tank has a floor|3|calculate|The volume of the stone is divided by the height of the tank.|The water that rises has the volume of the stone.
 Explain with cross-sections why a|2|explain|The formula is stated as its own reason.
+# polygons|Polygons|polygons|Let the number of sides grow again|Explain why bees build hexagons > calculus#sketch
+Which of these regular polygons|2|judge|2=Many sides are believed to fit more easily.
+A field has its corners|2|calculate|1=The result of the crosswise products is not halved.
+# pyramid|Pyramids and surfaces|pyramid|Smooth the stepped pyramid again|Sum thin slices with an integral > calculus#theorem
+A pyramid has a square base|1|calculate|2=The pyramid is believed to fill half of the box, as a triangle does.
+You build a pyramid from 2|3|calculate|1=The limit is given instead of the value for two steps.
+A cone has a radius|2|calculate|1=The height is used instead of the slanted length.
+How large is the surface|1|calculate|1=The area of one disk is given.

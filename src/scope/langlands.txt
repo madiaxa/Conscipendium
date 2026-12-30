@@ -1,0 +1,14 @@
+subject: The Langlands program predicts that representations of Galois groups and automorphic forms on groups of matrices carry the same numbers at every prime, and that forms can be moved from one group to another.
+kind: lesson
+foundations: dictionary, satake
+mechanism: trace, satake
+worked: match, local
+limits: status, local
+evidence: match, letter
+applications: functoriality, proof
+mistakes: mistakes, lgroup
+advanced: geometric, status
+transfer: transfer, functoriality
+compared: James Arthur, An introduction to Langlands functoriality; Edward Frenkel, Lectures on the Langlands program and conformal field theory; Torsten Wedhorn, The local Langlands correspondence for GL(n) over p-adic fields
+left out: Endoscopy and packets of representations, the p-adic Langlands correspondence and the program of beyond endoscopy, because each needs representation theory that no lesson here provides yet.
+primary: letter, comments, henniart, bcdt, newton-thorne, gaitsgory-raskin

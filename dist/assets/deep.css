@@ -1,39 +1,3 @@
-/* The page Lesson Paths. Only paths.html loads this file. paths.py writes the lists and paths.js filters them and draws one path at a time. */
-@font-face{font-family:"Young Serif";src:url("fonts/youngserif.woff2") format("woff2");font-display:swap}
-.paths{--field:#ad3225;--deep:#7d2016;--cream:#fff3dc;--sun:#ffcf5c;--night:#111735;--side:max(5vw,calc(50vw - 670px))}
-body[data-palette=sea] .paths{--field:#075e96;--deep:#053f66}
-body[data-palette=forest] .paths{--field:#126449;--deep:#0a4130}
-body[data-palette=plum] .paths{--field:#7a327b;--deep:#522053}
-body[data-palette=sand] .paths{--field:#864115;--deep:#5a2a0c}
-body.dark .paths{--field:#8f281d;--deep:#5e170f}
-body.dark[data-palette=sea] .paths{--field:#064a77;--deep:#04304e}
-body.dark[data-palette=forest] .paths{--field:#0e4f3a;--deep:#083226}
-body.dark[data-palette=plum] .paths{--field:#612862;--deep:#3e1840}
-body.dark[data-palette=sand] .paths{--field:#6b3411;--deep:#442009}
-body.extra-contrast[data-palette] .paths{--field:#000;--deep:#000;--night:#000;--cream:#fff}
-body[data-page=paths]{overflow-x:clip}
-body[data-page=paths]:not([data-font]),body[data-page=paths][data-font=Original]{--serif:"Young Serif",Georgia,serif}
-main.paths{padding-top:0;width:90%;margin-inline:auto}
-:is(.surface,.viewHead){margin-inline:calc(50% - 50vw);padding-inline:var(--side)}
-:is(.surface,.viewHead) :focus-visible{outline-color:var(--sun)}
-
-/* Above the ground */
-.surface{position:relative;isolation:isolate;overflow:clip;color:var(--cream);background:linear-gradient(var(--deep),var(--field));padding-block:1.6rem clamp(3rem,4.4vw,4rem)}
-.surface .libraryTabs{border-color:#fff3dc55;margin-bottom:clamp(1.8rem,3.6vw,3rem)}
-.surface .libraryTabs a{color:var(--cream)}
-.surface .libraryTabs a:is(:hover,[aria-current]){color:var(--sun)}
-.surface .libraryTabs [aria-current]{box-shadow:0 2px var(--sun)}
-.surface h1{font:400 min(clamp(2.7rem,5.6vw,4.7rem),10.6vw)/1.02 var(--serif);letter-spacing:-.03em;color:var(--cream);margin:0 0 1.2rem;max-width:11em}
-.surface h1 small{display:block;font:600 1.1rem/1.4 var(--sans);letter-spacing:0;margin-bottom:.8rem}
-.surface h1 em{font-style:normal;color:var(--sun)}
-.surface .dek{font:400 clamp(1.08rem,1.5vw,1.24rem)/1.55 var(--sans);max-width:34em}
-.surface .dek a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
-.surface .dek a:hover{color:var(--sun)}
-/* The petals of the logo rise as a sun behind the horizon. */
-.surface .bloom{position:absolute;z-index:-1;width:min(62vw,47rem);aspect-ratio:1;right:max(-4vw,-4rem);bottom:0;translate:0 46%;fill:var(--cream)}
-.bloom .outer{fill-opacity:.075}.bloom .inner{fill:var(--sun);fill-opacity:.15}.bloom .line{fill-opacity:.13;stroke:var(--cream);stroke-width:1}.bloom circle{fill:var(--sun)}
-.surface:after{content:"";position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-4rem;height:7rem;border-radius:50%;background:var(--field)}
-.largeText .bloom{opacity:.35}
 .pathNow{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;align-items:center;width:fit-content;margin-top:1.6rem;padding:.8rem 1.2rem;border:2px solid var(--sun);border-radius:14px;background:var(--deep);font:400 1rem/1.5 var(--sans)}
 .pathNow[hidden]{display:none}
 .pathNow div{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
@@ -295,9 +259,7 @@ main .pathNotes p{font:400 .98rem/1.6 var(--sans);margin:0}
 
 /* Arrivals. Each ends by itself and none repeats. */
 @media screen{
- @keyframes dpOpen{from{transform:rotate(0) scale(.55,.5);opacity:0}}
  @keyframes dpStep{from{opacity:0;transform:translate(-1.4rem,-1rem)}}
- body:not(.lessMotion) .surface .bloom ellipse{animation:dpOpen 1.5s calc(var(--i)*70ms) cubic-bezier(.2,.8,.25,1) backwards}
  body:not(.lessMotion) #route li{animation:dpStep .45s min(calc(var(--i)*80ms),.8s) cubic-bezier(.2,.8,.25,1) backwards}
 }
 @media print{:is(.surface,.broadCard,.viewHead),:is(.surface,.broadCard,.viewHead) *{background:none!important;color:#000!important}.sketch{stroke:#000}.surface .bloom,.planner,.mine,.libraryTabs,.pathModes,.pathFilters,.forYou,.viewButtons,.viewBack{display:none!important}.finder,.viewBody{display:block}.trail,.pathBranch{break-inside:avoid}}

@@ -1,0 +1,14 @@
+subject: Trigonometry from the ratios in a right triangle to the unit circle, its waves and identities, and the solution of any triangle.
+kind: lesson
+foundations: similar, sides
+mechanism: circle, turns
+worked: exact, survey
+limits: inverse, mistakes
+evidence: history
+applications: distance, waves
+mistakes: mistakes
+advanced: phase, combine
+transfer: survey
+compared: OpenStax, Precalculus 2e, chapters 5 to 8; Lippman and Rasmussen, Precalculus, An Investigation of Functions, chapters 5 to 8; Digital Library of Mathematical Functions, chapter 4
+left out: Spherical trigonometry, which has its own place in the lesson on curved surfaces, and the derivatives of the functions, which belong to calculus.
+primary: similar, obtuse, demir, maknun

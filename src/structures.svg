@@ -1,0 +1,17 @@
+<g stroke="var(--red)" stroke-width="4">
+    <path d="M200 30 87 112 200 194 313 112Z"/>
+    <g fill="var(--paper)">
+        <circle cx="87" cy="112" r="24"/>
+        <circle cx="313" cy="112" r="24"/>
+    </g>
+    <g fill="var(--red)">
+        <circle cx="200" cy="30" r="24"/>
+        <circle cx="200" cy="194" r="24"/>
+    </g>
+</g>
+<g text-anchor="middle" font-size="19" fill="var(--ink)">
+    <text x="87" y="119">01</text>
+    <text x="313" y="119">10</text>
+    <text x="200" y="37" fill="var(--paper)">11</text>
+    <text x="200" y="201" fill="var(--paper)">00</text>
+</g>

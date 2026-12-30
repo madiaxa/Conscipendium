@@ -4,6 +4,7 @@ Which functions on the nonzero ideals of ℤ[i]|2|judge|Only the units 1 and −
 A Hecke character χ of a CM field satisfies|1|recall|1=The two words for the two pure kinds of characters are exchanged.
 The ring ℤ[ζ] with ζ =|2|apply|The number of roots of x³ = 1 is taken for the number of units.
 On the ideals of ℤ[i] let|1|calculate|The norm 2 is raised to the power −4.
+Among the generators 1 + 2i, −1 − 2i, −2 + i|2|calculate|1=2i is believed to be a multiple of 2 + 2i.
 # series|L-functions over a number field|series|Multiply the factors of two prime ideals again|Factor the zeta function of a cubic field
 What gives the L-function of a Hecke character|2|explain|1=Unique factorization of numbers is believed to be needed.
 What did Tate’s thesis add to Hecke|1|recall|1=The functional equation is confused with the Riemann hypothesis.
@@ -11,6 +12,8 @@ Sort the primes by their behavior|1|apply|The remainder is taken modulo 3 and no
 For large k the sum of 1/α⁴ᵏ|2|calculate|Only the term α = 1 is believed to survive.
 Count the ideals of ℤ[i] with|2|calculate|The generators are counted, which gives four times as many.|How does each prime factor in ℤ[i]?
 Explain why the series of χ(𝔞)/N𝔞ˢ|2|explain|The product is believed to need a class number of 1.
+For Re s large let S(s) be the sum of|1|apply|3=The center of symmetry is chosen in place of the mirror point.
+In Tate’s method, which local integral gives|2|recall|3=Gauss sums and Gamma factors are confused.
 # values|Special values and periods|periods|Compare a lattice sum with a power of the period again|Factor the next Hurwitz number and explain its primes
 The sum of 1/α⁴ over nonzero Gaussian|2|recall|3=A lattice sum is believed to be a residue of ζ.
 Which fact shows that the sums of 1/α⁴ᵏ|3|explain|1=Convergence is believed to say something about fractions.
@@ -18,3 +21,4 @@ What does it suggest when a prime divides|2|interpret|1=Divisibility by a prime 
 Let S(m) be the sum of 1/αᵐ|2|calculate|The sum with exponent 6 is believed to follow the same pattern as the others.
 Let G be the sum of|1|calculate|The sum is divided by 2.
 The Eisenstein series of weight 12|2|calculate|The difference is taken as 2049 − 24.
+For the curve y² = x³ − x the number L(E, 1)|2|interpret|1=A value that is not zero is believed to mean positive rank.

@@ -478,7 +478,7 @@ if(body.dataset.page==='lessons'){
  const asked=location.hash?.slice(1)||'all',slug=Object.hasOwn(movedSubjects,asked)?movedSubjects[asked]:asked,active=Object.hasOwn(subjects,slug)?slug:'all'
  if(slug==='series'){location.replace('paths.html');return}
  const view=['tutorials','cases','glossary','saved'].includes(slug)?slug:'all'
- const title={all:'Lesson library',tutorials:'Tutorials',cases:'Case Studies',glossary:'Glossary',saved:'Saved'}[view]
+ const title={all:'Lessons',tutorials:'Tutorials',cases:'Case Studies',glossary:'Glossary',saved:'Saved'}[view]
  document.title=(subjects[active]||title)+' · Conscipendium'
  $('h1').textContent=title
  $('.intro').textContent=view==='all'?intro:view==='tutorials'?'Lessons explain what something is and why it works. Tutorials take you through doing it, one step at a time.':view==='cases'?'A lesson teaches an idea. A case study follows one real event, machine or decision and shows that idea at work.':view==='saved'?'Everything you bookmark waits here, in this browser on this device.':'Explore a definition, work through an example and find the lessons that use it.'

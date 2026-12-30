@@ -16,3 +16,7 @@ A program judges a chess position|2|judge|A result is believed to be certain bec
 Garry Kasparov played two matches|1|recall|The match of 1996 and the rematch of 1997 are taken for one.
 A win counts one point and a draw|1|calculate|Draws are not counted.
 After 1997 many people said: “A|3|judge|One victory is taken for proof of understanding or of lasting superiority.
+# judging|Knowledge inside a program|evaluation|Add up the features of an invented position again|Write an evaluation rule with three features for a game that you know > deepblue#books
+A chess program counts a knight|1|calculate|1=The sign of a feature that costs points is ignored.
+A chess program has a complete table|2|explain|3=A complete table is taken for a better estimate.
+A computer gives up a pawn because|2|interpret|2=A human motive is read into the result of a calculation.

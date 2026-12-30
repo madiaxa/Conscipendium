@@ -11,6 +11,8 @@ An elliptic curve has torsion of order 1, rank 1|2|calculate|The two orders are 
 A 2-descent shows that an elliptic curve|3|judge|The order of Ш[2] is believed to be any power of 2.
 The curve y² = x³ −|2|calculate|The torsion is ignored, which gives 16 for Ш[2].|What does doubling do to the torsion points?
 Explain why the 2-Selmer group of|2|explain|A solution at every prime is believed to give a rational solution.
+In a 2-descent on y² = x³ − x, the points in|1|interpret|3=The order 4 of the group is read as the rank.
+For a curve with 4 points in fractions, real|3|calculate|2=The order of the torsion group is not squared.
 # euler|Euler systems and congruences|euler|Take the norm of a cyclotomic number again|Follow how a derived class bounds a class group
 What relates the members of an Euler system|2|recall|2=A norm relation is confused with a congruence.
 How does an Euler system bound|2|recall|1=The direction of the bound is reversed.
@@ -19,3 +21,5 @@ The product of 1 − xη over all 7th roots|1|calculate|The product is believed 
 Put the steps of Kolyvagin’s argument|3|explain|The auxiliary prime is chosen before it is clear what it must do.
 The product of 1 − ζ|2|calculate|The product is believed to be the order of the root in every case.|Which polynomial has these roots?
 The vector (1, 0) is a|1|calculate|The two coefficients are exchanged.
+The p-part of the class group of ℚ(ζ) for ζ|1|apply|3=The size of the field is taken as the growth of the group.
+A Heegner point on an elliptic curve over ℚ|3|judge|1=A vanishing Heegner point is taken as a proof of rank 0.

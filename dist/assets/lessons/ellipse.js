@@ -35,4 +35,12 @@
   $('#elRim').innerHTML=axes+oval(5,5*b/a)+'<polygon points="'+pts.join(' ')+'" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 4"/>'
   $('#elLength').textContent='Semiaxes '+a+' and '+fmt(b)+' cm. Area '+fmt(pi*a*b)+' cm². '+n+' chords total '+fmt(length)+' cm. Numerical rim '+fmt(integral)+' cm. Shortfall '+fmt(integral-length)+' cm. Ramanujan estimate '+fmt(approx)+' cm.'
  })
+ // Sixteen positions at equal times. Kepler's equation M = E − e sin E is solved by Newton's method.
+ const anomaly=(M,e)=>{let E=M+e*Math.sin(M);for(let i=0;i<60;i++)E-=(E-e*Math.sin(E)-M)/(1-e*Math.cos(E));return E}
+ sliders('#elOrbit',[['Eccentricity',0,.95,.01,.6]],e=>{
+  const b=5*Math.sqrt(1-e*e),spots=Array.from({length:16},(_,k)=>anomaly(2*pi*k/16,e))
+  $('#elOrbitPlot').innerHTML=axes+oval(5,b)+spots.map(E=>segment(5*e,0,5*Math.cos(E),b*Math.sin(E),'line')).join('')+spots.map(E=>ring(5*Math.cos(E),b*Math.sin(E),4)).join('')+ring(5*e,0,6,true)
+  const near=(pi/2-e)/pi
+  $('#elOrbitRead').textContent='Nearest distance '+round(1-e,2)+' a and farthest '+round(1+e,2)+' a. The body spends '+round(100*near,1)+'% of each orbit on the half nearer to the Sun. Neighboring lines from the Sun enclose equal areas.'
+ })
 })();

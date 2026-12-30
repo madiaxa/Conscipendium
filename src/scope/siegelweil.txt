@@ -1,0 +1,14 @@
+subject: The Siegel-Weil formula, which identifies the average of theta series over a genus with an Eisenstein series, its local densities, its range and the length formula of Rallis.
+kind: lesson
+foundations: average, eisenstein
+mechanism: weilform, doubling
+worked: densities, product
+limits: convergence, traps
+evidence: product, niemeier, measure
+applications: doubling, niemeier, proof
+mistakes: traps
+advanced: regularized, convergence
+transfer: transfer
+compared: Jonathan Hanke, Notes on Quadratic Forms and Automorphic Forms, sections 2.4 to 2.7; Chao Li, From sum of two squares to arithmetic Siegel-Weil formulas, sections 2 and 3; Gan, Qiu and Takeda, The regularized Siegel-Weil formula and the Rallis inner product formula, section 1
+left out: The arithmetic Siegel-Weil formula, because it needs intersection theory on Shimura varieties. Local densities at primes that divide the discriminant are computed for one example and not in general.
+primary: siegel, weil65, ichino

@@ -1,0 +1,2522 @@
+{
+"about": [
+"2026-12-29T18:42:24Z",
+"b9f0c18a5130f5b9"
+],
+"accused": [
+"2026-12-29T18:16:12Z",
+"8f62f34801dc3e65"
+],
+"admitevidence": [
+"2026-12-29T18:25:30Z",
+"9bebe341fc1081f2"
+],
+"advancedchess": [
+"2026-12-24T09:11:01Z",
+"03a513f8867a4ac1"
+],
+"advrust": [
+"2026-12-24T09:00:44Z",
+"b7686935ecaec1dc"
+],
+"agents": [
+"2026-12-29T18:20:40Z",
+"3763de3b0c0fc295"
+],
+"aircraft": [
+"2026-12-23T07:26:31Z",
+"214f900791ad293b"
+],
+"algebra": [
+"2026-12-25T04:22:11Z",
+"f97001e80cee7082"
+],
+"algebraiccurves": [
+"2026-12-29T18:46:34Z",
+"5e28cc406197aea1"
+],
+"algebraicgraph": [
+"2026-12-29T18:09:49Z",
+"88eba3c4e9f189c9"
+],
+"algorithmicgames": [
+"2026-12-29T18:18:50Z",
+"9f3ef85ff2a6a42c"
+],
+"algtopology": [
+"2026-12-25T22:38:53Z",
+"c050109ed94c93ab"
+],
+"amplitudes": [
+"2026-12-26T08:36:04Z",
+"26bc7c38028f26c4"
+],
+"animation": [
+"2026-12-25T04:22:11Z",
+"fb79cfb3c520f104"
+],
+"antenna": [
+"2026-12-23T21:38:56Z",
+"4e6685abb9bcbb78"
+],
+"apollo13": [
+"2026-12-23T23:27:21Z",
+"567c367fc716c691"
+],
+"approximation": [
+"2026-12-26T08:36:04Z",
+"7c1a55780526fc42"
+],
+"argument": [
+"2026-12-25T16:41:44Z",
+"541d46e2830c6f87"
+],
+"arithmetic": [
+"2026-12-25T22:47:36Z",
+"7cf2a9a9087b78ed"
+],
+"attention": [
+"2026-12-29T00:06:28Z",
+"23190ca7aa2d1a78"
+],
+"automata": [
+"2026-12-29T18:18:50Z",
+"c8de072a92279ebc"
+],
+"barchoice": [
+"2026-12-29T18:16:12Z",
+"aff01750dfd01317"
+],
+"baressay": [
+"2026-12-29T18:00:51Z",
+"e65c773946cff829"
+],
+"barplan": [
+"2026-12-29T18:09:18Z",
+"e1bdc4a717961f44"
+],
+"bevy": [
+"2026-12-23T07:46:55Z",
+"cb48fbcd547545bd"
+],
+"bifurcations": [
+"2026-12-29T06:39:20Z",
+"1dd8cd9ed1108eb3"
+],
+"blueprint": [
+"2026-12-23T17:45:48Z",
+"3ff66e66d8fe9814"
+],
+"bread": [
+"2026-12-29T04:18:19Z",
+"2b89caa222c17c74"
+],
+"buildcar": [
+"2026-12-25T16:08:46Z",
+"5edc70e359e0867b"
+],
+"business": [
+"2026-12-23T17:41:19Z",
+"6d3d0c66752addfa"
+],
+"calculus": [
+"2026-12-24T01:04:57Z",
+"0b8ac23b0a16b845"
+],
+"californiabar": [
+"2026-12-29T18:25:30Z",
+"005eb3bdebbead91"
+],
+"campaign1960": [
+"2026-12-25T16:26:25Z",
+"946e670613499b30"
+],
+"categories": [
+"2026-12-25T22:37:15Z",
+"1f7284db980f23c9"
+],
+"cell": [
+"2026-12-24T09:00:44Z",
+"fb3310b0a5009b7b"
+],
+"cellular": [
+"2026-12-29T18:18:50Z",
+"cfc62790f880b481"
+],
+"chaos": [
+"2026-12-29T06:47:11Z",
+"7991afa7eee92360"
+],
+"chase": [
+"2026-12-25T16:10:08Z",
+"e66ee1b957a22c1f"
+],
+"checks": [
+"2026-12-25T04:22:11Z",
+"ca5198103ed703b9"
+],
+"chess": [
+"2026-12-24T09:11:01Z",
+"5f5499b891e44cd9"
+],
+"cipher": [
+"2026-12-25T04:22:11Z",
+"9d7c98b184b1cf97"
+],
+"civilrights": [
+"2026-12-29T18:16:12Z",
+"a2fa2c18ebe6622d"
+],
+"classify": [
+"2026-12-29T00:06:28Z",
+"02ad0663914ebfc6"
+],
+"cleverhans": [
+"2026-12-25T16:58:39Z",
+"7f4b3db4d7569f06"
+],
+"climate": [
+"2026-12-29T04:18:19Z",
+"b3cce89dbbb1357c"
+],
+"color": [
+"2026-12-23T17:45:48Z",
+"523fba838b0029e9"
+],
+"coloring": [
+"2026-12-29T18:09:49Z",
+"fe2a5d5153cb7bd5"
+],
+"coloringalg": [
+"2026-12-29T18:09:49Z",
+"59d6d45ac1732e0e"
+],
+"comedy": [
+"2026-12-25T04:36:28Z",
+"33c5e2c1a329a4cb"
+],
+"communication": [
+"2026-12-23T21:38:56Z",
+"c858f8c14d63bbeb"
+],
+"communityproperty": [
+"2026-12-29T18:00:37Z",
+"7eb37bdd81110210"
+],
+"commutative": [
+"2026-12-25T22:37:15Z",
+"6fd2944e3ff82d8f"
+],
+"compiler": [
+"2026-12-26T07:06:08Z",
+"2b46f74c14218b24"
+],
+"complexanalysis": [
+"2026-12-25T22:38:21Z",
+"3ec51ade03b803c8"
+],
+"computability": [
+"2026-12-29T18:18:50Z",
+"4ae53a77954a98fb"
+],
+"conlang": [
+"2026-12-22T17:38Z",
+"0d3a8ec969481b23"
+],
+"contribute": [
+"2026-12-26T03:22:28Z",
+"83d71fa4376d942a"
+],
+"counselclient": [
+"2026-12-29T18:24:12Z",
+"47a34071b0611e9b"
+],
+"cpu": [
+"2026-12-26T07:06:14Z",
+"5fbaebf9aee453b0"
+],
+"cube": [
+"2026-12-25T16:41:44Z",
+"bdec6dd544074bdb"
+],
+"culture": [
+"2026-12-25T04:36:28Z",
+"0f872250a0de5788"
+],
+"curves": [
+"2026-12-25T04:22:11Z",
+"0efdfbafc15a3b65"
+],
+"damage": [
+"2026-12-25T04:22:11Z",
+"9288cd0e0ea4c03e"
+],
+"database": [
+"2026-12-23T07:46:55Z",
+"c4ab924a718ba0e7"
+],
+"datasci": [
+"2026-12-29T00:11:41Z",
+"509b0b1b31bd1ca9"
+],
+"dataset": [
+"2026-12-23T07:46:55Z",
+"28faf2e51e36d0aa"
+],
+"decisions": [
+"2026-12-25T04:22:11Z",
+"87243d003b00e1c4"
+],
+"deepblue": [
+"2026-12-25T16:51:40Z",
+"30e1755e241dd6dd"
+],
+"designdoc": [
+"2026-12-25T04:22:11Z",
+"fc1242f2a103a99a"
+],
+"dirac": [
+"2026-12-26T08:36:04Z",
+"3f49e83ca47c6555"
+],
+"discipline": [
+"2026-12-22T17:38Z",
+"bdeb893e4387ed28"
+],
+"discrete": [
+"2026-12-25T22:47:36Z",
+"93b6011856b5456d"
+],
+"discretemath": [
+"2026-12-29T18:10:11Z",
+"290974e88497b92c"
+],
+"dynamics": [
+"2026-12-29T06:47:11Z",
+"b631a9b006ec8cd2"
+],
+"dynamicweb": [
+"2026-12-25T04:22:11Z",
+"401dbe02f6cc0c3e"
+],
+"dynamo": [
+"2026-12-23T21:38:56Z",
+"fc6c0750fd9a1a1a"
+],
+"ecology": [
+"2026-12-25T04:22:11Z",
+"92e2664209a832ca"
+],
+"economy": [
+"2026-12-23T07:26:31Z",
+"41f57ccc76917b7f"
+],
+"electromagnetism": [
+"2026-12-26T08:36:04Z",
+"97703110c135433b"
+],
+"ellipse": [
+"2026-12-25T19:29:31Z",
+"30fde236a293680c"
+],
+"ellipticcurves": [
+"2026-12-25T22:39:12Z",
+"2be57d652d1bdc31"
+],
+"employlaw": [
+"2026-12-29T18:03:01Z",
+"aa2b9a8b2cf5583a"
+],
+"enforcecontract": [
+"2026-12-29T07:12:18Z",
+"afc576c85c3fab5d"
+],
+"engine": [
+"2026-12-23T07:26:31Z",
+"dc6988d555b87aa2"
+],
+"entanglement": [
+"2026-12-26T08:36:04Z",
+"c340272e2e7b3392"
+],
+"ethics": [
+"2026-12-25T04:22:11Z",
+"9b041b1632a863d0"
+],
+"etruscan": [
+"2026-12-30T08:17:19Z",
+"163de33a91123610"
+],
+"etymology": [
+"2026-12-24T08:50:23Z",
+"77b43764bc1d77d7"
+],
+"evolution": [
+"2026-12-25T04:22:11Z",
+"c27ce559312b2a85"
+],
+"extremal": [
+"2026-12-29T18:11:21Z",
+"0da25367931fb7fc"
+],
+"factory": [
+"2026-12-25T04:34:04Z",
+"664fe5d761f725d6"
+],
+"familylaw": [
+"2026-12-29T18:22:31Z",
+"b2ae046836eac76a"
+],
+"farming": [
+"2026-12-25T04:34:04Z",
+"7ef2be3e5debfa1d"
+],
+"fermat": [
+"2026-12-24T09:00:44Z",
+"6db60520cc14bb30"
+],
+"feynman": [
+"2026-12-26T08:36:04Z",
+"2f591aebca5b13a0"
+],
+"fieldalgebras": [
+"2026-12-23T18:40:06Z",
+"ec29c804ddd40793"
+],
+"fields": [
+"2026-12-23T07:26:31Z",
+"c0855ce107ff3236"
+],
+"finitegl": [
+"2026-12-25T22:38:51Z",
+"90d446766c8d6424"
+],
+"flags": [
+"2026-12-23T07:26:31Z",
+"899b106288cbd060"
+],
+"flashcrash": [
+"2026-12-23T23:26:42Z",
+"9239cb09e6c523df"
+],
+"flight": [
+"2026-12-23T07:26:31Z",
+"5c358801c99fa51a"
+],
+"flipbook": [
+"2026-12-25T16:41:44Z",
+"09aa7cdc2e724a7f"
+],
+"flows": [
+"2026-12-23T07:46:55Z",
+"0b7a89ff6a6bb3ce"
+],
+"flstudio": [
+"2026-12-25T16:26:34Z",
+"36374cae57d4fd03"
+],
+"flute": [
+"2026-12-24T01:04:57Z",
+"2947673b55116948"
+],
+"forecast": [
+"2026-12-29T00:11:41Z",
+"ffe53e03f5e3d11c"
+],
+"formcontract": [
+"2026-12-29T07:08:23Z",
+"0bb8e48d80d20248"
+],
+"forms": [
+"2026-12-25T22:47:36Z",
+"3e0569ce14817723"
+],
+"fractal": [
+"2026-12-23T07:26:31Z",
+"f460f67f8c3fcde6"
+],
+"functional": [
+"2026-12-25T22:38:21Z",
+"dbd6fd29ecffe91d"
+],
+"galois": [
+"2026-12-25T22:47:36Z",
+"2e6d903955d4ee10"
+],
+"galoisrep": [
+"2026-12-25T22:38:51Z",
+"d55fd2faea6e5501"
+],
+"gamedesign": [
+"2026-12-23T07:26:31Z",
+"ee65cdb27cdc2123"
+],
+"gametheory": [
+"2026-12-25T16:36:41Z",
+"41db3dd7ce3bb3c6"
+],
+"gaugetheory": [
+"2026-12-26T08:36:04Z",
+"0ac718de89b67d42"
+],
+"gaussian": [
+"2026-12-24T19:04:40Z",
+"c1fd48aeab0a24e0"
+],
+"gentoo": [
+"2026-12-22T17:38Z",
+"f08735de075aa0b1"
+],
+"geometricgraph": [
+"2026-12-29T18:06:06Z",
+"f10cbd84b663ab02"
+],
+"geometricphase": [
+"2026-12-26T08:36:04Z",
+"c32141db66e04b92"
+],
+"geometry": [
+"2026-12-23T23:16:46Z",
+"fa5478629c739ef7"
+],
+"gpt1": [
+"2026-12-23T23:26:42Z",
+"a116eba187f05506"
+],
+"graphdrawing": [
+"2026-12-29T18:06:06Z",
+"478218d9c9998850"
+],
+"graphenum": [
+"2026-12-29T18:11:21Z",
+"d314ce09ef350dea"
+],
+"graphproblems": [
+"2026-12-29T17:53:53Z",
+"c97bae2e5ec94fdb"
+],
+"graphs": [
+"2026-12-29T18:13:38Z",
+"53e23d473cd16a2c"
+],
+"graphsurfaces": [
+"2026-12-29T18:06:06Z",
+"5c38bb1b6104e23d"
+],
+"groups": [
+"2026-12-25T22:47:36Z",
+"cb2be74653e471e5"
+],
+"hammond": [
+"2026-12-25T16:57:04Z",
+"9a31bac40a78cc36"
+],
+"harmonic": [
+"2026-12-25T22:39:12Z",
+"54f5739bb0a3a5e7"
+],
+"hearsay": [
+"2026-12-29T18:12:19Z",
+"21065f72a11bec60"
+],
+"heat": [
+"2026-12-25T04:22:11Z",
+"0675710d46bda777"
+],
+"heckel": [
+"2026-12-25T22:38:51Z",
+"783d7f9be810964f"
+],
+"iced": [
+"2026-12-24T08:17:54Z",
+"0a5271044273f1ee"
+],
+"identical": [
+"2026-12-26T08:36:04Z",
+"f9749060cc4878f7"
+],
+"immune": [
+"2026-12-23T18:05:37Z",
+"ba282d4206b6ab7b"
+],
+"immune2": [
+"2026-12-23T18:05:37Z",
+"f56914085657ba0b"
+],
+"inference": [
+"2026-12-29T00:06:28Z",
+"7070467351cfb0b9"
+],
+"internet": [
+"2026-12-25T04:22:11Z",
+"c36eac65f16ea36a"
+],
+"investing": [
+"2026-12-29T04:19:43Z",
+"37efa6a1bc846df6"
+],
+"iterate": [
+"2026-12-23T07:26:31Z",
+"6d4565b15146b415"
+],
+"joining": [
+"2026-12-23T07:26:31Z",
+"380bca14b24dc75f"
+],
+"kamchatka": [
+"2026-12-23T23:15:35Z",
+"2cdb36c79bd16f03"
+],
+"kite": [
+"2026-12-25T16:08:46Z",
+"d1ac92198e2fd0df"
+],
+"knowing": [
+"2026-12-23T18:00:09Z",
+"7e7722763783e7eb"
+],
+"labubu": [
+"2026-12-25T16:07:46Z",
+"330d12dc1ebb45c9"
+],
+"lagrangian": [
+"2026-12-26T08:33:45Z",
+"a333e4a5688ddd23"
+],
+"langlands": [
+"2026-12-25T22:38:51Z",
+"3b5a7fb255990ea2"
+],
+"language": [
+"2026-12-30T08:19:04Z",
+"6650dd5e93ba322c"
+],
+"lawyerethics": [
+"2026-12-29T17:57:24Z",
+"7c9c285764a4a26f"
+],
+"learntoki": [
+"2026-12-22T20:30Z",
+"08c66855b609fe67"
+],
+"legalresearch": [
+"2026-12-29T18:21:33Z",
+"fc1ce6efc4b619df"
+],
+"liegroups": [
+"2026-12-25T22:38:53Z",
+"3a0e9a91ec9204a7"
+],
+"light": [
+"2026-12-25T04:22:11Z",
+"1f7f60300320e0ad"
+],
+"logic": [
+"2026-12-23T07:26:31Z",
+"01db3ec081975bcb"
+],
+"logisticmap": [
+"2026-12-29T06:47:11Z",
+"f12398f1514c98e9"
+],
+"logo": [
+"2026-12-22T20:04Z",
+"333877390e3897b0"
+],
+"machines": [
+"2026-12-29T18:18:50Z",
+"e789c6f6daa69af0"
+],
+"makelesson": [
+"2026-12-30T08:35:34Z",
+"62b9db77b541197a"
+],
+"makewill": [
+"2026-12-29T18:05:40Z",
+"74f8256b9ea90ca7"
+],
+"manifolds": [
+"2026-12-25T22:38:53Z",
+"d2d9d5f474222d1a"
+],
+"manybody": [
+"2026-12-26T08:36:04Z",
+"c75a819b730e4c91"
+],
+"mapping": [
+"2026-12-25T16:41:44Z",
+"c6f11a34e1d20c2f"
+],
+"market": [
+"2026-12-23T17:45:48Z",
+"6c95529b7afb156d"
+],
+"marketing": [
+"2026-12-23T07:26:31Z",
+"f9a87e103d221d29"
+],
+"matter": [
+"2026-12-23T17:28:15Z",
+"cc9216ad0d2ee986"
+],
+"measurement": [
+"2026-12-24T08:46:45Z",
+"7d1b6c9acc888784"
+],
+"measuretheory": [
+"2026-12-25T22:38:21Z",
+"aa4b092a98035981"
+],
+"mechanical": [
+"2026-12-25T04:22:11Z",
+"baf0b87651562cca"
+],
+"meme": [
+"2026-12-25T16:08:46Z",
+"c115ae9c15e4ffd3"
+],
+"mind": [
+"2026-12-29T00:06:28Z",
+"d9a9b1b917d8bc37"
+],
+"mockbar": [
+"2026-12-29T18:28:51Z",
+"29e63ffee6815c44"
+],
+"modularforms": [
+"2026-12-25T22:39:12Z",
+"24ea1097cc5f4787"
+],
+"moon": [
+"2026-12-23T07:26:31Z",
+"763e00ade800908b"
+],
+"motion": [
+"2026-12-26T08:36:04Z",
+"27682ec0069c4a9d"
+],
+"music": [
+"2026-12-24T01:08:34Z",
+"1e30680701937058"
+],
+"mustang": [
+"2026-12-23T23:27:21Z",
+"7dc5645e5d3436e8"
+],
+"napster": [
+"2026-12-25T16:07:46Z",
+"67d96bacdebd3fc3"
+],
+"negligence": [
+"2026-12-29T17:54:33Z",
+"84b337693b8b274a"
+],
+"neuralese": [
+"2026-12-24T08:01:54Z",
+"ca10d2f23f0c120e"
+],
+"nuclear": [
+"2026-12-23T07:26:31Z",
+"30fe7072fb60ae16"
+],
+"numberfields": [
+"2026-12-25T22:37:15Z",
+"be62c977865868f9"
+],
+"numerical": [
+"2026-12-25T22:38:21Z",
+"dbae3e617967d3ff"
+],
+"numtheory": [
+"2026-12-24T19:04:40Z",
+"46bdb24c2514edf0"
+],
+"odes": [
+"2026-12-25T22:38:21Z",
+"a22c125678c05e8a"
+],
+"openquantum": [
+"2026-12-26T08:36:04Z",
+"5b43d27802676f09"
+],
+"optics": [
+"2026-12-25T04:22:11Z",
+"e4958a338a6f34f2"
+],
+"optnet": [
+"2026-12-29T18:46:34Z",
+"44716a8b290fca0d"
+],
+"organize": [
+"2026-12-23T07:26:31Z",
+"cefb76da92898f96"
+],
+"os": [
+"2026-12-23T07:46:55Z",
+"345a64122cbd4cd5"
+],
+"othertorts": [
+"2026-12-29T18:00:51Z",
+"6119bb8c709a1e1d"
+],
+"ownland": [
+"2026-12-29T07:06:19Z",
+"fbd9c834bf094bb8"
+],
+"paperstack": [
+"2026-12-24T08:46:45Z",
+"4670c7035e861522"
+],
+"pathintegral": [
+"2026-12-26T08:36:04Z",
+"a1b3a88a00c0aafb"
+],
+"pdes": [
+"2026-12-25T22:38:21Z",
+"e8b74d9f9e25cde8"
+],
+"pepperedmoth": [
+"2026-12-25T16:58:39Z",
+"5d14ac2b4891e96e"
+],
+"performancetest": [
+"2026-12-29T18:16:12Z",
+"fbfcc5fa9a8702c3"
+],
+"perspective": [
+"2026-12-23T07:26:31Z",
+"eae0acfc536cd142"
+],
+"photocraft": [
+"2026-12-25T16:07:46Z",
+"fdc672bfe7127549"
+],
+"plates": [
+"2026-12-25T04:22:11Z",
+"56d61a7e292fe9ac"
+],
+"pnp": [
+"2026-12-23T17:58:52Z",
+"bcce4d69c7bb2e6a"
+],
+"poincare": [
+"2026-12-25T22:38:51Z",
+"353bf95b89fb196c"
+],
+"populism": [
+"2026-12-23T17:45:48Z",
+"7b3418ec16164e8c"
+],
+"power": [
+"2026-12-25T04:22:11Z",
+"85e6ed0f6050a5bb"
+],
+"powers": [
+"2026-12-29T18:16:12Z",
+"2d5d99a36b498307"
+],
+"probability": [
+"2026-12-25T04:22:11Z",
+"d103784944a3c79b"
+],
+"prompt": [
+"2026-12-22T20:04Z",
+"c9a2becde18bdbc0"
+],
+"proofs": [
+"2026-12-24T08:08:22Z",
+"b27045c792dc2309"
+],
+"propaganda": [
+"2026-12-24T08:06:51Z",
+"50ff3f9c7e8921af"
+],
+"provecrime": [
+"2026-12-29T18:16:12Z",
+"cb49572263077c9d"
+],
+"publish": [
+"2026-12-24T01:04:57Z",
+"74511860220b68eb"
+],
+"publishpaper": [
+"2026-12-24T09:00:44Z",
+"c632d753986f03fe"
+],
+"qsymmetry": [
+"2026-12-26T08:36:04Z",
+"9914434152d9407c"
+],
+"quantumfields": [
+"2026-12-26T08:36:04Z",
+"0f0da84cb2a5324a"
+],
+"quantumrigor": [
+"2026-12-26T08:36:04Z",
+"a6da37ccefef2ede"
+],
+"random": [
+"2026-12-24T08:14:29Z",
+"f34ccf199d99dc5a"
+],
+"randomgraphs": [
+"2026-12-29T17:55:37Z",
+"c24a870926a433eb"
+],
+"ratios": [
+"2026-12-24T08:46:45Z",
+"f924575f65debaf7"
+],
+"readlaw": [
+"2026-12-29T18:00:51Z",
+"6b7ec4ba5a02c157"
+],
+"realanalysis": [
+"2026-12-25T22:38:21Z",
+"19d525c1b1286c20"
+],
+"recall": [
+"2026-12-25T16:41:44Z",
+"d96ceb18ce6b0c01"
+],
+"relationships": [
+"2026-12-25T04:22:11Z",
+"de718c5449ab5bb9"
+],
+"relativity": [
+"2026-12-26T08:33:45Z",
+"12ec04fdfbd93360"
+],
+"releases": [
+"2026-12-29T18:57:35Z",
+"22754418187d0234"
+],
+"remedies": [
+"2026-12-29T07:10:31Z",
+"0b6a5582f712d83e"
+],
+"rendering": [
+"2026-12-25T04:22:11Z",
+"e235c3f63ecfca84"
+],
+"renormalization": [
+"2026-12-26T08:36:04Z",
+"679d72bc30af4d06"
+],
+"reptheory": [
+"2026-12-25T22:37:15Z",
+"739ca57dc633ba23"
+],
+"reuse": [
+"2026-12-23T07:26:31Z",
+"8bc232557c048b9b"
+],
+"rhythm": [
+"2026-12-25T04:36:28Z",
+"36564845d16e2cee"
+],
+"ridge": [
+"2026-12-30T08:17:19Z",
+"74491962a26c6b63"
+],
+"riemannian": [
+"2026-12-25T22:38:53Z",
+"20152270efd08008"
+],
+"riemannsurfaces": [
+"2026-12-25T22:38:36Z",
+"c238da34dd869049"
+],
+"rights": [
+"2026-12-23T17:45:48Z",
+"c5bea4ed912822e4"
+],
+"rings": [
+"2026-12-25T22:47:36Z",
+"330105863bc51219"
+],
+"robotics": [
+"2026-12-23T23:06:17Z",
+"c04b35a8e477a0df"
+],
+"rocketry": [
+"2026-12-23T07:26:31Z",
+"316ee536c0e568e9"
+],
+"rosetta": [
+"2026-12-25T16:51:40Z",
+"52c9351c39ff80de"
+],
+"runbusiness": [
+"2026-12-29T07:05:04Z",
+"4ce4e08117a448d9"
+],
+"rust": [
+"2026-12-24T08:17:54Z",
+"5b0455e678ebd94f"
+],
+"rustc": [
+"2026-12-24T08:17:12Z",
+"85a2c3733610914f"
+],
+"rustllm": [
+"2026-12-25T16:08:46Z",
+"a10d23bd33f9bd45"
+],
+"rustnet": [
+"2026-12-24T09:00:44Z",
+"7857c8439b18be79"
+],
+"ruststream": [
+"2026-12-25T19:59:10Z",
+"e4107dceb50b0010"
+],
+"scattering": [
+"2026-12-26T08:36:04Z",
+"f8ef3f85e2f16968"
+],
+"sellland": [
+"2026-12-29T18:18:54Z",
+"08a8b335f8c2f0b9"
+],
+"selmer": [
+"2026-12-25T22:38:51Z",
+"1e4c0c8528bbe4a9"
+],
+"semantics": [
+"2026-12-29T00:06:28Z",
+"47a16e8e849c069a"
+],
+"sets": [
+"2026-12-25T22:47:36Z",
+"6aca72f32d5c5bd8"
+],
+"setun": [
+"2026-12-23T23:29:56Z",
+"de7215f5f9c4b988"
+],
+"shannon": [
+"2026-12-29T00:06:28Z",
+"e057f64c0a15a94c"
+],
+"shapes": [
+"2026-12-25T22:47:36Z",
+"c3ab0f11d00800cf"
+],
+"shimura": [
+"2026-12-25T22:38:51Z",
+"7d7dd6d007b376d1"
+],
+"siegelweil": [
+"2026-12-25T22:38:51Z",
+"bc96c55e94387dc6"
+],
+"slopes": [
+"2026-12-25T22:38:51Z",
+"7dbd819ed9d64028"
+],
+"sound": [
+"2026-12-25T04:22:11Z",
+"2f182efd3dc2b18c"
+],
+"speaker": [
+"2026-12-23T21:38:56Z",
+"f44d9ddc08201a92"
+],
+"spin": [
+"2026-12-26T08:36:04Z",
+"6a91eea6b668263d"
+],
+"stars": [
+"2026-12-25T16:36:41Z",
+"c910b361ef0ce130"
+],
+"startlawsuit": [
+"2026-12-29T18:24:39Z",
+"7bad538df728fb03"
+],
+"statmech": [
+"2026-12-26T08:36:04Z",
+"46609d241e6ff856"
+],
+"stealth": [
+"2026-12-23T07:26:31Z",
+"2dec649492dac836"
+],
+"stochastic": [
+"2026-12-25T22:38:21Z",
+"668ef6033eef9315"
+],
+"storage": [
+"2026-12-25T04:22:11Z",
+"18f18a31820ef088"
+],
+"story": [
+"2026-12-23T07:26:31Z",
+"e83adfd8c84e9c12"
+],
+"structures": [
+"2026-12-30T08:17:19Z",
+"d5454be947225353"
+],
+"sunclock": [
+"2026-12-24T08:09:30Z",
+"d078bff1354312c6"
+],
+"sunflower": [
+"2026-12-29T04:18:19Z",
+"8021510d9c5e81d5"
+],
+"surface": [
+"2026-12-23T07:26:31Z",
+"916942e766edaf13"
+],
+"survey": [
+"2026-12-24T08:09:30Z",
+"3576fb63d5e343a2"
+],
+"tda": [
+"2026-12-29T00:11:41Z",
+"fac076cab84d465e"
+],
+"temperament": [
+"2026-12-24T08:58:56Z",
+"a33d7e7ab6ef72e8"
+],
+"tensor": [
+"2026-12-29T00:06:28Z",
+"ec77c93447caed19"
+],
+"tensorcost": [
+"2026-12-24T09:12:29Z",
+"03b2a6d1751833e1"
+],
+"term-acquisition-cost": [
+"2026-12-26T03:17:51Z",
+"1d7a91e21e3850c0"
+],
+"term-adverse-selection": [
+"2026-12-26T03:17:51Z",
+"e2f3d9d2461580c7"
+],
+"term-alternating-current": [
+"2026-12-26T03:17:51Z",
+"c763ae219f818cf2"
+],
+"term-angle-of-attack": [
+"2026-12-26T03:17:51Z",
+"d3d46f799521e6bf"
+],
+"term-angular-momentum": [
+"2026-12-26T03:17:51Z",
+"5eae83d8c54fd79a"
+],
+"term-antenna": [
+"2026-12-26T03:17:51Z",
+"32f2373644f0db79"
+],
+"term-antibody": [
+"2026-12-26T03:17:51Z",
+"b7490d9a94c7ae6a"
+],
+"term-antigen": [
+"2026-12-26T03:17:51Z",
+"0aed36604dff16bf"
+],
+"term-antiparticle": [
+"2026-12-26T07:16:14Z",
+"af02d1c6a614c7bc"
+],
+"term-aperiodic-tiling": [
+"2026-12-26T03:17:51Z",
+"b406fd3aa43983b9"
+],
+"term-arbitrage": [
+"2026-12-26T03:17:51Z",
+"7111ed520228eabb"
+],
+"term-arrow": [
+"2026-12-26T03:17:51Z",
+"b4f083001f609544"
+],
+"term-attention-residue": [
+"2026-12-26T03:17:51Z",
+"3ac6a4b6436f1f06"
+],
+"term-backpropagation": [
+"2026-12-26T03:17:51Z",
+"132e2042ebe9c8dd"
+],
+"term-band-gap": [
+"2026-12-26T03:17:51Z",
+"ae254cd01590d68c"
+],
+"term-bandwidth": [
+"2026-12-26T03:17:51Z",
+"47740b99f655ffc1"
+],
+"term-base-rate": [
+"2026-12-26T03:17:51Z",
+"76c5d4ed1a15846a"
+],
+"term-bayes": [
+"2026-12-26T03:17:51Z",
+"73f02477db09ed96"
+],
+"term-berry-phase": [
+"2026-12-26T08:36:04Z",
+"098741317e9ada5a"
+],
+"term-betti-number": [
+"2026-12-26T03:17:51Z",
+"1702b15a4f3fa22a"
+],
+"term-big-o": [
+"2026-12-26T03:17:51Z",
+"bd7f6d4a0a73e0be"
+],
+"term-binding-energy": [
+"2026-12-26T03:17:51Z",
+"afcfb5d3a8454778"
+],
+"term-blazon": [
+"2026-12-26T03:17:51Z",
+"85008a059f83a7f2"
+],
+"term-bootloader": [
+"2026-12-26T03:17:51Z",
+"997cc36b894ad11c"
+],
+"term-borrow-checker": [
+"2026-12-26T03:17:51Z",
+"36a0d8e2204ca4ee"
+],
+"term-boundary-layer": [
+"2026-12-26T03:17:51Z",
+"ab129cc41e2ba453"
+],
+"term-branch-prediction": [
+"2026-12-26T07:01:05Z",
+"860467a602ee49fd"
+],
+"term-breadth-first-search": [
+"2026-12-26T03:17:51Z",
+"9a723cd6dd958af4"
+],
+"term-breeder-reactor": [
+"2026-12-26T03:17:51Z",
+"ed8cd22e5809284d"
+],
+"term-brier-score": [
+"2026-12-26T03:17:51Z",
+"de5e225dc42d34f4"
+],
+"term-cache": [
+"2026-12-26T07:01:05Z",
+"53068d0773733021"
+],
+"term-cadence": [
+"2026-12-26T03:17:51Z",
+"6fdd6deb7c84ae06"
+],
+"term-capacitor": [
+"2026-12-26T03:17:51Z",
+"8320212e56854829"
+],
+"term-cape": [
+"2026-12-26T03:17:51Z",
+"8b6128d5e3197db0"
+],
+"term-carrier-wave": [
+"2026-12-26T03:17:51Z",
+"0e348217750efd12"
+],
+"term-cavitation": [
+"2026-12-26T03:17:51Z",
+"e62e75db8d448a37"
+],
+"term-center-of-gravity": [
+"2026-12-26T03:17:51Z",
+"bc7689c702dcd599"
+],
+"term-central-limit": [
+"2026-12-26T03:17:51Z",
+"a118cf07b2d004d6"
+],
+"term-cfd": [
+"2026-12-26T03:17:51Z",
+"742966c3b17632f9"
+],
+"term-chain-reaction": [
+"2026-12-26T03:17:51Z",
+"269c4f4d31c584e4"
+],
+"term-channel-capacity": [
+"2026-12-26T03:17:51Z",
+"9d8ede637bcb9310"
+],
+"term-chaos": [
+"2026-12-26T03:17:51Z",
+"eb8d290689b876f0"
+],
+"term-chromatic-scale": [
+"2026-12-26T03:17:51Z",
+"6f390a2dbca97fdb"
+],
+"term-circle-of-fifths": [
+"2026-12-26T03:17:51Z",
+"46be583008a15146"
+],
+"term-circumlocution": [
+"2026-12-26T03:17:51Z",
+"a25adaf19174bbea"
+],
+"term-closure": [
+"2026-12-26T03:17:51Z",
+"a7be747fe08c299a"
+],
+"term-collateral": [
+"2026-12-26T03:17:51Z",
+"9c12a3ef2dd28113"
+],
+"term-collision-detection": [
+"2026-12-26T03:17:51Z",
+"8a90a2b6e9dcec10"
+],
+"term-compact-space": [
+"2026-12-26T03:17:51Z",
+"365990748c695c00"
+],
+"term-comparative-advantage": [
+"2026-12-26T03:17:51Z",
+"54b8cd20651a638e"
+],
+"term-compiler": [
+"2026-12-26T03:17:51Z",
+"dc8c553b6fc6a3d6"
+],
+"term-complex-number": [
+"2026-12-26T03:17:51Z",
+"25d77ca58887a569"
+],
+"term-compression-ratio": [
+"2026-12-26T03:17:51Z",
+"c520f842d0283415"
+],
+"term-condorcet": [
+"2026-12-26T03:17:51Z",
+"e0d577311fff0a85"
+],
+"term-confidence-interval": [
+"2026-12-26T03:17:51Z",
+"bccbc7a948ea5282"
+],
+"term-confounding": [
+"2026-12-26T03:17:51Z",
+"b65b23baaa916360"
+],
+"term-connotation": [
+"2026-12-26T03:17:51Z",
+"0bfbefb08f6d80e8"
+],
+"term-conservative": [
+"2026-12-26T03:17:51Z",
+"7eabea3e2a3d4aa0"
+],
+"term-context-switch": [
+"2026-12-26T03:17:51Z",
+"cb549f3e855664ef"
+],
+"term-contrapositive": [
+"2026-12-26T03:17:51Z",
+"7522a493d7ee400c"
+],
+"term-contrast-ratio": [
+"2026-12-26T03:17:51Z",
+"c4a17f593ce0f358"
+],
+"term-conversion-rate": [
+"2026-12-26T03:17:51Z",
+"6fc3277ea70df606"
+],
+"term-core-loop": [
+"2026-12-26T03:17:51Z",
+"cd8eaf7f82532037"
+],
+"term-coriolis": [
+"2026-12-26T03:17:51Z",
+"f05f695dc06f5909"
+],
+"term-correlation": [
+"2026-12-26T03:17:51Z",
+"59159e1c0d1fddce"
+],
+"term-courant-number": [
+"2026-12-26T03:17:51Z",
+"ed6f12f56c0bf6a9"
+],
+"term-covalent-bond": [
+"2026-12-26T03:17:51Z",
+"dacd25ebe323e8e8"
+],
+"term-crankshaft": [
+"2026-12-26T03:17:51Z",
+"03ad839345aa446f"
+],
+"term-creep": [
+"2026-12-26T03:17:51Z",
+"aef6c7840897ef9e"
+],
+"term-critical-mass": [
+"2026-12-26T03:17:51Z",
+"b2b1d5c3f9345959"
+],
+"term-critical-path": [
+"2026-12-26T03:17:51Z",
+"252285dc602fb2ea"
+],
+"term-crosstalk": [
+"2026-12-26T03:17:51Z",
+"5739359dc27ce74c"
+],
+"term-curse-of-knowledge": [
+"2026-12-26T03:17:51Z",
+"cf62b276d6646ba6"
+],
+"term-curvature": [
+"2026-12-26T03:17:51Z",
+"791f5c2ab359e76a"
+],
+"term-dark-pattern": [
+"2026-12-26T03:17:51Z",
+"dfd480d9208e4185"
+],
+"term-data-assimilation": [
+"2026-12-26T03:17:51Z",
+"d5c972d5c2149bb1"
+],
+"term-data-race": [
+"2026-12-26T03:17:51Z",
+"3fefc214954dec21"
+],
+"term-database-normalization": [
+"2026-12-26T03:17:51Z",
+"20f12d746e84329e"
+],
+"term-database-transaction": [
+"2026-12-26T03:17:51Z",
+"83b9dfd986c23c11"
+],
+"term-deadlock": [
+"2026-12-26T03:17:51Z",
+"fec8cce3ee6ddff6"
+],
+"term-decay-heat": [
+"2026-12-26T03:17:51Z",
+"249b5692006027e4"
+],
+"term-decibel": [
+"2026-12-26T03:17:51Z",
+"cac3b8f2ada0f3dd"
+],
+"term-decidability": [
+"2026-12-26T03:17:51Z",
+"4664d107046041ce"
+],
+"term-decoherence": [
+"2026-12-26T08:36:04Z",
+"9208b711fbc78544"
+],
+"term-degaussing": [
+"2026-12-26T03:17:51Z",
+"bb50c4ea8916ece8"
+],
+"term-delayed-neutron": [
+"2026-12-26T03:17:51Z",
+"20b4b66b23c36865"
+],
+"term-delta-time": [
+"2026-12-26T03:17:51Z",
+"b5383b86e38a8dd7"
+],
+"term-derivative": [
+"2026-12-26T03:17:51Z",
+"359598343fbc6f53"
+],
+"term-dew-point": [
+"2026-12-26T03:17:51Z",
+"da7bb6e96b498842"
+],
+"term-diffraction": [
+"2026-12-26T03:17:51Z",
+"d37d7a72cff5730f"
+],
+"term-diminishing-returns": [
+"2026-12-26T03:17:51Z",
+"e4064060a330c75d"
+],
+"term-discriminative-model": [
+"2026-12-26T03:17:51Z",
+"6d0e7aebaf0274d8"
+],
+"term-dns": [
+"2026-12-26T03:17:51Z",
+"6d800d99fc384b02"
+],
+"term-dominant-strategy": [
+"2026-12-26T03:17:51Z",
+"2987ed8c47ef8fb4"
+],
+"term-doppler": [
+"2026-12-26T03:17:51Z",
+"954be347a33304d6"
+],
+"term-dot-product": [
+"2026-12-26T03:17:51Z",
+"3718087ff1dd093c"
+],
+"term-drag-coefficient": [
+"2026-12-26T03:17:51Z",
+"402e81b2cb844f44"
+],
+"term-droop": [
+"2026-12-26T03:17:51Z",
+"605efe92e3f5f293"
+],
+"term-dynamic-pressure": [
+"2026-12-26T03:17:51Z",
+"ac8f491b03eab465"
+],
+"term-eigen": [
+"2026-12-26T03:17:51Z",
+"1363a7e9104789d3"
+],
+"term-elasticity": [
+"2026-12-26T03:17:51Z",
+"a9c044dc72136b0e"
+],
+"term-electromagnetic-wave": [
+"2026-12-26T03:17:51Z",
+"af1a605494fd8ee6"
+],
+"term-electron-spin": [
+"2026-12-26T08:33:45Z",
+"876d12131a17fd4e"
+],
+"term-embouchure": [
+"2026-12-26T03:17:51Z",
+"51aacb33675cbbf4"
+],
+"term-engine-knock": [
+"2026-12-26T03:17:51Z",
+"0031b17656a76000"
+],
+"term-ensemble-forecast": [
+"2026-12-26T03:17:51Z",
+"c93cdd7d9b7df440"
+],
+"term-entanglement": [
+"2026-12-26T08:36:04Z",
+"631a0c0916af1eb4"
+],
+"term-entity-component-system": [
+"2026-12-26T03:17:51Z",
+"05ecee7bb82007db"
+],
+"term-entropy": [
+"2026-12-26T03:17:51Z",
+"2cd892f142d488c8"
+],
+"term-ethernet": [
+"2026-12-26T03:17:51Z",
+"00569c0bb2ae2a32"
+],
+"term-externality": [
+"2026-12-26T03:17:51Z",
+"6e3c8644fc2a3a9f"
+],
+"term-fair-use": [
+"2026-12-26T03:17:51Z",
+"98c7abc8f92bf375"
+],
+"term-falsifiability": [
+"2026-12-26T03:17:51Z",
+"47391f0cf0da463d"
+],
+"term-fatigue": [
+"2026-12-26T03:17:51Z",
+"3427ff7c3ac8b5aa"
+],
+"term-fatou-set": [
+"2026-12-26T03:17:51Z",
+"5f73e06850d72119"
+],
+"term-feynman-diagram": [
+"2026-12-26T07:16:14Z",
+"c717e675053a76c8"
+],
+"term-file-system": [
+"2026-12-26T03:17:51Z",
+"90fd3d0e18391237"
+],
+"term-firmware": [
+"2026-12-26T03:17:51Z",
+"dfb5017ed756a1f3"
+],
+"term-floating-point": [
+"2026-12-26T03:17:51Z",
+"2bb4db3cc59e9a80"
+],
+"term-flutter": [
+"2026-12-26T03:17:51Z",
+"eb650ac1332679f3"
+],
+"term-foreign-key": [
+"2026-12-26T03:17:51Z",
+"fadeda56d6d51ea7"
+],
+"term-four": [
+"2026-12-26T03:17:51Z",
+"ca94633c1b047c11"
+],
+"term-fundamental-domain": [
+"2026-12-26T03:17:51Z",
+"48f437f68c225173"
+],
+"term-fundamental-group": [
+"2026-12-26T03:17:51Z",
+"e65bd061c1af95db"
+],
+"term-galvanic": [
+"2026-12-26T03:17:51Z",
+"ebfb74119be40c1f"
+],
+"term-game-loop": [
+"2026-12-26T03:17:51Z",
+"ec6d2144f5ed6b68"
+],
+"term-gamut": [
+"2026-12-26T03:17:51Z",
+"807f0efe596330d0"
+],
+"term-gantt-chart": [
+"2026-12-26T03:17:51Z",
+"f0702726da856f87"
+],
+"term-garbage-collection": [
+"2026-12-26T03:17:51Z",
+"4d6ae758af8aa15f"
+],
+"term-gauge-transformation": [
+"2026-12-26T07:12:48Z",
+"e2a6c3a30447ea30"
+],
+"term-genetic-drift": [
+"2026-12-26T03:17:51Z",
+"62f4bfa1a0d0e875"
+],
+"term-geodesic": [
+"2026-12-26T03:17:51Z",
+"6d2c4fdd50c546ae"
+],
+"term-geostrophic-wind": [
+"2026-12-26T03:17:51Z",
+"f08e70b1c3cf64bd"
+],
+"term-gini": [
+"2026-12-26T03:17:51Z",
+"0ef4611deb30a2da"
+],
+"term-gradient": [
+"2026-12-26T03:17:51Z",
+"65831877ea389174"
+],
+"term-gradient-descent": [
+"2026-12-26T03:17:51Z",
+"9fcc0ec19e0585a8"
+],
+"term-grammatical-particle": [
+"2026-12-26T03:17:51Z",
+"97709537128130f2"
+],
+"term-haar-measure": [
+"2026-12-26T03:17:51Z",
+"88c83112e74e7e4e"
+],
+"term-half-life": [
+"2026-12-26T03:17:51Z",
+"092e5dbdc76e0bd4"
+],
+"term-hallucination": [
+"2026-12-26T03:17:51Z",
+"b9f0489c0e29c9a3"
+],
+"term-hamiltonian": [
+"2026-12-26T07:12:48Z",
+"616dc7e128b6161c"
+],
+"term-harmonic": [
+"2026-12-26T03:17:51Z",
+"8b974ecd88f74084"
+],
+"term-hash-function": [
+"2026-12-26T03:17:51Z",
+"f34468b490c27198"
+],
+"term-hausdorff": [
+"2026-12-26T03:17:51Z",
+"00b9c1d63ed68576"
+],
+"term-heraldry": [
+"2026-12-26T03:17:51Z",
+"66e7a04d91b138cf"
+],
+"term-herd-immunity": [
+"2026-12-26T03:17:51Z",
+"e742609ef8b4c8f5"
+],
+"term-hilbert-space": [
+"2026-12-26T03:17:51Z",
+"fc4c319188b38061"
+],
+"term-homeomorphism": [
+"2026-12-26T03:17:51Z",
+"0cd66d1a452ada1d"
+],
+"term-homology": [
+"2026-12-26T03:17:51Z",
+"409663669c24d12a"
+],
+"term-ifs": [
+"2026-12-26T03:17:51Z",
+"5d8fa3bec21d556a"
+],
+"term-implementation-intention": [
+"2026-12-26T03:17:51Z",
+"67c80ed6d90274b9"
+],
+"term-induced-drag": [
+"2026-12-26T03:17:51Z",
+"1440c0c3e2b89bb1"
+],
+"term-induction": [
+"2026-12-26T03:17:51Z",
+"f3a7c1be6dc2588b"
+],
+"term-inflation": [
+"2026-12-26T03:17:51Z",
+"9fffe7ea67670188"
+],
+"term-instruction-set": [
+"2026-12-26T03:17:51Z",
+"83060fa407e5f04a"
+],
+"term-interrupt": [
+"2026-12-26T03:17:51Z",
+"9771f645794bcf01"
+],
+"term-isostasy": [
+"2026-12-26T03:17:51Z",
+"d7e7458b0ad08d7f"
+],
+"term-isotope": [
+"2026-12-26T03:17:51Z",
+"3f6820725cbaaf79"
+],
+"term-isrc": [
+"2026-12-26T03:17:51Z",
+"ae678d9c8f6bcd65"
+],
+"term-iterator": [
+"2026-12-26T03:17:51Z",
+"3452e9cca1108bdd"
+],
+"term-jacobian": [
+"2026-12-26T03:17:51Z",
+"9bd07108e78f8dbe"
+],
+"term-jet-stream": [
+"2026-12-26T03:17:51Z",
+"b8b3730b8c64b184"
+],
+"term-judicial-review": [
+"2026-12-26T03:17:51Z",
+"1666fdb683908906"
+],
+"term-julia-set": [
+"2026-12-26T03:17:51Z",
+"ee51ea5f6002dcf9"
+],
+"term-just-intonation": [
+"2026-12-26T03:17:51Z",
+"620b81ae73bcb800"
+],
+"term-kalman": [
+"2026-12-26T03:17:51Z",
+"d35ba61fbded348a"
+],
+"term-kernel": [
+"2026-12-26T03:17:51Z",
+"7adb67d491f6c233"
+],
+"term-kerning": [
+"2026-12-26T03:17:51Z",
+"14555b430a177af8"
+],
+"term-kv-cache": [
+"2026-12-26T03:17:51Z",
+"4bba0cf35926def5"
+],
+"term-lacunarity": [
+"2026-12-26T03:17:51Z",
+"3ae5dd1e95edc539"
+],
+"term-lagrange-multiplier": [
+"2026-12-26T03:17:51Z",
+"ee63516f83c7d710"
+],
+"term-lagrange-point": [
+"2026-12-26T03:17:51Z",
+"03f46acc26936956"
+],
+"term-lagrangian": [
+"2026-12-26T07:12:48Z",
+"62fc9d8578630369"
+],
+"term-lambda": [
+"2026-12-26T03:17:51Z",
+"d798407b27518234"
+],
+"term-laminar-flow": [
+"2026-12-26T03:17:51Z",
+"f04faa52eba9525f"
+],
+"term-language-model": [
+"2026-12-26T03:17:51Z",
+"0480e4a73b63c208"
+],
+"term-latency": [
+"2026-12-26T03:17:51Z",
+"ad834abc9d640e71"
+],
+"term-lie-group": [
+"2026-12-26T03:17:51Z",
+"54bc3fed9b88b834"
+],
+"term-lifetime-value": [
+"2026-12-26T03:17:51Z",
+"fb827b53d643a1be"
+],
+"term-limited-liability": [
+"2026-12-26T03:17:51Z",
+"ebc517dabddacfc5"
+],
+"term-liquefaction": [
+"2026-12-26T03:17:51Z",
+"b6e2e2d8fc86b8ec"
+],
+"term-liquidity": [
+"2026-12-26T03:17:51Z",
+"165d5a52c4c01f6b"
+],
+"term-littles-law": [
+"2026-12-26T03:17:51Z",
+"389e4241648caf3d"
+],
+"term-load-balancer": [
+"2026-12-26T03:17:51Z",
+"944ff0827b9f2559"
+],
+"term-logarithm": [
+"2026-12-26T03:17:51Z",
+"68446cd146bfaed0"
+],
+"term-logic-gate": [
+"2026-12-26T07:01:05Z",
+"42466cec0db02c0a"
+],
+"term-logistic-regression": [
+"2026-12-26T03:17:51Z",
+"bb579290f1e76887"
+],
+"term-logogram": [
+"2026-12-26T03:17:51Z",
+"471c557b0c863bb9"
+],
+"term-lorentz-transformation": [
+"2026-12-26T07:12:48Z",
+"e7f0712f710f66bd"
+],
+"term-mach": [
+"2026-12-26T03:17:51Z",
+"e10f44233d4b8c2c"
+],
+"term-mandelbrot-set": [
+"2026-12-26T03:17:51Z",
+"d7af3640e97e4c0f"
+],
+"term-marginal-cost": [
+"2026-12-26T03:17:51Z",
+"12f0eaa9356074aa"
+],
+"term-markov-chain": [
+"2026-12-26T03:17:51Z",
+"5af67b63be0fa986"
+],
+"term-mere-exposure": [
+"2026-12-26T03:17:51Z",
+"785038f3ca32bd56"
+],
+"term-metadata": [
+"2026-12-26T03:17:51Z",
+"9f073ef2bee68d9d"
+],
+"term-metamaterial": [
+"2026-12-26T03:17:51Z",
+"40c193d8545bf071"
+],
+"term-metamerism": [
+"2026-12-26T03:17:51Z",
+"60b2b7e1bc6990ee"
+],
+"term-modular": [
+"2026-12-26T03:17:51Z",
+"fc468b0e30df0e68"
+],
+"term-modulation": [
+"2026-12-26T03:17:51Z",
+"f030b5d0d692f1a7"
+],
+"term-moment-of-inertia": [
+"2026-12-26T03:17:51Z",
+"adbc3fd600947a54"
+],
+"term-monte-carlo": [
+"2026-12-26T03:17:51Z",
+"1514001f03d2f2ad"
+],
+"term-moral-hazard": [
+"2026-12-26T03:17:51Z",
+"1b6b4de5aceafd0e"
+],
+"term-morpheme": [
+"2026-12-26T03:17:51Z",
+"17d76bfc62b3c91e"
+],
+"term-morse-code": [
+"2026-12-26T03:17:51Z",
+"bdde08fee4f538b1"
+],
+"term-multifractal": [
+"2026-12-26T03:17:51Z",
+"88fb3b1e74bcd665"
+],
+"term-multiplexing": [
+"2026-12-26T03:17:51Z",
+"406f9d16813e39e9"
+],
+"term-mutex": [
+"2026-12-26T03:17:51Z",
+"0382e7cf91cf5df0"
+],
+"term-natural-selection": [
+"2026-12-26T03:17:51Z",
+"9acb661acef3661d"
+],
+"term-navier-stokes": [
+"2026-12-26T03:17:51Z",
+"a3f3f76094b38dd1"
+],
+"term-neutron-moderator": [
+"2026-12-26T03:17:51Z",
+"33d3ce5f67398b11"
+],
+"term-newton-fractal": [
+"2026-12-26T03:17:51Z",
+"e3026619154818a3"
+],
+"term-normal-distribution": [
+"2026-12-26T03:17:51Z",
+"862e2c090c288b82"
+],
+"term-normal-mode": [
+"2026-12-26T07:12:48Z",
+"15b2c9b51a99ba13"
+],
+"term-np-complete": [
+"2026-12-26T03:17:51Z",
+"c87eaa4debe0f614"
+],
+"term-octane-number": [
+"2026-12-26T03:17:51Z",
+"3560603aec98086a"
+],
+"term-one-way-function": [
+"2026-12-26T03:17:51Z",
+"5ce9a39b0fcafe87"
+],
+"term-opportunity-cost": [
+"2026-12-26T03:17:51Z",
+"63026414b797693a"
+],
+"term-otto-cycle": [
+"2026-12-26T03:17:51Z",
+"fa005ff4e1c5c565"
+],
+"term-overfitting": [
+"2026-12-26T03:17:51Z",
+"e54f42123a480b26"
+],
+"term-p-value": [
+"2026-12-26T03:17:51Z",
+"6ddd9e3752f49581"
+],
+"term-packet": [
+"2026-12-26T03:17:51Z",
+"5ea2dfadd83499aa"
+],
+"term-page-fault": [
+"2026-12-26T03:17:51Z",
+"205e15f11d22ed6f"
+],
+"term-pareto": [
+"2026-12-26T03:17:51Z",
+"c015d9cde80c5fff"
+],
+"term-partition-function": [
+"2026-12-26T07:12:48Z",
+"2355284d4b664d8d"
+],
+"term-password-salt": [
+"2026-12-26T03:17:51Z",
+"5c8c88f0f0348445"
+],
+"term-path-integral": [
+"2026-12-26T07:16:14Z",
+"ee9f94d975caec46"
+],
+"term-pauli-exclusion-principle": [
+"2026-12-26T08:33:45Z",
+"756ecad7c82c052b"
+],
+"term-perturbation-theory": [
+"2026-12-26T08:33:45Z",
+"d66516f8c814d6ed"
+],
+"term-phase-space": [
+"2026-12-26T07:12:48Z",
+"15771525dc5fb29a"
+],
+"term-phoneme": [
+"2026-12-26T03:17:51Z",
+"55b59fcf76cf7e3e"
+],
+"term-phonotactics": [
+"2026-12-26T03:17:51Z",
+"72b2c229994eee66"
+],
+"term-photon": [
+"2026-12-26T03:17:51Z",
+"89f4617da1f0ca41"
+],
+"term-pipeline": [
+"2026-12-26T07:01:05Z",
+"b60e60eec6f720cb"
+],
+"term-planning-fallacy": [
+"2026-12-26T03:17:51Z",
+"297e95ab5e1b6c82"
+],
+"term-plasma": [
+"2026-12-26T03:17:51Z",
+"d29f87a19d7d5091"
+],
+"term-playtest": [
+"2026-12-26T03:17:51Z",
+"ea89432177a7fe43"
+],
+"term-point-of-view": [
+"2026-12-26T03:17:51Z",
+"0a45570458d7fbc6"
+],
+"term-polynomial-time": [
+"2026-12-26T03:17:51Z",
+"6583ba41204abf05"
+],
+"term-potential-temperature": [
+"2026-12-26T03:17:51Z",
+"9c0923de28e5a274"
+],
+"term-power-over-ethernet": [
+"2026-12-26T03:17:51Z",
+"48ca7256cf1f56df"
+],
+"term-preposition": [
+"2026-12-26T03:17:51Z",
+"f59c9e5c6a1ff86f"
+],
+"term-present-value": [
+"2026-12-26T03:17:51Z",
+"3750500439141647"
+],
+"term-primary-key": [
+"2026-12-26T03:17:51Z",
+"7df350e4b285abf9"
+],
+"term-prime": [
+"2026-12-26T03:17:51Z",
+"1bb9aa6ac4c33a1e"
+],
+"term-prompt-injection": [
+"2026-12-26T03:17:51Z",
+"9bbb25e3525b1464"
+],
+"term-prototile": [
+"2026-12-26T03:17:51Z",
+"934bfd9ac8d5249c"
+],
+"term-public-domain": [
+"2026-12-26T03:17:51Z",
+"b7f5f898e4731ca2"
+],
+"term-public-key": [
+"2026-12-26T03:17:51Z",
+"980d5657773f9f74"
+],
+"term-quantization": [
+"2026-12-26T03:17:51Z",
+"614604478545a4a9"
+],
+"term-quantum-superposition": [
+"2026-12-26T08:33:45Z",
+"2498e5c767f6a17c"
+],
+"term-quantum-tunneling": [
+"2026-12-26T08:33:45Z",
+"9434801063093825"
+],
+"term-quasiparticle": [
+"2026-12-26T08:36:04Z",
+"c4554803417e9531"
+],
+"term-radar": [
+"2026-12-26T03:17:51Z",
+"017e308f3be903b3"
+],
+"term-radar-cross-section": [
+"2026-12-26T03:17:51Z",
+"dd899e88e08dddc4"
+],
+"term-radioactive-decay": [
+"2026-12-26T03:17:51Z",
+"466fcb9e5bcf7b92"
+],
+"term-rain-shadow": [
+"2026-12-26T03:17:51Z",
+"8ebb21f05ab82562"
+],
+"term-redundancy": [
+"2026-12-26T03:17:51Z",
+"06456e427a0ff4d1"
+],
+"term-refractive-index": [
+"2026-12-26T03:17:51Z",
+"3350a4063ece0e92"
+],
+"term-renormalization": [
+"2026-12-26T07:16:14Z",
+"2872ec71401b71b4"
+],
+"term-resonance": [
+"2026-12-26T03:17:51Z",
+"04ddf61aaf47e286"
+],
+"term-retrieval-practice": [
+"2026-12-26T03:17:51Z",
+"6f2a2af09d47cd2f"
+],
+"term-reynolds-number": [
+"2026-12-26T03:17:51Z",
+"d2219c7ceec24919"
+],
+"term-riemann-surface": [
+"2026-12-26T03:17:51Z",
+"4d75f6480e6c6a1d"
+],
+"term-scattering-cross-section": [
+"2026-12-26T08:36:04Z",
+"e4b965312916beb7"
+],
+"term-scheduler": [
+"2026-12-26T03:17:51Z",
+"12a20000fb92744b"
+],
+"term-scope-creep": [
+"2026-12-26T03:17:51Z",
+"49ec7c6395ee6087"
+],
+"term-selection-bias": [
+"2026-12-26T03:17:51Z",
+"19a48aee2fbb9287"
+],
+"term-selection-rule": [
+"2026-12-26T08:36:04Z",
+"89f1ab07d9fa7847"
+],
+"term-self-adjoint": [
+"2026-12-26T08:36:04Z",
+"2116c0f54894d358"
+],
+"term-self-attention": [
+"2026-12-26T03:17:51Z",
+"b0aa68cbee041cab"
+],
+"term-semiconductor": [
+"2026-12-26T03:17:51Z",
+"76a360dd697d9d24"
+],
+"term-semiotics": [
+"2026-12-26T03:17:51Z",
+"ce4eed83e2daee5d"
+],
+"term-semitone": [
+"2026-12-26T03:17:51Z",
+"8c61331333319334"
+],
+"term-serialization": [
+"2026-12-26T03:17:51Z",
+"02fe2a7e8fd2056b"
+],
+"term-shock-wave": [
+"2026-12-26T03:17:51Z",
+"8fed962dee09c6b0"
+],
+"term-signal-to-noise-ratio": [
+"2026-12-26T03:17:51Z",
+"2b4096efeb344414"
+],
+"term-simpsons-paradox": [
+"2026-12-26T03:17:51Z",
+"10bae2b1e597fe21"
+],
+"term-smooth-manifold": [
+"2026-12-26T03:17:51Z",
+"101519f781a30682"
+],
+"term-social-proof": [
+"2026-12-26T03:17:51Z",
+"10dbf1fd57cee31d"
+],
+"term-softmax": [
+"2026-12-26T03:17:51Z",
+"e383d1885e9140b5"
+],
+"term-sonar": [
+"2026-12-26T03:17:51Z",
+"df33ee8b44f7b25d"
+],
+"term-spaced-repetition": [
+"2026-12-26T03:17:51Z",
+"932aacdb13ce7469"
+],
+"term-specific-impulse": [
+"2026-12-26T03:17:51Z",
+"e357d5709068160f"
+],
+"term-spectrogram": [
+"2026-12-26T03:17:51Z",
+"0cc9945ca516bc82"
+],
+"term-sql": [
+"2026-12-26T03:17:51Z",
+"5f814901afda1052"
+],
+"term-sql-injection": [
+"2026-12-26T03:17:51Z",
+"011da6e7de47729d"
+],
+"term-standard-deviation": [
+"2026-12-26T03:17:51Z",
+"42bb87794d8484c1"
+],
+"term-state-machine": [
+"2026-12-26T03:17:51Z",
+"4f94b79c25f577b6"
+],
+"term-stoichiometric-ratio": [
+"2026-12-26T03:17:51Z",
+"dcbdd115e028cfd1"
+],
+"term-strange-attractor": [
+"2026-12-26T03:17:51Z",
+"6fbd8829ded39a1e"
+],
+"term-subduction": [
+"2026-12-26T03:17:51Z",
+"91f09e727336d772"
+],
+"term-subtext": [
+"2026-12-26T03:17:51Z",
+"cb602725423e732f"
+],
+"term-swadesh-list": [
+"2026-12-30T08:13:49Z",
+"ae4cbc963ab4f2b7"
+],
+"term-syntonic-comma": [
+"2026-12-26T03:17:51Z",
+"411b3a73f55e27e1"
+],
+"term-system-call": [
+"2026-12-26T03:17:51Z",
+"20b09fd329110d88"
+],
+"term-taylor-series": [
+"2026-12-26T03:17:51Z",
+"1ab81092fe7b312d"
+],
+"term-temperament": [
+"2026-12-26T03:17:51Z",
+"3559679d6126e2ef"
+],
+"term-temperature-inversion": [
+"2026-12-26T03:17:51Z",
+"9b8fa12914e8bf7a"
+],
+"term-tessellation": [
+"2026-12-26T03:17:51Z",
+"37c01fa51bd03a0f"
+],
+"term-tile-map": [
+"2026-12-26T03:17:51Z",
+"426ea8a2c0d7c636"
+],
+"term-tincture": [
+"2026-12-26T03:17:51Z",
+"cb7cfcc47d46a172"
+],
+"term-tokamak": [
+"2026-12-26T03:17:51Z",
+"342ea80325baca70"
+],
+"term-tokenizer": [
+"2026-12-26T03:17:51Z",
+"1a1a70df4020239e"
+],
+"term-tolerance": [
+"2026-12-26T03:17:51Z",
+"9502ad70d1468917"
+],
+"term-topological-space": [
+"2026-12-26T03:17:51Z",
+"0c7c025868f334c1"
+],
+"term-torque": [
+"2026-12-26T03:17:51Z",
+"5b93c7bd57a0fa49"
+],
+"term-trademark": [
+"2026-12-26T03:17:51Z",
+"70eda073680759ca"
+],
+"term-transistor": [
+"2026-12-26T03:17:51Z",
+"8b02834031488f2d"
+],
+"term-traveling-salesman": [
+"2026-12-26T03:17:51Z",
+"5a3f61b073112208"
+],
+"term-turbocharger": [
+"2026-12-26T03:17:51Z",
+"b26de5c9c50fbb9c"
+],
+"term-turbofan": [
+"2026-12-26T03:17:51Z",
+"1e18bc618a257f18"
+],
+"term-turing-machine": [
+"2026-12-26T03:17:51Z",
+"e60e32003bcf9fc9"
+],
+"term-twisted-pair": [
+"2026-12-26T03:17:51Z",
+"b6ded6d3a8eb658e"
+],
+"term-uncertainty-principle": [
+"2026-12-26T08:33:45Z",
+"3653058e9e2e374f"
+],
+"term-uniform": [
+"2026-12-26T03:17:51Z",
+"250e93e49f6bd946"
+],
+"term-unreliable-narrator": [
+"2026-12-26T03:17:51Z",
+"dde64f3ab045ac32"
+],
+"term-uranium-enrichment": [
+"2026-12-26T03:17:51Z",
+"5888d2651fb74126"
+],
+"term-vanishing-point": [
+"2026-12-26T03:17:51Z",
+"e9387cddeff98fef"
+],
+"term-vector": [
+"2026-12-26T03:17:51Z",
+"79f91d9b40ca0ff2"
+],
+"term-vexillology": [
+"2026-12-26T03:17:51Z",
+"47d70d6e707f77f0"
+],
+"term-virtual-machine": [
+"2026-12-26T03:17:51Z",
+"08a109dbb642c674"
+],
+"term-virtual-memory": [
+"2026-12-26T03:17:51Z",
+"17f1c5589ef46418"
+],
+"term-vocoder": [
+"2026-12-26T03:17:51Z",
+"a63f4113dc071049"
+],
+"term-voice-leading": [
+"2026-12-26T03:17:51Z",
+"20d5f1cd042d1956"
+],
+"term-voltage": [
+"2026-12-26T03:17:51Z",
+"321b53f5b966e7a3"
+],
+"term-voronoi-diagram": [
+"2026-12-26T03:17:51Z",
+"ef25a80d57193df8"
+],
+"term-vorticity": [
+"2026-12-26T03:17:51Z",
+"43ff509b5bb8bdb9"
+],
+"term-wallpaper-group": [
+"2026-12-26T03:17:51Z",
+"0e140375417dba1e"
+],
+"term-wind-tunnel": [
+"2026-12-26T03:17:51Z",
+"f168ac98e59b9a81"
+],
+"term-work-breakdown": [
+"2026-12-26T03:17:51Z",
+"cc7baf0c1f85ff1b"
+],
+"term-working-memory": [
+"2026-12-26T03:17:51Z",
+"fd2b2a0ed10fbf07"
+],
+"term-yield-strength": [
+"2026-12-26T03:17:51Z",
+"79e1b416cdb6384f"
+],
+"thetalift": [
+"2026-12-25T22:38:51Z",
+"9c9d46e5cce8c092"
+],
+"tiling": [
+"2026-12-29T18:46:34Z",
+"22c317e522268385"
+],
+"timekeeping": [
+"2026-12-25T04:22:11Z",
+"c69a40dc82af2bea"
+],
+"tokipona": [
+"2026-12-23T07:26:31Z",
+"aa3cc1346d093918"
+],
+"topology": [
+"2026-12-25T22:38:53Z",
+"edd064fb5e46c901"
+],
+"topologyfields": [
+"2026-12-29T18:01:32Z",
+"06d87386023f9316"
+],
+"topspaces": [
+"2026-12-29T18:01:32Z",
+"0730744f5eae0664"
+],
+"tornado2021": [
+"2026-12-24T08:08:22Z",
+"f2e8c37de0adabdd"
+],
+"tornado2025": [
+"2026-12-25T16:07:46Z",
+"c790e8e53f69053c"
+],
+"trig": [
+"2026-12-25T19:29:31Z",
+"c7702125f2b88661"
+],
+"trusts": [
+"2026-12-29T18:22:31Z",
+"c9349d63b33abc82"
+],
+"unitary": [
+"2026-12-25T22:38:51Z",
+"c6ecf0a2ac756cb4"
+],
+"unitprice": [
+"2026-12-25T16:41:44Z",
+"7de38a558952eeb9"
+],
+"varieties": [
+"2026-12-25T22:37:15Z",
+"472059850f1525fa"
+],
+"vectors": [
+"2026-12-25T04:22:11Z",
+"259891f1a1367da9"
+],
+"vote": [
+"2026-12-25T04:22:11Z",
+"0a396f837aa9e86f"
+],
+"water": [
+"2026-12-24T09:00:44Z",
+"3d271029b8afc72b"
+],
+"wavemech": [
+"2026-12-26T08:36:04Z",
+"ce993e868a4c05e7"
+],
+"weather": [
+"2026-12-23T07:46:55Z",
+"019c5bbcd333c318"
+],
+"website": [
+"2026-12-23T17:28:15Z",
+"dc61f2d6786d6e1d"
+],
+"winlawsuit": [
+"2026-12-29T18:25:05Z",
+"fb17e78428d103c9"
+],
+"workethic": [
+"2026-12-22T20:30Z",
+"be6d6f0f82bbc3e3"
+],
+"worlds": [
+"2026-12-23T07:26:31Z",
+"d1527a2af01366e6"
+],
+"xen": [
+"2026-12-24T08:53:32Z",
+"7713b8875fc69b5e"
+],
+"zeta": [
+"2026-12-25T22:36:38Z",
+"339f07012ecdc965"
+]
+}

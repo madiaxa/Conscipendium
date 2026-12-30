@@ -1,0 +1,14 @@
+subject: Deep Blue, the chess computer of IBM that beat the world champion Garry Kasparov in May 1997, from its forerunners to what followed.
+kind: artifact
+origin: forerunners, setting
+design: speed, evaluation, books
+mechanism: tree, evaluation
+measurements: speed
+versions: forerunners, philadelphia
+use: philadelphia, games, resign
+reception: mind, intelligence
+legacy: aftermath
+open: unsettled
+compared: Campbell, Hoane and Hsu, Deep Blue, 2002; IBM, Deep Blue history page; Chess Programming Wiki, Kasparov versus Deep Blue 1997; Hoekenga, Mind over Machine, 2007
+left out: Full annotations of the six games, because the page is for readers who may not play chess. The moves are linked.
+primary: campbell, hsu, shannon, time96, time97, korf, schaeffer

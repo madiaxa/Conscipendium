@@ -27,4 +27,13 @@ sliders('#pcHoro',[['Wave number m',1,5,1,2],['Points on the line',2,24,1,4]],(m
  const got=s/P*Math.exp(2*Math.PI*m*y),near=Math.abs(got-tau[m-1])<.5
  $('#pcHoroRead').innerHTML='The average over '+P+' points gives <b>'+num(got,2)+'</b> for the coefficient of q'+(m>1?'<sup>'+m+'</sup>':'')+'. The true value is '+commas(tau[m-1]).replace('-','−')+'. '+(near?'The line has been sampled finely enough.':'Use more points.')
 })
+const oddPrimes=[];for(let p=3;p<=199;p++){let ok=true;for(let d=2;d*d<=p;d++)if(p%d===0)ok=false;if(ok)oddPrimes.push(p)}
+let kept=0,ratios=[]
+sliders('#pcKloos',[['Number n',1,30,1,1],['Largest prime',11,199,2,101]],(n,P)=>{
+ if(kept!==n){kept=n;ratios=oddPrimes.map(p=>[p,K(n,p)/Math.sqrt(p)])}
+ const list=ratios.filter(([p])=>p<=P),X=p=>50+540*p/P,Y=v=>140-48*v
+ $('#pcKloosPlot').innerHTML='<rect x="50" y="'+Y(2)+'" width="548" height="'+(Y(-2)-Y(2))+'" fill="var(--soft)"/>'+[2,0,-2].map(v=>svgSeg(50,Y(v),598,Y(v),v?'neg':'muted',v?2.5:1.5)+svgTag(42,Y(v)+8,String(v).replace('-','−'),'muted','end')).join('')+list.map(([p,v])=>'<circle cx="'+X(p).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="6" fill="var(--red)"/>').join('')+svgTag(324,285,'primes p from 3 to '+P,'muted','middle')
+ const top=list.reduce((a,b)=>Math.abs(b[1])>Math.abs(a[1])?b:a)
+ $('#pcKloosRead').innerHTML='The band holds <b>all '+list.length+' dots</b>. The one farthest from 0 belongs to p = '+top[0]+', where K(1, '+n+'; '+top[0]+') is '+num(top[1]*Math.sqrt(top[0]),2)+' and the limit 2√p is '+num(2*Math.sqrt(top[0]),2)+'.'
+})
 })();

@@ -14,7 +14,7 @@ def scoped(js):
  return js.replace('document.addEventListener(', 'docOn(').replace('window.addEventListener(', 'addEventListener(')
 home=(out/'index.html').read_text()
 head=inline(home.split('<link rel="stylesheet"')[0])
-head+='<style>'+read('style.css')+'\n'+read('tests.css')+'\n'+read('paths.css')+'\n'+read('deep.css')+'</style></head>'
+head+='<style>'+(assets/'style.css').read_text(encoding='utf8')+'\n'+read('tests.css')+'\n'+read('paths.css')+'\n'+read('directory.css')+'\n'+read('deep.css')+'</style></head>'
 sheets={}
 moved=json.loads(read('catalog.json'))['movedPages']
 for f in sorted(out.glob('*.html')):
@@ -36,12 +36,15 @@ function mount(page,location,signal){
  const docOn=(t,fn,opt={})=>document.addEventListener(t,fn,{...opt,signal})
 """
 code+=scoped((assets/'shared.js').read_text().split('\n',2)[2])
+code += "\nif (activeSheet === 'projects.html') {\n" + read('projects.js') + "\n}\n"
 code+='\n'+scoped((assets/'paths.js').read_text())
 code+="\nsignal.addEventListener('abort',()=>clearTimeout(toastTimer));\nif(isTest){\n"+read('figures.js')+"\n"+read('tests.js')+"\nreturn {sync}}\nif(!page)return {sync,category:drawCategory};\nswitch(page.id){\n"
 extra={'neural':"halt();clearTimeout(timer);observer?.disconnect();URL.revokeObjectURL($('#download').href)",'music':'stop();audio?.close?.()','xen':'mute();context?.close?.()'}
 for f in sorted(labdir.glob('*.js')):
  name=f.stem
  js=scoped(f.read_text())
+ if name.startswith('term-'):
+  js = read('terms/kit.js') + '\n' + js
  if name=='neural':
   js=js.replace('if(window.ResizeObserver)new ResizeObserver(drawNet).observe(net);','let observer;if(window.ResizeObserver){observer=new ResizeObserver(drawNet);observer.observe(net)}')
  if name in ('about','communication','mind','animation','sound','attention','aircraft','moon','flows','reuse','flute','engine','speaker'):

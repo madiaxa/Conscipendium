@@ -1,0 +1,14 @@
+subject: Bifurcations, the changes in the number or stability of equilibria, cycles and orbits when a parameter of a dynamical system moves.
+kind: lesson
+foundations: branches, lyapunov
+mechanism: normal, derive
+worked: bias, buckling
+limits: global, checks
+evidence: buckling, doubling
+applications: warning
+mistakes: checks
+advanced: derive, global
+transfer: transfer
+compared: Crawford, Introduction to bifurcation theory, 1991; Kuznetsov, Elements of Applied Bifurcation Theory, second edition; MIT 12.006J Nonlinear Dynamics, lectures 2 and 3
+left out: Center manifolds beyond their use in one step, bifurcations of partial differential equations and numerical continuation, because each needs a lesson of its own.
+primary: may, feig, libch, guevara, crisis

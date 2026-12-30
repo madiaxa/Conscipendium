@@ -1,0 +1,14 @@
+subject: Theoretical computer science studies what can be computed and at what cost, by means of abstract machines, which are exact definitions of storage and steps.
+kind: lesson
+foundations: models, stack
+mechanism: turing, memory
+worked: translation, turing
+limits: complexity
+evidence: agreement
+applications: engines
+mistakes: mistakes
+advanced: lambda, frontiers
+transfer: transfer
+compared: Stanford Encyclopedia of Philosophy, entries on the Church-Turing Thesis, the Lambda Calculus and Computational Complexity Theory; Diehl, Hartel and Sestoft, Abstract Machines for Programming Language Implementation, 2000; Wikipedia, Theoretical computer science and Abstract machine
+left out: Quantum, distributed and learning models are placed in a survey only, because each needs a lesson of its own. The halting proof is in Computability and the Busy Beaver Problem.
+primary: tur, ram, will

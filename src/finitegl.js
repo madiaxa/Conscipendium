@@ -29,4 +29,18 @@ function show(){
 }
 sliders('#fgLabel',[['Coefficient a',0,6,1,0],['Coefficient b',0,6,1,2],['Coefficient c',0,6,1,1]],(...v)=>{at=v;show()})
 bank('#fgLabelField',['q = 2','q = 3','q = 5','q = 7'],i=>{q=[2,3,5,7][i];show()},1)
+// The character table of GL₂(𝔽₃). A value is [real part, multiple of i√2].
+const classes=[['1',1],['−1',1],['1, block',8],['−1, block',8],['1 and −1',12],['trace 1, det −1',6],['trace −1, det −1',6],['trace 0, det 1',6]]
+const rows3=[['trivial',1,1,1,1,1,1,1,1],['det',1,1,1,1,-1,-1,-1,1],['St',3,3,0,0,1,-1,-1,-1],['St × det',3,3,0,0,-1,1,1,-1],['induced',4,-4,1,-1,0,0,0,0],['π₁',2,-2,-1,1,0,[0,-1],[0,1],0],['π₂',2,2,-1,-1,0,0,0,2],['π₅',2,-2,-1,1,0,[0,1],[0,-1],0]].map(([name,...v])=>[name,v.map(x=>[x].flat().concat(0).slice(0,2))])
+const minus=x=>String(x).replace('-','−'),show2=([a,b])=>b?(b<0?'−':'')+'i√2':minus(a)
+let pick=[2,5]
+function compare(){
+ const [[nameA,A],[nameB,B]]=pick.map(i=>rows3[i])
+ const part=classes.map(([,size],i)=>[size*(A[i][0]*B[i][0]+2*A[i][1]*B[i][1]),size*(A[i][1]*B[i][0]-A[i][0]*B[i][1])])
+ const line=(name,cells)=>'<tr><th>'+name+'</th>'+cells.map(c=>'<td>'+c+'</td>').join('')+'</tr>'
+ $('#fgRowTable').innerHTML='<thead><tr><th>Class</th><th>Size</th><th>'+nameA+'</th><th>'+nameB+'</th><th>Contribution</th></tr></thead><tbody>'+classes.map(([name,size],i)=>line(name,[size,show2(A[i]),show2(B[i]),part[i][1]?minus(part[i][1])+' × i√2':minus(part[i][0])])).join('')+'</tbody>'
+ const sum=part.reduce((s,p)=>s+p[0],0)
+ $('#fgRowRead').innerHTML='The contributions add up to <b>'+minus(sum)+'</b>, and '+minus(sum)+'/48 is '+minus(sum/48)+'. '+(pick[0]===pick[1]?'<b>The row has length 1</b>, so '+nameA+' is irreducible.':'<b>The two rows are orthogonal</b>, so '+nameA+' and '+nameB+' are different pieces.')
+}
+['A','B'].forEach((side,k)=>bank('#fgRow'+side,rows3.map(r=>r[0]),i=>{pick[k]=i;compare()},pick[k]))
 })();

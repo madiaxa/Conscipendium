@@ -123,7 +123,29 @@ def page(header,footer,tabs,pages,rows):
  assert set(extensions)=={p['id'] for p in pages.values() if p['kind']=='tutorial'}
  tabs=tabs.split('<div id="lessonList">')[0].replace(' aria-current="page"','')
  out=header.replace('Find a hands-on lesson by subject or by the time you have available.','Independent projects with worked examples, review criteria and comparative case studies.').replace('Lesson library','Projects').replace('Skip to lessons','Skip to projects')+'<main class="home" id="overview"><h1>Projects</h1><p class="intro">Choose a problem, make something and test it. Each brief leaves the method up to you. For a shorter exercise, <a href="#compare">compare two cases</a>.</p>'+tabs
- out+='<nav class="briefGrid" aria-label="Project briefs">'+''.join(f'<a href="#{b.id}"><small>{b.time}</small><strong>{b.name}</strong>{b.goal}<span data-score="{b.id}"></span></a>' for b in briefs)+'</nav>'
+ out += """
+ <div class="briefTools" hidden>
+   <label>Find a project <input type="search" id="briefSearch" placeholder="Title or task"></label>
+   <label>Show <select id="briefStatus">
+     <option value="all">All projects</option>
+     <option value="started">In progress</option>
+     <option value="complete">Reviewed</option>
+     <option value="new">Unstarted</option>
+   </select></label>
+   <output id="briefCount" role="status"></output>
+   <button type="button" class="secondary" id="clearBriefs">Reset</button>
+ </div>
+ <nav class="briefGrid" aria-label="Project briefs">"""
+ for number, brief in enumerate(briefs, 1):
+  out += f"""
+  <a href="#{brief.id}">
+    <small>Project {number:02} · {brief.time}</small>
+    <strong>{brief.name}</strong>
+    <p>{brief.goal}</p>
+    <span data-score="{brief.id}"></span>
+    <progress hidden aria-label="Review of {brief.name}" max="{len(brief.criteria)}"></progress>
+  </a>"""
+ out += '</nav>'
  for b in briefs:
   refs=''.join('<li>'+cite(r)+'</li>' for r in b.references.split())
   checks=''.join(f'<label><input type="checkbox"> {c}</label>' for c in b.criteria)

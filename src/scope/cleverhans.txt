@@ -1,0 +1,14 @@
+subject: Clever Hans, a horse in Berlin that seemed to calculate, the investigations of 1904 that explained his answers, and what followed from them.
+kind: study
+question: setting, question
+people: question, schooling
+method: rivals, knowledge
+data: knowledge
+mechanism: signal
+criticism: krall
+replication: krall, today
+legacy: today
+open: unsettled
+compared: Heike Baranzke, The thinking horse from Elberfeld, 2021; Samhita and Gross, The Clever Hans Phenomenon revisited, 2013; Beran, Did You Ever Hear the One About the Horse that Could Count, 2012
+left out: Pfungst's laboratory tests with human subjects, because the available copy of his book ends before that chapter. The page says so.
+primary: pfungst, muckermann, meehan, nature, lit, montee
