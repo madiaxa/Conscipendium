@@ -1,0 +1,24 @@
+# books|Balance sheets|entries|Write the two sides of each posting|Trace a three-bank clearing cycle
+A bank has 620 of assets and 585 of liabilities. Equity is [[#35]].|2|calculate|Liabilities are added instead of subtracted.
+What increases immediately when a bank originates a 50 loan by crediting a new deposit?|3|judge|Loan origination is treated as a cash withdrawal.
+An internal transfer of 17 between deposits of 60 and 85 leaves total deposits of [[#145]].|2|calculate|An outgoing payment is counted without its receipt.
+A queue sends 35, receives 10 and sends 30. Minimum opening funds for this order without borrowing are [[#55]].|2|calculate|Gross value is mistaken for peak funding.
+In a batch Harbor sends 64 and receives 79. Its net receipt is [[#15]].|2|calculate|The sign of the net balance is reversed.
+# card|Card lifecycle|fees|Reconcile the bicycle repair payout|Model a partial refund in a later batch
+With 700 posted and only pending holds of 90 and 45, simple available funds are [[#565]].|2|calculate|Pending amounts are ignored or posted twice.
+Order a successful two-message bike sale with delayed merchant payout.|3|apply|Approval is taken to mean merchant funding.
+A batch of 350 less a 2 percent merchant charge and one 12 refund pays out [[#331]].|2|calculate|A refund is treated as another sale.
+Match the usual effect of a completed purchase to its product.|2|interpret|The same card logo is assumed to imply the same debt.
+Distinguish the acquiring-side events.|2|interpret|A reversal and a refund are conflated.
+# foreign|Cross-border transfers|routes|Trace the direct instruction and cover|Diagnose a missing credit in foreign currency
+Identify the views of Orchard’s positive F account at Linden.|2|interpret|One account is counted as two pools of funds.
+Choose the right identifier for each question.|2|interpret|A bank address is used as a payment identifier.
+Juniper sees a customer instruction and its matched cover. What follows?|3|judge|Cover is double counted.
+To deliver 100 F after a 3 F deduction at 2 D per F plus 4 D fee requires [[#210]] D.|2|calculate|Different currencies are added before conversion.
+Which risks can remain on a trade designed for payment versus payment?|3|judge|Settlement protection is taken for a guarantee of execution.
+# exposure|Funding and risk|liquidity|Contrast intraday funding with capital|Reconcile a failed participant’s outstanding obligations
+An agent begins with 120 cash, loads a wallet for 45 cash and pays out 90. Cash left is [[#75]].|2|calculate|Electronic float is confused with cash.
+Qualifying capital of 45 against risk-weighted assets of 500 gives [[#9]] percent.|2|calculate|The denominator is reversed.
+What can explain a missed morning transfer despite positive equity?|3|judge|Solvency is treated as instantaneous liquidity.
+After losses a bank has assets of 910 and owes 940. Borrowing 60 leaves a shortfall of [[#30]].|2|calculate|Borrowing is mistaken for equity.
+Which histories fit a request timeout?|3|judge|A missing response is treated as a failed posting.

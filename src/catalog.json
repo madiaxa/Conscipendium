@@ -7390,17 +7390,19 @@
       "key": "latex",
       "url": "latex.html",
       "name": "Introduction to LaTeX",
-      "topic": "Worked example",
-      "description": "Predict the shadow of a post and test the result with a slider.",
+      "topic": "Mathematical typesetting",
+      "description": "Write a proof, align equations and build a paper from seven complete LaTeX files.",
       "cats": [
         "mathematics"
       ],
-      "aliases": "shadow sunlight angle",
+      "aliases": "TeX equations amsmath typesetting matrices pdfLaTeX documents",
       "related": [
-        "contribute"
+        "proofs",
+        "calculus"
       ],
       "created": "2026-12-31",
-      "updated": "2026-12-31T03:53:10Z"
+      "updated": "2026-12-31T19:20:14Z",
+      "firstStamp": "2026-12-31T03:53:10Z"
     },
     {
       "id": "electrical",
@@ -7408,17 +7410,41 @@
       "key": "electrical",
       "url": "electrical.html",
       "name": "Electrical Engineering",
-      "topic": "Worked example",
-      "description": "Predict the shadow of a post and test the result with a slider.",
+      "topic": "Circuits and systems",
+      "description": "Trace power and signals from circuits to radio links, then match a load on an interactive Smith chart.",
       "cats": [
         "engineering"
       ],
-      "aliases": "shadow sunlight angle",
+      "aliases": "EE impedance transmission lines Smith chart electronics controls power DSP RF",
       "related": [
-        "contribute"
+        "electromagnetism",
+        "power",
+        "cpu"
       ],
       "created": "2026-12-31",
-      "updated": "2026-12-31T03:53:10Z"
+      "updated": "2026-12-31T19:28:15Z",
+      "firstStamp": "2026-12-31T03:53:10Z"
+    },
+    {
+      "id": "banking",
+      "reviewStatus": "preprint",
+      "key": "banking",
+      "name": "The Banking Network",
+      "url": "the-banking-network.html",
+      "cats": [
+        "economics",
+        "society"
+      ],
+      "created": "2026-12-31",
+      "updated": "2026-12-31T19:20:14Z",
+      "firstStamp": "2026-12-31T19:10:02Z",
+      "topic": "Payments and settlement",
+      "description": "Follow a card purchase and an international transfer through bank ledgers, clearing, exchange rates and settlement.",
+      "aliases": "banking finance SWIFT IBAN credit debit card payments Fedwire Pix UPI deposits loans liquidity ISO 20022",
+      "related": [
+        "economy",
+        "market"
+      ]
     }
   ],
   "tutorials": [
@@ -9818,34 +9844,76 @@
       "key": "tornado-may2025",
       "url": "tornado-may2025.html",
       "name": "Tornado Outbreak of May 18–21, 2025",
-      "topic": "Worked example",
-      "description": "A librarian measures the size of the Earth with a shadow and a well.",
+      "topic": "Severe storms",
+      "description": "Compare Kansas radar scans with warning times and trace four days of tornadoes from the Plains eastward.",
       "cats": [
         "atmosphere"
       ],
-      "aliases": "Eratosthenes circumference Earth shadow",
-      "related": [],
+      "aliases": "Plevna Greensburg Haviland Grinnell Kansas Oklahoma Alabama tornado May 2025 NWS radar supercell",
+      "related": [
+        "tornado2021",
+        "tornado2025"
+      ],
       "created": "2026-12-31",
-      "updated": "2026-12-31T03:53:10Z",
-      "question": "How can a shadow in one city show the size of the whole Earth?",
-      "when": "About 240 BC",
-      "where": "Alexandria and Syene, Egypt",
+      "updated": "2026-12-31T19:20:14Z",
+      "question": "How many tornadoes do the reports, radar scans and damage tracks actually describe?",
+      "when": "May 18–21, 2025",
+      "where": "Central and eastern United States",
       "ideas": [
         [
           "weather#stability",
-          "Say what the case shows about this section"
+          "Find the energy available to a rising parcel."
         ],
         [
           "flows#storms",
-          "Say what the case shows about this section"
+          "Track successive circulations in a supercell."
+        ],
+        [
+          "forecast#radar",
+          "Compare the same storm in reflectivity and Doppler velocity."
         ],
         [
           "damage#estimate",
-          "Say what the case shows about this section"
+          "Connect a survey rating to damage on the ground."
+        ]
+      ],
+      "firstStamp": "2026-12-31T03:53:10Z"
+    },
+    {
+      "id": "akkadian",
+      "reviewStatus": "preprint",
+      "key": "akkadian",
+      "name": "The Akkadian Language",
+      "url": "the-akkadian-language.html",
+      "cats": [
+        "linguistics",
+        "society"
+      ],
+      "created": "2026-12-31",
+      "updated": "2026-12-31T19:20:14Z",
+      "firstStamp": "2026-12-31T19:10:02Z",
+      "topic": "Cuneiform and speech",
+      "description": "Read a complaint on clay, change a noun ending and compare private letters with laws and poetry.",
+      "aliases": "Babylonian Assyrian Sumerian Semitic cuneiform Ur Nanni Ea-nasir Gilgamesh Hammurabi",
+      "related": [
+        "etruscan",
+        "rosetta"
+      ],
+      "question": "Who is being told to speak in a customer’s complaint from Ur?",
+      "when": "Third millennium BCE to first century CE",
+      "where": "Mesopotamia, Anatolia and Egypt",
+      "ideas": [
+        [
+          "language#writing",
+          "Distinguish syllable signs, word signs and classifiers."
         ],
         [
-          "forecast#warnings",
-          "Say what the case shows about this section"
+          "language#words",
+          "Recover grammatical roles from case endings."
+        ],
+        [
+          "language#change",
+          "Separate inherited forms from borrowed vocabulary."
         ]
       ]
     }
@@ -9861,7 +9929,7 @@
         "project"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-29T18:42:24Z",
+      "updated": "2026-12-31T19:20:14Z",
       "aliases": "info information who made built with ai models astra opus privacy data reading time offline timeline milestones history updates",
       "related": [
         "optics",
@@ -9884,7 +9952,7 @@
         "project"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-30T18:53:59Z",
+      "updated": "2026-12-31T19:20:14Z",
       "aliases": "news announcements research papers discoveries findings version changelog what is new updates additions release notes",
       "related": [
         "optnet",
@@ -15776,7 +15844,8 @@
         "inference",
         "etymology",
         "rosetta",
-        "etruscan"
+        "etruscan",
+        "akkadian"
       ]
     },
     {
@@ -15787,7 +15856,8 @@
         "forecast",
         "climate",
         "tornado2021",
-        "tornado2025"
+        "tornado2025",
+        "tornado-may2025"
       ]
     },
     {
@@ -15799,7 +15869,8 @@
         "sunflower",
         "sets",
         "discrete",
-        "discretemath"
+        "discretemath",
+        "latex"
       ]
     },
     {
@@ -15859,7 +15930,8 @@
         "power",
         "cpu",
         "compiler",
-        "setun"
+        "setun",
+        "electrical"
       ]
     },
     {
@@ -15893,7 +15965,8 @@
       "name": "Financial markets",
       "parts": [
         "market",
-        "flashcrash"
+        "flashcrash",
+        "banking"
       ]
     },
     {
@@ -17958,9 +18031,10 @@
         {
           "id": "economy",
           "name": "How an economy works",
-          "why": "Begin here at a bakery that needs a loan, then see how shares are bought and sold.",
+          "why": "Follow a bakery’s loan through the banking network, then see how shares are bought and sold.",
           "pages": [
             "economy",
+            "banking",
             "market",
             "investing"
           ],

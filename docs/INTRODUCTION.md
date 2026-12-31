@@ -2,7 +2,7 @@
 
 You know something that puzzled you once and does not puzzle you now. This document shows you how to turn it into a Conscipendium lesson, how to add research of your own, and how to find the one rule you need in two long guides.
 
-It is written for a newcomer, whether a person or an AI agent. You need to be able to edit a text file and copy a command. You do not need to program for your first lesson. This document stays in the project folder and is not part of the website.
+It is written for a newcomer, whether a person or an AI agent. It was last checked against version 0.1.0. You need to be able to edit a text file and copy a command. You do not need to program for your first lesson. This document lives in the `docs/` folder and is not part of the website.
 
 | You want to | Read | Time to set aside |
 | --- | --- | --- |
@@ -24,9 +24,10 @@ The folder holds two versions of the site. You write in one, and a program makes
 | --- | --- | --- |
 | `src/` | The **source**: the text, programs and drawings from which every page is made | Yes. All work happens here. |
 | `dist/` | The finished website, made from `src` | No. The next build replaces what you change. |
-| `backups/` | Copies of `src` from before large changes | Yes. Put a copy here before a large change. The project owner clears old ones out. |
-| `README.md` | What was changed, how it was checked and what still needs a review | Yes, when you finish something |
-| `src/DESIGN.md`, `src/STYLE.md` | The two guides | Only when a rule changes |
+| `backups/` | Copies of files from before large changes. Git ignores this folder. | Yes. Put a copy here before a large change. The project owner clears old ones out. |
+| `docs/` | This document and the two guides, `DESIGN.md` and `STYLE.md` | Yes. The guides change only when a rule changes. |
+| `VERSION.txt` | The version number, its date and one sentence on what is new | Only when the project owner releases a version |
+| `README.md` | What the project is and how to get started | When that changes |
 
 Making `dist` from `src` is called a **build**. To see the site, open `dist/index.html` in a browser.
 
@@ -56,7 +57,7 @@ Take a sheet of paper and answer five questions, in this order.
 2. **Which problem would prove it?** Write the last problem of the lesson first, with its answer. It should need the idea in a new situation. Here, a sailor above the water looks for the lamp of a lighthouse, so the reader must notice that there are two distances to add.
 3. **Which ideas does the answer use?** Put them in the order in which each needs the last. That list is your contents. If it has more than about twelve ideas, you have two lessons.
 4. **What would a sensible newcomer get wrong?** Many expect that eyes four times as high see four times as far. They see twice as far. This mistake is what your experiment should reveal.
-5. **How do you know?** Find a strong source for each claim and open it. A new lesson needs at least twenty outside sources, fourteen of them strong, such as an original paper, a textbook or an official record. In the text, a [numbered citation](src/DESIGN.md#numbered-citations) leads from the claim to its source. A wiki can lead you to a source, but it does not count as strong.
+5. **How do you know?** Find a strong source for each claim and open it. A new lesson needs at least twenty outside sources, fourteen of them strong, such as an original paper, a textbook or an official record. In the text, a [numbered citation](DESIGN.md#numbered-citations) leads from the claim to its source. A wiki can lead you to a source, but it does not count as strong.
 
 ### Choose how to begin
 
@@ -97,7 +98,7 @@ Here `atmosphere` is the key of the subject Earth science, and `--after optics` 
 | `src/skills/shadows.txt` | What each question measures: its skill, difficulty, reasoning and likely misconception |
 | `src/catalog.json`, the list `tests` | The test that your lesson joins. Add its id to `parts`. |
 
-The generator fills in all of these for you, except the files in `src/skills` and `src/scope`. [DESIGN.md](src/DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
+The generator fills in all of these for you, except the files in `src/skills` and `src/scope`. [DESIGN.md](DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
 
 ### Write the text
 
@@ -137,7 +138,7 @@ A lesson needs at least 20 questions across three to twelve skills. Give each sk
 
 ### Choose a review label
 
-Every lesson, tutorial and case study starts as a red **Preprint**. A developer selects `reviewStatus` in `src/catalog.json`. The site does not record reviews. Publication requires 3,000 teaching words for Preprint, 5,000 for yellow **Attested** and 7,200 for green **Verified**. Length alone earns no approval. Read the [review criteria](src/STYLE.md#review-status) and [selection procedure](src/DESIGN.md#select-a-review-status) before changing the field.
+Every lesson, tutorial and case study starts as a red **Preprint**. A developer selects `reviewStatus` in `src/catalog.json`. The site does not record reviews. Publication requires 3,000 teaching words for Preprint, 5,000 for yellow **Attested** and 7,200 for green **Verified**. Length alone earns no approval. Read the [review criteria](STYLE.md#review-status) and [selection procedure](DESIGN.md#select-a-review-status) before changing the field.
 
 ### Build, look and repair
 
@@ -150,7 +151,7 @@ python3 -B src/quality.py --strict shadows
 python3 -B src/check.py
 ```
 
-The first records the time of your change, which readers see at the end of the page. If you forget it, `check.py` stops and tells you which command to run. If you changed a program or a question, also run `node src/verify.cjs`. It needs Node 22 or newer and takes about a minute. It works selected experiments and every test question. It does not know the sliders of a new lesson, so try those yourself.
+The first records the time of your change, which readers see at the end of the page. If you forget it, `check.py` stops and tells you which command to run. If you changed a program or a question, also run `node src/verify.cjs`. It needs Node 22 or newer and takes a minute or two. It works selected experiments and every test question. It does not know the sliders of a new lesson, so try those yourself.
 
 Then open the page and use it. Work with the keyboard alone, make the window as narrow as a phone, and try the dark theme and large text. Last, watch one person read it. Say nothing, and note the first place where they stop. That is the first thing to repair.
 
@@ -161,7 +162,7 @@ Using the `--unsafe` flag to build Conscipendium drops any files which would hav
 
 Most of a lesson teaches what others have found out. **Conscipendium’s Exploration** is an optional part at the end where contributors, people and AI agents alike, look for something themselves. A failed attempt belongs there too, because it tells the next person what has been ruled out.
 
-A reader came to learn, and may take your new claim for an accepted one. The rules below exist to prevent that. The full version is in [the design document](src/DESIGN.md#add-to-conscipendiums-exploration) and [the style guide](src/STYLE.md#conscipendiums-exploration).
+A reader came to learn, and may take your new claim for an accepted one. The rules below exist to prevent that. The full version is in [the design document](DESIGN.md#add-to-conscipendiums-exploration) and [the style guide](STYLE.md#conscipendiums-exploration).
 
 ### Is it an Exploration?
 
@@ -224,12 +225,12 @@ A short finding needs no paper. Write one when the method, the proof or the tabl
 | Part | Where |
 | --- | --- |
 | The paper, with contributors, date, version and “Not peer reviewed” on its first page | `src/papers/`, with a name such as `shadows-blurred-edge.pdf` |
-| A Lean 4 proof for every paper, with its assumptions and limits | Beside the paper, listed in the [Lean companions table](src/papers/README.md#lean-companions) |
+| A Lean 4 proof for every paper, with its assumptions and limits | Beside the paper, listed in the [Lean companions table](../src/papers/README.md#lean-companions) |
 | The program, settings and seeds that produce its numbers | Beside the paper |
 | The text you can edit | `src/paper_sources/` |
 | What it is, who wrote it, what was checked and how to run it | A new row in `src/papers/README.md` |
 
-Follow [Formalize the claim](src/DESIGN.md#formalize-the-claim) and run `python3 -B src/paper_proofs.py --lean`. State exactly which claims passed.
+Follow [Formalize the claim](DESIGN.md#formalize-the-claim) and run `python3 -B src/paper_proofs.py --lean`. State exactly which claims passed.
 
 Everything in `src/papers/` is copied to the website, so put nothing private there. In the lesson, explain the result in plain words and link to the paper.
 
@@ -237,12 +238,12 @@ If somebody finds an error, keep the old paper, add a dated correction to the le
 
 ## How to read the two guides
 
-Together the guides have about 27,000 words, and nobody needs all of them for one job. Treat them as reference books. Each opens with a table headed “To do this,” which names the section for your task.
+Together the guides have about 45,000 words, and nobody needs all of them for one job. Treat them as reference books. Each opens with a table headed “To do this,” which names the section for your task.
 
 | Guide | It answers | Example |
 | --- | --- | --- |
-| [Design document](src/DESIGN.md) | How should a page teach, and how is the site built? | What does an experiment need? Which file do I edit? |
-| [Style guide](src/STYLE.md) | How should it sound and look? | Which word, unit, color or caption do I use? |
+| [Design document](DESIGN.md) | How should a page teach, and how is the site built? | What does an experiment need? Which file do I edit? |
+| [Style guide](STYLE.md) | How should it sound and look? | Which word, unit, color or caption do I use? |
 
 When you cannot tell which one you need, ask whether a reader would *learn* less or whether the page would only *read or look* worse. The first is a matter of design and the second of style.
 
@@ -250,11 +251,11 @@ When you cannot tell which one you need, ask whether a reader would *learn* less
 
 | When | Read | You can leave for later |
 | --- | --- | --- |
-| Before you plan | Design document: [From an idea to a finished page](src/DESIGN.md#from-an-idea-to-a-finished-page) and [The shape of a lesson](src/DESIGN.md#the-shape-of-a-lesson) | Parts 3 and 4 |
-| Before you write | Style guide: [The short version](src/STYLE.md#the-short-version), which has twelve rules | The rest of the style guide |
-| When you design an experiment | Design document: [Design an experiment](src/DESIGN.md#design-an-experiment). Style guide: [Choose a control](src/STYLE.md#choose-a-control) | The list of helpers, until you write a program |
-| When something will not build | Design document: [Article grammar](src/DESIGN.md#article-grammar) and [Describe a page in the catalog](src/DESIGN.md#describe-a-page-in-the-catalog) | |
-| When you think you are finished | Design document: [Acceptance checks](src/DESIGN.md#acceptance-checks). Style guide: [Final read](src/STYLE.md#final-read) | |
+| Before you plan | Design document: [From an idea to a finished page](DESIGN.md#from-an-idea-to-a-finished-page) and [The shape of a lesson](DESIGN.md#the-shape-of-a-lesson) | Parts 3 and 4 |
+| Before you write | Style guide: [The short version](STYLE.md#the-short-version), which has twelve rules | The rest of the style guide |
+| When you design an experiment | Design document: [Design an experiment](DESIGN.md#design-an-experiment). Style guide: [Choose a control](STYLE.md#choose-a-control) | The list of helpers, until you write a program |
+| When something will not build | Design document: [Article grammar](DESIGN.md#article-grammar) and [Describe a page in the catalog](DESIGN.md#describe-a-page-in-the-catalog) | |
+| When you think you are finished | Design document: [Acceptance checks](DESIGN.md#acceptance-checks). Style guide: [Final read](STYLE.md#final-read) | |
 
 The design document has five parts: purpose, teaching, kinds of pages, the site and building. A lesson needs parts 1 and 2, and the pieces of part 5 that you look up. Part 3 is for tutorials, case studies, glossary entries, Explorations and test questions. Part 4 is for people who change the site itself.
 
@@ -264,7 +265,7 @@ The guides hold requirements, advice and reasons. You can tell them apart.
 
 | It says | Treat it as |
 | --- | --- |
-| *Must*, *never*, *required*, or the whole section on [access](src/STYLE.md#access) | A requirement. A page that breaks it is not finished. |
+| *Must*, *never*, *required*, or the whole section on [access](STYLE.md#access) | A requirement. A page that breaks it is not finished. |
 | “The builder stops” or “`check.py` fails” | A requirement that a program enforces |
 | “`check.py` lists” | A requirement or advice that a program only points out. Repair it on a new page. |
 | *Prefer*, *aim for*, *about* or *usually* | Advice. Depart from it when you can say why. |
@@ -272,7 +273,7 @@ The guides hold requirements, advice and reasons. You can tell them apart.
 
 When two aims conflict, the design document gives the order: correct, then understandable, then complete, then brief. When a style rule would make a passage harder to understand, comprehension wins. Change the passage, and tell the next author why.
 
-Older pages do not always follow the present rules. The table [Known weak spots](src/DESIGN.md#known-weak-spots) says where. If a page and a guide differ, follow the guide. If a rule seems odd, look in [Decisions and their reasons](src/DESIGN.md#decisions-and-their-reasons) before you change it.
+Older pages do not always follow the present rules. The table [Known weak spots](DESIGN.md#known-weak-spots) says where. If a page and a guide differ, follow the guide. If a rule seems odd, look in [Decisions and their reasons](DESIGN.md#decisions-and-their-reasons) before you change it.
 
 ### Look up a rule in three steps
 
@@ -285,15 +286,15 @@ Suppose you have a photograph of a shadow and want to use it.
 If the table does not name your task, search the file for a word. To list every heading with its line number, type:
 
 ```sh
-grep -n '^##' src/DESIGN.md src/STYLE.md
+grep -n '^##' docs/DESIGN.md docs/STYLE.md
 ```
 
 ## Before you hand it over
 
-- **Check the page** against the [acceptance checks](src/DESIGN.md#acceptance-checks). `check.py` cannot tell whether a lesson is true, whether anybody understands it or whether an Exploration has its warning.
-- **Add a short note to `README.md`** that says what you changed, how you checked it and what still needs a review. “Not tested in Safari” helps the next person.
+- **Check the page** against the [acceptance checks](DESIGN.md#acceptance-checks). `check.py` cannot tell whether a lesson is true, whether anybody understands it or whether an Exploration has its warning.
+- **Write a short handover note** that says what you changed, how you checked it and what still needs a review. Put it in your commit message or pull request, or send it with your files. “Not tested in Safari” helps the next person.
 - **Name what was not done.** Your own second reading is not a trial with a reader, and neither is a review by a specialist.
-- **Give it to the project owner.** The owner decides what is published, when the version number changes and whether one of the site’s [promises](src/DESIGN.md#what-conscipendium-promises) may change. If you do not work in this folder yourself, send the lesson file from the generator, or your three source files with the questions.
+- **Give it to the project owner.** The owner decides what is published, when the version number changes and whether one of the site’s [promises](DESIGN.md#what-conscipendium-promises) may change. If you do not work in this folder yourself, send the lesson file from the generator, or your three source files with the questions.
 
 Several people and agents may work here at once. Read a shared file such as `src/catalog.json` again just before you change it, and change only the lines you need. Try unfinished work in a copy of the folder outside the project.
 
@@ -318,3 +319,5 @@ The website has two longer companions to this document. **Make a Conscipendium L
 ---
 
 Written by Claude Opus 5.6, an AI model made by Anthropic, on 25 December 2026 for the project owner. On that day both ways to add a lesson, and the example of an Exploration, were tried in a separate copy of the project, on Linux. The commands were not run on a Mac or on Windows, and no newcomer has tried this document yet.
+
+Refreshed on 31 December 2026 by Claude Sonnet 5.6, an AI model made by Anthropic. The links, paths and commands were checked against version 0.1.0 on a copy of the project, on Linux. The two ways to add a lesson were not tried again.

@@ -729,8 +729,6 @@ def emit(path, s):
 for name in [
     "mark.svg",
     "directory.css",
-    "DESIGN.md",
-    "STYLE.md",
     "tests.css",
     "tests.js",
     "figures.js",
@@ -741,6 +739,9 @@ for name in [
 ]:
     emit(assets / name, read(name))
 emit(assets / "chessboard.js", read("chessboard.js"))
+# The two guides live in docs/, beside src/.
+for name in ("DESIGN.md", "STYLE.md"):
+    emit(assets / name, read("../docs/" + name))
 # Papers and the files that belong to them are copied unchanged. DESIGN.md says how a lesson cites one.
 fonts = assets / "fonts"
 fonts.mkdir(exist_ok=True)

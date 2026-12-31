@@ -1,0 +1,18 @@
+# environment|Storm environment|setting|Compare dew point across a dryline|Explain two different outcomes at one CAPE
+Which observations help locate a Plains dryline?|3|judge|Damage is mistaken for a boundary measurement.
+Mean positive buoyancy of 0.3 m/s² over 4000 m supplies [[#1200]] J/kg.|2|calculate|Work is confused with speed.
+Match each storm quantity to its meaning.|2|interpret|Motion of the whole storm is confused with shear.
+What could prevent high CAPE from producing a tornado?|3|judge|CAPE is treated as a sufficient condition.
+Which observations are compatible with a cyclic supercell?|3|judge|A parent cloud is counted as one vortex.
+# evidence|Radar and surveys|measurements|Compare motion with echo strength|Evaluate a possible break in a path
+A radial velocity pair of −25 and +35 knots over 3 km gives a difference per km of [[#20]] knots.|2|calculate|One velocity is used as the whole difference.
+Which product supports each inference in the Kansas example?|2|interpret|Reflectivity is read as wind speed.
+Which observations strengthen a debris interpretation together?|3|judge|One low correlation pixel is treated as conclusive.
+Which facts limit damage-based estimates?|3|judge|Unexamined terrain is treated as undamaged.
+A gap separates two fields of damage. Which checks could help?|3|judge|A nearby track is automatically joined.
+# time|Warnings and counts|chronology|Translate the two archive times|Reconcile a segmented track
+Order the Kansas radar frames and emergency.|3|apply|Images are ordered by town name.
+For the 11:50 p.m. CDT Plevna bulletin, May [[#19]] at [[#4]]:50 is the UTC date and hour.|2|calculate|The UTC offset is applied in reverse.
+How many minutes separate an 11:50 p.m. issue from a 12:15 a.m. expiry? [[#25]]|2|calculate|Validity is confused with arrival.
+A tornado crosses four counties with one record each. Counting records inflates the tornado count by [[#3]].|2|calculate|Every administrative segment is assumed independent.
+Pair each recovery observation with what it measures.|2|interpret|Repeat visits are treated as distinct families.

@@ -54,77 +54,43 @@ const turnRose=()=>{
 addEventListener('pointermove',e=>{if(scrollY<700){lean=(e.clientX/innerWidth-.5)*50;turnRose()}},{passive:true})
 addEventListener('scroll',turnRose,{passive:true})
 
-// The library, one dot for each lesson.
-const lessons=library.filter(p=>p.kind==='lesson'),limits=[0,30,45,60]
-let limit=0,chosen=-1
-const fits=i=>!limit||lessons[i].minutes<=limit
-const dots=()=>$$('#abDots button')
-// The newest lessons wear a ring. The builder names them.
-const fresh=new Set(($('#abDots').dataset?.fresh||'').split(' '))
-$('#abDots').innerHTML=lessons.map((p,i)=>'<button type="button" tabindex="'+(i?-1:0)+'" aria-label="'+esc(p.name).replaceAll('"','&quot;')+(fresh.has(p.id)?', new':'')+'"'+(fresh.has(p.id)?' class="fresh"':'')+' style="--turn:'+i%40*9+'ms"></button>').join('')
-function pick(i,final=true){
- chosen=i
- dots().forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('land',final&&k===i);b.tabIndex=k===i?0:-1})
- const p=lessons[i],box=$('#abName')
- box.setAttribute('aria-busy',String(!final))
- box.innerHTML='<b>'+(final?'<a href="'+p.url+'">'+esc(p.name)+'</a>':esc(p.name))+'</b><small>'+esc(p.category)+' · '+esc(p.length.split(' · ')[0])+'</small>'
-}
-function luck(){
- halt()
- const pool=lessons.map((_,i)=>i).filter(i=>fits(i)&&i!==chosen)
- const any=()=>pool[Math.floor(Math.random()*pool.length)]
- if(reduceMotion()){pick(any());return}
- let wait=0
- for(let k=0;k<16;k++){later(()=>pick(any(),k===15),wait);wait+=35+k*k*1.1}
-}
-$('#abLuck').onclick=luck
-dots().forEach((b,i)=>{
- b.onclick=()=>{halt();pick(i)}
- b.onkeydown=e=>{
-  const step={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key]
-  if(!step)return
-  e.preventDefault();halt()
-  let k=i
-  do k=(k+step+lessons.length)%lessons.length;while(!fits(k))
-  pick(k);dots()[k].focus()
- }
+// One entry per lesson, including lessons listed under multiple subjects.
+const lessons = library.filter(p => p.kind === 'lesson')
+const subject = $('#abSubject'), limit = $('#abLimit'), more = $('#abShuffle')
+const results = $('#abResults')
+Object.entries(subjects).sort((a,b) => a[1].localeCompare(b[1])).forEach(([key,title]) => {
+  subject.add(new Option(title, key))
 })
-bank('#abTime',['Any length','30 minutes','45 minutes','An hour'],i=>{
- halt();limit=limits[i]
- dots().forEach((b,k)=>{b.disabled=!fits(k);b.tabIndex=-1})
- if(chosen<0||!fits(chosen)){chosen=-1;const n=lessons.filter((_,k)=>fits(k)).length;$('#abName').textContent=limit?n+' lessons fit. Touch a dot, or try your luck.':'Touch a dot to see its name.';dots().forEach(b=>b.classList.remove('on','land'))}
- const first=chosen>=0?chosen:lessons.findIndex((_,k)=>fits(k)),el=dots()[first]
- if(el)el.tabIndex=0
-})
-
-// The dots move to new places when the reader sorts them. Each arrangement is a list of [label, lesson numbers].
-const every=lessons.map((_,i)=>i)
-const arrangements=[
- ['Mixed',()=>[['',every]]],
- ['By subject',()=>Object.entries(subjects).sort((a,b)=>a[1].localeCompare(b[1])).map(([key,name])=>[name,every.filter(i=>lessons[i].cats[0]===key)])],
- ['By length',()=>[['Up to 30 minutes',0,30],['Up to an hour',30,60],['Up to 2 hours',60,120],['Longer',120,1e6]].map(([name,a,b])=>[name,every.filter(i=>lessons[i].minutes>a&&lessons[i].minutes<=b)])]
-]
-let sorting=0
-function arrange(){
- const box=$('#abDots'),width=box.clientWidth||600,cell=33,groups=arrangements[sorting][1]().filter(g=>g[1].length)
- const cols=sorting===0?1:width>680?3:width>430?2:1,gap=26,wide=(width-gap*(cols-1))/cols,across=Math.max(1,Math.floor(wide/cell)),tops=Array(cols).fill(0),list=dots()
- let names=''
- for(const [name,members] of groups){
-  const c=tops.indexOf(Math.min(...tops)),x=c*(wide+gap)
-  if(name)names+='<span style="translate:'+x.toFixed(0)+'px '+tops[c]+'px;max-width:'+wide.toFixed(0)+'px">'+esc(name)+' <b>'+members.length+'</b></span>'
-  const y=tops[c]+(name?27:0)
-  members.forEach((i,k)=>{list[i].style.translate=(x+k%across*cell).toFixed(1)+'px '+(y+Math.floor(k/across)*cell)+'px'})
-  tops[c]=y+Math.ceil(members.length/across)*cell+(name?18:0)
- }
- $('#abDotNames').innerHTML=names
- box.style.height=Math.max(...tops)+'px'
+let first = 0
+function showChoices(){
+  const minutes = Number(limit.value)
+  const pool = lessons.filter(p => (!subject.value || p.cats.includes(subject.value)) &&
+                                    (!minutes || p.minutes <= minutes))
+  const total = pool.length
+  const visible = pool.slice(first, first + 3)
+  results.replaceChildren()
+  for (const p of visible) {
+    const link = document.createElement('a')
+    const time = document.createElement('small')
+    link.href = p.url
+    link.textContent = p.name
+    time.textContent = p.minutes + ' min'
+    link.append(time)
+    results.append(link)
+  }
+  $('#abFound').textContent = total ? 'Showing '+(first+1)+'–'+(first+visible.length)+' of '+total+
+    (total === 1 ? ' lesson' : ' lessons') : 'No lessons fit. Try a longer reading time or a different subject.'
+  more.disabled = total <= 3
+  more.dataset.last = first+3 >= total ? 'yes' : 'no'
+  more.textContent = first && first+3 >= total ? 'Back to the first three' : 'Next three lessons'
 }
-bank('#abSort',arrangements.map(a=>a[0]),i=>{sorting=i;arrange()})
-addEventListener('resize',arrange)
-
-// Cards that turn over. Without this script both sides are visible.
-$('#abCards').classList.add('abLive')
-$$('#abCards button').forEach(b=>{b.setAttribute('aria-pressed','false');b.onclick=()=>b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'))})
+for(const select of [subject, limit]) select.onchange = () => {first = 0; showChoices()}
+more.onclick = () => {
+  first = first && more.dataset.last === 'yes' ? 0 : first+3
+  showChoices()
+}
+$('#abSelect').hidden = false
+showChoices()
 
 // The story of one drop. scene(p) draws a whole picture for a position p, from 0 at the first step to 7 at the last, so the reader can scroll both ways.
 const clampTo=(x,a=0,b=1)=>Math.min(b,Math.max(a,x))
@@ -316,40 +282,6 @@ if(steps.length&&steps[0].getBoundingClientRect().height!==undefined){
  addEventListener('resize',()=>{if(!compact)paint(storyAt());move()})
 }
 
-// One seed for every lesson, oldest in the middle. The golden angle leaves no gaps, however many arrive.
-const golden=Math.PI*(3-Math.sqrt(5)),stops=$$('#abGrowth li'),arrivals=lessons.map(p=>p.created).sort()
-const stopDays=stops.slice(0,-1).map(el=>el.querySelector('time').dateTime)
-const reached=[...stopDays.map(day=>arrivals.filter(d=>d<=day).length),lessons.length]
-const seedSize=100/Math.sqrt(lessons.length)
-const seedRadius=i=>seedSize*(.42+.24*i/lessons.length)
-function seedPlace(i){const r=seedSize*Math.sqrt(i+.5),a=i*golden;return [r*Math.cos(a),r*Math.sin(a)]}
-$('#abSeeds').innerHTML=lessons.map((_,i)=>{const [x,y]=seedPlace(i);return '<circle class="s'+reached.findIndex(n=>i<n)+'" cx="'+x.toFixed(2)+'" cy="'+y.toFixed(2)+'" r="'+seedRadius(i).toFixed(2)+'"/>'}).join('')
-if(stops.length&&stops[0].getBoundingClientRect){
- const seeds=$$('#abSeeds circle')
- let planted=lessons.length
- const plant=()=>{
-  let n
-  {
-   const line=innerHeight*(innerWidth>760?.6:.72),mids=stops.map(el=>{const r=el.getBoundingClientRect();return r.top+r.height/2})
-   const at=clampTo(mids.findIndex(y=>y>line)<0?mids.length-1:mids.findIndex(y=>y>line)-1,0,mids.length-1)
-   n=at===mids.length-1?reached[at]:line<=mids[0]?reached[0]*clampTo(1-(mids[0]-line)/(innerHeight*.45)):mix(reached[at],reached[at+1],clampTo(((line-mids[at])/(mids[at+1]-mids[at])-.3)/.6))
-   n=Math.round(n)
-   let near=0
-   mids.forEach((y,i)=>{if(Math.abs(y-line)<Math.abs(mids[near]-line))near=i})
-   stops.forEach((el,i)=>el.classList.toggle('near',i===near))
-  }
-  if(n===planted)return
-  planted=n
-  seeds.forEach((el,i)=>el.style.r=i<n?'':'0px')
-  $('#abSeedCount').textContent=n+(n===1?' lesson':' lessons')
- }
- $('#abGrow').classList.add('live')
- plant()
- addEventListener('scroll',plant,{passive:true});addEventListener('resize',plant)
- addEventListener('beforeprint',()=>{seeds.forEach(el=>el.style.r='');$('#abSeedCount').textContent=lessons.length+' lessons';planted=lessons.length})
- retell.push(plant)
-}
-
 // The rest of the page also follows the scroll. Each part below has a function that draws it for the present place on the page.
 const parts=[],nums=n=>(+n).toFixed(2)
 const tick=()=>{due=0;const calm=reduceMotion();parts.forEach(part=>part(calm))}
@@ -440,32 +372,6 @@ function ringScene(at,calm){
 }
 tell('#abRingTell',(at,calm)=>{$('#abRingStage').innerHTML=ringScene(at,calm)})
 
-// Every lesson falls into view, finds its subject and, if it is new, wears a ring.
-const crowds=Object.entries(subjects).map(([key,name])=>[name,every.filter(i=>lessons[i].cats[0]===key)]).filter(g=>g[1].length).sort((a,b)=>b[1].length-a[1].length)
-const homesOf=(()=>{
- const across=4,down=Math.ceil(crowds.length/across),wide=600/across,high=600/down,step=Math.min(12,Math.min(wide/2-6,high/2-27)/Math.sqrt(crowds[0]?.[1].length||1))
- const places=[],labels=[]
- crowds.forEach(([name,members],g)=>{
-  const cx=wide*(g%across+.5),cy=high*(Math.floor(g/across)+.5)-15
-  members.forEach((i,k)=>{const r=step*Math.sqrt(k+.35),a=k*golden;places[i]=[cx+r*Math.cos(a),cy+r*Math.sin(a)]})
-  // A long name takes two lines.
-  const words=name.split(' '),lines=['','']
-  words.forEach(word=>{const n=lines[1]||(lines[0]+' '+word).length>19&&lines[0]?1:0;lines[n]+=(lines[n]?' ':'')+word})
-  lines.filter(Boolean).forEach((line,n)=>labels.push([cx,cy+high/2-9+13*n,line]))
- })
- return {places,labels,size:step*.76}
-})()
-function dotScene(at,calm,into){
- const gathered=during(at,1.55,1.9)
- return lessons.map((p,i)=>{
-  const wait=.3*chance(i+2500),fall=during(into,.25+.45*chance(i+2700),.55+.45*chance(i+2700)),u=during(at,.2+wait,.55+wait)
-  const from=[14+572*chance(i+2100),14+572*chance(i+2300)],to=homesOf.places[i]||from,isNew=fresh.has(p.id)
-  const [x,y]=calm?(u<.5?from:to):[mix(from[0],to[0],u),mix(from[1],to[1],u)-(1-fall)*420],o=calm?fall*Math.abs(1-2*u):fall
-  return spot(x,y,homesOf.size,o*(isNew?1:1-.62*gathered),isNew?' class="new"':'')+(isNew&&gathered?'<circle class="halo" cx="'+nums(x)+'" cy="'+nums(y)+'" r="'+nums(homesOf.size+(calm?3.5:14-10.5*gathered))+'" opacity="'+nums(gathered)+'"/>':'')
- }).join('')+'<g class="names" opacity="'+nums(during(at,.7,.95))+'">'+homesOf.labels.map(([x,y,line])=>'<text x="'+nums(x)+'" y="'+nums(y)+'">'+esc(line)+'</text>').join('')+'</g>'
-}
-tell('#abDotTell',(at,calm,into)=>{$('#abDotStage').innerHTML=dotScene(at,calm,into)})
-
 // The last scene. The drop falls back into the sea and its ripples rise into the logo.
 function endScene(t,calm){
  const drop=calm?1-during(t,.2,.4):t<.3?1:0,y=calm?210:mix(-20,372,clampTo(t/.3)**2),rise=during(t,.55,.95)
@@ -489,7 +395,7 @@ if(goals.length&&end.getBoundingClientRect){
 }
 
 // Smaller blocks rise as they enter. --t goes from 0 at the foot of the window to 1 a little above it.
-const risers=$$('.abCard,#visitors details,.abTry button,#abDotLab,#abLogoLab')
+const risers=$$('.abPuzzle,#visitors details,.abWays>div,.abAudit,#abLogoLab')
 if(risers.length&&risers[0].getBoundingClientRect){
  risers.forEach(el=>el.classList.add('abRiser'))
  parts.push(()=>{
@@ -533,6 +439,6 @@ if(typeof IntersectionObserver==='function'){
   watcher.unobserve(e.target);e.target.classList.add('arrived')
   if(e.target.id==='abCounts'&&!reduceMotion())$$('#abCounts b').forEach(countUp)
  }),{threshold:.18})
- $$('#abCounts,#abDots,#abLogoLab').forEach(el=>watcher.observe(el))
+ $$('#abCounts,#abLogoLab').forEach(el=>watcher.observe(el))
 }
 })();

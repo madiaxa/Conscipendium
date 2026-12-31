@@ -1,6 +1,6 @@
 # Conscipendium style guide
 
-This guide covers how Conscipendium sounds and looks. [DESIGN.md](DESIGN.md) covers how a page teaches and how the site is built. When two phrasings compete, follow the [order of priorities](DESIGN.md#comprehension-comes-before-brevity). Keep the facts right, make the reasoning clear, include what the reader needs, then shorten. If you depart from a wording preference for clarity, tell the next author why.
+This guide covers how Conscipendium sounds and looks. [DESIGN.md](DESIGN.md) covers how a page teaches and how the site is built, and [INTRODUCTION.md](INTRODUCTION.md) is the place to start. This guide was last checked against version 0.1.0. When two phrasings compete, follow the [order of priorities](DESIGN.md#comprehension-comes-before-brevity). Keep the facts right, make the reasoning clear, include what the reader needs, then shorten. If you depart from a wording preference for clarity, tell the next author why.
 
 | To do this | Read |
 | --- | --- |
@@ -40,7 +40,7 @@ Use these twelve checks on a lesson draft. For a tutorial, case study or glossar
 9. Use the names of colors, never fixed values, and never let color carry the meaning alone.
 10. Make the lettering in a drawing large enough to read on a phone.
 11. In a lesson, move nothing until the reader asks.
-12. Try the page with a keyboard, at 360 pixels, in the dark theme and with text at 175%.
+12. Try the page with a keyboard, at 360 pixels, in the dark and Midnight themes and with text at 175%.
 
 ## Review status
 
@@ -564,7 +564,7 @@ The builder supplies both lines. After a visible change to a catalog page, even 
 
 ## Color
 
-Use the names below in place of fixed color values. Each has a value for the light theme and one for the dark theme, so a page written with names works in both. The structural check compares these Classic values with `style.css`. When colors change, update the table and check the [contrast ratios](#contrast) separately.
+Use the names below in place of fixed color values. Each has a value for the light theme and one for the dark theme, so a page written with names works in both. A third theme, Midnight, takes the dark values and turns the page black. The structural check compares these Classic values with `style.css`. When colors change, update the table and check the [contrast ratios](#contrast) separately.
 
 | Name | Use | Light | Dark |
 | --- | --- | --- | --- |
@@ -583,15 +583,20 @@ Use the names below in place of fixed color values. Each has a value for the lig
 
 ### The name and the color it shows
 
-A reader can choose among five palettes and a setting for higher contrast. The name `--red` means *the accent*. It is red only in the Classic palette.
+A reader can choose among ten accent palettes and a setting for higher contrast. The name `--red` means *the accent*. It is red only in some palettes.
 
-| Palette | `--red` in the light theme | `--red` in the dark theme |
+| Palette, as the settings name it | `--red` in the light theme | `--red` in the dark and Midnight themes |
 | --- | --- | --- |
-| Classic | Brick red | Coral |
+| Classic red | Brick red | Coral |
+| Rust | Burnt orange | Orange |
+| Coral | Crimson | Pink coral |
+| Ochre | Dark ochre | Yellow |
+| Mocha | Brown | Tan |
+| Monochrome | Black | White |
 | Ocean | Deep blue | Sky blue |
 | Forest | Deep green | Mint |
 | Plum | Purple | Pink |
-| Parchment, on cream paper | Brown | Apricot |
+| Parchment, which also tints the paper | Brown | Apricot |
 | Higher contrast, over any palette | Navy | Yellow |
 
 - **Never name a color in the text** unless the drawing fixes it. “The red line” is false for a reader who chose Forest. Write “the solid line” or “the line marked lift.”
@@ -600,18 +605,18 @@ A reader can choose among five palettes and a setting for higher contrast. The n
 
 ### Contrast
 
-Text needs a contrast ratio of at least 4.5 to 1 with its background. Large text and the parts of a drawing or control that carry meaning need 3 to 1. Large means at least 24 pixels, or 19 pixels in bold. These are the ratios of the shared colors, calculated from `style.css` on 25 December 2026. Each range runs from the worst to the best of the five palettes, rounded to one decimal. Use the unrounded ratio to decide whether a pair passes.
+Text needs a contrast ratio of at least 4.5 to 1 with its background. Large text and the parts of a drawing or control that carry meaning need 3 to 1. Large means at least 24 pixels, or 19 pixels in bold. These are the ratios of the shared colors, calculated from `style.css` on 31 December 2026. Each range runs from the worst to the best of the ten palettes, rounded to one decimal. Midnight has a darker page than the dark theme, so check a pair there too. Use the unrounded ratio to decide whether a pair passes.
 
 | Text on background | Light | Dark | Use for small text |
 | --- | --- | --- | --- |
 | `--body` on `--paper` | 10.7–12.8 | 12.7–13.1 | Yes |
 | `--muted` on `--paper` | 5.1–5.6 | 7.9–8.2 | Yes |
-| `--muted` on `--tint` | 4.5–5.0 | 5.9–6.6 | Yes, with nothing to spare |
-| `--red` on `--paper` | 6.4–8.2 | 8.3–10.5 | Yes |
-| `--red` on `--tint` | 5.8–7.3 | 6.7–8.2 | Yes |
+| `--muted` on `--tint` | 4.5–5.1 | 5.2–6.6 | Yes, with nothing to spare in the light theme |
+| `--red` on `--paper` | 6.3–21.0 | 8.1–17.3 | Yes |
+| `--red` on `--tint` | 5.4–17.9 | 6.0–13.2 | Yes |
 | `--neg` on `--paper` | 4.7–5.1 | 7.6–7.9 | Yes |
 | `--neg` on `--soft` | 4.4–4.8 | 6.5–7.1 | No. It fails in Parchment. |
-| `--neg` on `--tint` | 4.1–4.6 | 5.7–6.3 | No. It fails in Parchment. |
+| `--neg` on `--tint` | 4.1–4.7 | 5.0–6.3 | No. It fails in several light palettes. |
 | `--pos` on `--paper` or `--soft` | 4.0–4.8 | 5.7–6.8 | No. Use `--red` for words. |
 | `--line` on `--paper` | 1.3–1.5 | 1.5–2.2 | Never for text, or for the only edge of a control |
 
@@ -808,7 +813,7 @@ These are requirements, not refinements. A page that fails one of them is not fi
 1. **Keyboard.** Tab to the first control. Change it, read the result and return with Shift+Tab. Open and dismiss a dialog. Focus should return to the button that opened it.
 2. **Screen reader.** Listen to one complete prediction and answer. For the shadow example, you should hear the control name, its angle and a result in meters. Check that the result is announced once and focus stays on the slider.
 3. **Small screen.** At 360 pixels wide and 175% text size, try both themes. Read every label, reach both ends of a wide table and check that the whole page stays within the screen.
-4. **Preferences.** Try Parchment and Ocean. Check the selected answer without color. Turn on Higher contrast, Underline links, More text spacing and Reduce motion together. Restore defaults must leave saved lessons, test records and tutorial progress alone.
+4. **Preferences.** Try Parchment, Ocean and Monochrome, and the Midnight theme. Check the selected answer without color. Turn on Higher contrast, Underline links, Extra word and letter spacing and Reduce motion together. Restore defaults must leave saved lessons, test records and tutorial progress alone.
 
 ## Before and after
 

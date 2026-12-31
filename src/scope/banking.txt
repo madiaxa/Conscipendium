@@ -1,0 +1,15 @@
+subject: The banking network connects financial institutions through contracts, customer records, payment messages and settlement accounts.
+kind: lesson
+words: 17100
+foundations: promise, entries, lending
+mechanism: interbank, clearing, correspondent, swift
+worked: fees, netting, exchange
+limits: default, liquidity, failure
+evidence: tracing, disputes, resilience
+applications: rails, bridges, agents, trade, securities
+mistakes: clocks, capture, authorization
+advanced: queues, routes, pvp, capital
+transfer: transfer
+compared: CPMI Correspondent banking final report; CPSS IOSCO Principles for Financial Market Infrastructures; Swift PMPG cover payments guidance; Bank of England Money creation in the modern economy
+left out: Product terms, card rules, settlement calendars and local consumer protections change by institution and jurisdiction. The exercises use explicit illustrative contracts and no live account data.
+primary: swift, cover, fedwire, t2, reversal, spi, upiset, tips, chips

@@ -772,9 +772,9 @@ body[data-palette=forest]{--red:#126449;--tint:#e7f6ee}
 body[data-palette=plum]{--red:#7a327b;--tint:#faeffb}
 body[data-palette=sand]{--paper:#fcf5e5;--white:#fff9ee;--soft:#f6ecd6;--ink:#322416;--body:#49351f;--line:#d8c9b2;--red:#864115;--tint:#f5e6c9}
 body[data-palette=rust]{--red:#a44200;--tint:#fbece2}
-body[data-palette=sunset]{--red:#f65c61;--tint:#fdebec}
-body[data-palette=sunflower]{--red:#ffe064;--tint:#fff5c9}
-body[data-palette=mocha]{--red:#9d7651;--tint:#f3ece6}
+body[data-palette=sunset]{--red:#ab283b;--tint:#fdebec}
+body[data-palette=sunflower]{--red:#785000;--tint:#fff5c9}
+body[data-palette=mocha]{--red:#784926;--tint:#f3ece6}
 body[data-palette=monochrome]{--red:#000;--tint:#ededed}
 body.dark[data-palette=sea]{--red:#86d3ff;--tint:#173147}
 body.dark[data-palette=forest]{--red:#7cdcb3;--tint:#14392c}
@@ -785,7 +785,7 @@ body.dark[data-palette=sunset]{--red:#ff9ba0;--tint:#44282b}
 body.dark[data-palette=sunflower]{--red:#ffe064;--tint:#453c18}
 body.dark[data-palette=mocha]{--red:#d3aa84;--tint:#3b3027}
 body.dark[data-palette=monochrome]{--red:#fff;--tint:#303030}
-body.midnight{--paper:#000000;--white:#000000;--ink:#f7f5f2;--body:#e1e0df;--muted:#b0b3b8;--line:#383a40;--soft:#050505;--grid:#343639;--pos:#f38373;--neg:#94b1db;--node:#191b1e;color-scheme:dark}
+body.midnight[data-palette]{--paper:#000000;--white:#000000;--ink:#f7f5f2;--body:#e1e0df;--muted:#b0b3b8;--line:#383a40;--soft:#050505;--grid:#343639;--pos:#f38373;--neg:#94b1db;--node:#191b1e;color-scheme:dark}
 body.midnight[data-palette=classic]{--red:#ff9986;--tint:#191b1e}
 body.midnight[data-palette=sea]{--red:#86d3ff;--tint:#191b1e}
 body.midnight[data-palette=forest]{--red:#7cdcb3;--tint:#191b1e}
@@ -829,7 +829,7 @@ body :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 #options input[type=range]{display:block;width:100%;margin:.55rem 0 0;min-height:24px}
 #options .toggleRow{display:flex;gap:.55rem;align-items:center;cursor:pointer;font-weight:450;min-height:32px}
 #options input[type=checkbox]{width:1.1rem;height:1.1rem;flex:none;margin:0}
-.palettePreview{display:grid;grid-template-columns:repeat(5,1fr);height:34px;margin-top:.9rem;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.palettePreview{display:grid;grid-template-columns:repeat(5,1fr);height:12px;margin-top:.8rem;border:1px solid var(--line);border-radius:7px;overflow:hidden}
 .palettePreview i{display:block}
 .fontPreview{margin-top:.9rem;padding:.8rem;border:1px solid var(--line);border-radius:7px;background:var(--paper);font-size:1.05rem;line-height:1.5}
 body[data-density=Compact] :is(article,main>.lead,.welcome,.home) :is(p,li,summary){line-height:1.45}
@@ -919,7 +919,39 @@ main.welcome{width:min(90%,1232px);max-width:none;margin:auto;padding:0 0 3rem;o
 .largeText .savedLink>span{display:none}
 #toast button{color:inherit;font-weight:650;text-decoration:underline;text-underline-offset:3px;margin-left:12px;min-height:28px}
 dialog.wide{width:min(94%,960px);max-height:88dvh;padding:26px 30px}
-dialog.settings{width:min(94%,760px);max-height:88dvh;padding:26px 30px}
+dialog.settings{width:min(95%,46rem);max-height:92dvh;padding:0;overflow:auto;overscroll-behavior:contain;scroll-padding-block:5rem;overflow-wrap:anywhere}
+.settings>.row,.settings .prefButtons{display:flex;align-items:center;justify-content:space-between;padding:.75rem clamp(.85rem,4vw,1.6rem);margin:0;background:var(--paper);z-index:1;gap:.55rem}
+.settings>.row{border-bottom:1px solid var(--line)}
+.settings .prefButtons{border-top:1px solid var(--line)}
+@media(min-height:38rem){.settings>.row{position:sticky;top:0}.settings .prefButtons{position:sticky;bottom:0}}
+.settings button,.settings select{min-height:44px}
+.settings button.icon{min-width:44px}
+.settings #options{grid-template-columns:minmax(0,1fr);padding:0 clamp(.85rem,4vw,1.6rem);margin:1rem 0;gap:1.15rem}
+.settings #options .settingsSection{padding:0;border:0;background:none}
+.settings #options h4{margin:0 0 .5rem;color:var(--body)}
+.settings #options select{min-width:0;max-width:100%;border-color:var(--muted);margin-top:.28rem;font-size:1rem}
+.settings #options .toggleRow{padding:.55rem .75rem;min-height:46px;border:1px solid var(--line);border-radius:.55rem;background:var(--soft)}
+.settings #options .toggleRow:has(:checked){border-color:var(--red);background:var(--tint)}
+.settings #options [type=checkbox]{padding:0;width:1.22rem;height:1.22rem}
+.settings #options .settingsSection:last-of-type .settingsGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.55rem}
+.settings #options .zoomRow{border:none}
+.settings #options [type=range]{min-height:34px}
+.settings small{display:block;margin-top:.5rem;line-height:1.5}
+.settings .prefsNote{margin:0}
+.readingSample{padding:1rem 1.2rem;background:var(--tint);border-left:4px solid var(--red);border-radius:0 .55rem .55rem 0}
+.readingSample strong{font:400 1.25rem/1.25 var(--serif)}
+.readingSample p{font:400 var(--size)/1.65 var(--text);margin:.3rem 0 0;max-width:var(--measure);color:var(--body)}
+.readingSample a{text-decoration:underline}
+[data-density=Compact] .readingSample p{line-height:1.45}
+[data-density=Spacious] .readingSample p{line-height:1.85}
+body.extra-spacing .readingSample p,body.extra-spacing[data-density] article :is(p,li,summary){letter-spacing:.045em;word-spacing:.1em;line-height:1.95}
+.palettePreview i:nth-child(1){background:var(--red)}
+.palettePreview i:nth-child(2){background:var(--tint)}
+.palettePreview i:nth-child(3){background:var(--soft)}
+.palettePreview i:nth-child(4){background:var(--muted)}
+.palettePreview i:nth-child(5){background:var(--ink)}
+@media(forced-colors:active){.settings #options .toggleRow,.settings button{border:1px solid ButtonText}body :focus-visible{outline:3px solid Highlight}}
+
 /* The panel of Browse and Search */
 .finder::backdrop{background:#10121680}
 .finder[open]{container-type:inline-size;display:flex;flex-direction:column;width:min(94vw,1080px);max-width:none;height:min(calc(100dvh - 24px),49rem);max-height:none;margin:12px auto auto;padding:0;border-radius:22px;overflow:hidden;font-family:var(--sans);box-shadow:0 30px 80px -20px #0007}

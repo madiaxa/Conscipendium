@@ -1,0 +1,24 @@
+# circuits|Circuit reasoning|nodal|Balance currents at one node|Predict loading before solving the network
+A 6 V component absorbs 0.4 A entering its positive terminal. Power absorbed is [[#2.4]] W.|2|calculate|The direction reference is ignored.
+Currents of 3 and 7 mA enter an ideal node with one exit. Outgoing current is [[#10]] mA.|2|calculate|Current is assumed to disappear at a junction.
+A 9 V divider has 2 kΩ above and 1 kΩ below its tap. Unloaded voltage is [[#3]] V.|2|calculate|The upper voltage drop is mistaken for output.
+A 2 μF capacitor at 10 V stores [[#100]] μJ.|2|calculate|Stored charge and energy are confused.
+For L of 10 mH and C of 1 μF the critical series resistance is [[#200]] Ω.|2|calculate|The factor of two is lost.
+# waves|Smith chart and lines|smith|Normalize before placing the load|Design a line and series match
+At 100 MHz a line with wave speed 200 million m/s has wavelength [[#2]] m.|2|calculate|Free space speed is assumed for every cable.
+Reflection magnitude of 0.3 yields reflected power of [[#9]] percent on a real reference line.|2|calculate|Amplitude is treated as power.
+Locate passive terminations on an impedance Smith chart.|2|interpret|Zero impedance is confused with zero reflection.
+A load of 75 + j25 Ω on a 50 Ω line has normalized resistance [[#1.5]] and reactance [[#0.5]].|2|calculate|Only resistance is normalized.
+Which changes preserve reflection magnitude in an ideal lossless line with real reference impedance?|3|judge|A phase rotation is treated as dissipative loss.
+# signals|Signals and devices|dsp|Compare bandwidth with sample rate|Set a converter error budget
+A sinusoidal voltage with peak 10 V has mean square [[#50]] V².|2|calculate|Peak and RMS are interchanged.
+A first-order low-pass magnitude of 0.5 gives an amplitude ratio in dB of [[#-6.02~0.03]].|2|calculate|The power logarithm is used for voltage.
+Which ideal rates exceed twice a 7 kHz low-pass bandwidth?|3|judge|Equality leaves no margin for the band edge.
+An ideal inverting stage with feedback 47 kΩ and input 10 kΩ has gain [[#-4.7]].|2|calculate|The inversion sign is dropped.
+An ideal 10-bit converter spanning 1.024 V has a code width of [[#1]] mV.|2|calculate|The number of bits is used as the number of codes.
+# systems|Power and validation|testing|Compare ideal predictions with limits|Plan a check of a loaded converter
+An ideal continuous buck converter at duty 0.4 with 20 V input gives [[#8]] V.|2|calculate|The boost formula is used for a buck stage.
+An ideal transformer has 200 primary and 50 secondary turns. With 12 V RMS applied, secondary RMS is [[#3]] V.|2|calculate|The current ratio is used for voltage.
+A load drawing 5 A RMS at 20 V RMS with power factor 0.8 absorbs [[#80]] W.|2|calculate|Volt-amperes are treated as watts.
+Which effects can survive averaging repeated readings?|3|judge|All errors are assumed independent.
+Order a validation of a divider in simulation.|3|apply|The acceptance criterion is chosen after seeing the result.

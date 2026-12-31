@@ -10,6 +10,6 @@ harm: harm
 response: response
 context: context
 open: open
-compared: NWS Dodge City outbreak summary; NWS Wichita Plevna survey; NWS Birmingham May 20–21 survey; NOAA SPC outlook archive; Wikipedia event outline
+compared: NWS Dodge City outbreak summary; NWS Wichita Plevna survey; NWS Birmingham May 20–21 survey; SPC outlook reference sheet; Wikipedia event outline
 left out: A nationwide track-by-track reconciliation and household-level recovery outcomes require a frozen NOAA event export and local recovery records.
-primary: ddc, ict, oax, pah, bmx, huntsville
+primary: ddc, ict, emergency, pah, bmx, huntsville

@@ -1,1 +1,3 @@
-<path d="M70 180V40L330 180Z" fill="var(--tint)" stroke="var(--red)" stroke-width="3"/><path d="M70 162H88V180" stroke="var(--ink)" stroke-width="2"/>
+<g fill="none" stroke="var(--muted)" stroke-width="1.4"><circle cx="200" cy="112" r="102"/><circle cx="200" cy="112" r="73"/><circle cx="200" cy="112" r="41"/><path d="M200 5v213M64 112h272M127 39l146 146M127 185 273 39"/></g>
+<path fill="var(--tint)" stroke="var(--ink)" stroke-width="3" d="M47 81Q116 25 216 40T353 101L280 132Q216 103 183 151Q163 179 218 155Q178 218 134 164T47 81Z"/>
+<path fill="none" stroke="var(--red)" stroke-width="14" stroke-linecap="round" d="M198 178C120 204 123 95 230 94L307 104M93 81Q183 44 267 74"/>

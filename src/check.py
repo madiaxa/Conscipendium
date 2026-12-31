@@ -184,7 +184,7 @@ taken={(p['id'],k) for p in library if (root/(p['id']+'.txt')).is_file() for k i
 assert not taken,'style.css styles these section ids by accident: '+', '.join(sorted(p+'#'+k for p,k in taken))
 # The color table in the style guide must agree with the style sheet.
 css=read(root/'style.css');themes=[css.split(':root{',1)[1].split('}')[0],css.split('body.dark{',1)[1].split('}')[0]]
-rows=re.findall(r'^\| `(--\w+)` \|.*?\| `(#\w+)` \| `(#\w+)` \|$',read(root/'STYLE.md'),re.M)
+rows=re.findall(r'^\| `(--\w+)` \|.*?\| `(#\w+)` \| `(#\w+)` \|$',read(root.parent/'docs/STYLE.md'),re.M)
 assert len(rows)>5
 for name,*values in rows:
  for theme,value in zip(themes,values):assert name+':'+value+';' in theme,(name,value)

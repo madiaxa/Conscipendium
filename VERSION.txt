@@ -1,6 +1,6 @@
-version: 0.0.8
-released: 2026-12-30
-summary: A combined lesson on algebraic structures, deeper lessons, review labels and a fresh look for the main pages.
+version: 0.1.0
+released: 2026-12-31
+summary: Follow a bank payment, read Akkadian and investigate the May tornadoes. Explore the new Welcome, About and reading settings.
 
 # This file is the only place that says which version of Conscipendium this is.
 # To release a new one, change the three lines above, add an entry to src/releases.txt and run: python3 -B src/build.py

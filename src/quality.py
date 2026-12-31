@@ -45,7 +45,7 @@ def read(path):
 
 def limits():
     """The table under "The quality bar" in STYLE.md, as {requirement: {kind of page: number}}."""
-    section = read(SRC / 'STYLE.md').split('\n## The quality bar\n', 1)[1].split('\n### ', 1)[0]
+    section = read(SRC.parent / 'docs' / 'STYLE.md').split('\n## The quality bar\n', 1)[1].split('\n### ', 1)[0]
     rows = re.findall(r'^\| `([\w-]+)` \|[^|]*\| (\d+) \| (\d+) \| (\d+) \|$', section, re.M)
     assert len(rows) >= 20, 'The table under "The quality bar" in STYLE.md has lost some rows'
     return {name: dict(zip(KINDS, map(int, numbers))) for name, *numbers in rows}
@@ -53,7 +53,7 @@ def limits():
 
 def required_parts():
     """The table under "Required parts of a subject" in DESIGN.md, as {kind of subject: [part, ...]}."""
-    section = read(SRC / 'DESIGN.md').split('\n### Required parts of a subject\n', 1)[1].split('\n### ', 1)[0]
+    section = read(SRC.parent / 'docs' / 'DESIGN.md').split('\n### Required parts of a subject\n', 1)[1].split('\n### ', 1)[0]
     rows = re.findall(r'^\| `([\w-]+)` \|[^|]*\|([^|]*)\|$', section, re.M)
     assert 'lesson' in dict(rows), 'The table of required parts in DESIGN.md needs a row for lessons'
     return {kind: re.findall(r'`([\w-]+)`', parts) for kind, parts in rows}

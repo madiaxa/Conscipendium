@@ -1,0 +1,16 @@
+subject: Read Akkadian from a private letter, a royal inscription, a law and a literary edition, distinguishing signs from reconstructed speech.
+kind: language
+history: speakers, timeline
+relatives: relatives
+corpus: corpus
+writing: writing
+phonology: sounds
+morphology: nouns, number, verbs
+syntax: syntax
+vocabulary: vocabulary
+texts: letter, passages
+methods: methods
+open: open
+primary: nanni, other, king, royal, law, gil, kanesh
+compared: CDLI Ur letter and Hammurabi composite editions; ORACC Akkadian stylesheet and text editions; Electronic Babylonian Library Standard Babylonian Gilgamesh and dictionary
+left out: Full sign lists, rare derived stems and regional paradigms require a period-specific reading course. Classroom forms are identified separately from the text editions.

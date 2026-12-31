@@ -5,7 +5,7 @@ mechanism: mathmode, groups, spacing
 worked: fractions, aligned, matrices, theorem
 limits: engines, diagnostics
 evidence: compile
-applications: figures, references, accessibility
+applications: figures, crossrefs, accessibility
 mistakes: mistakes
 advanced: macros, operators
 transfer: transfer

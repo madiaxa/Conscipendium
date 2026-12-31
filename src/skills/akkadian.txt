@@ -1,0 +1,18 @@
+# reading|Reading the tablet|letter|Mark each position in the greeting|Reconstruct a different sender
+Assign the roles in the Ur greeting.|2|interpret|The first name is treated as sender.
+Arrange the opening elements as Nanni’s scribe did.|3|apply|Modern letter order is imposed on the tablet.
+Match three ways of using a cuneiform sign.|2|interpret|Every sign is assumed to be a pronounced syllable.
+What can na-an-ni support?|3|judge|The sign list is read as an audio recording.
+In the two descriptions of ingots, the extra negative word is [[lā;la]].|2|interpret|The repetition is mistaken for an identical description.
+# endings|Roles and inflection|nouns|Decline the noun for house|Change the actor in a legal condition
+Identify the role of each Old Babylonian singular.|2|interpret|The shared m is mistaken for a subject marker.
+In ana bītim, give the final two letters of the noun. [[im]]|2|interpret|The object ending is extended to prepositions.
+Which uses are compatible with plural šarrī in the exercise?|3|judge|Three singular endings are expected in every plural.
+Read the decision verb in three forms.|2|interpret|Every doubled consonant is taken as proof of a D stem.
+In bītam šarrum īpuš, what supports reading the king as builder?|3|judge|English sentence order is treated as obligatory.
+# sources|Testing a reconstruction|methods|Compare the second letter with the first|Design a test using an independent archive
+A syllable appears in square brackets. What can we say?|3|judge|Editorial supplements are taken for visible signs.
+Nine fragments join to make one copy. How many independent manuscript witnesses does that give? [[#1]]|2|calculate|Object count is substituted for witness count.
+With the second position as units, one sixty and eight units give [[#68]].|2|calculate|An additive ten sign is confused with a sexagesimal place.
+Which comparisons support language ancestry more directly than shared writing?|3|judge|A shared script is treated as proof of kinship.
+Choose a check on each historical inference.|2|interpret|One date or spelling is made to answer several questions.

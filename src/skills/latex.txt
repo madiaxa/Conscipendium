@@ -1,0 +1,24 @@
+# files|Document workflow|document|Build first.tex from its parts|Isolate a failing package in a minimal file
+Identify each part of a mathematical writing setup.|2|interpret|An editor is mistaken for an engine.
+Arrange a complete LaTeX file.|3|apply|A package is placed inside a proof.
+A new compilation fails but the viewer shows a page. What should you check?|3|judge|A visible PDF is assumed current.
+Which evidence supports a clean build of a proof with references?|3|judge|A first pass is assumed conclusive.
+Choose a tool for each task.|2|interpret|A package is treated as a build tool.
+# notation|Mathematical grouping|groups|Compare exponents with and without braces|Typeset a nested expression
+Choose the mathematical setting.|2|interpret|Every separate formula is assumed numbered.
+In x^123 without braces how many digits become the exponent? [[#1]]|2|calculate|Adjacent characters are mistaken for a group.
+How many mandatory arguments does the standard frac command take? [[#2]]|2|calculate|A slash is expected as another argument.
+Which conventions help distinguish functions from products of letters?|3|judge|A word is treated as a product of variables.
+Match the intended role to a typesetting choice.|2|interpret|Source spaces are assumed to survive verbatim.
+# structure|Equations and tables|aligned|Mark row and column breaks|Add a numbered derivation with a matrix
+Four numbered align rows contain one notag. How many numbers remain? [[#3]]|2|calculate|A row command is assumed to affect the whole environment.
+Choose a display for each goal.|2|interpret|An independent display is nested inside another display.
+A three-column matrix needs [[#2]] alignment separators within each complete ordinary row.|2|calculate|Separators are counted as columns.
+Which conditions partition the real line at zero without a gap or overlap?|3|judge|The boundary value is ignored.
+Arrange a numbered table with a stable reference target.|3|apply|A label is placed before its counter advances.
+# reasoning|References and proof|theorem|Place proof steps before the end mark|Audit the miniature paper
+What belongs inside a proof that a sum of even integers is even?|3|judge|Compilation is taken as a proof checker.
+Choose a command for the reference needed.|2|interpret|Citation and equation keys are conflated.
+A norm macro with one argument uses the placeholder hash followed by digit [[#1]].|2|calculate|A parameter count is treated as zero-based.
+Which additions help a reader who cannot inspect a figure visually?|3|judge|A visual legend is treated as a text equivalent.
+Verify the miniature paper after inserting an earlier equation.|3|apply|A resolved link is assumed to prove the statement.

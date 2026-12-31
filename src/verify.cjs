@@ -40,6 +40,29 @@ document.querySelector('#pathMode').innerHTML=modes
 document.createElement=()=>({click:noop,validity:{valid:true}})
 URL.createObjectURL=b=>{saved=b;return 'blob:test'}
 `
+// Controls used in the reading room and in the five v0.1.0 pages.
+function initReadingRoom(html) {
+ const Option = function(label,value){this.label=label;this.value=value}
+ document.getElementById=id=>element('#'+id)
+ document.createTextNode=textContent=>({textContent})
+ document.createElement=tag=>({tag,children:[],append(item){this.children.push(item)}})
+ for(const m of html.matchAll(/<select id="([^"]+)"><option value="([^"]*)"/g))element('#'+m[1]).value=m[2]
+ const listen=el=>{el.addEventListener=(event,fn)=>el['on'+event]=fn;return el}
+ for(const m of html.matchAll(/id="([^"]+)"/g))listen(element('#'+m[1]))
+ element('#abSubject').add=opt=>{const select=element('#abSubject');(select.options??=[]).push(opt)}
+ const cards=element('#abResults')
+ cards.replaceChildren=()=>cards.children=[]
+ cards.append=item=>cards.children.push(item)
+ const roles=html.match(/id="akkRoles">([^]*?)<\/div>/)
+ if(roles)buttons.set('#akkRoles button',Array.from(roles[1].matchAll(/<button/g),()=>listen({})))
+ const batch=html.match(/id="bnBatch">([^]*?)<\/div>/)
+ if(batch){
+  const transfers=Array.from(batch[1].matchAll(/<input [^>]*value="(\d+)"/g),m=>
+    listen({value:m[1],defaultValue:m[1],previousElementSibling:{}}))
+  element('#bnBatch').querySelectorAll=q=>q==='input'?transfers:[]
+ }
+ return Option
+}
 function run(name,test){
  const html=fs.readFileSync('dist/'+name+'.html','utf8'),js="document.body.dataset.page='"+html.split('data-page="')[1].split('"')[0]+"';location.hash='';\n"+fs.readFileSync('dist/assets/search.js','utf8')+'\n'+Array.from(html.matchAll(/<script defer src="(.*?)"/g),m=>fs.readFileSync('dist/'+m[1],'utf8')).join('\n')
  const end=['xenharmonic-architecture','processing-unit','neural-networks'].includes(name)?js.length:js.lastIndexOf('})();')
@@ -55,7 +78,9 @@ function replayLines(id,choices){
 // The addresses that a search of the whole site returns, in order. A page may have a function of the same name inside its own script.
  const finder="\nfunction results(q){const f=siteSearch(q);return [...f.places.map(x=>x.url),...f.titles.map(t=>t.p.url),...f.sections.map(t=>t.p.url+'#'+t.id)].join(' ')}"
  const prep=base+finder+'\ninitInputs('+JSON.stringify(html.split('<body ')[1].split('<script>')[0])+');\n'
- eval(prep+(['index','lessons'].includes(name)?js+'\n'+test:ready(js.slice(0,end))+'\n'+test+'\n'+js.slice(end)))
+ const simulate=['about','the-banking-network','the-akkadian-language','tornado-may2025','electrical','latex'].includes(name)
+ const room=simulate?'const Option=('+initReadingRoom.toString()+')(html);\n':''
+ eval(prep+room+(['index','lessons'].includes(name)?js+'\n'+test:ready(js.slice(0,end))+'\n'+test+'\n'+js.slice(end)))
  console.log(name+' passed')
 }
 run('lessons',`
@@ -955,6 +980,9 @@ for(renew=0;renew<3;renew++)for(court=0;court<3;court++)for(obey=0;obey<2;obey++
 if(fs.existsSync('Conscipendium.html')){
  const book=fs.readFileSync('Conscipendium.html','utf8').split('<script>')[1].split('</script>')[0]
  const setup=`
+ const Option=function(label,value){this.label=label;this.value=value}
+ element("#abSubject").add=noop
+ document.createElement=()=>({click:noop,append:noop,validity:{valid:true}})
  const $=document.querySelector
  document.head={querySelectorAll:()=>[],appendChild:noop}
  document.getElementById=id=>element('#'+id)
@@ -2041,14 +2069,68 @@ endpoints()
 for(const q of ['Blackbird','submarine','radar cross section','Zumwalt'])assert(results(q).includes('stealth-technology.html'),q)
 `)
 
+run('the-banking-network',`
+assert.equal(payments.length,3);assert.match(el('bnNet').textContent,/Gross 220, net funding 30/)
+payments.forEach(p=>{p.value=60;p.oninput()});assert.match(el('bnNet').textContent,/net funding 0/)
+el('bnReset').onclick();assert.match(el('bnNet').textContent,/Harbor pays 30/)
+for(const [i,available] of [520,448,528,600].entries()){
+ stage.selectedIndex=i;stage.oninput();assert(el('bnCard').textContent.endsWith('available '+available+'.'))
+}
+assert.match(el('bnFX').textContent,/395.00 F/)
+quote[2].value=0;quote[2].oninput();assert.match(el('bnFX').textContent,/400.00 F/)
+`)
+run('electrical',`
+assert.match(el('eeDividerRead').textContent,/1.667 V/)
+el('eeDamp').value=200;el('eeDamp').oninput();assert.match(el('eeRlcRead').textContent,/Critically damped/)
+assert.match(el('eeSmithRead').textContent,/Reflected power 20%/)
+el('eeLen').value=.125;el('eeLen').oninput()
+assert(el('eeSmithRead').textContent.includes('50 − j50 Ω'))
+el('eeSeries').value=50;el('eeSeries').oninput()
+assert(el('eeSmithRead').textContent.includes('Reflected power 0%; VSWR 1;'))
+el('eeSmithReset').onclick();assert.equal(+el('eeSeries').value,0)
+for(const r of [0,25,100])for(const length of [0,.125,.25,.5]){
+ el('eeR').value=r;el('eeX').value=0;el('eeLen').value=length;smith()
+ assert(!/undefined|NaN|Infinity/.test(el('eeSmith').innerHTML))
+}
+`)
+run('the-akkadian-language',`
+assert.equal($('#akkForm').textContent.split(' ')[0],'šarrum')
+role.selectedIndex=2;role.onchange();assert.match($('#akkForm').textContent,/ana šarrim/)
+noun.value='bīt';noun.onchange();assert.match($('#akkForm').textContent,/ana bītim/)
+document.querySelectorAll('#akkRoles button')[2].onclick();assert.match($('#akkWho').textContent,/Yes/)
+`)
+run('tornado-may2025',`
+clock.value=23;clock.oninput();assert.match($('#mayUTC').textContent,/04:50 UTC on May 19/)
+space.value=2;space.oninput();assert.match($('#mayShear').textContent,/40 knots per km/)
+`)
+run('latex',`
+assert.equal(el('ltxGroupCode').textContent,'x^{10}')
+el('ltxBraces').checked=false;el('ltxBraces').onchange();assert.equal(el('ltxGroupCode').textContent,'x^10')
+el('ltxMode').value='numbered';el('ltxMode').onchange();assert.match(el('ltxCode').textContent,/begin{equation}/)
+`)
+
 run('about',`
 assert.equal(petals(6,9),12);assert.equal(petals(9,9),18);assert.equal(petals(1,9),2);assert.equal(petals(12,23),0)
 drawRings(6,9,true);assert.equal($('#abRings').innerHTML.split('<ellipse').length-1,6);assert.equal($('#abRings').innerHTML.split('<circle').length-1,12)
 for(let i=0;i<4;i++){guess(i);assert($('#abSay').innerHTML.includes('18'))}
 assert(describe(24,23).includes('No petals'));assert.equal(describe(3,5),'3 rings, 6 petals.')
 assert.equal(lessons.length,library.filter(p=>p.kind==='lesson').length)
-for(const n of limits.slice(1)){limit=n;assert(lessons.filter((_,i)=>fits(i)).length>1,'Too few lessons take '+n+' minutes')}
-limit=0;pick(0);assert($('#abName').innerHTML.includes(lessons[0].url))
+assert.equal(subject.options.length,Object.keys(subjects).length)
+assert.equal(results.children.length,3);assert.equal(results.children[0].href,lessons[0].url)
+more.onclick();assert.equal(results.children[0].href,lessons[3].url)
+for(const group of ['',...Object.keys(subjects)])for(const minutes of [0,30,60,120]){
+ subject.value=group;limit.value=minutes;limit.onchange()
+ const selected=lessons.filter(p=>(!group||p.cats.includes(group))&&(!minutes||p.minutes<=minutes))
+ assert.equal(more.disabled,selected.length<=3)
+ const found=[]
+ for(let i=0;i<=selected.length;i+=3){
+  found.push(...results.children.map(a=>a.href))
+  if(more.disabled||more.dataset.last==='yes')break
+  more.onclick()
+ }
+ assert.deepEqual(found,selected.map(p=>p.url))
+ if(!more.disabled){more.onclick();assert.equal(results.children[0].href,selected[0].url)}
+}
 `)
 
 run('index',`
@@ -2064,10 +2146,13 @@ for(const [key,v] of [['theme','dark'],['font','Verdana'],['palette','sea'],['zo
  const el=$('#opt-'+key);el.value=v;el.oninput();assert.equal(pref(key),v)
 }
 assert.equal(body.dataset.palette,'sea');assert.equal(zoomLevel(),135)
+$('#opt-theme').value='midnight';$('#opt-theme').oninput()
+$('#opt-contrast').checked=true;$('#opt-contrast').oninput()
+assert.equal(body.dataset.theme,'midnight');assert.equal(body.dataset.palette,'sea');assert(!$('#contrastNote').hidden)
 $('#opt-motion').checked=true;$('#opt-motion').oninput();assert(reduceMotion())
 // The device setting holds until the reader asks for motion here, and Restore defaults brings it back.
 $('#opt-motion').checked=false;$('#opt-motion').oninput();assert(!reduceMotion())
-stillOS.matches=true;assert(reduceMotion());allowMotion(true);assert(!reduceMotion());assert.equal(pref('motion'),'full');allowMotion(false);assert(reduceMotion())
+stillOS.matches=true;assert(reduceMotion());allowMotion(true);assert(!reduceMotion());assert.equal(pref('reduce-motion'),'full');allowMotion(false);assert(reduceMotion())
 $('#resetAppearance').onclick();assert(reduceMotion());stillOS.matches=false
 $('#resetAppearance').onclick();assert.equal(body.dataset.palette,'classic');assert.equal(zoomLevel(),100);assert(!reduceMotion())
 `)
@@ -2119,16 +2204,10 @@ for(let p=0;p<=7;p+=.05)for(const w of [300,640,1400]){const s=scene(p,'t',w,560
 assert.equal(scene(3.2,'t'),scene(3.2,'t'))
 assert.equal(scene(7,'t').split('<circle').length-1>=lessons.length,true)
 for(const calm of [true,false]){
- for(let t=0;t<=1;t+=.02){for(const draw of [...arts,endScene])assert(!/NaN|undefined|Infinity/.test(draw(t,calm)));for(const s of [ringScene(2*t,calm),dotScene(2*t,calm,t)])assert(!/NaN|undefined|Infinity/.test(s))}
- assert.equal(ringScene(2,calm).split('<circle').length-1,12);assert.equal(dotScene(2,calm,1).split('<circle').length-1,lessons.length+lessons.filter(p=>fresh.has(p.id)).length)
+ for(let t=0;t<=1;t+=.02)for(const draw of [...arts,endScene,p=>ringScene(p*2,calm)])
+  assert(!/NaN|undefined|Infinity/.test(draw(t,calm)))
+ assert.equal(ringScene(2,calm).split('<circle').length-1,12)
 }
-for(let i=0;i<lessons.length;i++)for(let k=0;k<i;k++){const a=homesOf.places[i],b=homesOf.places[k];assert(Math.hypot(a[0]-b[0],a[1]-b[1])>homesOf.size,'Dots '+k+' and '+i+' cover each other')}
-for(const [name,groups] of arrangements)assert.deepEqual(groups().flatMap(g=>g[1]).sort((a,b)=>a-b),every,name+' must hold each lesson once')
-for(let i=0;i<arrangements.length;i++){sorting=i;arrange()}
-// Every lesson is one seed, no two seeds share a place, and the dates in the text agree with the script.
-assert.equal($('#abSeeds').innerHTML.split('<circle').length-1,lessons.length);assert(!/NaN|undefined|s-1/.test($('#abSeeds').innerHTML));assert.equal(reached.at(-1),lessons.length)
-for(let i=0;i<lessons.length;i++)for(let k=0;k<i;k++){const a=seedPlace(i),b=seedPlace(k);assert(Math.hypot(a[0]-b[0],a[1]-b[1])>seedRadius(i)+seedRadius(k),'Seeds '+k+' and '+i+' overlap')}
-for(const day of stopDays)assert(fs.readFileSync('src/about.txt','utf8').includes('datetime="'+day+'"'),day)
 `)
 run('index',`
 const book=library.find(p=>p.kind==='lesson');assert(!isSaved(book));toggleSave(book);assert(isSaved(book));assert.equal($('#savedCount').textContent,1)

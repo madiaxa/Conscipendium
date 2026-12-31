@@ -1,6 +1,6 @@
 # Conscipendium design document
 
-This document explains how Conscipendium teaches and how the site is put together. Read it before you write a page, revise one or change a shared file. Its companion, [STYLE.md](STYLE.md), covers wording, numbers, colors, components and layout.
+This document explains how Conscipendium teaches and how the site is put together. Read it before you write a page, revise one or change a shared file. It was last checked against version 0.1.0. [INTRODUCTION.md](INTRODUCTION.md) is the place to start, and its companion, [STYLE.md](STYLE.md), covers wording, numbers, colors, components and layout.
 
 Conscipendium is a static collection of interactive lessons, tutorials and case studies. A reader can browse by subject, filter by time, search every section and work through a page without signing in. Anyone with this folder can build another edition. Editing your copy has no effect on another reader’s copy.
 
@@ -487,7 +487,7 @@ A scope file is a claim and not a proof. A program can see that a section named 
 
 ### Select a review status
 
-The site is private. A developer sets `reviewStatus` by hand on the entry in `src/catalog.json`. The only values are `preprint`, `attested` and `verified`. Keep `kind`, the subject list `cats` and the optional list of refresher links `review` unchanged. A case study has its own label even when every related lesson is Verified.
+A developer sets `reviewStatus` by hand on the entry in `src/catalog.json`. The only values are `preprint`, `attested` and `verified`. Keep `kind`, the subject list `cats` and the optional list of refresher links `review` unchanged. A case study has its own label even when every related lesson is Verified.
 
 1. **Start with Preprint.** Use `"reviewStatus": "preprint"` for every new lesson, tutorial or case study. Both the starter and the importer supply it. An imported file cannot set its own approval level. Leave this field off glossary entries, tests, projects, site information and simulations.
 2. **Check the edition.** Build the current source. Compare the page with the [review criteria and word floors](STYLE.md#review-status). Use the words in teaching sections. References, source listings, graphics and generated cross-links cannot close a gap. A higher scope floor still applies. If the page falls short, repair what the reader cannot yet do.
@@ -860,7 +860,7 @@ Each part of the layout answers a question a reader has. Keep the reason in mind
 | Projects | What can I make and defend on my own? `projects.html` also pairs case studies. |
 | Laboratory | What can I play with? The page `topics.html` holds simulations for every subject. |
 | Saved | Where did I put it? Every card and page has a bookmark. The Saved view shows them as the same cards, then the pages opened recently. |
-| Settings | How can I read comfortably? The gear stands on every page. Reading preferences and practice records use separate keys. |
+| Settings | How can I read comfortably? The gear stands on every page and previews each change. Reading preferences and practice records use separate keys. |
 | Top of a page | Is this the right page? The drawing from the library card stands beside the title, so the reader recognizes it. The subject, title, length, place on a Lesson Path and study time come before the first sentence. |
 | Box below the lead | Can I follow this? A `<p class="note">` in the overview is shown as a box, at a size meant to be read. Use it for the skills a lesson assumes and for what is invented. |
 | Contents list | Where am I, and what is left? It follows the reader down the page. On a phone it opens from the menu button. |
@@ -870,8 +870,6 @@ Each part of the layout answers a question a reader has. Keep the reason in mind
 | Foot of every page | Where else can I go? The same links appear everywhere, including About and Contributing. |
 
 ### Browsing and content relationships
-
-**Phase 1 · v0.0.4 · Target grade A**
 
 A reader who knows the subject can start with any format. A reader who knows the goal can start with Lesson Paths. Both routes must lead to the same work at the same address. A reader can open any page directly, even if the route suggests earlier work.
 
@@ -893,7 +891,7 @@ On Welcome, a subject opens its lessons and offers all formats. In the panel of 
 
 For an ambiguous term, use `exclude` for a few exceptions or `onlyOn` for a list of confirmed pages. Use one field at a time. A Rust closure and the closure of a set need different explanations. When both senses occur on one page, set `linkIn` on the term to name the section with the right sense. For example, `"linkIn": {"music": "tuning"}` puts the link on the explanation of harmonics and leaves the earlier phrase “harmonic minor” alone. Inspect the linked sentence after an edit.
 
-#### What earns an A
+#### Acceptance checks for browsing
 
 1. **Find the same work from different starting points.** Look up *Train a small network* on Welcome and in the panel of Browse and Search. Both should open the same simulation. Find it again by its subject, with an empty field. Try an empty combination and reset it.
 2. **Follow an idea both ways.** From the order book simulation, open the matching section of the Flash Crash case, return to the model and find the main lesson on its map. Check the exact section, including after a heading changes.
@@ -901,8 +899,6 @@ For an ambiguous term, use `exclude` for a few exceptions or `onlyOn` for a list
 4. **Keep both views usable.** On a wide screen and a phone, open a stop, find a related resource and return. Repeat by keyboard and with enlarged type. Check that a saved page and prior answers survive. Run [the project checks](#build-and-check) as well.
 
 ### Learning routes
-
-**Phase 2 · Connect · Target grade A+**
 
 A reader may know the name of a skill without knowing which course contains it. The Lesson Paths search accepts a concept, skill, section, lesson or tutorial. Show the parent page beside each match. Keep a direct link to the selected section beside the planned route so an experienced reader can go straight there.
 
@@ -912,7 +908,7 @@ The planner in `paths.js` applies the same full and focused requirements to both
 
 `journey.js` uses the existing browser preference store. The key `learning-route-v1` holds one selected route, its goal, optional section, mode and section completion. Each page’s `-place` key stores its last reading position on the route. A detour through a case, glossary entry, practice question or simulation must preserve the return point. A section check applies to that goal alone. Readers can undo it or leave the route. With storage unavailable the direct links and full page still work.
 
-**Acceptance checks for A+**
+**Acceptance checks for learning routes**
 
 1. On Welcome, open the planner, type *backpropagation* and choose the skill under Neural Networks. Confirm the exact section is reachable directly and that both route modes retain required algebra.
 2. Begin at an earlier stop, visit a definition and return. Close and reopen the page, then resume at the same section. A different preview must leave this route intact.
@@ -934,7 +930,7 @@ Each shared page answers one question. Before you add something to a page, ask w
 | Tests | Find out what has stayed | Teaching something new |
 | Saved | Return to something | Suggestions |
 | About | Show what the site is and how it is made | Instructions for contributors, and lists of changes |
-| Releases | Announce research papers and what each version adds | How a change was made or tested, which belongs in `README.md` |
+| Releases | Announce research papers and what each version adds | How a change was made or tested, which belongs in a commit message or handover note |
 | Contributing | Help somebody add a page | The full rules, which stand in these two guides |
 
 ### The journey of a reader
@@ -1004,7 +1000,7 @@ The `pages` array of the catalog holds pages that describe the site and do not t
 2. Copy the newest `relVersion` in `src/releases.txt`, describe the changes and give it the new number, day and id. The id is the number with hyphens, such as `v0-1-0`. Leave the older entries as they are, because they record the past.
 3. Run `python3 -B src/build.py`. It stops and says what is missing if the two files disagree.
 
-`{{version}}`, `{{versionDay}}`, `{{versionAnchor}}` and `{{versionSummary}}` stand for the values on About and Releases. Never type the current number anywhere else. `hundredth` in `catalog.json` names the hundredth lesson.
+`{{version}}`, `{{versionDay}}`, `{{versionAnchor}}` and `{{versionSummary}}` stand for the values on About and Releases. Never type the current number anywhere else. An optional `hundredth` field in `catalog.json` can name the hundredth lesson for a note on Welcome. It is not set now.
 
 **Releases.** `src/releases.txt` holds the announcements, the newest first. It opens on the color field of the other main pages, with the two newest items and links to its three sections. `releases_header` in `build.py` builds that field. Below it, papers stand as cards and versions on a time line. It has no contents list on a wide screen. The list stays in the menu on a narrow one.
 
@@ -1162,7 +1158,7 @@ None of this is sent anywhere. Every key begins with `cp-`. Do not rename a key,
 | `paths-filter`, `paths-saved`, `paths-pace` | On Lesson Paths, the filters, the ids of saved focused paths and the hours of study a week |
 | `my-path`, `my-path-early` | The pages on the reader’s own path, and `yes` if the pages that they build on are included |
 | `sim-`, the id of a simulation, `-` and a name | A value that a simulation keeps through `k.keep` |
-| `theme`, `palette`, `font`, `zoom`, `width`, `spacing`, `contrast`, `links`, `motion` | Reading preferences. Restore defaults resets these and nothing else. `motion` is `yes` for less, `no` for the device setting and `full` for motion on a device that asks for less. |
+| `theme`, `palette`, `font`, `zoom`, `width`, `density`, `spacing`, `contrast`, `links`, `reduce-motion` | Reading preferences. Restore defaults resets these and nothing else. `theme` is light, dark, midnight or system. `reduce-motion` is `yes` for less, `no` for the device setting and `full` for motion on a device that asks for less. Older copies stored it as `motion`, and `shared.js` moves that value over. |
 
 A page may add a key of its own, such as `gentoo-settings`. Begin it with the id of the page, and list it here if another page reads it.
 
@@ -1170,7 +1166,7 @@ Scrolling past a section does not finish a lesson. Only the reader can say that.
 
 ## Projects and comparisons
 
-Phase 5 gives the reader a problem to solve independently. A project is optional from any route. It has a permanent address under `projects.html#` and a corresponding entry in Browse, Search and the resource lists on the relevant paths.
+A project gives the reader a problem to solve independently. It is optional from any route. It has a permanent address under `projects.html#` and a corresponding entry in Browse, Search and the resource lists on the relevant paths.
 
 - Write a `Brief` in `src/projects.py`. State the deliverable and the decision it supports. Name the knowledge and tools, give an honest time range, set constraints and say how a second reader could check success. Use `id#section` for background and a simulation id for a working tool. Follow both directions after building.
 - Make each rubric item an observable test. Give credit for a defensible counterexample. Reveal a hint and one possible approach separately. End with a change of conditions that calls for further investigation. The checklist is a private self-review. It never changes test scores or marks a lesson complete.
@@ -1179,7 +1175,7 @@ Phase 5 gives the reader a problem to solve independently. A project is optional
 
 ## Topics and simulations
 
-Phase 4 retains `topics.html` and all simulation addresses under the name **Laboratory**. Add a matching line to `src/investigations.txt` in the form `id|investigation|challenge|check`. Explore starts with the existing question. Investigate asks for a prediction, a controlled change and evidence. Challenge specifies an outcome and hides a way to check it until requested. Use quantities the model actually exposes. Switching modes must leave the running model alone. Each mode with notes has its own browser record.
+The page `topics.html` and all simulation addresses go by the name **Laboratory**. Add a matching line to `src/investigations.txt` in the form `id|investigation|challenge|check`. Explore starts with the existing question. Investigate asks for a prediction, a controlled change and evidence. Challenge specifies an outcome and hides a way to check it until requested. Use quantities the model actually exposes. Switching modes must leave the running model alone. Each mode with notes has its own browser record.
 
 An experiment inside a lesson can appear directly in the Laboratory index. Give a lab container a descriptive first `h3`, and preferably an explicit stable id. The builder supplies a fragment from an unmarked heading when possible. The index links to the original controls in the lesson. For an experiment that also works independently, use one implementation taking the mounting element as an argument. See `src/orbit.js` and its two callers in the mathematics simulations and the corresponding lessons. Exercise the same numerical examples in `src/fieldwork.cjs`.
 
@@ -1263,7 +1259,7 @@ Everything runs in the reader’s browser, with one exception. The button “Run
 
 ## Build and check
 
-Work in the package root, the folder that contains `src`, with Python 3.11 or later. No packages, server, account or build service are required. Keep the source folder intact.
+Work in the package root, the folder that contains `src` and `docs`, with Python 3.11 or later. No packages, server, account or build service are required. Keep the source folder intact.
 
 ```sh
 python3 -B src/build.py
@@ -1279,6 +1275,10 @@ After a change to `edition.py`, also run `python3 -B src/test_citations.py`. Aft
 | `check.py` | With `--draft`, too few sources on a new page are a reminder and not an error. Checks links, ids, counts, stamps, the place of each lesson and tutorial on a map and the color table in STYLE.md. It fails on errors, and lists weaker problems on newer pages. | Whether a source supports a claim |
 | `quality.py` | Measures pages against [the quality bar](STYLE.md#the-quality-bar) and their [scope files](#the-scope-file). `check.py` runs it too. | Whether a section says what its scope file claims |
 | `verify.cjs` | Runs selected experiments and checks the question bank in a simulated page. It needs Node 22 or newer. | How anything looks |
+
+The build copies `DESIGN.md` and `STYLE.md` from `docs/` to `dist/assets/`, and `check.py` and `quality.py` read their tables there. Keep both files in `docs/`.
+
+`build.py` takes three options. `--clean` rebuilds every page instead of using its cache. `--fails` lists source files that cannot be read and stops. `--unsafe` reports errors and carries on, dropping the pages that failed, so never publish such a build.
 
 Run the first two after a change to the site. Run the third after you change a script, a question or a shared part of the site. Run the checks without Python optimization, because they use assertions. No command replaces looking at the page in a browser.
 
@@ -1313,7 +1313,7 @@ Several people or agents may work on the same folder at once.
 - Read a shared file again just before you change it, and change only the lines you need.
 - Work in a temporary copy while a change is unfinished, so that the shared build never breaks.
 - Build once at the end, and check that the pages you did not touch are still the same.
-- Say in `README.md` what you changed, how you checked it and what still needs a review.
+- Say in your commit message or handover note what you changed, how you checked it and what still needs a review.
 
 ## Add a lesson
 
@@ -1345,6 +1345,8 @@ If you change the generator itself, run `python3 -B src/test_new_lesson.py` with
 | `src/shadows.js` | Behavior for this page only |
 | `src/shadows.svg` | The inside of the drawing for its card and masthead |
 | `src/questions.txt`, `src/exercises.txt`, `src/figures.js` | Multiple-choice, written and interactive questions |
+| `src/skills/`, `src/scope/` | For each page, the descriptions of its questions and its [scope file](#the-scope-file) |
+| `src/releases.txt`, `src/releases.js` | The Releases page and its filter |
 | `src/paper_sources/` | The editable text of those papers and the program that sets them |
 | `src/images/`, `src/fonts/` | Outside images and the display typeface, copied unchanged |
 | `src/papers/` | Papers written for the site and the files that belong to them. The build copies them unchanged to `dist/assets/papers/`. [Write the paper](#write-the-paper) has the rules. |
@@ -1352,27 +1354,35 @@ If you change the generator itself, run `python3 -B src/test_new_lesson.py` with
 | `src/neural.html` | The Neural Networks article, and the shell that every page shares. Preserve the first h1 and the boundaries of the article. |
 | `src/style.css`, `src/mark.svg` | Colors, layout, components and the logo |
 | `src/shared.js` | Search, settings, bookmarks, filters, dialogs, contents and the reusable controls |
+| `src/learning.py`, `src/journey.js`, `src/learning.css` | [Learning routes](#learning-routes) |
+| `src/directory.css`, `src/fieldwork.css`, `src/orbit.js` | Styles for the main pages and for investigations, and a model that a lesson and the Laboratory share |
 | **Pages with a look or a list of their own** | |
 | `src/front.py`, `src/front.js`, `src/zoom.js` | The Welcome page: its text and layout, the cannon, the suggestions and the zoom |
 | `src/about.txt`, `src/about.js` | The About page. It comes from the `pages` array of the catalog. |
 | `src/poster.css` | The look of Welcome and About |
 | `src/paths.py`, `src/trails.txt`, `src/paths.js`, `src/paths.css`, `src/deep.css` | Lesson Paths: the broad and focused paths, the choices at the end of a page and the reader’s progress. `deep.css` holds the look of `paths.html` only. |
-| `src/topics.py`, `src/topics.js`, `src/topics.css`, `src/topics/` | The Laboratory and its simulations |
+| `src/topics.py`, `src/topics.js`, `src/topics.css`, `src/topics/`, `src/investigations.txt` | The Laboratory and its simulations |
+| `src/projects.py`, `src/projects.js`, `src/extensions.txt` | Projects, comparisons and the extension challenges of tutorials |
 | `src/tests.js`, `src/tests.css` | The Tests page: setup, questions, results and their styles |
 | `src/chessboard.js` | The rules and the board used by the chess lessons and the tests |
 | **Tools** | |
 | `src/build.py`, `src/edition.py` | The parser, page generation, cross-links, dates and directories |
-| `src/check.py`, `src/verify.cjs` | The checks |
+| `src/check.py`, `src/verify.cjs`, `src/fieldwork.cjs` | The checks |
+| `src/quality.py`, `src/quality-debt.txt`, `src/assess.py` | The quality bar, [the repair list](#the-repair-list) and the question descriptions |
+| `src/test_quality.py`, `src/test_citations.py` | Tests of the status rules and the citations |
+| `src/paper_proofs.py` | The check of the Lean companions of the papers |
 | `src/new_lesson.py`, `src/add_lesson.py`, `src/test_new_lesson.py` | Starting a page, adding a file from the lesson generator, and the test of the scaffold |
 | `src/stamp.py`, `src/revisions.json` | The time of the last update, and the text fingerprint of each page at that time |
 | `src/offline.py`, `src/offline.js` | The unfinished packer described under [The optional single file](#the-optional-single-file) |
 | **Listings shown in lessons** | |
 | `src/network.py`, `src/model_file.py`, `src/zeta.py` | Neural exercises and precomputed tuning scores. The builder inserts the first two into the lesson. |
+| `src/accounts.py` | A small web server, shown in full in the lesson that uses the line `__ACCOUNTS__` |
 | `src/fluid.js`, `src/fluid-page.js` | The simulator in Meteorology and Fluid Dynamics II. Lines `// == name ==` divide it into parts. A line `__FLUID name__` in flows.txt shows one part on the page, and `__FLUID__` in flows.js is replaced by all of fluid.js, so the listings and the running program cannot differ. |
 | `src/pebble/` | Source of the small operating system in The Operating System. A line `__FILE name__` in an article is replaced by the escaped file when the page is written. This happens after words are counted, so listings do not add to the reading time. |
 | `src/series/`, `src/series.py` | Plans for a series of lessons, drafts, and the program that checks them |
 | **Guides** | |
-| `src/DESIGN.md`, `src/STYLE.md` | This document and the style guide. Readers can download both from Contributing. |
+| `docs/INTRODUCTION.md`, `docs/DESIGN.md`, `docs/STYLE.md` | The introduction, this document and the style guide. Readers can download the last two from Contributing. |
+| `README.md`, `VERSION.txt`, `LICENSE` | What the project is, which version this is and its terms |
 
 ### Plan a series of lessons
 
@@ -1396,17 +1406,17 @@ Write drafts in a copy of the project and add them with `--from`, as in `python3
 | `check` | Compares a draft or a finished lesson with the plan and names every gap |
 | `add` | Rehearses the whole step in a temporary copy. Then it moves the draft into the site with its catalog entry, questions, test and place on a map, stamps it, builds and checks. It refuses a draft with a gap and waits while another author is adding. |
 
-The tutorial Become a Lawyer in California opens the series. A line `__SERIES californiabar__` in its article becomes the list of lessons, and a planned lesson turns into a link when the catalog has it. `check.py` compares every finished lesson with the plan and lists what is missing. The first two lessons share the branch of the opening page. With the third, `add` gives the series a map of its own.
+The tutorial Become a Lawyer in California opens the series. A line `__SERIES californiabar__` in its article becomes the list of lessons, and a planned lesson turns into a link when the catalog has it. `check.py` compares every finished lesson with the plan and lists what is missing. All thirty lessons in the plan are now written. `add` kept the first two on the branch of the opening page and gave the series a map of its own with the third.
 
 **What every lesson of this series needs**
 
-1. **One section for each topic,** with the id from the plan. You may add sections. If you change a topic, change the plan first and say why in `README.md`.
+1. **One section for each topic,** with the id from the plan. You may add sections. If you change a topic, change the plan first and say why in your handover note.
 2. **The law itself as the source.** Cite the section of the code, the rule or the decision. A course outline or a commercial study guide can lead you to a rule, but it does not support one.
 3. **The date.** The opening note says “Law checked on” with the day, and that the page is general information and not legal advice.
 4. **The general rule first.** Most of each lesson teaches the law that the Uniform Bar states share: federal law, the common law, the uniform acts and the restatements. Say which one a rule comes from. Put each difference in a box, `<div class="callout"><strong>In California</strong><p>…</p></div>`, and give both answers to the same facts if they differ. `series.py check` asks for at least one box.
 5. **A way to argue.** Work one fact pattern from the issue to the conclusion, with the better argument for each side.
 6. **Questions of our own.** Write at least as many as the plan asks for, two or more for each topic and one with a written answer. Never copy or closely imitate a question from an exam or a course, because those belong to their publishers.
-7. **A review by a lawyer** licensed in California before a page claims to be reviewed. Until then, `README.md` lists the lesson as unreviewed.
+7. **A review by a lawyer** licensed in California before a page claims to be reviewed. Until then, the page stays a Preprint.
 
 Never write that the series qualifies a reader to practice, replaces law school or predicts a score.
 
