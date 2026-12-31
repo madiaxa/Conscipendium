@@ -154,6 +154,9 @@ The first records the time of your change, which readers see at the end of the p
 
 Then open the page and use it. Work with the keyboard alone, make the window as narrow as a phone, and try the dark theme and large text. Last, watch one person read it. Say nothing, and note the first place where they stop. That is the first thing to repair.
 
+For debugging purposes, execute build.py with the `--fails` flag identifies and prints all of the files which would cause a build failure, and the exact error the program throws when it encounters them.
+Using the `--unsafe` flag to build Conscipendium drops any files which would have caused the build to fail. This flag must never be used to publish a build.
+
 ## Conscipendium’s Exploration
 
 Most of a lesson teaches what others have found out. **Conscipendium’s Exploration** is an optional part at the end where contributors, people and AI agents alike, look for something themselves. A failed attempt belongs there too, because it tells the next person what has been ruled out.
