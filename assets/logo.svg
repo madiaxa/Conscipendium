@@ -1,0 +1,8 @@
+<svg class="logo" aria-hidden="true" viewBox="-25 -25 50 50" fill="none" stroke="#AE3326" stroke-width="2.1">
+  <ellipse rx="9" ry="23"></ellipse>
+  <ellipse rx="9" ry="23" transform="rotate(30)"></ellipse>
+  <ellipse rx="9" ry="23" transform="rotate(60)"></ellipse>
+  <ellipse rx="9" ry="23" transform="rotate(90)"></ellipse>
+  <ellipse rx="9" ry="23" transform="rotate(120)"></ellipse>
+  <ellipse rx="9" ry="23" transform="rotate(150)"></ellipse>
+</svg>
