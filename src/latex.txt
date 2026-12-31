@@ -1,0 +1,286 @@
+<p class="lead">Suppose you must write a proof containing a fraction, an integral, a matrix, a piecewise function and a reference to its own equation. Instead of drawing these elements by hand, describe their mathematical structure in a text file and let LaTeX set the type. The same source can be corrected, versioned, compiled again and shared.</p>
+<p class="note">You need basic mathematical notation and the ability to create a plain-text file. No prior programming is assumed. Examples target current LaTeX2e with the commonly available AMS packages, using pdfLaTeX unless otherwise marked. Complete files are separated from snippets. The local TeX engine is not available in this development environment, so execution of the examples is pending; expected appearance is explained rather than represented as an actual compiler run.</p>
+# workflow|From source to a document|I · Getting started
+TeX is a typesetting system designed to transform instructions and text into laid-out pages. LaTeX is a collection of document-level conventions and macros built on TeX. The distinction resembles a language and a high-level library: the engine performs operations, while LaTeX supplies meaningful commands for sections, equations, citations and other structures. An engine such as pdfTeX, XeTeX or LuaTeX can run an appropriate LaTeX format; the corresponding commands often used are pdflatex, xelatex and lualatex. A distribution such as TeX Live or MiKTeX installs engines, formats, fonts and packages. A text editor creates the source, and a PDF viewer displays the output. These are separate pieces.[^latex][^lshort]
+Choose a distribution and an editor appropriate for your system. Consult the official distribution documentation for installation; it changes independently of this lesson. Work in a folder with no unrelated files and create a plain-text file called first.tex, encoded in UTF-8. A plain text file is not a word-processing document given a new extension. It should contain just characters, with no rich text or hidden formatting. Use a terminal opened in that folder, or an editor configured to compile the current main file. Do not enable shell escape for unfamiliar source files; treat code-like documents as untrusted input.
+<svg class="plot" viewBox="0 0 620 150" role="img" aria-label="A TeX source file and installed packages are input to a LaTeX engine. The engine produces a PDF, error log and auxiliary files."><rect x="20" y="42" width="150" height="68" rx="8" fill="var(--soft)" stroke="currentColor"/><rect x="235" y="42" width="150" height="68" rx="8" fill="var(--soft)" stroke="currentColor"/><rect x="450" y="42" width="150" height="68" rx="8" fill="var(--soft)" stroke="currentColor"/><path d="M170 76H235M385 76H450" stroke="var(--red)" stroke-width="3"/><text x="95" y="67" text-anchor="middle" fill="currentColor">first.tex</text><text x="95" y="90" text-anchor="middle" fill="currentColor">+ packages</text><text x="310" y="67" text-anchor="middle" fill="currentColor">LaTeX engine</text><text x="310" y="90" text-anchor="middle" fill="currentColor">compile</text><text x="525" y="67" text-anchor="middle" fill="currentColor">PDF</text><text x="525" y="90" text-anchor="middle" fill="currentColor">+ log + aux</text></svg>
+The loop is edit, compile, inspect, and revise. The log reports some problems that are not visually obvious, such as unresolved references, missing glyphs or overfull lines. A PDF can exist even when the latest compilation failed: check log status and output modification time. For projects with cross-references run a second pass as needed, or use latexmk to determine repeated passes automatically.
+? If the PDF looks old after a failed compilation, should you continue editing it directly?|No. Inspect the log, correct the source, recompile, and confirm the output belongs to the current file.
+# document|An entire minimal document
+The document class declares the general structure.[^refmanual] The preamble is the part before the document begins, where you load packages and define settings and macros. The document environment encloses the material to be typeset. A command usually starts with a backslash; many commands take mandatory arguments in braces and optional arguments in square brackets. An environment is a named construct that starts with begin and ends with a matching end.
+The following is a complete file. Copy it into first.tex, not into an already-open math environment.
+```file|Complete file: first.tex
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\title{My first mathematical document}
+\author{Student}
+\date{}
+\begin{document}
+\maketitle
+\section{An example}
+The Pythagorean theorem says that in a right triangle,
+\[
+a^2+b^2=c^2.
+\]
+Here $c$ denotes the length of the hypotenuse.
+\end{document}
+```
+```sh|Compile from the folder containing first.tex
+pdflatex -halt-on-error -interaction=nonstopmode first.tex
+```
+Expected result: a PDF with a title, author, numbered section, line of prose, centered equation and a final sentence. The date is suppressed by the empty date argument. The amsmath and amssymb packages provide useful mathematical structures and symbols; this simple formula also works without them. The class option 11pt asks for an eleven-point base size, with other type sizes determined by the class.
+LaTeX normally treats one or more spaces within a paragraph and a single newline as a word space, rather than faithful positioning. A blank line separates paragraphs. Use section commands for section headings; do not insert multiple spaces or repeatedly press Enter to approximate a visual layout. The class handles fonts, margins and heading styles consistently. A percent character begins a comment through the rest of a source line; use escaped percent in printed text.
+? What happens if you put a second documentclass after begin document?|That command belongs in the preamble. Keep exactly one class declaration, then packages and definitions, then the document body.
+# mathmode|Inline and displayed mathematics|II · Mathematical structure
+Ordinary text mode prints words and sentences. Math mode chooses typography for variables, operators, relations, scripts and spacing. Inline mathematics fits inside a sentence. Use backslash-parenthesis delimiters or one pair of dollars. Display mathematics occupies its own line; use backslash-square-bracket delimiters for an unnumbered display. With amsmath, equation numbers are produced by the equation environment, and multiple aligned lines can use align. Prefer explicit LaTeX display delimiters to plain TeX's double dollar notation because they integrate with LaTeX and amsmath behavior.[^amsmath][^refmanual]
+```latex|Fragment inside a document
+The map \(f(x)=x^2\) is defined on the real numbers.
+We have
+\[
+f(3)=9.
+\]
+```
+Use inline notation for small symbols and short formulas; use displays for important results, tall fractions, matrices, and multi-step derivations. If an inline fraction disrupts line spacing, consider rewriting it with a slash or moving it to a display. Mathematics is part of the sentence: punctuation after a displayed equation is still needed when the surrounding sentence requires it. Do not make every symbol an isolated display; the reader should understand the sentence and the reasoning without continually breaking eye movement.
+Math mode is not a calculator. Writing a formula does not establish that it is true. LaTeX will typeset x+1=x for arbitrary x without complaint. The compiler catches syntax errors, not logical falsehoods. Similarly, italic letters placed next to each other often represent multiplication; a multi-letter word such as sin needs an operator command, not three italic variables.
+<div class="lab pad"><h3>Choose a mathematical context</h3><p class="guide">Decide which input belongs inline or in a display before switching the control. This preview illustrates structure, not an actual TeX compilation.</p><label for="ltxMode">Typesetting context</label><select id="ltxMode"><option value="inline">Inline math</option><option value="display">Displayed math</option><option value="numbered">Numbered equation</option></select><pre><code id="ltxCode">The area is \(A=\pi r^2\).</code></pre><div id="ltxPreview" class="valueBox" role="status">The area is A = πr².</div></div>
+? Which one should you choose for a long equation you want to reference later?|Use a numbered equation or align environment with a label; an unnumbered display has no independent equation number.
+# groups|Commands, groups and scripts
+A group encloses tokens in braces. It tells a command what belongs to its argument or restricts the scope of a declaration. Superscript and subscript each take one token or a braced group. Thus x^2 raises the 2; x^{10} raises the two digits together. x^10 usually raises only the 1 and leaves 0 at baseline. Similarly, a_{i+1} makes the entire i+1 a subscript. For nested scripts, put groups around their arguments, so x^{n^2} means an exponent n squared rather than an unintended separate superscript.
+```latex|Fragment: grouping
+\[
+  x_i^2,\qquad x_{i+1}^{10},\qquad
+  a^{b^c},\qquad e^{-t/\tau}.
+\]
+```
+Greek letters have named commands such as alpha, beta, theta, lambda and pi. Some uppercase Greek letters have distinct commands (Gamma, Delta, Theta, Lambda); others resemble Latin letters and are usually written as Latin letters when appropriate. Variants such as varepsilon and varphi select different glyph forms. Be consistent across a document; using two distinct glyphs for the same variable can confuse a reader.
+Symbols include plus/minus, times, cdot, leq, geq, neq, approx, in, notin, subseteq, cup and cap. For a vector an arrow command or bold symbol can distinguish it from a scalar. Make the notation semantic: if the bold letter is a vector, define this convention explicitly, rather than assuming all authors use identical style.
+<div class="lab pad"><h3>Build a script group</h3><label for="ltxExponent">Exponent tokens</label><select id="ltxExponent"><option value="10">10</option><option value="n+1">n+1</option><option value="-t">−t</option></select><label><input type="checkbox" id="ltxBraces" checked> Group all exponent tokens with braces</label><pre><code id="ltxGroupCode">x^{10}</code></pre><div class="valueBox" role="status" id="ltxGroupRead">x<sup>10</sup> — both digits are superscripted.</div></div>
+? What is the difference between a_{ij} and a_i j?|The first names a component indexed by both i and j; the second has only i as a subscript, followed by a separate j.
+# fractions|Fractions, roots and delimiters
+Write frac with two groups, numerator first and denominator second. An expression with multiplication in the numerator belongs entirely inside its first argument. Nested fractions remain valid, but deep nesting can make reading difficult; simplify algebra or choose another representation rather than arbitrarily enlarging every term. The commands dfrac and tfrac from amsmath force display or text fraction style when needed. Normally frac adapts to the current style. Square roots take a grouped radicand; a root of degree n uses an optional index before that radicand.
+```latex|Fragment: elementary expressions
+\[
+\frac{-b\pm\sqrt{b^2-4ac}}{2a},
+\qquad
+\sqrt[3]{x+1},
+\qquad
+\left(\frac{u+v}{w}\right)^2.
+\]
+```
+The first expression is the quadratic formula, under the assumption a is nonzero. For real-valued roots the discriminant must be nonnegative. These constraints belong in surrounding text, not hidden in font styling. A slash is often more readable in a short inline expression. An ordinary pair of parentheses does not grow automatically; left and right delimiters grow together to fit their contents. If there is no printed partner, use a period as an invisible paired delimiter. Commands bigl and bigr, Bigl and Bigr and their variants provide controlled sizes when automatic delimiters are larger than needed.
+Curly braces used for grouping are not printed. For sets, use escaped braces. For example, braces around x in frac define an argument; backslash-braces produce visible braces. Double bars may denote a norm; amsmath's lVert and rVert make the role of delimiters explicit. A vertical bar can instead mean divisibility or conditional probability; use mid for a relation, not just an arbitrary pipe with manual spaces.
+? How would you typeset the square root of x plus one, with both terms inside the root?|Use \sqrt{x+1}. Without grouping, only the x might be inside the radical.
+# operators|Functions, calculus and limits
+Named mathematical functions such as sine, cosine, logarithm and limit should appear upright with operator spacing. Use sin, cos, log, exp, lim, max and similar named commands. Writing the letters s, i, n in math mode usually forms a product of variables, not a recognized operator. The command operatorname handles a one-off named operator; DeclareMathOperator makes a reusable semantic command. Spaces between ordinary math tokens in source usually do not create extra printed space. The typesetter chooses spacing based on math atom classes: binary operations, relations, opening delimiters and so on.
+```latex|Fragment: calculus and probability
+\[
+\lim_{h\to0}\frac{f(x+h)-f(x)}{h},
+\qquad
+\int_0^1 x^2\,\mathrm{d}x=\frac13.
+\]
+\[
+\sum_{k=1}^{n} k=\frac{n(n+1)}{2},
+\qquad
+\Pr(A\mid B)=\frac{\Pr(A\cap B)}{\Pr(B)}.
+\]
+```
+The integral uses a thin space before an upright differential d, a common convention, though author style may vary. The probability identity assumes positive probability of B. Limits appear below or beside operators depending on context and operator rules. Integrals often use side limits even in displays. Sums and products ordinarily have display limits above and below in display style. Avoid forcing a limits layout unless the meaning and page layout warrant it.
+For derivatives one can use f' for a prime, frac for df/dx, and partial symbols for partial derivatives. Combine functions and subscripts naturally: partial derivative of f with respect to x means other independent variables are fixed at the relevant point; define that mathematical context in prose. For vectors and sets, mathbf, mathbb (from amssymb) and mathcal have different conventions; use them to encode meaning rather than decoration.
+? How should a new named function rank be typeset in one occurrence?|Use \operatorname{rank}(A). This produces appropriate operator typography and spacing.
+# spacing|The role of math spacing
+TeX builds mathematical lists, with each symbol classified according to its role. That is why a plus between two terms has binary-operation spacing while a unary minus at the start of an expression has different spacing. Write the mathematical structure directly. Do not scatter ordinary spaces around tokens expecting them to position the equation. Use text inside math mode for short phrases such as “for” or “otherwise.” The amsmath text command changes to text typography and scales appropriately in scripts.
+```latex|Fragment: text inside math
+\[
+f(x)=0 \quad \text{for all } x\in\mathbb{R}.
+\]
+\[
+\int_a^b f(x)\,\mathrm{d}x.
+\]
+```
+A thin math space is backslash-comma. A quad provides a wider gap. These are useful to separate distinct expressions or a differential, not to imitate an alignment grid with invisible space. Use align or a matrix environment for structured alignment. An incorrect use of text mode can remove semantic math typography from variables.
+Use one convention for units, for example upright symbols and an intervening thin or nonbreaking space. The siunitx package provides structured number and unit formatting. A package can handle locale conventions, number precision and consistent notation, but the numeric value and unit remain the author's responsibility.[^siunitx]
+? If two formulas must share the same equals-sign column across several lines, why not insert repeated quads?|Because manual spacing depends on glyph widths and breaks under revisions; use alignment marks.
+# aligned|Aligning multi-step derivations|III · Documents with structure
+The equation environment numbers a single display. The align environment aligns multiple rows, commonly at relation signs, and can number each row. Use an ampersand before the alignment point and two backslashes at the end of a row. The starred version suppresses numbering for all rows. The notag command suppresses an individual row in a numbered alignment. Do not place align inside dollar signs or another display environment, because align already starts its own math display.
+```file|Complete file: derivation.tex
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+For a real number $x$, expansion gives
+\begin{align}
+(x+2)^2 &= (x+2)(x+2) \\
+        &= x^2+2x+2x+4 \notag\\
+        &= x^2+4x+4. \label{eq:expanded}
+\end{align}
+Equation~\eqref{eq:expanded} collects like terms.
+\end{document}
+```
+The equation label applies to its numbered row. Recompile until the reference resolves. The reference command eqref adds parentheses; the ordinary ref command usually prints just the number. The tilde represents a nonbreaking space so Equation and its number stay together. A label is a stable key, not a visible number. Choose names that distinguish equations, figures and sections, and avoid duplicates.
+The aligned environment fits inside an enclosing math display or equation. It is helpful when multiple lines collectively form one numbered result. The split environment is another nested amsmath tool useful for breaking a single equation. Gather produces separately centered lines rather than aligning at a shared column. Multline breaks one lengthy equation with different placement of first and last lines. Choose based on the intended mathematical reading order, not which environment can be coerced into the desired appearance.
+? Why might a label using eqref show two question marks after one run?|Cross-reference data is usually read from an auxiliary file written by a prior run, so another successful compilation may be necessary. Check the key and log if it persists.
+# matrices|Matrices, arrays and cases
+Mathematical arrays have rows and columns. Use ampersands between columns and double backslashes between rows. The amsmath matrix environment produces a matrix with no delimiters; pmatrix uses parentheses, bmatrix brackets, Bmatrix braces, vmatrix single bars, and Vmatrix double bars. Do not substitute a one-dimensional list with arbitrary spacings; the row and column structure is information.
+```file|Complete file: structures.tex
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\[
+A=\begin{pmatrix}1&2\\3&4\end{pmatrix},\qquad
+\det A=1\cdot4-2\cdot3=-2.
+\]
+\[
+f(x)=\begin{cases}
+-x, & x<0,\\
+ x, & x\geq 0.
+\end{cases}
+\]
+The vectors of the standard basis of $\mathbb R^2$ are
+$\begin{pmatrix}1\\0\end{pmatrix}$ and
+$\begin{pmatrix}0\\1\end{pmatrix}$.
+\end{document}
+```
+A piecewise function has a left brace and usually a formula column and condition column. Here the cases partition real numbers without overlap: negative x uses −x, all remaining x uses x. The conditions must be mathematically complete. If you write text descriptions, put them inside text commands. An array environment takes a column specification, such as cc for two centered columns; it is useful for custom mathematical layouts. Tabular is primarily for text-mode tables, and math within its cells requires math delimiters.
+The example has a determinant of −2 because 1×4−2×3=−2. A determinant is a number for a square matrix, not simply a matrix between different brackets. If you use vertical bars for determinant notation, define that role. A column vector with 2 entries is different from a row vector with 2 entries in linear algebra applications; the source makes the distinction visible.
+? How could you insert a third row into a pmatrix?|Put a double-backslash row separator after the previous row, then enter the new cells separated by ampersands. Ensure all rows have the intended columns.
+# theorem|Definitions, theorems and proofs
+A mathematical exposition uses structure in addition to equations. The amsthm package provides theorem environments, theorem styles and proofs.[^amsthm] Define a theorem environment in the preamble using newtheorem. Use numbered environments to make cross-references stable. Definition and remark styles can distinguish ordinary body text from emphasized theorem statements. Do not use a theorem style to indicate stronger evidence than the argument establishes.
+```file|Complete file: proof.tex
+\documentclass{article}
+\usepackage{amsmath,amsthm}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\begin{document}
+\begin{definition}
+An integer is even if it equals $2k$ for some integer $k$.
+\end{definition}
+\begin{theorem}\label{thm:even}
+The sum of two even integers is even.
+\end{theorem}
+\begin{proof}
+Let $a=2m$ and $b=2n$, where $m,n$ are integers.
+Then
+\[
+a+b=2m+2n=2(m+n).\qedhere
+\]
+\end{proof}
+Because integers are closed under addition, $m+n$ is an integer,
+as required in Theorem~\ref{thm:even}.
+\end{document}
+```
+A better mathematical arrangement is to put the closure sentence before the proof ends; for this example, move the final sentence into the proof just before its last display, and keep the explanatory cross-reference outside. This exercise illustrates that a typeset proof can still have a pedagogical defect. The qedhere command places the end-of-proof symbol next to the displayed equation; if prose follows that equation within the proof, put the symbol at the end instead. No compiler validates the argument.
+Choose the statement before the proof. State assumptions and avoid introducing unbound variables mid-proof. A reader should know which symbols are fixed, which are arbitrary and what must be demonstrated. Label only environments that carry a number. A lemma, proposition and theorem can share a counter if desired, and a numbered definition can share it as demonstrated.
+? What does a numbered theorem environment prove about the correctness of your statement?|Nothing. It sets formatting and numbering; a valid mathematical argument must establish the statement.
+# references|Numbered references and bibliographies
+A document evolves; the third equation may later become the seventh. Hard-coded numbers fail after insertions. Use label and ref, or eqref for equation references. A label attached to a section belongs after its section command; a label for a figure or table placed after the caption captures the intended counter. Make labels unique and keep them stable under editing. For a document with many cross-references, hyperref makes them navigable in the resulting PDF. Load it according to package compatibility instructions rather than blindly copying arbitrary ordering.
+```file|Complete file: references.tex
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\begin{document}
+\section{A model}\label{sec:model}
+\begin{equation}\label{eq:linear}
+y=mx+b.
+\end{equation}
+In Section~\ref{sec:model}, Equation~\eqref{eq:linear}
+defines the linear model.
+\end{document}
+```
+Bibliographies use a different key system. One simple approach is thebibliography environment and bibitem, with cite in the prose. For larger projects BibTeX or biblatex with a backend such as Biber reads a separate bibliographic database. Compiler passes and backend configuration matter: running only pdflatex may not resolve a bibliography. Keep bibliographic metadata correct, cite the source of the particular claim and distinguish citations from cross-references to your own equations.[^hyperref][^biblatex]
+? Why should you avoid label keys such as eq:7?|They encode a number that changes. Descriptive keys such as eq:energy remain meaningful as material moves.
+# figures|Tables and figures that teach
+A table can organize calculated values or measurements. Use a heading row with quantity names and units, keep numeric columns aligned and write a caption explaining conditions. A table is not necessarily a float: tabular creates the cell grid, while table provides a floating, captioned structure. Floats may move to improve page layout. A figure similarly provides a floating container; includegraphics from graphicx inserts a picture that exists as a separate file. The actual file path and format must work with your chosen engine. Do not copy a protected diagram into a document without permission.
+```file|Complete file: table.tex
+\documentclass{article}
+\usepackage{booktabs}
+\begin{document}
+\begin{table}[ht]
+\centering
+\caption{Squares of selected integers.}\label{tab:squares}
+\begin{tabular}{rr}
+\toprule
+$x$ & $x^2$\\
+\midrule
+1 & 1\\
+2 & 4\\
+3 & 9\\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:squares} lists three exact calculations.
+\end{document}
+```
+The booktabs rules separate headings and rows without a heavy grid.[^booktabs] A caption explains the table, not just its appearance. If a graph makes a relationship clearer than a table, include both a graph and the key data or a useful textual equivalent. The graphicx package supports options such as width relative to linewidth; using arbitrary fixed widths can cause overflow in narrower layouts.[^graphicx]
+<svg class="plot" viewBox="0 0 620 170" role="img" aria-label="Conceptual result of the table example: caption over two aligned columns with row entries 1 1, 2 4, 3 9."><rect x="145" y="15" width="330" height="140" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="310" y="37" text-anchor="middle" fill="currentColor" font-size="13">Table 1: Squares of selected integers.</text><path d="M235 53H385M235 76H385M235 147H385" stroke="currentColor"/><g fill="currentColor" text-anchor="end" font-family="serif"><text x="280" y="70">x</text><text x="365" y="70">x²</text><text x="280" y="92">1</text><text x="365" y="92">1</text><text x="280" y="112">2</text><text x="365" y="112">4</text><text x="280" y="132">3</text><text x="365" y="132">9</text></g></svg>
+? What if you want to compile a complete example containing includegraphics but don't have the image file?|Supply an authorized image at the specified path and format, or use an original diagram independent of external files. Otherwise compilation will fail.
+# macros|Reusable notation and semantic commands
+A macro is a command expanding to other tokens. Define notation once when repetition makes an expression easier to maintain. The newcommand command takes the command name in braces, optional number of arguments and replacement text. Argument references use #1, #2 and so on. Choose a new descriptive command name that does not conflict with existing definitions. For instance, a command for the norm of a vector may wrap its argument in paired norm delimiters.
+```file|Complete file: notation.tex
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\rank}{rank}
+\begin{document}
+For $v\in\R^2$ with coordinates $(3,4)$,
+\[
+\norm{v}=\sqrt{3^2+4^2}=5.
+\]
+The identity matrix $I$ of size two satisfies $\rank(I)=2$.
+\end{document}
+```
+The braces around the argument of norm give it one group. For a large fraction inside the norm, a fixed-size delimiter may be too small. You could create a separate command using left and right, or use mathtools' paired delimiters if that matches your project.[^mathtools] A single macro for all norms allows changing the convention in one place. But a macro that merely saves one letter while making the source opaque is not worthwhile. Prefer clear semantic names and use packages' established commands when available.
+Macros can take optional arguments and have local scope when defined in groups; the full expansion language is powerful and more complicated than this lesson. A common beginner error is using renewcommand to overwrite an existing semantic command without understanding what other packages expect. If a declaration fails because a name already exists, choose another name rather than destroying the original behavior.
+? If norm is defined with one parameter and you write \norm{x+y}, what lies between its delimiters?|The entire group x+y, not just the first token.
+# engines|Choosing engines and packages|IV · Verification
+pdfLaTeX is a common robust choice for projects that use traditional LaTeX font and encoding conventions. XeLaTeX and LuaLaTeX support Unicode-oriented font workflows, frequently through fontspec. The unicode-math package provides Unicode/OpenType mathematical fonts for XeLaTeX and LuaLaTeX, not pdfLaTeX.[^unicode] Font availability and package compatibility differ; the same source with an engine-specific preamble may not compile under another command. For mathematical notation in this lesson, named commands avoid relying on unsupported Unicode mathematics in pdfLaTeX. UTF-8 source encoding does not mean every Unicode character has an available typeset glyph.
+A package is an additional collection of commands or functionality. Use usepackage in the preamble and load only the packages you need. If a compiler reports a missing style file, install the appropriate package using your distribution's package manager, rather than trusting an arbitrary download. The CTAN catalogue explains packages and links to documentation.[^ctan] Documentation for your installed version matters if commands change.
+The Latexmk tool automates compilation passes and detects some dependencies.[^latexmk] In a standard PDF workflow try latexmk -pdf first.tex, after confirming the selected engine and configuration. If bibliography uses Biber, ensure it is installed. Maintain a main filename and record the engine and distribution in a README. A collaborator should be able to compile with the same commands and necessary assets. Never assume an online editor's installed packages match a local minimal distribution.
+? If a file loads unicode-math and you run pdfLaTeX, what should you do after the resulting incompatibility?|Use XeLaTeX or LuaLaTeX with appropriate fonts, or change the preamble and notation to a pdfLaTeX-compatible workflow.
+# diagnostics|Reading errors and recovering
+Begin with the first meaningful error in the log. Later messages may be consequences of that first damage. “Undefined control sequence” means the engine did not recognize a command, which might be a misspelling, a missing package or a command not available in this context. “Missing $ inserted” often means a math-only command or character such as an unescaped underscore entered text mode. A missing or extra brace may cause the engine to read much farther than expected. Check the preceding lines and paired begin/end statements.
+A warning is not necessarily fatal. Overfull boxes indicate material extends past its allocated width; inspect the output and break a long expression semantically, use appropriate alignment, or revise text. Underfull boxes indicate loose spacing under certain circumstances; inspect whether it actually harms reading. Undefined references may resolve on another pass, but if they persist check for typos, duplicate labels or absent bibliography data. Missing glyphs may mean an apparently successful PDF has lost symbols. Do not ignore such warnings in a teaching document.
+```latex|Intentionally broken fragment — diagnose, do not paste unchanged
+\[
+  \frac{x+1}{x-1
+\]
+```
+The denominator group is missing its closing brace. Restore the closing brace before the display ends. A minimal working example reduces a problem to the shortest complete source that still shows it. Remove unrelated packages and content one at a time in a copy of your file. If the error vanishes after removing one package, inspect compatibility and loading order. Preserve the original source rather than deleting half a document while guessing.
+? You correct an undefined command but now the reference prints question marks. Are these necessarily the same problem?|No. Compile again, check the label and auxiliary files; the earlier failure may have prevented reference information being written.
+# compile|A reproducible compilation check
+A complete example needs more than correctly balanced delimiters. It must include a class, package declarations, a single document environment and all externally referenced files. A reproducible check uses a fresh output directory or clean copy, records the engine version and runs the engine with failure on errors. For a typical TeX distribution execute pdflatex --version, compile each complete file using the command above, then run again until references settle. Inspect the PDF and log for missing glyphs, unresolved references and overfull material. Record both pass status and visual review; they measure different things.
+These listings are original examples authored for this lesson. They are currently intended for pdfLaTeX with standard AMS, hyperref and booktabs packages; compilation and visual checking have not been performed here because no TeX engine was found. This is a pending quality gate, not an assertion of compiler success. The browser widgets are illustrative structural previews rather than TeX renderers. They do not expose a shell or evaluate reader-supplied TeX. Use a local trusted installation to exercise the complete listings.
+Prepare a project folder with first.tex, derivation.tex, structures.tex, proof.tex, references.tex, table.tex and notation.tex, copied from the blocks. Run each separately so that auxiliary files cannot accidentally cross-contaminate unrelated examples. Confirm expected page elements against the descriptive paragraphs. When you deliberately repair the broken example, put the snippet inside a new minimal document and compile only that repaired file, not the deliberately broken source within the lesson.
+? A compile command reports success, but a label remains undefined. Has the reproducibility check passed?|Not yet. Resolve or explain the warning and verify the correct number and navigable reference in the output.
+# accessibility|Accessible mathematical communication
+A clean-looking formula is not sufficient for all readers. Mathematical symbols may be read aloud ambiguously, copied incorrectly or lack useful semantic structure in a PDF. Do not infer accessibility from the fact that text can be selected. Use meaningful headings, consistent conventions and prose descriptions, and define symbols distinctly. In addition to the source and PDF, consider an accessible HTML or other representation with semantic mathematics and descriptions. Test with assistive software and actual zoom/reflow or reading order behavior rather than assuming a tag means success.
+For example, instead of displaying only x<sup>2</sup> + y<sup>2</sup> = r<sup>2</sup>, say that the sum of the squared horizontal and vertical coordinates equals the squared radius, for a circle centered at the origin. This conveys relationships, not just a transcription of glyphs. In a proof, say what transformation is applied between rows. In a graph, describe axes, units, the main relation and a relevant numerical value. Do not require distinguishing a red and green line alone. For a matrix, name its dimensions and the meaning of rows and columns.
+LaTeX's tagged-PDF capabilities are evolving and package support varies. Consult current LaTeX Project documentation and test the actual output; a particular preamble is not proof of compliance. A source file can still be inaccessible if it uses cryptic macros or provides no explanation. For teaching, an accessible alternative and a clean source are often valuable together.[^latex]
+? Why might copying a matrix from a PDF yield a confusing sequence of numbers?|Visual positions may not translate to a meaningful row-column reading order. Provide semantic source or a textual table alongside the output.
+# mistakes|Meaning before visual appearance
+A typesetting language permits several inputs that produce superficially similar appearance with different structure. For instance, a vertical bar drawn beside a large fraction may look like a condition but lack appropriate relation spacing. A sequence of superscripts may look acceptable in one font size but be parsed incorrectly. A document that uses spaces as a table will cease to align when terms change width. In every case ask what the element represents, then select the corresponding command or environment.
+Avoid using doubled dollars for displays in LaTeX, manually typing equation numbers, alignment inside an ordinary inline paragraph, using multiple section-like bold lines instead of section commands, and forcing page breaks without reason. A formula belongs in math mode; ordinary words belong in text mode or text within a formula. Literal special characters in prose require appropriate escaping. Percent starts a comment, ampersand divides cells or alignment columns, underscore starts a mathematical subscript, hash introduces a macro parameter, dollar delimits math and braces group tokens. Backslash itself starts commands; use textbackslash for a literal backslash in text.
+Make mathematical meaning explicit: distinguish sin x from s times i times n times x, a_{n+1} from a_n+1, the square of a sum from the sum of squares, and a definition from an asserted theorem. The typesetter cannot supply missing assumptions. Compare a formula with a verbal reading before compiling, then compare the generated result with the intended formula.
+? A student types x^2+1 but intended the square of x+1. What change is needed?|Use (x+1)^2, or size the parentheses if the expression requires it. This is mathematical grouping, not merely formatting.
+# transfer|Write a miniature mathematical paper
+Your task is to explain the formula for the sum of the first n positive integers, prove it for positive integer n, and include a small table of known values. Start from a new complete file. Use an article class, amsmath, amsthm, booktabs and hyperref if appropriate. Give it a title and a section. Define n as a positive integer. State the result in a numbered theorem, label it, and use align or aligned to show the derivation. Refer to an equation by label rather than hard-coded number. Include a table of n=1,2,3,4 with sums 1,3,6,10. Add a sentence explaining the pattern to someone who cannot read the equation visually.
+One proof writes S=1+2+...+n and S=n+(n−1)+...+1. Add the equal-length sequences term by term; each of n pairs gives n+1, so 2S=n(n+1), hence S=n(n+1)/2. Make clear the reversal and pairing do not require n even; there are n terms in each of the two lists. A common alternative induction proof verifies n=1 and adds n+1 to both sides of the hypothesis to get (n+1)(n+2)/2. Either method is acceptable if it supplies all reasoning.
+## Evaluate your work
+Run the complete source from a clean folder and recompile as needed. Confirm the equation labels, table caption, correct values and no missing symbols. Change the theorem numbering by inserting a new theorem before it and ensure references update. Replace n=4 in the table with n=5 and calculate the correct sum before editing. Explain why a negative n or noninteger n changes the domain of this proof instead of presenting the formula as an automatically established identity for every real value.
+? The compiler succeeds but one row says the first four positive integers sum to 11. What failed?|The mathematical and numerical check. LaTeX created the document correctly, but the intended result is 10.
+# sources|Sources and documentation
+These official and package references document the language and selected packages. Follow documentation for the actual installed version where behavior is version-dependent. The compile gate is pending for the new examples.
+~ latex|LaTeX Project, <a href="https://www.latex-project.org/help/documentation/">LaTeX Documentation</a>. Official entry point for document, font, package and evolving accessibility guidance.
+~ lshort|Tobias Oetiker and contributors, <a href="https://ctan.org/pkg/lshort-english">The Not So Short Introduction to LaTeX2e</a>. A broad introduction to source structure, mathematical commands and environments.
+~ refmanual|<a href="https://ctan.org/pkg/latex2e-help-texinfo">Unofficial LaTeX2e reference manual</a>, CTAN catalogue. Detailed lookup of standard LaTeX commands, options and environments.
+~ amsmath|American Mathematical Society and LaTeX Project, <a href="https://www.latex-project.org/help/documentation/amsldoc.pdf">User's Guide for the amsmath Package</a>. Mathematical displays, alignment, operators, matrices and related commands.
+~ amsthm|American Mathematical Society, <a href="https://ctan.org/pkg/amsthm">amsthm package</a>. Theorem, definition and proof environments and numbering conventions.
+~ mathtools|<a href="https://www.ctan.org/pkg/mathtools">mathtools package</a>. Extensions to amsmath including paired delimiters and other display structures.
+~ siunitx|Joseph Wright, <a href="https://ctan.org/pkg/siunitx">siunitx package</a>. Structured typesetting of quantities and units, with configurable numeric conventions.
+~ hyperref|LaTeX Project and contributors, <a href="https://ctan.org/pkg/hyperref">hyperref package</a>. Hyperlinked cross-references, destinations and compatibility considerations for PDF output.
+~ graphicx|LaTeX graphics bundle, <a href="https://ctan.org/pkg/graphicx">graphicx package</a>. Inclusion and sizing of external image files through engine-specific drivers.
+~ booktabs|Simon Fear and contributors, <a href="https://ctan.org/pkg/booktabs">booktabs package</a>. Rules and spacing designed for readable, professional tables.
+~ latexmk|John Collins, <a href="https://ctan.org/pkg/latexmk">latexmk</a>. Dependency-aware compilation and repeated passes for references and bibliography output.
+~ unicode|<a href="https://ctan.org/pkg/unicode-math">unicode-math package</a>. OpenType mathematics for LuaLaTeX and XeLaTeX with Unicode math fonts.
+~ biblatex|<a href="https://ctan.org/pkg/biblatex">biblatex package</a>. Bibliography and citation processing using a configurable backend and style.
+~ ctan|<a href="https://ctan.org/pkg/amsmath">CTAN amsmath catalogue</a>. Package distribution record, links to documentation and other mathematical LaTeX facilities.

@@ -1,0 +1,15 @@
+subject: Electrical engineering studies the analysis, design and validation of systems that use electric charge, electromagnetic fields, power and information.
+kind: lesson
+words: 29600
+foundations: units, electromagnetism-charges, dc, networks
+mechanism: storage, phasors, lines, semiconductors
+worked: nodal, smith, converters
+limits: models, emc, noise, reliability
+evidence: metrology, testing
+applications: machines, grids, communication-limit, embedded
+mistakes: mistakes
+advanced: matching, sparameters, stability, dsp, rfdesign
+transfer: transfer
+compared: MIT 6.002 Circuits and Electronics; MIT 6.003 Signals and Systems; MIT 6.012 Microelectronic Devices and Circuits; MIT 6.334 Power Electronics; Steer Microwave and RF Design
+left out: Detailed jurisdiction-specific installation codes, specialized professional RF compliance designs and graduate semiconductor process engineering require separate courses and supervised practice.
+primary: nist, adc, ti

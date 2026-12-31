@@ -1,0 +1,23 @@
+<p class="lead">At noon on the longest day of the year, the Sun shone straight down a well in Syene. In Alexandria, far to the north, a post cast a shadow at the same moment. How can that shadow show the size of the whole Earth?</p>
+<p class="note">You need angles and division. The angle and the distance are the ones that ancient writers reported. Nobody knows exactly how long a stadion was, so the result in kilometers is an estimate.</p>
+# situation|A librarian with a puzzle
+Eratosthenes directed the library in Alexandria. He had read about the well, and he knew from travelers how far away it was. He wanted the length of a journey that nobody had made.
+# timeline|From the library to the textbook
+@ About 276 BC|Eratosthenes is born in Cyrene, in modern Libya.
+@ About 245 BC|He is called to Alexandria and later directs the library.
+@ About 240 BC|He compares the shadow in Alexandria with the well in Syene.
+@ About 194 BC|He dies in Alexandria. His own account of the measurement is lost.[^eratosthenes]
+@ Centuries later|The writer Cleomedes describes the method, which is how we know it.[^cleomedes]
+# angle|From a shadow to a share of a circle
+Sunlight reaches both cities in nearly parallel rays. The angle of the shadow is therefore the angle between the two cities as seen from the center of the Earth. It was 7.2°. A full turn is 360°, and 360 / 7.2 = 50. The road between the cities is one fiftieth of the way around.[^circumference]
+= 50 × 5,000 stadia = 250,000 stadia
+<div class="lab pad"><h3>Measure the Earth again</h3><p class="guide">Suppose the angle had been measured one degree too small. Would the Earth come out too large or too small? Decide, then move the slider.</p><div id="tornado-may2025Angle"></div><div class="valueBox" id="tornado-may2025Read" role="status"></div></div>
+# doubt|Open questions about the measurement
+The two cities do not lie exactly on one line from north to south, and the distance was probably rounded. A good result may owe something to errors that canceled.
+# lesson|A shadow as a measuring instrument
+The case shows that an angle and one distance are enough to size something too large to walk around. It works because the Sun is so far away that its rays are nearly parallel.
+? Would the method work with a street lamp in place of the Sun?|No. The rays of a nearby lamp spread out, so two posts cast different shadows even on flat ground. The angle would measure the distance to the lamp.
+# sources|Sources and further reading
+~ eratosthenes|Replace this with your own work, primary sources first. <a href="https://en.wikipedia.org/wiki/Eratosthenes">Eratosthenes</a>, for the life and the dates.
+~ circumference|Replace this too. <a href="https://en.wikipedia.org/wiki/Earth%27s_circumference">The circumference of the Earth</a>, for the angle and the distance.
+~ cleomedes|Replace this too. <a href="https://en.wikipedia.org/wiki/Cleomedes">Cleomedes</a>, for the later description.

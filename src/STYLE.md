@@ -99,6 +99,16 @@ Write checkpoints as `? Question|Worked answer`. A menu, hint or expandable sour
 
 A case study of a real event, person, place or product also needs two outside images. [Outside images](#outside-images) says which ones are allowed.
 
+### Additional release criteria
+
+- Define every new mathematical symbol on first use. Distinguish equality from approximation, sufficient from necessary conditions, and exact results from measured or modeled values. State the sign, reference plane, coordinate frame and units where they affect an answer. Check dimensional consistency, boundary cases, numerical examples and alternative methods before merging.
+- For every substantial new concept, give a motivation, a precise statement or model, a carefully worked example and a contrasting failure or changed assumption. Do not confuse familiarity with competence; require explanation, calculation, interpretation and transfer. A learner must be able to reconstruct the central reasoning without following external links.
+- Include answer reasoning, not just a key. For code and mathematical typesetting, identify the engine and dependencies, distinguish complete compilable files from fragments, show expected output and record actual execution. Do not label an unexecuted example tested.
+- Use short meaningful paragraphs, nested headings and meaningful link text. Figures that communicate quantitative information must provide units, scales, legends and a comparable text explanation. Every interactive must be usable through labeled native keyboard controls, have a visible focus indicator, and provide an equivalent worked result without JavaScript.
+- Meet WCAG 2.2 AA: test contrast, focus, target accessibility, 320-pixel reflow, 200% zoom, reduced motion and results announced to assistive technology. Use shape, line style, wording or pattern in addition to color; do not place vital information in a hover-only tooltip.
+- For high-risk subjects, prefer simulated or demonstrably safe exercises, identify hazardous conditions and distinguish conceptual education from professional practice. Use authoritative, current safety references and never suggest an unsafe live procedure.
+- An author's review, automated check or benchmark score alone cannot raise a review label. Keep all incomplete review states explicit and apply the manual approval policy. Use the publication gates in DESIGN.md and report exactly which checks were performed.
+
 ### Evidence of learning
 
 Test each promise in the title and opening. In the working notes, pair it with the section that teaches it, a plausible wrong answer, a task in a different setting and the observation that separates success from a lucky guess. If a promise has no task, add one or narrow the promise. Never discard a hard part merely to make the test easier.
@@ -441,7 +451,7 @@ An outside image is a photograph, map, chart, scan or screenshot that somebody e
 
 | Page | Outside images |
 | --- | --- |
-| Case study of a real event, person, place or product | **Required.** At least one, and preferably two or three, each used as evidence |
+| Case study of a real event, person, place or product | **Required.** At least two, preferably three when distinct evidence is available |
 | Any other case study, such as one about a theorem | Encouraged. A portrait, a first edition or a page of the original paper can help. |
 | Tutorial | Encouraged. Show the finished result, a part that is hard to name and what a mistake looks like. |
 | Lesson | Allowed when the original record teaches something a drawing would miss |
@@ -457,6 +467,8 @@ The requirement covers new case studies and any older one that you revise. An or
 - Never present a generated or altered picture as evidence. Say so in the caption if you cropped, resized or marked an image.
 - Take care with people. Do not show the dead, the injured or a private person in distress, and do not show a child who can be recognized.
 - In a tutorial, a photograph must match the step beside it. If it shows another model or material, say so.
+
+Online public-domain images are expressly allowed, provided that attribution is displayed even when copyright law does not require it. Record the specific source page, creator or agency, date, rights basis (such as a federal work created within official duties or CC0), and any alteration. Do not treat the license of a web page as proof of the rights of every photograph on that page. For NOAA/NWS, distinguish official products from credited third-party photographs, keep data timestamps and legends, and link the agency's reuse policy. Clearly identify modified products as modified; do not imply agency affiliation. If the file cannot be obtained or rights cannot be verified, link to the official source rather than copying it.
 
 ### Rights
 

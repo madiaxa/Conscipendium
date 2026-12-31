@@ -1,0 +1,14 @@
+subject: LaTeX is a document preparation system with commands and environments for reproducible mathematical typesetting.
+kind: lesson
+foundations: workflow, document
+mechanism: mathmode, groups, spacing
+worked: fractions, aligned, matrices, theorem
+limits: engines, diagnostics
+evidence: compile
+applications: figures, references, accessibility
+mistakes: mistakes
+advanced: macros, operators
+transfer: transfer
+compared: The LaTeX Project documentation; AMS amsmath user guide; CTAN LaTeX2e unofficial reference manual
+left out: Package implementation, TeX macro expansion internals, and professional book production are distinct advanced subjects.
+primary: latex, amsmath, ctan

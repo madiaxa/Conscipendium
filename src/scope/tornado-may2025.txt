@@ -1,0 +1,15 @@
+subject: A multi-day episode of severe thunderstorms and tornadoes affected the central and southeastern United States on May 18–21, 2025.
+kind: natural-event
+setting: setting
+mechanism: mechanism
+chronology: chronology
+measurements: measurements
+places: plains, later
+forecast: forecast
+harm: harm
+response: response
+context: context
+open: open
+compared: NWS Dodge City outbreak summary; NWS Wichita Plevna survey; NWS Birmingham May 20–21 survey; NOAA SPC outlook archive; Wikipedia event outline
+left out: A nationwide track-by-track reconciliation and household-level recovery outcomes require a frozen NOAA event export and local recovery records.
+primary: ddc, ict, oax, pah, bmx, huntsville

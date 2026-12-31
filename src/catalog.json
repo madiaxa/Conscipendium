@@ -7383,6 +7383,42 @@
         "harmonic",
         "categories"
       ]
+    },
+    {
+      "id": "latex",
+      "reviewStatus": "preprint",
+      "key": "latex",
+      "url": "latex.html",
+      "name": "Introduction to LaTeX",
+      "topic": "Worked example",
+      "description": "Predict the shadow of a post and test the result with a slider.",
+      "cats": [
+        "mathematics"
+      ],
+      "aliases": "shadow sunlight angle",
+      "related": [
+        "contribute"
+      ],
+      "created": "2026-12-31",
+      "updated": "2026-12-31T03:53:10Z"
+    },
+    {
+      "id": "electrical",
+      "reviewStatus": "preprint",
+      "key": "electrical",
+      "url": "electrical.html",
+      "name": "Electrical Engineering",
+      "topic": "Worked example",
+      "description": "Predict the shadow of a post and test the result with a slider.",
+      "cats": [
+        "engineering"
+      ],
+      "aliases": "shadow sunlight angle",
+      "related": [
+        "contribute"
+      ],
+      "created": "2026-12-31",
+      "updated": "2026-12-31T03:53:10Z"
     }
   ],
   "tutorials": [
@@ -9775,6 +9811,43 @@
         ]
       ],
       "firstStamp": "2026-12-30T08:13:49Z"
+    },
+    {
+      "id": "tornado-may2025",
+      "reviewStatus": "preprint",
+      "key": "tornado-may2025",
+      "url": "tornado-may2025.html",
+      "name": "Tornado Outbreak of May 18–21, 2025",
+      "topic": "Worked example",
+      "description": "A librarian measures the size of the Earth with a shadow and a well.",
+      "cats": [
+        "atmosphere"
+      ],
+      "aliases": "Eratosthenes circumference Earth shadow",
+      "related": [],
+      "created": "2026-12-31",
+      "updated": "2026-12-31T03:53:10Z",
+      "question": "How can a shadow in one city show the size of the whole Earth?",
+      "when": "About 240 BC",
+      "where": "Alexandria and Syene, Egypt",
+      "ideas": [
+        [
+          "weather#stability",
+          "Say what the case shows about this section"
+        ],
+        [
+          "flows#storms",
+          "Say what the case shows about this section"
+        ],
+        [
+          "damage#estimate",
+          "Say what the case shows about this section"
+        ],
+        [
+          "forecast#warnings",
+          "Say what the case shows about this section"
+        ]
+      ]
     }
   ],
   "pages": [
@@ -16565,6 +16638,15 @@
             "geometry",
             "ratios"
           ]
+        },
+        {
+          "id": "writing-mathematics",
+          "name": "Writing mathematics",
+          "why": "Turn mathematical reasoning into readable, reproducible documents.",
+          "after": "proofs",
+          "pages": [
+            "latex"
+          ]
         }
       ]
     },
@@ -17705,6 +17787,15 @@
           "after": "advrust",
           "pages": [
             "reed"
+          ]
+        },
+        {
+          "id": "electrical-systems",
+          "name": "Electrical systems",
+          "why": "From electric fields and circuit models to electronics, control, power and radio.",
+          "after": "cpu",
+          "pages": [
+            "electrical"
           ]
         }
       ]
