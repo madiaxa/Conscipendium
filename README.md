@@ -19,21 +19,13 @@ Read INTRODUCTION.md! Alternatively, learn how to contribute in our lesson "Cont
 ## Why the name?
 Conscipendium comes from the Latin prefix "conscire" (meaning "to be aware of" or "to know together") and the word "compendium" (a concise summary).
 
-## OPEN ALPHA | v0.0.8
-Conscipendium is in very early development. Most lessons, tutorials, case studies, and research papers published by Conscipendium have not been fact checked by experts. Conscipendium provides no guarantees (read the license!) and is provided as is.
+## Early Development
+Conscipendium is in very early development (v0.0.8). Most lessons, tutorials, case studies, and research papers published by Conscipendium have not been fact checked by experts. Conscipendium provides no guarantees (read the license!) and is provided as is.
 
-## Review status and quality checks · 30 December 2026
+### Version and Release Nomenclature
+See https://semver.org/ for information about the version system.
 
-Developers select `reviewStatus` in [the catalog](src/catalog.json). All 236 lessons, 40 tutorials and 21 case studies start as **Preprint**. The site stores no reviews and never promotes a page automatically. The [style guide](src/STYLE.md#review-status) defines the three labels and the [design document](src/DESIGN.md#select-a-review-status) explains how to change one.
-
-Build first, then run `python3 -B src/quality.py --strict ID` for a publication check without repair exemptions. Omit the id to check all 297 pages. At migration, 21 passed the automated criteria and 276 had outstanding work. All lessons reached 3,000 teaching words. Twenty-two tutorials and seven case studies fell short. The existing repair list permits development to continue on these Preprints.
-
-The build, site check, 21 Python tests and simulated browser checks passed. A trial import of the horizon example passed. The six computing lessons with stale revision records received updated timestamps. A live browser layout check remains open.
-
-## Algebraic Structures · 30 December 2026
-
-The [combined lesson](dist/algebraic-structures.html) incorporates material from fourteen lessons that remain available separately. Its 236 teaching sections cover five families, with 30 assessment questions. The page lists 99,832 words. The stricter teaching count in `src/quality.py` is 96,516 words.
-
-The build, 15 Python unit tests, simulated browser tests and [finite examples](src/papers/structure_checks.py) passed. The simulated browser checks exercise the combined page, including the two-card operation and the lattice comparison.
-
-The three Explorations give restricted results. The [Lean drafts](src/papers/README.md#algebraic-structures) await type checking with Lean 4.37.1. Human review of the arguments and [source coverage](src/scope/structures.txt) remains pending. The stricter assessment check also finds five skills with fewer than four questions apiece.
+Releases, on the other hand, come in three categories:
+- Midnight: Development builds. May contain errors, inaccuracies, or temporary content. Released for debugging and for test audiences.
+- Twilight: Advanced builds. All content has been independently reviewed and has received an "Approved" label. All important bugs have been ironed out, but the lesson content is not necessarily finalized.
+- Sunrise: Complete releases. All content has been reviewed by test audiences and multiple experts and has received a "Verified" label. These releases will provide a seamless, high-quality experience.
