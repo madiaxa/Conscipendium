@@ -2,6 +2,7 @@
 
 import argparse
 import ast
+import hashlib
 import html
 import json
 import math
@@ -38,6 +39,11 @@ def parse_arguments():
         action="store_true",
         help="list source files that would cause build failures and exit",
     )
+    parser.add_argument(
+        "--clean",
+        action="store_true",
+        help="rebuild every HTML page instead of using the component cache",
+    )
     return parser.parse_args()
 
 
@@ -73,6 +79,8 @@ def drop_output_files(page):
 src = Path(__file__).resolve().parent
 out = src.parent / "dist"
 assets = out / "assets"
+CACHE_DIR = src / "__pycache__"
+CACHE_FILE = CACHE_DIR / "build-html-cache.json"
 
 
 def read(name):
@@ -128,6 +136,70 @@ if arguments.fails:
 out.mkdir(exist_ok=True)
 catalog = json.loads(read("catalog.json"))
 categories = catalog["categories"]
+
+
+def file_digest(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as file:
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def source_fingerprints():
+    pages = {
+        page["id"]: page
+        for kind in ("lessons", "tutorials", "cases", "pages", "glossary")
+        for page in catalog.get(kind, [])
+    }
+    page_ids = set(pages)
+
+    def page_component(path):
+        return (
+            path.parent == src
+            and path.suffix in (".txt", ".js", ".svg")
+            and path.stem in page_ids
+        )
+
+    shared_paths = [
+        path
+        for path in src.rglob("*")
+        if path.is_file()
+        and "__pycache__" not in path.parts
+        and not page_component(path)
+    ]
+    shared = hashlib.sha256()
+    for path in sorted(shared_paths):
+        shared.update(str(path.relative_to(src)).encode("utf8"))
+        shared.update(file_digest(path).encode("ascii"))
+
+    page_paths = {}
+    for page_id, page in pages.items():
+        digest = hashlib.sha256(shared.digest())
+        dependencies = {page_id, *page.get("labScripts", [])}
+        for dependency in sorted(dependencies):
+            for suffix in (".txt", ".js", ".svg"):
+                path = src / (dependency + suffix)
+                if path.is_file():
+                    digest.update(dependency.encode("utf8"))
+                    digest.update(suffix.encode("ascii"))
+                    digest.update(file_digest(path).encode("ascii"))
+        page_paths[page_id] = digest.hexdigest()
+    return shared.hexdigest(), page_paths
+
+
+def load_html_cache():
+    if arguments.clean:
+        return {}
+    try:
+        data = json.loads(CACHE_FILE.read_text(encoding="utf8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+shared_fingerprint, page_fingerprints = source_fingerprints()
+html_cache = load_html_cache()
 
 
 def normalize(s):
@@ -631,6 +703,25 @@ def encode(obj):
 
 
 def emit(path, s):
+    if path.suffix.lower() == ".html":
+        key = path.relative_to(out).as_posix()
+        slug = path.stem
+        fingerprint = page_fingerprints.get(slug, shared_fingerprint)
+        cached = html_cache.get(key)
+        if (
+            not arguments.clean
+            and cached
+            and cached.get("fingerprint") == fingerprint
+            and cached.get("output") == hashlib.sha256(s.encode("utf8")).hexdigest()
+            and path.is_file()
+        ):
+            return
+        path.write_text(s, encoding="utf8")
+        html_cache[key] = {
+            "fingerprint": fingerprint,
+            "output": hashlib.sha256(s.encode("utf8")).hexdigest(),
+        }
+        return
     path.write_text(s, encoding="utf8")
 
 
@@ -1364,4 +1455,10 @@ for old, new in catalog["movedPages"].items():
         + p["name"]
         + "</a>.</p></body></html>\n",
     )
+
+CACHE_DIR.mkdir(exist_ok=True)
+CACHE_FILE.write_text(
+    json.dumps(html_cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+    encoding="utf8",
+)
 print(len(library) + 6, "pages,", total, "questions")

@@ -76,9 +76,13 @@ for(const [old,now,parts] of [['compose','music'],['interactive','contribute',['
 const appearance={theme:'light',palette:'classic',font:'Original',zoom:'100',width:'Normal',density:'Comfortable',spacing:'no',contrast:'no',links:'no',motion:'no'};
 const media=q=>typeof matchMedia==='function'?matchMedia(q):{matches:false};
 const darkOS=media('(prefers-color-scheme: dark)'),stillOS=media('(prefers-reduced-motion: reduce)');
+if(!pref('reduce-motion')&&['yes','no','full'].includes(pref('motion'))) {
+ pref('reduce-motion',pref('motion'));
+ pref('motion','');
+}
 // The setting is yes, no or full. Full means that the reader wants motion here although the device asks for less.
-const reduceMotion=()=>pref('motion')==='yes'||stillOS.matches&&pref('motion')!=='full';
-function allowMotion(on){pref('motion',on?(stillOS.matches?'full':'no'):'yes');stylePage()}
+const reduceMotion=()=>pref('reduce-motion')==='yes'||stillOS.matches&&pref('reduce-motion')!=='full';
+function allowMotion(on){pref('reduce-motion',on?(stillOS.matches?'full':'no'):'yes');stylePage()}
 const zoomLevel=()=>Math.min(175,Math.max(90,Number(pref('zoom'))||Math.round(Number(pref('size')||1.13)/1.13*100)||100));
 // The logo in the header is drawn in the main color of the palette. The icon in the browser tab is redrawn to match.
 function paintIcon(){
@@ -130,34 +134,56 @@ function openSettings(){
  openDialog('Settings','<div id="options">'+
   '<section class="settingsSection"><h4>Appearance</h4><div class="settingsGrid">'+
    select('theme','Theme',{light:'Light',dark:'Dark',midnight:'Midnight',system:'Use device setting'})+
-   select('palette','Color palette',{classic:'Classic · Red',rust:'Rust · Orange',sunset:'Sunset · Coral',mocha:'Mocha · Brown',monochrome:'Monochrome · Black',sea:'Ocean · Blue',forest:'Forest · Green',plum:'Plum · Purple',sand:'Parchment · Sepia'})+
-  '</div></section>'+
+   select('palette','Color palette',{classic:'Classic · Red',rust:'Rust · Orange',sunset:'Sunset · Coral',sunflower:'Sunflower · Yellow',mocha:'Mocha · Brown',monochrome:'Monochrome · Black',sea:'Ocean · Blue',forest:'Forest · Green',plum:'Plum · Purple',sand:'Parchment · Sepia'})+
+  '</div><div class="palettePreview" aria-label="Selected palette preview"><i></i><i></i><i></i><i></i><i></i></div></section>'+
   '<section class="settingsSection"><h4>Reading</h4><div class="settingsGrid">'+
    select('font','Typeface',{'Original':'Original','Sans serif':'Sans serif',Serif:'Serif',Verdana:'Verdana',Mono:'Monospace'})+
    select('width','Reading width',{Normal:'Standard',Narrow:'Narrow',Wide:'Wide'})+
    select('density','Reading density',{Comfortable:'Comfortable',Compact:'Compact',Spacious:'Spacious'})+
-  '</div><label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom">'+zoomLevel()+'%</output><input type="range" min="90" max="175" step="1" id="opt-zoom" value="'+zoomLevel()+'"></label></section>'+
+  '</div><div class="fontPreview" aria-label="Selected font preview">The quick brown fox jumps over the lazy dog.</div><label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom">'+zoomLevel()+'%</output><input type="range" min="90" max="175" step="1" id="opt-zoom" value="'+zoomLevel()+'"></label></section>'+
   '<section class="settingsSection"><h4>Accessibility</h4><div class="settingsGrid">'+
    Object.entries(toggles).map(([k,v])=>'<label class="toggleRow"><input type="checkbox" id="opt-'+k+'" '+((k==='motion'?reduceMotion():value(k)==='yes')?'checked':'')+'><span>'+v+'</span></label>').join('')+
   '</div></section>'+
-  '</div><p class="prefsNote">'+(stillOS.matches?'Your device has reduced motion turned on. Clear “Reduce motion” to let this site move anyway. ':'')+'Changes apply immediately and are saved in this browser.</p><div class="prefButtons"><button class="secondary" id="resetAppearance">Restore defaults</button><button class="primary" data-action="close">Done</button></div>');
+  '</div><p class="prefsNote">'+(stillOS.matches?'Your device has reduced motion turned on. Clear “Reduce motion” to let this site move anyway. ':'')+'Changes apply immediately and are saved in this browser.</p><div class="prefButtons"><button class="secondary" id="resetAppearance">Restore defaults</button><button class="primary" data-action="close">Done</button></div>', 'settings');
+  const midnight=$('#opt-theme option[value=midnight]');
+  const updateVisualizers=()=>{
+   const look=getComputedStyle(body);
+   $$('.palettePreview i').forEach((swatch,i)=>{
+    swatch.style.background=[look.getPropertyValue('--red'),look.getPropertyValue('--tint'),look.getPropertyValue('--paper'),look.getPropertyValue('--soft'),look.getPropertyValue('--ink')][i].trim();
+   });
+   $('.fontPreview').style.fontFamily=look.getPropertyValue('--serif').trim();
+  };
+  const updateContrast=()=>{
+   const unavailable=$('#opt-contrast').checked;
+   midnight.disabled=unavailable;
+   if(unavailable&&$('#opt-theme').value==='midnight'){
+    $('#opt-theme').value='dark';
+    pref('theme','dark');
+    stylePage();
+   }
+  };
  for(const key of Object.keys(appearance)){
   const control=$('#opt-'+key);
   control.oninput=()=>{
    if(key==='motion'){allowMotion(!control.checked);return}
    pref(key,key in toggles?(control.checked?'yes':'no'):control.value);
    if(key==='zoom')$('#zoomValue').textContent=zoomLevel()+'%';
-   stylePage()
+    updateContrast();stylePage();updateVisualizers()
   }
  }
  $('#resetAppearance').onclick=()=>{
   for(const [key,v] of Object.entries(appearance)){
-   pref(key,v);
+    if(key==='motion')continue;
    const control=$('#opt-'+key);
-   if(key in toggles)control.checked=key==='motion'&&reduceMotion();else control.value=v
+    if(key in toggles)control.checked=false;else control.value=v;
+    pref(key,key in toggles?'no':v)
   }
-  $('#zoomValue').textContent='100%';stylePage()
+   pref('reduce-motion','no');
+   $('#opt-motion').checked=false;
+   $('#zoomValue').textContent='100%';
+   updateContrast();stylePage();updateVisualizers()
  }
+  updateContrast();updateVisualizers()
 }
 for(const m of [darkOS,stillOS])m.addEventListener?.('change',stylePage,typeof signal!=='undefined'&&signal instanceof AbortSignal?{signal}:{});
 const destinations=library.filter(p=>p.kind==='lesson'||p.kind==='tutorial'||p.kind==='case');
@@ -351,7 +377,7 @@ function openBrowse(subject='start',format='all',query='',typing=false){
 const actions={
  search,
  contents:()=>{if(!page){actions.browse();return}body.classList.toggle(innerWidth>960?'contract':'opened');current=null;sync()},
- theme:()=>{pref('theme',body.classList.contains('midnight')?'light':body.classList.contains('dark')?'midnight':'dark');stylePage()},
+ theme:()=>{pref('theme',body.classList.contains('dark')?'light':'dark');stylePage()},
  save:()=>toggleSave(page),
  saved:()=>{if(location.portable)window.location.hash='lessons.html/saved';else location.assign('lessons.html#saved')},
  browse:()=>openBrowse(body.dataset.page==='lessons'&&Object.hasOwn(subjects,location.hash.slice(1))?location.hash.slice(1):undefined),

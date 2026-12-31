@@ -27,6 +27,26 @@ body[data-palette=sand] .paths {
     --field:#864115;
     --deep:#5a2a0c;
 }
+body[data-palette=rust] .paths {
+    --field:#a44200;
+    --deep:#662900;
+}
+body[data-palette=sunset] .paths {
+    --field:#f65c61;
+    --deep:#aa3035;
+}
+body[data-palette=sunflower] .paths {
+    --field:#ffe064;
+    --deep:#b58b00;
+}
+body[data-palette=mocha] .paths {
+    --field:#9d7651;
+    --deep:#654932;
+}
+body[data-palette=monochrome] .paths {
+    --field:#000;
+    --deep:#000;
+}
 body.dark .paths {
     --field:#8f281d;
     --deep:#5e170f;
@@ -46,6 +66,30 @@ body.dark[data-palette=plum] .paths {
 body.dark[data-palette=sand] .paths {
     --field:#6b3411;
     --deep:#442009;
+}
+body.dark[data-palette=rust] .paths {
+    --field:#8a3800;
+    --deep:#4a1f00;
+}
+body.dark[data-palette=sunset] .paths {
+    --field:#bb3f44;
+    --deep:#741e22;
+}
+body.dark[data-palette=sunflower] .paths {
+    --field:#d8b900;
+    --deep:#746300;
+}
+body.dark[data-palette=mocha] .paths {
+    --field:#755638;
+    --deep:#3f2e20;
+}
+body.dark[data-palette=monochrome] .paths {
+    --field:#222;
+    --deep:#000;
+}
+body.midnight .paths {
+    --field:#191b1e;
+    --deep:#000;
 }
 body.extra-contrast[data-palette] .paths {
     --field:#000;
