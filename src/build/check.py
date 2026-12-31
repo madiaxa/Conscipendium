@@ -14,6 +14,12 @@ tests=root/'content/tests'
 out=root.parent/'dist'
 cache=root/'__pycache__/check-source-cache.json'
 
+def page_file(page_id,suffix='.txt'):
+ for kind in ('lessons','tutorials','casestudies','glossary'):
+  path=root/'content'/kind/page_id/(page_id+suffix)
+  if path.is_file():return path
+ return root/'content/lessons'/page_id/(page_id+suffix)
+
 def source_fingerprints():
  result={}
  for path in sorted(root.rglob('*')):
@@ -237,7 +243,7 @@ assert 'Astra 6.3' in about and 'Opus 5.6' in about and str(len(catalog['lessons
 for name in pages:assert read(out/name).count('<nav class="siteLinks"')==1 and read(out/name).count('class="logo"')==1,name
 # A style for one element, such as #curve, must not reach a section with the same id. Write #curve:not(section) instead.
 bare={k for rule in re.findall(r'([^{}]*)\{',re.sub(r'/\*.*?\*/','',read(root/'content/pages/style.css'),flags=re.S)) for k in re.findall(r'(?<![\w-])#([A-Za-z][\w-]*)(?![\w-]|:not\(section\))',rule)}
-taken={(p['id'],k) for p in library if (root/(p['id']+'.txt')).is_file() for k in re.findall(r'^# ([\w-]+)\|',read(root/(p['id']+'.txt')),re.M) if k in bare}
+taken={(p['id'],k) for p in library if page_file(p['id']).is_file() for k in re.findall(r'^# ([\w-]+)\|',read(page_file(p['id'])),re.M) if k in bare}
 assert not taken,'style.css styles these section ids by accident: '+', '.join(sorted(p+'#'+k for p,k in taken))
 # The color table in the style guide must agree with the style sheet.
 css=read(root/'content/pages/style.css');themes=[css.split(':root{',1)[1].split('}')[0],css.split('body.dark{',1)[1].split('}')[0]]
@@ -288,7 +294,7 @@ for p in catalog['cases']:
 # Glossary. Each entry has an article in src/content/glossary, and an experiment needs both a line LAB and a script.
 stubs=[]
 for q in catalog['glossary']:
- article=glossary/(q['id']+'.txt')
+ article=glossary/q['id']/(q['id']+'.txt')
  if not article.is_file():stubs.append(q['name']);continue
  text=read(article)
  assert bool(re.search('^LAB$',text,re.M))==bool(edition.term_script(q)),q['id']+' needs both a line LAB and a script, or neither'

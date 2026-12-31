@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'content/pages'))
 
 import edition
 import paths
@@ -25,8 +26,10 @@ class Starter(unittest.TestCase):
         for name in ('catalog.json',):
             (self.src / 'meta').mkdir(exist_ok=True)
             shutil.copyfile(root / 'meta' / name, self.src / 'meta' / name)
-        for name in ('new_lesson.py', 'edition.py', 'paths.py', 'stamp.py'):
+        for name in ('new_lesson.py', 'edition.py', 'stamp.py'):
             shutil.copyfile(source / name, self.build / name)
+        pages = root / 'content/pages'
+        shutil.copyfile(pages / 'paths.py', self.build / 'paths.py')
         self.example = ['shadow-length', 'How Shadows Change', 'atmosphere', '--after', 'optics']
 
     def generate(self, args, valid=True):

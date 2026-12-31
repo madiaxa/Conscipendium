@@ -1,5 +1,8 @@
 """Check the quality bar without building the site: python3 -B src/build/test_quality.py"""
+import sys
+from pathlib import Path
 import unittest
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'content/pages'))
 from unittest.mock import patch
 from contextlib import redirect_stdout
 from io import StringIO

@@ -88,7 +88,7 @@ def verify(catalog,name='californiabar'):
  return out
 
 def read(path):return path.read_text(encoding='utf8') if path.is_file() else ''
-def site(k):return read(root/'content/lessons'/(k+'.txt')),read(root/'content/tests/questions.txt'),read(root/'content/tests/exercises.txt'),read(root/'content/tests/skills'/(k+'.txt'))
+def site(k):return read(root/'content/lessons'/k/(k+'.txt')),read(root/'content/tests/questions.txt'),read(root/'content/tests/exercises.txt'),read(root/'content/tests/skills'/(k+'.txt'))
 def draft(k,d=None):
  d=d or drafts/k;compile_quiz(k,d)
  return tuple(read(d/n) for n in (k+'.txt','questions.txt','exercises.txt','skills.txt'))

@@ -6,10 +6,18 @@ from pathlib import Path
 from edition import now
 root=Path(__file__).resolve().parent.parent
 revisions=root/'meta/revisions.json'
+page_root=root/'content'
+
+def page_folder(k):
+ for kind in ('lessons','tutorials','casestudies','glossary'):
+  folder=page_root/kind/k
+  if folder.is_dir():return folder
+ return page_root/'lessons'/k
 
 def fingerprint(k):
  """A short code for the text of a page. It is None for a page without a text file of its own."""
- text=next((f for f in (root/'content/lessons'/(k+'.txt'),root/'content/glossary'/(k+'.txt')) if f.is_file()),root/'content/lessons'/(k+'.txt'))
+ folder=page_folder(k)
+ text=folder/(k+'.txt')
  return hashlib.sha256(text.read_bytes().replace(b'\r\n',b'\n')).hexdigest()[:16] if text.is_file() else None
 
 def recorded():

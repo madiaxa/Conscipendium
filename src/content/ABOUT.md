@@ -12,3 +12,6 @@ Optionally, it includes other files for enhanced interactivity.
 Each glossary page comes with two files:
 - A text file (the unformatted HTML)
 - A .js file (for interactivity)
+
+## Paths
+Contains information about lesson paths

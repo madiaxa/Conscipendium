@@ -147,11 +147,11 @@ function openSettings(){
  const flags = Object.entries(toggles).map(([k,v])=>
   '<label class="toggleRow"><input type="checkbox" id="opt-'+k+'"><span>'+v+'</span></label>').join('')
  openDialog('Settings',
-  '<div id="options"><div class="readingSample"><strong>Reading preview</strong><p>A drop of water rises from the sea. <a href="about.html#journey">Follow its journey</a> through a cloud.</p></div>'+
-  '<section class="settingsSection"><h4>Appearance</h4><div class="settingsGrid">'+select('theme')+select('palette')+'</div>'+
+  '<div id="options"><section class="settingsSection"><h4>Appearance</h4><div class="settingsGrid">'+select('theme')+select('palette')+'</div>'+
   '<div class="palettePreview" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>'+
   '<small id="contrastNote" hidden>Higher contrast overrides your accent. Your selection is saved.</small></section>'+
   '<section class="settingsSection"><h4>Reading</h4><div class="settingsGrid">'+select('font')+select('width')+select('density')+'</div>'+
+  '<div class="readingSample"><strong>Reading preview</strong><p>A drop of water rises from the sea. <a href="about.html#journey">Follow its journey</a> through a cloud.</p></div>'+
   '<label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom"></output><input type="range" min="90" max="175" id="opt-zoom"></label></section>'+
   '<section class="settingsSection"><h4>Accessibility</h4><div class="settingsGrid">'+flags+'</div>'+
   '<small id="motionNote" hidden>Your device requests less motion. Clear “Reduce motion” to play animations here.</small></section>'+
@@ -284,8 +284,8 @@ function celebrate(){
  }
  requestAnimationFrame(draw)
 }
-const kindNames={lesson:'Lessons',tutorial:'Tutorials',case:'Case studies',sim:'Simulations',project:'Projects',test:'Tests',term:'Glossary'};
-const kindLabels={lesson:'Lesson',tutorial:'Tutorial',case:'Case study',sim:'Simulation',project:'Project',test:'Test',term:'Glossary',page:'About this site'};
+const kindNames={lesson:'Lessons',tutorial:'Tutorials',case:'Case studies',sim:'Simulations',project:'Projects',test:'Tests',term:'Glossary',release:'Releases'};
+const kindLabels={lesson:'Lesson',tutorial:'Tutorial',case:'Case study',sim:'Simulation',project:'Project',test:'Test',term:'Glossary',release:'Release',page:'About this site'};
 const browseLabel=p=>[kindLabels[p.kind],p.reviewStatus?.replace(/^./,c=>c.toUpperCase()),p.category||subjects[p.cats[0]],p.kind==='sim'?'':p.time||p.length.split(' · ')[0].replace(' read','')].filter(Boolean).join(' · ');
 const fileName=p=>normalized(p.name).replace(/^(the|an?) /,'');
 // Browse and Search open the same panel. An empty field shows ways in, a subject or a format lists its titles from A to Z, and words search titles and the text of every page.
@@ -427,6 +427,7 @@ const places=[
  {name:'Case Studies',text:'Follow a real event',url:'lessons.html#cases',icon:'case',find:'case studies study real event history'},
  {name:'Tests',text:'Find out what stayed',url:'tests.html',icon:'quiz',find:'tests quiz comprehension'},
  {name:'Glossary',text:'Look up a term',url:'lessons.html#glossary',icon:'term',find:'glossary terms definitions'},
+ {name:'Releases',text:'Learn about new content',url:'releases.html',icon:'news',find:'releases announcements news versions updates changelog release notes'},
  {name:'Saved',text:'Return to something',url:'lessons.html#saved',icon:'bookmark',find:'saved bookmarks'}
 ]
 const categoriesMarkup='<div class="subjectMenu">'+Object.entries(subjects).map(([key,name])=>'<a href="lessons.html#'+key+'">'+name+'</a>').join('')+'</div>';

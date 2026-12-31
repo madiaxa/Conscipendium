@@ -937,6 +937,7 @@ dialog.settings{width:min(95%,46rem);max-height:92dvh;padding:0;overflow:auto;ov
 .settings #options .settingsSection:last-of-type .settingsGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.55rem}
 .settings #options .zoomRow{border:none}
 .settings #options [type=range]{min-height:34px}
+.settings #options .readingSample{margin-top:1rem}
 .settings small{display:block;margin-top:.5rem;line-height:1.5}
 .settings .prefsNote{margin:0}
 .readingSample{padding:1rem 1.2rem;background:var(--tint);border-left:4px solid var(--red);border-radius:0 .55rem .55rem 0}
