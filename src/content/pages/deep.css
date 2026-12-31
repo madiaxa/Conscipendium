@@ -20,7 +20,7 @@
 
 /* Browse: the filters beside one long list */
 #browse{font-family:var(--sans)}
-.finder{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start;padding-top:2.6rem;scroll-margin-top:var(--header)}
+#browse .finder{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start;padding-top:2.6rem;scroll-margin-top:var(--header)}
 .pathFilters{position:sticky;top:calc(var(--header) + 1rem);max-height:calc(100vh - var(--header) - 2rem);overflow:auto;padding:4px 6px 4px 4px;font-size:.95rem}
 .pathFilters[hidden]{display:none}
 .pathFilters[hidden]+.pathList{grid-column:1/-1}
@@ -182,13 +182,14 @@ main .pathNotes p{font:400 .98rem/1.6 var(--sans);margin:0}
 .extra-contrast .pathModes [aria-current]{color:#000}
 @media(max-width:960px){
  .planner:not([hidden]),.viewBody{grid-template-columns:minmax(0,1fr)}
- .finder{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding-top:1.8rem}
+ #browse .finder{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding-top:1.8rem}
  .pathFilters{position:static;max-height:none}
  .filterSubjects [data-filter]{display:flex;overflow-x:auto;gap:.35rem;padding:3px 3px .5rem;scrollbar-width:thin}
  .filterSubjects button{flex:none;border:1px solid var(--line);border-radius:2rem;min-height:40px;align-items:center}
  .pathBranch{grid-template-columns:minmax(0,1fr);gap:1rem;padding-left:calc(var(--d)*.8rem)}
 }
-.largeText :is(.planner:not([hidden]),.viewBody,.finder,.pathBranch){grid-template-columns:minmax(0,1fr)}
+.largeText :is(.planner:not([hidden]),.viewBody,.pathBranch){grid-template-columns:minmax(0,1fr)}
+.largeText #browse .finder{grid-template-columns:minmax(0,1fr)}
 .largeText .pathFilters{position:static;max-height:none}
 @media(max-width:760px){
  .broadCard,.trail{grid-template-columns:minmax(0,1fr)}
@@ -262,7 +263,7 @@ main .pathNotes p{font:400 .98rem/1.6 var(--sans);margin:0}
  @keyframes dpStep{from{opacity:0;transform:translate(-1.4rem,-1rem)}}
  body:not(.lessMotion) #route li{animation:dpStep .45s min(calc(var(--i)*80ms),.8s) cubic-bezier(.2,.8,.25,1) backwards}
 }
-@media print{:is(.surface,.broadCard,.viewHead),:is(.surface,.broadCard,.viewHead) *{background:none!important;color:#000!important}.sketch{stroke:#000}.surface .bloom,.planner,.mine,.libraryTabs,.pathModes,.pathFilters,.forYou,.viewButtons,.viewBack{display:none!important}.finder,.viewBody{display:block}.trail,.pathBranch{break-inside:avoid}}
+@media print{:is(.surface,.broadCard,.viewHead),:is(.surface,.broadCard,.viewHead) *{background:none!important;color:#000!important}.sketch{stroke:#000}.surface .bloom,.planner,.mine,.libraryTabs,.pathModes,.pathFilters,.forYou,.viewButtons,.viewBack{display:none!important}#browse .finder,.viewBody{display:block}.trail,.pathBranch{break-inside:avoid}}
 
 /* What connects to a broad path */
 .mapTools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
