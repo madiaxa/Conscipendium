@@ -8,7 +8,7 @@ Each row names a PDF, its Lean 4 source, one entry point and the limits of the f
 
 Each neural network companion contains a calculation from the archived experiment as well as a statement about the method. The first seven studies use `optnet-review.json` or, for boundary merging, all 4,500 pairs of recorded losses. The next four use `optnet-transfer.json`. Differences are rounded to millionths before addition, with ties rounded to even. The three stream comparisons use the nine decimal places in `optnet-trials.csv`. The Python checker compares the Lean inputs with these files. Lean works on those numbers and makes no claim about how they were collected.
 
-From this folder run `lean Nagata.lean` for one example. In the source tree run `python3 -B src/paper_proofs.py --lean` from the project root to check all registered companions. Without the flag, the command only checks the inventory, entry points and archived inputs. A successful run of the compiler checks the statements in the files under their hypotheses. It does not establish unformalized claims, reproduce experiments or confer peer review.
+From this folder run `lean Nagata.lean` for one example. In the source tree run `python3 -B src/build/paper_proofs.py --lean` from the project root to check all registered companions. Without the flag, the command only checks the inventory, entry points and archived inputs. A successful run of the compiler checks the statements in the files under their hypotheses. It does not establish unformalized claims, reproduce experiments or confer peer review.
 
 | PDF | Lean source | Entry point | Scope |
 | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ From this folder run `lean Nagata.lean` for one example. In the source tree run 
 
 | File | What it is |
 | --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../paper_sources/`. |
+| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../papers/`. |
 | `bounded-monotile-F4.pdf` | A bounded monotile for the four-dimensional geometry F⁴. Written by Claude on 23 December 2026. **Not peer reviewed and not verified.** Cited in Tiling the Planes. |
 | `F4Tiling.lean` | A Lean proof that the copies of the tile with b = 4 cover F⁴ and do not overlap. It does not prove that no tiling of F⁴ by bounded tiles is periodic. Check it with `lean F4Tiling.lean` (Lean 4.37.1, no library). |
 | `check_f4.py` | Numerical tests and exact contact counts for the first paper. Run it with Python 3. |
@@ -62,9 +62,9 @@ ChatGPT (OpenAI) wrote the review and both new drafts on 24 December 2026. The o
 
 Keep the Python files together and run `python3 -B check_extensions.py` here. It also runs `check_f4.py`. The sample checks cannot establish claims about every tiling.
 
-The editable text and diagram code for the three new PDFs live in `src/paper_sources/` in the Conscipendium source tree. Run `python3 -B src/paper_sources/render.py` from the project root with ReportLab installed. It uses the macOS supplemental fonts Georgia, Arial and Arial Unicode. Set PAPER_FONTS to their directory on other systems.
+The editable text and diagram code for the three new PDFs live in `src/papers/` in the Conscipendium source tree. Run `python3 -B src/papers/render.py` from the project root with ReportLab installed. It uses the macOS supplemental fonts Georgia, Arial and Arial Unicode. Set PAPER_FONTS to their directory on other systems.
 
-The fifth tiling paper has its own source and renderer in `src/paper_sources/f4/`. Run `swift render.swift` from that directory on macOS with PDFKit and AppKit. The geometric wall recognition and all-tilings conclusions depend on the written arguments. Removing the rules from the single support admits a dilation. The shape-only monotile question remains unresolved here.
+The fifth tiling paper has its own source and renderer in `src/papers/f4/`. Run `swift render.swift` from that directory on macOS with PDFKit and AppKit. The geometric wall recognition and all-tilings conclusions depend on the written arguments. Removing the rules from the single support admits a dilation. The shape-only monotile question remains unresolved here.
 
 ## Optimizing Neural Networks: Conscipendium’s Exploration, 25 December 2026
 
@@ -84,7 +84,7 @@ Seven short papers by Claude (Anthropic; the session ran on Claude Opus 5.6 and 
 
 To repeat them, use Python 3.11 or newer with PyTorch 2.x, NumPy and, for the figures, Matplotlib. Work in a folder of your own, not here, because the build copies every file in this folder. Run `python3 -B /path/to/src/papers/optnet_fetch_data.py` once, which downloads MNIST, Fashion-MNIST and Tiny Shakespeare (about 43 MB) and checks their SHA-256 sums. Then run each program by its path. The results appear in the working folder. On a laptop with four cores the programs take about two hours together, most of it for `optnet_kvmerge.py`, which is run once for each seed from 0 to 4. The published runs used PyTorch 2.16 on Linux. Model 0 of the merging test used four threads and the others one, and other versions or thread counts can change the last digits.
 
-The editable text of the seven papers lives in `src/paper_sources/optnet/`, with `render_optnet.py` and the figures. Run `python3 -B src/paper_sources/optnet/render_optnet.py` from the project root with ReportLab installed. It uses Georgia, Arial and Arial Unicode from PAPER_FONTS, and Liberation and DejaVu fonts where those are missing. The published PDFs were set with Liberation and DejaVu.
+The editable text of the seven papers lives in `src/papers/optnet/`, with `render_optnet.py` and the figures. Run `python3 -B src/papers/optnet/render_optnet.py` from the project root with ReportLab installed. It uses Georgia, Arial and Arial Unicode from PAPER_FONTS, and Liberation and DejaVu fonts where those are missing. The published PDFs were set with Liberation and DejaVu.
 
 ## Review and extensions, 25 December 2026 · v0.0.3
 
@@ -114,7 +114,7 @@ ChatGPT also designed, ran and wrote the following four synthetic studies. The e
 | optnet-ranking.pdf | ranking | Difference, raw pair, centered, centered at test |
 | optnet-shortcut.pdf | shortcut | Flipped copy, repeated copy, fresh partner |
 
-Run `swift render.swift` from src/paper_sources/transfer on macOS with AppKit and PDFKit to typeset the eleven PDFs from the editable text and the archived first editions.
+Run `swift render.swift` from src/papers/transfer on macOS with AppKit and PDFKit to typeset the eleven PDFs from the editable text and the archived first editions.
 
 The 25 December review in Tiling the Planes covers all four drafts and the correction note. Both exact contact counts were repeated, as were the rational mirror and stack checks. These finite tests leave the marked-to-unmarked problem, explicit choice of side labels and full formal verification open.
 
@@ -143,7 +143,7 @@ Run in this directory with Rust (edition 2024) and Python 3.9 or later. Tested o
 
 The driver fixes comparisons before scoring. Seed 42 was for development. Seeds 1000 through 1011 generate training and switch streams. Offline tests use the seed plus 100000. The 888 records cover every arm and condition. For spread, mean_rate is the nominal specialist step before the gradient. Other studies leave that field at zero. Scores are percentages. Differences use paired runs before rounding. A screening rule of two points and nine strict wins is exploratory. There is no correction for the many secondary comparisons. The architecture encodes task identity, nuisance edits and a reliability cue by design.
 
-From src/paper_sources/stream run `swift ../transfer/render.swift` on macOS to typeset just these papers. The earlier transfer directory has its own set of manuscripts.
+From src/papers/stream run `swift ../transfer/render.swift` on macOS to typeset just these papers. The earlier transfer directory has its own set of manuscripts.
 
 ## Algebraic Structures
 
@@ -155,4 +155,4 @@ These three arguments appear in the lesson itself. Their Lean 4.37.1 drafts awai
 | [CosetSlices.lean](CosetSlices.lean) | `anotherHit` and `repeatedSize` | Modulo a divisor of the total, a nonzero summand needs another. The lesson derives the sum from coset intersections and explains when sizes determine indices. |
 | [QuarticAction.lean](QuarticAction.lean) | `composition`, `faithful`, `reversible` and `associative` | Arithmetic of eight square motions. The degree and splitting-field proof is in the lesson. |
 
-Run `python3 -B structure_checks.py` here to replay the finite examples. From the project root, `python3 -B src/paper_proofs.py --lean` includes the three drafts alongside the paper companions.
+Run `python3 -B structure_checks.py` here to replay the finite examples. From the project root, `python3 -B src/build/paper_proofs.py --lean` includes the three drafts alongside the paper companions.

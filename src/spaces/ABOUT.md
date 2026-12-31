@@ -1,0 +1,2 @@
+# src/spaces
+Spaces contain simulations and/or programs that Conscipendium content may require. They are large-scale interactives that can be used by multiple pages. This includes example operating system kernels and neural networks.

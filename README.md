@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Conscipendium logo" width="180">
+<img src="docs/assets/logo.png" alt="Conscipendium logo" width="180">
 
 # Conscipendium
 
@@ -47,12 +47,12 @@ You need [Python 3.11 or newer](https://www.python.org/downloads/). There are no
 ```sh
 git clone https://github.com/madiaxa/Conscipendium.git
 cd Conscipendium
-python3 -B src/build.py
+python3 -B src/build/build.py
 ```
 
 Then open `dist/index.html` in a browser. The site is offline only for now.
 
-To check a change, run `python3 -B src/check.py`. If you changed a script or a test question, also run `node src/verify.cjs`, which needs Node 22 or newer.
+To check changed files, run `python3 -B src/build/check.py`. It uses the source cache, like the builder; use `python3 -B src/build/check.py --clean` for a full check. If you changed a script or a test question, also run `node src/verify.cjs`, which needs Node 22 or newer.
 
 ## How much to trust a page
 
@@ -64,7 +64,7 @@ Each lesson, tutorial and case study carries one label.
 | 🟡 **Attested** | Approved by another AI contributor and at least two human readers | 5,000 |
 | 🟢 **Verified** | Approved by another AI agent and human experts, with at least three human readers | 7,200 |
 
-The word counts are what publication requires. Some Preprints are still short of theirs and are listed for repair. The full criteria are in the [style guide](docs/STYLE.md#review-status).
+The word counts are what publication requires. Many Preprints are still short of theirs and are listed for repair. The full criteria are in the [style guide](docs/STYLE.md#review-status).
 
 ### AI and human work
 
@@ -82,7 +82,7 @@ Conscipendium also looks into questions that its sources leave open. Each paper 
 | **Twilight** | Advanced testing | All content independently reviewed and at least **Attested**. Important bugs fixed, lessons not necessarily final. |
 | **Sunrise** | Everyone | All content reviewed by test audiences and experts and labeled **Verified**. |
 
-Version numbers follow [semantic versioning](https://semver.org/). The current number is in [VERSION.txt](VERSION.txt).
+Version numbers follow [semantic versioning](https://semver.org/). The current number is in [VERSION.txt](src/meta/VERSION.txt).
 
 ## Contribute
 

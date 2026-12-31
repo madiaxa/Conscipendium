@@ -1,0 +1,158 @@
+<p class="lead">You know how to do something that a friend cannot. You explain it, the friend nods, and the next day the friend still cannot do it. This tutorial helps you make a page that closes that gap, with an experiment that works, and then add it to this website.</p>
+You will fill in a <strong>lesson generator</strong>, a form in five parts that is spread over the steps below. From your words it writes everything the site needs: the article, the program behind the experiment, the drawing for the library, the catalog entry and the test questions. You do not need to write any code.
+The form already holds a finished lesson, The Distance to the Horizon It went through every step on this page, including the last ones. Follow it once to see how the parts fit together. Then empty the form and make a lesson of your own.
+<p class="note">Everything up to saving the lesson file needs only this page. To add the lesson to the site you need the editable Conscipendium folder, the one that contains a folder called src, and Python 3.11 or newer. The generator keeps your draft in this browser and sends nothing. Ines, Tomas and Low Point, the people and the place in the example, are invented.</p>
+# decide|Decide what the lesson does|Plan
++ pick-gap|Find something that you can do and a newcomer cannot
+Choose a small thing. “Astronomy” is a shelf of books. “Find north from the stars” is a lesson.
+Good subjects often begin with a surprise. A ship sinks below the horizon while it still floats. A loaf stays flat although the recipe was right. If you can remember being puzzled by it yourself, you also remember what your reader does not know yet.
+> You can say in one breath what the reader will be able to do afterward.
++ name-outcome|Write the outcome as something you could watch
+Begin with a verb that leaves something to look at, such as <em>predict</em>, <em>work out</em>, <em>sort</em>, <em>repair</em> or <em>explain to a neighbor</em>. “Understand” is a fine hope and a poor plan, because nobody can see whether it happened.
+<div class="lab pad"><h3>An outcome you could watch</h3><p id="mlVerbAsk"></p><div class="bank" id="mlVerbPick"></div><div class="valueBox" id="mlVerbRead" role="status"></div><button type="button" class="secondary" id="mlVerbNext">Next lesson</button></div>
++ fill-one|Fill in part 1
+The title is what a reader sees in the library. The page address is made from it. The <strong>short name</strong> is one lower-case word that names the files. Readers’ bookmarks are stored under it, so choose one that you will not want to change.
+<div class="lab pad mlForm" id="mlPart1"><h3>Lesson generator, part 1 of 5. What the lesson does</h3><div class="inputs"><label>Title <input data-ml="title" maxlength="80"></label><label>Short name <input data-ml="id" maxlength="24" autocapitalize="off" spellcheck="false"></label><label>Subject <select id="mlSubject" data-ml="subject"></select></label><label>Topic label for the card <input data-ml="topic" maxlength="50"></label></div><label class="mlWide">At the end the reader will be able to <textarea data-ml="outcome" rows="2"></textarea></label><div class="valueBox" id="mlState1" role="status"></div></div>
++ write-problem|Write the last problem first
+Now write the problem that a reader should be able to solve at the end. It should use the idea in a situation that the lesson has not shown, so that copying an example is not enough.
+The example lesson teaches one distance from one height. Its last problem has a lighthouse <em>and</em> a sailor, so the reader has to notice that there are two distances to add. Nothing in the problem says so.
+In the answer, explain the first difficult step and the mistake that a sensible person would make. Then list for yourself every idea that the answer uses. <strong>That list is the contents of your lesson.</strong> An idea that is not on it can stay out.
+<div class="lab pad mlForm" id="mlPart2"><h3>Lesson generator, part 2 of 5. The last problem</h3><label class="mlWide">Problem <textarea data-ml="transfer" rows="4"></textarea></label><label class="mlWide">Worked answer <textarea data-ml="transferAnswer" rows="6"></textarea></label><div class="valueBox" id="mlState2" role="status"></div></div>
+> Solve the problem yourself, on paper, using only the ideas on your list. If you needed something else, add it to the list.
+# explain|Explain it to a newcomer|Write
++ order-ideas|Put the ideas in order
+Take your list and ask of each idea what a reader must know before it makes sense. Put that first. For the horizon the order was: the sea has an edge, a triangle gives its distance, the height stands under a square root, and the rule has limits.
+Give each idea a short title that names what the section contains. “The edge of the sea” is better than “Introduction,” because the reader can tell what is there, and better than “Why does the sea have an edge?”, because a list of contents is easier to scan when it names things. Keep the question for the text, where it can be answered.
++ write-sections|Write one section for each idea
+Work inside each section in this order.
+<ol><li><strong>Show something the reader can picture.</strong> Ines watches a ship.</li><li><strong>Explain what happens in ordinary words.</strong> The water curves down and hides the hull.</li><li><strong>Only then give it a name.</strong> The place where the stick touches is the horizon.</li><li><strong>Ask a question</strong> where a reader could go wrong, and give the reason in the answer.</li></ol>
+Each line of the text becomes a paragraph. A few marks do the rest.
+<div class="tableView" tabindex="0" role="region" aria-label="Marks for the text of a section"><table><thead><tr><th>You type</th><th>The reader sees</th></tr></thead><tbody><tr><td><code>**horizon**</code></td><td><strong>horizon</strong>, for a word at the place where you define it</td></tr><tr><td><code>*Moby-Dick*</code></td><td><em>Moby-Dick</em>, for titles and rare emphasis</td></tr><tr><td><code>= d = 3.57 × √h</code></td><td>An equation on a line of its own</td></tr><tr><td><code>## Try a small case</code></td><td>A smaller heading inside the section</td></tr><tr><td><code>- a rope</code></td><td>One item of a list. Put the items on neighboring lines.</td></tr><tr><td><code>[square roots](calculus.html)</code></td><td>A link to a page of this site, or to an address that begins with https://</td></tr></tbody></table></div>
+Straight quotation marks become curly by themselves. Any other sign, such as &lt; or &amp;, appears as you typed it.
+<div class="lab pad mlForm" id="mlPart3"><h3>Lesson generator, part 3 of 5. The explanation</h3><label class="mlWide">Opening, with a question that the reader cannot answer yet <textarea data-ml="lead" rows="3"></textarea></label><div class="inputs"><label>What the reader needs to know already <textarea data-ml="assumes" rows="3"></textarea></label><label>What you invented <textarea data-ml="invented" rows="3"></textarea></label></div><div id="mlSections"></div><div class="panelRow"><button type="button" class="secondary" id="mlAdd">Add a section</button></div><label class="mlWide">What comes next, if anything <textarea data-ml="next" rows="2"></textarea></label><label class="mlWide">Sources and assumptions <textarea data-ml="sources" rows="4"></textarea></label><div class="valueBox" id="mlState3" role="status"></div></div>
++ read-first-use|Read it as somebody who has never heard of it
+Start at the opening and read aloud. Stop at every word, sign and number that a newcomer could ask about. The explanation has to come <em>before</em> that place. A later one is too late, because the reader has already lost the thread.
+Add the missing sentence even if the page grows. A sentence costs a few seconds. A missing step can cost the rest of the lesson. What may go is whatever repeats, praises or announces.
+? A draft says “The horizon follows from the Pythagorean theorem.” What does a newcomer need before this sentence?|A picture of the triangle, and a reason to believe that one of its corners is square. The name of the theorem comes last. A reader who knows it will nod, and a reader who does not has lost nothing, because the step itself was explained.
++ cite-sources|Name your sources
+Write down where each fact came from, with a link if there is one. Say which numbers you measured, calculated or invented. If you worked the result out yourself, say that. Then somebody who doubts it knows what to check.
+A finished lesson needs <strong>at least twenty outside sources, and fourteen of them strong</strong>: the original paper, a textbook, a standard, an official record. An encyclopedia helps you find them, but it does not count as strong. Open each one and find the sentence that supports yours before you cite it.
+Give each work a line in the sources that begins with a wave and a short name. Put the same short name after the sentence it supports. The site turns it into a number that opens the source.
+<div class="tableView" tabindex="0" role="region" aria-label="How to write a citation"><table><thead><tr><th>Where</th><th>You type</th></tr></thead><tbody><tr><td>After the sentence</td><td><code>A clear horizon lies farther away than geometry says.[^young]</code></td></tr><tr><td>The same, with a page</td><td><code>A clear horizon lies farther away than geometry says.[^young, p. 4]</code></td></tr><tr><td>In the sources</td><td><code>~ young|Author, [Title](https://example.org), publisher, year. What it supports.</code></td></tr></tbody></table></div>
+# experiment|Build the experiment|Make
++ ask-prediction|Ask for a guess first
+A reader who has made a guess wants to know whether it was right. A reader who has only moved a slider has watched a number change. So the lesson asks one question before the experiment.
+Make one wrong answer the mistake that you would expect from a clever person. For the horizon it is “four times as large,” because most everyday rules do grow in step.
++ choose-experiment|Choose what the reader can change
+The generator makes two kinds of experiment.
+<ul><li><strong>A formula with sliders</strong> suits anything that follows a rule, such as a distance, a dose, a price or a brightness. The reader moves one or two sliders, and a curve shows the result.</li><li><strong>Cases to judge</strong> suit anything that needs a decision, such as spotting a fallacy, naming a cloud or choosing a tense. The reader answers one case after another and reads the reason.</li></ul>
+Write a formula with the symbols of your sliders. Use <code>*</code> for times, <code>/</code> for divided by and <code>^</code> for a power. You can also use sqrt, abs, exp, ln, log10, sin, cos, tan and pi. Angles are in degrees. The height h in <code>3.57 * sqrt(h)</code> is the number on the slider.
+<div class="lab pad mlForm" id="mlPart4"><h3>Lesson generator, part 4 of 5. The experiment</h3><label class="mlWide">Prediction question <textarea data-ml="predict.ask" rows="2"></textarea></label><div class="inputs"><label>Right answer <input data-ml="predict.right"></label><label>Tempting wrong answer <input data-ml="predict.wrong1"></label><label>Another wrong answer <input data-ml="predict.wrong2"></label></div><label class="mlWide">Why the right answer is right <textarea data-ml="predict.why" rows="2"></textarea></label><p class="mlLabel">Kind of experiment</p><div class="bank" id="mlKind"></div><div class="inputs"><label>Title of the experiment <input data-ml="lab.title" maxlength="70"></label><label>Place it at the end of section <select id="mlAfter" data-ml="after"></select></label></div><label class="mlWide">What to try <textarea data-ml="lab.guide" rows="2"></textarea></label><div id="mlFormula"><fieldset class="mlSection"><legend>First slider</legend><div class="inputs mlNumbers"><label>Symbol <input data-ml="inputs.0.symbol" maxlength="8" autocapitalize="off" spellcheck="false"></label><label>Name with its unit <input data-ml="inputs.0.name" maxlength="50"></label><label>Smallest <input type="number" step="any" data-ml="inputs.0.min"></label><label>Largest <input type="number" step="any" data-ml="inputs.0.max"></label><label>Step <input type="number" step="any" data-ml="inputs.0.step"></label><label>At the start <input type="number" step="any" data-ml="inputs.0.start"></label></div></fieldset><fieldset class="mlSection"><legend>Second slider, or leave it empty</legend><div class="inputs mlNumbers"><label>Symbol <input data-ml="inputs.1.symbol" maxlength="8" autocapitalize="off" spellcheck="false"></label><label>Name with its unit <input data-ml="inputs.1.name" maxlength="50"></label><label>Smallest <input type="number" step="any" data-ml="inputs.1.min"></label><label>Largest <input type="number" step="any" data-ml="inputs.1.max"></label><label>Step <input type="number" step="any" data-ml="inputs.1.step"></label><label>At the start <input type="number" step="any" data-ml="inputs.1.start"></label></div></fieldset><div class="inputs"><label>Formula <input data-ml="lab.formula" autocapitalize="off" spellcheck="false"></label><label>Name of the result <input data-ml="lab.name" maxlength="50"></label><label>Unit of the result <input data-ml="lab.unit" maxlength="16"></label><label>Decimal places, 0 to 3 <input type="number" min="0" max="3" data-ml="lab.digits"></label></div><label class="mlWide">How to read the curve <textarea data-ml="lab.explain" rows="2"></textarea></label></div><div id="mlCases"><label class="mlWide">Cases, one on each line. Write the case, the right answer, one to three wrong answers and the reason, with a vertical bar between them. <textarea data-ml="cases" rows="8" placeholder="A cloud like a gray sheet, with steady rain|Nimbostratus|Cirrus|Cumulus|Only the first is a thick layer that rains for hours."></textarea></label></div><div class="valueBox" id="mlState4" role="status"></div></div>
++ check-numbers|Work out three results by hand
+The computer calculates what you typed and not what you meant. Here are the results at the two ends and at the starting point. Work them out on paper or with a calculator, from the explanation in your lesson and not from the formula box.
+<div class="lab pad"><h3>Three results of your experiment</h3><div id="mlTable"></div></div>
+> Your own three numbers agree with the table. For the horizon, a height of 100 m gives 3.57 × 10, which is 35.7 km.
+# questions|Write the test and choose a place|Connect
++ write-questions|Write questions that a guesser would miss
+Every test on the site needs <strong>at least 60 questions</strong>, so that a second try does not repeat the first. A test can cover several lessons. A lesson that joins an existing test needs at least 20 questions for publication. Give each skill four or more questions, including two beyond recall. A lesson that wants a test of its own has to bring all 60.
+Five habits keep the questions fair.
+<ul><li>Write the question so that <strong>an expert who has never seen your lesson could answer it</strong>. Put the numbers and the situation in the question. “How far can Ines see?” needs your page. “How far away is the horizon for eyes 2 meters above the sea?” does not.</li><li>Ask about something that the lesson explains, and name the section. The site leads the reader back there.</li><li>Give every choice question four different answers, one right and three wrong. With only two or three, a guess succeeds too often.</li><li>Make each wrong answer a mistake that somebody would really make. “Purple” is not a wrong answer to anything.</li><li>Explain <em>why</em> in the last box. Most of the learning in a test happens there.</li></ul>
+If you cannot find enough questions, the lesson probably explains too little. Add an idea or an example, and the questions will follow.
++ place-lesson|Choose where the lesson stands on the map
+The <a href="paths.html">Lesson Paths</a> show which lesson can follow which. Choose the page that a reader should finish just before yours. The lesson is placed directly after it. If yours leads somewhere new, give the branch a name and tell the reader why they might take it.
+The summary appears on the card in the library. Say what the reader will do, in one sentence or two. The search words are other names under which somebody might look for your subject.
+<div class="lab pad mlForm" id="mlPart5"><h3>Lesson generator, part 5 of 5. Questions and place</h3><fieldset class="mlSection"><legend>Add a question</legend><div class="inputs mlQuestion"><label>Section <select id="mlQSection"></select></label><label>Question <input id="mlQAsk"></label><label>Right answer <input id="mlQRight"></label><label>Wrong answer <input id="mlQWrong1"></label><label>Second wrong answer <input id="mlQWrong2"></label><label>Third wrong answer <input id="mlQWrong3"></label><label>Explanation <input id="mlQWhy"></label></div><div class="panelRow"><button type="button" class="secondary" id="mlQAdd">Add to the list</button><span id="mlQSaid" role="status"></span></div></fieldset><label class="mlWide">All questions, one on each line <textarea id="mlQuestions" data-ml="questions" rows="9" spellcheck="false"></textarea></label><p class="guide" id="mlCount" role="status"></p><div class="inputs"><label>Join the test <select id="mlTest" data-ml="test"></select></label><label>Comes after <select id="mlFollows" data-ml="follows"></select></label><label>New branch, or leave it empty <input data-ml="branch" maxlength="50"></label><label>Why take this branch? <input data-ml="why" maxlength="140"></label></div><label class="mlWide">Summary for the card <textarea data-ml="summary" rows="2"></textarea></label><label class="mlWide">Search words, with spaces between them <input data-ml="search"></label><div class="valueBox" id="mlState5" role="status"></div></div>
+You can also type into the list. A choice question has seven parts with vertical bars between them, namely the address of the section, the question, the right answer, three wrong answers and the explanation. The site shuffles the answers. Other kinds have five parts, as in these lines from the example.
+```out|A blank to fill in, and things to put in order
+climb|fill|To see three times as far, you need [[#9]] times the height.||The square root of 9 is 3.
+edge|order|Put these in the order in which they disappear.|The hull // The deck house // The top of the mast|The curve of the sea hides the lowest parts first.
+```
+The <a href="contributing.html">contributor’s guide</a> links to the design document, which describes every kind of question.
+# preview|Read it, then save it|Finish
++ fix-remarks|Go through the remarks
+The generator checks your lesson against the rules of the site. Anything marked “To fix” would stop the site from being built. Anything marked “To consider” is advice about teaching or wording. You may disagree with it if you have a reason.
+<div class="lab pad"><h3>Remaining work</h3><div class="valueBox" id="mlReview" role="status"></div></div>
+It cannot tell whether the lesson is true or whether anybody will understand it. That stays with you.
+> No line begins with “To fix.”
++ read-preview|Read the finished page
+This is the lesson as a reader will meet it. Make the prediction, move the slider to both ends and open every answer.
+<div id="mlPage" class="mlPage" tabindex="0" role="region" aria-label="Preview of your lesson"></div>
++ save-lesson|Save the lesson file
+One file holds the whole lesson. You can open it here again on another day or on another computer.
+<div class="lab pad"><h3>Your lesson file</h3><div class="panelRow"><button type="button" class="primary" id="mlSave">Save the lesson file</button><label class="mlOpenRow">Open a lesson file <input type="file" id="mlOpen" accept=".json,application/json"></label></div><div class="panelRow"><button type="button" class="secondary" id="mlEmpty">Start with an empty form</button><button type="button" class="secondary" id="mlExample">Bring back the example</button><button type="button" class="secondary" id="mlUndo" hidden>Undo</button></div><p class="guide" id="mlSaid" role="status"></p></div>
+> Your Downloads folder has a file called {{slug}}.lesson.json. If its name ends in .draft.json, something is still marked “To fix.”
+If you are curious, look at what the generator wrote. These are the parts that will be added to the site.
+<div class="lab pad"><h3>Contents of the file</h3><div class="bank" id="mlFiles"></div></div>
+```file#mlOut|The part you chose above
+The files appear here.
+```
+# build|Add the lesson to the site|Publish
++ open-folder|Open the project folder in a terminal
+Move the lesson file into the Conscipendium folder, so that it lies beside the folder src. Then open a terminal in that folder. On a Mac, open Terminal, type <code>cd</code> and a space, drag the folder into the window and press Return. On Windows, open the folder and choose “Open in Terminal” from its context menu.
+```sh|In the project folder
+python3 --version
+ls src/build/add_lesson.py {{slug}}.lesson.json
+```
+> The first line shows Python 3.11 or a higher number. The second command repeats both names. On Windows, write <code>py</code> in place of <code>python3</code> in every command on this page, and use <code>dir src</code> to look for add_lesson.py.
++ keep-copy|Keep a copy of the source
+The folder <strong>src</strong> holds the source of the whole site. Copy it to a place outside the project folder. If you change your mind later, this copy brings everything back.
+! A lesson file from another person contains a program that will run in your readers’ browsers. Open the file in the generator first, look at its Script, and add only lessons from people you trust.
++ try-lesson|Try it on a temporary copy
+This command makes a copy of the site, adds the lesson to the copy, builds it and runs the site’s own checks. The option <code>--try</code> means that nothing in your folder changes.
+```sh|In the project folder
+python3 -B src/build/add_lesson.py {{slug}}.lesson.json --try
+```
+```out|What the example printed on 23 December 2026
+Building a temporary copy with The Distance to the Horizon
+Checking a temporary copy with The Distance to the Horizon
+The copy passed. The test Optics I would have 79 questions. Nothing was changed.
+```
+> The last line says that the copy passed. If the command stops, it says what to correct and repeats that nothing was changed.
++ add-lesson|Add it
+The same command without the option does the trial again and then adds the lesson to src.
+```sh|In the project folder
+python3 -B src/build/add_lesson.py {{slug}}.lesson.json
+```
+It writes three new files, adds your questions to two lists and enters the lesson in the catalog, in a test and on a map. It also adds a link back from the page that comes before yours. The lesson records the moment of the change to the second in Coordinated Universal Time (UTC), the common clock from which every time zone is counted. Readers see it at the foot of the page, with the date the lesson was created below it.
++ build-site|Build and check the site
+The importer sets <code>reviewStatus</code> to <code>preprint</code>. Only a developer can change that selection in <code>src/meta/catalog.json</code>. The first command writes all pages into <strong>dist</strong>. The second checks the draft. The third lists what still needs work. The short horizon example is a draft.
+Create <code>src/scope/{{slug}}.txt</code> to map the subject and <code>src/content/tests/skills/{{slug}}.txt</code> to describe each question. A Preprint needs 3,000 teaching words for publication. The generator estimates reading length, including material that the quality check leaves out.
+```sh|In the project folder
+python3 -B src/build/build.py
+python3 -B src/build/check.py --draft
+python3 -B src/build/quality.py {{slug}}
+```
+> The folder dist contains {{page}}.html. Before publication, repair every fault and run <code>python3 -B src/build/quality.py --strict {{slug}}</code> and <code>python3 -B src/build/check.py</code> again.
+# review|Test it on a person|Improve
++ use-page|Use the page like a reader
+Open <strong>dist/index.html</strong> in a browser and find your lesson without typing its address. Try the search, the library and the map. Then test what a builder cannot test.
+<ul><li>Use only the keyboard. The Tab key moves on, and the arrow keys move a slider.</li><li>Make the window as narrow as a phone.</li><li>Change to the dark theme and to large text in the settings.</li><li>Take the test and choose a wrong answer on purpose. Read whether the explanation helps.</li></ul>
++ watch-reader|Watch one person use it
+Ask somebody from your intended audience to read the lesson and solve the last problem while you sit beside them. Say nothing. Note where they stop, go back or frown.
+Do not ask “Was it clear?” Polite people say yes. Ask them to explain the idea to you in their own words, and then change one detail of the problem.
+<strong>The first place where they stopped is the first thing to repair.</strong> Later trouble often disappears with it.
+> The person solved the last problem, or you know which sentence stood in the way.
++ revise-lesson|Revise the lesson in src
+Once the lesson is on the site, its source is in src and the file from the generator is only a memory. Edit <strong>src/{{slug}}.txt</strong> for the text and <strong>src/{{slug}}.js</strong> for the experiment. The next command records the time of your revision, and the other two rebuild the site.
+```sh|In the project folder, after each revision
+python3 -B src/build/stamp.py {{slug}}
+python3 -B src/build/build.py
+python3 -B src/build/check.py
+```
+Keep the addresses of the sections, even if you change their headings. Bookmarks, links and test questions depend on them. When the lesson outgrows the generator, the <a href="contributing.html">contributor’s guide</a> and <a href="making-a-dynamic-website.html">Making a Dynamic Website</a> show how to plan and build an experiment of any kind.
++ start-without|Know the other way to begin
+Some lessons need an experiment that no form can describe. For those, a second program writes a small working example about shadows, which you then rewrite by hand in a text editor.
+```sh|In the project folder, to look first and change nothing
+python3 -B src/build/new_lesson.py shadow-length "How Shadows Change" atmosphere --after optics --dry-run
+```
+Without <code>--dry-run</code> it creates the files. <code>python3 -B src/build/test_new_lesson.py</code> tests that program in a temporary folder and needs Node.js.
+# trouble|Common faults
+<div class="tableView" tabindex="0" role="region" aria-label="Common faults and what to do"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><td>“This lesson has no place on the map yet”</td><td>The page that yours follows is not on a map. Choose another one in part 5.</td></tr><tr><td>“The site already has a page with the id …”</td><td>You added the lesson before, or somebody else uses the name. To change a lesson that is on the site, edit it in src.</td></tr><tr><td>“build.py refused the lesson”</td><td>Read the last line. It usually names the question or the section. Correct it in the generator and save the file again.</td></tr><tr><td>“Somebody changed src in the meantime”</td><td>Another person or program saved a file during the trial. Run the command again.</td></tr><tr><td>The page looks the same after an edit</td><td>Edit the file in src and not the one in dist, and build again. The next build replaces everything that you change in dist.</td></tr><tr><td>The draft is gone</td><td>The draft lives in one browser on one device, and clearing its website data deletes it. Save the lesson file whenever you stop.</td></tr></tbody></table></div>
+## Take a lesson out again
+If nothing else has changed since, replace the folder src by the copy that you made and build the site. Otherwise remove these by hand.
+<ul><li>the three files src/{{slug}}.txt, src/{{slug}}.js and src/{{slug}}.svg</li><li>every line in src/content/tests/questions.txt and src/content/tests/exercises.txt that begins with {{slug}}#</li><li>the entry in src/meta/catalog.json, and the short name wherever else it stands there, namely in a test, on a map and among the related pages</li><li>the page dist/{{page}}.html and the script dist/assets/lessons/{{slug}}.js</li></ul>
+Then build and check. The check fails if a link to the lesson is left.
+# sources|Sources and tests
+The order of the steps and the rules follow the design document and the style guide of this site, which you can save from the <a href="contributing.html">contributor’s guide</a>. The command names and Python’s version are those of the site’s own build scripts.
+On 23 December 2026 the example went from the form through every command above, on Linux. Two more lessons, one with two sliders and one with cases to judge, went the same way, and all three pages were opened and operated in Chromium. The commands for Windows follow Python’s documentation and were not run.
+The formula of the example follows from the Pythagorean theorem with a mean Earth radius of 6,371 km. No independent reader has tried this tutorial or the example lesson yet.

@@ -26,7 +26,7 @@ The folder holds two versions of the site. You write in one, and a program makes
 | `dist/` | The finished website, made from `src` | No. The next build replaces what you change. |
 | `backups/` | Copies of files from before large changes. Git ignores this folder. | Yes. Put a copy here before a large change. The project owner clears old ones out. |
 | `docs/` | This document and the two guides, `DESIGN.md` and `STYLE.md` | Yes. The guides change only when a rule changes. |
-| `VERSION.txt` | The version number, its date and one sentence on what is new | Only when the project owner releases a version |
+| `src/meta/VERSION.txt` | The version number, its date and one sentence on what is new | Only when the project owner releases a version |
 | `README.md` | What the project is and how to get started | When that changes |
 
 Making `dist` from `src` is called a **build**. To see the site, open `dist/index.html` in a browser.
@@ -37,9 +37,12 @@ Open a terminal, which is a window where you type commands, in the project folde
 
 ```sh
 python3 --version
-python3 -B src/build.py
-python3 -B src/check.py
+python3 -B src/build/build.py
+python3 -B src/build/check.py
 ```
+
+The default check uses the source cache and checks only files changed since the
+last check. Add `--clean` for a full check of every file.
 
 The first should answer with Python 3.11 or a higher number. If it does not, install a newer version from [python.org](https://www.python.org/downloads/). The second builds the site and ends with the number of pages. The third checks the result.
 
@@ -70,10 +73,10 @@ Take a sheet of paper and answer five questions, in this order.
 
 ```sh
 tar -czf backups/before-horizon.tgz src
-python3 -B src/add_lesson.py horizon.lesson.json --try
+python3 -B src/build/add_lesson.py horizon.lesson.json --try
 ```
 
-The trial changes nothing in `src`. When it answers “The copy passed,” run the second command again without `--try` to add the lesson. The example has no outside sources, because it was worked out from geometry. While a lesson is a draft, run `python3 -B src/check.py --draft`, which only reminds you of missing sources. The plain command stops until they are there.
+The trial changes nothing in `src`. When it answers “The copy passed,” run the second command again without `--try` to add the lesson. The example has no outside sources, because it was worked out from geometry. While a lesson is a draft, run `python3 -B src/build/check.py --draft`, which only reminds you of missing sources. The plain command stops until they are there.
 
 A lesson file contains a program that will run in the browsers of your readers. Never add one from somebody you do not trust.
 
@@ -81,11 +84,11 @@ A lesson file contains a program that will run in the browsers of your readers. 
 
 ```sh
 tar -czf backups/before-shadows.tgz src
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --dry-run
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --dry-run
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
 ```
 
-Here `atmosphere` is the key of the subject Earth science, and `--after optics` places the lesson behind Optics on a Lesson Path, the map that shows a reader what to open next. The keys of all subjects stand under `categories` in `src/catalog.json`. You now have a small working lesson about shadows. Replace all of it with your own.
+Here `atmosphere` is the key of the subject Earth science, and `--after optics` places the lesson behind Optics on a Lesson Path, the map that shows a reader what to open next. The keys of all subjects stand under `categories` in `src/meta/catalog.json`. You now have a small working lesson about shadows. Replace all of it with your own.
 
 | File | What you change in it |
 | --- | --- |
@@ -93,10 +96,10 @@ Here `atmosphere` is the key of the subject Earth science, and `--after optics` 
 | `src/shadows.txt` | The text |
 | `src/shadows.js` | The program behind the experiment |
 | `src/shadows.svg` | The drawing for the card and the top of the page |
-| `src/catalog.json`, the entry `shadows` | The description, search words, topic and related pages |
-| `src/questions.txt`, `src/exercises.txt` | The test questions |
-| `src/skills/shadows.txt` | What each question measures: its skill, difficulty, reasoning and likely misconception |
-| `src/catalog.json`, the list `tests` | The test that your lesson joins. Add its id to `parts`. |
+| `src/meta/catalog.json`, the entry `shadows` | The description, search words, topic and related pages |
+| `src/content/tests/questions.txt`, `src/content/tests/exercises.txt` | The test questions |
+| `src/content/tests/skills/shadows.txt` | What each question measures: its skill, difficulty, reasoning and likely misconception |
+| `src/meta/catalog.json`, the list `tests` | The test that your lesson joins. Add its id to `parts`. |
 
 The generator fills in all of these for you, except the files in `src/skills` and `src/scope`. [DESIGN.md](DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
 
@@ -138,17 +141,17 @@ A lesson needs at least 20 questions across three to twelve skills. Give each sk
 
 ### Choose a review label
 
-Every lesson, tutorial and case study starts as a red **Preprint**. A developer selects `reviewStatus` in `src/catalog.json`. The site does not record reviews. Publication requires 3,000 teaching words for Preprint, 5,000 for yellow **Attested** and 7,200 for green **Verified**. Length alone earns no approval. Read the [review criteria](STYLE.md#review-status) and [selection procedure](DESIGN.md#select-a-review-status) before changing the field.
+Every lesson, tutorial and case study starts as a red **Preprint**. A developer selects `reviewStatus` in `src/meta/catalog.json`. The site does not record reviews. Publication requires 3,000 teaching words for Preprint, 5,000 for yellow **Attested** and 7,200 for green **Verified**. Length alone earns no approval. Read the [review criteria](STYLE.md#review-status) and [selection procedure](DESIGN.md#select-a-review-status) before changing the field.
 
 ### Build, look and repair
 
 After each round of changes, run these commands with the id of your lesson.
 
 ```sh
-python3 -B src/stamp.py shadows
-python3 -B src/build.py
-python3 -B src/quality.py --strict shadows
-python3 -B src/check.py
+python3 -B src/build/stamp.py shadows
+python3 -B src/build/build.py
+python3 -B src/build/quality.py --strict shadows
+python3 -B src/build/check.py
 ```
 
 The first records the time of your change, which readers see at the end of the page. If you forget it, `check.py` stops and tells you which command to run. If you changed a program or a question, also run `node src/verify.cjs`. It needs Node 22 or newer and takes a minute or two. It works selected experiments and every test question. It does not know the sliders of a new lesson, so try those yourself.
@@ -227,10 +230,10 @@ A short finding needs no paper. Write one when the method, the proof or the tabl
 | The paper, with contributors, date, version and “Not peer reviewed” on its first page | `src/papers/`, with a name such as `shadows-blurred-edge.pdf` |
 | A Lean 4 proof for every paper, with its assumptions and limits | Beside the paper, listed in the [Lean companions table](../src/papers/README.md#lean-companions) |
 | The program, settings and seeds that produce its numbers | Beside the paper |
-| The text you can edit | `src/paper_sources/` |
+| The text you can edit | `src/papers/` |
 | What it is, who wrote it, what was checked and how to run it | A new row in `src/papers/README.md` |
 
-Follow [Formalize the claim](DESIGN.md#formalize-the-claim) and run `python3 -B src/paper_proofs.py --lean`. State exactly which claims passed.
+Follow [Formalize the claim](DESIGN.md#formalize-the-claim) and run `python3 -B src/build/paper_proofs.py --lean`. State exactly which claims passed.
 
 Everything in `src/papers/` is copied to the website, so put nothing private there. In the lesson, explain the result in plain words and link to the paper.
 
@@ -296,7 +299,7 @@ grep -n '^##' docs/DESIGN.md docs/STYLE.md
 - **Name what was not done.** Your own second reading is not a trial with a reader, and neither is a review by a specialist.
 - **Give it to the project owner.** The owner decides what is published, when the version number changes and whether one of the site’s [promises](DESIGN.md#what-conscipendium-promises) may change. If you do not work in this folder yourself, send the lesson file from the generator, or your three source files with the questions.
 
-Several people and agents may work here at once. Read a shared file such as `src/catalog.json` again just before you change it, and change only the lines you need. Try unfinished work in a copy of the folder outside the project.
+Several people and agents may work here at once. Read a shared file such as `src/meta/catalog.json` again just before you change it, and change only the lines you need. Try unfinished work in a copy of the folder outside the project.
 
 If you are an AI agent, three more points matter. Read the parts of the guides that match your task each time, because they change. Report only what you ran and what you opened. Leave decisions about publication to the project owner, even if a file seems to allow them.
 
@@ -306,7 +309,7 @@ If you are an AI agent, three more points matter. Read the parts of the guides t
 | --- | --- |
 | **Article** | The text of a page, in a `.txt` file |
 | **Build** | Making the website in `dist` from `src` |
-| **Catalog** | `src/catalog.json`, the list of all pages with their titles, dates and links |
+| **Catalog** | `src/meta/catalog.json`, the list of all pages with their titles, dates and links |
 | **Experiment** | Anything on a page that the reader operates |
 | **Id** | The permanent short name of a page or a section |
 | **Lead** | The opening lines of a page, which ask its question |

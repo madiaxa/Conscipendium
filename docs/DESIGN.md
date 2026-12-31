@@ -381,10 +381,10 @@ A lesson follows [the shape of a lesson](#the-shape-of-a-lesson). This part cove
 A lesson teaches what something is and why it behaves as it does. A tutorial gives the steps for doing something and says how to tell that each step worked. Choose by asking what the reader will have at the end. Understanding calls for a lesson. A finished object calls for a tutorial. If a step needs a long explanation, put the explanation in a lesson and link to it.
 
 ```sh
-python3 -B src/new_lesson.py sundial "Read the Time from a Shadow" atmosphere --tutorial --after optics
+python3 -B src/build/new_lesson.py sundial "Read the Time from a Shadow" atmosphere --tutorial --after optics
 ```
 
-Tutorials live in the `tutorials` array of `src/catalog.json` and use the same `.txt`, `.js` and `.svg` files as lessons. They appear on the Tutorials tab, in search and under each of their subjects. Give each tutorial one stop on a Lesson Path. Tutorials have no test of their own. An entry needs every lesson field and these as well.
+Tutorials live in the `tutorials` array of `src/meta/catalog.json` and use the same `.txt`, `.js` and `.svg` files as lessons. They appear on the Tutorials tab, in search and under each of their subjects. Give each tutorial one stop on a Lesson Path. Tutorials have no test of their own. An entry needs every lesson field and these as well.
 
 | Field | Contents |
 | --- | --- |
@@ -436,7 +436,7 @@ Choose a case that a lesson makes easier to understand, and that makes the lesso
 Start one with this command. It names the lesson sections that the case uses, main lesson first.
 
 ```sh
-python3 -B src/new_lesson.py shadow-of-the-earth "The Shadow That Measured the Earth" mathematics --case geometry#triangleproof timekeeping#sky
+python3 -B src/build/new_lesson.py shadow-of-the-earth "The Shadow That Measured the Earth" mathematics --case geometry#triangleproof timekeeping#sky
 ```
 
 This creates a draft. It does not add questions or change the test topic. Before checking the case, replace the example, add the [questions](#questions) and stamp the page.
@@ -487,25 +487,25 @@ A scope file is a claim and not a proof. A program can see that a section named 
 
 ### Select a review status
 
-A developer sets `reviewStatus` by hand on the entry in `src/catalog.json`. The only values are `preprint`, `attested` and `verified`. Keep `kind`, the subject list `cats` and the optional list of refresher links `review` unchanged. A case study has its own label even when every related lesson is Verified.
+A developer sets `reviewStatus` by hand on the entry in `src/meta/catalog.json`. The only values are `preprint`, `attested` and `verified`. Keep `kind`, the subject list `cats` and the optional list of refresher links `review` unchanged. A case study has its own label even when every related lesson is Verified.
 
 1. **Start with Preprint.** Use `"reviewStatus": "preprint"` for every new lesson, tutorial or case study. Both the starter and the importer supply it. An imported file cannot set its own approval level. Leave this field off glossary entries, tests, projects, site information and simulations.
 2. **Check the edition.** Build the current source. Compare the page with the [review criteria and word floors](STYLE.md#review-status). Use the words in teaching sections. References, source listings, graphics and generated cross-links cannot close a gap. A higher scope floor still applies. If the page falls short, repair what the reader cannot yet do.
 3. **Select manually.** Confirm the required approvals directly for this edition. Change just the value on that page. A candidate for Attested needs another AI contributor and two or more human readers. Verified requires thorough approval by another AI agent and human experts, with at least three human readers attesting. No review log, identity field or signature is required. The site never infers a promotion from length, age, a passing check or inclusion in a collection.
-4. **Test before sharing.** Rebuild and run `python3 -B src/quality.py --strict ID` with the page id, then `python3 -B src/check.py`. Check the text and color on the card and the page. Filter by status, switch formats, try a combination with no matches and reset. Revert a premature promotion manually. A build is a preview and can show an unfinished Preprint.
+4. **Test before sharing.** Rebuild and run `python3 -B src/build/quality.py --strict ID` with the page id, then `python3 -B src/build/check.py`. Check the text and color on the card and the page. Filter by status, switch formats, try a combination with no matches and reset. Revert a premature promotion manually. A build is a preview and can show an unfinished Preprint.
 5. **Reconsider after changes.** New conclusions, changed assumptions, revised evidence, new problem solutions, different experiment behavior and substantial rewrites require fresh approval. Set the changed edition back to Preprint in the same edit unless the appropriate reviewers already approved it. A spelling fix that leaves meaning intact may keep its status. When a material error surfaces, stop distribution of the affected edition, correct it, identify the change near the affected claim and retest dependent examples, questions and links.
 
 The first migration marks every existing page in these three formats Preprint. A status-only edit leaves the original content dates in place. The build rejects a missing or unknown selection. The checker compares the catalog, the directory and the article. It can check word counts and structure but cannot judge an expert’s qualifications or verify anyone’s approval.
 
 ### The repair list
 
-`src/quality-debt.txt` lists the older pages that do not meet the bar yet. For listed Preprints, `check.py` reports quality faults and continues. A listed page marked Attested or Verified must pass the full bar. A repair exemption never makes a page ready to publish. A page that is not on the list must meet the whole bar, or `check.py` stops.
+`src/meta/quality-debt.txt` lists the older pages that do not meet the bar yet. For listed Preprints, `check.py` reports quality faults and continues. A listed page marked Attested or Verified must pass the full bar. A repair exemption never makes a page ready to publish. A page that is not on the list must meet the whole bar, or `check.py` stops.
 
 ```sh
-python3 -B src/quality.py                # every page, sorted by the number of faults
-python3 -B src/quality.py etruscan       # one page, with every fault
-python3 -B src/quality.py --strict trig  # exit with failure for any fault, even on the list
-python3 -B src/quality.py --settle       # take repaired pages off the list
+python3 -B src/build/quality.py                # every page, sorted by the number of faults
+python3 -B src/build/quality.py etruscan       # one page, with every fault
+python3 -B src/build/quality.py --strict trig  # exit with failure for any fault, even on the list
+python3 -B src/build/quality.py --settle       # take repaired pages off the list
 ```
 
 Build first, because the program reads `dist`. Run `--strict` without page ids to audit the whole collection without exemptions. Use `--settle` only after checking the proposed removals by hand. Never add a page to the list. A page that has left it stays under the full check.
@@ -550,7 +550,7 @@ This shortened example uses an existing case. When you add your own, use the new
 - `question` is a full sentence and the only question that the panel shows. It may repeat the question in the lead.
 - `related` is for other pages. Do not repeat the lessons from `ideas`.
 - A case study does not go on a Lesson Path.
-- After the last edit run `python3 -B src/stamp.py ID`.
+- After the last edit run `python3 -B src/build/stamp.py ID`.
 
 ### Order of the article
 
@@ -648,21 +648,21 @@ For example, if a checker verified that tiles cover the plane, name that stateme
 
 A short finding needs no paper. Write one when the method, the proof or the tables would interrupt the lesson.
 
-1. Name the file after the lesson and the subject, as in `optnet-sleep-replay.pdf`. Put it in `src/papers/`, with the program, the settings and the seeds that produce its numbers. The build publishes every nonhidden file at this level. Keep drafts, private data and temporary output elsewhere. Put the editable text in `src/paper_sources/`.
+1. Name the file after the lesson and the subject, as in `optnet-sleep-replay.pdf`. Put it in `src/papers/`, with the program, the settings and the seeds that produce its numbers. The build publishes every nonhidden file at this level. Keep drafts, private data and temporary output elsewhere. Put the editable text in `src/papers/`.
 2. On the first page, give the title, the contributors, the date, the version and the words “Not peer reviewed.” Do not add the name of a journal, a university or a reviewer who took no part.
 3. Follow the usual order: summary, question, earlier work, method, results, limits, conclusion and references. Open every reference before you cite it.
 4. Add a row to `src/papers/README.md` that says what the paper is, who wrote it, what has been checked and how to run the program.
 5. **Every research paper must include a Lean 4 formalization.** This applies to mathematical and empirical work, corrections and revised editions. Publish a self-contained `.lean` file in `src/papers/` alongside each PDF. Two editions may share one file if it addresses the claims of both, including any correction.
 6. In the lesson, explain the idea and the result in plain words, then link to the paper and its Lean companion or its entry in Releases. A reader must not need the paper to follow the page.
 
-`src/paper_sources/render.py` shows how the earlier papers were set. The papers behind the lesson Tiling the Planes came first and set the pattern for the warnings.
+`src/papers/render.py` shows how the earlier papers were set. The papers behind the lesson Tiling the Planes came first and set the pattern for the warnings.
 
 ### Formalize the claim
 
 Pick a result the paper relies on. Define the objects in Lean and state the hypotheses explicitly. For a mathematical paper, formalize the main argument and identify any remaining lemmas or steps outside the proof. For an experiment, prove a property of the method or check a reported comparison from the recorded inputs. A proof about an idealized update does not establish an accuracy gain on new data. Include the assumptions, units, rounding convention and source of any constants. Do not assume the conclusion, introduce unproved axioms or leave proof holes.
 
 - Add a row for **each PDF** to the Lean companions table in `src/papers/README.md`. Follow its four columns exactly. Name a theorem, describe its scope in plain words and record the compiler version, dependencies, check date and outcome. Add the current PDF as the title link in a Releases entry. The builder places the Lean source and scope beside it and links earlier editions.
-- Run `python3 -B src/paper_proofs.py --lean` from the project root before publication. It checks the index and the archived trial inputs and runs Lean on each registered file. For one file, run `lean src/papers/Nagata.lean` with the corresponding filename. The current target is Lean 4.37.1 with the bundled libraries.
+- Run `python3 -B src/build/paper_proofs.py --lean` from the project root before publication. It checks the index and the archived trial inputs and runs Lean on each registered file. For one file, run `lean src/papers/Nagata.lean` with the corresponding filename. The current target is Lean 4.37.1 with the bundled libraries.
 - The normal build checks coverage and entry points. It cannot certify proofs. If the compiler has not run successfully, say **compiler verification pending**. Reserve “formally verified” for the precise statement that passed. Leave the independent review, replication and peer review status separate. Recheck the formalization whenever the method, proof or data changes.
 
 ### Check, correct and review
@@ -680,7 +680,7 @@ Pick a result the paper relies on. Define the objects in Lean and state the hypo
 
 A glossary entry teaches one term in about 300 words. A reader who arrives from a search should understand it without opening another page. Teach the idea in a lesson as well, and add an entry when the term returns in several places.
 
-Copy an entry in the `glossary` array of `src/catalog.json` and keep the array in alphabetical order. The entry needs the fields of a lesson, with the topic `Glossary`, and these as well.
+Copy an entry in the `glossary` array of `src/meta/catalog.json` and keep the array in alphabetical order. The entry needs the fields of a lesson, with the topic `Glossary`, and these as well.
 
 | Field | Contents |
 | --- | --- |
@@ -689,7 +689,7 @@ Copy an entry in the `glossary` array of `src/catalog.json` and keep the array i
 | `wiki` | Optional. A verified address in the English Wikipedia. Leave the field out if there is no matching page. |
 | `exclude` | Optional. Ids of pages where the word has another meaning |
 
-Write the article in `src/terms/ID.txt`, in the grammar of a lesson.
+Write the article in `src/content/glossary/ID.txt`, in the grammar of a lesson.
 
 1. `# idea|A specific title`. Two or three paragraphs. Begin with a situation that everyone knows, explain the idea, and then set the name in bold with `<strong>`.
 2. `# example|A worked example`. Real numbers or a real case.
@@ -708,7 +708,7 @@ Older entries kept their text in the catalog fields `example`, `check` and `try`
 
 Add an experiment wherever a quantity can change, a rule can be applied or two cases can be compared.
 
-1. Write `src/terms/ID.js` inside `;(function(){ … })()`. The helpers in `src/terms/kit.js` do most of the work: `termSliders` for quantities, `termChoice` for versions, `termCases` for deciding real cases, `termButtons` for steps, `termPlot` for a graph, `termShow` for a drawing and `termSay` for the answer in words. Copy `src/terms/term-standard-deviation.js` as a model.
+1. Write `src/content/glossary/ID.js` inside `;(function(){ … })()`. The helpers in `src/content/glossary/kit.js` do most of the work: `termSliders` for quantities, `termChoice` for versions, `termCases` for deciding real cases, `termButtons` for steps, `termPlot` for a graph, `termShow` for a drawing and `termSay` for the answer in words. Copy `src/content/glossary/term-standard-deviation.js` as a model.
 2. Use the numbers of the worked example as the starting values, so that the reader can compare the two.
 3. Move every control to both ends and look at the page at 360 pixels, in the dark theme and with text at 175%.
 
@@ -755,7 +755,7 @@ The addresses are `tests.html#practice/calculus`, with any mode and page id, and
 
 ### Describe each question
 
-**Every question needs a skill, a difficulty, a kind of reasoning and a likely misconception.** They stand in `src/skills/`, in one file for each page, such as `src/skills/neural.txt`. The questions themselves stay in the files named below. A line that begins with `#` names a skill, and the lines below it describe the questions that measure it:
+**Every question needs a skill, a difficulty, a kind of reasoning and a likely misconception.** They stand in `src/content/tests/skills/`, in one file for each page, such as `src/content/tests/skills/neural.txt`. The questions themselves stay in the files named below. A line that begins with `#` names a skill, and the lines below it describe the questions that measure it:
 
     # backprop|Backpropagation|backprop|Go through the chain rule experiment again|Find the gradient of a shared filter weight > neural#architectures
     Which calculus rule lets gradients|1|recall|3=A layer is seen as a product of functions and not as a function inside a function.
@@ -807,13 +807,13 @@ A topic with 58 questions on one lesson and two on another reaches 60 and still 
 
 ### Multiple-choice questions
 
-These stand in `src/questions.txt`, one on each line. A line holds the lesson and the section joined by # (such as `proofs#language`), the question, the correct answer, three or more wrong answers and the reason. Vertical bars separate them, so a line has at least seven parts.
+These stand in `src/content/tests/questions.txt`, one on each line. A line holds the lesson and the section joined by # (such as `proofs#language`), the question, the correct answer, three or more wrong answers and the reason. Vertical bars separate them, so a line has at least seven parts.
 
 **Every multiple-choice question has at least four different answers**, one of them right. Each wrong answer is a mistake that somebody could really make, is clearly wrong to an expert, and has about the length and form of the right one.
 
 ### Written questions
 
-These go in `src/exercises.txt`, one on each line:
+These go in `src/content/tests/exercises.txt`, one on each line:
 
     lesson#section|kind|question|body|explanation
 
@@ -831,7 +831,7 @@ Backticks mark code and single asterisks mark italics in all questions. A questi
 
 ### Interactive questions
 
-These go in `src/figures.js`. Each is one call at the beginning of a line, because the builder reads the address from there:
+These go in `src/content/lessons/figures.js`. Each is one call at the beginning of a line, because the builder reads the address from there:
 
 | Call | What the reader does |
 |---|---|
@@ -976,7 +976,7 @@ Keep every address and every section id once it is public. Other pages, test que
 
 ### The zoom on the Welcome page
 
-The Welcome page zooms from the Moon to a molecule as the reader scrolls. The captions are the list `ZOOM` in `src/front.py`, and each row names a page and a section of it. The pictures are the list `zoomScenes` in `src/zoom.js`, in the same order. A picture is drawn once around the point 0,0, where a round lens holds the next picture at a sixteenth of its size. Keep the subject within 450 units of that point and leave the middle free for the lens. A new step needs a caption, a picture, a row of gradients in `zoomInks` and a power of ten in `zoomPowers`. `node src/verify.cjs` checks that the four agree.
+The Welcome page zooms from the Moon to a molecule as the reader scrolls. The captions are the list `ZOOM` in `src/content/pages/front.py`, and each row names a page and a section of it. The pictures are the list `zoomScenes` in `src/content/pages/zoom.js`, in the same order. A picture is drawn once around the point 0,0, where a round lens holds the next picture at a sixteenth of its size. Keep the subject within 450 units of that point and leave the middle free for the lens. A new step needs a caption, a picture, a row of gradients in `zoomInks` and a power of ten in `zoomPowers`. `node src/verify.cjs` checks that the four agree.
 
 ## Pages about the site
 
@@ -984,7 +984,7 @@ The `pages` array of the catalog holds pages that describe the site and do not t
 
 **About.** The About page introduces the site by letting the reader use it, so keep its text short and let each part do something.
 
-**The story.** It is one function, `scene(p, id, w, h)` in `src/about.js`, which draws the picture for any position from 0 to 7. To change a step, edit its text in `src/about.txt` and the numbers for that position in the script.
+**The story.** It is one function, `scene(p, id, w, h)` in `src/content/pages/about.js`, which draws the picture for any position from 0 to 7. To change a step, edit its text in `src/content/pages/about.txt` and the numbers for that position in the script.
 
 **The rest of the page** follows the scroll too. `arts` draws the four cards of A place to start, `ringScene` the rings, `dotScene` the lessons that gather by subject, and `endScene` the return of the drop. Each takes a position and `calm`, which is true for a reader who asks for less motion. With `calm`, nothing may change place in view. It may only fade. To add a scene, write an `abTell` block in `about.txt` with one `li` for each caption, and call `tell(id, draw)`.
 
@@ -994,21 +994,21 @@ The `pages` array of the catalog holds pages that describe the site and do not t
 
 **The license.** Keep `LICENSE` beside `src`. The builder copies it to `dist/LICENSE.txt`. The footer links to it on each page. Keep separate notices with third-party material and identify exceptions in About.
 
-**The version.** `VERSION.txt`, beside `src`, is the only place that says which version this is. It holds the number, the day and one sentence on what is new. The foot of every page, About and the box at the top of Releases take them from there. Only the project owner decides when the number changes. To change it:
+**The version.** `src/meta/VERSION.txt`, is the only place that says which version this is. It holds the number, the day and one sentence on what is new. The foot of every page, About and the box at the top of Releases take them from there. Only the project owner decides when the number changes. To change it:
 
-1. Edit the three lines in `VERSION.txt`.
-2. Copy the newest `relVersion` in `src/releases.txt`, describe the changes and give it the new number, day and id. The id is the number with hyphens, such as `v0-1-0`. Leave the older entries as they are, because they record the past.
-3. Run `python3 -B src/build.py`. It stops and says what is missing if the two files disagree.
+1. Edit the three lines in `src/meta/VERSION.txt`.
+2. Copy the newest `relVersion` in `src/content/pages/releases.txt`, describe the changes and give it the new number, day and id. The id is the number with hyphens, such as `v0-1-0`. Leave the older entries as they are, because they record the past.
+3. Run `python3 -B src/build/build.py`. It stops and says what is missing if the two files disagree.
 
 `{{version}}`, `{{versionDay}}`, `{{versionAnchor}}` and `{{versionSummary}}` stand for the values on About and Releases. Never type the current number anywhere else. An optional `hundredth` field in `catalog.json` can name the hundredth lesson for a note on Welcome. It is not set now.
 
-**Releases.** `src/releases.txt` holds the announcements, the newest first. It opens on the color field of the other main pages, with the two newest items and links to its three sections. `releases_header` in `build.py` builds that field. Below it, papers stand as cards and versions on a time line. It has no contents list on a wide screen. The list stays in the menu on a narrow one.
+**Releases.** `src/content/pages/releases.txt` holds the announcements, the newest first. It opens on the color field of the other main pages, with the two newest items and links to its three sections. `releases_header` in `build.py` builds that field. Below it, papers stand as cards and versions on a time line. It has no contents list on a wide screen. The list stays in the menu on a narrow one.
 
 - *A paper or finding.* Copy a `relItem` into the group of its lesson. Give the date, the standing, the title as a link to the file in `src/papers`, and one to three sentences with the result and its limits. `data-standing` is `tested`, `no` or `proof`, and the filter in `releases.js` uses it. Take the standing and the numbers from the Exploration of the lesson, and change both places together. [The status of a finding](STYLE.md#the-status-of-a-finding) explains the labels. Keep the warning above the list.
 - *A version.* Copy a `relVersion` and say what a reader can now do. Leave out files and tests.
-- *The two boxes at the top* name the newest paper and the newest version. Update the first with its list, then stamp the page. The second fills itself from `VERSION.txt`.
+- *The two boxes at the top* name the newest paper and the newest version. Update the first with its list, then stamp the page. The second fills itself from `src/meta/VERSION.txt`.
 
-**Keeping it current.** Replace a stop when the collection takes a new direction, and keep the list to about six. When you change how the site is built or what it stores, update `src/about.txt`.
+**Keeping it current.** Replace a stop when the collection takes a new direction, and keep the list to about six. When you change how the site is built or what it stores, update `src/content/pages/about.txt`.
 
 ## Lesson Paths
 
@@ -1016,8 +1016,8 @@ A Lesson Path answers “What do I read next?” There are two kinds, and both s
 
 | Kind | What it is | Where it is written |
 | --- | --- | --- |
-| Broad path | A whole subject as a map with branches. Every lesson and tutorial stands on exactly one. | The list `paths` in `src/catalog.json` |
-| Focused path | Three to eight pages, from any subject, that lead to one goal, such as Neural Networks or Dynamical Systems. A page can stand on many. | `src/trails.txt` |
+| Broad path | A whole subject as a map with branches. Every lesson and tutorial stands on exactly one. | The list `paths` in `src/meta/catalog.json` |
+| Focused path | Three to eight pages, from any subject, that lead to one goal, such as Neural Networks or Dynamical Systems. A page can stand on many. | `src/content/paths/trails.txt` |
 
 Each lesson page shows its place on its broad path at the top. At the end it offers the choices that follow and names the focused paths that lead through it. The builder draws all of this, so you never draw a line yourself.
 
@@ -1037,13 +1037,13 @@ Without JavaScript, the page shows both kinds of paths in full, one after the ot
 
 Starting a path, a route or the reader’s own path writes the same record, `learning-route-v1`. A path adds `name` and `from`, which is its address on this page. The bar at the top of each page then follows it.
 
-On a line, the distance before a stop shows its share of the study time. A lesson is a circle and a tutorial is a square. `TUTORIAL` in `src/paths.py` sets the length at which a tutorial is drawn, 60 minutes, because its real time can be weeks. `GOALS` holds the suggestions of the planner: a phrase that begins with a verb, and the page where the reader can do it.
+On a line, the distance before a stop shows its share of the study time. A lesson is a circle and a tutorial is a square. `TUTORIAL` in `src/content/pages/paths.py` sets the length at which a tutorial is drawn, 60 minutes, because its real time can be weeks. `GOALS` holds the suggestions of the planner: a phrase that begins with a verb, and the page where the reader can do it.
 
 `src/deep.css` holds the look of this page. `src/paths.css` styles the path links on lesson and tutorial pages.
 
 ### Add a focused path
 
-Each path in `src/trails.txt` has two lines and stands under the id of its broad path.
+Each path in `src/content/paths/trails.txt` has two lines and stands under the id of its broad path.
 
 ```
 # higher-mathematics
@@ -1124,20 +1124,20 @@ The planner follows these rules recursively from the goal. It lists a shared req
 2. **Continue or branch.** If most readers of that lesson would want the new page next, put its id into `pages` directly after it. If the page takes the idea somewhere else, start a new branch with `after`. Compare two orders by asking what a reader would be missing in each. The lesson on P versus NP, for example, follows Logic, because it builds on the idea of a problem that no method decides.
 3. **Keep one place.** A page stands on the maps once. If it suits a second place, name it under `leads` there.
 4. **Read the choices.** Build, open the lesson before the new page, and read its choices as a newcomer. Two reasons that sound alike do not help anyone choose.
-5. **Check the ends.** `src/check.py` stops if a lesson or tutorial is on no map. It names a page with nothing after it, and then the branch needs `leads`.
+5. **Check the ends.** `src/build/check.py` stops if a lesson or tutorial is on no map. It names a page with nothing after it, and then the branch needs `leads`.
 
 The scaffold can do the second step. Choose one of the following commands. The first continues a branch and the second starts a new one. Both create the same page id.
 
 ```sh
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --branch "Light in straight lines" --why "Use a post and its shadow to measure the height of the Sun."
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --branch "Light in straight lines" --why "Use a post and its shadow to measure the height of the Sun."
 ```
 
-Start a new map only when at least four pages share a goal that no other map serves. Give it an `id` that no page uses, because maps and pages share the addresses `paths.html#…`. Add focused paths for it in `src/trails.txt`. A branch may be as deep as its subject needs. If a change moves a page, readers keep their progress, because it is stored with the page and not with the map.
+Start a new map only when at least four pages share a goal that no other map serves. Give it an `id` that no page uses, because maps and pages share the addresses `paths.html#…`. Add focused paths for it in `src/content/paths/trails.txt`. A branch may be as deep as its subject needs. If a change moves a page, readers keep their progress, because it is stored with the page and not with the map.
 
 ### Study time
 
-A lesson’s study time is its reading time plus three minutes for each experiment, rounded up to five minutes. An experiment is a block with the class `lab`. The time of a branch and of a map is the sum of its lessons. A tutorial shows the `time` from its catalog entry and is counted separately, because most of its work happens away from the page. Tests are not included. If readers report a different time, change the rule in `src/build.py` and not a single page.
+A lesson’s study time is its reading time plus three minutes for each experiment, rounded up to five minutes. An experiment is a block with the class `lab`. The time of a branch and of a map is the sum of its lessons. A tutorial shows the `time` from its catalog entry and is counted separately, because most of its work happens away from the page. Tests are not included. If readers report a different time, change the rule in `src/build/build.py` and not a single page.
 
 ### What the reader’s browser remembers
 
@@ -1168,14 +1168,14 @@ Scrolling past a section does not finish a lesson. Only the reader can say that.
 
 A project gives the reader a problem to solve independently. It is optional from any route. It has a permanent address under `projects.html#` and a corresponding entry in Browse, Search and the resource lists on the relevant paths.
 
-- Write a `Brief` in `src/projects.py`. State the deliverable and the decision it supports. Name the knowledge and tools, give an honest time range, set constraints and say how a second reader could check success. Use `id#section` for background and a simulation id for a working tool. Follow both directions after building.
+- Write a `Brief` in `src/content/pages/projects.py`. State the deliverable and the decision it supports. Name the knowledge and tools, give an honest time range, set constraints and say how a second reader could check success. Use `id#section` for background and a simulation id for a working tool. Follow both directions after building.
 - Make each rubric item an observable test. Give credit for a defensible counterexample. Reveal a hint and one possible approach separately. End with a change of conditions that calls for further investigation. The checklist is a private self-review. It never changes test scores or marks a lesson complete.
-- To compare cases, add a row to `pairs` in `src/projects.py`. Pose a shared question, cite one relevant passage in each case, explain the different evidence and ask what conclusion would survive the comparison. Both cases link back. Keep primary evidence with its source case.
-- Add one line to `src/extensions.txt` per tutorial in the form `id|new task|observable check`. Change one constraint on the finished work. A reader who skips the challenge must still have the promised result and be able to finish the tutorial.
+- To compare cases, add a row to `pairs` in `src/content/pages/projects.py`. Pose a shared question, cite one relevant passage in each case, explain the different evidence and ask what conclusion would survive the comparison. Both cases link back. Keep primary evidence with its source case.
+- Add one line to `src/content/lessons/extensions.txt` per tutorial in the form `id|new task|observable check`. Change one constraint on the finished work. A reader who skips the challenge must still have the promised result and be able to finish the tutorial.
 
 ## Topics and simulations
 
-The page `topics.html` and all simulation addresses go by the name **Laboratory**. Add a matching line to `src/investigations.txt` in the form `id|investigation|challenge|check`. Explore starts with the existing question. Investigate asks for a prediction, a controlled change and evidence. Challenge specifies an outcome and hides a way to check it until requested. Use quantities the model actually exposes. Switching modes must leave the running model alone. Each mode with notes has its own browser record.
+The page `topics.html` and all simulation addresses go by the name **Laboratory**. Add a matching line to `src/content/lessons/investigations.txt` in the form `id|investigation|challenge|check`. Explore starts with the existing question. Investigate asks for a prediction, a controlled change and evidence. Challenge specifies an outcome and hides a way to check it until requested. Use quantities the model actually exposes. Switching modes must leave the running model alone. Each mode with notes has its own browser record.
 
 An experiment inside a lesson can appear directly in the Laboratory index. Give a lab container a descriptive first `h3`, and preferably an explicit stable id. The builder supplies a fragment from an unmarked heading when possible. The index links to the original controls in the lesson. For an experiment that also works independently, use one implementation taking the mounting element as an argument. See `src/orbit.js` and its two callers in the mathematics simulations and the corresponding lessons. Exercise the same numerical examples in `src/fieldwork.cjs`.
 
@@ -1196,8 +1196,8 @@ The three simulations of a subject should differ in kind. A game, a model with s
 
 ### Add a simulation
 
-1. Add a row to the subject in `SIMS` in `src/topics.py`. In `SECTIONS`, give its id a space-separated list of section references, such as `market#book flashcrash#book` for `order-book`. Each page must also appear in the row.
-2. Write a function with the same id in `src/topics/<subject>.js`.
+1. Add a row to the subject in `SIMS` in `src/content/pages/topics.py`. In `SECTIONS`, give its id a space-separated list of section references, such as `market#book flashcrash#book` for `order-book`. Each page must also appear in the row.
+2. Write a function with the same id in `src/content/topics/<subject>.js`.
 3. Build and check. `check.py` fails if an id has no function, and it names lessons in `SIMS` that no longer exist.
 4. Try the first setting, both ends of every control, the keyboard, a phone width and both themes. Then leave during a run and come back.
 
@@ -1262,12 +1262,12 @@ Everything runs in the reader’s browser, with one exception. The button “Run
 Work in the package root, the folder that contains `src` and `docs`, with Python 3.11 or later. No packages, server, account or build service are required. Keep the source folder intact.
 
 ```sh
-python3 -B src/build.py
-python3 -B src/check.py
+python3 -B src/build/build.py
+python3 -B src/build/check.py
 node src/verify.cjs
 ```
 
-After a change to `edition.py`, also run `python3 -B src/test_citations.py`. After a change to status or quality rules, run `python3 -B src/test_quality.py`. Keep the status minimums in `edition.REVIEW_LEVELS`, the guide and the boundary tests in agreement.
+After a change to `edition.py`, also run `python3 -B src/build/test_citations.py`. After a change to status or quality rules, run `python3 -B src/build/test_quality.py`. Keep the status minimums in `edition.REVIEW_LEVELS`, the guide and the boundary tests in agreement.
 
 | Command | What it does | What it cannot tell you |
 | --- | --- | --- |
@@ -1317,13 +1317,13 @@ Several people or agents may work on the same folder at once.
 
 ## Add a lesson
 
-Choose a short name for the source files, such as `shadows`. This **slug** becomes the page id. Begin with a letter and use lower-case letters, digits and hyphens. Find the subject key under `categories` in `src/catalog.json`.
+Choose a short name for the source files, such as `shadows`. This **slug** becomes the page id. Begin with a letter and use lower-case letters, digits and hyphens. Find the subject key under `categories` in `src/meta/catalog.json`.
 
 Preview the entry with the first command. Run the second once to create the article, script, drawing and catalog entry. If you already created `shadows` in [Add a page to a path](#add-a-page-to-a-path), skip both commands.
 
 ```sh
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --dry-run
-python3 -B src/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics --dry-run
+python3 -B src/build/new_lesson.py shadows "How Shadows Change" atmosphere --after optics
 ```
 
 The generator refuses a slug or title already in use. The draft demonstrates a shadow experiment. It has no test questions. To finish a lesson, follow these steps.
@@ -1332,77 +1332,77 @@ The generator refuses a slug or title already in use. The draft demonstrates a s
 2. Confirm its [path and prerequisites](#add-a-page-to-a-path). Add it to a [test topic](#how-a-test-is-put-together) and write the questions.
 3. [Stamp](#dates-and-times) the finished lesson, [build and check](#build-and-check), then follow the [acceptance checks](#acceptance-checks).
 
-If you change the generator itself, run `python3 -B src/test_new_lesson.py` with Node available. It tests path placement, conflicts and the generated slider without building the site.
+If you change the generator itself, run `python3 -B src/build/test_new_lesson.py` with Node available. It tests path placement, conflicts and the generated slider without building the site.
 
 ### Where things live
 
 | Source | Responsibility |
 | --- | --- |
 | **Content** | |
-| `src/catalog.json` | Every page, subject, map, test topic and glossary entry, with addresses, dates and links |
-| `src/terms/` | The article and the experiment of each glossary entry, and `kit.js`, the helpers that the experiments share |
+| `src/meta/catalog.json` | Every page, subject, map, test topic and glossary entry, with addresses, dates and links |
+| `src/content/glossary/` | The article and the experiment of each glossary entry, and `kit.js`, the helpers that the experiments share |
 | `src/shadows.txt` | The article of one page, with its controls, examples and references |
 | `src/shadows.js` | Behavior for this page only |
 | `src/shadows.svg` | The inside of the drawing for its card and masthead |
-| `src/questions.txt`, `src/exercises.txt`, `src/figures.js` | Multiple-choice, written and interactive questions |
-| `src/skills/`, `src/scope/` | For each page, the descriptions of its questions and its [scope file](#the-scope-file) |
-| `src/releases.txt`, `src/releases.js` | The Releases page and its filter |
-| `src/paper_sources/` | The editable text of those papers and the program that sets them |
+| `src/content/tests/questions.txt`, `src/content/tests/exercises.txt`, `src/content/lessons/figures.js` | Multiple-choice, written and interactive questions |
+| `src/content/tests/skills/`, `src/scope/` | For each page, the descriptions of its questions and its [scope file](#the-scope-file) |
+| `src/content/pages/releases.txt`, `src/content/pages/releases.js` | The Releases page and its filter |
+| `src/papers/` | The editable text and PDFs of those papers, plus the programs that set them |
 | `src/images/`, `src/fonts/` | Outside images and the display typeface, copied unchanged |
 | `src/papers/` | Papers written for the site and the files that belong to them. The build copies them unchanged to `dist/assets/papers/`. [Write the paper](#write-the-paper) has the rules. |
 | **Shared look and behavior** | |
 | `src/neural.html` | The Neural Networks article, and the shell that every page shares. Preserve the first h1 and the boundaries of the article. |
 | `src/style.css`, `src/mark.svg` | Colors, layout, components and the logo |
 | `src/shared.js` | Search, settings, bookmarks, filters, dialogs, contents and the reusable controls |
-| `src/learning.py`, `src/journey.js`, `src/learning.css` | [Learning routes](#learning-routes) |
+| `src/content/pages/learning.py`, `src/journey.js`, `src/learning.css` | [Learning routes](#learning-routes) |
 | `src/directory.css`, `src/fieldwork.css`, `src/orbit.js` | Styles for the main pages and for investigations, and a model that a lesson and the Laboratory share |
 | **Pages with a look or a list of their own** | |
-| `src/front.py`, `src/front.js`, `src/zoom.js` | The Welcome page: its text and layout, the cannon, the suggestions and the zoom |
-| `src/about.txt`, `src/about.js` | The About page. It comes from the `pages` array of the catalog. |
+| `src/content/pages/front.py`, `src/content/pages/front.js`, `src/content/pages/zoom.js` | The Welcome page: its text and layout, the cannon, the suggestions and the zoom |
+| `src/content/pages/about.txt`, `src/content/pages/about.js` | The About page. It comes from the `pages` array of the catalog. |
 | `src/poster.css` | The look of Welcome and About |
-| `src/paths.py`, `src/trails.txt`, `src/paths.js`, `src/paths.css`, `src/deep.css` | Lesson Paths: the broad and focused paths, the choices at the end of a page and the reader’s progress. `deep.css` holds the look of `paths.html` only. |
-| `src/topics.py`, `src/topics.js`, `src/topics.css`, `src/topics/`, `src/investigations.txt` | The Laboratory and its simulations |
-| `src/projects.py`, `src/projects.js`, `src/extensions.txt` | Projects, comparisons and the extension challenges of tutorials |
-| `src/tests.js`, `src/tests.css` | The Tests page: setup, questions, results and their styles |
+| `src/content/pages/paths.py`, `src/content/paths/trails.txt`, `src/paths.js`, `src/paths.css`, `src/deep.css` | Lesson Paths: the broad and focused paths, the choices at the end of a page and the reader’s progress. `deep.css` holds the look of `paths.html` only. |
+| `src/content/pages/topics.py`, `src/topics.js`, `src/topics.css`, `src/content/topics/`, `src/content/lessons/investigations.txt` | The Laboratory and its simulations |
+| `src/content/pages/projects.py`, `src/projects.js`, `src/content/lessons/extensions.txt` | Projects, comparisons and the extension challenges of tutorials |
+| `src/content/tests/tests.js`, `src/content/tests/tests.css` | The Tests page: setup, questions, results and their styles |
 | `src/chessboard.js` | The rules and the board used by the chess lessons and the tests |
 | **Tools** | |
-| `src/build.py`, `src/edition.py` | The parser, page generation, cross-links, dates and directories |
-| `src/check.py`, `src/verify.cjs`, `src/fieldwork.cjs` | The checks |
-| `src/quality.py`, `src/quality-debt.txt`, `src/assess.py` | The quality bar, [the repair list](#the-repair-list) and the question descriptions |
-| `src/test_quality.py`, `src/test_citations.py` | Tests of the status rules and the citations |
-| `src/paper_proofs.py` | The check of the Lean companions of the papers |
-| `src/new_lesson.py`, `src/add_lesson.py`, `src/test_new_lesson.py` | Starting a page, adding a file from the lesson generator, and the test of the scaffold |
-| `src/stamp.py`, `src/revisions.json` | The time of the last update, and the text fingerprint of each page at that time |
-| `src/offline.py`, `src/offline.js` | The unfinished packer described under [The optional single file](#the-optional-single-file) |
+| `src/build/build.py`, `src/build/edition.py` | The parser, page generation, cross-links, dates and directories |
+| `src/build/check.py`, `src/verify.cjs`, `src/fieldwork.cjs` | The checks |
+| `src/build/quality.py`, `src/meta/quality-debt.txt`, `src/build/assess.py` | The quality bar, [the repair list](#the-repair-list) and the question descriptions |
+| `src/build/test_quality.py`, `src/build/test_citations.py` | Tests of the status rules and the citations |
+| `src/build/paper_proofs.py` | The check of the Lean companions of the papers |
+| `src/build/new_lesson.py`, `src/build/add_lesson.py`, `src/build/test_new_lesson.py` | Starting a page, adding a file from the lesson generator, and the test of the scaffold |
+| `src/build/stamp.py`, `src/meta/revisions.json` | The time of the last update, and the text fingerprint of each page at that time |
+| `src/build/offline.py`, `src/offline.js` | The unfinished packer described under [The optional single file](#the-optional-single-file) |
 | **Listings shown in lessons** | |
-| `src/network.py`, `src/model_file.py`, `src/zeta.py` | Neural exercises and precomputed tuning scores. The builder inserts the first two into the lesson. |
+| `src/spaces/network.py`, `src/build/model_file.py`, `src/content/lessons/zeta/zeta.py` | Neural exercises and precomputed tuning scores. The builder inserts the first two into the lesson. |
 | `src/accounts.py` | A small web server, shown in full in the lesson that uses the line `__ACCOUNTS__` |
 | `src/fluid.js`, `src/fluid-page.js` | The simulator in Meteorology and Fluid Dynamics II. Lines `// == name ==` divide it into parts. A line `__FLUID name__` in flows.txt shows one part on the page, and `__FLUID__` in flows.js is replaced by all of fluid.js, so the listings and the running program cannot differ. |
-| `src/pebble/` | Source of the small operating system in The Operating System. A line `__FILE name__` in an article is replaced by the escaped file when the page is written. This happens after words are counted, so listings do not add to the reading time. |
-| `src/series/`, `src/series.py` | Plans for a series of lessons, drafts, and the program that checks them |
+| `src/spaces/pebble/` | Source of the small operating system in The Operating System. A line `__FILE name__` in an article is replaced by the escaped file when the page is written. This happens after words are counted, so listings do not add to the reading time. |
+| `src/content/paths/`, `src/build/series.py` | Plans for a series of lessons, drafts, and the program that checks them |
 | **Guides** | |
 | `docs/INTRODUCTION.md`, `docs/DESIGN.md`, `docs/STYLE.md` | The introduction, this document and the style guide. Readers can download the last two from Contributing. |
-| `README.md`, `VERSION.txt`, `LICENSE` | What the project is, which version this is and its terms |
+| `README.md`, `src/meta/VERSION.txt`, `LICENSE` | What the project is, which version this is and its terms |
 
 ### Plan a series of lessons
 
-A long subject needs a plan before its first lesson, so that several authors can share it and a reader can see what is missing. The plan for the bar exam stands in `src/series/californiabar.json`. It names thirty lessons in eight groups. For each lesson it gives the title, the outcome, the lessons it requires, the exams it serves, the topics it must teach, a first experiment, a transfer problem and the sources to open first. The program `src/series.py` reads it.
+A long subject needs a plan before its first lesson, so that several authors can share it and a reader can see what is missing. The plan for the bar exam stands in `src/content/paths/californiabar.json`. It names thirty lessons in eight groups. For each lesson it gives the title, the outcome, the lessons it requires, the exams it serves, the topics it must teach, a first experiment, a transfer problem and the sources to open first. The program `src/build/series.py` reads it.
 
 ```sh
-python3 -B src/series.py
-python3 -B src/series.py brief negligence
-python3 -B src/series.py start negligence
-python3 -B src/series.py check negligence
-python3 -B src/series.py add negligence
+python3 -B src/build/series.py
+python3 -B src/build/series.py brief negligence
+python3 -B src/build/series.py start negligence
+python3 -B src/build/series.py check negligence
+python3 -B src/build/series.py add negligence
 ```
 
-Write drafts in a copy of the project and add them with `--from`, as in `python3 -B src/series.py add negligence --from ~/copy/src/series/drafts/negligence`.
+Write drafts in a copy of the project and add them with `--from`, as in `python3 -B src/build/series.py add negligence --from ~/copy/src/content/paths/drafts/negligence`.
 
 | Command | What it does |
 | --- | --- |
 | Without a word | Lists all lessons and says which are written, which can be written next and which wait for another |
 | `brief` | Prints everything the plan asks of one lesson |
-| `start` | Writes a draft folder in `src/series/drafts`, with a titled section for every topic. The build ignores drafts. |
+| `start` | Writes a draft folder in `src/content/paths/drafts`, with a titled section for every topic. The build ignores drafts. |
 | `check` | Compares a draft or a finished lesson with the plan and names every gap |
 | `add` | Rehearses the whole step in a temporary copy. Then it moves the draft into the site with its catalog entry, questions, test and place on a map, stamps it, builds and checks. It refuses a draft with a gap and waits while another author is adding. |
 
@@ -1432,18 +1432,18 @@ Never write that the series qualifies a reader to practice, replaces law school 
 
 ### Use the lesson generator
 
-The tutorial Make a Conscipendium Lesson has a form that writes all parts of a lesson and saves them as one file. The generator requires seven questions to join an existing topic or 60 for a new one. These checks happen before the [builder’s checks](#how-a-test-is-put-together). `src/add_lesson.py` adds that file to the site, with its questions, its place on a map and its test.
+The tutorial Make a Conscipendium Lesson has a form that writes all parts of a lesson and saves them as one file. The generator requires seven questions to join an existing topic or 60 for a new one. These checks happen before the [builder’s checks](#how-a-test-is-put-together). `src/build/add_lesson.py` adds that file to the site, with its questions, its place on a map and its test.
 
 ```sh
-python3 -B src/add_lesson.py horizon.lesson.json --try
-python3 -B src/add_lesson.py horizon.lesson.json
+python3 -B src/build/add_lesson.py horizon.lesson.json --try
+python3 -B src/build/add_lesson.py horizon.lesson.json
 ```
 
 The option `--try` builds and checks a temporary copy and leaves the project untouched. When a rule affects generated lessons, check the advice in `review` in `src/makelesson.js` against it.
 
 ## Describe a page in the catalog
 
-Each lesson has one entry in `src/catalog.json`. The builder uses it for the homepage card, search, filters and links.
+Each lesson has one entry in `src/meta/catalog.json`. The builder uses it for the homepage card, search, filters and links.
 
 ```json
 {
@@ -1487,7 +1487,7 @@ A subject should hold at least two lessons. Before you add one, look for a subje
 
 A page keeps its `id`, its `key` and its saved bookmarks when its name changes. Give it the new `name` and add the old one to the list `was`, so that search still finds it. Then change the title wherever another page names it. Nothing else has to move. Most addresses still carry the title that a page had when it was made.
 
-A page that changed only because another page got a new title has nothing new for its readers. Record its text with `python3 -B src/stamp.py --names optics light`, which leaves the update time alone. A new date would hide the real updates.
+A page that changed only because another page got a new title has nothing new for its readers. Record its text with `python3 -B src/build/stamp.py --names optics light`, which leaves the update time alone. A new date would hide the real updates.
 
 If the address has to change too, give the page a new `url` and add the old address to `movedPages`, for example `"let-there-be-light.html": "artificial-light.html"`. The builder then writes a small page at the old address that leads to the new one and keeps the section after the `#`. Change links in other lessons to the new address, and never use the old address for another page.
 
@@ -1496,10 +1496,10 @@ If the address has to change too, give the page a new `url` and add the old addr
 After the last visible edit to a catalog page, run `stamp.py` with its id. It accepts lessons, tutorials, case studies, site pages such as About and glossary entries. To stamp two pages you have actually revised, use their ids together.
 
 ```sh
-python3 -B src/stamp.py optics light
+python3 -B src/build/stamp.py optics light
 ```
 
-The command reads the clock and writes `updated` in `src/catalog.json` to the second, as in `2026-12-23T06:18:12Z`. The Z means Coordinated Universal Time (UTC). Never type or estimate the time. Keep the original UTC date in `created`, even after a rewrite. The builder supplies the [two footer lines](STYLE.md#update-times) and the metadata.
+The command reads the clock and writes `updated` in `src/meta/catalog.json` to the second, as in `2026-12-23T06:18:12Z`. The Z means Coordinated Universal Time (UTC). Never type or estimate the time. Keep the original UTC date in `created`, even after a rewrite. The builder supplies the [two footer lines](STYLE.md#update-times) and the metadata.
 
 | Change | Action |
 | --- | --- |
@@ -1508,7 +1508,7 @@ The command reads the clock and writes `updated` in `src/catalog.json` to the se
 | A new title on another page, which changes only its name here | Run `stamp.py --names` with the ids. The dates stay. |
 | Guide edit, file copy or rebuild with no change to a catalog page | Leave the page dates alone. |
 
-**What is checked.** The command records a fingerprint of a page’s `.txt` file in `src/revisions.json` when that file exists. Leave this file to the command. For lessons, tutorials and case studies, `check.py` compares the current text with the recorded fingerprint when the update time is unchanged. New text files with no record produce a reminder. This comparison misses changes to JavaScript, drawings, catalog fields and the article in `neural.html`. It also skips glossary entries and About.
+**What is checked.** The command records a fingerprint of a page’s `.txt` file in `src/meta/revisions.json` when that file exists. Leave this file to the command. For lessons, tutorials and case studies, `check.py` compares the current text with the recorded fingerprint when the update time is unchanged. New text files with no record produce a reminder. This comparison misses changes to JavaScript, drawings, catalog fields and the article in `neural.html`. It also skips glossary entries and About.
 
 Catalog preparation and `check.py` reject incomplete or future lesson and case stamps. Keep a historical date of unknown precision separately as `previousUpdated` when making a real revision. Never infer a time from a bulk copy. In Python, `edition.now()` reads the clock, `edition.moment(value)` parses a stamp and `edition.when(value)` formats it for the reader.
 
@@ -1703,7 +1703,7 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 
 **The bar**
 
-- Run `python3 -B src/quality.py --strict ID` and repair every fault. No exemption applies to this check.
+- Run `python3 -B src/build/quality.py --strict ID` and repair every fault. No exemption applies to this check.
 - Read the title alone and write ten things a stranger would expect to learn. Find each one on the page.
 - Compare every line of the [scope file](#the-scope-file) with the sections it names. A section that mentions a part does not cover it.
 - Confirm the [selected label](#select-a-review-status) and its word floor. Meet every requirement for [independent approval](STYLE.md#a-second-reader) before promotion.
