@@ -73,7 +73,7 @@ for(const [old,now,parts] of [['compose','music'],['interactive','contribute',['
  if(pref('recent-page')===old)pref('recent-page',now)
  if(list('recents').includes(old))pref('recents',JSON.stringify([...new Set(list('recents').map(id=>id===old?now:id))]))
 }
-const appearance={theme:'light',palette:'classic',font:'Original',zoom:'100',width:'Normal',spacing:'no',contrast:'no',links:'no',motion:'no'};
+const appearance={theme:'light',palette:'classic',font:'Original',zoom:'100',width:'Normal',density:'Comfortable',spacing:'no',contrast:'no',links:'no',motion:'no'};
 const media=q=>typeof matchMedia==='function'?matchMedia(q):{matches:false};
 const darkOS=media('(prefers-color-scheme: dark)'),stillOS=media('(prefers-reduced-motion: reduce)');
 // The setting is yes, no or full. Full means that the reader wants motion here although the device asks for less.
@@ -88,12 +88,16 @@ function paintIcon(){
  link.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"').replace('currentColor',color))
 }
 function stylePage(){
- const dark=pref('theme')==='system'?darkOS.matches:pref('theme')==='dark';
+ const theme=pref('theme')||'light';
+ const dark=theme==='system'?darkOS.matches:theme==='dark'||theme==='midnight';
  body.classList.toggle('dark',dark);
+ body.classList.toggle('midnight',theme==='midnight');
+ body.dataset.theme=theme;
  $('.quickTheme').innerHTML=icon(dark?'sun':'moon');
  body.dataset.palette=pref('palette')||'classic';
  body.dataset.font=pref('font')||'Original';
  body.dataset.width=pref('width')||'Normal';
+ body.dataset.density=pref('density')||'Comfortable';
  for(const key of ['contrast','links','spacing'])body.classList.toggle('extra-'+key,pref(key)==='yes');
  body.classList.toggle('lessMotion',reduceMotion());
  body.classList.toggle('moving',!reduceMotion());
@@ -124,13 +128,19 @@ function openSettings(){
  const select=(key,title,choices)=>'<label>'+title+'<select id="opt-'+key+'">'+Object.entries(choices).map(([v,label])=>'<option value="'+v+'"'+(value(key)===v?' selected':'')+'>'+label+'</option>').join('')+'</select></label>';
  const toggles={contrast:'Higher contrast',links:'Underline links',spacing:'More text spacing',motion:'Reduce motion'};
  openDialog('Settings','<div id="options">'+
-  select('theme','Appearance',{light:'Light',dark:'Dark',system:'Use device setting'})+
-  select('palette','Color palette',{classic:'Classic · Red',sea:'Ocean · Blue',forest:'Forest · Green',plum:'Plum · Purple',sand:'Parchment · Sepia'})+
-  select('font','Typeface',{'Original':'Original','Sans serif':'Sans serif',Serif:'Serif',Verdana:'Verdana',Mono:'Monospace'})+
-  select('width','Reading width',{Normal:'Standard',Narrow:'Narrow',Wide:'Wide'})+
-  '<label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom">'+zoomLevel()+'%</output><input type="range" min="90" max="175" step="1" id="opt-zoom" value="'+zoomLevel()+'"></label>'+
-  Object.entries(toggles).map(([k,v])=>'<label class="toggleRow"><input type="checkbox" id="opt-'+k+'" '+((k==='motion'?reduceMotion():value(k)==='yes')?'checked':'')+'>'+v+'</label>').join('')+
-  '</div><p class="prefsNote">'+(stillOS.matches?'Your device has reduced motion turned on. Clear “Reduce motion” to let this site move anyway. ':'')+'Changes apply immediately. Settings stay in this browser when local storage is available.</p><div class="prefButtons"><button class="secondary" id="resetAppearance">Restore defaults</button><button class="primary" data-action="close">Done</button></div>');
+  '<section class="settingsSection"><h4>Appearance</h4><div class="settingsGrid">'+
+   select('theme','Theme',{light:'Light',dark:'Dark',midnight:'Midnight',system:'Use device setting'})+
+   select('palette','Color palette',{classic:'Classic · Red',rust:'Rust · Orange',sunset:'Sunset · Coral',mocha:'Mocha · Brown',monochrome:'Monochrome · Black',sea:'Ocean · Blue',forest:'Forest · Green',plum:'Plum · Purple',sand:'Parchment · Sepia'})+
+  '</div></section>'+
+  '<section class="settingsSection"><h4>Reading</h4><div class="settingsGrid">'+
+   select('font','Typeface',{'Original':'Original','Sans serif':'Sans serif',Serif:'Serif',Verdana:'Verdana',Mono:'Monospace'})+
+   select('width','Reading width',{Normal:'Standard',Narrow:'Narrow',Wide:'Wide'})+
+   select('density','Reading density',{Comfortable:'Comfortable',Compact:'Compact',Spacious:'Spacious'})+
+  '</div><label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom">'+zoomLevel()+'%</output><input type="range" min="90" max="175" step="1" id="opt-zoom" value="'+zoomLevel()+'"></label></section>'+
+  '<section class="settingsSection"><h4>Accessibility</h4><div class="settingsGrid">'+
+   Object.entries(toggles).map(([k,v])=>'<label class="toggleRow"><input type="checkbox" id="opt-'+k+'" '+((k==='motion'?reduceMotion():value(k)==='yes')?'checked':'')+'><span>'+v+'</span></label>').join('')+
+  '</div></section>'+
+  '</div><p class="prefsNote">'+(stillOS.matches?'Your device has reduced motion turned on. Clear “Reduce motion” to let this site move anyway. ':'')+'Changes apply immediately and are saved in this browser.</p><div class="prefButtons"><button class="secondary" id="resetAppearance">Restore defaults</button><button class="primary" data-action="close">Done</button></div>');
  for(const key of Object.keys(appearance)){
   const control=$('#opt-'+key);
   control.oninput=()=>{
@@ -341,7 +351,7 @@ function openBrowse(subject='start',format='all',query='',typing=false){
 const actions={
  search,
  contents:()=>{if(!page){actions.browse();return}body.classList.toggle(innerWidth>960?'contract':'opened');current=null;sync()},
- theme:()=>{pref('theme',body.classList.contains('dark')?'light':'dark');stylePage()},
+ theme:()=>{pref('theme',body.classList.contains('midnight')?'light':body.classList.contains('dark')?'midnight':'dark');stylePage()},
  save:()=>toggleSave(page),
  saved:()=>{if(location.portable)window.location.hash='lessons.html/saved';else location.assign('lessons.html#saved')},
  browse:()=>openBrowse(body.dataset.page==='lessons'&&Object.hasOwn(subjects,location.hash.slice(1))?location.hash.slice(1):undefined),
