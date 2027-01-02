@@ -4,21 +4,21 @@ Papers written for Conscipendium, with the files that belong to them. The build 
 
 ## Lean companions
 
-Each row names a PDF, its Lean 4 source, one entry point and the limits of the formalization. First and revised editions share a file where the same mechanism is under study. Read the revised paper for corrections. The two original tiling companions were supplied with the papers. OpenAI Codex added the other 19 companions on 29 December 2026. Lean 4.37.1 accepted the two original files and the companions for Nagata, the four children, finite contacts, compact stacks and the contact review on x86-64 Linux on 2 January 2027, with `-DwarningAsError=true`. So did the three Algebraic Structures files. None of these covers its whole paper or finding. **The 14 neural network companions have not been compiled.** The target is Lean 4.37.1 with its bundled libraries. No Mathlib package is required.
+Each row names a PDF, its Lean 4 source, one entry point and the limits of the formalization. First and revised editions share a file where the same mechanism is under study. Read the revised paper for corrections. The two original tiling companions were supplied with the papers. OpenAI Codex added the other first companions on 29 December 2026. On 2 January 2027 Claude Opus 5.6 wrote longer companions for the six papers on tilings and algebraic curves. These appear in the table, and the short first files are listed below it. Lean 4.37.1 accepted them on arm64 macOS that day with `-DwarningAsError=true`. NagataProof.lean covers its whole paper, apart from the rank examples that `algebraiccurves_nagata.py` computes. The other long files leave out the parts named in their rows. The 14 neural network companions compiled for the first time in the same run. They check calculations on the saved results, not the experiments. Files that begin with `import Mathlib` need Mathlib v4.37.1. The others need only Lean 4.37.1 with its bundled libraries.
 
 Each neural network companion contains a calculation from the archived experiment as well as a statement about the method. The first seven studies use `optnet-review.json` or, for boundary merging, all 4,500 pairs of recorded losses. The next four use `optnet-transfer.json`. Differences are rounded to millionths before addition, with ties rounded to even. The three stream comparisons use the nine decimal places in `optnet-trials.csv`. The Python checker compares the Lean inputs with these files. Lean works on those numbers and makes no claim about how they were collected.
 
-From this folder run `lean Nagata.lean` for one example. In the source tree run `python3 -B src/build/paper_proofs.py --lean` from the project root to check all registered companions. Without the flag, the command only checks the inventory, entry points and archived inputs. A successful run of the compiler checks the statements in the files under their hypotheses. It does not establish unformalized claims, reproduce experiments or confer peer review.
+From this folder run `lean Nagata.lean` for one example. In the source tree run `python3 -B src/build/paper_proofs.py --lean` from the project root to check all registered companions. Add `--mathlib FOLDER`, with the folder of a built Mathlib v4.37.1, to include the files that import it. For one such file, run `lake env lean -DwarningAsError=true /path/to/NagataProof.lean` from that folder. Without the flag, the command only checks the inventory, entry points and archived inputs. A successful run of the compiler checks the statements in the files under their hypotheses. It does not establish unformalized claims, reproduce experiments or confer peer review.
 
 | PDF | Lean source | Entry point | Scope |
 | --- | --- | --- | --- |
-| [bounded-monotile-F4.pdf](bounded-monotile-F4.pdf) | [F4Tiling.lean](F4Tiling.lean) | `one_tile_fills_F4` | Coverage and disjoint interiors at scale four under the stated number laws. |
-| [aperiodic-model-geometries.pdf](aperiodic-model-geometries.pdf) | [AperiodicModels.lean](AperiodicModels.lean) | `gluing` | Gluing under the group hypotheses, with separate pointer and short vector lemmas. |
+| [bounded-monotile-F4.pdf](bounded-monotile-F4.pdf) | [F4Scales.lean](F4Scales.lean) | `contacts_iff` | Theorem A for every scale b ≥ 2 and Theorem C. Theorem B, the metric and the ball shape stay outside. |
+| [aperiodic-model-geometries.pdf](aperiodic-model-geometries.pdf) | [ModelGeometries.lean](ModelGeometries.lean) | `extension` | Proposition 3 with its local rules and the shift argument in SL(2, ℝ). Propositions 2 and 5, the list in Theorem 1 and the geometry of Theorem 6 stay outside. |
 | [tiling-review.pdf](tiling-review.pdf) | [ContactReview.lean](ContactReview.lean) | `contact_iff` | Closed interval contact after scaling to integer coordinates, including a single shared endpoint. |
-| [finite-contacts.pdf](finite-contacts.pdf) | [FiniteContacts.lean](FiniteContacts.lean) | `lift_count` | The lattice residue and 38 contacts in the specified projection window for one lift. |
-| [compact-stacks.pdf](compact-stacks.pdf) | [CompactStacks.lean](CompactStacks.lean) | `rational_control` | Slice counts and common shifts in independent coordinates, plus the full period set for height 5/3 and turn order six. |
-| [tiling-four-children.pdf](tiling-four-children.pdf) | [FourChildren.lean](FourChildren.lean) | `invariant_interval` | The two slope branches, uniqueness of a predecessor and the carry sum for four children. |
-| [algebraiccurves-nagata.pdf](algebraiccurves-nagata.pdf) | [Nagata.lean](Nagata.lean) | `lower_injective` | Triangular block reduction under diagonal rank hypotheses and the four finite profiles. The cubic degeneration remains outside the proof. |
+| [finite-contacts.pdf](finite-contacts.pdf) | [FiniteContactsProof.lean](FiniteContactsProof.lean) | `contacts_finite` | No period in any degree, the finite contact list and the forced columns. The polyhedron theorem, the cited labelings and the assembly of Theorem A stay outside. |
+| [compact-stacks.pdf](compact-stacks.pdf) | [CompactStacksProof.lean](CompactStacksProof.lean) | `theorem_B` | Theorem B, the forced stacks and the period test for a region with the stated volume. Its existence in every compact manifold and the remark on finite lists stay outside. |
+| [tiling-four-children.pdf](tiling-four-children.pdf) | [FourChildrenProof.lean](FourChildrenProof.lean) | `no_repeat` | The 65 records, the infinite example, no repeated row, edge and label recovery and two obstructions. The step from an arbitrary tiling to its rows and both assembled theorems stay outside. |
+| [algebraiccurves-nagata.pdf](algebraiccurves-nagata.pdf) | [NagataProof.lean](NagataProof.lean) | `nagata` | The inequality at very general points, both halves of the rank test and the thirteen-point example. |
 | [optnet-dendrites.pdf](optnet-dendrites.pdf) | [Dendrites.lean](Dendrites.lean) | `table_counts` | Live parameters and allocated slots for all three architectures. |
 | [optnet-dendrites-v2.pdf](optnet-dendrites-v2.pdf) | [Dendrites.lean](Dendrites.lean) | `table_counts` | Live parameters and allocated slots for all three architectures. |
 | [optnet-event-merging.pdf](optnet-event-merging.pdf) | [EventMerging.lean](EventMerging.lean) | `prune` | Why a strict score ranking drops added boundaries, with a segment that violates the cap. |
@@ -41,20 +41,31 @@ From this folder run `lean Nagata.lean` for one example. In the source tree run 
 | [optnet-spread.pdf](optnet-spread.pdf) | [Spread.lean](Spread.lean) | `trigger` | The shared gain threshold and the eight strict wins over the local rule. |
 | [optnet-writes.pdf](optnet-writes.pdf) | [Writes.lean](Writes.lean) | `retained` | Retention under lower or equal cues and the twelve paired comparisons with last-write. |
 
+The short first companions need no library and run in seconds. Lean 4.37.1 accepted them on x86-64 Linux on 2 January 2027.
+
+| File | What it checks |
+| --- | --- |
+| [F4Tiling.lean](F4Tiling.lean) | Coverage and disjoint interiors at scale four, for every number system with the listed laws. |
+| [AperiodicModels.lean](AperiodicModels.lean) | Gluing, the pointer and the short whole-number vector. |
+| [FiniteContacts.lean](FiniteContacts.lean) | The 38 contacts in one projection window for one lift. |
+| [CompactStacks.lean](CompactStacks.lean) | Slice counts and the period set for height 5/3 and turn order six. |
+| [FourChildren.lean](FourChildren.lean) | The slope branches, the unique predecessor and the carry sum. |
+| [Nagata.lean](Nagata.lean) | Triangular blocks and four finite profiles. |
+
 ## Mathematics and geometry
 
 | File | What it is |
 | --- | --- |
-| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. These checks do not verify the general proof. The editable text and ReportLab renderer are in `../papers/`. |
+| `algebraiccurves-nagata.pdf` | OpenAI Codex, 29 December 2026. **Not peer reviewed.** A direct proof exposition using the 2026 cubic method and a two-way interpolation criterion. Four exact Taylor ranks and 11,697 finite profiles checked with Python 3.15.2. Run `python3 algebraiccurves_nagata.py` here. NagataProof.lean verifies the general proof. The editable text and ReportLab renderer are in `../papers/`. |
 | `bounded-monotile-F4.pdf` | A bounded monotile for the four-dimensional geometry F⁴. Written by Claude on 23 December 2026. **Not peer reviewed and not verified.** Cited in Tiling the Planes. |
-| `F4Tiling.lean` | A Lean proof that the copies of the tile with b = 4 cover F⁴ and do not overlap. It does not prove that no tiling of F⁴ by bounded tiles is periodic. Check it with `lean F4Tiling.lean` (Lean 4.37.1, no library). |
+| `F4Tiling.lean` | A Lean proof that the copies of the tile with b = 4 cover F⁴ and do not overlap. `F4Scales.lean` covers every b ≥ 2. Neither file proves that no tiling of F⁴ by bounded tiles is periodic. Check it with `lean F4Tiling.lean` (Lean 4.37.1, no library). |
 | `check_f4.py` | Numerical tests and exact contact counts for the first paper. Run it with Python 3. |
 | `aperiodic-model-geometries.pdf` | Strongly aperiodic tilings of the four-dimensional model geometries. Written by Claude on 24 December 2026. **Not peer reviewed and not verified.** Cited in Tiling the Planes. |
-| `AperiodicModels.lean` | Lean proofs of three short steps of that paper: gluing rigid labels, the pointer that never returns, and the short whole-number vector. Nothing else in the paper is checked. Check it with `lean AperiodicModels.lean` (Lean 4.37.1, no library). |
+| `AperiodicModels.lean` | Lean proofs of three short steps of that paper: gluing rigid labels, the pointer that never returns, and the short whole-number vector. `ModelGeometries.lean` adds two more steps. Check this file with `lean AperiodicModels.lean` (Lean 4.37.1, no library). |
 | `tiling-review.pdf` | Reading notes and corrections for both original papers. The exact contact counts for b = 2 replace the printed figures on page 7 of the F⁴ paper. |
-| `finite-contacts.pdf` | Finite contacts over a hyperbolic hexagon. A proposed marked construction for F⁴ and higher-dimensional relatives under specified motions. **Not peer reviewed. Only selected steps are formally verified.** |
-| `compact-stacks.pdf` | Two stacks on a compact cross section. Marked tilings on cylinders and products with a line, with a period test. **Not peer reviewed. Only selected steps are formally verified.** |
-| `tiling-four-children.pdf` | Four children per box in F⁴, version 1. ChatGPT (OpenAI), 28 December 2026. Proposed 65-shape construction by geometry alone and one support with separate finite pair rules. Neither proof has independent verification. Lean covers only wall arithmetic. |
+| `finite-contacts.pdf` | Finite contacts over a hyperbolic hexagon. A proposed marked construction for F⁴ and higher-dimensional relatives under specified motions. **Not peer reviewed.** The table above names the steps that Lean covers. |
+| `compact-stacks.pdf` | Two stacks on a compact cross section. Marked tilings on cylinders and products with a line, with a period test. **Not peer reviewed.** The table above names the steps that Lean covers. |
+| `tiling-four-children.pdf` | Four children per box in F⁴, version 1. ChatGPT (OpenAI), 28 December 2026. Proposed 65-shape construction by geometry alone and one support with separate finite pair rules. Neither proof has independent verification. Lean covers the steps named in the table above. |
 | `check_tiling_f4.py` | Run `python3 -B check_tiling_f4.py --list` here. Exact checks of the record enumeration, 8,192 examples, pair counts, triangle coefficients, Ricci contraction and two obstructions to periodic wall profiles. Python 3.11+ with the standard library. |
 | `check_extensions.py` | Independent exact contact calculations, rational mirrors, symmetric powers through degree eight and examples of stack periods. |
 
@@ -163,12 +174,15 @@ Claude Opus 5.6 (Anthropic) wrote these files for the Exploration at the end of 
 
 ## Algebraic Structures
 
-These three arguments appear in the lesson itself. Their Lean 4.37.1 drafts await type checking and human review. They cover restricted statements. No general solution is claimed.
+These arguments appear in the lesson itself. OpenAI Codex wrote the first three files on 30 December 2026. Claude Opus 5.6 extended two of them and wrote the other three on 2 January 2027. Lean 4.37.1 accepted all six on arm64 macOS that day, with warnings treated as errors. Independent human review is pending. They cover restricted statements. No general solution is claimed. The last three need Mathlib v4.37.1.
 
 | File | Entry point | Scope |
 | --- | --- | --- |
-| [RelatorPeeling.lean](RelatorPeeling.lean) | `triangular` | A sequence of allowed moves deletes two nested lists of conjugates. The free-group normal-closure argument is given in prose. |
-| [CosetSlices.lean](CosetSlices.lean) | `anotherHit` and `repeatedSize` | Modulo a divisor of the total, a nonzero summand needs another. The lesson derives the sum from coset intersections and explains when sizes determine indices. |
-| [QuarticAction.lean](QuarticAction.lean) | `composition`, `faithful`, `reversible` and `associative` | Arithmetic of eight square motions. The degree and splitting-field proof is in the lesson. |
+| [RelatorPeeling.lean](RelatorPeeling.lean) | `rank_two`, `reduce_rank`, `visible_reaches` and `akbulut_kirby_two` | Free groups, normal closures, both theorems of the lesson, the example that exponent counts miss and nineteen moves for a classical presentation. |
+| [CosetSlices.lean](CosetSlices.lean) | `prime_power_group`, `capacity` and `coprime_cosets_meet` | Slices, the capacity bound, its sharp example and groups of prime power order. Finite groups only. |
+| [QuarticAction.lean](QuarticAction.lean) | `composition`, `faithful`, `reversible` and `associative` | Arithmetic of eight square motions. |
+| [QuarticFields.lean](QuarticFields.lean) | `quartic`, `affine_group` and `near_miss` | The splitting fields of X⁴ − p and Xˡ − p for odd primes l, and of X⁴ − 4. |
+| [CosetPrimes.lean](CosetPrimes.lean) | `repeated` | Coset partitions of finite groups whose order has at most two prime factors. |
+| [AbelianGalois.lean](AbelianGalois.lean) | `abelian` and `quotient` | Every finite abelian group is a Galois group over ℚ. Classical. |
 
-Run `python3 -B structure_checks.py` here to replay the finite examples. From the project root, `python3 -B src/build/paper_proofs.py --lean` includes the three drafts alongside the paper companions.
+Run `python3 -B structure_checks.py` here to replay the finite examples. From the project root, `python3 -B src/build/paper_proofs.py --lean` includes these files alongside the paper companions.

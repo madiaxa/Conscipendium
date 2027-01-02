@@ -1,4 +1,6 @@
-"""Validate the public paper index. Pass --lean for actual type checking."""
+"""Validate the public paper index. Pass --lean for actual type checking.
+
+Files that import Mathlib also need --mathlib with the folder of a built copy."""
 from pathlib import Path
 from decimal import Decimal
 import argparse
@@ -129,14 +131,17 @@ def check_trials(root=ROOT):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--lean', action='store_true')
+    parser.add_argument('--mathlib', type=Path, help='folder of a built Mathlib v4.37.1')
     args = parser.parse_args()
     proofs = inventory()
     check_trials()
     check_samples()
-    # In-article results have Lean sources even when there is no separate PDF.
+    # In-article results and the short first companions have no row in the PDF table.
     article_files = {'RelatorPeeling.lean', 'CosetSlices.lean', 'QuarticAction.lean', 'Obviation.lean',
                      'SharedRanking.lean', 'RunCertificates.lean', 'ErrorBudgets.lean',
-                     'ChangedSpecifications.lean'}
+                     'ChangedSpecifications.lean', 'CosetPrimes.lean', 'AbelianGalois.lean',
+                     'QuarticFields.lean', 'Nagata.lean', 'F4Tiling.lean', 'AperiodicModels.lean',
+                     'FiniteContacts.lean', 'CompactStacks.lean', 'FourChildren.lean'}
     for name in article_files:
         source = (ROOT / name).read_text(encoding='utf-8')
         if re.search(r'\b(sorry|admit|native_decide|axiom)\b', source):
@@ -148,8 +153,15 @@ if __name__ == '__main__':
             subprocess.run(['lean','--version'], check=True)
         except FileNotFoundError:
             parser.error('Lean 4 is required for --lean. No proofs were compiled.')
-        failed = [name for name in files if subprocess.run(
+        library = [name for name in files
+                   if (ROOT/name).read_text(encoding='utf-8').startswith('import Mathlib')]
+        failed = [name for name in files if name not in library and subprocess.run(
             ['lean','-DwarningAsError=true',name], cwd=ROOT).returncode]
+        if args.mathlib:
+            failed += [name for name in library if subprocess.run(
+                ['lake','env','lean','-DwarningAsError=true',str(ROOT/name)], cwd=args.mathlib).returncode]
+        else:
+            print('Not compiled, because they need --mathlib: ' + ', '.join(library))
         if failed:
             raise SystemExit('Lean failed for ' + ', '.join(failed))
     else:

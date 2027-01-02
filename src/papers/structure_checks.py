@@ -1,5 +1,7 @@
 """Deterministic witnesses for Algebraic Structures. Run with Python 3."""
+from collections import deque
 from itertools import product
+from math import gcd
 
 
 def multiply(*words):
@@ -56,8 +58,73 @@ def check_actions():
         assert all(a[b[j]] == b[a[j]] for j in range(4))
 
 
+def moves(first, second):
+    """Every allowed change of a pair of relators by one letter or one factor."""
+    yield multiply(first, second), second
+    yield multiply(first, inverse(second)), second
+    yield first, multiply(second, first)
+    yield first, multiply(second, inverse(first))
+    for letter in 'xXyY':
+        yield conjugate(first, letter), second
+        yield first, conjugate(second, letter)
+
+
+def search(pair, longest):
+    """Breadth-first search over pairs of total length at most `longest`.
+
+    Returns the number of moves to a pair of single letters, or None when the
+    search ran out of pairs, and the number of pairs seen.
+    """
+    steps = {pair: 0}
+    queue = deque([pair])
+    while queue:
+        current = queue.popleft()
+        if len(current[0]) + len(current[1]) == 2:
+            return steps[current], len(steps)
+        for following in moves(*current):
+            if sum(map(len, following)) <= longest and following not in steps:
+                steps[following] = steps[current] + 1
+                queue.append(following)
+    return None, len(steps)
+
+
+def check_searches():
+    braid = 'xyxYXY'
+    assert search(('xxYYY', braid), 12) == (None, 335)
+    assert search(('xxYYY', braid), 13)[0] == 19
+    assert search(('xxxYYYY', braid), 16) == (None, 10280)
+
+
+def index_list(order):
+    """Different divisors of `order` above two that pairwise share a factor and
+    have reciprocals with sum one. Returns None when no such list exists."""
+    divisors = [d for d in range(3, order + 1) if order % d == 0]
+
+    def extend(start, left, chosen):
+        if left == 0:
+            return chosen
+        usable = [d for d in divisors[start:] if all(gcd(d, c) > 1 for c in chosen)]
+        for place, divisor in enumerate(usable):
+            if sum(order // d for d in usable[place:]) < left:
+                return None
+            if order // divisor <= left:
+                found = extend(divisors.index(divisor) + 1, left - order // divisor, chosen + [divisor])
+                if found:
+                    return found
+        return None
+    return extend(0, order, [])
+
+
+def check_index_lists():
+    assert not any(index_list(order) for order in range(2, 240))
+    assert index_list(240)
+
+
 if __name__ == '__main__':
     undo_relators()
     count_slices()
     check_actions()
+    check_searches()
+    check_index_lists()
     print('Two suffixes, four slices, 256 composition checks and four surviving motions passed.')
+    print('Three relator searches and the index lists for orders up to 240 passed.')

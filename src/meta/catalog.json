@@ -367,7 +367,7 @@
         "mathematics"
       ],
       "created": "2026-12-23",
-      "updated": "2027-01-02T09:54:29Z",
+      "updated": "2027-01-02T11:40:20Z",
       "description": "Read the mirror diagrams of uniform tilings, slice a stack of cubes and prove how solids fill space. Explore tilings on curved surfaces and in higher dimensions.",
       "aliases": "tessellation tiling tile tilings mosaic Euclidean plane regular semiregular Archimedean uniform Penrose quasicrystal aperiodic monotile hat spectre einstein Wang tiles domino problem Truchet Voronoi Delaunay Escher Alhambra girih zellige wallpaper group crystallographic orbifold honeycomb polyhedron space-filling hyperbolic spherical elliptic Schwarz triangle Heesch rep-tile polyomino pentagon Thurston Nil Sol Wythoff Coxeter uniform tiling tetrahedral octahedral cubic honeycombs three-dimensional space filling volume slice polygrams star polygons F⁴ finite contacts rational mirrors marked tiles compact cross sections projective spaces cylinder aperiodic stacks",
       "related": [
@@ -5941,7 +5941,7 @@
           "A very general tuple must work simultaneously for all degrees and multiplicity lists. A countable union accounts for all the exceptional sets."
         ]
       ],
-      "updated": "2027-01-02T09:54:29Z",
+      "updated": "2027-01-02T11:40:20Z",
       "firstStamp": "2026-12-29T07:33:49Z"
     },
     {
@@ -6995,7 +6995,7 @@
         "motion"
       ],
       "created": "2026-12-30",
-      "updated": "2027-01-02T11:04:15Z",
+      "updated": "2027-01-02T11:40:20Z",
       "firstStamp": "2026-12-30T08:13:49Z",
       "labScripts": [
         "sets"
