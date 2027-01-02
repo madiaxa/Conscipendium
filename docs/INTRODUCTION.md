@@ -25,6 +25,7 @@ The folder holds two versions of the site. You write in one, and a program makes
 | `src/` | The **source**: the text, programs and drawings from which every page is made | Yes. All work happens here. |
 | `dist/` | The finished website, made from `src` | No. The next build replaces what you change. |
 | `backups/` | Copies of files from before large changes. Git ignores this folder. | Yes. Put a copy here before a large change. The project owner clears old ones out. |
+| `tests/` | Programs that check the code and the built site. Not the questions of the Tests page, which are in `src/content/tests/`. | Only when you change how the site works |
 | `docs/` | This document and the two guides, `DESIGN.md` and `STYLE.md` | Yes. The guides change only when a rule changes. |
 | `src/meta/VERSION.txt` | The version number, its date and one sentence on what is new | Only when the project owner releases a version |
 | `README.md` | What the project is and how to get started | When that changes |
@@ -93,15 +94,15 @@ Here `atmosphere` is the key of the subject Earth science, and `--after optics` 
 | File | What you change in it |
 | --- | --- |
 | `src/scope/shadows.txt` | The subject, coverage and primary evidence. Create it by hand after importing a generated lesson. |
-| `src/shadows.txt` | The text |
-| `src/shadows.js` | The program behind the experiment |
-| `src/shadows.svg` | The drawing for the card and the top of the page |
+| `src/content/lessons/shadows/shadows.txt` | The text |
+| `src/content/lessons/shadows/shadows.js` | The program behind the experiment |
+| `src/content/lessons/shadows/shadows.svg` | The drawing for the card and the top of the page |
 | `src/meta/catalog.json`, the entry `shadows` | The description, search words, topic and related pages |
 | `src/content/tests/questions.txt`, `src/content/tests/exercises.txt` | The test questions |
 | `src/content/tests/skills/shadows.txt` | What each question measures: its skill, difficulty, reasoning and likely misconception |
 | `src/meta/catalog.json`, the list `tests` | The test that your lesson joins. Add its id to `parts`. |
 
-The generator fills in all of these for you, except the files in `src/skills` and `src/scope`. [DESIGN.md](DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
+The generator fills in all of these for you, except the files in `src/content/tests/skills/` and `src/scope/`. [DESIGN.md](DESIGN.md#describe-each-question) explains that one. With the starter files, the rows for the questions and the test are still empty.
 
 ### Write the text
 
@@ -154,7 +155,7 @@ python3 -B src/build/quality.py --strict shadows
 python3 -B src/build/check.py
 ```
 
-The first records the time of your change, which readers see at the end of the page. If you forget it, `check.py` stops and tells you which command to run. If you changed a program or a question, also run `node src/verify.cjs`. It needs Node 22 or newer and takes a minute or two. It works selected experiments and every test question. It does not know the sliders of a new lesson, so try those yourself.
+The first records the time of your change, which readers see at the end of the page. If you forget it, `check.py` stops and tells you which command to run. If you changed a program or a question, also run `node tests/verify.cjs`. It needs Node 22 or newer and takes a minute or two. It works selected experiments and every test question. It does not know the sliders of a new lesson, so try those yourself.
 
 Then open the page and use it. Work with the keyboard alone, make the window as narrow as a phone, and try the dark theme and large text. Last, watch one person read it. Say nothing, and note the first place where they stop. That is the first thing to repair.
 

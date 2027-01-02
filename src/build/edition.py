@@ -1,7 +1,9 @@
 """Article metadata, term cross-references and the home directories."""
 from datetime import date,datetime,timezone
-import html,re
+import html,re,sys
 from pathlib import Path
+# The page modules live beside the pages they write. Every tool imports this file, so one line here serves them all.
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'content/pages'))
 import paths
 
 root=Path(__file__).resolve().parent.parent
@@ -47,7 +49,7 @@ def release():
  assert summary,'VERSION.txt needs a line that begins with summary: and says what is new'
  anchor='v'+number.replace('.','-')
  notes=(root/'content/pages/releases.txt').read_text(encoding='utf8')
- assert 'id="'+anchor+'"' in notes,'Version '+number+' has no entry in src/releases.txt. Copy the newest relVersion there and give it the id '+anchor
+ assert 'id="'+anchor+'"' in notes,'Version '+number+' has no entry in src/content/pages/releases.txt. Copy the newest relVersion there and give it the id '+anchor
  return {'version':number,'versionDay':day,'versionAnchor':anchor,'versionSummary':html.escape(summary,quote=False)}
 
 # Developers select the status in catalog.json. Only the publishing checks use the floors.

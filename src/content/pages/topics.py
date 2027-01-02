@@ -2,7 +2,7 @@
 
 A row of SIMS is: id, name, one line for the card, the question above the simulation,
 what the model leaves out, and the lessons it goes with. The id becomes the address,
-as in topics.html#chess-bot. The code is in src/topics/<subject>.js under the same id.
+as in topics.html#chess-bot. The code is in src/content/topics/<subject>.js under the same id.
 """
 from html import escape
 import json,re,projects

@@ -689,7 +689,7 @@ Copy an entry in the `glossary` array of `src/meta/catalog.json` and keep the ar
 | `wiki` | Optional. A verified address in the English Wikipedia. Leave the field out if there is no matching page. |
 | `exclude` | Optional. Ids of pages where the word has another meaning |
 
-Write the article in `src/content/glossary/ID.txt`, in the grammar of a lesson.
+Write the article in `src/content/glossary/ID/ID.txt`, in the grammar of a lesson.
 
 1. `# idea|A specific title`. Two or three paragraphs. Begin with a situation that everyone knows, explain the idea, and then set the name in bold with `<strong>`.
 2. `# example|A worked example`. Real numbers or a real case.
@@ -708,7 +708,7 @@ Older entries kept their text in the catalog fields `example`, `check` and `try`
 
 Add an experiment wherever a quantity can change, a rule can be applied or two cases can be compared.
 
-1. Write `src/content/glossary/ID.js` inside `;(function(){ … })()`. The helpers in `src/content/glossary/kit.js` do most of the work: `termSliders` for quantities, `termChoice` for versions, `termCases` for deciding real cases, `termButtons` for steps, `termPlot` for a graph, `termShow` for a drawing and `termSay` for the answer in words. Copy `src/content/glossary/term-standard-deviation.js` as a model.
+1. Write `src/content/glossary/ID/ID.js` inside `;(function(){ … })()`. The helpers in `src/content/glossary/kit.js` do most of the work: `termSliders` for quantities, `termChoice` for versions, `termCases` for deciding real cases, `termButtons` for steps, `termPlot` for a graph, `termShow` for a drawing and `termSay` for the answer in words. Copy `src/content/glossary/term-standard-deviation/term-standard-deviation.js` as a model.
 2. Use the numbers of the worked example as the starting values, so that the reader can compare the two.
 3. Move every control to both ends and look at the page at 360 pixels, in the dark theme and with text at 175%.
 
@@ -831,7 +831,7 @@ Backticks mark code and single asterisks mark italics in all questions. A questi
 
 ### Interactive questions
 
-These go in `src/content/lessons/figures.js`. Each is one call at the beginning of a line, because the builder reads the address from there:
+These go in `src/content/pages/figures.js`. Each is one call at the beginning of a line, because the builder reads the address from there:
 
 | Call | What the reader does |
 |---|---|
@@ -902,7 +902,7 @@ For an ambiguous term, use `exclude` for a few exceptions or `onlyOn` for a list
 
 A reader may know the name of a skill without knowing which course contains it. The Lesson Paths search accepts a concept, skill, section, lesson or tutorial. Show the parent page beside each match. Keep a direct link to the selected section beside the planned route so an experienced reader can go straight there.
 
-`learning.py` builds these relationships from existing records. Glossary mentions identify the first use in context. The question descriptions in `src/skills` supply names, teaching sections and practice addresses. A page awaiting those descriptions uses the section ids that Tests already recognizes. The planner never treats those as independently assessed mastery. A review points back to an application. A case or simulation links back from the precise section it illustrates.
+`learning.py` builds these relationships from existing records. Glossary mentions identify the first use in context. The question descriptions in `src/content/tests/skills` supply names, teaching sections and practice addresses. A page awaiting those descriptions uses the section ids that Tests already recognizes. The planner never treats those as independently assessed mastery. A review points back to an application. A case or simulation links back from the precise section it illustrates.
 
 The planner in `paths.js` applies the same full and focused requirements to both page and section goals. Previewing a goal leaves the active route untouched. Starting a different route replaces the plan and keeps completed pages, bookmarks and answers. Choosing a later start leaves earlier work unmarked. The route follows the first unfinished stop and offers the selected section at the destination.
 
@@ -951,8 +951,8 @@ A change to the header, the footer, a shared style or a helper reaches every pag
 
 - Add one place for a new kind of page in the panel of Browse and Search and at the foot of every page. A page that stands in only one of them will be missed.
 - Keep names, order and icons the same in all of these places.
-- The panel of Browse and Search draws its subjects, counts and letters from the catalog, so a new lesson or subject needs no change there. It files a title without its first *The*, *A* or *An*, as an index does. The letters appear when more than 40 titles are shown. A new part of the site needs one line in `places` in `src/shared.js`, with the words that should find it.
-- `openBrowse` draws the panel and `siteSearch` finds the results, both in `src/shared.js`. The text of the pages loads with the first search, because the file is large. Until then, and without a connection, titles and headings still work.
+- The panel of Browse and Search draws its subjects, counts and letters from the catalog, so a new lesson or subject needs no change there. It files a title without its first *The*, *A* or *An*, as an index does. The letters appear when more than 40 titles are shown. A new part of the site needs one line in `places` in `src/content/pages/shared.js`, with the words that should find it.
+- `openBrowse` draws the panel and `siteSearch` finds the results, both in `src/content/pages/shared.js`. The text of the pages loads with the first search, because the file is large. Until then, and without a connection, titles and headings still work.
 - Look at one page of each kind afterward: a lesson, a tutorial, a case study, a glossary entry, the library, a map, a test, a simulation and Welcome.
 - Test the narrowest screen first. Browse and Search stand in the middle of the header, so also look at windows 720 and 1,000 pixels wide, where the room on both sides of it is smallest.
 
@@ -971,12 +971,12 @@ Keep every address and every section id once it is public. Other pages, test que
 - **The opening** is a lens that travels through the seven pictures of the zoom by itself. `bindPreview` in `zoom.js` runs it. It rests about six seconds at each stop, and `ASKS` in `front.py` gives the question beside the lens, in the order of `ZOOM`. `heroViews` frames each picture and `heroGlows` colors the light behind it, so a new step in the zoom needs a row in all three. The slider, the arrows and a click on the lens end the tour at the chosen stop. The last button stops all movement in the opening, and it has to stay, because the tour repeats. The opening also rests when it is out of view. With less motion the pictures change without a journey. Keep the ids apart from those of the scrolling and still drawings, and link each stop to its `scale-` anchor.
 - **Follow a lesson path** lists every map with one way through it. `walk` finds that way from the branches in the catalog, with at most five stops.
 - **Build your first project** shows three tutorials. Their ids stand in `render`.
-- **Featured lessons.** Draw a cover of 720 by 400 units, save it as `src/cover-<name>.svg` and add a line to `FEATURED` in `front.py` with a question the lesson answers. Give the gradients in the cover their own ids, because all covers share one page. Keep the row to about seven, and take one out when you add one.
+- **Featured lessons.** Draw a cover of 720 by 400 units, save it as `src/content/pages/assets/cover-<name>.svg` and add a line to `FEATURED` in `front.py` with a question the lesson answers. Give the gradients in the cover their own ids, because all covers share one page. Keep the row to about seven, and take one out when you add one.
 - **Random Page** samples lessons, tutorials and case studies and skips the last page the reader opened.
 
 ### The zoom on the Welcome page
 
-The Welcome page zooms from the Moon to a molecule as the reader scrolls. The captions are the list `ZOOM` in `src/content/pages/front.py`, and each row names a page and a section of it. The pictures are the list `zoomScenes` in `src/content/pages/zoom.js`, in the same order. A picture is drawn once around the point 0,0, where a round lens holds the next picture at a sixteenth of its size. Keep the subject within 450 units of that point and leave the middle free for the lens. A new step needs a caption, a picture, a row of gradients in `zoomInks` and a power of ten in `zoomPowers`. `node src/verify.cjs` checks that the four agree.
+The Welcome page zooms from the Moon to a molecule as the reader scrolls. The captions are the list `ZOOM` in `src/content/pages/front.py`, and each row names a page and a section of it. The pictures are the list `zoomScenes` in `src/content/pages/zoom.js`, in the same order. A picture is drawn once around the point 0,0, where a round lens holds the next picture at a sixteenth of its size. Keep the subject within 450 units of that point and leave the middle free for the lens. A new step needs a caption, a picture, a row of gradients in `zoomInks` and a power of ten in `zoomPowers`. `node tests/verify.cjs` checks that the four agree.
 
 ## Pages about the site
 
@@ -1039,7 +1039,7 @@ Starting a path, a route or the reader’s own path writes the same record, `lea
 
 On a line, the distance before a stop shows its share of the study time. A lesson is a circle and a tutorial is a square. `TUTORIAL` in `src/content/pages/paths.py` sets the length at which a tutorial is drawn, 60 minutes, because its real time can be weeks. `GOALS` holds the suggestions of the planner: a phrase that begins with a verb, and the page where the reader can do it.
 
-`src/deep.css` holds the look of this page. `src/paths.css` styles the path links on lesson and tutorial pages.
+`src/content/pages/deep.css` holds the look of this page. `src/content/pages/paths.css` styles the path links on lesson and tutorial pages.
 
 ### Add a focused path
 
@@ -1177,7 +1177,7 @@ A project gives the reader a problem to solve independently. It is optional from
 
 The page `topics.html` and all simulation addresses go by the name **Laboratory**. Add a matching line to `src/content/lessons/investigations.txt` in the form `id|investigation|challenge|check`. Explore starts with the existing question. Investigate asks for a prediction, a controlled change and evidence. Challenge specifies an outcome and hides a way to check it until requested. Use quantities the model actually exposes. Switching modes must leave the running model alone. Each mode with notes has its own browser record.
 
-An experiment inside a lesson can appear directly in the Laboratory index. Give a lab container a descriptive first `h3`, and preferably an explicit stable id. The builder supplies a fragment from an unmarked heading when possible. The index links to the original controls in the lesson. For an experiment that also works independently, use one implementation taking the mounting element as an argument. See `src/orbit.js` and its two callers in the mathematics simulations and the corresponding lessons. Exercise the same numerical examples in `src/fieldwork.cjs`.
+An experiment inside a lesson can appear directly in the Laboratory index. Give a lab container a descriptive first `h3`, and preferably an explicit stable id. The builder supplies a fragment from an unmarked heading when possible. The index links to the original controls in the lesson. For an experiment that also works independently, use one implementation taking the mounting element as an argument. See `src/content/pages/orbit.js` and its two callers in the mathematics simulations and the corresponding lessons. Exercise the same numerical examples in `tests/fieldwork.cjs`.
 
 The page `topics.html` gives every subject a place to play. A simulation is a small system that a reader can run, change and break without reading a lesson first. An [experiment](#design-an-experiment) in a lesson supports one paragraph. A simulation is worth a visit of its own.
 
@@ -1259,15 +1259,16 @@ Everything runs in the reader’s browser, with one exception. The button “Run
 
 ## Build and check
 
-Work in the package root, the folder that contains `src` and `docs`, with Python 3.11 or later. No packages, server, account or build service are required. Keep the source folder intact.
+Work in the package root, the folder that contains `src`, `tests` and `docs`, with Python 3.11 or later. No packages, server, account or build service are required. Keep the source folder intact.
 
 ```sh
 python3 -B src/build/build.py
 python3 -B src/build/check.py
-node src/verify.cjs
+node tests/verify.cjs
+node tests/fieldwork.cjs
 ```
 
-After a change to `edition.py`, also run `python3 -B src/build/test_citations.py`. After a change to status or quality rules, run `python3 -B src/build/test_quality.py`. Keep the status minimums in `edition.REVIEW_LEVELS`, the guide and the boundary tests in agreement.
+After a change to `edition.py`, also run `python3 -B tests/test_citations.py`. After a change to status or quality rules, run `python3 -B tests/test_quality.py`. Keep the status minimums in `edition.REVIEW_LEVELS`, the guide and the boundary tests in agreement.
 
 | Command | What it does | What it cannot tell you |
 | --- | --- | --- |
@@ -1275,12 +1276,13 @@ After a change to `edition.py`, also run `python3 -B src/build/test_citations.py
 | `check.py` | With `--draft`, too few sources on a new page are a reminder and not an error. Checks links, ids, counts, stamps, the place of each lesson and tutorial on a map and the color table in STYLE.md. It fails on errors, and lists weaker problems on newer pages. | Whether a source supports a claim |
 | `quality.py` | Measures pages against [the quality bar](STYLE.md#the-quality-bar) and their [scope files](#the-scope-file). `check.py` runs it too. | Whether a section says what its scope file claims |
 | `verify.cjs` | Runs selected experiments and checks the question bank in a simulated page. It needs Node 22 or newer. | How anything looks |
+| `fieldwork.cjs` | Runs the Laboratory models, the project filters and saved reviews. | How anything looks |
 
 The build copies `DESIGN.md` and `STYLE.md` from `docs/` to `dist/assets/`, and `check.py` and `quality.py` read their tables there. Keep both files in `docs/`.
 
 `build.py` takes three options. `--clean` rebuilds every page instead of using its cache. `--fails` lists source files that cannot be read and stops. `--unsafe` reports errors and carries on, dropping the pages that failed, so never publish such a build.
 
-Run the first two after a change to the site. Run the third after you change a script, a question or a shared part of the site. Run the checks without Python optimization, because they use assertions. No command replaces looking at the page in a browser.
+Run the first two after a change to the site. Run the last two after you change a script, a question or a shared part of the site. Run the checks without Python optimization, because they use assertions. No command replaces looking at the page in a browser.
 
 There is one edition of the site: `src` is what you edit and `dist` is what the first command makes from it. Never correct a page in `dist`, because the next build removes the correction. Open `dist/index.html` to look at the result.
 
@@ -1332,52 +1334,76 @@ The generator refuses a slug or title already in use. The draft demonstrates a s
 2. Confirm its [path and prerequisites](#add-a-page-to-a-path). Add it to a [test topic](#how-a-test-is-put-together) and write the questions.
 3. [Stamp](#dates-and-times) the finished lesson, [build and check](#build-and-check), then follow the [acceptance checks](#acceptance-checks).
 
-If you change the generator itself, run `python3 -B src/build/test_new_lesson.py` with Node available. It tests path placement, conflicts and the generated slider without building the site.
+If you change the generator itself, run `python3 -B tests/test_new_lesson.py` with Node available. It tests path placement, conflicts and the generated slider without building the site.
 
 ### Where things live
+
+```text
+Conscipendium/
+├── src/                  Everything the site is made from
+│   ├── content/          What readers see
+│   │   ├── lessons/      One folder for each lesson: ID.txt, ID.js, ID.svg
+│   │   ├── tutorials/    The same, for tutorials
+│   │   ├── casestudies/  The same, for case studies
+│   │   ├── glossary/     One folder for each term, and kit.js
+│   │   ├── pages/        Pages about the site, shared styles and scripts, page builders
+│   │   ├── paths/        Lesson Paths and series plans
+│   │   ├── tests/        The Tests page and its question bank (content, not code tests)
+│   │   └── topics/       Laboratory simulations
+│   ├── meta/             Catalog, version number, revision records, repair list
+│   ├── build/            The builder and the tools for authors
+│   ├── scope/            What each newer page has to cover
+│   ├── papers/           Research papers, Lean proofs and experiment programs
+│   ├── spaces/           Large programs that pages show or run
+│   └── images/, fonts/   Copied unchanged
+├── tests/                Checks of the code and the built site
+├── docs/                 Introduction, design document, style guide, logo
+└── dist/                 The built site. Made by the build and not kept in Git.
+```
+
+The Releases page is also indexed by the site search. Each paper and each version is its own result, read from `releases.txt` by `src/content/pages/releases.py`. Keep the layout of a neighboring entry, or the build stops.
 
 | Source | Responsibility |
 | --- | --- |
 | **Content** | |
 | `src/meta/catalog.json` | Every page, subject, map, test topic and glossary entry, with addresses, dates and links |
 | `src/content/glossary/` | The article and the experiment of each glossary entry, and `kit.js`, the helpers that the experiments share |
-| `src/shadows.txt` | The article of one page, with its controls, examples and references |
-| `src/shadows.js` | Behavior for this page only |
-| `src/shadows.svg` | The inside of the drawing for its card and masthead |
-| `src/content/tests/questions.txt`, `src/content/tests/exercises.txt`, `src/content/lessons/figures.js` | Multiple-choice, written and interactive questions |
+| `src/content/lessons/shadows/shadows.txt` | The article of one page, with its controls, examples and references |
+| `src/content/lessons/shadows/shadows.js` | Behavior for this page only |
+| `src/content/lessons/shadows/shadows.svg` | The inside of the drawing for its card and masthead |
+| `src/content/tests/questions.txt`, `src/content/tests/exercises.txt`, `src/content/pages/figures.js` | Multiple-choice, written and interactive questions |
 | `src/content/tests/skills/`, `src/scope/` | For each page, the descriptions of its questions and its [scope file](#the-scope-file) |
-| `src/content/pages/releases.txt`, `src/content/pages/releases.js` | The Releases page and its filter |
-| `src/papers/` | The editable text and PDFs of those papers, plus the programs that set them |
+| `src/content/pages/releases.txt`, `releases.js`, `releases.py` | The Releases page, its filter and its search entries |
 | `src/images/`, `src/fonts/` | Outside images and the display typeface, copied unchanged |
 | `src/papers/` | Papers written for the site and the files that belong to them. The build copies them unchanged to `dist/assets/papers/`. [Write the paper](#write-the-paper) has the rules. |
 | **Shared look and behavior** | |
-| `src/neural.html` | The Neural Networks article, and the shell that every page shares. Preserve the first h1 and the boundaries of the article. |
-| `src/style.css`, `src/mark.svg` | Colors, layout, components and the logo |
-| `src/shared.js` | Search, settings, bookmarks, filters, dialogs, contents and the reusable controls |
-| `src/content/pages/learning.py`, `src/journey.js`, `src/learning.css` | [Learning routes](#learning-routes) |
-| `src/directory.css`, `src/fieldwork.css`, `src/orbit.js` | Styles for the main pages and for investigations, and a model that a lesson and the Laboratory share |
+| `src/content/lessons/neural/neural.html` | The Neural Networks article, and the shell that every page shares. Preserve the first h1 and the boundaries of the article. |
+| `src/content/pages/style.css`, `src/content/pages/assets/mark.svg` | Colors, layout, components and the logo |
+| `src/content/pages/shared.js` | Search, settings, bookmarks, filters, dialogs, contents and the reusable controls |
+| `src/content/pages/learning.py`, `src/content/pages/journey.js`, `src/content/pages/learning.css` | [Learning routes](#learning-routes) |
+| `src/content/pages/directory.css`, `src/content/pages/fieldwork.css`, `src/content/pages/orbit.js` | Styles for the main pages and for investigations, and a model that a lesson and the Laboratory share |
 | **Pages with a look or a list of their own** | |
 | `src/content/pages/front.py`, `src/content/pages/front.js`, `src/content/pages/zoom.js` | The Welcome page: its text and layout, the cannon, the suggestions and the zoom |
 | `src/content/pages/about.txt`, `src/content/pages/about.js` | The About page. It comes from the `pages` array of the catalog. |
-| `src/poster.css` | The look of Welcome and About |
-| `src/content/pages/paths.py`, `src/content/paths/trails.txt`, `src/paths.js`, `src/paths.css`, `src/deep.css` | Lesson Paths: the broad and focused paths, the choices at the end of a page and the reader’s progress. `deep.css` holds the look of `paths.html` only. |
-| `src/content/pages/topics.py`, `src/topics.js`, `src/topics.css`, `src/content/topics/`, `src/content/lessons/investigations.txt` | The Laboratory and its simulations |
-| `src/content/pages/projects.py`, `src/projects.js`, `src/content/lessons/extensions.txt` | Projects, comparisons and the extension challenges of tutorials |
+| `src/content/pages/poster.css` | The look of Welcome and About |
+| `src/content/pages/paths.py`, `src/content/paths/trails.txt`, `src/content/pages/paths.js`, `src/content/pages/paths.css`, `src/content/pages/deep.css` | Lesson Paths: the broad and focused paths, the choices at the end of a page and the reader’s progress. `deep.css` holds the look of `paths.html` only. |
+| `src/content/pages/topics.py`, `src/content/pages/topics.js`, `src/content/pages/topics.css`, `src/content/topics/`, `src/content/lessons/investigations.txt` | The Laboratory and its simulations |
+| `src/content/pages/projects.py`, `src/content/pages/projects.js`, `src/content/lessons/extensions.txt` | Projects, comparisons and the extension challenges of tutorials |
 | `src/content/tests/tests.js`, `src/content/tests/tests.css` | The Tests page: setup, questions, results and their styles |
-| `src/chessboard.js` | The rules and the board used by the chess lessons and the tests |
+| `src/spaces/chessboard.js` | The rules and the board used by the chess lessons and the tests |
 | **Tools** | |
 | `src/build/build.py`, `src/build/edition.py` | The parser, page generation, cross-links, dates and directories |
-| `src/build/check.py`, `src/verify.cjs`, `src/fieldwork.cjs` | The checks |
+| `src/build/check.py`, `tests/verify.cjs`, `tests/fieldwork.cjs` | The checks |
 | `src/build/quality.py`, `src/meta/quality-debt.txt`, `src/build/assess.py` | The quality bar, [the repair list](#the-repair-list) and the question descriptions |
-| `src/build/test_quality.py`, `src/build/test_citations.py` | Tests of the status rules and the citations |
+| `tests/test_quality.py`, `tests/test_citations.py`, `tests/test_latex.py` | Tests of the status rules, the citations and the LaTeX lesson |
 | `src/build/paper_proofs.py` | The check of the Lean companions of the papers |
-| `src/build/new_lesson.py`, `src/build/add_lesson.py`, `src/build/test_new_lesson.py` | Starting a page, adding a file from the lesson generator, and the test of the scaffold |
+| `src/build/new_lesson.py`, `src/build/add_lesson.py`, `tests/test_new_lesson.py` | Starting a page, adding a file from the lesson generator, and the test of the scaffold |
 | `src/build/stamp.py`, `src/meta/revisions.json` | The time of the last update, and the text fingerprint of each page at that time |
-| `src/build/offline.py`, `src/offline.js` | The unfinished packer described under [The optional single file](#the-optional-single-file) |
+| `src/build/offline.py`, `src/content/pages/offline.js` | The unfinished packer described under [The optional single file](#the-optional-single-file) |
 | **Listings shown in lessons** | |
 | `src/spaces/network.py`, `src/build/model_file.py`, `src/content/lessons/zeta/zeta.py` | Neural exercises and precomputed tuning scores. The builder inserts the first two into the lesson. |
-| `src/accounts.py` | A small web server, shown in full in the lesson that uses the line `__ACCOUNTS__` |
-| `src/fluid.js`, `src/fluid-page.js` | The simulator in Meteorology and Fluid Dynamics II. Lines `// == name ==` divide it into parts. A line `__FLUID name__` in flows.txt shows one part on the page, and `__FLUID__` in flows.js is replaced by all of fluid.js, so the listings and the running program cannot differ. |
+| `src/content/lessons/database/accounts.py` | A small web server, shown in full in the lesson that uses the line `__ACCOUNTS__` |
+| `src/content/pages/fluid.js`, `src/content/pages/fluid-page.js` | The simulator in Meteorology and Fluid Dynamics II. Lines `// == name ==` divide it into parts. A line `__FLUID name__` in flows.txt shows one part on the page, and `__FLUID__` in flows.js is replaced by all of fluid.js, so the listings and the running program cannot differ. |
 | `src/spaces/pebble/` | Source of the small operating system in The Operating System. A line `__FILE name__` in an article is replaced by the escaped file when the page is written. This happens after words are counted, so listings do not add to the reading time. |
 | `src/content/paths/`, `src/build/series.py` | Plans for a series of lessons, drafts, and the program that checks them |
 | **Guides** | |
@@ -1439,7 +1465,7 @@ python3 -B src/build/add_lesson.py horizon.lesson.json --try
 python3 -B src/build/add_lesson.py horizon.lesson.json
 ```
 
-The option `--try` builds and checks a temporary copy and leaves the project untouched. When a rule affects generated lessons, check the advice in `review` in `src/makelesson.js` against it.
+The option `--try` builds and checks a temporary copy and leaves the project untouched. When a rule affects generated lessons, check the advice in `review` in `src/content/tutorials/makelesson/makelesson.js` against it.
 
 ## Describe a page in the catalog
 
@@ -1557,7 +1583,7 @@ The reader sees “The first sunflower lemma appeared in 1960.<sup>[1]</sup> A l
 
 The build stops when a citation has no source line, when a source line is never cited, or when two lines share a short name. Citation numbers are not counted as words and do not enter the search.
 
-Older pages link their sources in the sentence and list them at the end without numbers. They stay valid until somebody expands them. To convert one, write a `~` line for each work, put a mark after each sentence that relies on it, and check the passage again as you go. `src/climate.txt`, a lesson, `src/sunflower.txt`, a case study, and `src/bread.txt`, a tutorial, show the finished form.
+Older pages link their sources in the sentence and list them at the end without numbers. They stay valid until somebody expands them. To convert one, write a `~` line for each work, put a mark after each sentence that relies on it, and check the passage again as you go. `src/content/lessons/climate/climate.txt`, a lesson, `src/content/casestudies/sunflower/sunflower.txt`, a case study, and `src/content/tutorials/bread/bread.txt`, a tutorial, show the finished form.
 
 ### Code to copy in a lesson
 
@@ -1693,7 +1719,7 @@ Read the changed passage with the paragraphs before and after it. Use the [short
 | --- | --- |
 | Page correction | Keep the section id. Check dependent questions, links and search words. [Stamp the page](#dates-and-times), build, run `check.py` and open the changed section. |
 | New or rewritten page | Do the page checks above and the relevant [review below](#for-a-new-or-rewritten-page). |
-| Script or test question | Run `node src/verify.cjs` after the build. Try the changed behavior, a plausible mistake and a correct answer. |
+| Script or test question | Run `node tests/verify.cjs` after the build. Try the changed behavior, a plausible mistake and a correct answer. |
 | Shared layout, behavior or builder | Follow the [shared file checks](#for-a-shared-file). |
 | Guide only | Check links between both guides, headings, code examples and agreement with the implementation. Run the structural check for the style table. On the next build compare the guides in `dist/assets` with the originals. No page stamp is needed. |
 

@@ -6,7 +6,7 @@ import subprocess
 import tempfile
 import unittest
 
-SOURCE = Path(__file__).with_name('latex.txt').read_text(encoding='utf8')
+SOURCE = (Path(__file__).resolve().parent.parent / 'src/content/lessons/latex/latex.txt').read_text(encoding='utf8')
 FILES = re.findall(r'^```file\|Complete file: (\w+\.tex)\n(.*?)\n```$', SOURCE, re.M | re.S)
 
 

@@ -1,17 +1,11 @@
 # src/content
-Contains all of Conscipendium's content.
+All of Conscipendium's content. A page's id names its folder and files.
 
-## Lessons
-Each lesson comes with at least three files:
-- A text file (the unformatted HTML)
-- A .js file (for interactivity)
-- A .svg file (the title card)
-Optionally, it includes other files for enhanced interactivity.
-
-## Glossary
-Each glossary page comes with two files:
-- A text file (the unformatted HTML)
-- A .js file (for interactivity)
-
-## Paths
-Contains information about lesson paths
+| Folder | Contents |
+| --- | --- |
+| `lessons/`, `tutorials/`, `casestudies/` | One folder for each page: `ID.txt` (the text), `ID.js` (interactivity), `ID.svg` (the card) and any other files it needs |
+| `glossary/` | One folder for each term: `ID.txt` and, if it has an experiment, `ID.js`. `kit.js` holds shared helpers. |
+| `pages/` | Pages about the site, shared styles and scripts, and page builders |
+| `paths/` | Lesson Paths and series plans |
+| `tests/` | The Tests page and its question bank |
+| `topics/` | Laboratory simulations |

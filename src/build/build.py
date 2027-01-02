@@ -25,6 +25,7 @@ import learning
 import paper_proofs
 import paths
 import projects
+import releases
 import topics
 
 
@@ -97,13 +98,14 @@ CACHE_DIR = src / "__pycache__"
 CACHE_FILE = CACHE_DIR / "build-html-cache.json"
 
 
-def read(name):
+def locate(name):
+    """The file that a short name such as shared.js or optics.txt stands for."""
     if name.startswith("../docs/"):
         path = src.parent / "docs" / name.removeprefix("../docs/")
     elif name.startswith("papers/"):
         path = src / name
-    elif name in ("accounts.py",):
-        path = src / name
+    elif name == "accounts.py":
+        path = content / "lessons/database" / name
     elif name == "network.py":
         path = spaces / name
     elif name == "chessboard.js":
@@ -116,7 +118,7 @@ def read(name):
         path = page_content / "assets" / name
     elif name in ("style.css", "learning.css", "fieldwork.css", "directory.css", "deep.css", "paths.css", "poster.css", "topics.css", "shared.js", "journey.js", "paths.js", "projects.js", "topics.js", "offline.js", "front.js", "zoom.js", "fluid-page.js", "fluid.js", "figures.js", "orbit.js", "releases.js"):
         path = page_content / name
-    elif name in ("tests.css", "tests.js", "questions.txt", "exercises.txt", "exercises 2.txt"):
+    elif name in ("tests.css", "tests.js", "questions.txt", "exercises.txt"):
         path = tests / name
     elif name.startswith("topics/"):
         path = content / name
@@ -141,7 +143,11 @@ def read(name):
             path = lesson_content / name
     else:
         path = lesson_content / name
-    return path.read_text(encoding="utf-8")
+    return path
+
+
+def read(name):
+    return locate(name).read_text(encoding="utf-8")
 
 
 def page_folder(page_id, kind):
@@ -159,7 +165,9 @@ def page_path(page_id, kind, suffix):
 
 
 def failure_scan():
+    global catalog
     failures = []
+    names = set()
     required = {meta / "catalog.json"}
 
     source = Path(__file__).read_text(encoding="utf-8")
@@ -173,7 +181,7 @@ def failure_scan():
             and isinstance(node.args[0], ast.Constant)
             and isinstance(node.args[0].value, str)
         ):
-            required.add(lesson_content / node.args[0].value)
+            names.add(node.args[0].value)
 
     try:
         catalog = json.loads((meta / "catalog.json").read_text(encoding="utf-8"))
@@ -182,9 +190,20 @@ def failure_scan():
         print(f"  {type(error).__name__}: {error}")
         return failures
 
-    for kind in ("lessons", "tutorials", "cases", "pages"):
-        for page in catalog.get(kind, []):
-            if page.get("kind") != "term" and page["id"] != "neural":
+    # The build marks each page with its kind later. The kind decides the folder.
+    for section, kind in (("tutorials", "tutorial"), ("cases", "case")):
+        for page in catalog.get(section, []):
+            page["kind"] = kind
+
+    required.update(locate(name) for name in names)
+
+    for section in ("lessons", "tutorials", "cases", "pages"):
+        for page in catalog.get(section, []):
+            if page["id"] == "neural":
+                continue
+            if section == "pages":
+                required.add(locate(page["id"] + ".txt"))
+            else:
                 required.add(page_path(page["id"], page.get("kind"), ".txt"))
 
     for path in sorted(required):
@@ -988,7 +1007,7 @@ assert set(bank) | set(exercises) | set(drawn) <= set(
 for g in catalog["tests"]:
     for key in g["parts"]:
         assert amount(key) > math.ceil(6 / len(g["parts"])), key
-# What each question says, in one list for each lesson. The skills in src/skills refer to these words.
+# What each question says, in one list for each lesson. The skills in src/content/tests/skills refer to these words.
 asks = {}
 for key, rows in bank.items():
     asks.setdefault(key, []).extend(r[1] for r in rows)
@@ -1014,7 +1033,7 @@ for key in tested:
         undescribed[key] = len(left)
 strangers = {f.stem for f in assess.folder.glob("*.txt")} - set(tested)
 strangers = {key for key in strangers if key in by_id}
-assert not strangers, "src/skills has files for pages without questions: " + ", ".join(
+assert not strangers, "src/content/tests/skills has files for pages without questions: " + ", ".join(
     sorted(strangers)
 )
 # Tests uses the section id when a page has no authored skill descriptions.
@@ -1065,7 +1084,10 @@ const page=library.find(entry=>entry.id===document.body.dataset.page),isTest=doc
 """
     + (read("shared.js") + "\n" + read("journey.js"))
     .replace("__SUBJECTS__", encode(categories))
-    .replace("__DIRECTORY__", encode(topics.index(simulations, catalog, by_id, amount)))
+    .replace("__DIRECTORY__", encode(
+        topics.index(simulations, catalog, by_id, amount)
+        + releases.index(read("releases.txt"), by_id)
+    ))
     .replace(
         "__TRAILS__",
         encode(
@@ -1166,7 +1188,9 @@ def write_page(url, s, slug):
     if slug == "about":
         s = front.artwork(s, illustration)
     if slug == "releases":
-        s = releases_header(paper_proofs.release_links(s, proof_index))
+        s = releases_header(
+            releases.anchors(paper_proofs.release_links(s, proof_index))
+        )
     # Lessons and tutorials open with their own drawing beside the title.
     if slug in by_id and by_id[slug]["kind"] in ("lesson", "tutorial", "case"):
         status = by_id[slug]["reviewStatus"]

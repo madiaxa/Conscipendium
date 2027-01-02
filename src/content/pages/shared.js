@@ -289,7 +289,7 @@ const kindLabels={lesson:'Lesson',tutorial:'Tutorial',case:'Case study',sim:'Sim
 const browseLabel=p=>[kindLabels[p.kind],p.reviewStatus?.replace(/^./,c=>c.toUpperCase()),p.category||subjects[p.cats[0]],p.kind==='sim'?'':p.time||p.length.split(' · ')[0].replace(' read','')].filter(Boolean).join(' · ');
 const fileName=p=>normalized(p.name).replace(/^(the|an?) /,'');
 // Browse and Search open the same panel. An empty field shows ways in, a subject or a format lists its titles from A to Z, and words search titles and the text of every page.
-const partIcons={lesson:'book',tutorial:'tools',case:'case',sim:'play',project:'tools',test:'quiz',term:'term',section:'section',page:'info'};
+const partIcons={lesson:'book',tutorial:'tools',case:'case',sim:'play',project:'tools',test:'quiz',term:'term',release:'news',section:'section',page:'info'};
 function openBrowse(subject='start',format='all',query='',typing=false){
  const shelves=[['start','Start'],['all','All subjects'],...Object.entries(subjects).sort((a,b)=>(a[0]==='project')-(b[0]==='project')||a[1].localeCompare(b[1]))];
  const kinds=[['all','Everything'],...Object.entries(kindNames),['section','Inside pages']];
@@ -326,7 +326,7 @@ function openBrowse(subject='start',format='all',query='',typing=false){
   const shelf=place==='all'?'':subjects[place],format=kind==='all'?'':kind==='section'?'Inside pages':kindNames[kind];
   $('#browseTitle').textContent=start?'What would you like to know?':words.length?'Results for “'+find.value.trim()+'”':[shelf,format].filter(Boolean).join(' · ')||'All titles';
   $('#browseCount').textContent=start?'':hits.length.toLocaleString('en-US')+(words.length?hits.length===1?' result':' results':hits.length===1?' title':' titles')+(words.length&&shelf?' in '+shelf:'')+(words.length&&textState==='loading'?'. Loading the text of the pages…':'');
-  const more=$('#browseMore'),target=start||words.length?null:kind==='all'||kind==='lesson'?['lessons.html#'+place,'Show as cards']:{tutorial:['lessons.html#tutorials','All tutorials'],case:['lessons.html#cases','All case studies'],sim:['topics.html'+(place==='all'?'':'#'+place),'Open Laboratory'],project:['projects.html','All projects'],test:['tests.html','Open Tests'],term:['lessons.html#glossary','Open the Glossary']}[kind];
+  const more=$('#browseMore'),target=start||words.length?null:kind==='all'||kind==='lesson'?['lessons.html#'+place,'Show as cards']:{tutorial:['lessons.html#tutorials','All tutorials'],case:['lessons.html#cases','All case studies'],sim:['topics.html'+(place==='all'?'':'#'+place),'Open Laboratory'],project:['projects.html','All projects'],test:['tests.html','Open Tests'],term:['lessons.html#glossary','Open the Glossary'],release:['releases.html','Open Releases']}[kind];
   more.hidden=!target;if(target){more.href=target[0];more.textContent=target[1]+' →'}
   $('#browseClear').hidden=!find.value;
   letters.innerHTML='';

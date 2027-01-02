@@ -3567,7 +3567,7 @@
       ],
       "description": "Plan a lesson for a first-time reader. Choose an outcome, a control and helpful feedback, then try the page with a few people.",
       "created": "2026-12-13",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T05:25:01Z",
       "previousUpdated": "2026-12-23T06:39Z"
     },
     {
@@ -7568,7 +7568,7 @@
         "computer-science"
       ],
       "created": "2026-12-23",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T05:25:01Z",
       "description": "Fill in a lesson generator, try your experiment and add the finished lesson to the site. A complete example shows every step.",
       "aliases": "lesson generator author write contribute create tutorial teach page builder template experiment quiz questions formula slider horizon",
       "related": [

@@ -1,3 +1,11 @@
-/dist
-/src/__pycache__
-/backups
+# Build output
+/dist/
+/Conscipendium.html
+
+# Local caches and system files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local archives
+/backups/

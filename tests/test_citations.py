@@ -1,8 +1,9 @@
-"""Check the numbered citations without building the site: python3 -B src/build/test_citations.py"""
+"""Check the numbered citations without building the site: python3 -B tests/test_citations.py"""
 import sys
 from pathlib import Path
 import unittest
-sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'content/pages'))
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'src/content/pages'))
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'src/build'))
 import edition
 
 def page(text,name='page'):

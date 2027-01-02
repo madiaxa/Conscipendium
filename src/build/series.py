@@ -166,11 +166,12 @@ def insert(plan,l,d):
  import edition
  now=edition.now();names={p['id'] for p in every}
  entry.update(name=l['name'],url=l['url'],created=now[:10],updated=now,related=[r for r in entry['related'] if r in names])
- for ext in ('txt','js','svg'):(root/(k+'.'+ext)).write_text(read(d/(k+'.'+ext)),encoding='utf8')
+ (root/'content/lessons'/k).mkdir(exist_ok=True)
+ for ext in ('txt','js','svg'):(root/'content/lessons'/k/(k+'.'+ext)).write_text(read(d/(k+'.'+ext)),encoding='utf8')
  (root/'content/tests/skills'/(k+'.txt')).write_text(read(d/'skills.txt'),encoding='utf8')
  # The shared files are read again at the last moment, because several authors add lessons.
  for n in ('questions.txt','exercises.txt'):
-  temp=root/(n+'.tmp');temp.write_text(read(root/n).rstrip('\n')+'\n'+read(d/n).strip('\n')+'\n',encoding='utf8');temp.replace(root/n)
+  old=root/'content/tests'/n;temp=old.with_suffix('.txt.tmp');temp.write_text(read(old).rstrip('\n')+'\n'+read(d/n).strip('\n')+'\n',encoding='utf8');temp.replace(old)
  catalog=json.loads(file.read_text(encoding='utf8'));catalog['lessons'].append(entry);arrange(plan,catalog)
  test=next(g['test'] for g in plan['groups'] if g['id']==l['group'])
  row=next((t for t in catalog['tests'] if t['name']==test),None)
@@ -180,7 +181,7 @@ def insert(plan,l,d):
 
 def finish(src,l,opening):
  """Stamp, build and check. Return what check.py says about this lesson."""
- run=lambda *a:subprocess.run([sys.executable,'-B',str(src/a[0]),*a[1:]],capture_output=True,text=True)
+ run=lambda *a:subprocess.run([sys.executable,'-B',str(src/'build'/a[0]),*a[1:]],capture_output=True,text=True)
  for step in (('stamp.py',l['id'],opening),('build.py',),('check.py',)):
   r=run(*step)
   if r.returncode:sys.exit(step[0]+' stopped in '+str(src)+'\n'+(r.stdout+r.stderr)[-1500:])
@@ -202,8 +203,9 @@ def add(plan,l,d):
  try:
   with tempfile.TemporaryDirectory() as t:
    copy=Path(t)/'src';shutil.copytree(root,copy,ignore=shutil.ignore_patterns('drafts','__pycache__'))
+   shutil.copytree(root.parent/'docs',Path(t)/'docs')
    if (root.parent/'LICENSE').is_file():shutil.copy(root.parent/'LICENSE',t)
-   r=subprocess.run([sys.executable,'-B',str(copy/'series.py'),'insert',k,'--from',str(d)],capture_output=True,text=True)
+   r=subprocess.run([sys.executable,'-B',str(copy/'build/series.py'),'insert',k,'--from',str(d)],capture_output=True,text=True)
    if r.returncode:sys.exit((r.stdout+r.stderr).strip())
    notes=finish(copy,l,plan['opening'])
   if notes:print('check.py says:\n'+'\n'.join(notes))

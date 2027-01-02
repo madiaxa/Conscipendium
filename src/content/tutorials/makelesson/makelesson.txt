@@ -133,7 +133,7 @@ Do not ask “Was it clear?” Polite people say yes. Ask them to explain the id
 <strong>The first place where they stopped is the first thing to repair.</strong> Later trouble often disappears with it.
 > The person solved the last problem, or you know which sentence stood in the way.
 + revise-lesson|Revise the lesson in src
-Once the lesson is on the site, its source is in src and the file from the generator is only a memory. Edit <strong>src/{{slug}}.txt</strong> for the text and <strong>src/{{slug}}.js</strong> for the experiment. The next command records the time of your revision, and the other two rebuild the site.
+Once the lesson is on the site, its source is in src and the file from the generator is only a memory. Edit <strong>src/content/lessons/{{slug}}/{{slug}}.txt</strong> for the text and <strong>src/content/lessons/{{slug}}/{{slug}}.js</strong> for the experiment. The next command records the time of your revision, and the other two rebuild the site.
 ```sh|In the project folder, after each revision
 python3 -B src/build/stamp.py {{slug}}
 python3 -B src/build/build.py
@@ -145,12 +145,12 @@ Some lessons need an experiment that no form can describe. For those, a second p
 ```sh|In the project folder, to look first and change nothing
 python3 -B src/build/new_lesson.py shadow-length "How Shadows Change" atmosphere --after optics --dry-run
 ```
-Without <code>--dry-run</code> it creates the files. <code>python3 -B src/build/test_new_lesson.py</code> tests that program in a temporary folder and needs Node.js.
+Without <code>--dry-run</code> it creates the files. <code>python3 -B tests/test_new_lesson.py</code> tests that program in a temporary folder and needs Node.js.
 # trouble|Common faults
 <div class="tableView" tabindex="0" role="region" aria-label="Common faults and what to do"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><td>“This lesson has no place on the map yet”</td><td>The page that yours follows is not on a map. Choose another one in part 5.</td></tr><tr><td>“The site already has a page with the id …”</td><td>You added the lesson before, or somebody else uses the name. To change a lesson that is on the site, edit it in src.</td></tr><tr><td>“build.py refused the lesson”</td><td>Read the last line. It usually names the question or the section. Correct it in the generator and save the file again.</td></tr><tr><td>“Somebody changed src in the meantime”</td><td>Another person or program saved a file during the trial. Run the command again.</td></tr><tr><td>The page looks the same after an edit</td><td>Edit the file in src and not the one in dist, and build again. The next build replaces everything that you change in dist.</td></tr><tr><td>The draft is gone</td><td>The draft lives in one browser on one device, and clearing its website data deletes it. Save the lesson file whenever you stop.</td></tr></tbody></table></div>
 ## Take a lesson out again
 If nothing else has changed since, replace the folder src by the copy that you made and build the site. Otherwise remove these by hand.
-<ul><li>the three files src/{{slug}}.txt, src/{{slug}}.js and src/{{slug}}.svg</li><li>every line in src/content/tests/questions.txt and src/content/tests/exercises.txt that begins with {{slug}}#</li><li>the entry in src/meta/catalog.json, and the short name wherever else it stands there, namely in a test, on a map and among the related pages</li><li>the page dist/{{page}}.html and the script dist/assets/lessons/{{slug}}.js</li></ul>
+<ul><li>the three files src/content/lessons/{{slug}}/{{slug}}.txt, src/content/lessons/{{slug}}/{{slug}}.js and src/content/lessons/{{slug}}/{{slug}}.svg</li><li>every line in src/content/tests/questions.txt and src/content/tests/exercises.txt that begins with {{slug}}#</li><li>the entry in src/meta/catalog.json, and the short name wherever else it stands there, namely in a test, on a map and among the related pages</li><li>the page dist/{{page}}.html and the script dist/assets/lessons/{{slug}}.js</li></ul>
 Then build and check. The check fails if a link to the lesson is left.
 # sources|Sources and tests
 The order of the steps and the rules follow the design document and the style guide of this site, which you can save from the <a href="contributing.html">contributor’s guide</a>. The command names and Python’s version are those of the site’s own build scripts.

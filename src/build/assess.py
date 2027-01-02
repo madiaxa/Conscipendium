@@ -1,6 +1,6 @@
-"""Read src/skills, which says what each test question measures.
+"""Read src/content/tests/skills, which says what each test question measures.
 
-A file such as src/skills/calculus.txt belongs to one lesson. A line that begins with # names a skill,
+A file such as src/content/tests/skills/calculus.txt belongs to one lesson. A line that begins with # names a skill,
 and the lines below it describe the questions that measure it. DESIGN.md explains the format.
 """
 import re
@@ -24,7 +24,7 @@ def read(key,asks,where,choices):
  skills,questions=[],{}
  for number,line in enumerate(file.read_text(encoding='utf8').splitlines(),1):
   if not line.strip():continue
-  place='src/skills/'+file.name+' line '+str(number)+': '
+  place='src/content/tests/skills/'+file.name+' line '+str(number)+': '
   parts=line.split('|')
   if line.startswith('# '):
    assert len(parts)==5,place+'a skill needs # id|name|section|step after a weak result|step after a strong result'

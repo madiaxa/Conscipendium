@@ -1,2 +1,7 @@
 # src/meta
-This contains meta information about Conscipendium.
+Information about the site as a whole.
+
+- `catalog.json`: every page, subject, map, test and glossary entry
+- `VERSION.txt`: the version number, its date and summary
+- `revisions.json`: when each page's text last changed
+- `quality-debt.txt`: pages still to be brought up to the quality bar

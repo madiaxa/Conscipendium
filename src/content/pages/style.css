@@ -1641,6 +1641,12 @@ button.shelfAll{color:var(--red)}
 .references li:target{box-shadow:-3px 0 var(--red)}
 @media print{.backs{display:none}}
 
+/* A search result opens one paper or version, so leave room for the header above it. */
+.relItem,
+.relVersion {
+    scroll-margin-top: calc(var(--header) + 18px);
+}
+
 /* Releases. A color field like the other main pages, then papers as cards and versions on a time line.
    build.py puts the opening inside .surface, and directory.css gives the field its colors. */
 .layout:has(main.releases) {

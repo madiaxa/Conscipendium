@@ -38,6 +38,8 @@ Version 0.1.0, 31 December 2026:
 
 The lessons span 16 subjects, from mathematics, physics and computer science to art, law and linguistics. **Lesson Paths** show what to read next. There are also independent projects, and research papers of our own that are marked as not peer reviewed.
 
+Search (press `/` on any page) covers page titles and text, and each paper and version on the Releases page.
+
 No account, no ads. Your progress stays in your browser.
 
 ## Build it yourself
@@ -52,7 +54,39 @@ python3 -B src/build/build.py
 
 Then open `dist/index.html` in a browser. The site is offline only for now.
 
-To check changed files, run `python3 -B src/build/check.py`. It uses the source cache, like the builder; use `python3 -B src/build/check.py --clean` for a full check. If you changed a script or a test question, also run `node src/verify.cjs`, which needs Node 22 or newer.
+### Check your changes
+
+| Command | When | Needs |
+| --- | --- | --- |
+| `python3 -B src/build/check.py` | After any change. It looks at the files changed since the last check; add `--clean` for everything. | Python 3.11 |
+| `node tests/verify.cjs` | After changing a script, a test question or a shared part. Build first. | Node 22 |
+| `node tests/fieldwork.cjs` | After changing a Laboratory model or a project filter. Build first. | Node 22 |
+| `python3 -B tests/test_quality.py` (and the other `tests/test_*.py`) | After changing the build tools. | Python 3.11 |
+
+## Find your way around
+
+| Folder | Contents |
+| --- | --- |
+| `src/content/` | What readers see. Each lesson, tutorial, case study and glossary term has a folder named after its id. |
+| `src/content/pages/` | Pages about the site, shared styles and scripts |
+| `src/content/tests/` | The Tests page and its questions |
+| `src/meta/` | The catalog of all pages and the version number |
+| `src/build/` | The builder and the tools for authors |
+| `src/papers/`, `src/scope/`, `src/spaces/` | Research papers, page coverage plans and large interactive programs |
+| `src/images/`, `src/fonts/` | Files copied into the site unchanged |
+| `tests/` | Checks of the code and the built site |
+| `docs/` | The introduction, the two guides and the logo |
+| `dist/` | The built website. It appears after a build. |
+
+| To change | Start at |
+| --- | --- |
+| A lesson | `src/content/lessons/<id>/` |
+| A page's title, description or place on a map | `src/meta/catalog.json` |
+| Search and the shared behavior of pages | `src/content/pages/shared.js` |
+| The Releases page | `src/content/pages/releases.txt` |
+| Colors and layout | `src/content/pages/style.css` |
+
+Start a new lesson with `python3 -B src/build/new_lesson.py`. The [design document](docs/DESIGN.md#where-things-live) lists every file and what it does.
 
 ## How much to trust a page
 
@@ -93,13 +127,6 @@ You can start by editing a text file. You don't need to program for your first l
 3. Ask questions on [Discord](https://discord.gg/2z74cVFXn9).
 
 The site itself includes the lesson *Contributing to Conscipendium* and the tutorial *Make a Conscipendium Lesson*. If you're new to web development, plenty of courses can teach you the ropes.
-
-| Folder | Contents |
-| --- | --- |
-| `src/` | The source of every page. All work happens here. |
-| `docs/` | The introduction and the two guides |
-| `assets/` | The logo |
-| `dist/` | The built website. It appears after a build. |
 
 **What's next:** more lessons, tutorials, case studies and simulations. Easier human contribution and editing are planned if Conscipendium gets its own domain.
 

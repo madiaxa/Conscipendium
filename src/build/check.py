@@ -37,12 +37,33 @@ def read_cache():
 
 arguments=argparse.ArgumentParser(description='Check the Conscipendium source and generated pages.')
 arguments.add_argument('--clean',action='store_true',help='check every file instead of only files changed since the last check')
+arguments.add_argument('--draft',action='store_true',help='only report missing sources and quality faults, for a page still being written')
 arguments=arguments.parse_args()
 
 current=source_fingerprints()
 previous=read_cache()
 changed=sorted(k for k in set(current)|set(previous) if previous.get(k)!=current.get(k))
 changed_only=bool(previous) and not arguments.clean
+
+class Page(HTMLParser):
+ def __init__(self,text):
+  super().__init__()
+  self.ids=set()
+  self.hrefs=[]
+  self.stack=[]
+  self.src=[]
+  self.feed(text)
+  assert not self.stack,self.stack
+ def handle_starttag(self,tag,attrs):
+  if tag not in ('meta','input','link','img','br'):self.stack.append(tag)
+  a=dict(attrs)
+  if 'src' in a:self.src.append(a['src'])
+  if 'id' in a:
+   assert a['id'] not in self.ids,a
+   self.ids.add(a['id'])
+  if a.get('href','') and not a['href'].startswith(('https:','data:')):self.hrefs.append(a['href'])
+ def handle_endtag(self,tag):
+  prev=self.stack.pop();assert tag==prev,(tag,prev)
 
 if changed_only:
  if not changed:
@@ -67,26 +88,6 @@ if changed_only:
  cache.write_text(json.dumps(current,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
  print(len(changed),'changed source files checked.')
  sys.exit(0)
-
-class Page(HTMLParser):
- def __init__(self,text):
-  super().__init__()
-  self.ids=set()
-  self.hrefs=[]
-  self.stack=[]
-  self.src=[]
-  self.feed(text)
-  assert not self.stack,self.stack
- def handle_starttag(self,tag,attrs):
-  if tag not in ('meta','input','link','img','br'):self.stack.append(tag)
-  a=dict(attrs)
-  if 'src' in a:self.src.append(a['src'])
-  if 'id' in a:
-   assert a['id'] not in self.ids,a
-   self.ids.add(a['id'])
-  if a.get('href','') and not a['href'].startswith(('https:','data:')):self.hrefs.append(a['href'])
- def handle_endtag(self,tag):
-  prev=self.stack.pop();assert tag==prev,(tag,prev)
 
 def read(path):
  return path.read_text(encoding='utf-8')
@@ -179,15 +180,15 @@ short={}
 for line in read(tests/'questions.txt').splitlines():
  if line.count('|')<6:short[line.split('#')[0]]=short.get(line.split('#')[0],0)+1
 if short:print('Multiple-choice questions with fewer than four answers:',', '.join(k+' '+str(n) for k,n in short.items()))
-# Each question should have a skill, a difficulty, a kind of reasoning and a likely misconception in src/skills (DESIGN.md).
+# Each question should have a skill, a difficulty, a kind of reasoning and a likely misconception in src/content/tests/skills (DESIGN.md).
 described=json.loads(read(out/'assets/questions.js').split(',skillBank=',1)[1].split(',testCounts=',1)[0])
 numbers=json.loads(read(out/'assets/questions.js').split(',testCounts=',1)[1].strip()[:-1])
 missing={k:n-len(described.get(k,{'questions':{}})['questions']) for k,n in numbers.items()}
-print('Questions described in src/skills:',sum(numbers.values())-sum(missing.values()),'of',sum(numbers.values()))
+print('Questions described in src/content/tests/skills:',sum(numbers.values())-sum(missing.values()),'of',sum(numbers.values()))
 half=[k for k in missing if missing[k] and k in described]
 if half:print('Lessons with a skills file and questions missing from it:',', '.join(k+' '+str(missing[k]) for k in half))
 fresh=[p['id'] for p in articles if p['created']>='2026-12-27' and missing.get(p['id'])]
-if fresh:print('New pages whose questions have no description in src/skills:',', '.join(fresh))
+if fresh:print('New pages whose questions have no description in src/content/tests/skills:',', '.join(fresh))
 # A right answer that is longer than every wrong one gives itself away. A quarter would be chance.
 long={}
 for line in read(tests/'questions.txt').splitlines():
@@ -300,7 +301,7 @@ for q in catalog['glossary']:
  assert bool(re.search('^LAB$',text,re.M))==bool(edition.term_script(q)),q['id']+' needs both a line LAB and a script, or neither'
  for key in ('idea','example','check'):assert re.search('^# '+key+r'\|',text,re.M),q['id']+' needs a section '+key
  assert '<svg' in text or edition.term_script(q),q['id']+' needs a drawing or an experiment'
-if stubs:print('Glossary entries without an article in src/terms:',', '.join(stubs))
+if stubs:print('Glossary entries without an article in src/content/glossary:',', '.join(stubs))
 # Topics. Every subject has at least three simulations, and each one has a function in the script of its subject.
 import topics,projects
 assert all('extension' in pages[t['url']].ids for t in catalog['tutorials'])
@@ -377,7 +378,7 @@ for key,faults in failing.items():
 # This comes last, so that one unfinished page does not hide the other checks. With --draft it is only a reminder.
 short='New pages need more numbered sources before they are published (STYLE.md, Citations): '+'; '.join(unsourced)
 missed='These pages miss the quality bar in STYLE.md and have no repair exemption: '+', '.join(failing)+'. The faults are listed above.'
-if '--draft' in sys.argv:
+if arguments.draft:
  if unsourced:print(short)
  if failing:print(missed)
 else:

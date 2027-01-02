@@ -53,12 +53,12 @@ def amount(folder,key):
  """Count the questions of one lesson, whatever their kind."""
  tests=folder/'content/tests'
  lines=sum(line.startswith(key+'#') for name in ('questions.txt','exercises.txt') for line in (tests/name).read_text(encoding='utf8').splitlines())
- return lines+len(re.findall(r"(?m)^(?:dial|spot|tap|words|code|switches|piano|path|board|marks)\('"+re.escape(key)+'#',(folder/'content/lessons/figures.js').read_text(encoding='utf8')))
+ return lines+len(re.findall(r"(?m)^(?:dial|spot|tap|words|code|switches|piano|path|board|marks)\('"+re.escape(key)+'#',(folder/'content/pages/figures.js').read_text(encoding='utf8')))
 
 def add(folder,data,stamp):
  """Write the lesson into a folder that has the same files as src. Return the size of its test."""
  entry,place,slug=data['entry'],data['place'],data['entry']['id']
- file=meta/'catalog.json'
+ file=folder/'meta/catalog.json'
  catalog=json.loads(file.read_text(encoding='utf8'))
  catalog['lessons'].append({**entry,'reviewStatus':'preprint','created':stamp[:10],'updated':stamp})
  # The lesson gets a place on a map, a test and a link back from the page it is related to.
@@ -73,6 +73,7 @@ def add(folder,data,stamp):
   group['parts'].append(slug)
  for p in catalog['lessons'][:-1]+catalog['tutorials']:
   if p['id'] in entry['related'] and slug not in p['related']:p['related'].append(slug)
+ (folder/'content/lessons'/slug).mkdir(exist_ok=True)
  for ext,text in data['files'].items():
   if ext in ('txt','js','svg'):(folder/'content/lessons'/slug/(slug+'.'+ext)).write_text(text,encoding='utf8')
  for name,lines in (('questions.txt',data['questions']),('exercises.txt',data['exercises'])):
@@ -96,8 +97,8 @@ def main():
  slug,stamp=data['entry']['id'],edition.now()
  with tempfile.TemporaryDirectory() as place:
   copy=Path(place)/'src'
-  # The trial needs the same edition and license as the live build.
-  shutil.copyfile(meta/'VERSION.txt', copy.parent/'VERSION.txt')
+  # The trial needs the same guides and license as the live build.
+  shutil.copytree(src.parent/'docs',copy.parent/'docs')
   shutil.copyfile(src.parent/'LICENSE', copy.parent/'LICENSE')
   shutil.copytree(src,copy,ignore=shutil.ignore_patterns('__pycache__','.DS_Store'))
   try:name,total=add(copy,data,stamp)
@@ -105,12 +106,13 @@ def main():
   if data['place']['test']=='new' and total<60:stop('A test of its own needs at least 60 questions. This lesson has '+str(total)+'.')
   for step,script in (('Building','build/build.py'),('Checking','build/check.py')):
    print(step,'a temporary copy with',data['entry']['name'])
-   run=subprocess.run([sys.executable,'-B',str(copy/script),*(['--draft'] if script=='check.py' else [])],capture_output=True,text=True,encoding='utf8')
+   run=subprocess.run([sys.executable,'-B',str(copy/script),*(['--draft'] if script.endswith('check.py') else [])],capture_output=True,text=True,encoding='utf8')
    if run.returncode:stop(script+' refused the lesson. Its last words were:\n'+'\n'.join((run.stderr or run.stdout).strip().splitlines()[-4:]))
   if args.trial:
    print('The copy passed. The test',name,'would have',total,'questions. Nothing was changed.')
    return
    if any((src/name).read_bytes()!=old for name,old in before.items()) or any((src/'content/lessons'/slug/(slug+'.'+ext)).exists() for ext in data['files']):stop('Somebody changed src in the meantime. Run the same command again.')
+  (src/'content/lessons'/slug).mkdir(exist_ok=True)
   for part in [*('content/lessons/'+slug+'/'+slug+'.'+ext for ext in ('txt','js','svg')),'content/tests/questions.txt','content/tests/exercises.txt','meta/catalog.json']:
    # Write beside the old file and swap, so that a power cut never leaves half a file.
    temp=src/(part+'.tmp')

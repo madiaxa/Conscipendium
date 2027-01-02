@@ -1,5 +1,5 @@
 // Interactive questions for the Tests page. Each call adds one question.
-// The first argument is lesson#section, then the question and the explanation. src/DESIGN.md describes every kind.
+// The first argument is lesson#section, then the question and the explanation. docs/DESIGN.md describes every kind.
 const figureBank=[]
 ;(()=>{
 const W=520

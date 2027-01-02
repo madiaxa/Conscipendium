@@ -1,6 +1,6 @@
 ;(()=>{
 // The list of tests is in the page itself. The setup, the questions, the result of one test and the record of all answers are drawn inside #exam.
-// There are four modes: diagnostic, practice, examination and review. src/DESIGN.md says what each one promises the reader.
+// There are four modes: diagnostic, practice, examination and review. docs/DESIGN.md says what each one promises the reader.
 const exam=$('#exam'),hub=$('#testHub'),lookup=id=>library.find(p=>p.id===id)
 const groupOf=id=>testData.find(g=>g.parts.includes(id))
 const tested=[...new Set(testData.flatMap(g=>g.parts))]
@@ -185,7 +185,7 @@ function typedForm(ask,all){
  if((unit&&!all.every(t=>t.endsWith(unit)))||all.slice(1).some(t=>Math.abs(number(t)-value)<=(places?.5*10**-places:0)+1e-9))return null
  return {value,within:places?.5*10**-places:0,unit,show:m[1],note:places?'Round to '+(places===1?'one decimal place':places+' decimal places')+' if your result has more.':'Type a number.'}
 }
-// Skills. src/skills holds one file for each lesson. A question without an entry there belongs to a skill named after its section.
+// Skills. src/content/tests/skills holds one file for each lesson. A question without an entry there belongs to a skill named after its section.
 const reasons={recall:'Recall',explain:'Explanation',calculate:'Calculation',interpret:'Interpretation',apply:'Application',design:'Design',judge:'Judgment'}
 const levels=['','Foundation','Standard','Demanding'],skills={}
 function describe(q,p){

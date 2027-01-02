@@ -6,7 +6,7 @@ from random import Random
 import re
 
 # The featured lessons: lesson id, cover drawing and the question that invites the reader in.
-# To feature another lesson, draw a 720 by 400 cover, save it as src/cover-<name>.svg and add a line.
+# To feature another lesson, draw a 720 by 400 cover, save it as src/content/pages/assets/cover-<name>.svg and add a line.
 FEATURED=[
  ('water','cover-water.svg','How do you take the salt out of the sea?'),
  ('flight','flight-cover.svg','How does an airplane stay in the air?'),

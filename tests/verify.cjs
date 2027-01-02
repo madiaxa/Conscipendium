@@ -842,7 +842,7 @@ for(renew=0;renew<3;renew++)for(court=0;court<3;court++)for(obey=0;obey<2;obey++
  // A route begins with pages that need nothing, and no page comes before one that it needs.
  const stops=pathData.stops
  for(const [id,stop] of Object.entries(stops))for(const b of stop.before)assert(stops[b]&&b!==id,id+' needs '+b)
- const source=fs.readFileSync('src/paths.js','utf8'),plan=new Function('pathData','const stopOf=id=>pathData.stops[id];'+source.slice(source.indexOf(' const order='),source.indexOf(' let shownMap'))+';return routeTo')(pathData)
+ const source=fs.readFileSync('src/content/pages/paths.js','utf8'),plan=new Function('pathData','const stopOf=id=>pathData.stops[id];'+source.slice(source.indexOf(' const order='),source.indexOf(' let shownMap'))+';return routeTo')(pathData)
  for(const id of onMap){
   const short=plan(id,true),full=plan(id)
   assert.equal(short.at(-1),id)
@@ -2032,7 +2032,7 @@ for(const [i,v] of [[0,3],[1,3],[2,98.01],[3,99.75],[4,3],[5,200]]){$('#dbPracti
 endpoints()
 for(const q of ['NoSQL','Kubernetes','SQL injection'])assert(results(q).includes('databases-and-the-cloud.html'),q)
 const listing=fs.readFileSync('dist/databases-and-the-cloud.html','utf8').split('id="dbProgram"')[1].split('>').slice(1).join('>').split('</pre>')[0].replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&')
-assert.equal(listing,fs.readFileSync('src/accounts.py','utf8').trimEnd());assert.equal(listing.split('\\n').length,176)
+assert.equal(listing,fs.readFileSync('src/content/lessons/database/accounts.py','utf8').trimEnd());assert.equal(listing.split('\\n').length,176)
 `)
 // Introduction to Rust
 run('introduction-to-rust',activityTools+`
@@ -2159,10 +2159,13 @@ $('#resetAppearance').onclick();assert.equal(body.dataset.palette,'classic');ass
 
 // Releases. The filter counts what it shows, and every standing in the text has a button.
 run('releases',`
-const standingsUsed=new Set(fs.readFileSync('src/releases.txt','utf8').match(/data-standing="[a-z]+"/g).map(t=>t.split('"')[1]))
+const standingsUsed=new Set(fs.readFileSync('src/content/pages/releases.txt','utf8').match(/data-standing="[a-z]+"/g).map(t=>t.split('"')[1]))
 assert.deepEqual([...standingsUsed].sort(),standings.map(s=>s[1]).filter(Boolean).sort())
 for(let i=0;i<standings.length;i++)show(i)
 assert(results('releases').includes('releases.html'))
+// Each paper and each version is a search result of its own.
+assert(results('Nagata unequal multiplicities').includes('releases.html#paper-algebraiccurves-nagata'))
+assert(results('Version 0.0.5').includes('releases.html#v0-0-5'))
 `)
 
 // The story on the About page, the dots and the shared parts of navigation
@@ -2213,7 +2216,7 @@ run('index',`
 const book=library.find(p=>p.kind==='lesson');assert(!isSaved(book));toggleSave(book);assert(isSaved(book));assert.equal($('#savedCount').textContent,1)
 $('#toastAct').onclick;toggleSave(book);assert(!isSaved(book));$('#toastAct').onclick();assert(isSaved(book));toggleSave(book)
 openBrowse('all');const everything=$('#browseResults').innerHTML
-assert.deepEqual(new Set(browseIndex.map(t=>t.p.kind).filter(k=>k!=='page')),new Set(['lesson','tutorial','case','term','sim','test','project']))
+assert.deepEqual(new Set(browseIndex.map(t=>t.p.kind).filter(k=>k!=='page')),new Set(['lesson','tutorial','case','term','sim','test','project','release']))
 for(const p of [...destinations,...extras])assert(everything.includes('href="'+esc(p.url)+'"'),p.name)
 // The panel opens with ways in. Words turn it into results, and an empty field brings the start back.
 openBrowse();const opening=$('#browseResults').innerHTML
@@ -2229,7 +2232,7 @@ $('#browseFind').value=''
 // A renamed page is still found first by its old name. Only things with that very name may come before it.
 assert(library.some(p=>p.was))
 for(const p of library)for(const old of p.was||[])assert(siteSearch(old).titles.slice(0,4).some(t=>t.p===p),old)
-for(const kind of ['sim','test','project']){
+for(const kind of ['sim','test','project','release']){
  const p=extras.find(q=>q.kind===kind)
  openBrowse(p.cats[0],kind,p.name)
  assert($('#browseResults').innerHTML.includes(esc(p.url)))
