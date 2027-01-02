@@ -282,7 +282,7 @@ GOALS=[
  ('Judge a vaccine trial','immune2'),
  ('Put up a website that answers','dynamicweb'),
  ('Compose beyond twelve notes','temperament'),
- ('Study spaces of functions at postgraduate level','functional'),
+ ('Study spaces of functions at postgraduate level','structures'),
  ('Study quantum field theory at postgraduate level','gaugetheory'),
 ]
 

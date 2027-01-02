@@ -16,7 +16,7 @@ Why has 5 ÷ 0|2|explain|2=Division by zero is believed to give zero.
 Which of these numbers are|2|apply|51 and 91 look prime because no small factor is obvious.
 Divide 805 by 17. The|1|calculate|The remainder is written as a decimal digit.|How often does 17 fit into 80?
 The greatest common divisor of|2|calculate|The product of the numbers is given for the smallest common multiple.|Split both numbers into primes.
-# negative|Negative numbers|negative|Walk along the number line again|Read a sign as a direction > vectors
+# negative|Negative numbers|negative|Walk along the number line again|Read a sign as a direction > structures#vectors-scalars
 What is −6 − (−9)?|1|calculate|1=Subtracting a negative number is treated like subtracting a positive one.
 A diver is at −18|1|apply|1=Rising is subtracted.
 What is (−5) × (−3)|2|calculate|1=The product of two negative numbers is given a minus sign.

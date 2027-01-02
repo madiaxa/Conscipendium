@@ -1,4 +1,4 @@
-# divisibility|Divisibility and primes|divide|Work through the Euclidean algorithm by hand again|Find a common divisor of polynomials > rings#ideals
+# divisibility|Divisibility and primes|divide|Work through the Euclidean algorithm by hand again|Find a common divisor of polynomials > structures#rings-ideals
 What is the greatest common divisor|1|calculate|2=A common divisor is taken for the greatest one, or a factor 2 is counted twice.
 For which whole numbers c does|2|explain|3=Negative values for x and y are not allowed for.
 Compute gcd(100, 36) with the Euclidean|1|apply|The divisor is divided again by the old number and not by the remainder.
@@ -61,7 +61,7 @@ Liouville’s theorem says that an algebraic|2|recall|Roth’s exponent is belie
 Minkowski’s theorem: a convex region in|2|recall|The area of one cell, 1, is believed to be enough.
 Put the steps of the proof|3|explain|The pieces are cut before the region is halved, and the difference then lies outside.
 Weyl’s test: the sequence α, 2α,|3|recall|The averages are believed to tend to 1, the length of each arrow.
-# fields|Number fields, ideals and p-adic numbers|numberfields|Sort primes in a quadratic field again|Study class groups in full > numberfields#classgroup
+# fields|Number fields, ideals and p-adic numbers|numberfields|Sort primes in a quadratic field again|Study class groups in full > structures#numberfields-classgroup
 In the integers of ℚ(√−5), 6|1|recall|1=Changing signs is believed to be enough to repair the factorization.
 An odd prime p does not|2|apply|1=A nonsquare and a square lead to the opposite conclusions.
 How does the prime behave in|1|apply|The prime 2 is placed with the split primes.

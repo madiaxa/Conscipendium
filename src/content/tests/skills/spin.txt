@@ -1,4 +1,4 @@
-# algebra|Rotations and commutators|algebra|Turn the book in both orders again|Build representations from commutators > liegroups
+# algebra|Rotations and commutators|algebra|Turn the book in both orders again|Build representations from commutators > structures#liegroups-groups
 You turn a book by 90° about|2|explain|2=The size of the steps is believed to follow from the order of rotations.
 An angular momentum has the|1|recall|1=Two components are believed to have certain values together.
 A particle has j = 1/2 and|2|explain|1=The average 0 is taken for a possible result.

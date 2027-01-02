@@ -1,4 +1,4 @@
-# axioms|Neighborhoods, closure and convergence|closure|Check the four closure axioms for a small example again|Describe a topology on functions by the nets that converge in it > functional#duals
+# axioms|Neighborhoods, closure and convergence|closure|Check the four closure axioms for a small example again|Describe a topology on functions by the nets that converge in it > structures#functional-duals
 Which condition is one of Kuratowski’s|2|recall|1=Closure is believed to respect overlaps in the same way as unions.
 In an arbitrary topological space, which statement|2|explain|1=Sequences are believed to reach every point of a closure.|How many neighborhoods can a point have?
 Neighborhoods N(x) are given for|3|explain|The set N itself is taken for an open set.|Collect all points of which N is a neighborhood.

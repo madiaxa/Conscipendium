@@ -17,7 +17,7 @@ quality, or the portability of a question, diagram, simulation, or source.
 Section headings were then checked in the source. Exact matches normally
 underestimate rephrased coverage and can overstate coverage of unique skills.
 
-A. Very strong candidates · almost fully duplicated prose
+A. Consolidated · former very strong candidates
 --------------------------------------------------------
 All thirteen candidates are incorporated into Algebraic Structures
 (structures | algebraic-structures.html). Each corresponding section family
@@ -38,14 +38,15 @@ reptheory | Representations of Finite Groups | 97% | reptheory-
 categories | Categories and Homological Algebra | 97% | categories-
 vectors | Vectors, Matrices and Hilbert Spaces | 97% | vectors-
 
-Recommendation: highest-priority consolidation review. A reader may still
-prefer a standalone entry point for a specific mathematical discipline
-instead of opening the very long combined lesson. Preserve direct entry
-anchors, prerequisites, exercises, labs, references and progress records;
-compare all unmatched material before removal. Consider converting the
-standalone lessons into section-level entries rather than losing that
-navigation. Do not merge Linear Algebra II or Tensor Rank and Arithmetic
-Tensor Geometry simply because they are related; they have separate goals.
+Completed on 2027-01-02: all thirteen original lesson entries have been
+removed. Algebraic Structures now retains their chapter entry links, original
+section mappings, experiment scripts, references and 598 assessment prompts
+(including its previous assessment bank). Skills have been reorganized into
+twelve topical groups. The old URLs remain redirect signposts, not separate
+lessons. The measured percentages above describe the pre-merge inventory.
+The catalog now contains 230 lessons; sections B and C below remain candidates
+only. Linear Algebra II and Tensor Rank and Arithmetic Tensor Geometry have
+not been merged.
 
 B. Substantial literal coverage · Electrical Engineering
 --------------------------------------------------------
@@ -115,4 +116,4 @@ Before removing a candidate
 5. Repeat this inventory after major content revisions. Counts and matches
    are a snapshot; verify against the current sources before relying on them.
 
-No pages have been removed or merged as a result of this inventory.
+Section A: thirteen original lessons removed from the catalog and source. Sections B and C remain unmerged.

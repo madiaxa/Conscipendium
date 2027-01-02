@@ -13,3 +13,4 @@ transfer: transfer
 primary: joyce, cantor, shuffle, birkhoff
 compared: Wikipedia, Algebraic structure and all five linked families; Milne, Group Theory and Fields and Galois Theory; Burris and Sankappanavar, A Course in Universal Algebra; The Stacks Project, Commutative Algebra; Baez, The Octonions
 # Independent review required. No author signature substitutes for it.
+# Consolidation: preserve the thirteen existing section families, their original practice, labs and references. The families are indexed in the opening navigation. Independent rechecking of inherited claims and exercises remains pending.

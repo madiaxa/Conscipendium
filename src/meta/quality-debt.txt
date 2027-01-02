@@ -34,7 +34,6 @@ business
 calculus
 californiabar
 campaign1960
-categories
 cell
 cellular
 chaos
@@ -52,7 +51,6 @@ coloringalg
 comedy
 communication
 communityproperty
-commutative
 compiler
 complexanalysis
 computability
@@ -96,10 +94,8 @@ familylaw
 farming
 fermat
 feynman
-fieldalgebras
 fields
 finitegl
-flags
 flashcrash
 flight
 flipbook
@@ -110,8 +106,6 @@ forecast
 formcontract
 forms
 fractal
-functional
-galois
 galoisrep
 gamedesign
 gametheory
@@ -127,9 +121,7 @@ graphenum
 graphproblems
 graphs
 graphsurfaces
-groups
 hammond
-harmonic
 hearsay
 heat
 heckel
@@ -150,7 +142,6 @@ language
 lawyerethics
 learntoki
 legalresearch
-liegroups
 light
 logisticmap
 logo
@@ -179,7 +170,6 @@ negligence
 neural
 neuralese
 nuclear
-numberfields
 numerical
 numtheory
 odes
@@ -223,14 +213,12 @@ relativity
 remedies
 rendering
 renormalization
-reptheory
 reuse
 rhythm
 ridge
 riemannian
 riemannsurfaces
 rights
-rings
 robotics
 rocketry
 rosetta
@@ -267,7 +255,6 @@ surface
 survey
 tda
 temperament
-tensor
 tensorcost
 thetalift
 tiling
@@ -283,7 +270,6 @@ trusts
 unitary
 unitprice
 varieties
-vectors
 vote
 water
 wavemech

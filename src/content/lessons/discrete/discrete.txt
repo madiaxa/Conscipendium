@@ -46,7 +46,7 @@ Not every recurrence is of this kind. To move a tower of n disks from one peg to
 In how many ways can you pay 10 units with coins of 1, 2 and 5? You could make a careful list. There is a machine that makes the list for you, and it is an ordinary product.
 = (1 + x + x² + …)(1 + x² + x⁴ + …)(1 + x⁵ + x¹⁰ + …)
 Take one term from each bracket, for example x³ · x² · x⁵. The exponents add to 10, which means 3 units in ones, 2 in twos and 5 in fives. So the coefficient of x¹⁰ is the number of ways to pay, which is 10.
-The <strong>generating function</strong> of a sequence a₀, a₁, a₂, … is the series A(x) = a₀ + a₁x + a₂x² + …. We use it as a container for the numbers. Usually nothing is put in for x, and the question whether the series converges does not arise. Series are added and multiplied like polynomials, and a series is a unit in this <a href="rings-and-modules.html#rings">ring</a> if a₀ is a unit. The most useful example is
+The <strong>generating function</strong> of a sequence a₀, a₁, a₂, … is the series A(x) = a₀ + a₁x + a₂x² + …. We use it as a container for the numbers. Usually nothing is put in for x, and the question whether the series converges does not arise. Series are added and multiplied like polynomials, and a series is a unit in this <a href="algebraic-structures.html#rings-rings">ring</a> if a₀ is a unit. The most useful example is
 = 1 / (1 − x) = 1 + x + x² + x³ + …
 Check it by multiplying with 1 − x. So the coin problem has the generating function 1 / ((1 − x)(1 − x²)(1 − x⁵)).
 Now use the container on Fibonacci numbers. Let F(x) = f(0) + f(1)x + …. The recurrence says that F − xF − x²F has only the constant term 1. So

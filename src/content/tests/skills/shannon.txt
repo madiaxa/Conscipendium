@@ -46,7 +46,7 @@ A channel can carry 2|2|apply|The number of symbols is compared with the capacit
 A sensor sends one of|2|calculate|The entropy is taken as 2 bits because there are four states.
 A line with a bandwidth|3|calculate|The factor for the bandwidth is left out, or the ratio is used in decibels.|Use C = B log₂(1 + S/N).
 Repeating every digit many times|3|explain|Lower error is believed to require a rate that falls to zero.
-# codes|Error-correcting codes and physics|codes|Flip a digit and let the code repair it again|Build codes over finite fields > fieldalgebras
+# codes|Error-correcting codes and physics|codes|Flip a digit and let the code repair it again|Build codes over finite fields > structures#fieldalgebras-products
 Hamming’s (7,4) code repairs any|3|apply|2=The decoder is believed to repair at least one of the two errors.
 What can the Shannon entropy|1|recall|1=Information is confused with truth.
 What does Landauer’s principle say|2|recall|3=The bound is taken for the exact amount in every process.

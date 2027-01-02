@@ -24,7 +24,7 @@ A complex scalar field has|1|calculate|The value of ∣φ∣² is given for ∣�
 The W boson has the mass 80.4|1|calculate|The mass of the W is multiplied by the cosine.
 The electric charge is Q =|1|calculate|The hypercharge is halved first, as in the other common convention.
 The W boson has a large mass.|3|explain|The Higgs field is believed to slow the W boson down like honey.
-# matter|Matter, anomalies and open questions|matter|Add up the hypercharges of one generation again|Study the groups that could unite the forces > liegroups
+# matter|Matter, anomalies and open questions|matter|Add up the hypercharges of one generation again|Study the groups that could unite the forces > structures#liegroups-groups
 Why can the Standard Model|2|explain|2=Mass terms are believed to be forbidden in general.
 What would happen if the anomalies|2|explain|3=An anomaly is believed to be a small correction.
 Which observation requires|1|judge|2=Confinement is believed to lie outside the theory.

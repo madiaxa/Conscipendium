@@ -1,4 +1,4 @@
-# sequences|Completeness and sequences|sequences|Find the number N for a smaller tolerance again|Prove convergence without knowing the limit > functional#norms
+# sequences|Completeness and sequences|sequences|Find the number N for a smaller tolerance again|Prove convergence without knowing the limit > structures#functional-norms
 Let S be the set|2|explain|2=The bound √5 is believed to be a fraction.
 Which statement says that aₙ|3|interpret|1=The quantifier for ε is not reversed when the statement is denied.
 A bounded sequence of real|3|judge|3=A second limit point is believed to be possible even if there is only one.
@@ -7,12 +7,12 @@ The set of all numbers|1|calculate|The largest element is looked for in place of
 As n grows, √(n² +|2|calculate|The two roots are both taken to grow without bound, so the limit is called infinite.|Multiply by the sum of the two roots.
 A sequence begins with a₁|3|calculate|The equation for the limit is solved without choosing the right root.|If the limit is L, then L = √(6 + L).
 Which statements hold for every|3|judge|A sequence with a convergent subsequence is believed to converge.
-# series|Series|series|Reorder the alternating series again|Ask how a Fourier series converges > harmonic
+# series|Series|series|Reorder the alternating series again|Ask how a Fourier series converges > structures#harmonic-clock
 Which series converges, but not|2|judge|2=The terms are believed to tend to zero although they approach 1 in size.
 The power series Σ n²|2|calculate|The radius for x² is given as the radius for x.
 Sort these series by their|2|judge|Terms that tend to zero are believed to be enough.
 The series Σ 1/(n(n +|2|calculate|The sum is found from the first few terms.|Write 1/(n(n + 2)) as half a difference.
-# continuity|Continuity and compactness|continuity|Look for a δ at every marked place again|Move compactness to spaces of functions > functional#compact
+# continuity|Continuity and compactness|continuity|Look for a δ at every marked place again|Move compactness to spaces of functions > structures#functional-compact
 Which function is continuous on|2|judge|1=Boundedness of the slope is not considered, or √x is believed to fail because of its steep start.
 On which set does every|3|judge|3=The limit point 0 is not seen to be missing.
 The graph of f jumps|1|interpret|A steep part of the graph is taken for a break.
@@ -25,7 +25,7 @@ Continuous functions fₙ converge at|3|judge|1=A continuous limit is believed t
 Which sequences converge uniformly on|3|judge|Convergence at every point is taken for uniform convergence.
 The functions fₙ(x) = n|3|calculate|The value at a fixed x is taken for the largest one.|Find the maximum of the function with a derivative.
 For gₙ(x) = 2nx e^(−n|3|calculate|The limit is taken inside the integral.|Calculate the integral for fixed n first.
-# calculus|Derivative and integral|derivative|Use the mean value theorem for a bound again|Differentiate functions that have no slope in the usual sense > functional#distributions
+# calculus|Derivative and integral|derivative|Use the mean value theorem for a bound again|Differentiate functions that have no slope in the usual sense > structures#functional-distributions
 Let f be differentiable on|2|calculate|1=The start value 1 is left out.
 Which function on [0, 1]|2|judge|3=Any infinite number of jumps is believed to prevent integration.
 Put these statements in an|2|apply|The mean value theorem is used before the fact about extreme points.

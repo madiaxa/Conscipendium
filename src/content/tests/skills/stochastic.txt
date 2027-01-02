@@ -4,7 +4,7 @@ X has a finite expected|2|apply|1=A bound that needs the variance is used.
 Events have the probabilities 1/n|3|judge|1=The sum of the probabilities is used without independence.
 A random variable has mean|2|calculate|Markov’s inequality is used, although the variance is known.|How many standard deviations is 20 from the mean?
 Two fair coins are tossed.|2|calculate|Pairs of events are tested, but not all three together.|Compare P(A and B and C) with the product.
-# limits|Convergence and limit theorems|clt|Add more small contributions again|Compare modes of convergence in function spaces > functional#weak
+# limits|Convergence and limit theorems|clt|Add more small contributions again|Compare modes of convergence in function spaces > structures#functional-weak
 Which kind of convergence follows|2|recall|1=The strongest kind is confused with the weakest one.
 A roulette player bets n|1|recall|1=The deviation is believed to grow as fast as the number of bets.
 For which distribution do averages|2|recall|1=A long tail alone is believed to prevent averages from settling.

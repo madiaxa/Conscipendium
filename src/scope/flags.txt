@@ -1,0 +1,14 @@
+subject: A mark means something to somebody through likeness, connection or agreement, and logos, safety signs and flags must carry that meaning at a distance, in poor conditions and to people who were not told it.
+kind: lesson
+foundations: sign, kinds
+mechanism: meaning, see
+worked: maker, transfer
+limits: safety, cloth
+evidence: safety, logo
+applications: uses, signals
+mistakes: logorules, principles
+advanced: blazon, history
+transfer: transfer
+compared: Daniel Chandler, Semiotics for Beginners, chapters on signs, paradigms and connotation; Flag Institute and North American Vexillological Association, Guiding principles of flag design; William Gordon Perrin, British Flags, contents and early chapters; Arthur Charles Fox-Davies, A Complete Guide to Heraldry, chapters on tinctures and blazon
+left out: Visual rhetoric of advertising, the linguistics of sign languages and the full history of heraldry, because each needs a lesson of its own and none is needed to design or judge a mark.
+primary: saussure, pub102, usc7, eo, chad, study

@@ -4,7 +4,7 @@ A Hamiltonian commutes with|1|recall|1=The quantity that is turned is taken for 
 Match each symmetry with the|1|recall|The generators of shifts in place and time change places.
 An antiunitary operator A acts|1|calculate|Numbers are believed to pass through every operator unchanged.
 A particle without spin moves|2|apply|Momentum along the force is believed to be conserved because the force is constant.
-# rotations|Rotations, multiplets and coupling|addition|Combine two spins into totals again|Study representations in general > reptheory
+# rotations|Rotations, multiplets and coupling|addition|Combine two spins into totals again|Study representations in general > structures#reptheory-matrices
 A spin ½ is turned by 360°.|1|recall|1=A full turn is believed to restore every state vector.
 One of two neutron paths leads|2|design|The angle 180° is chosen, at which the state is only orthogonal to its start.
 A multiplet of angular momentum|1|calculate|1=The number of states is taken to be 2j.

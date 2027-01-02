@@ -50,7 +50,7 @@
   })
   $('#dfSpanPlot').innerHTML=art
   say('dfSpanSay',optimal
-   ?plural(feasible.length,'of 96 kit')+(feasible.length===1?' is':' are')+' feasible. '+(ties.length>1?'The optimal build is shared by '+ties.map(kit=>kit.name).join(' and '):'The optimal build is '+optimal.name)+' at $'+optimal.price+'.'
+   ?plural(feasible.length,'of 96 kit')+(feasible.length===1?' is':' are')+' feasible. '+(ties.length>1?'The optimal solution is shared by '+ties.map(kit=>kit.name).join(' and '):'The optimal solution is '+optimal.name)+' at $'+optimal.price+'.'
    :'No kit is feasible. The demands cannot all be met with these parts. Look in the table for the demand that removes the most.')
   $('#dfSpanTable').innerHTML=Object.entries(needs).map(([name,test])=>'<tr><td>'+name+'</td><td>'+kits.filter(kit=>!test(kit,demand)).length+'</td></tr>').join('')
  }
@@ -69,7 +69,7 @@
   bank('#dfSpanGuess',groups.map(g=>g[0]),i=>{
    const eight=kits.filter(kit=>fits(kit,{...usual,hours:8}))
    const best=cheapest(eight)
-   say('dfSpanSay',(groups[i][1](eight.length)?'Right. ':'Not quite. ')+'With 8 hours, '+eight.length+' kits stay feasible and the optimal build costs $'+best.price+'. Longer use asks more of the battery and of the panel at once. Set the second slider to 8 to see them.')
+   say('dfSpanSay',(groups[i][1](eight.length)?'Right. ':'Not quite. ')+'With 8 hours, '+eight.length+' kits stay feasible and the optimal solution costs $'+best.price+'. Longer use asks more of the battery and of the panel at once. Set the second slider to 8 to see them.')
   },-1)
   drawSpan()
  }
@@ -108,11 +108,11 @@
   const kept=set.includes(optimalKit)
   const risky=inUse.some(i=>rules[i][1]==='Heuristic')
   let text=''
-  if(!inUse.length)text='No rule is on. All 96 kits remain.'
+  if(!inUse.length)text='No rule is on. The search span contains all 96 solutions.'
   else{
    if(expectation>=0)text=((expectation===0)===kept?'As you predicted, the ':'Against your prediction, the ')+'$71 kit '+(kept?'survives. ':'is gone. ')
    else text='The $71 kit '+(kept?'survives. ':'is gone. ')
-   text+=plural(set.length,'candidate')+' left. '
+   text+='The search span contains '+plural(set.length,'solution')+'. '
    text+=best?'The cheapest feasible survivor costs $'+best.price+'. ':'No feasible kit is left, although 30 exist. '
    text+=risky
     ?(kept?'A heuristic is in use, so the rules alone do not prove this. It held here.':'This is the damage that a heuristic can do. Any claim that nothing better exists would be false.')
@@ -142,7 +142,7 @@
  $('#dfRuleReset').onclick=resetRules
  resetRules()
 
- // ---------- Tessellation ----------
+ // ---------- Discretization ----------
  const BEST=.37
  const SLOT=[.612,.618]
  const inSlot=x=>x>=SLOT[0]&&x<=SLOT[1]

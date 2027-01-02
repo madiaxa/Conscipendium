@@ -16,7 +16,9 @@ home=(out/'index.html').read_text()
 head=inline(home.split('<link rel="stylesheet"')[0])
 head+='<style>'+(assets/'style.css').read_text(encoding='utf8')+'\n'+read('tests.css')+'\n'+read('paths.css')+'\n'+read('directory.css')+'\n'+read('deep.css')+'</style></head>'
 sheets={}
-moved=json.loads(read('meta/catalog.json'))['movedPages']
+catalog_data=json.loads((src/'meta/catalog.json').read_text(encoding='utf8'))
+moved=catalog_data['movedPages']
+merged={row['url']:row for row in catalog_data.get('mergedLessons',{}).values()}
 for f in sorted(out.glob('*.html')):
  if f.name in moved:continue
  sheets[f.name]=inline(f.read_text().split('<body data-page="',1)[1].split('">',1)[1].split('</body>')[0].replace('<script src="assets/theme.js"></script>',''))
@@ -29,7 +31,7 @@ for sheet in sheets.values():
   if name not in images:images[name]=data(name[7:],formats[Path(name).suffix])
 code='const bookImages='+encode(images)+';\n'
 code+='\n'.join((assets/f).read_text() for f in ('catalog.js','questions.js','search.js','answers.js','chessboard.js'))
-code+='const sheets='+encode(sheets)+',movedPages='+encode(moved)+';\n'+read('offline.js')+"""
+code+='const sheets='+encode(sheets)+',movedPages='+encode(moved)+',mergedRoutes='+encode(merged)+';\n'+read('offline.js')+"""
 function mount(page,location,signal){
  const isTest=activeSheet==='tests.html'
  const addEventListener=(t,fn,opt={})=>window.addEventListener(t,fn,{...opt,signal})
@@ -42,7 +44,7 @@ code+="\nsignal.addEventListener('abort',()=>clearTimeout(toastTimer));\nif(isTe
 extra={'neural':"halt();clearTimeout(timer);observer?.disconnect();URL.revokeObjectURL($('#download').href)",'music':'stop();audio?.close?.()','xen':'mute();context?.close?.()'}
 shared_labs = {
     page['id']: page.get('labScripts', [])
-    for page in json.loads(read('meta/catalog.json'))['lessons']
+    for page in catalog_data['lessons']
 }
 for f in sorted(labdir.glob('*.js')):
  name=f.stem

@@ -64,7 +64,17 @@ function initReadingRoom(html) {
  return Option
 }
 function run(name,test){
- const html=fs.readFileSync('dist/'+name+'.html','utf8'),js="document.body.dataset.page='"+html.split('data-page="')[1].split('"')[0]+"';location.hash='';\n"+fs.readFileSync('dist/assets/search.js','utf8')+'\n'+Array.from(html.matchAll(/<script defer src="(.*?)"/g),m=>fs.readFileSync('dist/'+m[1],'utf8')).join('\n')
+ const metadata=JSON.parse(fs.readFileSync('src/meta/catalog.json','utf8')).mergedLessons||{};
+ const chapter=Object.entries(metadata).find(([,row])=>row.url===name+'.html');
+ const pageName=chapter?'algebraic-structures':name;
+ const chapterScript=source=>{
+  if(!chapter)return source;
+  const marker='// Merged chapter: '+chapter[0]+'\n';
+  const start=source.indexOf(marker);
+  assert(start>=0,marker);
+  return source.slice(start+marker.length).split('// Merged chapter: ')[0];
+ };
+ const html=fs.readFileSync('dist/'+pageName+'.html','utf8'),js="document.body.dataset.page='"+html.split('data-page="')[1].split('"')[0]+"';location.hash='';\n"+fs.readFileSync('dist/assets/search.js','utf8')+'\n'+Array.from(html.matchAll(/<script defer src="(.*?)"/g),m=>chapter&&m[1]==='assets/lessons/sets.js'?'':chapter&&m[1]==='assets/lessons/structures.js'?chapterScript(fs.readFileSync('dist/'+m[1],'utf8')):fs.readFileSync('dist/'+m[1],'utf8')).join('\n')
  const end=['xenharmonic-architecture','processing-unit','neural-networks'].includes(name)?js.length:js.lastIndexOf('})();')
  // The simulated page cannot draw a chessboard. For Advanced Chess, replay every example line instead and stop at an illegal move.
  const ready=code=>code.includes("studyChess.mount('")?`
@@ -2546,8 +2556,8 @@ reports('tnCountRead','<b>6</b>');adjust('tnCountParam0',4);adjust('tnCountParam
 reports('tnWedgeRead','<b>5 e₁ ∧ e₂</b>');adjust('tnWedgeParam2',3);adjust('tnWedgeParam3',1);reports('tnWedgeRead','dependent')
 reports('tnPatchRead','0.5236');reports('tnPatchRead','0.589')
 endpoints()
-assert(results('wedge product').includes('#wedge'));assert(results('universal property').includes('#tensorproduct'))
-for(const q of ['contravariant','Penrose','spinor'])assert(results(q).includes('tensors-and-multilinear-algebra.html'),q)
+assert(results('wedge product').includes('#tensor-wedge'));assert(results('universal property').includes('#tensor-tensorproduct'))
+for(const q of ['contravariant','Penrose','spinor'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('tensor-rank-and-arithmetic-tensor-geometry',activityTools+`
 reports('tcSevenRead','rows (19, 22) and (43, 50)');for(let i=0;i<20;i++){$('#tcSevenNew').onclick();reports('tcSevenRead','They agree')}
@@ -2995,7 +3005,7 @@ adjust('lgSplitVarsParam0',4);adjust('lgSplitVarsParam1',4);reports('lgSplitRead
 adjust('lgBeltVarsParam0',360);reports('lgBeltRead','180°')
 press('lgSignKind',1);adjust('lgSignVarsParam0',3);reports('lgSignRead','10.07')
 endpoints()
-for(const q of ['Lie group','Haar measure'])assert(results(q).includes('lie-groups.html'),q)
+for(const q of ['Lie group','Haar measure'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('riemannian-geometry',activityTools+`
 reports('rmClimbRead','2.887');adjust('rmClimbVarsParam0',2);reports('rmClimbRead','3.386')
@@ -3020,17 +3030,17 @@ run('representations-of-finite-groups',activityTools+`
 reports('rtSplitRead','(5, 2, 2) = (3, 3, 3) + (2, −1, −1)');adjust('rtSplitParam0',2);reports('rtSplitRead','second part is 0')
 reports('rtCubeRead','1 + 2 + 3 = 6');press('rtCube',3);reports('rtCubeRead','1 + 3 = 4')
 endpoints()
-for(const q of ['Schur lemma','character table'])assert(results(q).includes('representations-of-finite-groups.html'),q)
+for(const q of ['Schur lemma','character table'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('algebraic-number-theory',activityTools+`
 reports('nfPrimeRead','norm 7 and 7');reports('nfCountRead','h = 2');reports('nfAdeleRead','799/360')
 endpoints()
-for(const q of ['class number','adele'])assert(results(q).includes('algebraic-number-theory.html'),q)
+for(const q of ['class number','adele'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('fourier-analysis-on-groups',activityTools+`
 reports('haClockRead','3 × 4 = 12');reports('haThetaRead','3.1622776602 and the right side 3.1622776602');reports('haWalkRead','0.500')
 endpoints()
-for(const q of ['Poisson summation','Pontryagin duality'])assert(results(q).includes('fourier-analysis-on-groups.html'),q)
+for(const q of ['Poisson summation','Pontryagin duality'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('modular-forms',activityTools+`
 reports('mfReduceRead','4 steps');adjust('mfReduceParam0',0);adjust('mfReduceParam1',.5);reports('mfReduceRead','1 step: S')
@@ -3044,7 +3054,7 @@ run('commutative-algebra',activityTools+`
 reports('caStairRead','Nothing is chosen');$('#caStairAdd').onclick();reports('caStairRead','was added');$('#caStairAdd').onclick();reports('caStairRead','is a multiple');reports('caElimRead','4 real common points');adjust('caElimParam1',3);reports('caElimRead','no real common point');adjust('caElimParam1',2.5);reports('caElimRead','curves touch')
 reports('caHypRead','No point at all');adjust('caHypParam1',.1);reports('caHypRead','Two complex points');adjust('caHypParam1',-.1);reports('caHypRead','Two real points')
 endpoints()
-for(const q of ['Nullstellensatz','Gröbner basis'])assert(results(q).includes('commutative-algebra.html'),q)
+for(const q of ['Nullstellensatz','Gröbner basis'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 run('algebraic-geometry',activityTools+`
 reports('vaCirclesRead','Two real points');adjust('vaCirclesParam0',4);reports('vaCirclesRead','Two complex points');adjust('vaCirclesParam0',2.25);reports('vaCirclesRead','counted twice')
@@ -3066,7 +3076,7 @@ reports('cgDivRead','failed, for example for 12');adjust('cgDivParam2',12);repor
 reports('cgExtRead','= 2 elements');adjust('cgExtParam0',5);reports('cgExtRead','= 1 element')
 reports('cgCarryRead','10 of the 25');adjust('cgCarryParam2',-1);adjust('cgCarryParam3',-1);reports('cgCarryRead','6 of the 25')
 endpoints()
-for(const q of ['Yoneda lemma','group cohomology'])assert(results(q).includes('categories-and-homological-algebra.html'),q)
+for(const q of ['Yoneda lemma','group cohomology'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 // begin sets
 run('make-an-operating-system-in-rust',activityTools+`
@@ -3101,7 +3111,7 @@ reports('grShufRead','after 8 shuffles');press('grShufKind',1);reports('grShufRe
 for(const [i,ok] of [[0,1],[1,0],[2,1],[3,1],[4,0]]){press('grCoset',i);reports('grCosetRead',ok?'so the cosets multiply':'cannot be multiplied')}
 reports('grNeckRead','6 different necklaces');press('grNeckKind',0);adjust('grNeckParam0',3);reports('grNeckRead','4 different necklaces');press('grNeckKind',1);adjust('grNeckParam0',7);reports('grNeckRead','18 different necklaces')
 endpoints()
-for(const q of ['Sylow','quotient group'])assert(results(q).includes('group-theory.html'),q)
+for(const q of ['Sylow','quotient group'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 // end groups
 // begin rings
@@ -3111,7 +3121,7 @@ reports('rgQuadRead','A field with 9 elements');press('rgPrime',2);reports('rgQu
 reports('rgShapeRead','is not principal');press('rgShape',2);reports('rgShapeRead','is principal');press('rgShape',4);reports('rgShapeRead','One number in 3')
 reports('rgSmithRead','ℤ/2ℤ × ℤ/10ℤ');adjust('rgSmithParam0',2);adjust('rgSmithParam1',0);adjust('rgSmithParam2',0);adjust('rgSmithParam3',3);reports('rgSmithRead','ℤ/6ℤ.');adjust('rgSmithParam0',0);reports('rgSmithRead','infinite')
 endpoints()
-for(const q of ['Noetherian','principal ideal domain'])assert(results(q).includes('rings-and-modules.html'),q)
+for(const q of ['Noetherian','principal ideal domain'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 // end rings
 // begin galois
@@ -3121,7 +3131,7 @@ reports('gaTowerRead','of degree 8');press('gaTower',3);reports('gaTowerRead','i
 reports('gaFrobRead','2 irreducible polynomials of degree 3');press('gaFrob',5);reports('gaFrobRead','335 irreducible polynomials of degree 12')
 for(const [n,ok] of [[7,0],[9,0],[15,1],[17,1],[30,1]]){adjust('gaPolyParam0',n);reports('gaPolyRead',ok?'can be':'cannot be')}
 endpoints()
-for(const q of ['splitting field','Frobenius'])assert(results(q).includes('galois-theory.html'),q)
+for(const q of ['splitting field','Frobenius'])assert(results(q).includes('algebraic-structures.html'),q)
 `)
 // end galois
 // begin forms

@@ -1,7 +1,9 @@
 const bookPreferences={};
 let activeSheet='',session,controller;
 function decodeRoute(){
- const [name,anchor='']=window.location.hash.slice(1).split('/'),path=Object.hasOwn(movedPages,name)?movedPages[name]:name;
+ const [name,originalAnchor='']=window.location.hash.slice(1).split('/'),path=Object.hasOwn(movedPages,name)?movedPages[name]:name;
+ const merged=typeof mergedRoutes!=='undefined'?mergedRoutes[name]:null;
+ const anchor=merged?(originalAnchor?(merged.anchors[originalAnchor]||originalAnchor):merged.entry):originalAnchor;
  if(path==='index.html'&&anchor==='series')return {path:'paths.html',anchor:''}
  if(path==='index.html'&&anchor&&anchor!=='overview')return {path:'lessons.html',anchor}
  if(path==='lessons.html'&&anchor==='series')return {path:'paths.html',anchor:''}

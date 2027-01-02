@@ -4,7 +4,7 @@ Why can the conserved density|2|explain|1=The density is believed to be complex 
 In units with ħ = c = 1, the|1|calculate|The factor 2π of the ordinary Compton wavelength is included.
 In units with ħ = c = 1, a|2|calculate|The conversion factor is used once and not squared.
 A plane wave of a field with|1|calculate|The negative root is thrown away before the theory allows it.
-# matrices|Dirac matrices|squareroot|Square the first-order equation again|Multiply matrices as a Clifford algebra > liegroups
+# matrices|Dirac matrices|squareroot|Square the first-order equation again|Multiply matrices as a Clifford algebra > structures#liegroups-groups
 Why must the matrices of the|2|explain|1=The four components are believed to belong to the four directions of spacetime.
 The gamma matrices obey γ^μγ^ν|1|calculate|1=The sign of the metric is overlooked.
 Match each expression built|2|recall|The matrix γ⁵ is believed to leave the behavior under a mirror unchanged.

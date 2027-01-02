@@ -29,7 +29,20 @@
     "dimensions-of-fractals.html": "analyzing-fractals.html",
     "chord-progressions.html": "composing-in-12edo.html",
     "the-interactive-lesson.html": "contributing.html",
-    "internet-messaging.html": "how-the-internet-works.html"
+    "internet-messaging.html": "how-the-internet-works.html",
+    "tensors-and-multilinear-algebra.html": "algebraic-structures.html",
+    "algebras-over-fields.html": "algebraic-structures.html",
+    "functional-analysis.html": "algebraic-structures.html",
+    "galois-theory.html": "algebraic-structures.html",
+    "group-theory.html": "algebraic-structures.html",
+    "lie-groups.html": "algebraic-structures.html",
+    "rings-and-modules.html": "algebraic-structures.html",
+    "commutative-algebra.html": "algebraic-structures.html",
+    "algebraic-number-theory.html": "algebraic-structures.html",
+    "fourier-analysis-on-groups.html": "algebraic-structures.html",
+    "representations-of-finite-groups.html": "algebraic-structures.html",
+    "categories-and-homological-algebra.html": "algebraic-structures.html",
+    "vector-spaces.html": "algebraic-structures.html"
   },
   "lessons": [
     {
@@ -47,7 +60,7 @@
       "aliases": "just intonation prime limit odd limit subgroup tonality diamond otonality utonality hexany comma pump wolf interval adaptive NEJI detempering Helmholtz-Ellis val monzo mapping wedgie Tenney-Euclidean TE complexity error badness logflat TOP tuning least squares zeta peak integral gap edo Gram point Z function harmonic entropy Bohlen-Pierce tritave",
       "related": [
         "xen",
-        "vectors",
+        "structures",
         "zeta",
         "numtheory"
       ],
@@ -55,7 +68,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-24T08:53:32Z",
       "requires": [
-        "vectors"
+        "structures"
       ]
     },
     {
@@ -149,39 +162,6 @@
       "firstStamp": "2026-12-24T08:17:12Z"
     },
     {
-      "id": "tensor",
-      "reviewStatus": "preprint",
-      "key": "tensor",
-      "name": "Tensors and Multilinear Algebra",
-      "url": "tensors-and-multilinear-algebra.html",
-      "topic": "Multilinear algebra",
-      "cats": [
-        "mathematics",
-        "physics"
-      ],
-      "created": "2026-12-24",
-      "updated": "2026-12-31T20:52:52Z",
-      "aliases": "tensor multilinear bilinear covector dual space contravariant covariant Einstein summation contraction metric symmetric alternating wedge exterior power bivector determinant Gram Clifford spinor differential form tensor field Christoffel curvature stress strain Penrose monoidal",
-      "related": [
-        "vectors",
-        "fieldalgebras",
-        "surface",
-        "neural",
-        "rings",
-        "forms",
-        "manifolds",
-        "liegroups",
-        "riemannian",
-        "functional",
-        "relativity"
-      ],
-      "description": "Follow the forces in a loaded bolt to a machine with several slots, then change its basis, contract it and measure volumes with the wedge product.",
-      "firstStamp": "2026-12-24T08:58:56Z",
-      "requires": [
-        "surface"
-      ]
-    },
-    {
       "id": "tensorcost",
       "reviewStatus": "preprint",
       "key": "tensorcost",
@@ -197,42 +177,12 @@
       "aliases": "tensor rank border rank Strassen matrix multiplication exponent omega asymptotic spectrum laser method spectral point convex hull perimeter wire shared index 2-adic adelic product formula height period Hodge filtration rigidity OpenAI ATG",
       "related": [
         "pnp",
-        "vectors",
+        "structures",
         "cipher",
         "fermat"
       ],
       "description": "Multiply matrices with seven products, share one bit among three corners of a triangle, and see what is proved and what is only claimed in a theory from 2026.",
       "firstStamp": "2026-12-24T08:58:56Z"
-    },
-    {
-      "id": "fieldalgebras",
-      "reviewStatus": "preprint",
-      "key": "fieldalgebras",
-      "name": "Algebras Over Fields",
-      "url": "algebras-over-fields.html",
-      "topic": "Abstract algebra",
-      "cats": [
-        "mathematics"
-      ],
-      "description": "Give vectors a multiplication table, build a tower of fields and discover what changes when two motions trade places. Follow the Lie bracket into geometry and physics.",
-      "aliases": "algebra over a field field extensions tower law degree multiplication structure coefficients associative algebras rings Lie algebra groups bracket Jacobi representation theory semisimple Killing form",
-      "related": [
-        "vectors",
-        "proofs",
-        "algebra",
-        "gaussian",
-        "numtheory",
-        "tensor",
-        "groups",
-        "rings",
-        "galois",
-        "forms",
-        "commutative",
-        "liegroups",
-        "functional"
-      ],
-      "created": "2026-12-23",
-      "updated": "2026-12-31T20:52:52Z"
     },
     {
       "id": "algebra",
@@ -248,9 +198,8 @@
       "aliases": "variables expressions equations inequalities proportionality linear quadratic polynomials exponential logarithm graph analytic continuation Gamma factorial inverse function modelling",
       "related": [
         "calculus",
-        "vectors",
+        "structures",
         "relationships",
-        "fieldalgebras",
         "ratios",
         "trig",
         "sets",
@@ -276,7 +225,7 @@
         "algebra",
         "ellipse",
         "curves",
-        "vectors",
+        "structures",
         "sound",
         "shapes"
       ],
@@ -429,7 +378,7 @@
         "perspective",
         "proofs",
         "matter",
-        "groups",
+        "structures",
         "topology",
         "measuretheory"
       ]
@@ -660,7 +609,7 @@
       "aliases": "correlation Pearson covariance Spearman Kendall rank regression Anscombe quartet range restriction dependence causation copula mutual information distance covariance Fisher matrix",
       "related": [
         "datasci",
-        "vectors",
+        "structures",
         "knowing",
         "neural",
         "forecast",
@@ -1018,7 +967,7 @@
         "society"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T10:25:51Z",
       "description": "Learn how a mark gets its meaning and why some can be read from afar. Test logos, speak the language of flags and design one that works without wind.",
       "aliases": "semiotics sign signs symbol icon index logo logos trademark design branding flag flags vexillology vexillography heraldry blazon canton hoist fly fimbriation Nordic cross saltire ensign pictogram safety sign ISO 7010 Saussure Peirce",
       "related": [
@@ -1428,7 +1377,7 @@
         "calculus",
         "fields",
         "surface",
-        "vectors",
+        "structures",
         "mechanical",
         "perspective",
         "animation",
@@ -1569,7 +1518,7 @@
         "pnp",
         "numtheory",
         "shannon",
-        "galois",
+        "structures",
         "ellipticcurves",
         "entanglement"
       ],
@@ -1940,7 +1889,7 @@
       "related": [
         "tda",
         "neural",
-        "vectors",
+        "structures",
         "decisions",
         "calculus",
         "knowing",
@@ -2059,7 +2008,7 @@
       "aliases": "TDA topology persistent homology Betti Rips Cech Čech Mapper barcode persistence diagram landscape bottleneck Wasserstein zigzag cosheaf",
       "related": [
         "geometry",
-        "vectors",
+        "structures",
         "neural",
         "gaussian",
         "fractal",
@@ -2086,13 +2035,11 @@
       "aliases": "Gaussian integer primes norm lattice number theory complex numbers Euclid gcd Bezout Fermat sums two squares Gaussian zeta function Dedekind zeta",
       "related": [
         "proofs",
-        "vectors",
+        "structures",
         "tda",
         "cipher",
         "numtheory",
         "zeta",
-        "rings",
-        "numberfields",
         "complexanalysis"
       ],
       "created": "2026-12-14",
@@ -2117,20 +2064,16 @@
         "zeta",
         "proofs",
         "cipher",
-        "fieldalgebras",
+        "structures",
         "xen",
         "timekeeping",
         "temperament",
         "tensorcost",
         "sets",
-        "groups",
-        "rings",
-        "galois",
         "galoisrep",
         "selmer",
         "langlands",
         "modularforms",
-        "numberfields",
         "varieties",
         "ellipticcurves",
         "discrete",
@@ -2165,7 +2108,7 @@
         "unitary",
         "heckel",
         "langlands",
-        "harmonic",
+        "structures",
         "modularforms",
         "realanalysis",
         "complexanalysis"
@@ -2191,14 +2134,12 @@
       "related": [
         "proofs",
         "logic",
-        "vectors",
+        "structures",
         "surface",
         "fractal",
         "tda",
         "perspective",
         "tiling",
-        "groups",
-        "galois",
         "varieties",
         "topology",
         "riemannian",
@@ -2211,7 +2152,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "previousUpdated": "2026-12-14",
       "requires": [
-        "vectors"
+        "structures"
       ]
     },
     {
@@ -2304,7 +2245,7 @@
         "xen",
         "economy",
         "proofs",
-        "vectors",
+        "structures",
         "fractal",
         "timekeeping",
         "curves",
@@ -2340,7 +2281,7 @@
       "description": "Choose integration techniques, test series, trace polar curves and follow motion through a field.",
       "related": [
         "calculus",
-        "vectors",
+        "structures",
         "flows",
         "robotics",
         "surface",
@@ -2372,7 +2313,7 @@
       "related": [
         "fields",
         "flows",
-        "vectors",
+        "structures",
         "geometry",
         "power",
         "curves",
@@ -2384,7 +2325,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "previousUpdated": "2026-12-18",
       "requires": [
-        "vectors"
+        "structures"
       ]
     },
     {
@@ -2424,7 +2365,7 @@
       "aliases": "Dimensions of Fractals fractal geometry fractal analysis Hausdorff Cantor Sierpinski Koch Menger Hilbert dragon L-system Mandelbrot Julia Fatou Newton escape time complex numbers dimension box counting lacunarity multifractal Hurst detrended fluctuation DFA percolation DLA Brownian Levy flight strange attractor logistic map chaos self-similarity scaling support bisection",
       "related": [
         "calculus",
-        "vectors",
+        "structures",
         "geometry",
         "tda",
         "flows",
@@ -2482,7 +2423,7 @@
         "joining",
         "mechanical",
         "fields",
-        "vectors",
+        "structures",
         "neural",
         "blueprint",
         "power",
@@ -2797,7 +2738,7 @@
       "related": [
         "weather",
         "forecast",
-        "vectors",
+        "structures",
         "fields",
         "surface",
         "plates",
@@ -2903,7 +2844,7 @@
       "key": "decisions",
       "aliases": "MCDA MCDM multiple criteria tradeoff optimization pareto weighting ranking",
       "related": [
-        "vectors",
+        "structures",
         "economy",
         "forecast",
         "vote",
@@ -2946,7 +2887,7 @@
       "key": "proofs",
       "aliases": "proof logic peano arithmetic modus ponens axioms induction deduction counterexample converse implication contrapositive proof induction theorem successor axioms truth table Lean 4 formalization formalisation dependent type theory tactics kernel proof assistant witness recursion Lean theorem prover loop invariant variant induction hypothesis least counterexample proof obligations specification",
       "related": [
-        "vectors",
+        "structures",
         "calculus",
         "decisions",
         "logic",
@@ -3022,47 +2963,6 @@
           "Addition unfolds on its right input. Removing the last successor exposes the smaller equality needed by the induction hypothesis."
         ]
       ]
-    },
-    {
-      "id": "vectors",
-      "reviewStatus": "preprint",
-      "name": "Vectors, Matrices and Hilbert Spaces",
-      "topic": "Linear and functional analysis",
-      "url": "vector-spaces.html",
-      "cats": [
-        "mathematics"
-      ],
-      "key": "vectors",
-      "aliases": "vectors and their spaces vector space linear algebra functions matrices hilbert exponentials",
-      "related": [
-        "proofs",
-        "calculus",
-        "neural",
-        "fields",
-        "surface",
-        "fractal",
-        "geometry",
-        "gaussian",
-        "curves",
-        "moon",
-        "relationships",
-        "fieldalgebras",
-        "tensor",
-        "rings",
-        "forms",
-        "reptheory",
-        "algtopology",
-        "odes",
-        "complexanalysis",
-        "functional",
-        "numerical",
-        "motion",
-        "amplitudes"
-      ],
-      "description": "Transform a grid, solve a linear system and project a function onto an infinite series of directions.",
-      "created": "2026-12-13",
-      "updated": "2026-12-31T20:52:52Z",
-      "previousUpdated": "2026-12-18"
     },
     {
       "id": "color",
@@ -3304,7 +3204,7 @@
         "rocketry",
         "robotics",
         "fields",
-        "vectors",
+        "structures",
         "timekeeping",
         "decisions",
         "communication",
@@ -3483,7 +3383,7 @@
         "cpu",
         "calculus",
         "color",
-        "vectors",
+        "structures",
         "inference",
         "tda",
         "mind",
@@ -3936,8 +3836,7 @@
         "logic",
         "algebra",
         "numtheory",
-        "groups",
-        "rings",
+        "structures",
         "topology",
         "realanalysis",
         "discrete",
@@ -3991,103 +3890,6 @@
       ]
     },
     {
-      "id": "groups",
-      "reviewStatus": "preprint",
-      "key": "groups",
-      "name": "Group Theory",
-      "url": "group-theory.html",
-      "topic": "Abstract algebra",
-      "cats": [
-        "mathematics"
-      ],
-      "description": "Shuffle a deck until its order returns, multiply the symmetries of a square and count bracelets that look different until you turn them.",
-      "aliases": "group symmetry abstract algebra subgroup cyclic group permutation symmetric group alternating group perfect shuffle faro 15 puzzle coset Lagrange theorem homomorphism isomorphism kernel normal subgroup quotient group group action orbit stabilizer Burnside lemma Cauchy-Frobenius necklace Sylow theorems finite abelian group semidirect product simple group solvable group Jordan-Hölder composition series Galois dihedral",
-      "related": [
-        "sets",
-        "geometry",
-        "fieldalgebras",
-        "numtheory",
-        "cube",
-        "tiling",
-        "rings",
-        "galois",
-        "forms",
-        "reptheory",
-        "categories",
-        "topology",
-        "liegroups",
-        "qsymmetry",
-        "algebraicgraph"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:17:19Z",
-      "requires": [
-        "numtheory"
-      ]
-    },
-    {
-      "id": "rings",
-      "reviewStatus": "preprint",
-      "key": "rings",
-      "name": "Rings and Modules",
-      "url": "rings-and-modules.html",
-      "topic": "Abstract algebra",
-      "cats": [
-        "mathematics"
-      ],
-      "description": "See a number split into primes in two ways, repair it with ideals, build new fields and read a group from its relations.",
-      "aliases": "ring ideal commutative algebra abstract algebra integral domain field unit zero divisor quotient ring prime ideal maximal ideal principal ideal domain PID unique factorization domain UFD Euclidean domain Eisenstein criterion Gauss lemma irreducible polynomial Chinese remainder theorem module free module torsion exact sequence tensor product Smith normal form structure theorem Noetherian Hilbert basis theorem localization local ring field of fractions Kummer Noether cyclic code",
-      "related": [
-        "groups",
-        "sets",
-        "gaussian",
-        "numtheory",
-        "fieldalgebras",
-        "tensor",
-        "vectors",
-        "galois",
-        "forms",
-        "numberfields",
-        "commutative",
-        "categories",
-        "algtopology"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:21:17Z"
-    },
-    {
-      "id": "galois",
-      "reviewStatus": "preprint",
-      "key": "galois",
-      "name": "Galois Theory",
-      "url": "galois-theory.html",
-      "topic": "Abstract algebra",
-      "cats": [
-        "mathematics"
-      ],
-      "description": "Watch the roots of an equation trade places, climb a tower of ten fields and prove that some equations of degree five have no formula.",
-      "aliases": "Galois theory field extension degree minimal polynomial algebraic transcendental splitting field separable Galois group automorphism discriminant cubic fundamental theorem of Galois theory fixed field finite field Frobenius cyclotomic field roots of unity constructible regular polygon heptadecagon doubling the cube trisecting the angle solvable by radicals quintic Abel-Ruffini profinite group Krull topology absolute Galois group inverse Galois problem Kronecker-Weber",
-      "related": [
-        "groups",
-        "rings",
-        "fieldalgebras",
-        "numtheory",
-        "fermat",
-        "geometry",
-        "cipher",
-        "reptheory",
-        "numberfields"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:25:21Z",
-      "requires": [
-        "vectors"
-      ]
-    },
-    {
       "id": "forms",
       "reviewStatus": "preprint",
       "key": "forms",
@@ -4100,18 +3902,13 @@
       "description": "Push a matrix to its simplest shape, watch an ellipse break into a hyperbola and compare two lattices that no remainder can tell apart.",
       "aliases": "linear algebra Jordan normal form canonical form generalized eigenvector nilpotent minimal polynomial Cayley-Hamilton bilinear form quadratic form Gram matrix symplectic signature Sylvester law of inertia Hermitian form sesquilinear unitary group orthogonal group U(p,q) adjoint self-adjoint normal spectral theorem Hermitian lattice genus class number",
       "related": [
-        "vectors",
-        "rings",
-        "tensor",
-        "fieldalgebras",
-        "groups"
+        "structures"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:33:27Z",
       "requires": [
-        "vectors",
-        "rings"
+        "structures"
       ]
     },
     {
@@ -4138,9 +3935,8 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
-        "vectors",
+        "structures",
         "gaussian",
-        "groups",
         "forms"
       ]
     },
@@ -4168,7 +3964,7 @@
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
         "numtheory",
-        "harmonic"
+        "structures"
       ]
     },
     {
@@ -4240,15 +4036,14 @@
       "related": [
         "poincare",
         "unitary",
-        "fieldalgebras",
-        "vectors",
+        "structures",
         "zeta"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
-        "reptheory"
+        "structures"
       ]
     },
     {
@@ -4266,7 +4061,7 @@
       "related": [
         "unitary",
         "heckel",
-        "vectors",
+        "structures",
         "zeta",
         "numtheory"
       ],
@@ -4274,7 +4069,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
-        "vectors",
+        "structures",
         "numtheory"
       ]
     },
@@ -4304,7 +4099,7 @@
         "gaussian",
         "numtheory",
         "zeta",
-        "numberfields"
+        "structures"
       ]
     },
     {
@@ -4325,16 +4120,14 @@
         "langlands",
         "unitary",
         "numtheory",
-        "fieldalgebras"
+        "structures"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
-        "galois",
-        "numberfields",
-        "ellipticcurves",
-        "vectors"
+        "structures",
+        "ellipticcurves"
       ]
     },
     {
@@ -4360,7 +4153,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:38Z",
       "requires": [
-        "groups",
+        "structures",
         "ellipticcurves",
         "galoisrep"
       ]
@@ -4419,62 +4212,6 @@
       ]
     },
     {
-      "id": "reptheory",
-      "reviewStatus": "preprint",
-      "key": "reptheory",
-      "name": "Representations of Finite Groups",
-      "topic": "Representation theory",
-      "url": "representations-of-finite-groups.html",
-      "description": "Turn a group into matrices, read its characters from a table and predict how a triangle of springs vibrates from its symmetry alone.",
-      "aliases": "representation theory character table characters Schur lemma Maschke theorem irreducible representation regular representation orthogonality relations induced representation Frobenius reciprocity class function permutation representation molecular vibration methane symmetry group algebra unitary representation",
-      "related": [
-        "groups",
-        "galois",
-        "vectors",
-        "harmonic",
-        "categories",
-        "liegroups",
-        "qsymmetry",
-        "algebraicgraph"
-      ],
-      "cats": [
-        "mathematics"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:36:56Z",
-      "requires": [
-        "vectors"
-      ]
-    },
-    {
-      "id": "harmonic",
-      "reviewStatus": "preprint",
-      "key": "harmonic",
-      "name": "Fourier Analysis on Groups",
-      "topic": "Harmonic analysis",
-      "url": "fourier-analysis-on-groups.html",
-      "description": "Find a pattern in a clock with a hole, add a slowly converging series in one line and give every whole number its own waves.",
-      "aliases": "Fourier analysis harmonic analysis character dual group Pontryagin duality Haar measure Poisson summation theta function convolution Plancherel Parseval discrete Fourier transform Tate thesis adeles p-adic numbers random walk mixing cyclotomic tiling locally compact abelian group",
-      "related": [
-        "reptheory",
-        "zeta",
-        "numberfields",
-        "modularforms",
-        "liegroups",
-        "wavemech"
-      ],
-      "cats": [
-        "mathematics"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:36:56Z",
-      "requires": [
-        "realanalysis"
-      ]
-    },
-    {
       "id": "modularforms",
       "reviewStatus": "preprint",
       "key": "modularforms",
@@ -4484,12 +4221,10 @@
       "description": "Prove a rule for divisors in one line, multiply Ramanujan’s numbers and count the vectors of a lattice you have never seen.",
       "aliases": "modular form cusp form Eisenstein series upper half-plane SL2(Z) fundamental domain discriminant Ramanujan tau Hecke operator eigenform newform L-function theta series E8 lattice Leech lattice four squares Petersson inner product modular curve modularity j-invariant q-expansion level weight",
       "related": [
-        "harmonic",
+        "structures",
         "zeta",
         "numtheory",
         "ellipticcurves",
-        "numberfields",
-        "liegroups",
         "riemannsurfaces",
         "complexanalysis"
       ],
@@ -4505,56 +4240,6 @@
       ]
     },
     {
-      "id": "numberfields",
-      "reviewStatus": "preprint",
-      "key": "numberfields",
-      "name": "Algebraic Number Theory",
-      "topic": "Algebraic number theory",
-      "url": "algebraic-number-theory.html",
-      "description": "Repair a broken factorization with ideals, sort primes by a Galois group and look at a number at every prime at once.",
-      "aliases": "algebraic number theory number field ring of integers ideal class group class number unit theorem Dirichlet Minkowski ramification splitting of primes Frobenius Chebotarev density p-adic numbers local field Hensel lemma adele idele class field theory Dedekind zeta function L-function quadratic field",
-      "related": [
-        "harmonic",
-        "modularforms",
-        "galois",
-        "rings",
-        "gaussian",
-        "numtheory",
-        "commutative",
-        "ellipticcurves"
-      ],
-      "cats": [
-        "mathematics"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:36:56Z"
-    },
-    {
-      "id": "commutative",
-      "reviewStatus": "preprint",
-      "key": "commutative",
-      "name": "Commutative Algebra",
-      "topic": "Commutative algebra",
-      "url": "commutative-algebra.html",
-      "description": "Prove that equations have no solution, play a game with monomials that must end and find the point that a projection misses.",
-      "aliases": "commutative algebra ring ideal prime ideal spectrum Zariski topology Nullstellensatz Hilbert basis theorem Noetherian ring Gröbner basis Buchberger algorithm localization local ring Nakayama lemma tensor product flat integral extension Noether normalization Krull dimension regular ring discrete valuation ring completion power series",
-      "related": [
-        "numberfields",
-        "rings",
-        "fieldalgebras",
-        "varieties",
-        "categories",
-        "topspaces"
-      ],
-      "cats": [
-        "mathematics"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:36:56Z"
-    },
-    {
       "id": "varieties",
       "reviewStatus": "preprint",
       "key": "varieties",
@@ -4564,11 +4249,10 @@
       "description": "Find the two points that every pair of circles hides, count the functions on a curve and let its holes limit solutions modulo a prime.",
       "aliases": "algebraic geometry variety affine projective plane curve Bézout theorem circular points intersection multiplicity birational rational parametrization Pythagorean triples genus divisor Picard group Riemann-Roch sheaf sheaves scheme Spec Weil bound finite field points Zariski topology 27 lines",
       "related": [
-        "commutative",
+        "structures",
         "geometry",
         "numtheory",
         "ellipticcurves",
-        "categories",
         "riemannsurfaces",
         "topspaces"
       ],
@@ -4590,12 +4274,11 @@
       "aliases": "elliptic curve group law chord and tangent cannonball problem Mordell-Weil theorem rank torsion Mazur Nagell-Lutz Hasse bound descent height canonical height Selmer group Tate-Shafarevich Birch Swinnerton-Dyer conjecture Tate module Weil pairing Weierstrass function modularity theorem congruent number Fermat last theorem",
       "related": [
         "modularforms",
-        "numberfields",
+        "structures",
         "varieties",
         "numtheory",
         "cipher",
         "fermat",
-        "categories",
         "riemannsurfaces"
       ],
       "cats": [
@@ -4604,35 +4287,6 @@
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:36:56Z"
-    },
-    {
-      "id": "categories",
-      "reviewStatus": "preprint",
-      "key": "categories",
-      "name": "Categories and Homological Algebra",
-      "topic": "Homological algebra",
-      "url": "categories-and-homological-algebra.html",
-      "description": "Try to abolish the carry in addition, describe objects by their arrows and measure what goes wrong when a map does not lift.",
-      "aliases": "category theory functor natural transformation universal property product coproduct limit Yoneda lemma adjoint functor exact sequence snake lemma complex homology projective resolution derived functor Ext Tor group extension group cohomology cocycle carry Hilbert 90 Kummer theory Galois cohomology abelian category",
-      "related": [
-        "reptheory",
-        "commutative",
-        "varieties",
-        "ellipticcurves",
-        "groups",
-        "rings",
-        "algtopology",
-        "topspaces"
-      ],
-      "cats": [
-        "mathematics"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:36:56Z",
-      "requires": [
-        "algtopology"
-      ]
     },
     {
       "id": "topology",
@@ -4648,7 +4302,7 @@
       "aliases": "topology topological space open set closed set continuity continuous homeomorphism quotient space subspace product Hausdorff compact compactness connected path-connected homotopy homotopy equivalence contractible fundamental group winding number Brouwer fixed-point theorem fundamental theorem of algebra van Kampen covering space universal cover Klein bottle Möbius band torus",
       "related": [
         "sets",
-        "groups",
+        "structures",
         "proofs",
         "geometry",
         "tda",
@@ -4680,11 +4334,9 @@
       "aliases": "homology cohomology algebraic topology chain complex boundary cycle Betti number torsion simplicial singular cellular homology CW complex degree of a map exact sequence long exact sequence Mayer-Vietoris excision Euler characteristic Lefschetz number cup product Poincaré duality projective space hairy ball theorem Künneth universal coefficient theorem",
       "related": [
         "topology",
-        "rings",
+        "structures",
         "tda",
-        "vectors",
         "manifolds",
-        "categories",
         "perspective",
         "geometricphase",
         "graphsurfaces",
@@ -4694,8 +4346,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:37:02Z",
       "requires": [
-        "vectors",
-        "groups"
+        "structures"
       ]
     },
     {
@@ -4714,8 +4365,7 @@
         "topology",
         "algtopology",
         "fields",
-        "tensor",
-        "liegroups",
+        "structures",
         "riemannian",
         "riemannsurfaces",
         "surface",
@@ -4730,45 +4380,7 @@
       "firstStamp": "2026-12-25T22:37:02Z",
       "requires": [
         "fields",
-        "vectors"
-      ]
-    },
-    {
-      "id": "liegroups",
-      "reviewStatus": "preprint",
-      "key": "liegroups",
-      "name": "Lie Groups",
-      "url": "lie-groups.html",
-      "topic": "Geometry and topology",
-      "cats": [
-        "mathematics",
-        "physics"
-      ],
-      "description": "Turn a belt twice to undo it, measure the size of a set of rotations and take apart the groups behind automorphic forms.",
-      "aliases": "Lie group Lie groups Lie algebra matrix group exponential map one-parameter subgroup bracket adjoint representation SO(3) SU(2) spin double cover quaternions belt trick closed subgroup theorem compact group maximal torus Weyl group highest weight Clebsch-Gordan homogeneous space Haar measure lattice unitary group signature definite unitary group U(p,q) reductive group unipotent Levi decomposition Iwasawa decomposition parabolic subgroup",
-      "related": [
-        "manifolds",
-        "groups",
-        "reptheory",
-        "fieldalgebras",
-        "tensor",
-        "harmonic",
-        "riemannian",
-        "modularforms",
-        "measuretheory",
-        "lagrangian",
-        "relativity",
-        "dirac",
-        "gaugetheory",
-        "spin",
-        "qsymmetry"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:37:02Z",
-      "requires": [
-        "groups",
-        "forms"
+        "structures"
       ]
     },
     {
@@ -4786,9 +4398,8 @@
       "aliases": "Riemannian geometry Riemannian manifold metric tensor metric Christoffel symbols Levi-Civita connection covariant derivative parallel transport holonomy geodesic Clairaut curvature Riemann tensor sectional curvature Ricci curvature scalar curvature Gauss curvature Jacobi field Hopf-Rinow completeness Bonnet-Myers Gauss-Bonnet hyperbolic plane symmetric space Laplace-Beltrami Laplacian spectrum",
       "related": [
         "manifolds",
-        "liegroups",
+        "structures",
         "geometry",
-        "tensor",
         "riemannsurfaces",
         "pdes",
         "topologyfields"
@@ -4852,7 +4463,7 @@
         "odes",
         "complexanalysis",
         "measuretheory",
-        "functional",
+        "structures",
         "numerical",
         "topology"
       ],
@@ -4879,7 +4490,7 @@
       "related": [
         "realanalysis",
         "calculus",
-        "vectors",
+        "structures",
         "flows",
         "rhythm",
         "pdes",
@@ -4894,7 +4505,7 @@
       "firstStamp": "2026-12-25T22:38:21Z",
       "requires": [
         "calculus",
-        "vectors"
+        "structures"
       ]
     },
     {
@@ -4913,7 +4524,7 @@
         "realanalysis",
         "zeta",
         "fields",
-        "vectors",
+        "structures",
         "gaussian",
         "modularforms",
         "riemannsurfaces",
@@ -4945,44 +4556,13 @@
         "probability",
         "fractal",
         "tiling",
-        "functional",
+        "structures",
         "stochastic",
-        "liegroups",
         "quantumrigor"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:38:21Z"
-    },
-    {
-      "id": "functional",
-      "reviewStatus": "preprint",
-      "key": "functional",
-      "name": "Functional Analysis",
-      "url": "functional-analysis.html",
-      "topic": "Analysis",
-      "cats": [
-        "mathematics"
-      ],
-      "description": "Treat whole functions as points, undo a blur until the noise takes over and find a spectrum without a single eigenvalue.",
-      "aliases": "Banach space Hilbert space norm completeness bounded linear operator operator norm dual space Riesz representation Hahn-Banach Baire uniform boundedness open mapping closed graph theorem weak convergence Banach-Alaoglu compact operator Hilbert-Schmidt Fredholm spectral theorem spectrum resolvent self-adjoint unbounded operator distribution Dirac delta Schwartz regularization inverse problem",
-      "related": [
-        "measuretheory",
-        "vectors",
-        "realanalysis",
-        "fieldalgebras",
-        "tensor",
-        "pdes",
-        "amplitudes",
-        "quantumrigor",
-        "topspaces"
-      ],
-      "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-25T22:38:21Z",
-      "requires": [
-        "vectors"
-      ]
     },
     {
       "id": "pdes",
@@ -4999,7 +4579,7 @@
       "aliases": "PDE transport equation characteristics Burgers shock Rankine-Hugoniot wave equation d’Alembert heat equation Fourier series diffusion Laplace Poisson harmonic function maximum principle elliptic parabolic hyperbolic well-posed Hadamard weak solution Sobolev space Lax-Milgram Galerkin finite element method regularity Navier-Stokes",
       "related": [
         "odes",
-        "functional",
+        "structures",
         "flows",
         "fields",
         "heat",
@@ -5011,7 +4591,7 @@
       "firstStamp": "2026-12-25T22:38:21Z",
       "requires": [
         "fields",
-        "functional"
+        "structures"
       ]
     },
     {
@@ -5030,7 +4610,7 @@
       "related": [
         "odes",
         "realanalysis",
-        "vectors",
+        "structures",
         "flows",
         "optnet",
         "cpu",
@@ -5043,7 +4623,7 @@
       "updated": "2026-12-31T20:52:52Z",
       "firstStamp": "2026-12-25T22:38:21Z",
       "requires": [
-        "vectors"
+        "structures"
       ]
     },
     {
@@ -5168,7 +4748,7 @@
       "aliases": "classical mechanics Newton's laws inertia force mass acceleration momentum impulse kinetic potential energy work conservative force conservation angular momentum torque harmonic oscillator damping resonance quality factor coupled oscillators normal modes beats Kepler orbit gravity reduced mass effective potential",
       "related": [
         "calculus",
-        "vectors",
+        "structures",
         "odes",
         "mechanical",
         "moon",
@@ -5183,7 +4763,7 @@
       "requires": [
         "calculus",
         "trig",
-        "vectors"
+        "structures"
       ],
       "created": "2026-12-26",
       "updated": "2026-12-31T20:52:52Z",
@@ -5207,7 +4787,7 @@
         "odes",
         "manifolds",
         "fields",
-        "liegroups",
+        "structures",
         "numerical",
         "relativity",
         "statmech",
@@ -5275,8 +4855,7 @@
         "electromagnetism",
         "motion",
         "lagrangian",
-        "liegroups",
-        "tensor",
+        "structures",
         "nuclear",
         "timekeeping",
         "dirac"
@@ -5377,7 +4956,7 @@
         "electromagnetism",
         "pathintegral",
         "quantumfields",
-        "liegroups",
+        "structures",
         "spin",
         "qsymmetry"
       ],
@@ -5489,14 +5068,14 @@
       "aliases": "Yang-Mills gauge theory non-abelian covariant derivative Faddeev-Popov ghosts BRST QCD quantum chromodynamics asymptotic freedom confinement gluon quark color Higgs mechanism Goldstone spontaneous symmetry breaking electroweak W Z boson Weinberg angle hypercharge Yukawa CKM anomaly Standard Model unification mass gap",
       "related": [
         "renormalization",
-        "liegroups",
+        "structures",
         "manifolds",
         "electromagnetism",
         "feynman",
         "manybody"
       ],
       "requires": [
-        "liegroups"
+        "structures"
       ],
       "created": "2026-12-26",
       "updated": "2026-12-31T20:52:52Z",
@@ -5515,17 +5094,16 @@
       "description": "Send single electrons through two slits, let an obstacle bring atoms back and flip a spin with the right rhythm.",
       "aliases": "quantum mechanics double slit probability amplitude superposition interference state vector ket bra Dirac notation Born rule Hilbert space projection measurement collapse Stern-Gerlach spin one-half Bloch sphere Pauli matrices observable Hermitian operator commutator compatible observables Robertson uncertainty relation Schrödinger equation Hamiltonian unitary stationary state precession Rabi oscillation pi pulse two-level system qubit quantum Zeno effect Heisenberg picture interaction picture ammonia maser",
       "related": [
-        "vectors",
+        "structures",
         "probability",
         "wavemech",
         "spin",
         "timekeeping",
-        "functional",
         "entanglement",
         "quantumrigor"
       ],
       "requires": [
-        "vectors",
+        "structures",
         "probability"
       ],
       "created": "2026-12-26",
@@ -5551,7 +5129,7 @@
         "spin",
         "approximation",
         "pathintegral",
-        "harmonic",
+        "structures",
         "storage",
         "quantumrigor"
       ],
@@ -5582,7 +5160,7 @@
         "approximation",
         "identical",
         "matter",
-        "liegroups",
+        "structures",
         "dirac",
         "amplitudes",
         "qsymmetry"
@@ -5668,7 +5246,7 @@
       "description": "Find the hidden boundary term behind a paradox, choose what happens at a wall and learn which formulas are observables.",
       "aliases": "Hilbert space rigged Hilbert space self-adjoint symmetric Hermitian operator domain deficiency indices self-adjoint extension spectral theorem projection-valued measure Stone theorem Stone-von Neumann Weyl relations Gleason theorem Kato Rellich Hardy inequality uncertainty relation Dirac kets generalized eigenfunctions continuous spectrum mathematical physics postgraduate",
       "related": [
-        "functional",
+        "structures",
         "measuretheory",
         "wavemech",
         "qsymmetry",
@@ -5680,7 +5258,7 @@
       ],
       "requires": [
         "wavemech",
-        "functional",
+        "structures",
         "measuretheory"
       ],
       "created": "2026-12-26",
@@ -5700,18 +5278,15 @@
       "description": "Turn a neutron by 360 degrees, sort spins into multiplets and predict spectral lines without solving an equation.",
       "aliases": "Wigner theorem projective representation ray unitary antiunitary generator angular momentum spinor Clebsch-Gordan coefficients Wigner-Eckart theorem tensor operator selection rules Lande g factor hydrogen SO(4) Runge-Lenz crystal field splitting parity time reversal Kramers degeneracy superselection postgraduate",
       "related": [
-        "liegroups",
-        "reptheory",
+        "structures",
         "spin",
         "quantumrigor",
         "geometricphase",
-        "groups",
         "dirac"
       ],
       "requires": [
         "spin",
-        "liegroups",
-        "reptheory"
+        "structures"
       ],
       "created": "2026-12-26",
       "updated": "2026-12-31T20:52:52Z",
@@ -6318,7 +5893,7 @@
         "ellipticcurves",
         "riemannsurfaces",
         "geometry",
-        "commutative"
+        "structures"
       ],
       "created": "2026-12-29",
       "requires": [
@@ -6439,7 +6014,7 @@
         "graphs",
         "randomgraphs",
         "discrete",
-        "groups",
+        "structures",
         "algebraicgraph"
       ],
       "requires": [
@@ -6747,10 +6322,8 @@
         "topology",
         "topologyfields",
         "geometry",
-        "functional",
+        "structures",
         "varieties",
-        "commutative",
-        "categories",
         "sets"
       ],
       "requires": [
@@ -6977,15 +6550,11 @@
       "related": [
         "graphs",
         "coloring",
-        "groups",
-        "reptheory",
-        "harmonic",
-        "vectors"
+        "structures"
       ],
       "requires": [
         "graphs",
-        "vectors",
-        "groups"
+        "structures"
       ],
       "created": "2026-12-29",
       "updated": "2026-12-31T20:52:52Z",
@@ -7376,33 +6945,60 @@
       ],
       "topic": "Abstract algebra",
       "description": "Build and compare groups, rings, lattices, modules and algebras. Test their laws on finite tables and follow three attempts at open problems.",
-      "aliases": "universal algebra magma rack quandle quasigroup loop semigroup monoid ring field lattice Boolean Heyting semiring module vector space algebra category Lie group Hopf algebra Andrews Curtis Herzog Schönheim Inverse Galois problem Lie rings division rings group theory linear algebra near-ring graded ring map of lattices bialgebra composition algebra",
+      "aliases": "universal algebra magma rack quandle quasigroup loop semigroup monoid ring field lattice Boolean Heyting semiring module vector space category Lie group Hopf Andrews Curtis Herzog Schönheim Inverse Galois problem rings division theory linear near-ring graded map of lattices bialgebra composition Tensors and Multilinear Algebra tensor multilinear bilinear covector dual contravariant covariant Einstein summation contraction metric symmetric alternating wedge exterior power bivector determinant Gram Clifford spinor differential form Christoffel curvature stress strain Penrose monoidal Algebras Over Fields over a extensions tower law degree multiplication structure coefficients associative algebras groups bracket Jacobi representation semisimple Killing Functional Analysis Banach Hilbert norm completeness bounded operator Riesz Hahn-Banach Baire uniform boundedness open mapping closed graph theorem weak convergence Banach-Alaoglu compact Hilbert-Schmidt Fredholm spectral spectrum resolvent self-adjoint unbounded distribution Dirac delta Schwartz regularization inverse Theory extension minimal polynomial algebraic transcendental splitting separable automorphism discriminant cubic fundamental fixed finite Frobenius cyclotomic roots unity constructible regular polygon heptadecagon doubling the cube trisecting angle solvable by radicals quintic Abel-Ruffini profinite Krull topology absolute Kronecker-Weber Group symmetry abstract subgroup cyclic permutation perfect shuffle faro 15 puzzle coset Lagrange homomorphism isomorphism kernel normal quotient action orbit stabilizer Burnside lemma Cauchy-Frobenius necklace Sylow theorems abelian semidirect product simple Jordan-Hölder series dihedral Groups matrix exponential one-parameter adjoint SO(3) SU(2) spin double cover quaternions belt trick maximal torus Weyl highest weight Clebsch-Gordan homogeneous Haar measure unitary signature definite U(p,q) reductive unipotent Levi decomposition Iwasawa parabolic Rings Modules ideal commutative integral domain unit zero divisor prime principal PID unique factorization UFD Euclidean Eisenstein criterion Gauss irreducible Chinese remainder free torsion exact sequence Smith Noetherian basis localization local fractions Kummer Noether code Commutative Zariski Nullstellensatz Gröbner Buchberger algorithm Nakayama flat normalization dimension discrete valuation completion Algebraic Number number integers class Dirichlet Minkowski ramification primes Chebotarev density p-adic numbers Hensel adele idele Dedekind zeta function L-function quadratic Fourier on analysis harmonic character Pontryagin duality Poisson theta convolution Plancherel Parseval transform Tate thesis adeles random walk mixing tiling locally Representations Finite table characters Schur Maschke orthogonality relations induced reciprocity molecular vibration methane Categories Homological functor natural transformation property coproduct limit Yoneda snake complex homology projective resolution derived Ext Tor cohomology cocycle carry 90 Vectors, Matrices Spaces vectors their spaces functions matrices hilbert exponentials",
       "related": [
-        "groups",
-        "rings",
-        "fieldalgebras",
-        "liegroups",
-        "categories",
-        "defsemization"
+        "defsemization",
+        "surface",
+        "neural",
+        "forms",
+        "manifolds",
+        "riemannian",
+        "relativity",
+        "proofs",
+        "algebra",
+        "gaussian",
+        "numtheory",
+        "measuretheory",
+        "realanalysis",
+        "pdes",
+        "amplitudes",
+        "quantumrigor",
+        "topspaces",
+        "fermat",
+        "geometry",
+        "cipher",
+        "sets",
+        "cube",
+        "tiling",
+        "topology",
+        "qsymmetry",
+        "algebraicgraph",
+        "modularforms",
+        "lagrangian",
+        "dirac",
+        "gaugetheory",
+        "spin",
+        "algtopology",
+        "varieties",
+        "ellipticcurves",
+        "zeta",
+        "wavemech",
+        "calculus",
+        "fields",
+        "fractal",
+        "curves",
+        "moon",
+        "relationships",
+        "odes",
+        "complexanalysis",
+        "numerical",
+        "motion"
       ],
       "created": "2026-12-30",
-      "updated": "2027-01-02T09:54:29Z",
+      "updated": "2027-01-02T11:04:15Z",
       "firstStamp": "2026-12-30T08:13:49Z",
       "labScripts": [
-        "sets",
-        "groups",
-        "rings",
-        "vectors",
-        "galois",
-        "numberfields",
-        "commutative",
-        "reptheory",
-        "tensor",
-        "fieldalgebras",
-        "liegroups",
-        "functional",
-        "harmonic",
-        "categories"
+        "sets"
       ]
     },
     {
@@ -7443,8 +7039,95 @@
         "cpu"
       ],
       "created": "2026-12-31",
-      "updated": "2026-12-31T20:52:52Z",
-      "firstStamp": "2026-12-31T03:53:10Z"
+      "updated": "2027-01-02T10:17:47Z",
+      "firstStamp": "2026-12-31T03:53:10Z",
+      "chapters": [
+        [
+          "units",
+          "Circuit foundations",
+          "Keep track of units, signs and the limits of a circuit model."
+        ],
+        [
+          "electromagnetism-charges",
+          "Electric and magnetic fields",
+          "Follow Maxwell’s equations from charges at rest to radiation."
+        ],
+        [
+          "dc",
+          "Circuit analysis",
+          "Solve resistive networks and predict how stored energy changes over time."
+        ],
+        [
+          "phasors",
+          "Alternating current and signals",
+          "Describe circuits and signals by frequency, then sample them."
+        ],
+        [
+          "lines",
+          "Transmission lines and matching",
+          "Find a reflection and match a load on a Smith chart."
+        ],
+        [
+          "communication-wire",
+          "Wired and radio communication",
+          "Trace a message from a telegraph wire to a cellular network."
+        ],
+        [
+          "shannon-entropy",
+          "Information and coding",
+          "Calculate how far a message can shrink and how much a noisy line can carry."
+        ],
+        [
+          "cpu-crystal",
+          "Semiconductor devices and fabrication",
+          "Explain how doped silicon becomes diodes, transistors and chips."
+        ],
+        [
+          "light-led",
+          "Light emission and detection",
+          "Explain how semiconductors emit light and count photons."
+        ],
+        [
+          "opamps",
+          "Analog and mixed-signal circuits",
+          "Design an amplifier and keep its errors below the signal."
+        ],
+        [
+          "cpu-logic",
+          "Digital logic and processors",
+          "Build logic, registers and arithmetic from switches."
+        ],
+        [
+          "cpu-dram",
+          "Memory and storage",
+          "Compare ways to keep a bit and repair one that changes."
+        ],
+        [
+          "power-induction",
+          "Machines and power conversion",
+          "Calculate what generators, transformers, motors and converters deliver."
+        ],
+        [
+          "power-engines",
+          "Electricity generation and grids",
+          "Compare energy sources and follow power through a grid."
+        ],
+        [
+          "stability",
+          "Control, sensing and embedded systems",
+          "Close a control loop with real sensors, actuators and delays."
+        ],
+        [
+          "metrology",
+          "Measurement and uncertainty",
+          "State a measurement with an uncertainty you can defend."
+        ],
+        [
+          "emc",
+          "Design and validation",
+          "Turn requirements into margins, tests and a complete design."
+        ]
+      ]
     },
     {
       "id": "banking",
@@ -7560,13 +7243,13 @@
       "url": "defsemization.html",
       "name": "Defsemization",
       "topic": "Design by definition, search and proof",
-      "description": "State a design problem so exactly that arguments can remove whole families of builds, and learn what you may then claim about the optimal one.",
+      "description": "State a design problem so exactly that arguments can remove whole families of solutions, and learn what you may then claim about the optimal one.",
       "cats": [
         "computer-science",
         "mathematics",
         "engineering"
       ],
-      "aliases": "defsemization formal design constraint specification build span obviation tessellation optimal build choosing the optimal build pruning sound elimination branch and bound dominance symmetry shared ranking relaxation interval arithmetic Lipschitz global optimization certificate lower bound error budget changed specification beam search program synthesis model checking Pareto Lean proposed framework",
+      "aliases": "defsemization formal design constraint specification solution span search span obviation discretization optimal solution choosing the optimal solution pruning sound elimination branch and bound dominance symmetry shared ranking relaxation interval arithmetic Lipschitz global optimization certificate lower bound error budget changed specification beam search program synthesis model checking Pareto Lean proposed framework",
       "related": [
         "iterate",
         "logic",
@@ -7584,7 +7267,7 @@
         "numerical"
       ],
       "created": "2027-01-02",
-      "updated": "2027-01-02T09:22:24Z",
+      "updated": "2027-01-02T11:21:05Z",
       "chapters": [
         [
           "premise",
@@ -8858,9 +8541,8 @@
       "aliases": "rubik rubiks rubik’s magic cube 3x3 speedcubing algorithm layer by layer beginner method notation puzzle group permutation daisy cross corners edges",
       "related": [
         "chess",
-        "fieldalgebras",
-        "proofs",
-        "groups"
+        "structures",
+        "proofs"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
@@ -8873,7 +8555,7 @@
       "firstStamp": "2026-12-25T16:41:44Z",
       "routeVia": [],
       "review": [
-        "groups#permutations"
+        "structures#groups-permutations"
       ]
     },
     {
@@ -8957,7 +8639,7 @@
       "related": [
         "measurement",
         "survey",
-        "vectors"
+        "structures"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
@@ -9544,9 +9226,8 @@
       "aliases": "Fermat last theorem powers Wiles Taylor Ribet Serre Frey elliptic curves modularity contradiction infinite descent",
       "related": [
         "algebra",
-        "fieldalgebras",
+        "structures",
         "gaussian",
-        "galois",
         "ellipticcurves"
       ],
       "cats": [
@@ -10272,7 +9953,7 @@
         "project"
       ],
       "created": "2026-12-22",
-      "updated": "2027-01-02T09:40:46Z",
+      "updated": "2027-01-02T11:00:04Z",
       "aliases": "info information who made built with ai models astra opus privacy data reading time offline timeline milestones history updates",
       "related": [
         "optics",
@@ -10295,7 +9976,7 @@
         "project"
       ],
       "created": "2026-12-29",
-      "updated": "2027-01-02T09:42:48Z",
+      "updated": "2027-01-02T11:00:04Z",
       "aliases": "news announcements research papers discoveries findings version changelog what is new updates additions release notes",
       "related": [
         "optnet",
@@ -14309,7 +13990,7 @@
         "dynamicweb",
         "database",
         "xen",
-        "harmonic",
+        "structures",
         "conlang",
         "openquantum"
       ]
@@ -16178,7 +15859,7 @@
       "updated": "2026-12-26T08:33:45Z",
       "wiki": "https://en.wikipedia.org/wiki/Uncertainty_principle",
       "exclude": [
-        "harmonic"
+        "structures"
       ],
       "firstStamp": "2026-12-26T08:33:33Z"
     },
@@ -16517,10 +16198,8 @@
       ]
     },
     {
-      "name": "Linear algebra",
+      "name": "Tensor rank and differential forms",
       "parts": [
-        "vectors",
-        "tensor",
         "tensorcost",
         "forms"
       ]
@@ -16706,12 +16385,8 @@
       ]
     },
     {
-      "name": "Abstract algebra",
+      "name": "Algebraic Structures",
       "parts": [
-        "fieldalgebras",
-        "groups",
-        "rings",
-        "galois",
         "structures"
       ]
     },
@@ -16781,30 +16456,27 @@
       ]
     },
     {
-      "name": "Algebraic number theory",
+      "name": "Modular forms and elliptic curves",
       "parts": [
-        "numberfields",
-        "harmonic",
         "modularforms",
+        "ellipticcurves",
+        "galoisrep"
+      ]
+    },
+    {
+      "name": "Algebraic Geometry",
+      "parts": [
+        "varieties",
+        "algebraiccurves",
         "ellipticcurves"
       ]
     },
     {
-      "name": "Representations, varieties and categories",
-      "parts": [
-        "reptheory",
-        "commutative",
-        "varieties",
-        "categories"
-      ]
-    },
-    {
-      "name": "Topology, manifolds and Lie groups",
+      "name": "Topology and manifolds",
       "parts": [
         "topology",
         "algtopology",
         "manifolds",
-        "liegroups",
         "riemannian",
         "riemannsurfaces",
         "topspaces",
@@ -16816,8 +16488,7 @@
       "parts": [
         "realanalysis",
         "complexanalysis",
-        "measuretheory",
-        "functional"
+        "measuretheory"
       ]
     },
     {
@@ -17019,7 +16690,7 @@
           ],
           "leads": [
             "calculus",
-            "vectors",
+            "structures",
             "relationships"
           ]
         },
@@ -17116,31 +16787,18 @@
           ]
         },
         {
-          "id": "spaces",
-          "name": "Vectors and spaces",
-          "why": "Add arrows, turn them with matrices and carry the same rules to spaces nobody can draw.",
-          "after": "proofs",
-          "pages": [
-            "vectors"
-          ],
-          "leads": [
-            "neural",
-            "decisions"
-          ]
-        },
-        {
           "id": "multilinear",
           "name": "Tensors",
           "why": "Build machines that take several vectors at once, and find out how much it costs to compute with them.",
-          "after": "vectors",
+          "after": "proofs",
           "pages": [
-            "tensor",
             "tensorcost"
           ],
           "leads": [
             "pnp",
             "surface",
-            "cipher"
+            "cipher",
+            "structures"
           ]
         },
         {
@@ -17185,19 +16843,6 @@
           ]
         },
         {
-          "id": "algebras-over-fields",
-          "name": "Algebras over fields",
-          "why": "Give vectors a product and use it to study field extensions and continuous symmetries.",
-          "after": "vectors",
-          "pages": [
-            "fieldalgebras"
-          ],
-          "leads": [
-            "gaussian",
-            "geometry"
-          ]
-        },
-        {
           "id": "shapes",
           "name": "Shapes and their sizes",
           "why": "Cut and move figures to see where the formulas for area and volume come from.",
@@ -17218,7 +16863,8 @@
           "after": "proofs",
           "pages": [
             "latex"
-          ]
+          ],
+          "leads": []
         }
       ]
     },
@@ -17245,10 +16891,7 @@
           "why": "Study symmetry by itself, then use it to decide which equations have a formula.",
           "after": "sets",
           "pages": [
-            "structures",
-            "groups",
-            "rings",
-            "galois"
+            "structures"
           ],
           "leads": [
             "gaussian",
@@ -17259,45 +16902,31 @@
           "id": "curves",
           "name": "Numbers and curves",
           "why": "Join algebra with geometry, and learn what is known about whole and rational solutions.",
-          "after": "galois",
+          "after": "structures",
           "pages": [
-            "commutative",
-            "numberfields",
             "varieties",
             "algebraiccurves",
             "ellipticcurves"
           ],
           "leads": [
             "numtheory",
-            "cipher"
+            "cipher",
+            "structures"
           ]
         },
         {
           "id": "symmetry",
           "name": "Symmetry and waves",
           "why": "Study groups through matrices and waves, up to functions with more symmetry than seems possible.",
-          "after": "galois",
+          "after": "structures",
           "pages": [
-            "reptheory",
-            "harmonic",
             "modularforms"
           ],
           "leads": [
             "zeta",
             "ellipticcurves",
-            "unitary"
-          ]
-        },
-        {
-          "id": "homology",
-          "name": "Maps and obstructions",
-          "why": "Learn the language that modern algebra, topology and arithmetic share.",
-          "after": "commutative",
-          "pages": [
-            "categories"
-          ],
-          "leads": [
-            "ellipticcurves"
+            "unitary",
+            "structures"
           ]
         },
         {
@@ -17309,9 +16938,7 @@
             "forms"
           ],
           "leads": [
-            "vectors",
-            "tensor",
-            "fieldalgebras"
+            "structures"
           ]
         },
         {
@@ -17327,7 +16954,7 @@
           "leads": [
             "tda",
             "tiling",
-            "categories"
+            "structures"
           ]
         },
         {
@@ -17336,14 +16963,12 @@
           "why": "Join smooth spaces with groups, measure how they curve and find the surfaces on which complex functions live.",
           "after": "manifolds",
           "pages": [
-            "liegroups",
             "riemannian",
             "riemannsurfaces"
           ],
           "leads": [
-            "reptheory",
+            "structures",
             "modularforms",
-            "harmonic",
             "qsymmetry"
           ]
         },
@@ -17384,13 +17009,12 @@
           "after": "realanalysis",
           "pages": [
             "measuretheory",
-            "functional",
             "stochastic"
           ],
           "leads": [
             "probability",
             "random",
-            "vectors",
+            "structures",
             "quantumrigor"
           ]
         },
@@ -17434,7 +17058,7 @@
           "leads": [
             "algtopology",
             "tda",
-            "functional",
+            "structures",
             "varieties"
           ],
           "pages": [
@@ -17470,7 +17094,8 @@
           "pages": [
             "poincare",
             "finitegl"
-          ]
+          ],
+          "leads": []
         },
         {
           "id": "symmetries",
@@ -17647,7 +17272,7 @@
             "cube"
           ],
           "leads": [
-            "groups",
+            "structures",
             "proofs"
           ]
         },
@@ -17960,9 +17585,7 @@
             "geometricphase"
           ],
           "leads": [
-            "liegroups",
-            "functional",
-            "reptheory"
+            "structures"
           ]
         },
         {
@@ -18008,7 +17631,7 @@
           ],
           "leads": [
             "nuclear",
-            "liegroups"
+            "structures"
           ]
         }
       ]
@@ -18362,7 +17985,8 @@
           "after": "advrust",
           "pages": [
             "reed"
-          ]
+          ],
+          "leads": []
         },
         {
           "id": "electrical-systems",
@@ -18371,7 +17995,8 @@
           "after": "cpu",
           "pages": [
             "electrical"
-          ]
+          ],
+          "leads": []
         }
       ]
     },
@@ -18520,7 +18145,7 @@
           ],
           "leads": [
             "measurement",
-            "vectors"
+            "structures"
           ]
         }
       ]
@@ -18937,9 +18562,7 @@
           "why": "Let algebra describe a network when a drawing no longer helps.",
           "after": "graphs",
           "leads": [
-            "reptheory",
-            "harmonic",
-            "vectors"
+            "structures"
           ],
           "pages": [
             "algebraicgraph"
@@ -19092,5 +18715,301 @@
         }
       ]
     }
-  ]
+  ],
+  "mergedLessons": {
+    "tensor": {
+      "url": "tensors-and-multilinear-algebra.html",
+      "target": "structures",
+      "entry": "tensor-cut",
+      "anchors": {
+        "cut": "tensor-cut",
+        "multilinear": "tensor-multilinear",
+        "covectors": "tensor-covectors",
+        "change": "tensor-change",
+        "types": "tensor-types",
+        "tensorproduct": "tensor-tensorproduct",
+        "operations": "tensor-operations",
+        "metric": "tensor-metric",
+        "symmetry": "tensor-symmetry",
+        "wedge": "tensor-wedge",
+        "determinant": "tensor-determinant",
+        "algebras": "tensor-algebras",
+        "fields": "tensor-fields",
+        "forms": "tensor-forms",
+        "nature": "tensor-nature",
+        "data": "tensor-data",
+        "definitions": "tensor-definitions",
+        "notation": "tensor-notation",
+        "past": "tensor-past",
+        "transfer-review": "tensor-transfer-review",
+        "sources": "sources"
+      }
+    },
+    "fieldalgebras": {
+      "url": "algebras-over-fields.html",
+      "target": "structures",
+      "entry": "fieldalgebras-products",
+      "anchors": {
+        "products": "fieldalgebras-products",
+        "productlaws": "fieldalgebras-productlaws",
+        "productsfrombasis": "fieldalgebras-productsfrombasis",
+        "productmaps": "fieldalgebras-productmaps",
+        "ringbase": "fieldalgebras-ringbase",
+        "smalltables": "fieldalgebras-smalltables",
+        "fielddegree": "fieldalgebras-fielddegree",
+        "towertheorem": "fieldalgebras-towertheorem",
+        "towerexamples": "fieldalgebras-towerexamples",
+        "infinitetower": "fieldalgebras-infinitetower",
+        "newscalars": "fieldalgebras-newscalars",
+        "motions": "fieldalgebras-motions",
+        "bracketrules": "fieldalgebras-bracketrules",
+        "lielines": "fieldalgebras-lielines",
+        "lieideals": "fieldalgebras-lieideals",
+        "derivatives": "fieldalgebras-derivatives",
+        "tangentgroups": "fieldalgebras-tangentgroups",
+        "rotations": "fieldalgebras-rotations",
+        "groupglobal": "fieldalgebras-groupglobal",
+        "lieactions": "fieldalgebras-lieactions",
+        "enveloping": "fieldalgebras-enveloping",
+        "lieseries": "fieldalgebras-lieseries",
+        "radicalform": "fieldalgebras-radicalform",
+        "lieroots": "fieldalgebras-lieroots",
+        "realstructures": "fieldalgebras-realstructures",
+        "beyondfinite": "fieldalgebras-beyondfinite",
+        "lierings": "fieldalgebras-lierings",
+        "tensorbrackets": "fieldalgebras-tensorbrackets",
+        "transfer-review": "fieldalgebras-transfer-review",
+        "algebrasources": "sources"
+      }
+    },
+    "functional": {
+      "url": "functional-analysis.html",
+      "target": "structures",
+      "entry": "functional-norms",
+      "anchors": {
+        "norms": "functional-norms",
+        "ball": "functional-ball",
+        "operators": "functional-operators",
+        "hilbert": "functional-hilbert",
+        "duals": "functional-duals",
+        "theorems": "functional-theorems",
+        "weak": "functional-weak",
+        "compact": "functional-compact",
+        "spectrum": "functional-spectrum",
+        "unbounded": "functional-unbounded",
+        "distributions": "functional-distributions",
+        "drill": "functional-drill",
+        "transfer": "functional-transfer",
+        "next": "functional-next",
+        "sources": "sources"
+      }
+    },
+    "galois": {
+      "url": "galois-theory.html",
+      "target": "structures",
+      "entry": "galois-extensions",
+      "anchors": {
+        "extensions": "galois-extensions",
+        "splitting": "galois-splitting",
+        "automorphisms": "galois-automorphisms",
+        "correspondence": "galois-correspondence",
+        "finitefields": "galois-finitefields",
+        "cyclotomic": "galois-cyclotomic",
+        "radicals": "galois-radicals",
+        "infinite": "galois-infinite",
+        "transfer": "galois-transfer",
+        "sources": "sources"
+      }
+    },
+    "groups": {
+      "url": "group-theory.html",
+      "target": "structures",
+      "entry": "groups-axioms",
+      "anchors": {
+        "axioms": "groups-axioms",
+        "subgroups": "groups-subgroups",
+        "permutations": "groups-permutations",
+        "cosets": "groups-cosets",
+        "homomorphisms": "groups-homomorphisms",
+        "quotients": "groups-quotients",
+        "actions": "groups-actions",
+        "sylow": "groups-sylow",
+        "abelian": "groups-abelian",
+        "solvable": "groups-solvable",
+        "practice": "groups-practice",
+        "transfer": "groups-transfer",
+        "sources": "sources"
+      }
+    },
+    "liegroups": {
+      "url": "lie-groups.html",
+      "target": "structures",
+      "entry": "liegroups-groups",
+      "anchors": {
+        "groups": "liegroups-groups",
+        "exponential": "liegroups-exponential",
+        "algebra": "liegroups-algebra",
+        "doublecover": "liegroups-doublecover",
+        "subgroups": "liegroups-subgroups",
+        "compact": "liegroups-compact",
+        "representations": "liegroups-representations",
+        "homogeneous": "liegroups-homogeneous",
+        "haar": "liegroups-haar",
+        "unitary": "liegroups-unitary",
+        "reductive": "liegroups-reductive",
+        "transfer": "liegroups-transfer",
+        "next": "liegroups-next",
+        "sources": "sources"
+      }
+    },
+    "rings": {
+      "url": "rings-and-modules.html",
+      "target": "structures",
+      "entry": "rings-rings",
+      "anchors": {
+        "rings": "rings-rings",
+        "ideals": "rings-ideals",
+        "quotients": "rings-quotients",
+        "polynomials": "rings-polynomials",
+        "factorization": "rings-factorization",
+        "modules": "rings-modules",
+        "principal": "rings-principal",
+        "noetherian": "rings-noetherian",
+        "localization": "rings-localization",
+        "transfer": "rings-transfer",
+        "sources": "sources"
+      }
+    },
+    "commutative": {
+      "url": "commutative-algebra.html",
+      "target": "structures",
+      "entry": "commutative-functions",
+      "anchors": {
+        "functions": "commutative-functions",
+        "spectrum": "commutative-spectrum",
+        "finiteness": "commutative-finiteness",
+        "groebner": "commutative-groebner",
+        "localization": "commutative-localization",
+        "nakayama": "commutative-nakayama",
+        "tensor": "commutative-tensor",
+        "integral": "commutative-integral",
+        "nullstellensatz": "commutative-nullstellensatz",
+        "dimension": "commutative-dimension",
+        "regular": "commutative-regular",
+        "completion": "commutative-completion",
+        "transfer": "commutative-transfer",
+        "next": "commutative-next",
+        "sources": "sources"
+      }
+    },
+    "numberfields": {
+      "url": "algebraic-number-theory.html",
+      "target": "structures",
+      "entry": "numberfields-integers",
+      "anchors": {
+        "integers": "numberfields-integers",
+        "ideals": "numberfields-ideals",
+        "splitting": "numberfields-splitting",
+        "classgroup": "numberfields-classgroup",
+        "units": "numberfields-units",
+        "frobenius": "numberfields-frobenius",
+        "localfields": "numberfields-localfields",
+        "adeles": "numberfields-adeles",
+        "ideles": "numberfields-ideles",
+        "lfunctions": "numberfields-lfunctions",
+        "transfer": "numberfields-transfer",
+        "next": "numberfields-next",
+        "sources": "sources"
+      }
+    },
+    "harmonic": {
+      "url": "fourier-analysis-on-groups.html",
+      "target": "structures",
+      "entry": "harmonic-clock",
+      "anchors": {
+        "clock": "harmonic-clock",
+        "characters": "harmonic-characters",
+        "convolution": "harmonic-convolution",
+        "duality": "harmonic-duality",
+        "circle": "harmonic-circle",
+        "line": "harmonic-line",
+        "poisson": "harmonic-poisson",
+        "haar": "harmonic-haar",
+        "pontryagin": "harmonic-pontryagin",
+        "padic": "harmonic-padic",
+        "adelic": "harmonic-adelic",
+        "walks": "harmonic-walks",
+        "transfer": "harmonic-transfer",
+        "next": "harmonic-next",
+        "sources": "sources"
+      }
+    },
+    "reptheory": {
+      "url": "representations-of-finite-groups.html",
+      "target": "structures",
+      "entry": "reptheory-matrices",
+      "anchors": {
+        "matrices": "reptheory-matrices",
+        "pieces": "reptheory-pieces",
+        "averaging": "reptheory-averaging",
+        "schur": "reptheory-schur",
+        "characters": "reptheory-characters",
+        "orthogonality": "reptheory-orthogonality",
+        "regular": "reptheory-regular",
+        "tables": "reptheory-tables",
+        "vibration": "reptheory-vibration",
+        "induced": "reptheory-induced",
+        "degrees": "reptheory-degrees",
+        "beyond": "reptheory-beyond",
+        "transfer": "reptheory-transfer",
+        "next": "reptheory-next",
+        "sources": "sources"
+      }
+    },
+    "categories": {
+      "url": "categories-and-homological-algebra.html",
+      "target": "structures",
+      "entry": "categories-categories",
+      "anchors": {
+        "categories": "categories-categories",
+        "functors": "categories-functors",
+        "universal": "categories-universal",
+        "yoneda": "categories-yoneda",
+        "adjoint": "categories-adjoint",
+        "exact": "categories-exact",
+        "complexes": "categories-complexes",
+        "resolutions": "categories-resolutions",
+        "derived": "categories-derived",
+        "extensions": "categories-extensions",
+        "groupcohomology": "categories-groupcohomology",
+        "galoiscohomology": "categories-galoiscohomology",
+        "transfer": "categories-transfer",
+        "next": "categories-next",
+        "sources": "sources"
+      }
+    },
+    "vectors": {
+      "url": "vector-spaces.html",
+      "target": "structures",
+      "entry": "vectors-scalars",
+      "anchors": {
+        "scalars": "vectors-scalars",
+        "laws": "vectors-laws",
+        "basis": "vectors-basis",
+        "matrix": "vectors-matrix",
+        "solve": "vectors-solve",
+        "inner": "vectors-inner",
+        "spectrum": "vectors-spectrum",
+        "exponential": "vectors-exponential",
+        "norms": "vectors-norms",
+        "complete": "vectors-complete",
+        "fourier": "vectors-fourier",
+        "operators": "vectors-operators",
+        "practicum": "vectors-practicum",
+        "extension": "vectors-extension",
+        "transfer-review": "vectors-transfer-review",
+        "sources": "sources"
+      }
+    }
+  }
 }

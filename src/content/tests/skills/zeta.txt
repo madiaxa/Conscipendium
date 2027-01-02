@@ -97,7 +97,7 @@ For an elliptic curve over a|2|calculate|The product 49 is given in place of its
 An elliptic curve over the field|1|calculate|The bound √7 is used without the factor 2.
 A curve E over the field|3|calculate|The trace is squared without subtracting 2p.|First compute a² − 2p.
 The zeta function of the projective|2|calculate|The point at infinity is forgotten.
-# twists|Characters and auxiliary quadratic fields|inert|Sort primes by the character of a quadratic field again|Choose a field in which given primes split > numberfields#splitting
+# twists|Characters and auxiliary quadratic fields|inert|Sort primes by the character of a quadratic field again|Choose a field in which given primes split > structures#numberfields-splitting
 χ is the character of ℚ(√−d).|2|calculate|1=The weights 0 and 2 change places.
 In the sum S_d, what weight|2|calculate|1=The value χ(p) = −1 is used also at p².
 Why is Q = 18,480 chosen|3|explain|1=The class number is believed to be the reason.

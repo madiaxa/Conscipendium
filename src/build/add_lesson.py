@@ -34,7 +34,7 @@ def problems(data,catalog):
  for field in ('id','key','url','name'):
   if entry[field] in {p[field] for p in pages}:yield 'The site already has a page with the '+field+' '+entry[field]+'.'
  if entry['url'] in catalog['movedPages'] or entry['url'] in ('index.html','lessons.html','tests.html','paths.html'):yield 'The address '+entry['url']+' is in use.'
- if slug in catalog['categories'] or slug in {p['id'] for p in catalog['paths']}:yield 'The short name '+slug+' belongs to a subject or a map.'
+ if slug in catalog['categories'] or slug in catalog.get('mergedLessons',{}) or slug in {p['id'] for p in catalog['paths']}:yield 'The short name '+slug+' belongs to a subject, a map or a merged lesson.'
  if any((src/'content'/kind/slug/(slug+'.'+ext)).exists() for kind in ('lessons','tutorials','casestudies') for ext in ('txt','js','svg','html','py','css','json')):yield 'A file called '+slug+' already exists in content.'
  for field in ('name','topic','aliases','description'):
   if not entry[field].strip() or any(c in entry[field] for c in '<>"&|\n'):yield 'The catalog field '+field+' is empty or has a character that is not allowed.'

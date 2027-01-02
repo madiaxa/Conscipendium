@@ -28,7 +28,7 @@ A photon beam of 4 GeV can|2|calculate|Only the beam energy is compared, which i
 Two photons of 3.0 GeV each|2|calculate|The mass of a system is believed to be the sum of the masses, which is 0.|Add the energies, add the momenta as vectors, and then use the relation for the mass.
 A proton beam hits protons at rest. An|3|calculate|Twice the proton mass, 1.88 GeV, is believed to be enough, because two particles are new.|Write the invariant square before and after. At the threshold the products are at rest relative to each other.
 A charged pion at rest, with|3|calculate|The energy set free, 33.9 MeV, is split into equal halves.
-# symmetry|Fields and the Lorentz group|tensorfield|Move past a charge and compare the two fields again|Study the groups behind the symmetry > liegroups
+# symmetry|Fields and the Lorentz group|tensorfield|Move past a charge and compare the two fields again|Study the groups behind the symmetry > structures#liegroups-groups
 An observer finds a purely|2|recall|1=The energy density is believed to be the same for all observers.
 What do two Lorentz boosts|2|recall|1=Boosts are believed to form a closed set of their own, like shifts.
 How many independent spin states|2|recall|1=The rule 2s + 1 is applied to particles without mass as well.

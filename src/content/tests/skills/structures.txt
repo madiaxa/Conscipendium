@@ -1,39 +1,610 @@
-# laws|Operation laws|laws|Try all eight triples on the cards|Construct an associative operation without an identity
-How many inputs does a constant take|2|interpret|A constant is assumed to take a dummy input.
-A finite operation table has each symbol|2|interpret|Unique solutions are confused with an identity or associativity.
-What additional law turns a right rack|2|interpret|Self-distribution and idempotence are confused.
-Which structure is guaranteed by associativity and|2|interpret|The existence of inverses is assumed without evidence.
-# rings|Rings and orders|rings|Find the least common multiple among the divisors|Compare a lattice complement with a relative pseudocomplement
-Which product refutes the integral domain property|2|interpret|The factors are checked individually without reducing their product.
-What is the join of 4 and|2|interpret|A lower bound is chosen in place of an upper bound.
-In the three-element Heyting chain with middle|2|interpret|An implication is evaluated as if every chain were Boolean.
-# modules|Scalar actions and products|modules|Write down the input and output sets of each operation|Find a Cauchy sequence whose limit is missing
-Why can an integer module with a|2|interpret|Uniqueness of expansion is overlooked.
-What distinguishes a real inner product from|2|interpret|The result of a bilinear map is assumed to be a vector.
-What extra condition makes an inner product|2|interpret|Finite dimension is mistaken for a requirement of completeness.
-# universal|Universal properties|universal|Evaluate a word on two chosen group elements|Describe the relation needed to produce a cyclic group
-Which construction shows that fields cannot be|2|interpret|The product of fields is assumed to inherit all field axioms.
-What must a map from generators into|2|interpret|A universal extension is assumed to be a bijection.
-# table|Words and translations|trees|Trace each multiplication through the input slots|Compare a reversible crossing with a Latin square
-The free magma has|2|calculate|Independent choices of brackets are overlooked.
-In the monoid of all transformations of|2|calculate|Only bijective right factors are counted.
-Which summaries can be merged associatively to|2|judge|Chunk weights or ordering are discarded.
-For x ▷ y = 2y −|2|calculate|The second input is treated as the reflected point.
-For x ⋆ y = x −|2|calculate|Left and right division are conflated.
-# scalars|Units and division|without-unit|Check whether an identity works for every element|Build a field of four elements by taking a quotient
-Which statements hold for finite-support sequences over|2|judge|Local units are taken for a global unit.
-For minimum as addition and ordinary addition|2|calculate|The ordinary additive and multiplicative units are interchanged.
+# laws|Operations and structural laws|laws|Review the definitions and worked examples > structures#laws|Solve the corresponding transfer problem and check each assumption
+How many inputs does a constant take in an algebraic signature?|2|interpret|A constant is assumed to take a dummy input.
+A finite operation table has each symbol exactly once per row and column. Which property follows?|2|interpret|Unique solutions are confused with an identity or associativity.
+What additional law turns a right rack into a quandle?|2|interpret|Self-distribution and idempotence are confused.
+Which structure is guaranteed by associativity and a two-sided identity alone for a binary operation on a set?|2|interpret|The existence of inverses is assumed without evidence.
+Which product refutes the integral domain property modulo six?|2|interpret|The factors are checked individually without reducing their product.
+What is the join of 4 and 6 among the divisors of 12 ordered by divisibility?|2|interpret|A lower bound is chosen in place of an upper bound.
+In the three-element Heyting chain with middle element a, what is a ⇒ 0?|2|interpret|An implication is evaluated as if every chain were Boolean.
+Why can an integer module with a nonzero element killed by 3 have no integer basis?|2|interpret|Uniqueness of expansion is overlooked.
+What distinguishes a real inner product from the product of a real algebra on a vector space V of dimension two?|2|interpret|The result of a bilinear map is assumed to be a vector.
+What extra condition makes an inner product space a Hilbert space?|2|interpret|Finite dimension is mistaken for a requirement of completeness.
+Which construction shows that fields cannot be an equational variety?|2|interpret|The product of fields is assumed to inherit all field axioms.
+What must a map from generators into a group determine for a free group on those generators?|2|interpret|A universal extension is assumed to be a bijection.
+The free magma has [[#5]] bracketings of four letters in a fixed order. Of these, [[#1]] splits the leaves evenly at the root.|2|calculate|Independent choices of brackets are overlooked.
+In the monoid of all transformations of a three-element set, a map whose image has size two generates a principal right ideal of size [[#8]] under fg = f after g.|2|calculate|Only bijective right factors are counted.
+Which summaries can be merged associatively to compute the stated result for arbitrary nonempty chunks using exact arithmetic?|2|judge|Chunk weights or ordering are discarded.
+For x ▷ y = 2y − x modulo seven, 3 ▷ 6 equals [[#2]] and applying the same right translation again gives [[#3]].|2|calculate|The second input is treated as the reflected point.
+For x ⋆ y = x − y modulo five, solving 3 ⋆ y = 4 gives y = [[#4]]. Solving x ⋆ 3 = 4 gives x = [[#2]].|2|calculate|Left and right division are conflated.
+Which statements hold for finite-support sequences over the five-element field with coordinatewise operations?|2|judge|Local units are taken for a global unit.
+For minimum as addition and ordinary addition as multiplication, a direct path of cost 8 combined with a two-edge path of costs 2 and 5 gives [[#7]]. The multiplicative unit is [[#0]].|2|calculate|The ordinary additive and multiplicative units are interchanged.
 Which commutative rings are integral domains?|2|judge|Primeness of the modulus or absence of zero divisors is overlooked.
-In the field of four elements with|2|calculate|The field is treated like the integers modulo four.
-# order|Order and implication|lattice-map|Try the two five-element lattices|Compute implication on three comparable elements
-Which properties hold in the five-element diamond|2|judge|Modularity is taken to imply distribution.
-In the free join-semilattice on four generators|2|calculate|The empty join is counted without a designated bottom.
+In the field of four elements with u² = u + 1, the smallest positive integer n with uⁿ = 1 is [[#3]]. Its prime subfield has [[#2]] elements.|2|calculate|The field is treated like the integers modulo four.
+Which properties hold in the five-element diamond with three incomparable atoms?|2|judge|Modularity is taken to imply distribution.
+In the free join-semilattice on four generators without a specified zero, there are [[#15]] elements. Requiring a zero and freely adjoining it gives [[#16]].|2|calculate|The empty join is counted without a designated bottom.
 Which statements hold in every Heyting algebra?|2|judge|Boolean rules are imposed on every implication.
-# actions|Maps and invariance|operators|Test an invariant subgroup before forming the quotient|Use a nilpotent part to raise a matrix to a power
-Which subgroups of the integer plane are|2|judge|Normality is taken to imply stability.
-Over the reals A has rows (2,1)|2|calculate|The nilpotent part of a Jordan block is lost.
-# products|Grading and coproducts|degree-book|Count homogeneous monomials before taking a quotient|Test the counit and antipode on generators
-With x and y of degree one,|2|calculate|The homogeneous relation is applied in only one degree.
-Over the rationals take a primitive polynomial|2|calculate|The mixed tensor terms are omitted.
-For the polynomial bialgebra with group-like generator|2|judge|An inverse is assumed to exist in the original algebra.
-For the split algebra u² = 1|2|calculate|Nondegeneracy is mistaken for positive definiteness.
+Which subgroups of the integer plane are invariant under interchange of coordinates?|2|judge|Normality is taken to imply stability.
+Over the reals A has rows (2,1) and (0,2). The upper right entry of A cubed is [[#12]] and its trace is [[#16]].|2|calculate|The nilpotent part of a Jordan block is lost.
+With x and y of degree one, the dimension of degree five in k[x,y] is [[#6]]. In the quotient by x² it is [[#2]].|2|calculate|The homogeneous relation is applied in only one degree.
+Over the rationals take a primitive polynomial generator x. In Δ(x³) the coefficient of x² ⊗ x is [[#3]] and the counit of x is [[#0]].|2|calculate|The mixed tensor terms are omitted.
+For the polynomial bialgebra with group-like generator t, which assertions hold?|2|judge|An inverse is assumed to exist in the original algebra.
+For the split algebra u² = 1 with norm N(a + bu) = a² − b², N(3 + 2u) equals [[#5]] and N(1 + u) equals [[#0]].|2|calculate|Nondegeneracy is mistaken for positive definiteness.
+# vectors|Linear algebra and function spaces|vectors-scalars|Review the definitions and worked examples > structures#vectors-scalars|Solve the corresponding transfer problem and check each assumption
+One move is 3 m east and 2 m up. Another is 1 m west and 4 m up. Which single move replaces both?|1|calculate|1=The move to the west is added as if it went east.
+Which of these is a scalar?|1|recall|3=A number with a unit and a direction is taken for a scalar.
+Why are the integers not a field?|2|explain|2=A set that is not a field is believed to have no sums either.
+What is the conjugate of 3 + 4i?|1|recall|1=The sign of the real part is changed.
+What is (3 + 4i)(3 − 4i)?|1|calculate|1=i² is taken for +1 and the middle terms are lost.
+(2, −1) + 3(1, 2) = ([[#5]], [[#5]]).|1|calculate|The factor 3 is applied to the first coordinate only.
+Combine the two arrows so that the sum ends at the marked target.|2|calculate|The two amounts are tried one after the other as if they did not affect each other.
+(5 + 5i)/(2 − i) = [[#1]] + [[#3]]i.|2|calculate|The numerator is divided by the denominator part by part.|Multiply numerator and denominator by the conjugate of the denominator.
+Do the functions with f(0) = 1 form a vector space under the usual operations?|2|judge|1=The missing zero function is not noticed.
+Which set is a subspace of the plane?|1|judge|1=A line that misses the origin is accepted.
+The first quadrant contains (1, 1). Why is it not a subspace?|1|explain|Closure under addition is believed to be enough.
+What is 0v for any vector v?|1|recall|1=The product 0v is taken for 1v.
+Which laws hold in every vector space?|1|recall|A law is believed to hold only for arrows in the plane.
+Which of these sets are subspaces of the space of real 2 by 2 matrices?|2|judge|A set is accepted because it contains zero, without a test of sums.
+The planes x + y + z = 0 and x − y = 0 in ℝ³ meet in the line through (1, [[#1]], [[#-2]]).|2|calculate|Only the condition on the first coordinates is used.|A vector in both planes satisfies both equations.
+What does linear independence guarantee about coordinates in the span?|2|explain|1=Independence is confused with spanning the whole space.
+What is a basis?|1|recall|1=Any list of vectors is called a basis.
+What are the coordinates of (3, 1) in the basis (1, 1), (1, −1)?|2|calculate|1=The ordinary coordinates are given as the new ones.
+What is the dimension of the complex numbers as a real vector space?|2|recall|1=The dimension over the complex numbers is given.
+Can three vectors in the plane be independent?|1|judge|3=Vectors that are not zero are believed to be independent.
+Why is 1, x, x², … a basis of all polynomials?|2|explain|2=A basis is believed to be finite in every case.
+Do these pairs of vectors in the plane form a basis?|1|judge|Two different vectors are believed to be independent.
+The vectors (1, 2, 0), (0, 1, 1) and (1, 4, 2) span a subspace of dimension [[#2]].|2|calculate|The number of vectors is given as the dimension.|Is one of the vectors a combination of the others?
+The polynomials p of degree at most 4 with p(1) = 0 and p(−1) = 0 form a space of dimension [[#3]].|2|calculate|One condition is believed to leave one dimension.|Each independent linear condition removes one dimension.
+In the basis 1, x − 1, (x − 1)² the polynomial x² + x has the coordinates ([[#2]], [[#3]], [[#1]]).|2|calculate|The coordinates are read from the polynomial as it stands.|Expand around 1, or compare the coefficients one by one.
+A linear map takes n input coordinates to m output coordinates. What shape is its matrix?|1|recall|1=Rows and columns change places.
+D stretches x by two and R rotates 90° counterclockwise. What does RD do to (1,0)?|2|calculate|1=The stretch is left out, or the turn is done first.
+What do the columns of a matrix show?|1|recall|1=The columns are confused with solutions of a system.
+A has rows (2, 1) and (1, 3). What is A(3, −1)?|1|calculate|2=The minus sign of the second coordinate is lost.
+When does T count as a linear map?|1|recall|1=T(0) is allowed to be any fixed value.
+What is the inverse of AB, if both inverses exist?|2|recall|1=The order of the factors is kept.
+A is 2 by 3 and B is 3 by 4. What is the shape of AB?|1|recall|1=The matching inner numbers are given as the shape.
+Is matrix multiplication commutative?|1|judge|1=The rule for numbers is carried over to matrices.
+The matrix with rows (1, 2) and (3, 4) turns the vector (1, 1) into ([[#3]], [[#7]]).|1|calculate|The columns are used where the rows belong.
+The matrix with rows (0, −1) and (1, 0) sends (1, 0) to ([[#0]], [[#1]]).|1|calculate|The rows are read as the images of the basis vectors.
+Calculate AB for A with the rows (1, 2), (3, 0) and B with the rows (4, 1), (−1, 2).|1|calculate|Entries in the same place are multiplied.|Each entry is a row of the first matrix times a column of the second.
+A linear map T of the plane has T(1, 0) = (2, 1) and T(1, 1) = (5, 3). Then T(3, 2) = ([[#12]], [[#7]]).|2|calculate|The images are written as rows.|The second column is T(0, 1) = T(1, 1) − T(1, 0).
+The inverse of the matrix with rows (3, 5) and (1, 2) has the first row ([[#2]], [[#-5]]) and the second row ([[#-1]], [[#3]]).|2|calculate|The entries are turned into reciprocals one by one.|Exchange the diagonal entries, change the other signs and divide by the determinant.
+The dashed shape is the image of the unit square under a matrix with the rows (a, 1) and (0, d). Set a and d so that the red shape covers it.|2|interpret|The rows are read as the edges of the image.
+S reflects the plane in the x axis and R turns it by 90° counterclockwise. RS sends (1, 2) to ([[#2]], [[#1]]), and SR sends it to ([[#-2]], [[#-1]]).|2|apply|The two maps are carried out in the wrong order.|The map that acts first stands on the right.
+What solves 2x + y = 5 together with x + 3y = 5?|1|calculate|3=The values of x and y are exchanged.
+A linear map from a five-dimensional space to a three-dimensional one has rank 3. What is the dimension of its kernel?|2|apply|1=The dimension of the image is given.
+Which row operation could change the solutions?|2|judge|Every multiple of a row is believed to be allowed, zero included.
+A system has rows (1, 2, 1) and (2, 4, 2) with right side (3, 7). How many solutions are there?|2|interpret|2=Proportional left sides are believed to give infinitely many solutions whatever stands on the right.
+What does a determinant of zero say about a square matrix?|1|recall|1=A determinant of zero is taken for a matrix of zeros.
+A map from a space of dimension 5 has rank 2. What is the dimension of its kernel?|1|calculate|1=The rank is given for the dimension of the kernel.
+You know one solution of Ax = b. How do you get all the others?|2|explain|1=Multiples of a solution are believed to be solutions even for b ≠ 0.
+The determinant of the matrix with rows (3, 1) and (2, 4) is [[#10]].|1|calculate|The two products are added.
+Solve a system by elimination. Put the steps in order.|1|apply|The unknown of the last row is not solved first.
+Mark every cell that must become zero when you bring this 3 by 3 matrix into row echelon form with a pivot in each row.|2|interpret|The entries above the pivots are also required to be zero.
+The system x + y + z = 6, x + 2y + 3z = 14, 2x + y − z = 1 has the solution x = [[#1]], y = [[#2]], z = [[#3]].|2|calculate|An error in one row is carried on because the result is not checked.|Subtract the first equation from the second and twice the first from the third.
+The determinant of the matrix with rows (2, 0, 1), (1, 3, 2) and (1, 1, 4) is [[#18]].|2|calculate|The signs of the expansion are not alternated.|Expand along the row that contains a zero.
+The system x + 2y = 3, 2x + ky = c has no unique solution if k = [[#4]]. For this k it has infinitely many solutions if c = [[#6]].|3|design|The value that gives infinitely many solutions is confused with the value that gives none.|Subtract twice the first equation from the second.
+The matrix with rows (1, 2, −1, 0), (2, 4, 1, 3) and (3, 6, 0, 3) has rank [[#2]], and its kernel has dimension [[#2]].|2|calculate|A row that depends on the others is counted.|Subtract multiples of the first row.
+In a complex inner product space, how is ⟨y,x⟩ related to ⟨x,y⟩?|2|recall|2=The rule for real spaces is used.
+What does an inner product of zero mean for two nonzero vectors?|1|recall|2=Orthogonal is confused with parallel.
+What does the Cauchy–Schwarz inequality limit?|1|recall|3=The inequality is confused with a statement about dimensions.
+What is the projection of (3, 4) onto the x axis?|1|calculate|2=The length of the vector is placed on the axis.
+What does a least squares fit make as small as possible?|1|recall|The largest residual or the slope is believed to be made small.
+What is the best constant fit to x² on [−1, 1] in the squared-error sense?|3|calculate|1=The middle of the range of values is given and not the average.
+The inner product of (2, −1, 3) and (1, 4, 1) is [[#1]].|1|calculate|The sign of the second product is lost.
+The length of (2, 3, 6) is [[#7]].|1|calculate|The coordinates are added.
+The orthogonal projection of (4, 3, 1) onto the line through (1, 2, 2) is ([[#1.3333~0.01]], [[#2.6667~0.01]], [[#2.6667~0.01]]).|2|calculate|The projection is divided by the length and not by its square.|Divide v · u by u · u.
+The least-squares line through (0, 1), (1, 3) and (2, 4) is y = [[#1.5]]x + [[#1.1667~0.01]].|3|calculate|The line is put through the first and the last point.|Solve the two normal equations for slope and intercept.
+Gram–Schmidt starts with u = (1, 1, 0) and w = (3, 1, 2). The second orthogonal vector, before it is scaled, is ([[#1]], [[#-1]], [[#2]]).|2|calculate|The first vector is subtracted without its coefficient.|Subtract from w its projection onto u.
+The angle between (1, 0, 1) and (0, 1, 1) is [[#60]]°.|2|calculate|The cosine is given in place of the angle, or the lengths are left out.|Divide the inner product by both lengths.
+Explain why the point of a line through the origin that is nearest to a point x is the one for which the connecting vector is orthogonal to the line.|2|explain|The shortest distance is stated without a reason for the right angle.
+What are the eigenvalues of the matrix with rows (2,1) and (1,2)?|1|calculate|1=The diagonal entries are read as the eigenvalues.
+What does Av = λv say for v ≠ 0?|1|recall|1=An eigenvector is believed to be turned.
+Which real matrix has no real eigenvector?|2|judge|1=A reflection is believed to move every direction.
+What is special about the eigenvalues of a real symmetric matrix?|1|recall|1=Real is confused with positive.
+How many independent eigenvectors has the matrix with rows (1, 1) and (0, 1)?|2|calculate|1=A matrix of size two is believed to have two independent eigenvectors in every case.
+Match each map of the plane with its real eigenvalues.|2|interpret|The eigenvalue 0 of a projection is left out.
+The matrix with rows (2, 1) and (1, 2) moves the blue arrow to the red one. Turn the blue arrow until the red one is as long as possible.|2|interpret|The direction with the smallest stretch, or an axis, is chosen.
+The matrix with rows (4, 1) and (2, 3) has the smaller eigenvalue [[#2]] and the larger one [[#5]]. An eigenvector for the larger one is (1, [[#1]]).|2|calculate|The eigenvalues are found from the determinant alone.|The eigenvalues add up to the trace and multiply to the determinant.
+A has the eigenvectors (1, 1) with eigenvalue 1 and (1, −1) with eigenvalue 1/2. For v = (1, 0), the vectors Aⁿv approach ([[#0.5]], [[#0.5]]).|3|calculate|The power is applied to each entry of the matrix.|Write (1, 0) as a sum of eigenvectors.
+Explain how a basis of eigenvectors makes it easy to calculate A¹⁰⁰, and name a matrix for which this method fails.|2|explain|Diagonal form is believed to be possible for every matrix.
+Each year 10% of the people in a city move to the country and 30% of the people in the country move to the city. In the long run the city holds a share of [[#0.75]] of all people.|2|calculate|The eigenvectors are used, but the share that stays is left out.|The long-run shares s satisfy Ms = s and add up to 1.
+When does (AB)² equal A²B² for sure?|2|judge|1=The rule for numbers is carried over to matrices.
+N has N² = 0. What is exp(tN)?|2|calculate|3=The first term I of the series is left out.
+D is the diagonal matrix with entries ln 2 and 0. Then exp(3D) has the diagonal entries [[#8]] and [[#1]], and its other entries are [[#0]].|2|calculate|The exponential is applied to the zero entries too, which gives ones there.|Put the powers of the diagonal matrix into the series.
+For J with rows (0, −1) and (1, 0), exp(tJ) is a rotation. At t = π/6 its upper left entry is about [[#0.866~0.003]] and its lower left entry is [[#0.5]].|3|calculate|The exponential is taken for each entry.|The matrix with rows (0, −1), (1, 0) has the square −I.
+What does the triangle inequality say?|1|recall|1=The two sides are believed to be equal for all vectors.
+What does a Hilbert space add to an inner-product space?|2|recall|1=A Hilbert space is believed to have finite dimension.
+In the 1-norm, the length of (3, −4) is [[#7]]. In the 2-norm it is [[#5]].|1|calculate|The signs are kept in the sum.
+In ℓ² the unit vectors eₙ converge weakly to zero. Why not in norm?|3|explain|Weak convergence is believed to force convergence of the lengths.
+For f(x) = x − x² on [0, 1] the maximum norm is [[#0.25]] and the integral of abs(f) is [[#0.1667~0.002]].|2|calculate|The largest value of the function is not looked for inside the interval.|One norm needs a maximum and the other an integral.
+Give a sequence of continuous functions on [0, 1] that is a Cauchy sequence for the norm of the integral of abs(f), but has no continuous limit in this norm. Say what this shows.|3|explain|A sequence whose terms approach each other is believed to have a limit in every space.
+How does a Hilbert basis differ from a Hamel basis?|3|explain|1=A Hilbert basis is believed to be a finite basis.
+Why does a square wave from −1 to +1, odd around zero, have no cosine terms?|2|explain|2=The missing terms are blamed on orthogonality.
+A square wave is −1 on (−π, 0) and +1 on (0, π). Its coefficient of sin 3x is about [[#0.4244~0.003]], and its coefficient of sin 2x is [[#0]].|3|calculate|The integral is taken over one half and not doubled, or π is lost.|The coefficient is (1/π) times the integral of f(x) sin(nx) over a full period.
+In an orthonormal basis a vector has the coordinates 1, 1/2, 1/4, 1/8 and so on, each half of the one before. The square of its length is [[#1.3333~0.005]].|2|calculate|The coefficients are added without being squared.|Use Pythagoras for the orthonormal basis.
+The matrix with rows (0, 3) and (0, 0) has only the eigenvalue 0, but its largest stretch of a unit vector is [[#3]].|2|calculate|The largest entry or eigenvalue is given as the norm.|Find the square root of the largest eigenvalue of AᵀA.
+The matrix with rows (3, 0) and (4, 5) has the singular values √45 and √[[#5]].|3|calculate|The eigenvalues of AᵀA are given without the square root.|The singular values multiply to the size of the determinant, and their squares add up to the sum of the squared entries.
+A matrix has the singular values 10, 4, 3 and 0. The best approximation of rank 1, measured by the root of the summed squares of all entries, has an error of [[#5]].|2|calculate|The approximation error is taken from the singular values that are kept.|Look at the singular values that are left out.
+Match each kind of matrix with the equation that defines it. A* is the conjugate transpose.|2|recall|The transpose, the adjoint and the inverse are taken for the same thing.
+The continuous functions on [0, 1] with the L¹ norm are not complete. What does this mean?|2|explain|1=Completeness is confused with finite norms.
+In a normed space, the closed unit ball is compact. What follows?|3|recall|1=Compactness of the ball is confused with completeness of the space.
+On [0, 1] let f(x) = x. Its largest value is 1, its L¹ norm is [[#0.5]] and its L² norm is [[#0.577~0.003]].|1|calculate|The root is left out of the L² norm.
+For fₙ(x) = xⁿ on [0, 1] the L¹ norm at n = 9 is [[#0.1]], while the maximum norm is [[#1]].|2|calculate|The norms are believed to shrink together.|Calculate both norms for a general n.
+Explain with an orthonormal sequence why the closed unit ball of ℓ² is not compact.|3|explain|A bounded sequence is believed to have a convergent subsequence in every space.
+A linear map between normed spaces is continuous at 0. What follows?|1|recall|3=A bounded operator is confused with a compact one.
+Why is d/dx not a bounded operator on L²(0, 1)?|2|explain|3=The reason is looked for in the functions with derivative 0.
+A bounded linear bijection T maps one Banach space onto another. What does the open mapping theorem add?|2|recall|1=A bijection is believed to preserve lengths.
+Match each theorem with what it gives.|2|recall|Uniform boundedness and the closed graph theorem are exchanged.
+On the space of null sequences with the maximum norm, the functional f(x) = Σ xₙ/3ⁿ, with n from 1, has the norm [[#0.5]].|2|calculate|The norm is taken from one sample function.|Which bounded sequence makes the sum as large as possible?
+The operator that multiplies functions in L²(0, 1) by m(x) = 3x − 1 has the norm [[#2]].|2|calculate|The size of the operator is found from its values on constants.|The largest value of abs(m) decides.
+M is a closed subspace of a Hilbert space and p the point of M nearest to x. What characterizes p?|2|explain|1=The nearest point itself is believed to be orthogonal to the subspace.
+Find the multiple of u = (2, 1) that lies nearest to x = (1, 3).|2|calculate|The point is chosen by eye to have the same length as x.
+Which space is the dual of L³ on [0, 1]?|2|recall|1=A space is believed to be its own dual for every p.
+On [−1, 1] the best approximation of x³ by a + bx in the L² norm has a = [[#0]] and b = [[#0.6]].|2|calculate|The two functions are treated as if they were not orthogonal.|1 and x are orthogonal on [−1, 1], so each coefficient can be found alone.
+On L²(0, 1) the functional that sends f to the integral of x f(x) has the norm [[#0.577~0.003]].|2|calculate|The integral of the square is given without the root.|By Riesz the norm of the functional is the norm of the function that represents it.
+Vectors xₙ of a Hilbert space converge weakly to x. Which extra condition gives convergence in norm?|3|recall|1=Bounded norms are believed to be enough.
+K is a compact operator on an infinite-dimensional Hilbert space. Which statement is true?|3|explain|1=A compact operator is believed to have only finitely many eigenvalues.
+Which operators on ℓ², the space of square-summable sequences, are compact?|2|judge|Every bounded diagonal operator is believed to be compact.
+On L²(0, 2π) the functions sin(nx) converge weakly to 0. The square of their norm is [[#1]]π for every n ≥ 1.|2|calculate|Weak convergence is believed to carry the norm to the limit.|Test against a fixed function, then calculate the norm.
+Put the steps of the proof that a compact self-adjoint operator T ≠ 0 has an orthonormal system of eigenvectors in order.|3|apply|The orthogonal complement is used before it is known that the operator keeps it.
+T multiplies functions on [0, 1] by a continuous real function m. What is the spectrum of T on L²?|2|explain|2=The spectrum is believed to contain eigenvalues only, and the operator to have one eigenvalue.
+An operator on ℓ² multiplies the n-th entry by 1/n. Mark every number in the list that belongs to its spectrum.|2|interpret|The limit 0 is left out, because it is no eigenvalue.
+H is 0 for x < 0 and 1 for x > 0. What is its derivative as a distribution?|2|recall|1=The derivative is taken point by point and the jump is ignored.
+Let f(x) = x for x < 1 and f(x) = x + 4 for x > 1. As a distribution its derivative is [[#1]] plus [[#4]] times the δ at the point 1.|2|calculate|The jump is ignored, and only the slopes are given.|Move the derivative to the test function, or add the jump of the function.
+For the distribution δ′ and the test function φ with φ(0) = 5 and φ′(0) = 2, the value of δ′ on φ is [[#-2]].|2|calculate|The minus sign of the definition is left out.|Move the derivative to the test function with a minus sign.
+On ℝ² the operator T(x, y) = (5y, 0) has the norm [[#5]] and the spectral radius [[#0]].|3|calculate|The largest eigenvalue is believed to be the norm for every operator.|What is the square of this operator?
+# tensor|Multilinear algebra|tensor-cut|Review the definitions and worked examples > structures#tensor-cut|Solve the corresponding transfer problem and check each assumption
+In plane stress the traction on the cut with normal e₁ is (3, 1) MPa and on the cut with normal e₂ it is (1, 2) MPa. What is the traction on the cut with unit normal (0.6, 0.8)?|2|calculate|1=The two tractions are added without the coordinates of the normal.
+Why is the Cauchy stress tensor symmetric in a body without distributed torques?|3|explain|3=The symmetry is blamed on the material.
+T is bilinear. What is T(2u, 3v)?|1|calculate|3=The factors are squared as in a quadratic function.
+Which function of two vectors u, v in the plane is bilinear?|1|judge|1=A constant term is allowed in a bilinear function.
+How many numbers fix a trilinear function of three vectors of a 4-dimensional space?|2|calculate|1=The dimension is multiplied by the number of slots.
+T is bilinear with T(e₁, e₁) = 2, T(e₁, e₂) = 1, T(e₂, e₁) = −1 and T(e₂, e₂) = 3. Then T(e₁ + 2e₂, 3e₁ − e₂) = [[#-7]].|2|calculate|Only the products of equal indices are used.|Expand both slots and use bilinearity.
+A stress tensor has the rows (3, 1) and (1, 2), in MPa. On the cut with the unit normal (0.6, 0.8) the stress perpendicular to the cut is [[#3.32~0.005]] MPa.|2|calculate|The whole traction is given and not its part along the normal.|Multiply the traction by the normal once more.
+Explain why the product f(x, y) = xy is bilinear but not linear as a function of the pair (x, y).|2|explain|A function that is linear in the pair is confused with one that is linear in each slot.
+A change of basis replaces each basis vector by ten times itself. What happens to the components of a fixed vector and of a fixed covector?|2|explain|1=The components are believed to grow with the basis for every kind of object.
+For a basis e₁, …, eₙ of V, what does the dual basis covector e² do to a vector?|1|recall|2=The covector is confused with a projection onto a vector.
+A new basis has the vectors b₁ = (2, 0) and b₂ = (1, 1). What are the coordinates of (3, 2) in this basis?|2|calculate|2=The coordinates are given in the wrong order.
+The columns of P are the new basis vectors. How does the matrix T of a bilinear form change?|2|recall|1=The rule for a linear map is used for a bilinear form.
+In every basis, someone assigns to V the array (1, 1). Why does this not define a vector?|3|explain|Any list of numbers is believed to be a vector.
+How do the components respond when the basis vectors are made longer?|2|apply|A velocity and a gradient are believed to respond in the same way.
+For the basis b₁ = (1, 1), b₂ = (0, 2) the dual covector β² has the components ([[#-0.5]], [[#0.5]]).|2|calculate|The dual basis is found by copying the basis vectors.|β¹ must give 1 on b₁ and 0 on b₂.
+T is the bilinear form with the matrix of rows (1, 0) and (0, 2). Fill in its matrix in the basis b₁ = (1, 1), b₂ = (1, −1).|3|calculate|The rule for linear maps is used in place of PᵀTP.|Work out T(bᵢ, bⱼ) for each pair of new basis vectors.
+A length of 5 is measured in a basis vector of length 2, and the component is [[#2.5]]. A price of 3 dollars per unit of length has the component [[#6]] on the same basis vector.|2|calculate|The new basis vectors are multiplied by the old components.|The vector itself stays the same.
+How many components does a tensor of type (1, 2) have in 5 dimensions?|1|calculate|1=The number of indices is multiplied by the dimension.
+Which natural type does a linear map from V to V have, with p counting upper and q lower indices?|2|recall|1=A linear map is confused with a bilinear form, because both are square arrays.
+What is the tensor product of ℤ/2 and ℤ/3 over the whole numbers?|3|calculate|1=Orders are multiplied as in a direct product.
+In a finite-dimensional space V, which descriptions define one tensor of type (0, 2), and which do not?|2|judge|Any array of numbers is believed to be a tensor.
+A tensor of type (3, 2) is contracted once. The result has type ([[#2]], [[#1]]).|1|calculate|The upper and the lower indices are multiplied.|Each contraction removes one upper and one lower index.
+The tensor product of a tensor of type (1, 2) and one of type (2, 0) has type ([[#3]], [[#2]]). In 3 dimensions it has [[#243]] components.|2|calculate|The two types are multiplied.|Upper indices are added to upper ones, and lower ones to lower ones.
+What is the dimension of V ⊗ W if dim V = 3 and dim W = 4?|1|recall|1=The dimensions are added, as in a direct sum.
+Which 2 × 2 array is the coefficient table of a single product a ⊗ b?|2|judge|2=A table without zeros or a symmetric one is believed to be a product.
+What does the universal property of V ⊗ W say?|3|recall|1=Every tensor is believed to be a simple product.
+Two qubits are in the state (e₀⊗e₀ + e₁⊗e₁)/√2. Why is the state called entangled?|2|explain|2=Every sum is believed to be entangled.
+The table with the rows (2, 6) and (5, k) belongs to a single product a ⊗ b if k = [[#15]].|2|design|The two rows are made equal instead of proportional.|A single product has proportional rows.
+The simple tensor (1, 2) ⊗ (3, −1) has a coefficient table with the rows ([[#3]], [[#-1]]) and ([[#6]], [[#-2]]).|2|calculate|The products of the entries are added.|Multiply each entry of the first vector by each entry of the second.
+A has the eigenvalues 2 and 3, and B has the eigenvalues 1 and 5. The trace of A ⊗ B is [[#30]] and its determinant is [[#900]].|3|calculate|The eigenvalues of the two maps are added.|Apply A ⊗ B to a product of two eigenvectors.
+With the Einstein summation convention, what kind of object is Aⁱⱼ Bʲᵢ?|2|interpret|3=The summed indices are counted as free indices.
+Which expression breaks the rules of the Einstein convention for general bases?|2|judge|1=An index that appears three times or twice above is accepted.
+A basis has the metric components g₁₁ = 4, g₁₂ = g₂₁ = 2 and g₂₂ = 2. What is the squared length of the vector with coordinates (1, 1)?|2|calculate|1=The entry off the diagonal is counted once.
+What is needed to raise an index with a symmetric form g?|2|recall|1=Positive lengths are believed to be necessary.
+Match each index expression with what it computes, using the summation convention.|2|interpret|The index that is summed is not recognized.
+A body has principal moments of inertia 1, 2 and 3. It rotates about the direction (1, 1, 0) in the principal axes. What is true of its angular momentum?|2|apply|1=The angular momentum is believed to lie along the axis for every body.
+The metric has the components g₁₁ = 4, g₁₂ = g₂₁ = 2 and g₂₂ = 2. Lowering the index of u = (1, −1) gives the components ([[#2]], [[#0]]).|2|calculate|The components of the vector are used unchanged as those of the covector.|Multiply the matrix of the metric by the vector.
+A has the rows (2, 5) and (1, −3). With the summation convention, Aⁱᵢ = [[#-1]] and AⁱⱼAʲᵢ = [[#23]].|1|calculate|Products of the same places are added over all entries.|Set the two indices equal and add.
+In polar coordinates the metric has the components 1 for r and r² for θ. At r = 3 a vector with the components (4, 1) has the length [[#5]].|2|calculate|The coordinates are squared and added as in a square grid.|Use g = r² for the angular direction.
+How many independent components has a symmetric tensor of order two in four dimensions?|1|calculate|1=All 16 components are counted as independent.
+Why is every alternating tensor of order 4 on a 3-dimensional space zero?|2|explain|The number of repeated indices is not considered.
+The elasticity tensor has 81 components in three dimensions. Symmetry of stress and of strain leaves [[#36]]. The existence of a stored energy, which allows the two pairs to be exchanged, leaves [[#21]].|3|calculate|The second symmetry is applied to 81 and not to 36.
+The matrix with rows (1, 6) and (2, 3) is the sum of a symmetric part with the entry [[#4]] off the diagonal and an alternating part with the upper right entry [[#2]].|1|calculate|The two entries are subtracted without halving.|Take half the sum and half the difference with the transposed matrix.
+A symmetric tensor of order three in three dimensions has [[#10]] independent components. An alternating one has [[#1]].|2|calculate|The formula for alternating tensors is used.|Count the ways to choose three indices from three values when repetition is allowed.
+In the plane, u = (3, 1) and v = (1, 2). What is the coefficient of e₁ ∧ e₂ in v ∧ u?|1|calculate|1=The order of the two factors is not taken into account.
+Vectors v₁, …, vₖ satisfy v₁ ∧ ⋯ ∧ vₖ = 0. What follows?|2|interpret|1=The product is believed to vanish only if a factor is zero.
+What is the dimension of the whole exterior algebra of a 5-dimensional space?|2|calculate|1=The dimension is squared.
+On the top exterior power of an n-dimensional space V, how does a linear map A: V → V act?|2|recall|1=The trace is confused with the determinant.
+Vectors u and v have u · u = 5, v · v = 10 and u · v = 2. What is the area of the parallelogram they span?|2|calculate|2=The square root is left out.
+For u = (1, 2, 0) and v = (0, 1, 3), the coefficient of e₁ ∧ e₃ in u ∧ v is [[#3]] and that of e₂ ∧ e₃ is [[#6]].|2|calculate|The cross terms are added and not subtracted.
+Solve x(2, 1) + y(1, 3) = (5, 5) by taking wedge products. x = [[#2]] and y = [[#1]].|2|calculate|The wedge product is not divided by that of the two basis vectors.
+The arrow u = (3, 1) is fixed. Move v so that u ∧ v = −4 e₁ ∧ e₂.|2|design|The sign of the area is ignored.
+A is a 3 by 3 matrix with determinant 5. Then det(2A) = [[#40]] and det(A⁻¹Aᵀ) = [[#1]].|2|calculate|The determinant is multiplied by the scaling factor once.|Every column is multiplied by the factor.
+The wedge product e₃ ∧ e₁ ∧ e₂ equals [[#1]] times e₁ ∧ e₂ ∧ e₃, and e₃ ∧ e₂ ∧ e₁ equals [[#-1]] times it.|2|calculate|The sign is found from the number of positions that change.|Count the swaps that bring the order back.
+Which relation turns the tensor algebra of V into the exterior algebra?|2|recall|1=The relation of the symmetric algebra is chosen.
+How does a spinor of a spin-½ particle change when the system is rotated by 360°?|2|recall|1=A full turn is believed to bring back every state.
+In a Clifford algebra with v² = g(v, v) the orthonormal vectors e₁ and e₂ satisfy e₁e₂ + e₂e₁ = [[#0]], and (3e₁ + 4e₂)² = [[#25]].|3|calculate|The products of different basis vectors are believed to commute.|Expand the square and use uv + vu = 2g(u, v).
+V has dimension 2. The part of order 5 has dimension [[#32]] in the tensor algebra, [[#6]] in the symmetric algebra and [[#0]] in the exterior algebra.|2|calculate|The dimensions of all orders are added.|Count the products of n factors from two letters.
+A constant vector field in the plane is written in polar coordinates, and its components vary from point to point. What does the covariant derivative do?|3|explain|1=The derivatives of the components alone are taken for the derivative of the field.
+The components of a tensor are all zero at a point in one coordinate system. What are they in another system at the same point?|2|explain|3=Curved coordinates are believed to create components from nothing.
+With x = r cos θ and y = r sin θ, what is dx ∧ dy?|2|calculate|1=The factor r is left out.
+The 1-form (−y dx + x dy)/(x² + y²) on the plane without the origin is closed. Why is it not exact?|3|explain|2=A closed form is believed to be exact in every region.
+Which of these differential forms on the plane are closed?|2|judge|A form that looks like a rotation is believed to be closed.
+Why does it matter that both sides of Einstein’s field equations are tensors?|2|explain|1=Tensor equations are believed to be linear.
+In general relativity, match each tensor with its role.|2|recall|The Ricci tensor and the Riemann tensor are exchanged.
+For ω = xy dx + x² dy the exterior derivative is dω = [[=x]] dx ∧ dy.|2|calculate|The minus sign from changing the order of dx and dy is lost.|Only the derivative in x of the second part and the derivative in y of the first part remain.
+The integral of the 1-form y dx along the path (t², t) for t from 0 to 3 is [[#18]].|2|calculate|The integral of the function is taken without the change of the variable.|Insert x = t², y = t and dx = 2t dt.
+An array of size 200 × 200 × 200 is written as a sum of 4 terms a ⊗ b ⊗ c. How many numbers are stored, counting all vector entries?|1|calculate|1=The full array is counted.
+A is 10 by 1,000, B is 1,000 by 10 and C is 10 by 1,000. Computing (AB)C takes [[#200]] thousand multiplications of numbers, and A(BC) takes [[#20]] million.|2|calculate|The two orders are believed to cost the same because the result is the same.|One product of a p by q and a q by r matrix needs pqr multiplications.
+An array program uses the rule `bij,bjk->bik` on arrays of the shapes (32, 5, 7) and (32, 7, 4). The result has [[#640]] entries.|2|interpret|The summed index is kept in the result.|Letters that are missing on the right are summed.
+The 2 by 2 by 2 array with T₁₁₁ = 1, T₂₂₂ = 1 and zeros elsewhere is reshaped to a matrix with 2 rows and 4 columns. This matrix has rank [[#2]].|2|calculate|The entries of the array are counted as its rank.|Reshape the array to a matrix and count its independent rows.
+# groups|Groups and symmetries|groups-axioms|Review the definitions and worked examples > structures#groups-axioms|Solve the corresponding transfer problem and check each assumption
+Which of these is a group under the given operation?|1|judge|1=Associativity, or the lack of it under subtraction and of inverses, is not checked.
+In a group, what is the inverse of ab?|1|recall|1=The order is not reversed.
+Which of these sets with an operation are groups?|2|judge|Zero divisors modulo 6 are overlooked.
+How many subgroups does the cyclic group ℤ/12ℤ have?|2|calculate|1=Every element is believed to give its own subgroup.
+What is the order of the element 10 in the additive group ℤ/12ℤ?|1|calculate|1=The element is given for its order.
+What is the largest order of an element of the symmetric group S₇?|2|calculate|1=Only single cycles are considered.|Split 7 into cycle lengths with a large common multiple.
+Which permutation is even?|1|recall|1=The parity of the length is taken for the parity of the permutation.
+The permutation (1 2 3 4)(5 6 7 8 9 10) of ten objects has order [[#12]]. It is an [[even]] permutation.|2|calculate|The cycle lengths are multiplied, which gives 24.
+Six objects are moved as the arrows show. Which object lies in a cycle of length 2?|1|interpret|A fixed object is chosen.
+Carry out (1 2 3) first and then (3 4). In cycle notation the product is (1 2 4 3), so 2 goes to [[#4]] and 3 goes to [[#1]].|2|calculate|The permutations are applied in the other order, which sends 2 to 3.
+Give the order of each element of the multiplicative group modulo 7.|2|calculate|The additive order, 7 for every element, is given.
+Prove that a group in which every element is its own inverse is commutative.|2|explain|(ab)² = a²b² is used, which already assumes commutativity.
+A finite group has a subgroup of order 9 and a subgroup of order 10. What is the smallest possible order of the group?|1|calculate|1=The orders are added.
+Which statement about a finite group G can fail?|2|recall|1=Lagrange’s theorem is doubted, and its converse is believed.
+A group of order 84 has a subgroup of order 12. This subgroup has [[#7]] left cosets, and each of them has [[#12]] elements.|1|calculate|The number of cosets and their size change places.
+The table shows the group ℤ/6ℤ with addition, and H = {0, 3}. In which marked set do you find a coset of H?|1|interpret|A set with the right size but the wrong difference is chosen.
+How many homomorphisms are there from ℤ/6ℤ to ℤ/4ℤ, as additive groups?|2|calculate|2=Every element of ℤ/4ℤ is allowed as the image of 1.|The image of 1 must have an order that divides 6.
+A homomorphism from a group with 24 elements has a kernel with 4 elements. How many elements does its image have?|1|calculate|1=The kernel is subtracted.
+Match each homomorphism with its kernel.|1|recall|The kernel is confused with the image.
+What is required for the rule (aH)(bH) = abH to be well-defined on the left cosets of a subgroup H of G?|2|recall|1=Commutativity of H is confused with normality.
+Which subgroup of S₃ is not normal?|2|apply|1=The subgroup of rotations has index 2 and is normal.
+Put the steps in order to show that the kernel N of a homomorphism f: G → K is normal.|2|explain|f(g) and f(n) are exchanged, as if K were commutative.
+The quotient of ℤ/12ℤ by the subgroup generated by 8 has [[#4]] elements.|2|calculate|The subgroup is believed to have 12/8 elements or to be {0, 8}.
+f: ℤ/8ℤ → ℤ/12ℤ is a homomorphism with f(1) = 3. Its image has [[#4]] elements and its kernel has [[#2]].|2|calculate|The map is believed to be injective because f(1) is not 0.
+Prove Lagrange’s theorem: the order of a subgroup H of a finite group G divides the order of G.|2|explain|The equal size of the cosets is assumed without a reason.
+A group of order 60 acts on a set, and the stabilizer of a point x has 5 elements. How large is the orbit of x?|1|calculate|1=The order of the stabilizer is subtracted.
+How many different necklaces of 3 beads can be made with 2 colors, if necklaces that differ by a rotation count as the same?|2|calculate|1=All colorings are counted.
+The rotation group of a regular tetrahedron acts on its 4 corners. Each corner can reach every other, and [[#3]] rotations fix a given corner. So the group has [[#12]] elements.|2|calculate|The number of corners is added to the size of the stabilizer.
+Beads on a ring can have two colors, and rings that differ by a turn count as the same. Set the number of beads so that there are exactly 6 different rings.|3|design|The number 2ⁿ/n is used without the fixed colorings.
+The faces of a cube are colored with 2 colors. The 24 rotations leave 64, 8, 16, 4 and 8 colorings fixed for the classes of size 1, 6, 3, 8 and 6 in the order identity, quarter turns, half turns about faces, turns about corners, half turns about edges. The number of different cubes is [[#10]].|2|calculate|The fixed colorings are added without the sizes of the classes.
+The symmetric group S₄ acts on itself by conjugation. The class of the transposition (1 2) has [[#6]] elements, so exactly [[#4]] permutations commute with (1 2).|2|calculate|Only the identity and the transposition itself are believed to commute with it.
+How many Sylow 5-subgroups can a group of order 20 have?|2|apply|2=The number 6 is allowed although it does not divide 4.
+Which orders force a group to have exactly one Sylow 3-subgroup, by the counting conditions alone?|2|apply|Only one of the two counting conditions is used.
+How many abelian groups of order 16 are there, up to isomorphism?|2|calculate|1=The partition 2 + 2 or 2 + 1 + 1 of the exponent is missed.
+Which group is isomorphic to ℤ/36ℤ?|2|apply|1=The orders of the factors are multiplied without checking for common divisors.
+Which of these groups is not solvable?|1|recall|1=S₄ is believed to be too large to be solvable.
+Which groups are simple?|2|recall|ℤ/9ℤ is called simple because it is a power of a prime.
+There are [[#6]] abelian groups of order 72 = 2³ × 3², up to isomorphism. In ℤ/2ℤ × ℤ/36ℤ the largest order of an element is [[#36]].|2|calculate|The partitions of 3 and 2 are added.
+Put this series of subgroups of S₄ in order, from the smallest to the largest, so that each is normal in the next with an abelian quotient.|2|apply|A₄ is placed before the group with four elements that it contains.
+# rings|Rings and modules|rings-rings|Review the definitions and worked examples > structures#rings-rings|Solve the corresponding transfer problem and check each assumption
+Which of these rings is an integral domain but not a field?|1|recall|1=ℤ/7ℤ is a field, although it is finite.
+How many units does the ring ℤ/20ℤ have?|1|calculate|2=All nonzero elements are believed to be units.
+Which number generates the ideal (12, 18, 30) of ℤ?|1|calculate|1=The least common multiple is taken.
+In a commutative ring R, what does (a) ⊆ (b) say about a and b?|1|explain|1=The smaller ideal is believed to belong to the divisor.
+In ℤ, the ideal (8, 20) equals ([[#4]]) and the intersection (8) ∩ (20) equals ([[#40]]).|1|calculate|Sum and intersection change places.
+In ℤ/12ℤ, say what each element is. Write unit, zero divisor or zero.|1|apply|A number that does not divide 12 is believed to be a unit.
+Which subsets of ℤ[x] are ideals?|2|judge|A subset closed under addition is taken for an ideal.
+The quotient of a commutative ring R by an ideal I is an integral domain. What does this say about I?|1|recall|1=Prime and maximal are exchanged.
+Which ideal of ℤ[x] is prime and not maximal?|2|apply|1=(2, x) is prime but also maximal.
+To which ring is ℝ[x]/(x² − 1) isomorphic?|2|calculate|1=The polynomial is taken for x² + 1.
+How many elements does the field 𝔽₃[x]/(x² + 1) have?|1|calculate|1=3 × 2 is computed in place of 3².
+Sort these quotients of ℚ[x].|2|apply|A quotient is called a field although the polynomial factors.
+The ring of polynomials over the field with 5 elements is divided by x² + c. Choose c so that the quotient is a field.|2|calculate|A c is chosen for which −c is a square modulo 5.
+In the field 𝔽₂[x]/(x² + x + 1) let a be the class of x. Then a² = a + [[#1]] and a³ = [[#1]].|2|calculate|a² is replaced by −1, as for x² + 1.
+The Chinese remainder theorem gives ℤ/60ℤ ≅ ℤ/3ℤ × ℤ/4ℤ × ℤ/5ℤ. The element (1, 0, 0) corresponds to the number [[#40]] between 0 and 59.|2|calculate|The product 20 is given without checking its remainder modulo 3.
+Which polynomial is irreducible over ℚ by Eisenstein’s criterion with the prime 5?|2|apply|1=The condition that 25 must not divide the constant term is forgotten.
+A polynomial of degree 4 over a field K has no root in K. What follows?|2|explain|1=The test by roots works only up to degree 3.
+In ℤ[√−5], 6 = 2 × 3 = (1 + √−5)(1 − √−5). What does this show?|2|interpret|1=Prime and irreducible are exchanged.
+Which implication between classes of integral domains is false?|2|recall|1=The true chain from Euclidean to principal to factorial is not remembered in this order.
+Which polynomials are irreducible over ℚ?|2|apply|x⁴ + 4 is called irreducible because it has no real root.
+Put the steps in order to prove that an irreducible element p of a principal ideal domain is prime.|3|explain|The equation 1 = px + ay is used before (p, a) is known to be the whole ring.
+Over ℚ, x⁴ + 4 = (x² + 2x + [[#2]])(x² − 2x + [[#2]]).|2|calculate|The constants 1 and 4 are chosen, and then the x² terms do not cancel.
+Dividing x³ + 2x + 1 by x − 2 leaves the remainder [[#13]]. The greatest common divisor of x³ − 1 and x² − 1 with leading coefficient 1 is x − [[#1]].|1|calculate|The value at −2 is computed.
+What is the tensor product ℤ/4ℤ ⊗ ℤ/6ℤ over ℤ?|2|calculate|1=The orders are multiplied.
+A vector space V over K with a linear map T becomes a K[x]-module when x acts as T. What are its submodules?|2|explain|1=The action of x is ignored.
+The abelian group with generators u, v and relations 3u = 0, 9v = 0 is divided further by the relation u = 3v. Which group results?|3|calculate|2=The new relation is not used to remove a generator.|Replace u by 3v in the other relations.
+Which ring is not Noetherian?|1|recall|1=Several variables are believed to be too many.
+How many maximal ideals does the ring of all fractions a/b with b not divisible by 7 have?|2|apply|2=Every prime is believed to survive the localization.
+An abelian group has generators u, v and relations 4u + 2v = 0 and 2u + 6v = 0. It has [[#20]] elements and is isomorphic to ℤ/[[#2]]ℤ × ℤ/[[#10]]ℤ, where the first order divides the second.|2|calculate|The invariant factors are not brought into the form in which one divides the other.
+Match each module over ℤ with its description.|2|recall|ℚ is believed to be free because it has no torsion.
+Which of these are units in ℤ[1/6], the ring of fractions whose denominators are powers of 6?|2|apply|10 is counted because it is even.
+An abelian group has two generators, and the rows of a matrix are its relations. For which matrix is the group cyclic with 12 elements?|3|interpret|Only the determinant 12 is checked, and not the common divisor of the entries.
+The matrix with rows (2, 4) and (6, 8) has the Smith normal form with diagonal entries [[#2]] and [[#4]].|2|calculate|The diagonal entries 2 and 8 of the matrix are given.
+Show that every ascending chain of ideals in a principal ideal domain stops. Put the steps in order.|2|explain|The generator is chosen for each ideal and not for the union.
+Explain why ℚ is not a free module over ℤ.|3|explain|A module without torsion is believed to be free.
+# fieldalgebras|Algebras over fields|fieldalgebras-products|Review the definitions and worked examples > structures#fieldalgebras-products|Solve the corresponding transfer problem and check each assumption
+Why does the real dot product alone fail to turn a three-dimensional space into an algebra?|1|explain|2=The number of inputs is discussed, although the output is the problem.
+What must a bilinear product give when its first input is zero?|1|recall|1=Zero is treated like a unit.
+Which pair of matrix products shows why two-by-two multiplication can depend on order?|1|calculate|1=The identity matrix commutes with everything, so this pair shows nothing.
+Which familiar operation on real three-dimensional vectors is internal and bilinear but fails associativity?|1|recall|1=The dot product is not internal.
+How is the product of two basis symbols in a group algebra chosen?|1|recall|1=Different basis vectors are believed to multiply to zero.
+What does the incidence product on a finite chain resemble?|2|recall|1=The product is believed to work entry by entry.
+Two sets of structure coefficients differ. Why could the algebras still be isomorphic?|2|explain|2=The dimension alone is believed to decide.
+Why can associativity be checked on basis triples?|2|explain|1=Commutativity is confused with associativity.
+In the dual numbers, (2 + 3ε)(4 + 5ε) has constant coordinate [[#8]] and ε coordinate [[#22]].|1|calculate|The term 15ε² is added although ε² = 0.
+A general bilinear product on a space of dimension four has [[#64]] structure coefficients before extra constraints.|1|calculate|The exponent 2 is used in place of 3.
+A complex unital algebra has generator a with a² = 3 + 2a. For b = a − 1, b² equals [[#4]].|2|calculate|The square is not completed, and 2a is left in the answer.
+What distinguishes the dual numbers over ℂ from ℂ × ℂ?|2|interpret|1=Both algebras have a unit.
+The quaternions have i² = j² = k² = −1 and ij = k, ji = −k. Complete the products.|2|calculate|The products are believed to commute, so kj becomes i.
+In the dual numbers with ε² = 0, the inverse of 2 + 3ε is [[#0.5]] + [[#-0.75]]ε.|2|calculate|The two coordinates are inverted one by one, which gives 1/3 for ε.
+For a polynomial f, the dual numbers give f(a + ε) = f(a) + f′(a)ε. So (3 + ε)³ = [[#27]] + [[#27]]ε.|2|calculate|The powers ε² and ε³ are kept.
+Every unital complex algebra of dimension 2 is ℂ[a]/(p) for a quadratic p. Which algebra does each p give?|2|apply|a² + 4 is believed to give a field, as it would over the real numbers.
+Which condition makes multiplication of cosets independent of the representatives in a general associative algebra?|2|explain|2=A subalgebra is taken for an ideal.
+The evaluation homomorphism at 2 sends which polynomials to zero?|1|calculate|2=Evaluation at 0 is described.
+Why does the scalar map land in the center of a unital associative algebra?|2|explain|1=The whole algebra is believed to be commutative.
+Which statement describes conjugation of complex numbers?|2|interpret|1=Linearity over ℝ is confused with linearity over ℂ.
+Which object can carry a zero product and still have dimension seven?|2|apply|1=A field has a unit, so its product cannot be zero.
+Match each property to its name.|1|recall|A subalgebra is confused with an ideal.
+An algebra over ℂ has basis elements u and v with uv = v and vu = −v. Why can no change of basis turn its product into coordinatewise multiplication?|3|explain|2=The complex numbers are believed to hide a missing commutativity.
+Which subspaces are two-sided ideals of the algebra of real upper triangular 2 × 2 matrices?|3|judge|A subspace closed under its own products is taken for an ideal.
+Prove that the real 2 × 2 matrices have no two-sided ideals other than 0 and the whole algebra.|3|explain|Only products from one side are used, although one-sided ideals do exist.
+Why is ℂ a finite extension of ℝ despite containing infinitely many values?|1|explain|2=The number of elements is confused with the degree.
+A relation of degree six vanishes at α. What can you conclude without testing irreducibility?|2|explain|1=An upper bound is taken for the exact degree.
+An extension has degree 11. What can be said about a proper intermediate field distinct from both ends?|2|apply|1=The degree is believed to count the intermediate fields.
+Which radical already belongs to ℚ(√2)?|1|calculate|3=√6 = √2 × √3 is believed to lie in the field because it contains √2.
+Which substitution fixes every complex rational function of T² but changes T?|2|apply|1=The shift is believed to leave T² unchanged.
+What makes left and right degrees a separate issue for division rings?|3|explain|1=Addition is blamed, although it always commutes.
+After extending scalars from ℝ to ℂ on a real space of dimension six, what is the new complex dimension?|1|calculate|1=The dimension is doubled, as in the other direction.
+The degree of ℚ(√2) over ℚ is [[#2]].|1|recall|The number of elements is looked for.
+For K inside L inside M, if [M:K] = 30 and [L:K] = 5, then [M:L] = [[#6]].|1|calculate|The degrees are subtracted.
+Show that the tower products are independent.|2|explain|Independence over K is used before the terms are grouped.
+The field with 125 elements has degree [[#3]] over the field with five elements.|1|calculate|125/5 = 25 is given.
+The extension ℂ(T) over ℂ(T²) has degree [[#2]], while ℂ(T) over ℂ has transcendence degree [[#1]].|2|recall|The two kinds of degree are exchanged.
+A three-dimensional complex space viewed only over ℝ has dimension [[#6]].|1|calculate|The dimension is halved.
+Which proposed base field is missing from the field with 4096 elements?|2|apply|Every smaller power of 2 is believed to give a subfield.
+The field ℚ(√2, √3) has the degree 4. The element √2 + √3 has the minimal polynomial x⁴ − [[#10]]x² + [[#1]].|2|calculate|The squares are added, which leads to x² − 5.|Square the sum, isolate √6 and square again.
+α has degree 3 over K and β has degree 4 over K. Then K(α, β) has the degree [[#12]] over K.|2|calculate|The degrees are added.
+Let α be the real root of x³ = 2. In the basis 1, α, α² the product (1 + α)(1 + α²) is [[#3]] + [[#1]]α + [[#1]]α².|2|calculate|α³ is kept as a new direction.
+Why does a commutator appear in a second-order comparison of near-identity matrices?|2|explain|1=The first-order terms are believed to differ.
+Which axiom must be checked separately from skew symmetry in characteristic two?|3|recall|2=Lie algebras are believed to be associative.
+Which identity makes the adjoint action a derivation of the bracket?|2|recall|3=A rule for commuting numbers is named.
+How can two elements generate the three-dimensional Heisenberg Lie algebra?|2|explain|1=Generating is confused with spanning.
+Why can the Heisenberg quotient by its center fail to split?|3|explain|1=Every vector space has a basis, so this cannot be the obstacle.
+Which term survives to first order when two tiny changes x + εD(x) and y + εD(y) are multiplied?|2|calculate|1=The second-order term is chosen.
+With [X,Y] = Y, the coefficient of Y in [2X + 3Y, 4X + 5Y] is [[#-2]].|2|calculate|The two products are added and not subtracted.
+Locate the faulty step in the proposed proof.|3|judge|The bracket of the lifts is believed to vanish because the classes commute.
+What does the tensor map σ do in the cyclic Jacobi sum?|3|recall|2=The cyclic shift is confused with a swap.
+Why does the quotient of consecutive lower central subgroups use additive notation?|2|explain|2=An abelian group is taken for a vector space.
+Which grading rule is compatible with an ordinary graded Lie algebra?|2|recall|2=Degrees are multiplied like the elements.
+With [A, B] = AB − BA, the bracket of the matrix units E₁₂ and E₂₁ is the diagonal matrix with the entries [[#1]] and [[#-1]].|1|calculate|Only one of the two products is computed.
+In the Heisenberg algebra [X, Y] = Z, and Z commutes with everything. Then [X + 2Y, 3X + Y + Z] = [[#-5]]Z.|2|calculate|The sign of [Y, X] is not reversed, which gives 7.
+The operators x (multiplication by x) and D (derivative) satisfy [D, x] = [[#1]] and [D, x²] = [[=2x]].|2|calculate|D and x are believed to commute like numbers.
+Show that the center of a Lie algebra is an ideal. Put the steps in order.|1|explain|It is only checked that the center is closed under its own brackets.
+Which condition does a real velocity at the identity of O(n) satisfy?|2|apply|1=The condition for the group is taken for that of the algebra.
+Why does any nonzero ideal in the real cross product algebra contain the whole space?|2|explain|1=The brackets of a single vector with others are not used.
+Which pair has identical local Lie algebras but different global topology?|2|apply|3=Surfaces that look alike are named, although the sphere is no group.
+What is the kernel of the adjoint representation?|1|recall|1=The derived algebra is confused with the center.
+What does the Poincaré–Birkhoff–Witt theorem add to an argument that ordered words span?|3|recall|1=The operators are believed to commute after ordering.
+Match the matrix group to its tangent condition.|2|recall|The conditions for O and U are exchanged.
+If Hv = 5v and Ev is nonzero in an sl(2) action, the weight of Ev is [[#7]].|2|calculate|The weight is lowered by 2 or raised by 1.
+Choose the incorrect bracket in the sl(2) table.|2|judge|A bracket with the right sign is doubted because of the order of its inputs.
+The Lie algebra sl(2) acts on the polynomials of degree six in x and y, where x has weight 1 and y has weight −1. Choose the exponent of y for weight −2.|2|calculate|The weight is taken to be the exponent itself.
+The Lie algebra of SO(4) consists of the skew-symmetric real 4 × 4 matrices and has dimension [[#6]]. That of SL(3) over ℝ has dimension [[#8]].|2|calculate|The diagonal entries are counted for the skew-symmetric matrices.
+With e₁, e₂, e₃ as a right-handed basis, (e₁ × e₁) × e₂ = 0, while e₁ × (e₁ × e₂) = [[#-1]]e₂. So the cross product is not associative.|1|calculate|e₁ × e₃ is given the sign +.
+The irreducible representation of sl(2) with highest weight 4 has dimension [[#5]]. Its tensor product with the one of highest weight 1 has the parts with highest weights 5 and [[#3]].|3|calculate|The dimension is believed to equal the highest weight.
+The two-dimensional Lie algebra with [X, Y] = Y is solvable. Why is it not nilpotent?|2|explain|1=The bracket is believed to be zero because the algebra is solvable.
+Which test establishes semisimplicity in finite dimension and characteristic zero?|2|recall|1=One nonzero value is taken for nondegeneracy.
+If root vectors with roots α and β have nonzero bracket and α + β is nonzero, what is its root?|1|calculate|3=The sign from the second root is reversed.
+What can distinguish compact and split real forms with isomorphic complexifications?|3|recall|1=An invariant that both forms share is named.
+Select the nilpotent Lie algebras among these real examples.|2|apply|Every solvable algebra is believed to be nilpotent.
+For the element H of sl(2), ad H has the eigenvalues 0, 2 and −2. The value B(H,H) of the Killing form is [[#8]].|2|calculate|The eigenvalues are added and not their squares.
+Match the classical families to their matrix models.|2|recall|B and D are exchanged.
+For the upper triangular 3 × 3 matrices, a Lie algebra of dimension 6, the derived algebra has dimension [[#3]] and the second derived algebra has dimension [[#1]].|2|calculate|The dimensions are believed to fall by one each time.
+The Lie algebra sl(3) has rank 2 and [[#6]] roots, so its dimension is [[#8]].|2|calculate|Only the positive roots are counted.
+Sort these complex Lie algebras.|2|apply|gl(2) is believed to be semisimple because it contains sl(2).
+# galois|Galois theory|galois-extensions|Review the definitions and worked examples > structures#galois-extensions|Solve the corresponding transfer problem and check each assumption
+What is the degree of ℚ(∛5, √3) over ℚ?|1|calculate|1=The degrees are added.
+What is the minimal polynomial of √2 + 1 over ℚ?|2|calculate|1=The shift by 1 is ignored.
+Which number cannot be constructed with compass and straightedge from a segment of length 1?|2|apply|1=Nested square roots are believed to be impossible.
+What is the degree over ℚ of the splitting field of x³ − 2?|2|calculate|1=The complex roots are forgotten.
+The field ℚ(√2, √3, √5) has degree [[#8]] over ℚ, and the field ℚ(√2, √3, √6) has degree [[#4]].|2|calculate|√6 is counted as a new direction next to √2 and √3.
+The minimal polynomial of √(1 + √3) over ℚ is x⁴ − [[#2]]x² − [[#2]].|2|calculate|The equation is squared only once.
+The splitting field of x⁴ − 2 over ℚ has the degree [[#8]], and that of x⁴ − 1 has the degree [[#2]].|2|calculate|The degree of the polynomial is taken for the degree of the field.
+Prove that the cube cannot be doubled with compass and straightedge.|2|explain|The lack of a known construction is taken for a proof.
+Why must an automorphism of L that fixes K send a root of a polynomial f with coefficients in K to a root of f?|1|explain|1=Continuity is believed to be needed.
+An irreducible cubic polynomial over ℚ has discriminant 49. What is its Galois group?|2|apply|1=The generic group is named without a look at the square 49.
+How many automorphisms does the field ℚ(∛2) have?|2|apply|1=Each of the three roots is believed to be available in the field.
+Match each polynomial with its Galois group over ℚ.|2|apply|The group is read from the degree alone.
+An irreducible polynomial of degree 5 over ℚ has exactly three real roots. What is its Galois group?|3|apply|1=The transposition that swaps the two complex roots is not noticed.
+Set the constant term q so that x³ − 3x + q is irreducible over ℚ and has a cyclic Galois group of order 3.|3|design|Only the discriminant is checked, not the irreducibility.
+The polynomial x³ + px + q has the discriminant −4p³ − 27q². For x³ − 7x + 7 it is [[#49]], so the Galois group has [[#3]] elements.|2|calculate|The sign of p³ is lost, which gives a negative number.
+Let σ and τ be the automorphisms of ℚ(√2, √3) with σ(√2) = −√2, σ(√3) = √3, τ(√2) = √2 and τ(√3) = −√3. Which sign does each number get? Write + or -.|1|calculate|√6 is believed to be fixed because it is a new root.
+L/K is a finite Galois extension with group G, and H is a subgroup of G. What is the degree of the fixed field of H over K?|2|recall|1=The order is taken in place of the index.
+When is the fixed field of a subgroup H of Gal(L/K) itself a Galois extension of K?|2|recall|1=Commutativity is confused with normality.
+How many quadratic extensions of ℚ lie in a Galois extension of ℚ with group S₃?|2|apply|1=The three subgroups of order 2 are counted.
+Order these subfields of the splitting field of x⁴ − 2 by their degree over ℚ, smallest first.|1|calculate|ℚ(√2) is placed above ℚ(⁴√2).
+The diagram shows the subgroups of S₃, with larger groups higher. Choose the subgroup whose fixed field has degree 2 over the ground field.|2|interpret|A subgroup of order 2 is chosen for the degree 2.
+For an infinite Galois extension L/K, which subgroups of Gal(L/K) correspond to the fields between K and L?|3|recall|1=The finite theorem is carried over without a change.
+Which statements about Gal(L/𝔽ₚ) are true, if L is an algebraic closure of 𝔽ₚ?|3|judge|The powers of the Frobenius map are believed to be the whole group.
+A Galois extension has the group ℤ/12ℤ. It has [[#6]] intermediate fields, counting both ends, and exactly one of them has degree [[#4]] over the ground field with a Galois group of 3 elements above it.|2|apply|The two trivial cases are not counted.
+Which number of elements is impossible for a finite field?|1|recall|2=27 = 3³ is not recognized as a power of a prime.
+What is the Galois group of the field with 64 elements over the field with 2 elements?|2|recall|1=The multiplicative group is taken for the Galois group.
+What is the Galois group of ℚ(ζ) over ℚ when ζ is a primitive 12th root of unity?|2|calculate|1=The group of units modulo 12 is believed to be cyclic.
+Which regular polygon can be constructed with compass and straightedge?|2|apply|1=The prime 3 is used twice.
+The field with 2¹² elements has [[#6]] subfields, counting itself. The smallest has [[#2]] elements.|2|calculate|Every exponent up to 12 is counted.
+There are [[#6]] irreducible polynomials of degree 5 over the field with 2 elements.|3|calculate|The two elements of the smaller field are not subtracted.
+Which regular polygons can be constructed with compass and straightedge?|2|apply|18 = 2 × 9 is accepted because 3 is a Fermat prime.
+In the field with 8 elements, a³ = a + 1. Then a⁶ = a² + [[#1]], and a⁷ = [[#1]].|2|calculate|The mixed term 2a is kept, although 2 = 0.
+A primitive 15th root of unity has the degree [[#8]] over ℚ. The regular polygon with 15 corners can be constructed because this is a power of [[#2]].|1|calculate|The degree is taken to be 14.
+What does it mean for the Galois group when a polynomial over ℚ can be solved by radicals?|1|recall|1=Solvable is narrowed to abelian.
+Which equations can be solved by radicals over ℚ?|3|apply|Every equation of degree 5 or more is believed to be unsolvable.
+Show that a general equation of degree 5 cannot be solved by radicals. Put the steps in order.|2|explain|The absence of a known formula is taken for the proof.
+For x⁵ − 4x + 2, the derivative 5x⁴ − 4 has two real zeros, and the polynomial has [[#3]] real roots. One pair of complex roots is swapped by conjugation. With an element of order 5 this makes the Galois group S₅, with [[#120]] elements.|3|calculate|Only the sign changes between positive numbers are counted.
+# commutative|Commutative algebra|commutative-functions|Review the definitions and worked examples > structures#commutative-functions|Solve the corresponding transfer problem and check each assumption
+Which ideal of ℂ[x, y] consists of the polynomials that vanish at the point (2, −1)?|1|apply|1=The signs of the coordinates are kept.
+For which kind of ideal is the inverse image under a ring homomorphism always of the same kind?|2|recall|1=The inverse image of a maximal ideal is believed to be maximal, as for finite type algebras.
+What do the maximal ideals of ℂ[x, y, z] correspond to?|1|recall|3=Polynomials without real zeros still have complex zeros.
+Put the steps in order for the trick of Rabinowitsch. The polynomial f vanishes on all common zeros of the ideal I.|2|explain|1/f is put in before 1 has been written as a combination.
+A whole number n is a function on the primes, with the value n modulo p at p. The number 60 has the value 0 at the primes 2, 3 and [[#5]].|1|apply|A number is believed to have the same value at each prime.
+The ring ℤ/60 has [[#3]] prime ideals.|1|calculate|All 12 ideals of ℤ/60 are counted.
+In ℝ[x] the ideal (x² + 1) is maximal although x² + 1 has no real zero. The quotient is a field of degree [[#2]] over ℝ.|1|calculate|The quotient is believed to be ℝ.
+The polynomial x + y vanishes at the only common zero of x² and y². The smallest power of x + y in the ideal (x², y²) of ℂ[x, y] has the exponent [[#3]].|2|calculate|The exponent 2 of the generators is given.
+What does Hilbert’s basis theorem say?|1|recall|3=The property noetherian is believed to pass to subrings.
+How does a Gröbner basis show that a system of polynomial equations has no solution over ℂ?|2|interpret|3=An empty basis belongs to the zero ideal, which every point satisfies.
+An ideal of k[x, y] has a Gröbner basis with the leading terms x³, xy and y². The quotient of k[x, y] by the ideal has the dimension [[#4]].|2|calculate|The monomial 1 is forgotten.
+For f = x² − y and g = xy − 1 with x before y in lexicographic order, the S-polynomial y·f − x·g equals x − y^[[#2]].|2|calculate|The two polynomials are subtracted without being multiplied first.
+A system of equations has the Gröbner basis x − y², y³ − 1. Over ℂ it has [[#3]] solutions, and [[#1]] of them is real.|1|interpret|The degrees 2 and 3 are multiplied.
+Explain how to decide with a Gröbner basis whether a polynomial f belongs to the ideal I = (g₁, …, gₙ).|2|explain|Division by the given generators is believed to decide the question.
+Prove by computer that a statement about a drawing follows from its conditions. Put the steps in order.|3|design|The claim itself is added as an equation, which would only test whether it can be true.
+Which elements are invertible in the localization of ℤ at the prime ideal (3)?|2|apply|1=The localization at a prime is confused with the field of fractions.
+M is a finitely generated module over a local ring A with maximal ideal 𝔪, and M/𝔪M has dimension 2 over A/𝔪. How many generators does M need?|1|apply|3=Nakayama’s lemma, which decides this, is not used.
+What is ℤ/6 ⊗ ℤ/35 over ℤ?|2|calculate|1=The tensor product is confused with the product of the two groups.
+Which properties of a ring A pass to every localization of A that is not 0?|2|judge|Every localization is believed to be local.
+Over ℤ, the group ℤ/12 ⊗ ℤ/18 has [[#6]] elements, and ℤ/12 ⊗ ℚ has [[#1]].|2|calculate|The least common multiple 36 is given.
+Is the element invertible in the localization of ℂ[x] at the prime ideal (x − 1)?|1|apply|Only constants are believed to be invertible.
+In the localization of ℤ at (5), consider the module M = ℤ/25 ⊕ ℤ/5 ⊕ ℤ/3. After localizing it needs [[#2]] generators.|2|calculate|The part ℤ/3 is counted as well.
+Over which ring is 1/x not integral, for a variable x over a field k?|2|apply|2=1/x is an element of k(x), so it is integral over it.
+Points of the hyperbola xy = 1 are sent to t = x + cy. Set c so that some value of t is not reached, even by complex points.|2|calculate|c = 1 is chosen, although then every t is reached over ℂ.
+What is the Krull dimension of the ring ℤ[x, y]?|1|calculate|1=The ring ℤ is counted as if it had dimension 0.
+What is the Krull dimension of each ring?|2|calculate|ℤ is treated like a field.
+The local ring of a curve at a point has 𝔪/𝔪² of dimension 2. What is true of the point?|2|interpret|1=The dimension of the ring itself, which is 1, is not compared.
+The ring ℂ[t², t³] is not integrally closed. The element t of its field of fractions is a root of the polynomial X² − t^[[#2]].|2|apply|t is believed not to be a fraction of elements of the ring.
+The curve y² = x³ + x² at the origin has 𝔪/𝔪² of dimension [[#2]], and at the point (−1, 0) of dimension [[#1]].|2|calculate|The dimension of a curve, 1, is given at both points.
+In the ring of formal power series ℚ[[x]] the polynomial 1 − 2x is invertible. Its inverse begins 1 + [[#2]]x + [[#4]]x² + ….|1|calculate|The powers of 2 are left out.
+Which polynomials are squares in the ring of formal power series ℂ[[x]]?|3|judge|Only squares of polynomials are accepted.
+# numberfields|Algebraic number theory|numberfields-integers|Review the definitions and worked examples > structures#numberfields-integers|Solve the corresponding transfer problem and check each assumption
+Which of these numbers is an algebraic integer?|1|apply|2=The rule for d ≡ 1 modulo 4 is used for 7 as well.
+The number (1 + √13)/2 is a root of x² − x − [[#3]].|1|calculate|The product is computed as (1 + 13)/4.
+Give the discriminant of the quadratic field ℚ(√d).|2|calculate|The remainder of a negative number is computed wrongly, so −23 is multiplied by 4.
+Show that 1/2 is not an algebraic integer.|2|explain|It is only observed that 2x − 1 has the root 1/2, without excluding other polynomials.
+What is unique in the ring of integers of every number field?|1|recall|1=Unique factorization of elements is believed to hold in every field.
+What happens to the prime 13 in the ring ℤ[i]?|1|apply|1=13 is confused with a prime that leaves remainder 3 modulo 4.
+A prime p has the prime ideals 𝔭₁ and 𝔭₂ above it, with e = 2, f = 1 and e = 1, f = 3. What is the degree of the field?|2|calculate|3=The numbers e and f are added over the two ideals in a wrong way.
+How do these primes behave in ℚ(√−5)?|2|apply|3 is believed to stay prime, because no element has norm 3.
+Choose a prime p from the list by its position so that p stays prime in ℤ[i].|1|apply|A prime with remainder 1 modulo 4 is chosen.
+In a Galois extension of ℚ of degree 6 with group S₃, which share of the primes splits completely?|2|recall|1=The share of the elements of order 3 is given.
+In ℤ[√−5] the ideal 𝔭 = (2, 1 + √−5) has the norm [[#2]], and 𝔭² = ([[#2]]).|2|calculate|The norm is taken to be the product of the norms of the two generators.
+Modulo 7, x² + 5 ≡ (x − 3)(x − [[#4]]). So 7 splits in ℚ(√−5) into the ideals (7, √−5 − 3) and (7, √−5 − 4).|2|calculate|The factorization is looked for over ℤ, where x² + 5 has no factors.
+In ℚ(ζ), with a primitive 5th root of unity ζ, the Frobenius element at 2 sends ζ to ζ². Its order is [[#4]], so 2 stays prime. The Frobenius element at 19 has order [[#2]], so 19 splits into [[#2]] prime ideals.|3|calculate|The order of the Frobenius element is taken for the number of prime ideals.
+A prime p does not divide the discriminant of the splitting field of x³ − 2. The polynomial factors modulo p as shown. What is the order of the Frobenius element?|2|interpret|The number of factors is taken for the order.
+What does a class number of 1 say about the ring of integers of a number field?|1|recall|1=The number of prime ideals is counted.
+What is the rank of the unit group of the ring ℤ[√2]?|2|recall|1=The units ±1 of ℤ are believed to be all.
+The number 3 + 2√2 has the norm [[#1]], so it is a unit of ℤ[√2]. It is the square of 1 + [[#1]] × √2.|1|calculate|The norm is computed with a plus sign, which gives 17.
+Put the steps in order to show that the class number of a number field is finite.|2|explain|Finitely many ideals are claimed before a bound for the norm is available.
+Which numbers does the analytic class number formula connect with a zeta function near s = 1?|2|recall|1=The formula is confused with a count of primes.
+In ℚ(√−5) every ideal class contains an ideal of norm at most 2.9. The ideal of norm 2 has no single generator, and its square is (2). So the class number is [[#2]].|2|apply|The failure of unique factorization is believed not to tell the size of the class group.
+By Dirichlet’s theorem the rank of the unit group is r + s − 1, with r real embeddings and s pairs of complex ones. For ℚ(∛2) the rank is [[#1]], and for ℚ(√2, √3) it is [[#3]].|2|calculate|The complex embeddings are counted one by one and not in pairs.
+The smallest unit above 1 in ℤ[√3] is 2 + √3. Its square is [[#7]] + [[#4]]√3, which is again a unit.|1|calculate|The two parts are squared one by one.
+What is the 5-adic absolute value of 75?|1|calculate|1=The power of 5 is not turned over.
+Which sequence of components, one for ℝ and one for each prime p, is an adele of ℚ?|3|apply|1=Denominators are allowed at infinitely many places.
+What does the product formula say about a nonzero rational number?|2|recall|1=The statement for a unit at every place is given.
+The 3-adic absolute value of 18 is 1/[[#9]], and that of 5/27 is [[#27]].|1|calculate|A denominator 27 is believed to make the number small.
+A square root of −1 in the 5-adic numbers begins with 2, since 2² = 4 ≡ −1 (mod 5). The next approximation 2 + 5a with (2 + 5a)² ≡ −1 (mod 25) has a = [[#1]].|2|calculate|The approximation 2 is believed to be right modulo 25 as well.
+Which of these are ideles of ℚ, given by one component at each place?|3|judge|Every adele without zeros is believed to be an idele.
+The rational number −45/7 has the real absolute value 45/7, the 3-adic one 1/[[#9]], the 5-adic one 1/[[#5]] and the 7-adic one [[#7]]. The product of all of them is [[#1]].|1|calculate|The sign or the prime 7 is given a small absolute value.
+# harmonic|Representations and Fourier analysis|reptheory-matrices|Review the definitions and worked examples > structures#reptheory-matrices|Solve the corresponding transfer problem and check each assumption
+How many homomorphisms are there from the group ℤ/15 to the circle group?|1|recall|1=Only the trivial character and one more are counted.
+What is the sum of all values of a character of a finite abelian group that is not trivial?|1|recall|2=The result for the trivial character is given.
+On the group ℤ/12, the character k ↦ e^(2πi·5k/12) has the order [[#12]]. The character k ↦ e^(2πi·8k/12) has the order [[#3]].|2|calculate|The order is given as 12 for every character.
+A clock has 12 hours, and a character turns the hand by k twelfths of a turn for each hour. Choose k so that the character takes exactly 4 different values.|2|design|k = 4 is chosen, although it gives 3 different values.
+A character of ℤ/4 sends 1 to i. Give its values. Write i, -i, 1 or -1.|1|calculate|The value at 0 is believed to be 0.
+Prove that the values of a nontrivial character χ of a finite abelian group G add up to 0.|2|explain|An example on a cyclic group is taken for the general proof.
+What does the Fourier transform do to a convolution of two functions on a finite abelian group?|1|recall|1=Addition is taken for multiplication, as with logarithms.
+Which statements about the Fourier transform on a finite abelian group G are true?|2|judge|The transform is believed to exist only for cyclic groups.
+On ℤ/3, f has the values 1, 2, 0 at 0, 1, 2, and g has the values 3, 0, 1. The convolution (f ∗ g)(0) = f(0)g(0) + f(1)g(2) + f(2)g(1) = [[#5]], and (f ∗ g)(1) = [[#6]].|2|calculate|The values are multiplied place by place.
+The function f on ℤ/4 has the values 1, 0, 1, 0. Its transform at k, the sum of f(n)e^(−2πi kn/4), is [[#2]] at k = 0, [[#0]] at k = 1 and [[#2]] at k = 2.|2|calculate|The arrows are added by their lengths, which gives 2 everywhere.
+On a group with n elements, the plain computation of a convolution takes about n² multiplications. For n = 1,024 the fast Fourier transform needs about n log₂ n = [[#10240]] steps for one transform.|1|calculate|The logarithm is taken to base 10 or multiplied by n².
+A continuous function on the circle has the Fourier coefficients cₙ. What is the sum of all ∣cₙ∣² equal to?|2|recall|3=The mean of f is only the coefficient c₀.
+Which function on the real line is its own Fourier transform, with the convention e^(−2πixy)?|1|recall|1=The transform of e^(−∣x∣) is a multiple of a rational function.
+What does the Poisson summation formula say for a rapidly decreasing smooth function f on ℝ?|1|recall|1=The sum is confused with the integral.
+Put the steps in order to prove Poisson’s summation formula for a rapidly decreasing smooth function f on ℝ.|2|explain|x = 0 is set before the coefficients are known.
+f(x) = 3 + 2cos(2πx) has the Fourier coefficients c₀ = [[#3]] and c₁ = c₋₁ = [[#1]]. The mean of ∣f∣² is [[#11]].|2|calculate|The coefficient 2 of the cosine is taken for c₁, which gives 17.
+A function f on ℝ has the transform g, with the convention e^(−2πixy). Match each change of f with the change of g.|2|recall|f(ax) is believed to have the transform g(ay).
+Poisson’s formula for a wide Gaussian says that the sum of e^(−πn²/100) over all whole n equals 10 times the sum of e^(−100πk²). So the first sum is, to many decimal places, [[#10]].|2|calculate|The factor √100 is left out.
+To which group is the group of characters of the circle isomorphic?|1|recall|1=The circle is believed to be its own dual.
+What characterizes the Haar measure of a locally compact group up to a positive factor?|2|recall|3=Every homeomorphism is believed to preserve the measure.
+A closed subgroup of a locally compact abelian group is compact. What is its Pontryagin dual?|2|recall|1=Compactness is believed to pass to the dual.
+Match each group with its Pontryagin dual.|2|recall|The integers and the circle are each matched with themselves.
+What is the Fourier transform of the function on ℚₚ that is 1 on ℤₚ and 0 elsewhere?|2|recall|1=The transform of a point mass is given.
+On the positive real numbers with multiplication, the measure dx/x does not change under scaling. The interval from 1 to 10 has the same measure as the interval from 5 to [[#50]].|1|calculate|The interval is shifted by addition, which gives 14.
+With total measure 1 for ℤ₅, the set of all 5-adic integers divisible by 25 has the measure 1/[[#25]].|1|calculate|The measure 1/5 is given, for the numbers divisible by 5.
+The functional equation of ζ can be derived by Poisson summation on the adeles. Put the ideas in order.|3|recall|The integral over the ideles is formed before the summation formula is available.
+A random walk on a finite abelian group converges to the uniform distribution. What decides the speed in the long run?|2|explain|2=The value at the trivial character is always 1 and decides nothing.
+A walk on ℤ/6 goes one step left or right with chance ½ each. The transform of one step at the character k is cos(2πk/6). At k = 1 it is [[#0.5]], and at k = 3 it is [[#-1]].|2|calculate|The absolute value is taken, so the special role of k = 3 is missed.
+A walk on ℤ/6 goes left or right with chance ½ each and never settles. Which changes make it converge to the uniform distribution?|3|design|An uneven choice of direction is believed to break the alternation.
+A walk on ℤ/3 moves to each of the two other points with chance ½. The transform of one step at a nontrivial character is [[#-0.5]]. So the distance from the uniform distribution falls by the factor [[#0.5]] in each step.|2|calculate|The value is computed as the sum of the lengths, which gives 1.
+What is a representation of a group G on a complex vector space V?|1|recall|1=The group elements are confused with basis vectors.
+When is a nonzero representation irreducible?|1|recall|3=Irreducible representations are confused with simple groups.
+Over which field does the averaging proof of complete reducibility fail for a group of order 6?|2|apply|1=Only division by 6 in characteristic 0 is thought to be safe, so any field but ℂ is suspected.
+A representation of ℤ/4 on ℂ² sends the generator to the matrix with rows (0, −1) and (1, 0). The generator has the eigenvalues i and [[=-i]], and its square is [[#-1]] times the identity.|1|calculate|The rotation is believed to have no eigenvalues, although the field is ℂ.
+S₃ permutes the coordinates of ℂ³. The vectors with all coordinates equal form an invariant subspace of dimension [[#1]], and the vectors with coordinate sum 0 form one of dimension [[#2]].|1|apply|Each coordinate axis is believed to be invariant.
+A group ℤ acts on ℂ² by sending n to the matrix with rows (1, n) and (0, 1). Show that this representation is not a sum of two smaller ones, and say which step of the averaging proof fails.|3|explain|Every representation of every group over ℂ is believed to split.
+Two irreducible complex representations of a finite group are not isomorphic. What are the equivariant linear maps between them?|2|recall|1=The case of two isomorphic representations is remembered.
+What are the irreducible complex representations of a finite abelian group like?|1|recall|1=The dimension is confused with the number of representations.
+Put the steps in order to show that an equivariant map T of an irreducible complex representation V to itself is a multiple of the identity.|2|explain|The kernel of T, and not of T − λ, is considered.
+Let U and W be irreducible complex representations that are not isomorphic. The space of equivariant maps from U ⊕ U ⊕ W to U ⊕ W has the dimension [[#3]].|2|calculate|The number of all pairs of pieces, 6, is counted.
+A permutation matrix represents a permutation of 9 objects that leaves 4 of them in place. What is its trace?|1|calculate|1=The objects that move are counted.
+The character χ of a complex representation satisfies ⟨χ, χ⟩ = 3. What follows?|2|interpret|3=The norm for one piece taken three times would be 9.
+The group S₃ has classes of sizes 1, 3 and 2. A character takes the values 4, 0 and 1 on the identity, the reflections and the rotations. It contains the trivial representation [[#1]] time and has the norm ⟨χ, χ⟩ = [[#3]].|2|calculate|The sizes of the classes are left out of the sum.
+Match each construction with the character it gives, for characters χ and ψ of a finite group.|2|recall|The tensor product and the direct sum are exchanged.
+A rotation of three-dimensional space acts on vectors with the trace 1 + 2 cos θ. Set the angle so that the trace is 0.|2|calculate|The angle with cos θ = 1/2 is chosen, with the wrong sign.
+The irreducible character χ of S₃ of dimension 2 has the values 2, 0 and −1 on the identity, the reflections and the rotations. The character of its tensor square has the values [[#4]], [[#0]] and [[#1]].|1|calculate|The values are doubled and not squared.
+S₃ has classes of sizes 1, 3 and 2. The character of its action on three points has the values 3, 1 and 0. It contains the character with the values 1, −1 and 1 exactly [[#0]] times and the one with the values 2, 0 and −1 exactly [[#1]] time.|2|calculate|The three reflections are counted once.
+Which of these are characters of a complex representation of ℤ/2, given by the values at 0 and at 1?|2|judge|Any two whole numbers are believed to give a character.
+A group of order 20 has four irreducible complex representations of dimension 1 and one more. What is its dimension?|1|calculate|2=The dimensions, and not their squares, are added up.
+How many irreducible complex representations does the symmetric group S₄ have?|2|recall|3=The number of partitions is confused with 4 + 3 + 2 + 1.
+Which number cannot be the dimension of an irreducible complex representation of a group of order 60?|2|apply|The divisors of 60 are not used.
+Which statements hold for every finite group G and its irreducible complex representations?|2|recall|The squares are left out in the sum of dimensions.
+A group has 8 elements and is not abelian. It has [[#4]] irreducible complex representations of dimension 1 and [[#1]] of dimension 2.|3|calculate|The solution a = 8 and b = 0 is given, which belongs to abelian groups.
+Complete the character table of the alternating group A₄ in the row of dimension 3. The classes have the sizes 1, 3, 4 and 4.|2|calculate|The number of fixed points itself is written down.|Start from the number of fixed points of the action on four points.
+Which facts can be read from the character table of a finite group?|3|judge|The table is believed to determine the group.
+A subgroup H of a finite group G has index 6. What is the dimension of the representation induced from a representation of H of dimension 3?|1|calculate|1=The index and the dimension are added.
+The trivial representation of a subgroup of order 2 is induced to S₃. The result has dimension [[#3]] and contains the trivial representation of S₃ [[#1]] time.|2|calculate|The dimension is taken to be the order of the subgroup.
+Three equal masses are joined in a triangle by equal springs and move in the plane. The motions form a representation of dimension [[#6]]. Without the shifts and the rotation of the whole triangle, [[#3]] dimensions of vibration remain. By symmetry they have at most [[#2]] different pitches.|3|apply|Every independent vibration is believed to have its own pitch.
+Is the representation always a sum of irreducible ones?|2|judge|Only the field ℂ is believed to allow a splitting.
+# liegroups|Lie groups|liegroups-groups|Review the definitions and worked examples > structures#liegroups-groups|Solve the corresponding transfer problem and check each assumption
+Which of these matrix groups is compact?|1|judge|1=A determinant of 1 is believed to bound the entries.
+What is the dimension of SU(3) as a real manifold?|1|calculate|1=The condition on the determinant is not counted.
+What is exp(X) for the matrix X with rows (0, 5) and (0, 0)?|2|calculate|1=The exponential is applied to each entry.
+What is the determinant of exp(X) for a square matrix X with trace 0?|2|apply|1=The trace is taken for the determinant.
+A line of irrational slope winds around the torus ℝ²/ℤ². Why is it no closed subgroup?|2|explain|1=A subgroup that is not closed is believed to be no subgroup.
+Enter the dimensions of these groups as real manifolds.|2|calculate|A determinant of 1 is believed to lower the dimension of O(n) as well.|How many entries of an antisymmetric matrix can be chosen freely?
+Let X have the rows (0, −1) and (1, 0). The first column of exp(tX) consists of [[=cos(t)]] above [[=sin(t)]].|2|calculate|The entries of tX are exponentiated one by one.|Calculate X² first.
+Which subsets are closed subgroups of GL(2, ℝ)?|2|judge|A finite subgroup is believed to be no Lie group.
+Which bracket has the Lie algebra of the rotation group SO(3), if it is identified with ℝ³?|1|recall|3=The bracket of a commutative group is chosen.
+What does a Lie algebra homomorphism need so that it always comes from a homomorphism of connected Lie groups G → H?|3|recall|3=The condition is placed on the wrong group.
+Match each Lie group with the matrices in its Lie algebra.|2|apply|The conjugation in the condition for U(n) is left out.
+Let e have the rows (0, 1), (0, 0), let f have the rows (0, 0), (1, 0), and let h have the rows (1, 0), (0, −1). Write each bracket as a multiple.|2|calculate|Only the product XY is calculated, which gives 1 in the first row.
+Let X be the 3 × 3 matrix with a single 1 in row 1, column 2, and Y the one with a single 1 in row 2, column 3. The entry in row 1, column 3 is [[#1]] for exp(X) exp(Y) and [[#0.5]] for exp(X + Y).|3|calculate|exp(X) exp(Y) is believed to equal exp(X + Y) for all matrices.|X² and Y² are zero.
+Show that every matrix in the Lie algebra of O(n) is antisymmetric.|2|explain|The product rule is not used, and only one of the two terms appears.
+What is the fundamental group of SO(3)?|1|recall|2=A rotation by any number of turns is believed to give a new loop.
+In SU(2), the path from 1 with angle θ about a fixed axis has the diagonal entries exp(±iθ/2). Set the smallest θ above 0 at which the path is back at 1 in SU(2).|2|interpret|A full turn of space is believed to bring the element of SU(2) back.
+How does the tensor product of the irreducible representations of SU(2) of dimensions 3 and 2 decompose?|2|calculate|2=The dimensions add up to 6, but their weights do not fit.
+The table lists the weights of four representations of SU(2). Which one is irreducible?|2|interpret|Any symmetric list of weights is believed to be irreducible.
+The tensor product of two copies of the 3-dimensional irreducible representation of SU(2) splits into irreducible pieces. From the largest to the smallest their dimensions are [[#5]], [[#3]] and [[#1]].|2|calculate|The dimensions are added, which gives 6 in place of 9.|Write down all sums of two weights.
+Which irreducible representations of SU(2) also give a representation of SO(3)?|2|apply|All representations of SU(2) are believed to come from rotations.
+A representation of SU(2) has the weights 3, 1, 1, −1, −1, −3. It is a sum of irreducible pieces of dimensions [[#4]] and [[#2]].|2|calculate|Each weight is taken for a piece of its own.
+What is the dimension of a maximal torus in U(4)?|1|calculate|1=The answer for SU(4) is given.
+Sort these Lie groups by compactness.|2|judge|Every unitary group is believed to be compact, with any signature.
+What is the stabilizer of the point i in the action of SL(2, ℝ) on the upper half-plane?|2|calculate|2=The stabilizer of the point ∞ is given.
+The sphere S⁴ is the quotient SO(5)/SO(4). The dimensions of the two groups are [[#10]] and [[#6]].|1|calculate|n(n + 1)/2 is used, the formula for symmetric matrices.
+The table shows Lie groups that act transitively and the stabilizer of a point. Which row has a wrong quotient?|2|judge|The dimension of the surrounding real space ℝ⁶ is taken for that of the sphere.
+The planes through the origin of ℝ⁵ form the space O(5)/(O(2) × O(3)). Its dimension is [[#6]].|2|calculate|The dimension of a single plane is given.|Subtract the dimension of the stabilizer.
+The Weyl group of U(4) permutes the diagonal entries of the maximal torus. It has [[#24]] elements.|2|calculate|The number of diagonal entries is taken for the number of permutations.
+A compact Lie group G acts linearly on a real vector space of finite dimension. Explain why some inner product on the space is kept by G.|3|explain|The average is taken over a finite group only.
+Which groups have a Haar measure of finite total volume?|1|recall|1=Commutative groups are believed to be small.
+What does the group U(p, q) preserve?|1|recall|1=The signature is taken for a product of the numbers p and q.
+What is the unipotent radical of the group of invertible upper triangular 3 × 3 matrices?|2|recall|1=The torus is taken for the unipotent radical.
+The matrices with rows (y, x) and (0, 1), with y > 0, form a group. A left Haar measure has the form f(y) dx dy with f(1) = 1. Here f(y) = [[=1/y^2]].|3|calculate|The right Haar measure dx dy/y is given.|What does left multiplication do to dx dy?
+The matrix with rows (1, 0) and (1, 1) acts on the upper half-plane. It sends i to x + iy with x = [[#0.5]] and y = [[#0.5]]. These numbers give the upper triangular factor of its Iwasawa decomposition.|2|calculate|The entry 1 below the diagonal is taken for a shift by 1.
+The quotient of U(2, 3) by its maximal compact subgroup U(2) × U(3) has real dimension [[#12]].|2|calculate|The complex dimension 6 is given.
+# categories|Categories and homological algebra|categories-categories|Review the definitions and worked examples > structures#categories-categories|Solve the corresponding transfer problem and check each assumption
+In the category whose objects are the positive integers and whose arrows are divisibilities, which arrows are isomorphisms?|1|apply|3=An arrow is confused with an isomorphism.
+What must a functor preserve?|1|recall|3=Injective maps are believed to be part of the definition.
+What is the coproduct of two commutative rings in the category of commutative rings?|2|recall|1=The coproduct is confused with the product.
+In the category of divisibility, 12 and 18 have a product P. Choose P.|2|apply|The number 216 or the least common multiple is chosen.
+Which of these are categories, with the usual composition?|2|judge|Only the composition is tested, and not the identities.
+Is there a functor from groups to abelian groups that sends each group to this and each homomorphism to its restriction or induced map?|3|judge|Every natural-looking construction is believed to be a functor.
+In the category of positive integers with an arrow from a to b if a divides b, find the product and the coproduct.|1|apply|The product of the category is confused with the product of the numbers.
+What does the Yoneda lemma identify with the elements of F(A), for a contravariant functor F to sets?|2|recall|1=The direction of the natural transformations is reversed.
+Which kind of functor preserves all limits?|2|recall|1=Left and right adjoints are exchanged.
+Match each functor with its left adjoint.|2|recall|The free and the forgetful functor are exchanged.
+Let F be the functor that sends a group G to the set of its elements g with g³ = 1. It is represented by the cyclic group with [[#3]] elements. The natural maps from F to itself number [[#3]].|3|apply|Only the identity is believed to be natural.
+Homomorphisms from the free group on 3 letters to the group ℤ/4 correspond to maps from a set with 3 elements to the set ℤ/4. So their number is [[#64]].|1|calculate|The numbers 3 and 4 are multiplied or exchanged in the power.
+In the exact sequence 0 → A → B → C → 0 of finite groups, A has 4 elements and B has 20. How many elements has C?|1|calculate|1=The orders are subtracted.
+Which condition defines a complex of modules with maps d?|1|recall|1=d∘d = 1 would make d invertible.
+Which end of a short exact sequence does each functor keep exact?|2|recall|Tensoring is believed to be exact at the start.
+In the exact sequence 0 → V₁ → V₂ → V₃ → V₄ → 0 of vector spaces the dimensions are 2, 5, d and 1. So d = [[#4]].|1|calculate|The dimensions are added without alternating signs.
+A complex ℤ → ℤ² → ℤ has the first map n ↦ (2n, −2n) and the second map (a, b) ↦ a + b. The homology in the middle has [[#2]] elements, and at the end on the right it has [[#1]].|2|calculate|The kernel and the image are believed to agree because d∘d = 0.
+Explain why a sequence of modules with d∘d = 0 need not be exact, and what its homology measures.|2|explain|A complex and an exact sequence are taken to be the same.
+Which of these modules over ℤ is projective?|2|recall|2=ℚ is flat, and this is confused with projective.
+What is Tor₁(ℤ/6, ℤ/10) over ℤ?|2|calculate|2=The two groups are believed to have no torsion in common.
+How many classes of extensions of ℤ/3 by ℤ/3 are there among abelian groups?|2|calculate|3=The order of the middle group is given.
+Over ℤ, Ext¹(ℤ/9, ℤ/6) has [[#3]] elements, and Ext¹(ℤ/9, ℤ) has [[#9]] elements.|2|calculate|The two arguments of Ext are treated as symmetric.
+Compute Tor₁(ℤ/6, B) over ℤ. Put the steps in order.|2|recall|The module ℤ/6 is kept in the complex, which would then have no homology at the end.
+Give the number of elements of each group over ℤ.|2|calculate|Hom(ℤ/12, ℤ) is believed to have 12 elements.
+Adding two digits a and b from 0 to 9 gives a carry c(a, b) of 0 or 1. The carry satisfies c(a, b) + c(a + b, e) = c(b, e) + c(a, b + e), with sums taken modulo 10. For a = 7, b = 5 and e = 8, both sides equal [[#2]].|2|calculate|The digit 12 is used in place of 2 for the second carry.
+What does Hilbert’s Theorem 90 say for a finite Galois extension L of K with group G?|2|recall|1=The second cohomology group is the Brauer group, which can be large.
+The group ℤ/4 acts trivially on ℤ/6. Then H¹ has [[#2]] elements and H² has [[#2]] elements.|2|calculate|H¹ is taken to be the whole group of maps from ℤ/4 to ℤ/6.
+The group ℤ/2 acts on ℤ by n ↦ −n. Then H⁰ = 0, and H¹ has [[#2]] elements.|3|calculate|The action is treated as trivial, which gives H¹ = 0.
+By Hilbert’s Theorem 90, every element of ℚ(i) with norm 1 has the form w/w̄. For w = 2 + i this is ([[#3]] + [[#4]]i)/5.|2|calculate|The square of 2 + i is computed as 4 − 1 without the mixed term.
+A mirror group of order 6 is built from the rotations ℤ/3 and the quotient ℤ/2, which acts by a sign. Since 2 and 3 are coprime, H²(ℤ/2, ℤ/3) has [[#1]] element, so the extension with this action is unique. It is the group S₃, with [[#3]] elements of order 2.|3|apply|H² = 0 is taken to mean that there is no extension.

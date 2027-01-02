@@ -136,6 +136,41 @@ for(const [old,now,parts] of [['compose','music'],['interactive','contribute',['
  if(pref('recent-page')===old)pref('recent-page',now)
  if(list('recents').includes(old))pref('recents',JSON.stringify([...new Set(list('recents').map(id=>id===old?now:id))]))
 }
+// A consolidated lesson has different section IDs. Carry bookmarks and seen sections,
+ // while leaving the original completion record intact as historical evidence.
+const mergedLessons=__MERGED_LESSONS__;
+for(const [old,merge] of Object.entries(mergedLessons)){
+ const target=merge.target;
+ const list=k=>{try{const value=JSON.parse(pref(k));return Array.isArray(value)?value:[]}catch{return []}};
+ if(pref(old)==='yes'){pref(target,'yes');pref(old,'no')}
+ const seen=list(old+'-seen').map(anchor=>merge.anchors[anchor]).filter(Boolean);
+ if(seen.length)pref(target+'-seen',JSON.stringify([...new Set([...list(target+'-seen'),...seen])]));
+ if(pref('recent-page')===old){
+  pref('recent-page',target);
+  const previous=pref(old+'-place');
+  if(!pref(target+'-place'))pref(target+'-place',merge.anchors[previous]||merge.entry);
+ }
+ const recents=list('recents');
+ if(recents.includes(old))pref('recents',JSON.stringify([...new Set(recents.map(id=>id===old?target:id))]));
+}
+// Saved personal paths and active routes use page IDs rather than URLs.
+const mergedId=id=>Object.hasOwn(mergedLessons,id)?mergedLessons[id].target:id;
+try{
+ const personal=JSON.parse(pref('my-path')||'[]');
+ if(Array.isArray(personal)&&personal.some(id=>Object.hasOwn(mergedLessons,id)))
+  pref('my-path',JSON.stringify([...new Set(personal.map(mergedId))]));
+ const route=JSON.parse(pref('learning-route-v1')||'null');
+ if(route&&Array.isArray(route.ids)&&route.ids.some(id=>Object.hasOwn(mergedLessons,id))){
+  const goal=mergedLessons[route.goal];
+  route.goal=mergedId(route.goal);
+  route.ids=[...new Set(route.ids.map(mergedId))].filter(id=>id!==route.goal).concat(route.goal);
+  if(goal){
+   route.focus=goal.anchors[route.focus]||goal.entry;
+   route.achieved=false;
+  }
+  pref('learning-route-v1',JSON.stringify(route));
+ }
+}catch{/* Ignore invalid saved records without erasing them. */}
 const media=q=>typeof matchMedia==='function'?matchMedia(q):{matches:false};
 const darkOS=media('(prefers-color-scheme: dark)'),stillOS=media('(prefers-reduced-motion: reduce)');
 if(!pref('reduce-motion')&&['yes','no','full'].includes(pref('motion'))) {

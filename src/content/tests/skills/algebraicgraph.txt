@@ -16,7 +16,7 @@ Explain why an edge-transitive graph with equal positive|3|explain|It is claimed
 A strongly regular graph has the parameters (9, 4, 1, 2).|2|calculate|The sign of λ − μ is exchanged.
 What does the Shrikhande graph show about regular|2|recall|3=Four parameters are believed to describe the whole graph.
 A graph has diameter 2, degree 5, no triangles and no|3|judge|2=The count of vertices is taken for a sufficient condition.
-# cayleygraphs|Graphs of groups|cayley|Set the steps around a circle again|Use characters of groups that are not abelian > reptheory#characters
+# cayleygraphs|Graphs of groups|cayley|Set the steps around a circle again|Use characters of groups that are not abelian > structures#reptheory-characters
 Points on a circle are joined|1|calculate|The number of pieces is taken to be a itself or 12/a.|Follow the steps from one point until you return.
 Why is every Cayley graph vertex-transitive?|1|explain|1=Equal degrees are taken for enough.
 The numbers modulo 8 are joined if they differ by 1 or by|2|calculate|The step 4 is counted twice, although 4 and −4 are the same modulo 8.

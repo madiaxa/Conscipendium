@@ -1548,6 +1548,12 @@ A page that changed only because another page got a new title has nothing new fo
 
 If the address has to change too, give the page a new `url` and add the old address to `movedPages`, for example `"let-there-be-light.html": "artificial-light.html"`. The builder then writes a small page at the old address that leads to the new one and keeps the section after the `#`. Change links in other lessons to the new address, and never use the old address for another page.
 
+### Consolidate lessons without losing their addresses
+
+When two lessons become one, keep the retained page ID and use distinct section IDs for the inherited chapters. Add each removed URL to `movedPages` and its former ID to `mergedLessons`. The latter entry records the old `url`, the retained page ID as `target`, the initial chapter as `entry`, and an `anchors` mapping from every old section ID to its retained section ID. These mappings power both linked and portable edition redirects and local progress migration. Never reuse a removed ID or URL.
+
+Move the questions, skill descriptions, scope coverage, links and interactive scripts before deleting source files. Update paths and test groups so that no removed page remains a stop. Preserve old completion records as history; a completed chapter is not a completed combined lesson. Recheck old deep links, bookmarks, saved routes and assessment history in both editions.
+
 ## Dates and times
 
 After the last visible edit to a catalog page, run `stamp.py` with its id. It accepts lessons, tutorials, case studies, site pages such as About and glossary entries. To stamp two pages you have actually revised, use their ids together.

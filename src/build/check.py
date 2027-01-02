@@ -124,7 +124,10 @@ for entry in library:
     label, card = card_by_url[entry['url']]
     assert entry['reviewStatus'] == label == status, entry['id']
     assert card.count(badge) == body.count(badge) == 1, entry['id']
-for old,new in catalog['movedPages'].items():assert new in pages and 'href="'+new+'"' in read(out/old),old
+for old,new in catalog['movedPages'].items():
+ merged=next((m for m in catalog.get('mergedLessons',{}).values() if m['url']==old),None)
+ target=new+('#'+merged['entry'] if merged else '')
+ assert new in pages and 'href="'+target+'"' in read(out/old),old
 for p in catalog['tutorials']:
  text=read(out/p['url'])
  assert text.count('data-step="')>2 and p['time'] in text and '{{' not in text and '```' not in text,p['id']

@@ -245,7 +245,10 @@ if(body.dataset.page==='paths'){
   if(e.key==='ArrowDown'&&results.length){e.preventDefault();hits.querySelector('button').focus()}
  }
  function restoreGoal(){
-  const [action,k,anchor]=location.hash.slice(1).split('/')
+  const [action,original,oldAnchor]=location.hash.slice(1).split('/');
+  const merge=typeof mergedLessons!=='undefined'?mergedLessons[original]:null;
+  const k=merge?merge.target:original;
+  const anchor=merge?(merge.anchors[oldAnchor]||merge.entry):oldAnchor;
   const saved=journey.read()
   if(action!=='plan'||!order.includes(k))return false
   if(saved?.goal===k&&saved.focus===(anchor||'')){
@@ -434,7 +437,7 @@ if(body.dataset.page==='paths'){
  // The address decides what is shown: the list, one path, the planner or the reader’s own path.
  let place=0,ready=false,view=''
  function show(){
-  const fragment=location.hash.slice(1),asked=fragment==='compose'?'music':fragment
+  const fragment=location.hash.slice(1),asked=fragment==='compose'?'music':typeof mergedId==='function'?mergedId(fragment):fragment
   const branch=asked&&!asked.includes('/')&&document.getElementById(asked)?.closest?.('.path')?.id
   const trail=asked.startsWith('path/')&&trailOf(asked.slice(5))
   const map=mapOf(asked)?asked:stopOf(asked)?stopOf(asked).map:mapOf(branch)?branch:''

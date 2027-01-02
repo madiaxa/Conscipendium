@@ -73,6 +73,7 @@ Which flag do ordinary|1|recall|1=Citizens are believed to fly the ensign.
 Match each flag with its user|2|recall|The civil flag and the civil ensign are exchanged.
 Two flags are flown|2|recall|Ensign and jack change places.
 A flag is flown at half-mast|2|apply|The flag is taken down straight from half-mast.
+A government survey ship|2|apply|1=Every ship is believed to fly the civil ensign.
 # design|Designing and judging a flag|principles|Judge a flag by the five principles again|Design one flag for several places > flags#transfer
 Why does the advice for flags|2|explain|1=The advice is believed to be a matter of cost.
 How many basic colors|1|recall|2=More colors are believed to say more.

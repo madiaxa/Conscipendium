@@ -11,10 +11,10 @@ road-to-calculus | The Road to Calculus | Go from fractions to rates of change w
 arithmetic ratios algebra shapes trig calculus
 
 all-of-calculus | Calculus from One Variable to Fields | Measure change along a curve, then across a surface and through a moving fluid. | multivariable vector calculus gradient divergence curl flux Stokes integral series
-calculus fields vectors surface
+calculus fields structures surface
 
 vectors-and-tensors | Vectors, Matrices and Tensors | Move arrows with tables of numbers, then build machines that take several arrows at once. | linear algebra matrix eigenvalues multilinear tensor product rank
-vectors tensor tensorcost fieldalgebras
+structures tensorcost forms
 
 chance-and-information | Chance and Information | Weigh news against what you believed, count surprise in bits and make chance by machine. | probability Bayes entropy Shannon random numbers coding
 probability shannon random
@@ -39,10 +39,10 @@ ratios vote decisions gametheory
 
 # higher-mathematics
 abstract-algebra | Abstract Algebra | Study symmetry by itself, and use it to show why some equations have no formula. | groups rings fields modules Galois quintic symmetry
-sets groups rings galois
+sets structures numtheory
 
 real-analysis | Analysis from the Ground Up | Prove what calculus takes on trust, repair the integral and treat whole functions as points. | real analysis Lebesgue measure Hilbert Banach epsilon delta functional
-sets realanalysis measuretheory functional
+sets realanalysis measuretheory structures
 
 differential-equations | Differential Equations | Write down how something changes and work out what it will do. | ODE PDE heat equation wave equation numerical methods modeling
 odes pdes numerical dynamics
@@ -60,16 +60,16 @@ topology-path | Topology | Learn what survives stretching, count holes with alge
 topology ?topspaces algtopology ?topologyfields tda
 
 curved-space | Curved Space | Take calculus onto a surface that bends, and measure how much. | differential geometry manifold Riemannian curvature metric geodesic tensor general relativity mathematics
-topology algtopology manifolds liegroups riemannian
+topology algtopology manifolds structures riemannian
 
 symmetry-groups | Symmetry and Its Representations | Turn symmetries into matrices, from a triangle to the groups that govern particles. | representation theory characters Lie groups Lie algebras Fourier harmonic analysis
-groups rings forms reptheory finitegl harmonic liegroups
+structures forms finitegl
 
 algebraic-geometry | Algebraic Geometry | Read shapes from equations and equations from shapes. | varieties schemes commutative algebra curves polynomial ideals
-rings commutative varieties algebraiccurves ellipticcurves
+structures varieties algebraiccurves ellipticcurves
 
 number-fields | Algebraic Number Theory | Give the whole numbers new neighbors and see which laws of factoring survive. | ideals class group ring of integers units ramification
-gaussian numtheory rings galois numberfields
+gaussian numtheory structures
 
 elliptic-curves | Elliptic Curves | Add points on a curve, then see why the same curve guards messages and proves theorems. | cryptography ECC group law Mordell rational points BSD Fermat
 numtheory varieties algebraiccurves ellipticcurves modularforms +fermat
@@ -81,17 +81,17 @@ counting-things | Counting and Combinatorics | Count without listing, and find o
 sets discrete ?discretemath graphs pnp +sunflower
 
 categories-path | Categories and Homology | Learn the language that algebra, topology and arithmetic share. | category theory functor homological algebra exact sequence
-rings commutative topology algtopology categories
+structures topology algtopology
 
 # automorphic-forms
 modular-forms | Modular Forms | Meet functions with more symmetry than seems possible, and read arithmetic from their coefficients. | tau Hecke Ramanujan Eisenstein modular group q-expansion
 complexanalysis numtheory modularforms poincare
 
 langlands-road | The Road to Langlands | Travel from the symmetries of equations to a bridge between two parts of mathematics. | Langlands program Galois representations automorphic reciprocity Shimura
-galois numberfields modularforms ellipticcurves galoisrep shimura langlands
+structures modularforms ellipticcurves galoisrep shimura langlands
 
 l-functions | L-Functions and What They Count | Read fractions out of infinite sums and ask what their primes know. | Hecke characters special values Selmer Birch Swinnerton-Dyer Bloch-Kato zeta
-zeta numberfields heckel ellipticcurves galoisrep selmer
+zeta structures heckel ellipticcurves galoisrep selmer
 
 theta-and-lattices | Lattices and Theta Functions | Count points in a lattice and carry the answer from one group to another. | theta correspondence Siegel-Weil quadratic forms unitary groups lifting
 forms slopes unitary thetalift siegelweil
@@ -188,7 +188,7 @@ timekeeping sunclock motion electromagnetism relativity
 
 # quantum-physics
 classical-mechanics | Classical Mechanics | Predict a throw from its forces, then again from one principle. | Newton Lagrangian Hamiltonian force energy momentum physics motion
-calculus vectors motion lagrangian
+calculus structures motion lagrangian
 
 electromagnetism-path | Electricity, Magnetism and Light | Collect four laws about fields and find light inside them. | Maxwell equations field charge current induction waves
 surface motion electromagnetism optics
@@ -197,16 +197,16 @@ relativity-path | Special Relativity | Start from the speed of light and find ou
 motion electromagnetism relativity
 
 spacetime-and-curvature | Toward Curved Spacetime | Join relativity with the geometry of bent spaces, the mathematics behind gravity. | general relativity Einstein gravity Riemannian manifold tensor
-relativity tensor topology algtopology manifolds liegroups riemannian
+relativity structures topology algtopology manifolds riemannian
 
 quantum-mechanics | Quantum Mechanics | Go from the experiment with two slits to the hydrogen atom and beyond. | wave function Schrödinger superposition spin hydrogen uncertainty
-probability vectors amplitudes wavemech spin approximation
+probability structures amplitudes wavemech spin approximation
 
 quantum-information | Quantum Information | Share one state between two people, send it, lose it and find out what noise does. | quantum computing qubit entanglement teleportation Bell decoherence
-vectors shannon amplitudes entanglement openquantum
+structures shannon amplitudes entanglement openquantum
 
 quantum-math | The Mathematics Behind Quantum Theory | Ask what an operator really is, and let symmetry predict the levels of an atom. | Hilbert space operator spectral theorem Lie groups representation
-functional quantumrigor liegroups reptheory qsymmetry
+structures quantumrigor qsymmetry
 
 quantum-matter | Quantum Matter | Find out why some metals lose all resistance and some gases become one wave. | superconductivity condensed matter topological insulator many-body Bose Fermi
 statmech approximation identical manybody geometricphase
@@ -283,7 +283,7 @@ make-a-video-game | Make a Video Game | Plan a small world, draw it, then progra
 designdoc gamedesign perspective rust bevy
 
 computer-graphics | Computer Graphics | Turn a scene into numbers and the numbers into a picture. | 3D rendering raster ray tracing graphics image
-perspective color rendering vectors +photocraft
+perspective color rendering structures +photocraft
 
 databases-and-cloud | Data That Lasts | Keep a file for years and serve it to thousands of people without losing any of it. | database SQL cloud storage backend server SSD
 cpu storage internet database dynamicweb
@@ -377,7 +377,7 @@ physics-of-music | The Physics of Music | Hear why a string, a pipe and a drum e
 sound speaker music flute +hammond
 
 strange-tunings | Music Beyond Twelve Notes | Divide the octave another way and use mathematics to choose how. | microtonal xenharmonic tuning temperament just intonation
-sound music xen vectors temperament
+sound music xen structures temperament
 
 # graph-theory
 graphs-and-algorithms | Graphs and Algorithms | Draw a problem as a network, then ask how fast a computer can solve it. | graph theory shortest path algorithm computer science network
@@ -387,13 +387,13 @@ graph-coloring | Coloring and Scheduling | Give clashing exams different hours, 
 graphs coloring ?coloringalg pnp
 
 random-networks | Networks Made by Chance | Join strangers by lot and see when one group swallows the town. | random graphs Erdős Rényi giant component enumeration probabilistic method
-probability graphs ?graphenum ?randomgraphs
+probability graphs ?graphenum ?randomgraphs sets
 
 unavoidable-patterns | Patterns Nobody Can Avoid | Find out how large a crowd must be before some order appears in it. | extremal Ramsey Turán combinatorics
-discrete graphs ?extremal ?randomgraphs +sunflower
+discrete graphs ?extremal ?randomgraphs +sunflower sets
 
 draw-networks | Draw a Network | Turn a tangle into a picture that people can read, on paper and on a doughnut. | graph drawing planar crossing layout visualization geometric topological
-graphs ?graphdrawing ?graphsurfaces ?geometricgraph
+graphs ?graphdrawing ?graphsurfaces ?geometricgraph sets numtheory
 
 networks-everywhere | Networks Everywhere | Find the same shape in roads, the internet, a food web and a rumor. | network science social internet ecology connections
 discrete graphs internet culture ecology
@@ -406,7 +406,7 @@ contract-law | Contracts | Decide when a promise binds, and what a court can do 
 readlaw baressay formcontract enforcecontract
 
 injury-law | Injuries and Torts | Decide who must pay for an accident, a faulty product or a false story. | torts negligence liability personal injury defamation products
-readlaw baressay ?negligence ?othertorts
+readlaw baressay ?negligence ?othertorts sets
 
 constitutional-law | Constitutional Law | Ask what each branch of government may do, and which rights stand in the way. | constitution civil rights due process equal protection free speech Congress president
 checks readlaw baressay ?powers ?civilrights

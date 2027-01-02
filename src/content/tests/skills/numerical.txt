@@ -17,7 +17,7 @@ Newton’s method is close to|2|calculate|1=The number of correct digits is beli
 Newton’s method follows the tangent|2|design|The start is put at 2.5, where the step should end.
 One step of Newton’s method|2|calculate|The function is not divided by its derivative.|x₁ = x₀ − f(x₀)/f′(x₀).
 The bisection method starts with|2|calculate|The width is believed to shrink to a tenth in each step.|Each step halves the interval.
-# linear|Linear systems and least squares|systems|Compare the residual with the error again|Compress a matrix with singular values > vectors#extension
+# linear|Linear systems and least squares|systems|Compare the residual with the error again|Compress a matrix with singular values > structures#vectors-extension
 You solve Ax = b|3|judge|1=A small residual is taken for a small error.
 Why is a QR factorization|2|recall|1=The two exact problems are believed to differ.
 The system x + y|3|calculate|The change in the solution is believed to be as small as the change on the right side.|Subtract the two equations.

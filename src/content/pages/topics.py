@@ -32,7 +32,7 @@ SIMS={
  ('forecast-gap','Two futures','Follow the gap between two nearby starts.','How much longer can a better measurement buy you?','The simulation uses ordinary floating point arithmetic. Rounding can merge two orbits.',['chaos']),
  ('function-grapher','Function grapher','Draw a formula, its slope and its area.','Type a formula in x. Where is its slope zero, and what does the curve do there?','The slope and the area are numerical estimates. A jump between two pixels can look like a steep line.',['algebra','calculus','fields']),
  ('fractal-explorer','Fractal explorer','Zoom into the Mandelbrot set and its Julia sets.','Click to look closer. Every point of the Mandelbrot set names a Julia set. What happens to that set when you choose a point just outside?','The picture stops after a fixed number of steps, so points near the edge can be drawn as inside by mistake. Ordinary decimal numbers run out after a zoom of about ten trillion.',['fractal','zeta']),
- ('matrix-mover','Move a grid with a matrix','Drag two arrows and bend the plane.','A matrix is decided by where it sends two arrows. Drag them. When does the whole plane collapse onto a line?','Only matrices of two rows and two columns with real numbers appear here. Drawn eigenvectors are rounded.',['vectors','tensor','curves']),
+ ('matrix-mover','Move a grid with a matrix','Drag two arrows and bend the plane.','A matrix is decided by where it sends two arrows. Drag them. When does the whole plane collapse onto a line?','Only matrices of two rows and two columns with real numbers appear here. Drawn eigenvectors are rounded.',['structures','curves']),
 ]),
 'music':('music',[
  ('beat-maker','Beat maker','Program drums and a bass line.','Fill the squares and press Play. What changes when you leave the first beat empty?','All sounds are made in the browser from simple waves and noise. Nothing is recorded.',['music','sound']),
@@ -108,7 +108,7 @@ SECTIONS={
  'period-window':'logisticmap#diagram','forecast-gap':'chaos#horizon',
  'chess-bot':'chess#moves advancedchess#candidates','four-in-a-row':'chess#calculate','repeated-dilemma':'gametheory#repeat',
  'rust-editor':'rust#start','pocket-processor':'cpu#instructions compiler#assembler','maze-search':'compiler#loop',
- 'function-grapher':'algebra#faregraph calculus#sketch','fractal-explorer':'fractal#mandelbrot','matrix-mover':'vectors#matrix',
+ 'function-grapher':'algebra#faregraph calculus#sketch','fractal-explorer':'fractal#mandelbrot','matrix-mover':'structures#vectors-matrix',
  'beat-maker':'music#meters','tuning-keyboard':'xen#edo temperament#tuning','interval-trainer':'music#pitch',
  'bridge-builder':'mechanical#statics joining#loads','moon-landing':'moon#descent apollo13#path','steady-drone':'robotics#sensors','the-factory':'factory#bottleneck blueprint#fits organize#few',
  'palette-studio':'color#legibility typography#reading logo#color','perspective-room':'perspective#vanish','flipbook':'animation#spacing',

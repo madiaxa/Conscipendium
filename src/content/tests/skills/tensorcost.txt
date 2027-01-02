@@ -17,7 +17,7 @@ Match each quantity with its|2|recall|Rank and subrank are exchanged.
 Two complex numbers (a +|2|calculate|Four products are believed to be necessary.|Find three products from which ac − bd and ad + bc can be formed.
 A tensor has rank 3,|3|explain|Closeness of tensors is believed to mean closeness of rank.
 Which statements hold for the|3|judge|Properties of matrix rank are carried over to tensors of order three.
-# compare|Comparing tensors and spectral points|compare|Restrict one tensor to another again|Look for invariants that decide a comparison > categories
+# compare|Comparing tensors and spectral points|compare|Restrict one tensor to another again|Look for invariants that decide a comparison > structures#categories-categories
 T is obtained from S|2|explain|1=A linear map is believed to be able to raise the rank.
 What are the ranks of|2|calculate|2=The number of nonzero coefficients is given.
 Which list of laws defines|3|recall|1=The laws for sums and products are exchanged.
@@ -38,7 +38,7 @@ A whole number is divisible|2|judge|3=The number 2²⁰ is believed to be below 
 The r × r identity|3|judge|1=The large multiples are believed to be able to cancel the ones of the identity.
 A whole number n is|2|calculate|A multiple is believed to be small because it is zero modulo the number.|List the multiples of 125 near 0.
 Explain why a whole number|2|explain|Divisibility and size are believed to be the same kind of smallness.
-# places|Absolute values and the product formula|places|Look at one number from every place again|Use every place at once in an integral > harmonic
+# places|Absolute values and the product formula|places|Look at one number from every place again|Use every place at once in an integral > structures#harmonic-clock
 What is the 2-adic absolute|1|calculate|1=The power of 2 is given and not its reciprocal.
 A nonzero fraction has the|2|apply|2=The product over the primes alone is believed to be 1.
 What is the field trace|2|calculate|1=The conjugates are multiplied and not added.

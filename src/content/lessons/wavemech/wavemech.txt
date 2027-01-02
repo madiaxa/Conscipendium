@@ -17,7 +17,7 @@ So the momentum operator is p = −iħ d/dx. Its eigenfunctions satisfy −iħψ
 = ⟨x|p⟩ = e<sup>ipx/ħ</sup>/√(2πħ)
 A plane wave repeats after the distance λ = h/p, the <strong>de Broglie wavelength</strong>. For the 600 eV electrons of the two slits this is 0.05 nm. The amplitude for the momentum p is
 = φ(p) = ⟨p|ψ⟩ = (1/√(2πħ)) ∫ e<sup>−ipx/ħ</sup> ψ(x) dx
-This is a <a href="fourier-analysis-on-groups.html#line">Fourier transform</a>. Place and momentum are two bases for the same state. Now let both operators act on a function, in the two orders: x(−iħψ′) − (−iħ)(xψ)′ = iħψ. So
+This is a <a href="algebraic-structures.html#harmonic-line">Fourier transform</a>. Place and momentum are two bases for the same state. Now let both operators act on a function, in the two orders: x(−iħψ′) − (−iħ)(xψ)′ = iħψ. So
 = [X, P] = iħ and therefore ΔX × ΔP ≥ ħ/2
 A narrow bump is made of many different waves. A pure wave is spread over the whole line. The uncertainty relation is a statement about Fourier transforms, multiplied by ħ.
 ? Which wave functions reach the bound ΔX ΔP = ħ/2?|Follow the proof in Quantum Mechanics I. Equality requires (P − p₀)ψ = i c (X − x₀)ψ with a real c. This first-order equation has the solution e<sup>ip₀x/ħ</sup> e<sup>−c(x−x₀)²/2ħ</sup>. For c &gt; 0 it is a Gaussian bump that rides on a plane wave. Nothing else reaches the bound.

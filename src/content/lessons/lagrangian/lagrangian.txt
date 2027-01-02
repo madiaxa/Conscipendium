@@ -78,7 +78,7 @@ This combination deserves a name for any two functions. The <strong>Poisson brac
 = {f, g} = Σ (∂f/∂qᵢ ∂g/∂pᵢ − ∂f/∂pᵢ ∂g/∂qᵢ)
 So df/dt = {f, H}, with ∂f/∂t added if f contains the time. A quantity is conserved exactly when its bracket with H is 0. The simplest brackets are
 = {q, p} = 1, {q, q} = 0, {p, p} = 0
-The bracket changes sign when f and g change places, and it obeys a product rule and the <strong>Jacobi identity</strong> {f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0. These rules are the same as for a <a href="lie-groups.html#algebra">Lie algebra</a>, and also the same as for the difference AB − BA of two matrices.
+The bracket changes sign when f and g change places, and it obeys a product rule and the <strong>Jacobi identity</strong> {f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0. These rules are the same as for a <a href="algebraic-structures.html#liegroups-algebra">Lie algebra</a>, and also the same as for the difference AB − BA of two matrices.
 Compute the brackets of the angular momentum, L<sub>x</sub> = yp<sub>z</sub> − zp<sub>y</sub> and L<sub>y</sub> = zpₓ − xp<sub>z</sub>. Only the pair z, p<sub>z</sub> appears in both.
 = {L<sub>x</sub>, L<sub>y</sub>} = xp<sub>y</sub> − yp<sub>x</sub> = L<sub>z</sub>
 By the Jacobi identity, if two components are conserved, the third one is too.

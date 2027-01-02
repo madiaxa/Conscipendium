@@ -1,4 +1,4 @@
-# ratios|Ratios in a right triangle|sides|Choose the ratio for each pair of sides again|Resolve a force into two parts > vectors
+# ratios|Ratios in a right triangle|sides|Choose the ratio for each pair of sides again|Resolve a force into two parts > structures#vectors-scalars
 Two right triangles share an|1|explain|1=Equal angles are believed to force equal heights.
 A person knows a cable|1|apply|2=The tangent is used although the run is not known.
 Which side stays the hypotenuse|1|recall|1=The hypotenuse is taken for the side opposite whichever angle is chosen.
@@ -30,7 +30,7 @@ What extra information does atan2(y,|2|explain|The quotient y/x is believed to k
 In degrees the principal value of arccos(−1/2)|2|calculate|The angle is reported as 60° or −60°.
 In degrees the principal value of arctan(−1)|1|calculate|135° is given, which lies outside the range of the arctangent.
 Select every solution of 2|3|calculate|Dividing by the sine loses the solutions where it is zero.|Bring everything to one side and take out a common factor.
-# identities|Combining angles|combine|Add two turns in the experiment again|Prove an identity with rotation matrices > vectors#matrix
+# identities|Combining angles|combine|Add two turns in the experiment again|Prove an identity with rotation matrices > structures#vectors-matrix
 Which expression always equals sin(2θ)?|1|recall|1=A factor inside the sine is moved in front of it.
 Exactly, sin 75° = (√6|2|calculate|The sine of a sum is taken for the sum of the sines.|Write 75° as 45° + 30°.
 If sin θ = 1/5,|2|calculate|The square is forgotten, which gives 2/5.|Use a formula that contains only the sine.

@@ -13,7 +13,7 @@ A function f ≥ 0|2|calculate|2=The total measure is multiplied by the largest 
 A function takes the values|1|interpret|The largest value is chosen without its measure.
 Let f(x) = 7 for|2|calculate|The value on the fractions is given weight, although they have measure 0.|Which points can be ignored?
 Explain the difference between the|2|explain|The two integrals are described as two notations for one idea.
-# limits|Limits and order of integration|convergence|Watch where the area escapes again|Exchange limits in spaces of functions > functional#weak
+# limits|Limits and order of integration|convergence|Watch where the area escapes again|Exchange limits in spaces of functions > structures#functional-weak
 Which condition allows lim ∫|2|recall|1=A constant bound is believed to be enough on the whole line.
 Functions fₙ ≥ 0 converge|3|judge|1=The integrals are believed to carry over to the limit.
 Functions fₙ on (0, ∞)|3|judge|Convergence at every point is believed to be enough.
@@ -22,7 +22,7 @@ As n grows, the integral|3|calculate|The limit is taken only at x = 0.|Find the 
 The integral from 0 to|2|calculate|Sum and integral are exchanged without the integral of each term.|All terms are positive, so sum and integral can be exchanged.
 The integral of the function|2|calculate|The order is changed, but the bounds are kept.|Describe the triangle with y on the outside.
 A measurable function f on|3|judge|A finite iterated integral is believed to be enough for Fubini’s theorem.
-# spaces|Lᵖ spaces and densities|lp|Change the power until the area becomes infinite again|Find the dual of each space > functional#duals
+# spaces|Lᵖ spaces and densities|lp|Change the power until the area becomes infinite again|Find the dual of each space > structures#functional-duals
 The function x^(−1/3) on (0,|2|calculate|2=The condition is tested for the function and not for its power.
 The function x to the|2|interpret|The value a = 1 is included.
 Which measure on ℝ has|2|judge|2=A measure limited to a part of the line is believed to have no density.

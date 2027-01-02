@@ -21,7 +21,7 @@ cat=json.loads(file.read_text(encoding='utf8'))
 slug=args.slug
 if not re.fullmatch('[a-z][a-z0-9-]*',slug) or slug in ('index','lessons','tests','offline','build','shared','new-lesson','check','paths','saved','series','tutorials','cases','glossary','mixed','missed','diagnostic','practice','examination','review','results','answers','search','catalog'):
  p.error('Use an unused lower-case slug beginning with a letter.')
-if slug in cat['categories'] or slug in cat['movedCategories'] or slug+'.html' in cat['movedPages'] or slug in {m['id'] for m in cat['paths']}:p.error('That address is already in use.')
+if slug in cat['categories'] or slug in cat['movedCategories'] or slug in cat.get('mergedLessons',{}) or slug+'.html' in cat['movedPages'] or slug in {m['id'] for m in cat['paths']}:p.error('That address is already in use.')
 if any(not x.isprintable() for x in (args.title,args.branch or 'ok',args.why or 'ok')):p.error('Use a single line of text.')
 if not args.title.strip() or any(c in args.title for c in '<>"&\n'):
  p.error('Use a plain title.')

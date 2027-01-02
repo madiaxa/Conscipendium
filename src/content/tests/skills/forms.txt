@@ -1,4 +1,4 @@
-# minimal|Invariant subspaces and minimal polynomials|invariant|Read the subspaces that the map keeps again|Treat a map as a module over polynomials > rings
+# minimal|Invariant subspaces and minimal polynomials|invariant|Read the subspaces that the map keeps again|Treat a map as a module over polynomials > structures#rings-rings
 A real matrix A satisfies|2|apply|2=Roots of the equation for numbers are believed to be the only matrices.
 When is a linear map|2|recall|1=The characteristic polynomial is used in place of the minimal one.
 A diagonal matrix has the|2|calculate|The characteristic polynomial is given.|Test whether (A − 2)(A − 5) is already zero.

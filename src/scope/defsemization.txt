@@ -1,4 +1,4 @@
-subject: Defsemization is a proposed way to state a design problem and all its possible builds in a formal system, so that the best build can be found and certified by sound elimination, search and proof.
+subject: Defsemization is a proposed way to state a design problem and all its possible solutions in a formal system, so that the best solution can be found and certified by sound elimination, search and proof.
 kind: lesson
 words: 10000
 foundations: background, definition, vocabulary, targets

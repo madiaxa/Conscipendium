@@ -32,7 +32,7 @@ For real numbers a, b, c|2|calculate|The real part is given as ac + bd because i
 Prove that the absolute value of|2|explain|One example is taken for a proof of the general statement.
 Turning the point 3 + i|1|apply|The two parts are only exchanged, without a change of sign.
 The equation z² − 4z +|2|calculate|The root of −36 is not halved, which gives 6.
-# grid|Gaussian integers, norms and units|norm|Test divisibility with norms again|Study a grid with only two units > numberfields#integers
+# grid|Gaussian integers, norms and units|norm|Test divisibility with norms again|Study a grid with only two units > structures#numberfields-integers
 Which number is a Gaussian integer?|1|recall|1=One whole part is believed to be enough.
 Under which operation can two Gaussian|1|explain|2=The product is believed to leave the grid because lengths multiply.
 What is the norm of 2|1|calculate|3=The norm is confused with the absolute value.
@@ -50,7 +50,7 @@ Which of these numbers does 2|2|calculate|A number is rejected because its parts
 Explain why the units among the|2|explain|Every number of absolute value 1 is called a unit, even if it is not on the grid.
 The marked point is 3 +|2|calculate|Multiplying by i three times is confused with a reflection.
 Is the number of Gaussian integers|2|apply|9 is excluded because it is a multiple of 3.
-# division|Division with remainder and common divisors|remainder|Round an exact quotient to the nearest grid point again|Compare the Euclidean algorithm for polynomials > rings#polynomials
+# division|Division with remainder and common divisors|remainder|Round an exact quotient to the nearest grid point again|Compare the Euclidean algorithm for polynomials > structures#rings-polynomials
 What does division with remainder in|2|recall|3=The size is compared by real parts and not by norms.
 In division with remainder of Gaussian|1|recall|1=The rule for ordinary positive integers is carried over.
 The exact quotient is 3.677 +|1|calculate|1=Both parts are rounded down.
@@ -63,7 +63,7 @@ A greatest common divisor of 7|3|calculate|The greatest common divisor of the no
 Run the Euclidean algorithm on 4|2|apply|The step with remainder zero is believed to deliver the result, and not the last remainder before it.
 The cross shows the exact quotient|2|interpret|The quotient is rounded down in both parts.
 Exactly [[#5]] Gaussian integers are enough|3|calculate|The absolute value √5 or the sum 2 + 1 is taken for the number of classes.
-# primes|Gaussian primes and factorization|classify|Sort primes by their remainder modulo 4 again|See how primes behave in other number rings > numberfields#splitting
+# primes|Gaussian primes and factorization|classify|Sort primes by their remainder modulo 4 again|See how primes behave in other number rings > structures#numberfields-splitting
 What does it mean for a|2|recall|1=Prime is believed to mean the same as an ordinary prime.
 Gaussian factorization into primes is unique|1|recall|1=Units are forgotten, so i · 3 and 3 seem to be different factorizations.
 What happens to the ordinary prime|1|apply|1=Every odd prime is believed to split like 5.

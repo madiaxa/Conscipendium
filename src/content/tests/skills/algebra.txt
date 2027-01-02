@@ -7,7 +7,7 @@ A $4 fee and $1.50|1|calculate|The fee is multiplied by the distance as well.
 A fare has the form|2|explain|Any two receipts are believed to fix two unknowns, even if they say the same thing.
 Three adults and two children|3|calculate|The two prices are found from one equation alone.|Multiply one equation so that one unknown drops out when you subtract.
 A phone plan costs C|2|explain|The starting value is described as an amount for each unit.
-# equations|Expressions and equations|rearrange|Solve the fare equation step by step again|Solve an equation with fractions of unknowns > fieldalgebras
+# equations|Expressions and equations|rearrange|Solve the fare equation step by step again|Solve an equation with fractions of unknowns > structures#fieldalgebras-products
 Which equality holds for every|1|apply|1=The factor in front of the parentheses reaches only the first term.
 Which root disappears if you|2|explain|1=The root that survives is confused with the one that is lost.|Which value of x makes the division impossible?
 Which extra solution arises when|2|calculate|Squaring is believed to keep exactly the same solutions.
@@ -42,7 +42,7 @@ Which table pattern supports direct|1|recall|1=A constant product is a mark of i
 A group splits a fixed|1|explain|1=More people are believed to make each share larger.
 A $96 fixed bill costs|1|calculate|The bill is multiplied by the number of people.
 Choose the one price that|2|interpret|The largest price is chosen without dividing by the distance.
-# polynomials|Quadratics and polynomials|quadratictrip|Find the best price in the revenue model again|Relate roots to factors in a wider setting > rings
+# polynomials|Quadratics and polynomials|quadratictrip|Find the best price in the revenue model again|Relate roots to factors in a wider setting > structures#rings-rings
 Which expression is a polynomial|1|recall|1=A negative power of x is accepted in a polynomial.
 What feature of 50 −|2|explain|1=The sign in front of the square is overlooked.
 A quadratic is sampled every|2|calculate|The last difference is repeated or halved instead of lowered by 4.

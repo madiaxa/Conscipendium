@@ -258,6 +258,21 @@ if(Object.keys(memory).length){
  }
  if(moved)pref('answers',JSON.stringify(memory))
 }
+if(typeof mergedLessons!=='undefined'){
+ let changed=false;
+ for(const q of questionsFor('structures')){
+  const origin=Object.entries(mergedLessons).find(([id,merge])=>q.anchor.startsWith(id+'-'));
+  if(!origin)continue;
+  const old=hash(origin[0]+q.ask);
+  for(const record of [memory,log]){
+   if(!Object.hasOwn(record,old))continue;
+   if(!Object.hasOwn(record,q.key))record[q.key]=record[old];
+   delete record[old];
+   changed=true;
+  }
+ }
+ if(changed){pref('answers',JSON.stringify(memory));pref('testLog',JSON.stringify(log))}
+}
 const gaps=[1,2,6,14,30,60,120]
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)
 // before is the entry from before this test, so that marking an answer twice counts once. A level rises only on a later day,
@@ -818,7 +833,7 @@ $('#clearTests').onclick=()=>{
 }
 // Addresses: #calculus sets up a test, #practice/calculus/limits one skill, #examination/calculus one mode, and #review and #results stand alone.
 function route(){
- const fragment=location.hash.slice(1),[first,second,third]=fragment.split('/'),old={compose:'music',missed:'review'},head=old[first]||first,id=modes[head]?second:head,g=groupOf(id)
+ const fragment=location.hash.slice(1),[first,second,third]=fragment.split('/'),old={compose:'music',missed:'review'},head=old[first]||first,original=modes[head]?second:head,id=typeof mergedId==='function'?mergedId(original):original,g=groupOf(id)
  clearInterval(clock);clock=null
  if(modes[head])setup.mode=head
  if(head==='results')drawRecord()

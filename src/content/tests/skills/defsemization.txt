@@ -16,6 +16,7 @@ Two elimination rules are each safe when|3|design|Rules that are safe alone are 
 Prove that a best element b of|3|explain|The case of a removed element is forgotten.
 A faulty rule was used in a|2|judge|A faulty rule is believed to spoil even direct evaluations.
 Sort the ways of shrinking a search|1|interpret|Beam search is believed to keep an optimum.
+An initial solution span has 50 solutions.|1|calculate|The initial span is mistaken for the remaining search span.
 # grid|Grids and cells|grid|Count cells and apply the error bound again|Bound whole cells instead of points > defsemization#adaptive
 A grid has 20 cells along each|1|calculate|2=The factors of the axes are added instead of multiplied.
 A function on an interval changes by|2|calculate|The full width of the cell is used instead of half of it.|How far is the farthest point of a cell from its center?

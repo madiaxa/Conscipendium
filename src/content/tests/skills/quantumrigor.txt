@@ -1,11 +1,11 @@
-# domains|States and domains|domains|Follow an operator to the edge of its domain again|Compare Banach and Hilbert spaces > functional
+# domains|States and domains|domains|Follow an operator to the edge of its domain again|Compare Banach and Hilbert spaces > structures#functional-norms
 Two unit vectors ψ and e^(iα)ψ,|1|explain|1=A factor of size 1 is believed to carry energy.
 Why must an unbounded self-adjoint|3|explain|1=The size of the domain is believed to have to do with real eigenvalues.
 The table lists wavefunctions|2|apply|A function that vanishes at both ends is taken for the periodic case.
 Show that no matrices of finite|2|explain|It is believed that larger matrices could solve the equation exactly.
 The function x^(−a) on the|1|calculate|The function itself is integrated and not its square, which gives the limit 1.
 A particle in a box from 0|3|calculate|H is applied twice as a formula, which gives 0 for the average of H².|Calculate Hψ first. Then take its inner product with ψ and with itself.
-# extensions|Self-adjoint operators and their extensions|extensions|Turn the boundary angle on the interval again|Study the operators behind the theory > functional
+# extensions|Self-adjoint operators and their extensions|extensions|Turn the boundary angle on the interval again|Study the operators behind the theory > structures#functional-norms
 An operator is symmetric, but|2|recall|1=Symmetric and self-adjoint are taken for the same thing.
 The operator −iħ d/dx on functions|2|recall|1=A formula is believed to define one observable.
 On the half line x > 0, the operator −iħ|3|apply|1=A boundary condition is believed to repair every symmetric operator.

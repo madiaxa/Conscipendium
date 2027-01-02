@@ -124,5 +124,5 @@ With constant D and divergence-free velocity, this becomes ∂ₜc + v·∇c = D
 # transfer-review|One last question
 ? Can the rate of change along one direction vanish on a slope?|Yes. Walking along a contour keeps height constant even when the uphill direction is steep.
 # sources|Further study
-Use the problem sets in <a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/">MIT Multivariable Calculus</a>. For the linear algebra behind the derivative, revisit <a href="vector-spaces.html#inner">inner products</a>. For a moving set of coordinates see <a href="robotics.html#jacobian">the robot arm Jacobian</a>.
+Use the problem sets in <a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/">MIT Multivariable Calculus</a>. For the linear algebra behind the derivative, revisit <a href="algebraic-structures.html#vectors-inner">inner products</a>. For a moving set of coordinates see <a href="robotics.html#jacobian">the robot arm Jacobian</a>.
 The series concludes with <a href="calculus-iii.html">Calculus III</a>, which rebuilds the geometry behind line integrals, flux and the boundary theorems step by step.

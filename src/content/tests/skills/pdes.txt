@@ -24,7 +24,7 @@ Match each equation with what|1|recall|The behavior of the heat equation and of 
 u is harmonic in a|2|calculate|The value at the center is guessed from the nearest point of the rim.|A harmonic function has the mean of its rim values at the center.
 u is harmonic in the|3|calculate|The function is not made to fit the rim.|Which harmonic polynomial equals cos 2θ times r²?
 Sort these equations by type.|2|calculate|The type is read from the signs of the first two coefficients.
-# weak|Weak solutions and existence|weak|Test the function with a corner again|Meet the function spaces behind the method > functional
+# weak|Weak solutions and existence|weak|Test the function with a corner again|Meet the function spaces behind the method > structures#functional-norms
 What does a function need|3|recall|1=Two classical derivatives are believed to be necessary.
 The finite element method looks|3|recall|1=The method is believed to be exact at every point in every dimension.
 Put the steps of the|3|apply|The regularity is used before a solution is known to exist.

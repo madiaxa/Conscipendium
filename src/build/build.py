@@ -1105,6 +1105,7 @@ const page=library.find(entry=>entry.id===document.body.dataset.page),isTest=doc
         for name in ("finder.js", "look.js", "settings.js", "shared.js", "journey.js")
     )
     .replace("__STOP_WORDS__", encode(search_index.STOP_WORDS))
+    .replace("__MERGED_LESSONS__", encode(catalog.get("mergedLessons", {})))
     .replace("__SUBJECTS__", encode(categories))
     .replace("__DIRECTORY__", encode(
         topics.index(simulations, catalog, by_id, amount)
@@ -1571,10 +1572,18 @@ for p, s in zip(library, pages):
 # A renamed page leaves a signpost at its old address. It keeps the section after the #.
 emit(
     assets / "moved.js",
-    "location.replace(document.querySelector('a').getAttribute('href')+location.hash)\n",
+    """const link=document.querySelector('a');
+const anchor=location.hash.slice(1);
+const mapping=JSON.parse(link.dataset.anchors||'{}');
+location.replace(link.getAttribute('href').split('#')[0]+
+ (link.dataset.entry?'#'+(anchor?(mapping[anchor]||anchor):link.dataset.entry):location.hash));
+""",
 )
 for old, new in catalog["movedPages"].items():
     p = next(p for p in library if p["url"] == new)
+    merged = next((m for m in catalog.get("mergedLessons", {}).values() if m["url"] == old), None)
+    target = new + ("#" + merged["entry"] if merged else "")
+    details = (' data-entry="' + merged["entry"] + '" data-anchors="' + html.escape(encode(merged["anchors"]), quote=True) + '"') if merged else ""
     assert old not in {p["url"] for p in library}, old
     emit(
         out / old,
@@ -1583,10 +1592,10 @@ for old, new in catalog["movedPages"].items():
         + ' · Conscipendium</title><link rel="canonical" href="'
         + new
         + '"><meta http-equiv="refresh" content="1; url='
-        + new
+        + target
         + '"><script defer src="assets/moved.js"></script></head><body><p>This page has moved to <a href="'
-        + new
-        + '">'
+        + target
+        + '"' + details + '>'
         + p["name"]
         + "</a>.</p></body></html>\n",
     )

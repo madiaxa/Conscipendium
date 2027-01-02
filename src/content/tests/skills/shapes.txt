@@ -17,7 +17,7 @@ The top corner of a|2|explain|1=The perimeter is believed to stay with the area.
 Match each shape with its|1|calculate|The area of the triangle or of the trapezoid is not halved.
 The diagonals of a kite|2|calculate|The area is found as the product of both diagonals.|The diagonals cut the kite into triangles.
 The triangle with the corners|3|calculate|The coordinates are multiplied without the pieces around the triangle.|Draw the surrounding rectangle and take away three right triangles.
-# pythagoras|The Pythagorean theorem|right|Compare the three squares again|Measure lengths in many dimensions > vectors
+# pythagoras|The Pythagorean theorem|right|Compare the three squares again|Measure lengths in many dimensions > structures#vectors-scalars
 A right triangle has the|1|calculate|1=The two sides are added.
 Which three lengths are the|1|calculate|3=Three lengths with 5 + 5 = 10 are believed to form a triangle.
 Put the steps in order|2|design|The whole base of 12 is used in the right triangle and not its half.
