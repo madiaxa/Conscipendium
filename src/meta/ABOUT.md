@@ -5,3 +5,4 @@ Information about the site as a whole.
 - `VERSION.txt`: the version number, its date and summary
 - `revisions.json`: when each page's text last changed
 - `quality-debt.txt`: pages still to be brought up to the quality bar
+- `lesson-overlap.txt`: directional evidence of repeated lesson material and candidates for future consolidation

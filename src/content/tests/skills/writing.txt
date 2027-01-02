@@ -1,0 +1,30 @@
+# evidence|Evidence for a reading|marks|Separate the observed mark from the proposed interpretation|Test a sound reading on an unseen inscription > writing#origins
+A new sound alphabet uses|2|apply|Borrowing just the first sound is confused with representing the whole object name.
+Two communities exchange marked sticks and|2|interpret|A shared tally is treated as proof of a shared spoken language.
+Why can readers pronounce 2 +|2|explain|Symbols that can be read in several languages are assumed to need no teaching.
+A picture of an English bee|2|apply|Resemblance is mistaken for a sound borrowing.
+Which findings would strengthen a proposed|3|judge|Similar shapes are assumed to prove historical descent.
+A securely dated administrative text is|2|interpret|First survival is equated with invention.
+A proposed ancient sound value fits|3|judge|A flexible decoding is valued over predictions on new material.
+# units|Writing units and omissions|units|Compare sign counts when a vowel is added|Try an unfamiliar word with the vowel omitted > writing#depth
+A language permits every pair of|2|calculate|Possible consonants and vowels are added for a syllabary.
+A toy alphabet has one distinct|2|calculate|Every pair is assigned its own sign in an alphabet.
+Match each writing strategy to its|2|apply|Visible syllable blocks are taken to imply indivisible syllable signs.
+A toy code drops middle vowels.|2|interpret|A contextual guess is assumed to identify a name in isolation.
+Two spellings always yield the same|3|design|Reading and spelling are assumed to be equally predictable.
+An Arabic line contains the decimal|2|apply|An entire mixed-direction line is assumed to be reversed uniformly.
+# community|Script choice and standardization|scripts|Distinguish alternative scripts from alternate spellings|Evaluate a local reform using evidence from several settings > writing#policy
+Classify each example by the relationship|2|interpret|Different spellings are confused with a change of script.
+A sign uses two scripts. What|2|judge|The number of scripts on a sign is assumed to equal the number of languages.
+A law changes the alphabet used|2|interpret|The date of a law is treated as the end of all older writing.
+A spelling committee is choosing between|3|design|The shortest spelling is assumed to fit every setting.
+The letters c, a, f and|2|calculate|Every visible character is assumed to occupy one code point.
+An archive wants canonically equivalent spellings|3|judge|Canonical normalization is confused with deleting meaningful marks.
+# hands|Manuscript reading and preservation|hands|Reconstruct a repeated stroke group in two ways|Design an archive entry that preserves alternatives > writing#transfer
+A learner can copy a line|3|design|Copying accurately is assumed to demonstrate the ability to produce a new word from memory.
+Two writers form similar loops. How|2|design|A finished outline is assumed to reveal every movement.
+Which controls improve a comparison of|2|judge|Differences of register are mistaken for differences of date.
+In a simplified hand i has|2|calculate|The number of strokes is treated as the number of letters.
+Match each manuscript record to its|2|apply|Modernized spelling is mistaken for a literal record.
+A manuscript contains a dated note|3|judge|A dated neighboring entry is assumed to date all writing on a sheet.
+Two old names collapse to one|3|design|A single modern search match is assumed to identify a unique person.

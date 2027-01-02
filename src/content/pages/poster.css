@@ -115,7 +115,7 @@ body[data-page=index][data-palette=classic]:not(.dark,.extra-contrast){--red:#ad
 .startNav a{flex-direction:column;text-align:center;justify-content:center;padding:.55rem .25rem;gap:.6rem;font:550 .96rem/1.25 var(--sans);border-radius:.5rem}
 .startNav .ico{width:27px;height:27px;stroke-width:1.55}
 .startNav a:hover{background:var(--tint)}
-.welcome .promise{margin:2rem 0;line-height:1.65}
+
 .atlasIndex{margin:clamp(3rem,6vw,5rem) 0}
 .atlasIndex .shelfCard{border-width:0 0 1px;border-radius:0}
 .atlasIndex .directory{gap:0 2rem}

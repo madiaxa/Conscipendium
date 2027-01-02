@@ -134,7 +134,9 @@ if __name__ == '__main__':
     check_trials()
     check_samples()
     # In-article results have Lean sources even when there is no separate PDF.
-    article_files = {'RelatorPeeling.lean', 'CosetSlices.lean', 'QuarticAction.lean'}
+    article_files = {'RelatorPeeling.lean', 'CosetSlices.lean', 'QuarticAction.lean', 'Obviation.lean',
+                     'SharedRanking.lean', 'RunCertificates.lean', 'ErrorBudgets.lean',
+                     'ChangedSpecifications.lean'}
     for name in article_files:
         source = (ROOT / name).read_text(encoding='utf-8')
         if re.search(r'\b(sorry|admit|native_decide|axiom)\b', source):

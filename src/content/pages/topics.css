@@ -115,3 +115,167 @@
 #bench summary{font-weight:600;cursor:pointer}
 #bench span,#bench li{font-size:.94rem;color:var(--muted);margin:.4rem 0;line-height:1.55}
 #bench summary span{float:right}
+
+/* The studio keeps original colors visible above the simulated comparisons. */
+.colorStudio {
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+.colorStudio h3 {
+    margin: 1.25rem 0 .75rem;
+}
+.studioTitle, .studioTools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .7rem;
+}
+.studioTitle {
+    justify-content: space-between;
+}
+.studioTitle :is(h3, .simChoice) {
+    margin: 0;
+}
+.studioStrip, .studioGrid, .studioFields, .studioPairs {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+.studioStrip {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.1rem), 1fr));
+    gap: .55rem;
+    margin: 1rem .25rem;
+}
+.studioStrip button {
+    display: block;
+    min-width: 0;
+    min-height: 6rem;
+    padding: .6rem .2rem;
+    border: 1px solid var(--ink);
+    border-radius: .65rem;
+    font-size: .88rem;
+    font-weight: 600;
+}
+.studioStrip button strong {
+    display: block;
+    font-size: 1.15rem;
+    margin-bottom: .75rem;
+}
+.studioStrip button[aria-pressed=true] {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+.colorStudio :focus-visible {
+    outline: 3px dashed var(--ink) !important;
+    outline-offset: 4px !important;
+}
+.studioFields {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+}
+.colorStudio :is(.simField, input, select, textarea, .range, .secondary, .primary) {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+}
+.colorStudio :is(.simField input, select, .secondary, .primary, textarea) {
+    border-color: var(--ink);
+}
+.studioWarning:not(:empty) {
+    padding: .6rem;
+    border-left: 4px solid var(--red);
+}
+.studioBand {
+    height: 2.5rem;
+    margin: 1.3rem .35rem;
+    position: relative;
+    border-radius: .45rem;
+    border: 1px solid var(--ink);
+}
+.studioBand i {
+    position: absolute;
+    top: -.2rem;
+    bottom: -.2rem;
+    width: .45rem;
+    border: 2px solid white;
+    background: black;
+    transform: translateX(-50%);
+    box-shadow: 0 0 0 1px black;
+}
+.studioStats {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+    gap: .4rem;
+}
+.studioStats dd {
+    margin: 0;
+    text-align: right;
+    font-weight: 650;
+}
+.studioTools {
+    border-block: 1px solid var(--line);
+    margin-block: 1.2rem;
+    padding-block: .85rem;
+}
+.studioTools .simField {
+    flex: 1 1 13rem;
+    margin: 0;
+}
+.studioPoster {
+    padding: clamp(1rem, 5vw, 3rem);
+    border-radius: .8rem;
+    font: 650 clamp(1.4rem, 5vw, 3rem)/1.2 var(--serif);
+    text-align: center;
+}
+.studioPairs {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    font-size: .94rem;
+    margin-bottom: 1rem;
+}
+.studioPairs > div {
+    border-radius: .6rem;
+    background: var(--soft);
+    padding: .85rem;
+    break-inside: avoid;
+}
+.studioDuo {
+    display: flex;
+    height: 2rem;
+    border-radius: .3rem;
+    overflow: hidden;
+    margin-bottom: .55rem;
+}
+.studioDuo span {
+    flex: 1;
+}
+@media print {
+    .colorStudio .studioStrip button {
+        color: black !important;
+        background: white !important;
+    }
+    .colorStudio .studioPoster, .colorStudio .studioTools {
+        display: none;
+    }
+}
+.studioPlane {
+    position: relative;
+    margin: 1rem .5rem;
+}
+.studioPlane canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    outline: 1px solid var(--ink);
+    border-radius: .45rem;
+    touch-action: none;
+    cursor: crosshair;
+}
+.studioPlane span {
+    position: absolute;
+    pointer-events: none;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px black, inset 0 0 0 1px black;
+    transform: translate(-50%, -50%);
+}

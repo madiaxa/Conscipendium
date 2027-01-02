@@ -1,0 +1,184 @@
+{
+  "adaptive": [
+    {
+      "family": "cones",
+      "dimension": 1,
+      "gap": 0.005,
+      "runs": 20,
+      "grid_evaluations": 100,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.13,
+      "least_ratio": 0.11,
+      "greatest_ratio": 0.21,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "cones",
+      "dimension": 2,
+      "gap": 0.01,
+      "runs": 20,
+      "grid_evaluations": 2500,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.012,
+      "least_ratio": 0.01,
+      "greatest_ratio": 0.02,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "cones",
+      "dimension": 3,
+      "gap": 0.025,
+      "runs": 20,
+      "grid_evaluations": 8000,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.008,
+      "least_ratio": 0.005,
+      "greatest_ratio": 0.013,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "waves",
+      "dimension": 1,
+      "gap": 0.005,
+      "runs": 20,
+      "grid_evaluations": 100,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.25,
+      "least_ratio": 0.11,
+      "greatest_ratio": 0.35,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "waves",
+      "dimension": 2,
+      "gap": 0.01,
+      "runs": 20,
+      "grid_evaluations": 2500,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.104,
+      "least_ratio": 0.026,
+      "greatest_ratio": 0.158,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "waves",
+      "dimension": 3,
+      "gap": 0.025,
+      "runs": 20,
+      "grid_evaluations": 8000,
+      "adaptive_fewer": 20,
+      "median_ratio": 0.075,
+      "least_ratio": 0.018,
+      "greatest_ratio": 0.17,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "flat",
+      "dimension": 1,
+      "gap": 0.005,
+      "runs": 20,
+      "grid_evaluations": 100,
+      "adaptive_fewer": 0,
+      "median_ratio": 2.43,
+      "least_ratio": 2.43,
+      "greatest_ratio": 2.43,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "flat",
+      "dimension": 2,
+      "gap": 0.01,
+      "runs": 20,
+      "grid_evaluations": 2500,
+      "adaptive_fewer": 0,
+      "median_ratio": 2.624,
+      "least_ratio": 2.624,
+      "greatest_ratio": 2.624,
+      "broken_guarantees": 0
+    },
+    {
+      "family": "flat",
+      "dimension": 3,
+      "gap": 0.025,
+      "runs": 20,
+      "grid_evaluations": 8000,
+      "adaptive_fewer": 0,
+      "median_ratio": 2.46,
+      "least_ratio": 2.46,
+      "greatest_ratio": 2.46,
+      "broken_guarantees": 0
+    }
+  ],
+  "rules": {
+    "small_games": 2589,
+    "solvable": 2000,
+    "disagreements": {
+      "straight": {
+        "longer": 764,
+        "lost": 0
+      },
+      "relaxed": {
+        "longer": 850,
+        "lost": 101
+      },
+      "walls": {
+        "longer": 0,
+        "lost": 0
+      },
+      "quiet waits": {
+        "longer": 0,
+        "lost": 0
+      },
+      "single waits": {
+        "longer": 0,
+        "lost": 0
+      },
+      "no clock": {
+        "longer": 126,
+        "lost": 203
+      },
+      "dead ends": {
+        "longer": 0,
+        "lost": 0
+      },
+      "no waits with key": {
+        "longer": 0,
+        "lost": 0
+      },
+      "straight, repaired": {
+        "longer": 0,
+        "lost": 0
+      },
+      "relaxed, repaired": {
+        "longer": 0,
+        "lost": 0
+      },
+      "single idle steps": {
+        "longer": 0,
+        "lost": 0
+      },
+      "no idle steps with key": {
+        "longer": 5,
+        "lost": 0
+      }
+    },
+    "large_games": 200,
+    "steps": {
+      "none": 454330,
+      "straight, repaired": 127540,
+      "relaxed, repaired": 493535,
+      "walls": 351214,
+      "quiet waits": 420339,
+      "three together": 479688
+    },
+    "share": {
+      "none": 1.0,
+      "straight, repaired": 0.281,
+      "relaxed, repaired": 1.086,
+      "walls": 0.773,
+      "quiet waits": 0.925,
+      "three together": 1.056
+    },
+    "mismatches": 0
+  }
+}

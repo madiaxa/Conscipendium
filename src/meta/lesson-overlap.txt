@@ -1,0 +1,118 @@
+CONSCIPENDIUM · LESSON OVERLAP
+Inventory date: 2027-01-02
+Purpose: candidates for deletion, consolidation or conversion into shorter entry
+points. This is a planning inventory, not permission to remove anything.
+
+Method
+------
+Compared all 243 cataloged lessons using their source text, excluding headings,
+question/answer lines, source-list lines and lines beginning with raw HTML or a
+code fence marker. Removed inline tags and citation marks, lowercased, and
+compared distinct sequences of seven consecutive word tokens. Percentages
+below are directional: the share of the candidate's sequences found verbatim
+in the larger lesson (rounded to a whole percent). Common sequences shared
+by more than ten lessons were excluded from the matching numerator. This
+measures literal teaching-prose reuse, not semantic completeness, lesson
+quality, or the portability of a question, diagram, simulation, or source.
+Section headings were then checked in the source. Exact matches normally
+underestimate rephrased coverage and can overstate coverage of unique skills.
+
+A. Very strong candidates · almost fully duplicated prose
+--------------------------------------------------------
+All thirteen candidates are incorporated into Algebraic Structures
+(structures | algebraic-structures.html). Each corresponding section family
+uses the named prefix, which helps map old anchors into the combined lesson.
+
+Candidate ID | Title | Prose match | Destination section family
+tensor | Tensors and Multilinear Algebra | 100% | tensor-
+fieldalgebras | Algebras Over Fields | 99% | fieldalgebras-
+functional | Functional Analysis | 99% | functional-
+galois | Galois Theory | 98% | galois-
+groups | Group Theory | 98% | groups-
+liegroups | Lie Groups | 98% | liegroups-
+rings | Rings and Modules | 98% | rings-
+commutative | Commutative Algebra | 98% | commutative-
+numberfields | Algebraic Number Theory | 98% | numberfields-
+harmonic | Fourier Analysis on Groups | 98% | harmonic-
+reptheory | Representations of Finite Groups | 97% | reptheory-
+categories | Categories and Homological Algebra | 97% | categories-
+vectors | Vectors, Matrices and Hilbert Spaces | 97% | vectors-
+
+Recommendation: highest-priority consolidation review. A reader may still
+prefer a standalone entry point for a specific mathematical discipline
+instead of opening the very long combined lesson. Preserve direct entry
+anchors, prerequisites, exercises, labs, references and progress records;
+compare all unmatched material before removal. Consider converting the
+standalone lessons into section-level entries rather than losing that
+navigation. Do not merge Linear Algebra II or Tensor Rank and Arithmetic
+Tensor Geometry simply because they are related; they have separate goals.
+
+B. Substantial literal coverage · Electrical Engineering
+--------------------------------------------------------
+Destination: electrical | Electrical Engineering | electrical.html
+
+Candidate ID | Title | Prose match | Destination family | Retain/check
+electromagnetism | Electromagnetism | 81% | electromagnetism- | Gauge freedom, research context, practice and dedicated transfer problem.
+measurement | Measurement and Uncertainty | 68% | measurement- | General measurement examples, reading two edges, design and exhibition task.
+communication | Communication | 65% | communication- | Before-electricity history, Morse code, spark radio and message trace.
+power | Electricity Generation | 56% | power- | Origins, hand-dynamo workshop, bench measurements and design assessment.
+cpu | The Processing Unit | 49% | cpu- | Instruction execution, branches, pipelines, caches, translation and computer-architecture exercises.
+shannon | Shannon Entropy and Information Theory | 41% | shannon- | Typical sets, relative entropy, shared information, meaning and uncertainty examples.
+robotics | Robotics and its Muse | 35% | robotics- | Mechanical configuration, kinematics, locomotion, planning and integration.
+
+Recommendation: review electromagnetism, measurement, communication and
+power first for selective merging. The remaining three are meaningful, large
+partial matches, not deletion recommendations. Electrical Engineering has a
+different instructional path; CPU architecture, information theory and
+robotics warrant their own pages unless every unique outcome is retained.
+
+C. Overlap groups to inspect, but NOT deletion-ready
+---------------------------------------------------
+Smaller literal reuse or conceptual overlap; no claim that these pages are
+already fully taught elsewhere.
+
+sets | Sets, Functions and Relations -> structures (28% literal prose; sets-
+  family). This standalone lesson is part of the Logic path and has an
+  independent proof-oriented learning goal. Keep it; link or deduplicate the
+  repeated definitions only after checking the richer logic revision.
+light | Artificial Light -> electrical (19%; light-led, light-emit).
+  Retain the wider lighting history, sources and practical design.
+storage | Data Storage -> electrical (19%; storage-flash, storage-errors).
+  Retain storage media and system-level organization.
+optics | Optics -> electrical (10%; optics-detector).
+  Retain optical instruments, diffraction, imaging and the optics path.
+discrete | Counting and Graphs -> discretemath (counting, partitions,
+  orders), graphs (graph types, trees, walks, coloring) and graphenum
+  (counting graphs). Conceptual overlap across several lessons; keep the
+  introductory counting and recurrence course until a section-level
+  mapping demonstrates that every outcome is preserved.
+topology | Topology -> topspaces (open/closed sets, continuity and general
+  topology), topologyfields (branches and manifolds), algtopology (loops
+  and invariants). Keep the accessible first course; deeper treatments are
+  not interchangeable with its first examples.
+logisticmap | The Logistic Map and Its Bifurcation Diagram -> bifurcations
+  (maps, doubling), chaos (attractors, predictability and evidence), dynamics
+  (iteration and equilibria). The logistic map's explicit diagram, scaling,
+  windows and exact conjugacy make it a useful dedicated experiment.
+  Consider sharing exercises, not deleting the lesson.
+gametheory | Game Theory -> agents, algorithmicgames (strategy, equilibrium,
+  repeated play and auctions). Retain the introductory progression: the
+  more advanced treatments introduce other decision and mechanism topics.
+
+Before removing a candidate
+---------------------------
+1. Review its scope, each section, bibliography, diagrams, JS, skill file,
+   exercises and tests against the proposed retained home. Account for all
+   material excluded by the prose comparison, not just unmatched words.
+2. Preserve or replace the page's path node, prerequisites, related links,
+   glossary links, deep links, citations, question IDs and search terms.
+3. Plan redirects from old URLs and section anchors, including portable
+   edition routes; migrate bookmarks, completion and seen-section records
+   without making a completed short lesson count as a completed long one.
+4. Update the catalog and learning-path structure only after human approval;
+   stamp visibly revised destination pages and verify both normal and
+   portable editions. Update Releases and About when consolidation ships.
+5. Repeat this inventory after major content revisions. Counts and matches
+   are a snapshot; verify against the current sources before relying on them.
+
+No pages have been removed or merged as a result of this inventory.

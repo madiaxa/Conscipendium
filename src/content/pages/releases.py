@@ -19,6 +19,17 @@ def anchors(page):
     return PAPER.sub(lambda m: f'<div class="relItem" id="{paper_id(m[2])}"{m[1]}>{m[2]}</p></div>', page)
 
 
+def explorations(source):
+    """The titles and files of each lesson's own papers, which its contents list shows, by the address of the lesson."""
+    found = {}
+    for group in source.split('<div class="relGroup">')[1:]:
+        linked = re.search(r'href="([\w-]+\.html)#exploration"', group)
+        if linked:
+            found[linked[1]] = [(text(title), address) for address, title in
+                                re.findall(r'<h4><a href="(assets/papers/[^"]+)">(.*?)</a>', group)]
+    return found
+
+
 def index(source, by_id):
     """Directory records for the site search. A paper takes the subjects of the lesson its group links to."""
     lessons = {p['url']: p['cats'] for p in by_id.values()}

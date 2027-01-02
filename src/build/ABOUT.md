@@ -12,6 +12,6 @@ The builder and the tools for authors. Run each from the project root, as `pytho
 | `series.py` | Plans and adds the lessons of a series |
 | `paper_proofs.py` | Checks the Lean companions of the papers |
 | `offline.py` | Unfinished: packs the site into one file |
-| `edition.py`, `assess.py`, `model_file.py` | Parts the other tools use |
+| `edition.py`, `assess.py`, `model_file.py`, `search_index.py` | Parts the other tools use |
 
 Tests of these tools are in `tests/`.

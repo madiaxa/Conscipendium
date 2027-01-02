@@ -4,7 +4,11 @@
 
 # Local caches and system files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .DS_Store
 
 # Local archives

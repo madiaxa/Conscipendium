@@ -19,7 +19,7 @@ sheets={}
 moved=json.loads(read('meta/catalog.json'))['movedPages']
 for f in sorted(out.glob('*.html')):
  if f.name in moved:continue
- sheets[f.name]=inline(f.read_text().split('<body data-page="',1)[1].split('">',1)[1].split('</body>')[0])
+ sheets[f.name]=inline(f.read_text().split('<body data-page="',1)[1].split('">',1)[1].split('</body>')[0].replace('<script src="assets/theme.js"></script>',''))
 # A forecast can appear both as a thumbnail and as a link to the original.
 # Store the bytes once, even when several pages cite the same record.
 formats={'.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp'}

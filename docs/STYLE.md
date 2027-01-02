@@ -395,6 +395,15 @@ Use the full name in the contents list and at the first mention. After that, *th
 
 Every research paper includes [a Lean formalization](DESIGN.md#formalize-the-claim). Explain in one sentence what the proof covers. Name any unverified step and keep experimental results separate from the proof.
 
+### The box in the contents list
+
+The contents list shows the Exploration as one field in the highlight color, `--tint`, with a thin border. Everything else in the list stays on the plain ground, so a reader sees at once where established teaching ends.
+
+- The name *Conscipendium’s Exploration* stands once at the top. Below it come the sections and then, under “Papers and files,” the title of each paper with its format.
+- The current section has the ground of the page, `--paper`, and the red line and bold type that mark it elsewhere. Color alone never carries the message.
+- Use this field for the Exploration only. A second tinted field in the list would take away its meaning.
+- The titles come from Releases. Word them as [DESIGN.md](DESIGN.md#list-its-papers) describes.
+
 ### The warning
 
 An Exploration opens with a box that says how far the work has been checked. If no journal or conference has refereed it, the box is a warning, and its first words are “Not peer reviewed.” This invented example shows the format. Replace every detail with a fact about your work.
@@ -668,7 +677,9 @@ Color never carries meaning alone. Add a label, a pattern, a symbol or a differe
 | Narrow screens | The shared rules change at 960 and 700 pixels. Prefer these two before you add another width. |
 | Smallest screen | Everything works at 360 pixels without scrolling the page sideways. A wide table scrolls inside its own box. |
 | Header | It stays at the top. A link to a section must not land beneath it, which `scroll-margin-top` prevents. |
-| Panel of Browse and Search | It opens at the top of the window, in the place of the control that opened it. The field comes first, then the formats, then the subjects beside the results. Below 48 rem the subjects become a row, and below 700 pixels the panel fills the screen. The width counts in rem, so large text brings the narrow layout too. |
+| Panel of Browse and Search | It opens at the top of the window, in the place of the control that opened it. The field comes first, then the formats, then the subjects beside the results. The best match has a tinted field of its own, and only there does a title grow. Below 48 rem the subjects become a row, and below 700 pixels the panel fills the screen. The width counts in rem, so large text brings the narrow layout too. |
+| Settings | The choices stand beside a sample of text that stays in view. Below 44 rem the sample moves above them. With large text or on a short window it scrolls away. |
+| Footer | A field in the accent color across the whole window, and a quiet dark one in the dark themes. Four short columns stand beside one sentence and two buttons. Below 960 pixels the columns move under the sentence, and at 700 pixels they become two. |
 | Corners | About 13 pixels on an experiment or a card, and 6 to 9 on what stands inside it |
 | Shadow | None on a quiet page, except on a dialog, on the selected part of a switch and as the soft lower edge of a card on a page that opens on a color field |
 | Order | The order on a phone is the order in the source. Do not use CSS to move a result above the control that changes it. |
@@ -813,7 +824,8 @@ These are requirements, not refinements. A page that fails one of them is not fi
 1. **Keyboard.** Tab to the first control. Change it, read the result and return with Shift+Tab. Open and dismiss a dialog. Focus should return to the button that opened it.
 2. **Screen reader.** Listen to one complete prediction and answer. For the shadow example, you should hear the control name, its angle and a result in meters. Check that the result is announced once and focus stays on the slider.
 3. **Small screen.** At 360 pixels wide and 175% text size, try both themes. Read every label, reach both ends of a wide table and check that the whole page stays within the screen.
-4. **Preferences.** Try Parchment, Ocean and Monochrome, and the Midnight theme. Check the selected answer without color. Turn on Higher contrast, Underline links, Extra word and letter spacing and Reduce motion together. Restore defaults must leave saved lessons, test records and tutorial progress alone.
+4. **Preferences.** Try Parchment, Ocean and Monochrome, and the Midnight theme. Check the selected answer without color. Turn on Higher contrast, Underline links, Extra word and letter spacing and Reduce motion together. Press Restore defaults, then Undo restore. Both must leave saved lessons, test records and tutorial progress alone.
+5. **First moment.** Choose Dark and reload. The page must be dark from the first moment, without a white flash. Choose Midnight, press the sun in the header and then the moon. Midnight should return.
 
 ## Before and after
 

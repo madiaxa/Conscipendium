@@ -231,7 +231,6 @@ def render(header,footer,c,pages,draw,read):
 <section class="fieldBand makeBand" aria-labelledby="make">{bloom()}<div class="freshHead"><div><h2 id="make">Build your first project</h2><p>Try a first project in code, design or music.</p></div><a href="lessons.html#tutorials">All {len(c['tutorials'])} tutorials <span aria-hidden="true">→</span></a></div>
 <div class="makeCards cascade">{made}</div></section>
 {hundred(c)}
-<p class="promise">No account and no ads. Your progress stays in this browser. <a href="about.html">About Conscipendium</a></p>
 </main>'''+footer
 
 def artwork(s,draw):

@@ -212,7 +212,7 @@ For example, *Neural Networks* follows a shared working model from switches to s
 
 #### Publishing a division
 
-- For a chapter guide, add `chapters` to the catalog entry. Each row is `[firstSectionId, title, observableOutcome, checkQuestion, workedAnswer]`. Put the rows in reading order. Keep section ids stable. Use [the writing rules](STYLE.md#writing-for-every-depth) for titles and checks.
+- For a chapter guide, add `chapters` to the catalog entry. Each row is `[firstSectionId, title, observableOutcome, checkQuestion, workedAnswer]`. Put the rows in reading order. The last two fields are optional and come together. With them, the chapter ends in a box titled “Check your understanding.” Without them, the chapter has only its entry in the guide. Keep section ids stable. Use [the writing rules](STYLE.md#writing-for-every-depth) for titles and checks.
 - For a new page, retain the original address for the first outcome. Keep a signpost at each moved fragment and update incoming references, map choices, skill anchors, question targets, cases, glossary mentions, simulations and review links. Preserve bookmarks and transfer recorded answers by identity. A prior completion must never imply completion of new material.
 - Start at the first lesson, the later lesson and an old deep link. Follow each route to its practice and back. Verify that a person who arrives in the middle can begin without searching for a missing definition.
 
@@ -614,9 +614,20 @@ The question, and why the lesson leaves it open.
 # sources|Sources and further reading|Sources
 ```
 
-- Use `exploration` for the first section and begin new subsection ids with `exploration-`. When moving existing material, preserve public section ids so old links still work. The third field puts the name above these sections in the contents list. The sources need a label of their own, so that they do not seem to belong to the Exploration.
+- Use `exploration` for the first section and begin new subsection ids with `exploration-`. When moving existing material, preserve public section ids so old links still work. Give the third field, the name *Conscipendium’s Exploration*, to the first section only. It covers every section up to the next label, and the build stops if a later `exploration-` section repeats it. The sources need a label of their own, so that they do not seem to belong to the Exploration.
+- In the contents list the Exploration stands in [a box in the highlight color](STYLE.md#the-box-in-the-contents-list). The box holds its sections and the title of each paper or file. The builder reads those titles from Releases, so there is one place to write them.
 - Add one sentence with a link to `#exploration` to the box below the lead, and say there that the part is our own research.
 - Several contributors may add to one Exploration over time. Add a section for each new question, with its own warning if its state differs, and add a row to the credits.
+
+### List its papers
+
+The box in the contents list names every paper of the Exploration. To fill it:
+
+1. Add a group for the lesson to `src/content/pages/releases.txt`. Copy a neighboring group. Its introduction must link to `LESSON.html#exploration`, because that link tells the builder which lesson the group belongs to.
+2. Add one entry for each paper, Lean file or program, the newest first. The link in its `<h4>` gives the title and the file. Write a title that says what was found or asked, since a reader of the box sees nothing else. A file name or “Paper 3” says too little.
+3. Build, open the lesson and follow each title in the box.
+
+An Exploration without papers needs no group, and its box then holds only its sections. If it links to a file in `assets/papers/` and has no group, the build stops. `explorations` in `src/content/pages/releases.py` collects the titles, `render_lesson` in `build.py` puts them on the first section, and `contentsPart` in `shared.js` draws the box. A new kind of file needs a name in `format` there.
 
 ### Report a finding
 
@@ -853,14 +864,15 @@ Each part of the layout answers a question a reader has. Keep the reason in mind
 
 | Part | The question it answers |
 | --- | --- |
-| Header | How do I get to the lessons from here? One control in the middle holds Browse and Search, and both open the same panel. With an empty field the panel offers the last pages read, the parts of the site and the newest lessons. A subject or a format lists its titles from A to Z. Words search every title and the text of every page. On a phone the search button opens the panel. The menu button opens it too, or the contents of a lesson with a button for the panel at the top. |
+| Header | How do I get to the lessons from here? One control in the middle holds Browse and Search, and both open the same panel. With an empty field the panel offers questions to try, the last pages read, the parts of the site and the newest lessons. A subject or a format lists its titles from A to Z. Words search every title and the text of every page. The best match stands first, with the sections that are named after the words. On a phone the search button opens the panel. The menu button opens it too, or the contents of a lesson with a button for the panel at the top. |
 | Welcome page | Where can I start? The first lines say what the site is. The zoom asks a question at each step and links to the lesson that answers it. Suggestions answer “What suits me today?” by purpose and by time. Featured questions, a search of every title, a directory by subject, case studies, a way through each map, the newest lessons, a row of newly updated lessons and Random Page offer other ways in. The logo always returns here. |
 | Library page | What can I learn here, and what fits the time I have? Subjects stand in a column beside the cards, with the number of lessons in each. On a phone they become one row that scrolls sideways, so the first lesson stays near the top of the screen. |
 | Lesson Paths | What could I learn next, and how long will it take? Focused paths at `paths.html` lead to one goal, and broad ones show a whole subject with every place to turn off. |
 | Projects | What can I make and defend on my own? `projects.html` also pairs case studies. |
 | Laboratory | What can I play with? The page `topics.html` holds simulations for every subject. |
 | Saved | Where did I put it? Every card and page has a bookmark. The Saved view shows them as the same cards, then the pages opened recently. |
-| Settings | How can I read comfortably? The gear stands on every page and previews each change. Reading preferences and practice records use separate keys. |
+| Settings | How can I read comfortably? The gear stands on every page. Each choice shows what it does, a sample of text stays in view and every change applies at once. Restore defaults can be undone. Reading preferences and practice records use separate keys. |
+| Footer | Where else can I go from here? The parts of the site stand under Learn, Practice and Look up, in the order of the panel. The version, the license and a way back to the top come last. |
 | Top of a page | Is this the right page? The drawing from the library card stands beside the title, so the reader recognizes it. The subject, title, length, place on a Lesson Path and study time come before the first sentence. |
 | Box below the lead | Can I follow this? A `<p class="note">` in the overview is shown as a box, at a size meant to be read. Use it for the skills a lesson assumes and for what is invented. |
 | Contents list | Where am I, and what is left? It follows the reader down the page. On a phone it opens from the menu button. |
@@ -875,7 +887,7 @@ A reader who knows the subject can start with any format. A reader who knows the
 
 #### One index for seven formats
 
-Welcome, Browse and Search share the title index in `shared.js`. Build it from the catalog, the simulations in `topics.py`, the briefs in `projects.py` and the test groups. Keep one result per destination, including a test covering several lessons. Use its title, format, subject and aliases to find it. A title match comes before a match in a description. Search also finds sections. The lesson library keeps its own controls for length and reading time.
+Welcome, Browse and Search share the title index in `finder.js`. Build it from the catalog, the simulations in `topics.py`, the briefs in `projects.py` and the test groups. Keep one result per destination, including a test covering several lessons. Use its title, format, subject, aliases and section headings to find it. [How search ranks a page](#how-search-ranks-a-page) gives the order. Search also finds sections. The lesson library keeps its own controls for length and reading time.
 
 On Welcome, a subject opens its lessons and offers all formats. In the panel of Browse and Search, a subject, a format and the words in the field work together. Each count shows how many results selecting that option would leave. Keep the words when the reader changes the subject or the format. Offer a way to clear every filter even when the result is empty. Keep the existing addresses and keys for saved pages, progress and answers.
 
@@ -951,10 +963,26 @@ A change to the header, the footer, a shared style or a helper reaches every pag
 
 - Add one place for a new kind of page in the panel of Browse and Search and at the foot of every page. A page that stands in only one of them will be missed.
 - Keep names, order and icons the same in all of these places.
-- The panel of Browse and Search draws its subjects, counts and letters from the catalog, so a new lesson or subject needs no change there. It files a title without its first *The*, *A* or *An*, as an index does. The letters appear when more than 40 titles are shown. A new part of the site needs one line in `places` in `src/content/pages/shared.js`, with the words that should find it.
-- `openBrowse` draws the panel and `siteSearch` finds the results, both in `src/content/pages/shared.js`. The text of the pages loads with the first search, because the file is large. Until then, and without a connection, titles and headings still work.
+- The panel of Browse and Search draws its subjects, counts and letters from the catalog, so a new lesson or subject needs no change there. It files a title without its first *The*, *A* or *An*, as an index does. The letters appear when more than 40 titles are shown. A new part of the site needs one line in `places` in `src/content/pages/finder.js`, with the words that should find it, and one in `PARTS` in `src/content/pages/footer.py`. `tests/verify.cjs` fails when the two lists disagree.
+- `openBrowse` draws the panel and `siteSearch` finds the results, both in `src/content/pages/finder.js`. The text of the pages loads when the panel opens or the pointer reaches the search control, because the file is large. Until then, and without a connection, titles and headings still work.
+- A new setting needs a row in `settingChoices` or `settingSwitches` and a default in `appearance`, all in `src/content/pages/settings.js`, and a line in `look.js`, which puts it on the page. The builder also writes `look.js` into `assets/theme.js`. That small file runs before the page is drawn, so a dark page never flashes white.
 - Look at one page of each kind afterward: a lesson, a tutorial, a case study, a glossary entry, the library, a map, a test, a simulation and Welcome.
 - Test the narrowest screen first. Browse and Search stand in the middle of the header, so also look at windows 720 and 1,000 pixels wide, where the room on both sides of it is smallest.
+
+### How search ranks a page
+
+`siteSearch` gives every page a score and shows the highest first.
+
+1. **The words that matter.** Small words such as *how*, *does* and *the* are ignored, so “How does an engine work?” looks for *engine*. The list is `STOP_WORDS` in `src/build/search_index.py`. A search made only of small words keeps them.
+2. **Forms and beginnings.** *Derivatives* also finds *derivative*, and the first letters of a word find it while the reader is still typing.
+3. **Slips of the keyboard.** If no page has a word, the search takes the nearest word that the site does use and says so above the results. A word of four to seven letters allows one slip, and a longer one allows two. Shorter words and numbers are never changed.
+4. **Where the word stands.** `fieldWorth` counts a title most, then an earlier title, the aliases, the topic and a section heading. The text counts least. A word that few pages use counts more than a common one.
+5. **The whole title.** A page whose title is just what the reader typed comes first.
+6. **Every word.** Results hold all the words that matter. If no page does, the panel shows the pages with the most of them and says so.
+
+Before you change a weight, search for ten things you know the answer to and write down what comes first. Compare the list afterward. If a page is hard to find, first ask whether its `aliases` lack the word that readers use.
+
+`deeds` in `finder.js` lists things that search can do at once, such as changing the theme. `src/build/search_index.py` writes the words of the text into `assets/search.js` and explains the format of that file.
 
 ### Addresses
 
@@ -966,7 +994,7 @@ Keep every address and every section id once it is public. Other pages, test que
 
 `front.py` holds the text and the order of the blocks, and `front.js` runs them.
 
-- **Newest and updated lessons.** The builder picks the six newest lessons and the twelve most recently revised lessons whose update falls on a later UTC date than their creation. A same-day edit changes the footer but does not qualify as a later revision here. `FRESH` in `front.py` sets the twelve, and `check.py` expects the same number.
+- **Newest and updated lessons.** The builder picks the six newest lessons and the twelve most recently revised lessons whose update falls on a later UTC date than their creation. A same-day edit changes the dates at the end of the page but does not qualify as a later revision here. `FRESH` in `front.py` sets the twelve, and `check.py` expects the same number.
 - **Newly updated** is a row of title cards that the reader moves. `title_card` draws a card from the drawing, subject, name and length of a page, so a new lesson needs nothing more. Place the row directly after the illustrated opening and the eight library shortcuts. Keep the subject directory before the zoom so readers can reach a lesson quickly. Keep the water drop blue in both stories and on the About progress marker.
 - **The opening** is a lens that travels through the seven pictures of the zoom by itself. `bindPreview` in `zoom.js` runs it. It rests about six seconds at each stop, and `ASKS` in `front.py` gives the question beside the lens, in the order of `ZOOM`. `heroViews` frames each picture and `heroGlows` colors the light behind it, so a new step in the zoom needs a row in all three. The slider, the arrows and a click on the lens end the tour at the chosen stop. The last button stops all movement in the opening, and it has to stay, because the tour repeats. The opening also rests when it is out of view. With less motion the pictures change without a journey. Keep the ids apart from those of the scrolling and still drawings, and link each stop to its `scale-` anchor.
 - **Follow a lesson path** lists every map with one way through it. `walk` finds that way from the branches in the catalog, with at most five stops.
@@ -1141,9 +1169,9 @@ A lesson’s study time is its reading time plus three minutes for each experime
 
 ### What the reader’s browser remembers
 
-None of this is sent anywhere. Every key begins with `cp-`. Do not rename a key, or readers lose their record. When storage is not available, `pref` keeps the values until the page closes, and nothing else may break.
+None of this is sent anywhere. Every current key begins with `cscp-`. The earlier `cp-` keys migrate on load, preserving an existing current value if both exist. Do not rename keys without a migration, or readers lose their records. The confirmed Clear Conscipendium data action removes both namespaces, clears the temporary preference cache, and returns the reader to Welcome. It does not erase other websites or browser profiles. When storage is not available, `pref` keeps the values until the page closes, and nothing else may break.
 
-| Key after `cp-` | Contents |
+| Key after `cscp-` | Contents |
 | --- | --- |
 | the page’s `key` | `yes` for a saved page |
 | `key` and `-steps` | Ticked steps of a tutorial |
@@ -1379,7 +1407,10 @@ The Releases page is also indexed by the site search. Each paper and each versio
 | **Shared look and behavior** | |
 | `src/content/lessons/neural/neural.html` | The Neural Networks article, and the shell that every page shares. Preserve the first h1 and the boundaries of the article. |
 | `src/content/pages/style.css`, `src/content/pages/assets/mark.svg` | Colors, layout, components and the logo |
-| `src/content/pages/shared.js` | Search, settings, bookmarks, filters, dialogs, contents and the reusable controls |
+| `src/content/pages/shared.js` | Bookmarks, filters, dialogs, contents and the reusable controls |
+| `src/content/pages/finder.js`, `src/build/search_index.py` | The panel of Browse and Search, and [how search ranks a page](#how-search-ranks-a-page) |
+| `src/content/pages/settings.js`, `look.js`, `theme.js` | The settings, how they change the page, and the copy that runs before the page is drawn |
+| `src/content/pages/footer.py`, `src/content/pages/menus.css` | The footer, and the look of the footer, the settings and the panel |
 | `src/content/pages/learning.py`, `src/content/pages/journey.js`, `src/content/pages/learning.css` | [Learning routes](#learning-routes) |
 | `src/content/pages/directory.css`, `src/content/pages/fieldwork.css`, `src/content/pages/orbit.js` | Styles for the main pages and for investigations, and a model that a lesson and the Laboratory share |
 | **Pages with a look or a list of their own** | |
@@ -1690,6 +1721,8 @@ Each of these choices will look odd to somebody one day. Read the reason before 
 | Progress only in the browser | It keeps the promise of privacy. The cost is that a reader loses it with a new device. | A way to carry it over without an account |
 | Update times in UTC, to the second | Contributors in different time zones can tell which version is newer. | Nothing so far |
 | Browse and Search are one panel | Readers had to know whether they wanted to look around or look something up before they could begin, and a search lost its filters. The project owner asked for one on 29 December 2026. | Readers who miss a plain list |
+| The Exploration has one box in the contents list, with the titles of its papers | Its name stood above every section, and no reader could see which papers it held. The project owner asked for the box on 2 January 2027. | A list of papers so long that readers cannot reach the sources |
+| Search ranks pages by a score and corrects slips | A question typed in full found no title, a missing letter found nothing, and long lists came in no useful order. The project owner asked for a smarter search on 2 January 2027. | Searches whose best answer does not come first |
 | Lessons stay quiet, and a few pages have a look of their own | Display pages invite. Lessons need the reader’s attention for the subject. | A lesson that readers find dull for want of color |
 
 ## Acceptance checks

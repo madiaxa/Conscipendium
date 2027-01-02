@@ -4,7 +4,7 @@ Papers written for Conscipendium, with the files that belong to them. The build 
 
 ## Lean companions
 
-Each row names a PDF, its Lean 4 source, one entry point and the limits of the formalization. First and revised editions share a file where the same mechanism is under study. Read the revised paper for corrections. The two original tiling companions were supplied with the papers. OpenAI Codex added the other 19 companions on 29 December 2026. **Compiler verification of the new files is pending.** The target is Lean 4.37.1 with its bundled libraries. No Mathlib package is required.
+Each row names a PDF, its Lean 4 source, one entry point and the limits of the formalization. First and revised editions share a file where the same mechanism is under study. Read the revised paper for corrections. The two original tiling companions were supplied with the papers. OpenAI Codex added the other 19 companions on 29 December 2026. Lean 4.37.1 accepted the two original files and the companions for Nagata, the four children, finite contacts, compact stacks and the contact review on x86-64 Linux on 2 January 2027, with `-DwarningAsError=true`. So did the three Algebraic Structures files. None of these covers its whole paper or finding. **The 14 neural network companions have not been compiled.** The target is Lean 4.37.1 with its bundled libraries. No Mathlib package is required.
 
 Each neural network companion contains a calculation from the archived experiment as well as a statement about the method. The first seven studies use `optnet-review.json` or, for boundary merging, all 4,500 pairs of recorded losses. The next four use `optnet-transfer.json`. Differences are rounded to millionths before addition, with ties rounded to even. The three stream comparisons use the nine decimal places in `optnet-trials.csv`. The Python checker compares the Lean inputs with these files. Lean works on those numbers and makes no claim about how they were collected.
 
@@ -52,9 +52,9 @@ From this folder run `lean Nagata.lean` for one example. In the source tree run 
 | `aperiodic-model-geometries.pdf` | Strongly aperiodic tilings of the four-dimensional model geometries. Written by Claude on 24 December 2026. **Not peer reviewed and not verified.** Cited in Tiling the Planes. |
 | `AperiodicModels.lean` | Lean proofs of three short steps of that paper: gluing rigid labels, the pointer that never returns, and the short whole-number vector. Nothing else in the paper is checked. Check it with `lean AperiodicModels.lean` (Lean 4.37.1, no library). |
 | `tiling-review.pdf` | Reading notes and corrections for both original papers. The exact contact counts for b = 2 replace the printed figures on page 7 of the F⁴ paper. |
-| `finite-contacts.pdf` | Finite contacts over a hyperbolic hexagon. A proposed marked construction for F⁴ and higher-dimensional relatives under specified motions. **Not peer reviewed or formally verified.** |
-| `compact-stacks.pdf` | Two stacks on a compact cross section. Marked tilings on cylinders and products with a line, with a period test. **Not peer reviewed or formally verified.** |
-| `tiling-four-children.pdf` | Four children per box in F⁴, version 1. ChatGPT (OpenAI), 28 December 2026. Proposed 65-shape construction by geometry alone and one support with separate finite pair rules. Neither proof has independent or formal verification. |
+| `finite-contacts.pdf` | Finite contacts over a hyperbolic hexagon. A proposed marked construction for F⁴ and higher-dimensional relatives under specified motions. **Not peer reviewed. Only selected steps are formally verified.** |
+| `compact-stacks.pdf` | Two stacks on a compact cross section. Marked tilings on cylinders and products with a line, with a period test. **Not peer reviewed. Only selected steps are formally verified.** |
+| `tiling-four-children.pdf` | Four children per box in F⁴, version 1. ChatGPT (OpenAI), 28 December 2026. Proposed 65-shape construction by geometry alone and one support with separate finite pair rules. Neither proof has independent verification. Lean covers only wall arithmetic. |
 | `check_tiling_f4.py` | Run `python3 -B check_tiling_f4.py --list` here. Exact checks of the record enumeration, 8,192 examples, pair counts, triangle coefficients, Ricci contraction and two obstructions to periodic wall profiles. Python 3.11+ with the standard library. |
 | `check_extensions.py` | Independent exact contact calculations, rational mirrors, symmetric powers through degree eight and examples of stack periods. |
 
@@ -120,7 +120,7 @@ The 25 December review in Tiling the Planes covers all four drafts and the corre
 
 ## Gaussian prime recovery, 25 December 2026
 
-ChatGPT wrote GaussianRecovery.lean for the extraction section of The Riemann Zeta Function. Run `lean GaussianRecovery.lean` with Lean 4 and Std. Compiler verification is pending. The conditional theorem proves finite recovery from exact Euler coefficients using the explicitly stated Gaussian norm and classification hypotheses. It does not prove those inputs or the analytic continuation. The concluding examples exercise repeated factors, a lattice norm and a short coefficient table.
+ChatGPT wrote GaussianRecovery.lean for the extraction section of The Riemann Zeta Function. Run `lean -DwarningAsError=true GaussianRecovery.lean` with Lean 4 and Std. Lean 4.37.1 accepted it on x86-64 Linux on 2 January 2027, without errors or warnings. One deprecated lemma name was replaced first, because the earlier text failed under that option. `gaussian_recovery` depends on `propext`, `Classical.choice` and `Quot.sound`. The conditional theorem proves finite recovery from exact Euler coefficients using the explicitly stated Gaussian norm and classification hypotheses. It does not prove those inputs or the analytic continuation. The concluding examples exercise repeated factors, a lattice norm and a short coefficient table. The `Demo` section then runs `recover` on lattice counts through norm 200 and compares every norm with trial division in the Gaussian integers (25 norms with primes, 184 primes). That is a test, not a proof.
 
 ## Learning from a stream, 25 December 2026
 
@@ -144,6 +144,22 @@ Run in this directory with Rust (edition 2024) and Python 3.9 or later. Tested o
 The driver fixes comparisons before scoring. Seed 42 was for development. Seeds 1000 through 1011 generate training and switch streams. Offline tests use the seed plus 100000. The 888 records cover every arm and condition. For spread, mean_rate is the nominal specialist step before the gradient. Other studies leave that field at zero. Scores are percentages. Differences use paired runs before rounding. A screening rule of two points and nine strict wins is exploratory. There is no correction for the many secondary comparisons. The architecture encodes task identity, nuisance edits and a reliability cue by design.
 
 From src/papers/stream run `swift ../transfer/render.swift` on macOS to typeset just these papers. The earlier transfer directory has its own set of manuscripts.
+
+## Defsemization, 2 January 2027
+
+Claude Opus 5.6 (Anthropic) wrote these files for the Exploration at the end of Defsemization. **None is peer reviewed**, and no person has checked them. There is no separate paper. Lean 4.37.1 accepted all five Lean files on x86-64 Linux on 2 January 2027, with warnings treated as errors (`lean -DwarningAsError=true FILE`).
+
+| File | What it is |
+| --- | --- |
+| [Obviation.lean](Obviation.lean) | Lean 4 proofs about removing candidates from a search: `optimal_transfers`, `all_optimal`, `compose`, `chain`, `bound_rule`, `certificate` and others. `covering` uses whole-number values. `chain` covers finitely many steps. `bound_rule` keeps at least one best candidate and perhaps not all. |
+| [SharedRanking.lean](SharedRanking.lean) | Rules applied all at once: `shared_ranking` and its converse `ranking_exists`, with dominance and symmetry as cases, and an infinite set of sound rules that leaves nothing. |
+| [RunCertificates.lean](RunCertificates.lean) | Lower bounds on the length of a run: `sound`, `complete`, `simulation` and `merging`. Every step costs one. `complete` says nothing about the size of a certificate. |
+| [ErrorBudgets.lean](ErrorBudgets.lean) | How losses add, and what an error in the model costs: `losses_add`, `budget`, `model_error`, `model_error_tight`, `lead_survives`, `unseen`. Whole-number values. |
+| [ChangedSpecifications.lean](ChangedSpecifications.lean) | What survives a tighter or looser problem: `bound_survives`, `optimal_survives`, `feasibility_rule`, `match_rule`, `value_survives`. The change must be purely tighter or purely looser. |
+| `defsemization_pilot.py` | Two pilot studies with fixed seeds: adaptive cells against a uniform grid, and twelve proposed search rules on random grid games. Run `python3 -B defsemization_pilot.py`. It needs Python 3.11 or newer and only the standard library, and takes a few seconds. |
+| `defsemization-pilot.json` | The recorded output, which the lesson quotes. |
+| `defsemization_changes_pilot.py` | Two more pilots with fixed seeds: random sound rules applied together, and old results tested after one changed cell. It imports the game from `defsemization_pilot.py`, so keep both files in one folder. Takes about ten seconds. |
+| `defsemization-changes-pilot.json` | The recorded output of the second program. |
 
 ## Algebraic Structures
 

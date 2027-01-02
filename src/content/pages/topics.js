@@ -128,7 +128,7 @@
    notes.oninput=()=>{
     pref(key,notes.value)
     let stored=false
-    try{stored=localStorage.getItem('cp-'+key)===notes.value}catch{}
+    try{stored=localStorage.getItem('cscp-'+key)===notes.value}catch{}
     panel.querySelector('small').textContent=stored?'Saved in this browser':'Storage unavailable. Copy your notes before leaving.'
    }
   }

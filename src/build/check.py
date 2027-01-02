@@ -94,7 +94,8 @@ def read(path):
 catalog=json.loads(read(meta/'catalog.json'))
 catalog.update(edition.release())
 library=json.loads(read(out/'assets/catalog.js').split('=',1)[1].strip()[:-1])
-terms=json.loads(read(out/'assets/search.js').split('=',1)[1].strip()[:-1])
+search=json.loads(read(out/'assets/search.js').split('=',1)[1].strip()[:-1])
+assert search['sections']==sum(len(p['parts']) for p in library) and len(search['words'])==len(search['found'])
 pages={}
 for p in sorted(out.glob('*.html')):
  if p.name in catalog['movedPages']:continue
@@ -152,7 +153,7 @@ for p in library:
  assert 0<=s.find('last updated on <time datetime="'+p['updated'])<s.find('<br>Created on <time datetime="'+p['created']+'">'),p['id']+' needs its creation date below the last update'
  assert 'href="'+name+'"' in index
  for anchor,title in p['parts']:
-  assert anchor in pages[name].ids and anchor in terms[p['id']] and title
+  assert anchor in pages[name].ids and title
  if any(p['id'] in g['parts'] for g in catalog['tests']):assert 'href="tests.html#'+p['id']+'"' in s,p['id']
  if p['kind'] in ('lesson','case'):edition.validate_update(p)
  if 'T' not in p['updated']:assert p['updated']<'2026-12-23',p['id']+' needs a UTC time. Run python3 -B src/build/stamp.py '+p['id']
@@ -264,7 +265,7 @@ assert [known[k]['updated'] for k in revised]==sorted((p['updated'] for k,p in k
 row=welcome.split('id="freshRow"')[1].split('freshFoot')[0];assert row.count('class="titleCard"')==row.count('class="illustration"')==12,'Every lesson in Newly updated shows its title card'
 release=catalog['versionAnchor']
 assert 'href="#'+release+'"' in read(out/'releases.html').split('id="papers"')[0]
-assert 'Version '+catalog['version'] in about and all('>v'+catalog['version']+'</a>' in read(out/name) for name in pages)
+assert 'Version '+catalog['version'] in about and all('>Version '+catalog['version']+'</a>' in read(out/name) for name in pages)
 assert about.count('class="abStep"')==8 and welcome.count('class="slide"')>3 and all(p['url'] in welcome for p in catalog['lessons']) and about.count('class="puzzleArt"')==4 and '@@' not in about
 for p in library:
  if p['id'] in ('fractal','iterate'):
@@ -360,7 +361,7 @@ places=paths.index(catalog)
 for entry in catalog['lessons']:
  if 'chapters' not in entry:continue
  article=read(out/entry['url'])
- assert article.count('class="chapterGuide"')==1 and article.count('class="chapterCheck"')==len(entry['chapters']),entry['id']
+ assert article.count('class="chapterGuide"')==1 and article.count('class="chapterCheck"')==sum(len(row)==5 for row in entry['chapters']),entry['id']
  for anchor,title,*_ in entry['chapters']:
   assert 'href="#'+anchor+'">'+html.escape(title)+'</a>' in article,(entry['id'],anchor)
 for k in places:

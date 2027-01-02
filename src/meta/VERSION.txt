@@ -1,6 +1,6 @@
 version: 0.1.0
 released: 2026-12-31
-summary: Follow a bank payment, read Akkadian and investigate the May tornadoes. Explore the new Welcome, About and reading settings.
+summary: Study type, writing systems, Rattle and Defsemization; explore the rebuilt Color & Palette Studio, expanded reading settings and updated library search.
 
 # This file is the only place that says which version of Conscipendium this is.
 # To release a new one, change the three lines above, add an entry to src/content/pages/releases.txt and run: python3 -B src/build/build.py

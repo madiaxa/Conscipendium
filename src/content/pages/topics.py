@@ -46,7 +46,7 @@ SIMS={
  ('the-factory','The Factory','See how everyday products are made, then build a factory of your own.','Pick up almost anything on your desk. Thousands of others are exactly like it. Follow one through its factory, then build a line that can fill an order in time.','The order of the steps and the figures in the tour come from the sources named there. The pictures are simplified and not to scale. A real plant has far more machines, and some steps run in batches or in another building. In the factory you build, the times, prices, budget and faults are invented. One machine in each line spoils about one piece in ten by chance, and each run repeats the same chances. Workers, energy, repairs, noise and safety are left out, and a real factory is planned around them.',['factory','blueprint','organize']),
 ]),
 'art':('color',[
- ('palette-studio','Palette studio','Build five colors that work together.','Start from one color and a rule. Can people read text on each of the five?','Harmony rules are habits, not laws of nature. The contrast ratio follows the Web Content Accessibility Guidelines. Screens differ in the colors they show.',['color','logo','website']),
+ ('palette-studio','Color & Palette Studio','Choose four to seven colors and compare every pair.','Can two colors at 50% HSL lightness need opposite text colors? Select a swatch and change its hue.','The controls use 8-bit sRGB. Contrast estimates use WCAG 2.2. A hue relationship cannot guarantee readability.',['color','typography','logo','website']),
  ('perspective-room','A room in perspective','Move the eye and the vanishing points.','Boxes stand on a floor. What happens to them when you lower the horizon until you look up from the ground?','The drawing follows one or two vanishing points. A camera that tilts would need a third.',['perspective','rendering']),
  ('flipbook','Flipbook','Draw frames and play them.','Draw a ball, add a frame and draw it again, a little farther on. How many frames does a bounce need?','Your drawing stays in this page and disappears when you close it, unless you save the picture strip.',['animation','story']),
 ]),
@@ -111,7 +111,7 @@ SECTIONS={
  'function-grapher':'algebra#faregraph calculus#sketch','fractal-explorer':'fractal#mandelbrot','matrix-mover':'vectors#matrix',
  'beat-maker':'music#meters','tuning-keyboard':'xen#edo temperament#tuning','interval-trainer':'music#pitch',
  'bridge-builder':'mechanical#statics joining#loads','moon-landing':'moon#descent apollo13#path','steady-drone':'robotics#sensors','the-factory':'factory#bottleneck blueprint#fits organize#few',
- 'palette-studio':'color#legibility logo#color','perspective-room':'perspective#vanish','flipbook':'animation#spacing',
+ 'palette-studio':'color#legibility typography#reading logo#color','perspective-room':'perspective#vanish','flipbook':'animation#spacing',
  'price-finder':'economy#demand','order-book':'market#book flashcrash#book','bakery':'marketing#cost algebra#checkingmodels',
  'voting-methods':'vote#ranks','draw-districts':'vote#seats','rumor-network':'propaganda#effect',
  'find-the-quake':'plates#waves kamchatka#crossing','climate-dial':'climate#balance','weather-balloon':'weather#sounding flows#storms tornado2021#lid',
@@ -200,7 +200,7 @@ def page(header,footer,catalog,by_id,draw,tabs,normalize):
 <noscript><p>Enable JavaScript to open a simulation.</p></noscript>
 <div id="topicHub"><div id="topicFilter" hidden><label>Find <input type="search" id="topicFind" autocomplete="off" placeholder="Chess, climate, voting"></label><button type="button" class="secondary" id="topicRandom"><i data-icon="shuffle"></i>Surprise me</button><span id="topicCount" role="status">{total} simulations</span></div><p id="noTopics" hidden>No simulation fits. Try a shorter word.</p><div class="topicGrid">{cards}</div>{shelves(rows,by_id,normalize)}</div>
 <div id="simStage" hidden><div class="simTop"><a href="#overview"><i data-icon="left"></i>All topics</a><a id="simTopic" href="lessons.html" title="Lessons in this subject"></a></div><nav id="simTabs" aria-label="Simulations in this topic"></nav><h2 id="simName" tabindex="-1"></h2><div id="simModes" role="group" aria-label="Experiment mode"><button type="button">Explore</button><button type="button">Investigate</button><button type="button">Challenge</button></div><p id="simAsk"></p><div id="simPlan" class="experimentPlan" hidden></div><div class="lab" id="simBox"></div><div class="simFoot"><div><h3>What the model leaves out</h3><p id="simKnow"></p></div><div><h3>Explore the idea</h3><div id="simLinks"></div></div></div><nav id="simNear" aria-label="Other topics"></nav></div>
-<footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a></footer></main>'''+footer
+</main>'''+footer
 
 def missing(by_id):
  """The ids of lessons that a simulation names and the library no longer has."""

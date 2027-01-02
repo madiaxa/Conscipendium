@@ -84,7 +84,7 @@ const journey=(()=>{
  }
  addEventListener('pagehide',track)
  addEventListener('pageshow',render)
- addEventListener('storage',e=>{if(!e.key||e.key==='cp-'+slot||/-done$|-place$|-steps$/.test(e.key))render()})
+ addEventListener('storage',e=>{if(!e.key||e.key==='cscp-'+slot||/-done$|-place$|-steps$/.test(e.key))render()})
  document.addEventListener('visibilitychange',()=>{if(document.hidden)track()})
  document.addEventListener('change',e=>{if(e.target.matches?.('[data-step]'))render()})
  document.addEventListener('click',e=>{

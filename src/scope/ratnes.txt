@@ -1,0 +1,14 @@
+subject: Ratnes, a model of the Nintendo Entertainment System written to find the fastest way through a game and to prove that no faster one exists, from its first commit on 19 December 2026 to its state on 2 January 2027.
+kind: artifact
+origin: start
+design: console
+mechanism: lower, searches
+measurements: silicon, climb
+versions: withdrawn, climb
+use: records
+reception: reception
+legacy: lesson
+open: unsettled
+compared: Aloupis, Demaine, Guo and Viglietta, Classic Nintendo Games Are (Computationally) Hard, 2015, for what theory says about such games; the Ratnes documents on optimality, search and runs, January 2027; TASVideos, publication pages and movie rules, for how the community defines and judges a run; Aras, Gamizm, 31 December 2026, for an outside report
+left out: The instruction set of the processor, the memory-damaging glitch in detail and the proof scripts themselves, because the page is about what may be claimed. The documents are linked at a fixed commit.
+primary: ratlog, ratopt, ratwithdraw, ratgap, ratpunch, ratruns, hard, harder, cousot, pcc, sel4

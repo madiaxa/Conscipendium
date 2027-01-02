@@ -1,0 +1,42 @@
+# claims|Meaning of a verdict|claims|Read the conditions behind a verified build again|Judge the sentence “free of errors” in a report > rattle#trust
+A verified program has the contract|2|interpret|2=Undefined behavior is believed to be a matter of the contract alone.
+In Rattle, what does a build with|2|explain|1=Plain Rattle is believed to be as safe as Rust when its proofs are left out.
+A Rattle program is verified, and|2|judge|A verified program is believed to be fast, secret and always finished.
+A company writes: “Our product|2|judge|Verification is believed to be a property of a program without reference to a specification.
+# linear|Linear types and safe operators|linear|Use up the boarding pass again|Design a type that forces a last step > rattle#linear
+A type is linear. What happens|1|recall|1=Linear types are confused with types that are dropped automatically.
+Two unsigned bytes a and b|1|calculate|The bound is calculated for the smallest a and not for the largest.|Which a makes the sum largest?
+A language has linear types|2|apply|Returning a value is not seen as a use.
+Match each kind of type with|2|interpret|Linear and affine are believed to mean the same.
+# contracts|Contracts|strength|Play the lazy programmer again|State what a change in place keeps and what it changes > rattle#change
+A sorting function promises only|2|judge|1=The unchanged input is believed to be sorted.
+In design by contract, who|1|recall|1=The precondition is believed to be a test inside the function.
+A function `max(a, b)` has|2|apply|A postcondition is believed to describe the intended function by itself.|Try a function that returns something larger than both.
+A Rattle clause about|2|calculate|The value old is believed to be the one before the first call for all calls.
+A function withdraws an amount|3|design|Only the successful case is described.
+# proofs|Propositions, types and induction|propositions|Build the proofs of the connectives again|Prove a fact about lists of your own > rattle#induction
+In a proof assistant based on|2|explain|1=Termination of proofs is believed to be a matter of resources.
+Under the reading of propositions|2|interpret|An implication is believed to be a pair.
+A function on lists is defined|2|calculate|The doubling is applied to the items and not to the result for the rest.|Start with the last item.
+Prove by induction on lists|2|apply|The induction is done on the second list.
+# invariants|Invariants and termination|loops|Judge the candidates for the loop again|Prove a search with two bounds > rattle#bisect
+A function is proved to terminate|2|explain|1=Running out of stack is believed to contradict termination.
+A loop adds up a list|2|judge|A true statement is believed to be a sufficient invariant.
+Binary search halves a range|2|calculate|One million is believed to need a turn for every digit.|Which power of two first exceeds a million?
+Explain why a statement can|3|explain|An invariant is believed to be any fact that is always observed.
+# memory|Separation and concurrency|separation|Draw the two parts of memory again|Give levels to three locks > rattle#threads
+In separation logic, what does|2|recall|3=The separating conjunction is read as an ordinary “and”.
+Every thread takes its locks|3|explain|1=An order of locks is believed to forbid holding two.
+Two threads each add 1|1|calculate|Atomic additions are believed to get lost like ordinary ones.
+In separation logic, x ↦ 3|2|apply|Two equal statements are believed to be compatible with each other.
+# compiler|A compiler with proofs|pipeline|Follow one function through the stages again|Compare each stage with that of an ordinary compiler > rustc#route
+A borrow checker is not trusted|2|explain|1=Every part of a compiler is believed to be able to cause a false theorem.
+A compiler translates each|2|explain|2=The names of types are believed to be enough to handle their values.
+Put the stages of a compiler|2|recall|Borrows are believed to be checked on the text.
+A compiler generates proofs|2|judge|The search for proofs is believed to belong to the trusted base.
+A theorem about a compiler says|3|explain|The executable is believed to have to show every behavior of the source.
+# trust|Trust and comparison|trust|Go through the layers of trust again|Examine a contract from a crate that you do not know > rattle#audit
+A compiler’s source is harmless|1|recall|2=The attack is attributed to an early paper on verification.
+A formal model of a processor|3|judge|1=A model is believed to need exact agreement with the chip for any use.
+Match each verified system|2|recall|All verified systems are believed to end at the same layer.
+A theorem prover has accepted|2|judge|A proof by a machine is believed to be less reliable than one by a person.

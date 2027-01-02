@@ -1,0 +1,15 @@
+subject: Rattle is a programming language like Rust in which contracts are proved by the proof assistant AnTT, and the lesson teaches its purpose, its compiler and how to write and prove programs in it.
+kind: lesson
+words: 33540
+foundations: ownership, contracts, terms
+mechanism: pipeline, mir, proving, theorem
+worked: bisect, byhand, examples
+limits: trust, claims
+evidence: kernel, processor
+applications: workflow, choosing
+mistakes: mistakes, strength
+advanced: separation, sharing, bootstrap
+transfer: transfer
+compared: The Rattle project's guide, reference and compiler documents, December 2026; The Rust Programming Language, by Klabnik, Nichols and Krycho, for the range of everyday topics; Software Foundations, volumes 1 and 2, for the order of logic, types and program proofs; Leino, Program Proofs, 2023, for contracts, invariants and termination
+left out: The layout of AnTT's term tables, the full list of assembly forms, and proofs about asynchronous executors, because each needs the source open beside it.
+primary: readme, guide, ref, threat, overview, hoare, compcert, thompson

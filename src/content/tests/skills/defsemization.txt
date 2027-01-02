@@ -1,0 +1,58 @@
+# formal|Formal statements|targets|Practice turning wishes into testable demands|State a specification that excludes lazy solutions > defsemization#targets
+Which kind of logic is made for|1|recall|Any logic is believed to express order in time.
+A function sort takes a list. Which|2|interpret|Order alone is believed to describe sorting.|Which lazy function returns something ordered?
+A cylinder must have an outer width|2|calculate|The wall is subtracted once from the width and not twice.|How wide is the cavity?
+A client asks for “a chair that|3|design|A measure is believed to be the same as the wish behind it.
+# optimum|Valid and best|satisfy|Separate one valid solution from a claim about all|Grade the evidence behind a record > defsemization#crowns
+A program finds a schedule that meets|1|explain|1=A valid solution is taken for an optimal one.
+You minimize a cost. Your best feasible|1|calculate|A lower bound is taken for a value that some design reaches.
+Four designs have (cost, mass): A (4,|2|apply|Only the design that is best in one objective is accepted.|Is there a design that is better than C in both numbers?
+Match each result of an optimization with|2|judge|The best design found is called a global optimum.
+Over all real x with 0 <|2|explain|2=A smallest positive real number is believed to exist.
+# prune|Sound elimination|soundness|Repeat what a removed candidate needs|Prove a rule of your own > defsemization#rules
+In a search for the cheapest plan,|1|explain|Plans that are worse than average are believed to be safe to drop.
+Branch and bound minimizes a cost. The|2|apply|A part is dropped only if its bound is strictly above the best known cost, although one solution suffices.|Could the part with bound 40 hold something better than 40?
+Two elimination rules are each safe when|3|design|Rules that are safe alone are believed to be safe together.
+Prove that a best element b of|3|explain|The case of a removed element is forgotten.
+A faulty rule was used in a|2|judge|A faulty rule is believed to spoil even direct evaluations.
+Sort the ways of shrinking a search|1|interpret|Beam search is believed to keep an optimum.
+# grid|Grids and cells|grid|Count cells and apply the error bound again|Bound whole cells instead of points > defsemization#adaptive
+A grid has 20 cells along each|1|calculate|2=The factors of the axes are added instead of multiplied.
+A function on an interval changes by|2|calculate|The full width of the cell is used instead of half of it.|How far is the farthest point of a cell from its center?
+A grid search over 10,000 designs finds|2|explain|An empty search is taken as proof that nothing exists.
+An objective function may jump anywhere by|2|judge|1=Many evaluations are believed to bound the error of every function.
+With x in [2, 3] and y|3|calculate|The lower end of x is subtracted from the lower end of the product.|Which value of x makes the difference smallest?
+# states|States and searches|game|List everything that affects the future|Say what one bad rule does to a proof > defsemization#wrong
+A robot can stand on 12 squares,|1|calculate|The numbers of values are added.
+Two input sequences of equal length lead|1|explain|3=The history is believed to matter although the state is the same.
+A search for the fastest route treats|2|explain|Equal positions are believed to be equal states.
+A beam search with width 500 finds|3|judge|A good score is believed to turn a beam search into a proof.
+A search guided by an estimate h|3|apply|Any plausible estimate is believed to be safe.
+# certify|Certificates and bounds|easier|Work through the small certificate again|Read how a bound is proved for a whole console > ratnes#lower
+Prove that no run reaches the goal|2|explain|A lower bound is believed to need a list of all runs.
+To bound the running time of a|3|explain|1=A model that allows too much is believed to be useless.
+Least numbers of steps in easier versions|1|interpret|3=A lower bound is taken for an upper bound.|Which of the three statements is the strongest?
+A lower bound of 40 steps is|2|judge|2=Existence is taken for a promise about the time of a search.
+You want a lower bound on the|3|design|A demand is added and not dropped, so the easier problem loses real solutions.|Which demand makes the problem hard?
+# models|Models and the world|beam|Separate doubt in numbers from missing physics|Plan a test that could refute a model > defsemization#iteration
+A beam design is proved optimal for|2|judge|1=A claim about infinitely many cases is believed to be unprovable.
+The sag of a beam is proportional|2|calculate|A lower stiffness is believed to reduce the sag.
+Engineers distinguish verification from validation. Sort the|1|interpret|Meeting the specification is taken for meeting the need.
+For which task does building physical prototypes|2|judge|Every design is believed to need physical prototypes.
+Writing and checking a formal model costs|2|calculate|The cost of writing the model is left out of the comparison.
+# checked|Checked proposals|gate|Sort proposals by what can check them|Design a gate for an unreliable proposer > defsemization#ai
+A language model supplies a long proof,|2|judge|2=A proof is believed to inherit the unreliability of its author.
+A short program passes 1,000 random tests|3|design|Many passed tests are taken as proof for all inputs.
+Put the steps of counterexample-guided synthesis in|2|explain|The loop is believed to stop as soon as the examples pass.
+A model whose errors you cannot predict|2|apply|Every use of an unreliable assistant is believed to endanger the result.
+# limits|Limits of search|impossible|Count what remains after a reduction|Explain which limits are theorems > defsemization#remainder
+Why can no program decide, for every|1|explain|2=Undecidability is believed to be a lack of computing power.
+A search space has 2⁶⁰ candidates. A|2|calculate|A removed share above 99.9% is believed to leave few candidates.|Write 1,024 as a power of 2.
+A report says that a preprocessing step|2|judge|A large removed share is believed to make a problem easy.
+Averaged over all possible objective functions on|3|recall|2=Learning is believed to help on every problem.
+# change|Errors and changed demands|exploration-budget|Add up the losses in the mug example again|Decide which results survive a change in your own project > defsemization#exploration-changes
+A model is off by at most|1|calculate|The error of the model is counted once and not twice.
+In a simulation the best plan takes|2|calculate|The lead is compared with the error and not with twice the error.|How much can the two times move toward each other?
+A demand of a design problem becomes|2|judge|Every old result is believed to be lost after a change.
+A cheapest bridge design was proved optimal.|2|explain|1=A proof is believed to end with every change of the problem.
+Rule A removes x because of y.|3|explain|3=Ties are believed to forbid every removal.

@@ -14,7 +14,7 @@ search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
 case:'<path d="M4 4h11l5 5v11H4Z M15 4v5h5"/><circle cx="11" cy="13.5" r="3"/><path d="m13.3 15.8 2.5 2.4"/>',
 book:'<path d="M12 6C9 4 5 4 2 4.8v15c3-.8 7-.8 10 1.2 3-2 7-2 10-1.2v-15C19 4 15 4 12 6Zm0 0v15"/>',
 bookmark:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/>',
-left:'<path d="m15 6-6 6 6 6"/>',right:'<path d="m9 6 6 6-6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',
+up:'<path d="m6 15 6-6 6 6"/>',left:'<path d="m15 6-6 6 6 6"/>',right:'<path d="m9 6 6 6-6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',
 moon:'<path d="M21 13a9 9 0 0 1-10-10 9.1 9.1 0 1 0 10 10Z"/>',
 sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
 panel:'<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M9 4v16"/>',
@@ -35,7 +35,20 @@ download:'<path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/>'};
 const icon=k=>'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24">'+paths[k]+'</svg>';
 $$('[data-icon]').forEach(e=>e.outerHTML=icon(e.dataset.icon));
 const sections=$$('main section'), nav=$('#toc'), body=document.body;
-if(nav)nav.innerHTML=sections.map(e=>(e.dataset.group?'<h4>'+e.dataset.group+'</h4>':'')+'<a href="#'+e.id+'">'+e.dataset.name+'</a>').join('');
+// A label starts a part of the contents. Conscipendium's Exploration stands in a box with the titles of its papers.
+function contentsPart(part){
+ const label=part[0].dataset.group,papers=part[0].dataset.papers&&JSON.parse(part[0].dataset.papers)
+ const links=part.map(e=>'<a href="#'+e.id+'">'+e.dataset.name+'</a>').join('')
+ if(!papers)return (label?'<h4>'+label+'</h4>':'')+links
+ const format={pdf:'PDF',lean:'Lean',py:'Python'}
+ const list=papers.map(([title,file])=>'<li><a href="'+esc(file)+'">'+esc(title)+' <small>'+(format[file.split('.').pop()]||'File')+'</small></a></li>').join('')
+ return '<div class="tocExploration" role="group" aria-labelledby="tocExploration"><h4 id="tocExploration">'+label+'</h4>'+links+(list?'<h5>Papers and files</h5><ul>'+list+'</ul>':'')+'</div>'
+}
+if(nav){
+ const parts=[]
+ sections.forEach(e=>{if(e.dataset.group||!parts.length)parts.push([]);parts.at(-1).push(e)})
+ nav.innerHTML=parts.map(contentsPart).join('')
+}
 let current;
 function sync(){
  const now=sections.filter(e=>e.getBoundingClientRect().top<135).pop()||sections[0];
@@ -55,11 +68,59 @@ function range(el,id,label,min,max,step,val,fn,format=String){
 function group(selector,fn){$$(selector+' button').forEach((b,i,ar)=>{b.setAttribute('aria-pressed',String(b.classList.contains('active')));b.onclick=()=>{ar.forEach(a=>{a.classList.toggle('active',a===b);a.setAttribute('aria-pressed',String(a===b))});fn(i,b.textContent)}})}
 const sub=i=>'₀₁₂₃₄₅₆₇₈₉'[i],round=(n,d=3)=>Number(n).toFixed(d).replace('-','−');
 const modal=$('#modal'),cache=location.portable?bookPreferences:{};
-let storageUnavailable=false
+let storageUnavailable=false,clearingBrowserData=false
+// Migrate old keys once, without overwriting a newer record or losing a value
+// if the browser refuses a write. Leave unrelated origin data untouched.
+function migrateConscipendiumData(storage){
+ const keys=Array.from({length:storage.length},(_,index)=>storage.key(index))
+ for(const key of keys){
+  if(!key?.startsWith('cp-'))continue
+  const destination='cscp-'+key.slice(3)
+  const value=storage.getItem(key)
+  if(value!==null&&storage.getItem(destination)===null)storage.setItem(destination,value)
+  storage.removeItem(key)
+ }
+}
+try{migrateConscipendiumData(localStorage)}catch{/* A failed copy leaves the old value available. */}
 function pref(k,v){
- if(v!==undefined)cache[k]=v;
- if(storageUnavailable)return cache[k];
- try{if(v!==undefined)localStorage.setItem('cp-'+k,v);const stored=localStorage.getItem('cp-'+k);if(stored!==null)cache[k]=stored;return stored??cache[k]}catch{storageUnavailable=true;return cache[k]}
+ // Leaving a reset page must not save progress again from a pagehide handler.
+ if(clearingBrowserData)return undefined
+ if(v!==undefined)cache[k]=v
+ if(storageUnavailable)return cache[k]
+ try{
+  if(v!==undefined)localStorage.setItem('cscp-'+k,v)
+  const stored=localStorage.getItem('cscp-'+k)??localStorage.getItem('cp-'+k)
+  if(stored===null)delete cache[k]
+  else cache[k]=stored
+  return stored??undefined
+ }catch{storageUnavailable=true;return cache[k]}
+}
+// Remove only the application's records, including keys from older editions.
+function eraseConscipendiumData(storage,memory){
+ const keys=Array.from({length:storage.length},(_,index)=>storage.key(index))
+ for(const key of keys)if(key?.startsWith('cscp-')||key?.startsWith('cp-'))storage.removeItem(key)
+ for(const key of Object.keys(memory))delete memory[key]
+ // Notify other open tabs without leaving a persistent reset record.
+ storage.setItem('cscp-clear-signal',String(Date.now()))
+ storage.removeItem('cscp-clear-signal')
+}
+function returnToWelcome(){
+ clearingBrowserData=true
+ for(const key of Object.keys(cache))delete cache[key]
+ if(location.portable){
+  window.location.hash='index.html/'
+  window.location.reload()
+ }else location.replace('index.html')
+}
+function clearBrowserData(){
+ try{
+  eraseConscipendiumData(localStorage,cache)
+ }catch{
+  for(const key of Object.keys(cache))delete cache[key]
+  return false
+ }
+ returnToWelcome()
+ return true
 }
 // Carry a reader's records from a lesson that became part of another one. The sections named here teach the same material.
 for(const [old,now,parts] of [['compose','music'],['interactive','contribute',['outcome','learning','controls','feedback','access','pilot']],['messaging','internet',['local','receipt','sync','private','groups']]]){
@@ -75,7 +136,6 @@ for(const [old,now,parts] of [['compose','music'],['interactive','contribute',['
  if(pref('recent-page')===old)pref('recent-page',now)
  if(list('recents').includes(old))pref('recents',JSON.stringify([...new Set(list('recents').map(id=>id===old?now:id))]))
 }
-const appearance={theme:'light',palette:'classic',font:'Original',zoom:'100',width:'Normal',density:'Comfortable',spacing:'no',contrast:'no',links:'no',motion:'no'};
 const media=q=>typeof matchMedia==='function'?matchMedia(q):{matches:false};
 const darkOS=media('(prefers-color-scheme: dark)'),stillOS=media('(prefers-reduced-motion: reduce)');
 if(!pref('reduce-motion')&&['yes','no','full'].includes(pref('motion'))) {
@@ -85,7 +145,7 @@ if(!pref('reduce-motion')&&['yes','no','full'].includes(pref('motion'))) {
 // The setting is yes, no or full. Full means that the reader wants motion here although the device asks for less.
 const reduceMotion=()=>pref('reduce-motion')==='yes'||stillOS.matches&&pref('reduce-motion')!=='full';
 function allowMotion(on){pref('reduce-motion',on?(stillOS.matches?'full':'no'):'yes');stylePage()}
-const zoomLevel=()=>Math.min(175,Math.max(90,Number(pref('zoom'))||Math.round(Number(pref('size')||1.13)/1.13*100)||100));
+const zoomLevel=()=>zoomFrom(pref);
 // The logo in the header is drawn in the main color of the palette. The icon in the browser tab is redrawn to match.
 function paintIcon(){
  const link=$('link[rel="icon"]'),mark=$('.brand svg');
@@ -94,22 +154,9 @@ function paintIcon(){
  link.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"').replace('currentColor',color))
 }
 function stylePage(){
- const theme=pref('theme')||'light';
- const dark=theme==='system'?darkOS.matches:theme==='dark'||theme==='midnight';
- body.classList.toggle('dark',dark);
- body.classList.toggle('midnight',theme==='midnight');
- body.dataset.theme=theme;
+ const dark=wearSettings(pref,{dark:darkOS.matches,still:stillOS.matches});
  const quick=$('.quickTheme');quick.innerHTML=icon(dark?'sun':'moon');
  quick.title=dark?'Use light theme':'Use dark theme';quick.setAttribute('aria-label',quick.title);
- body.dataset.palette=pref('palette')||'classic';
- body.dataset.font=pref('font')||'Original';
- body.dataset.width=pref('width')||'Normal';
- body.dataset.density=pref('density')||'Comfortable';
- for(const key of ['contrast','links','spacing'])body.classList.toggle('extra-'+key,pref(key)==='yes');
- body.classList.toggle('lessMotion',reduceMotion());
- body.classList.toggle('moving',!reduceMotion());
- body.classList.toggle('largeText',zoomLevel()>=130);
- document.documentElement.style?.setProperty('font-size',zoomLevel()+'%');
  paintIcon();syncSaved();
  if(!page)return;
  const saved=pref(page.key)==='yes',title=saved?'Remove from saved':page.kind==='term'?'Save entry':page.kind==='tutorial'?'Save tutorial':page.kind==='case'?'Save case study':page.kind==='page'?'Save page':'Save lesson';
@@ -130,72 +177,18 @@ function openDialog(title,s,style=''){
 }
 modal.onclick=e=>{if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()}if(e.target.closest('a'))modal.close()};
 let copy=async(t,el)=>{try{await navigator.clipboard.writeText(t);return true}catch{if(el.select)el.select();else{const rg=document.createRange();rg.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(rg)}try{return document.execCommand('copy')}catch{return false}}};
-function openSettings(){
- const choices = {
-  theme:['Theme', {light:'Light', dark:'Dark', midnight:'Midnight', system:'Follow device'}],
-  palette:['Accent', {classic:'Classic red', rust:'Rust', sunset:'Coral', sunflower:pref('theme')==='dark'||pref('theme')==='midnight'?'Sunflower':'Ochre', mocha:'Mocha', monochrome:'Monochrome', sea:'Ocean', forest:'Forest', plum:'Plum', sand:'Parchment'}],
-  font:['Typeface', {'Original':'Original', 'Sans serif':'Sans serif', Serif:'Serif', Verdana:'Verdana', Mono:'Monospace'}],
-  width:['Line length', {Normal:'Standard', Narrow:'Narrow', Wide:'Wide'}],
-  density:['Line spacing', {Comfortable:'Comfortable', Compact:'Compact', Spacious:'Spacious'}]
+// A change in another tab reaches this one.
+addEventListener('storage',e=>{
+ if(e.key==='cscp-clear-signal'){
+  if(e.newValue!==null)returnToWelcome()
+  return
  }
- const toggles = {contrast:'Higher contrast', links:'Underline links', spacing:'Extra word and letter spacing', motion:'Reduce motion'}
- const select = key => {
-  const [title, values] = choices[key]
-  const options = Object.entries(values).map(([v,label])=>'<option value="'+v+'">'+label+'</option>').join('')
-  return '<label>'+title+'<select id="opt-'+key+'">'+options+'</select></label>'
- }
- const flags = Object.entries(toggles).map(([k,v])=>
-  '<label class="toggleRow"><input type="checkbox" id="opt-'+k+'"><span>'+v+'</span></label>').join('')
- openDialog('Settings',
-  '<div id="options"><section class="settingsSection"><h4>Appearance</h4><div class="settingsGrid">'+select('theme')+select('palette')+'</div>'+
-  '<div class="palettePreview" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>'+
-  '<small id="contrastNote" hidden>Higher contrast overrides your accent. Your selection is saved.</small></section>'+
-  '<section class="settingsSection"><h4>Reading</h4><div class="settingsGrid">'+select('font')+select('width')+select('density')+'</div>'+
-  '<div class="readingSample"><strong>Reading preview</strong><p>A drop of water rises from the sea. <a href="about.html#journey">Follow its journey</a> through a cloud.</p></div>'+
-  '<label class="zoomRow">Text size <output id="zoomValue" for="opt-zoom"></output><input type="range" min="90" max="175" id="opt-zoom"></label></section>'+
-  '<section class="settingsSection"><h4>Accessibility</h4><div class="settingsGrid">'+flags+'</div>'+
-  '<small id="motionNote" hidden>Your device requests less motion. Clear “Reduce motion” to play animations here.</small></section>'+
-  '<p class="prefsNote" id="settingsState" role="status"></p></div>'+
-  '<div class="prefButtons"><button class="secondary" id="resetAppearance">Restore defaults</button><button class="primary" data-action="close">Done</button></div>',
-  'settings')
- const control = key => $('#opt-'+key)
- function refreshSettings(){
-  for(const k of Object.keys(choices)){
-   const saved = pref(k)
-   control(k).value = Object.hasOwn(choices[k][1], saved) ? saved : appearance[k]
-  }
-  for(const k of Object.keys(toggles)) control(k).checked = k==='motion' ? reduceMotion() : pref(k)==='yes'
-  const sunflower = control('palette').querySelector('option[value="sunflower"]')
-  if(sunflower) sunflower.textContent = pref('theme')==='dark'||pref('theme')==='midnight' ? 'Sunflower' : 'Ochre'
-  control('zoom').value = zoomLevel()
-  control('zoom').setAttribute('aria-valuetext', zoomLevel()+' percent')
-  $('#zoomValue').textContent = zoomLevel()+'%'
-  $('#motionNote').hidden = !stillOS.matches
-  $('#contrastNote').hidden = !control('contrast').checked
-  $('#settingsState').textContent = storageUnavailable ? 'Storage is unavailable. These changes apply to this page only.' : 'Changes apply immediately and are saved in this browser.'
- }
- for(const key of Object.keys(appearance)){
-  const input = control(key)
-  input.oninput = () => {
-   if(key==='motion') allowMotion(!input.checked)
-   else {
-    pref(key, key in toggles ? (input.checked ? 'yes' : 'no') : input.value)
-    stylePage()
-   }
-   refreshSettings()
-  }
- }
- $('#resetAppearance').onclick = () => {
-  for(const [key,v] of Object.entries(appearance)) pref(key==='motion'?'reduce-motion':key, v)
+ if(!e.key){for(const key of Object.keys(cache))delete cache[key];stylePage()}
+ else if(e.key.startsWith('cscp-')||e.key.startsWith('cp-')){
+  if(e.newValue===null)delete cache[e.key.slice(e.key.startsWith('cscp-')?5:3)]
   stylePage()
-  refreshSettings()
-  $('#settingsState').textContent = 'Defaults restored. '+$('#settingsState').textContent
  }
- stillOS.addEventListener?.('change',refreshSettings)
- modal.addEventListener('close',()=>stillOS.removeEventListener?.('change',refreshSettings),{once:true})
- refreshSettings()
- modal.scrollTop=0
-}
+},typeof signal!=='undefined'&&signal instanceof AbortSignal?{signal}:{});
 for(const m of [darkOS,stillOS])m.addEventListener?.('change',stylePage,typeof signal!=='undefined'&&signal instanceof AbortSignal?{signal}:{});
 const destinations=library.filter(p=>p.kind==='lesson'||p.kind==='tutorial'||p.kind==='case');
 function openRandom(){
@@ -284,111 +277,11 @@ function celebrate(){
  }
  requestAnimationFrame(draw)
 }
-const kindNames={lesson:'Lessons',tutorial:'Tutorials',case:'Case studies',sim:'Simulations',project:'Projects',test:'Tests',term:'Glossary',release:'Releases'};
-const kindLabels={lesson:'Lesson',tutorial:'Tutorial',case:'Case study',sim:'Simulation',project:'Project',test:'Test',term:'Glossary',release:'Release',page:'About this site'};
-const browseLabel=p=>[kindLabels[p.kind],p.reviewStatus?.replace(/^./,c=>c.toUpperCase()),p.category||subjects[p.cats[0]],p.kind==='sim'?'':p.time||p.length.split(' · ')[0].replace(' read','')].filter(Boolean).join(' · ');
-const fileName=p=>normalized(p.name).replace(/^(the|an?) /,'');
-// Browse and Search open the same panel. An empty field shows ways in, a subject or a format lists its titles from A to Z, and words search titles and the text of every page.
-const partIcons={lesson:'book',tutorial:'tools',case:'case',sim:'play',project:'tools',test:'quiz',term:'term',release:'news',section:'section',page:'info'};
-function openBrowse(subject='start',format='all',query='',typing=false){
- const shelves=[['start','Start'],['all','All subjects'],...Object.entries(subjects).sort((a,b)=>(a[0]==='project')-(b[0]==='project')||a[1].localeCompare(b[1]))];
- const kinds=[['all','Everything'],...Object.entries(kindNames),['section','Inside pages']];
- const choices=(list,attr)=>list.map(([key,name])=>'<button type="button" '+attr+'="'+key+'"><span>'+name+'</span><span class="count"></span></button>').join('');
- const titles=browseIndex.filter(t=>t.p.kind!=='page');
- let topic=subject,kind=format,limit=60;
- openDialog('Browse and search','<div class="finderField"><label for="browseFind">'+icon('search')+'</label><input type="search" id="browseFind" aria-label="Search titles and the text of every page" autocomplete="off" spellcheck="false" placeholder="Search titles and every page" aria-controls="browseResults"><button type="button" id="browseClear" hidden>Clear</button></div>'+
-  '<div class="finderKinds" role="group" aria-label="Format">'+choices(kinds,'data-kind')+'</div>'+
-  '<div class="finderBody"><div class="finderShelves" role="group" aria-label="Subjects">'+choices(shelves,'data-shelf')+'</div>'+
-  '<div class="finderList" id="finderList"><div class="finderHead"><h4 id="browseTitle"></h4><p id="browseCount" role="status"></p><a id="browseMore"></a></div><div class="finderLetters" id="browseLetters" role="group" aria-label="Go to a letter"></div><div id="browseResults"></div></div></div>'+
-  '<div class="finderFoot"><p><kbd>↑</kbd><kbd>↓</kbd> move <kbd>Enter</kbd> open <kbd>Esc</kbd> close</p><button type="button" data-action="random">'+icon('shuffle')+'Random Page</button></div>','finder');
- const find=$('#browseFind'),results=$('#browseResults'),letters=$('#browseLetters'),list=$('#finderList');
- find.value=query;
- const block=(title,rows,style='')=>rows.length?'<section class="finderGroup '+style+'"><h5>'+title+'</h5><ul>'+rows.join('')+'</ul></section>':'';
- const draw=()=>{
-  const words=searchWords(find.value||''),marked=name=>markWords(name,words);
-  const row=(name,text,url,mark,here)=>'<li><a href="'+esc(url)+'"'+(here?' aria-current="page"':'')+'>'+icon(mark)+'<span><b>'+marked(name)+'</b><small>'+esc(text)+'</small></span></a></li>';
-  const titleRow=({p})=>row(p.name,browseLabel(p),p.url,partIcons[p.kind],p===page);
-  const sectionRow=s=>row(s.name,'In '+s.p.name,(s.p===page?'':s.p.url)+'#'+s.id,'section');
-  const found=words.length?siteSearch(find.value):{places:[],titles,sections:[]};
-  const all=[...found.titles,...found.sections];
-  // Start is only the first view. Words or a format turn it into a list of everything.
-  const place=topic==='start'?'all':topic,start=topic==='start'&&kind==='all'&&!words.length;
-  const inTopic=(t,key)=>key==='all'||key==='start'||t.p.cats.includes(key),kindOf=t=>t.id?'section':t.p.kind,inKind=(t,key)=>key==='all'||kindOf(t)===key;
-  const hits=all.filter(t=>inTopic(t,place)&&inKind(t,kind)),own=hits.filter(t=>!t.id),deep=hits.filter(t=>t.id);
-  // Every count says how many results a press would leave.
-  const mark=(selector,key,chosen,total)=>$$(selector).forEach(b=>{
-   const n=total(b.dataset[key]);
-   b.setAttribute('aria-pressed',String(b.dataset[key]===chosen));b.querySelector('.count').textContent=b.dataset[key]==='start'?'':n.toLocaleString('en-US');b.classList.toggle('none',!n)
-  });
-  mark('#modal [data-shelf]','shelf',start?'start':place,key=>all.filter(t=>inTopic(t,key)&&inKind(t,kind)).length);
-  mark('#modal [data-kind]','kind',kind,key=>all.filter(t=>inTopic(t,place)&&inKind(t,key)).length);
-  $$('#modal [data-kind=section]').forEach(b=>b.hidden=!words.length);
-  const shelf=place==='all'?'':subjects[place],format=kind==='all'?'':kind==='section'?'Inside pages':kindNames[kind];
-  $('#browseTitle').textContent=start?'What would you like to know?':words.length?'Results for “'+find.value.trim()+'”':[shelf,format].filter(Boolean).join(' · ')||'All titles';
-  $('#browseCount').textContent=start?'':hits.length.toLocaleString('en-US')+(words.length?hits.length===1?' result':' results':hits.length===1?' title':' titles')+(words.length&&shelf?' in '+shelf:'')+(words.length&&textState==='loading'?'. Loading the text of the pages…':'');
-  const more=$('#browseMore'),target=start||words.length?null:kind==='all'||kind==='lesson'?['lessons.html#'+place,'Show as cards']:{tutorial:['lessons.html#tutorials','All tutorials'],case:['lessons.html#cases','All case studies'],sim:['topics.html'+(place==='all'?'':'#'+place),'Open Laboratory'],project:['projects.html','All projects'],test:['tests.html','Open Tests'],term:['lessons.html#glossary','Open the Glossary'],release:['releases.html','Open Releases']}[kind];
-  more.hidden=!target;if(target){more.href=target[0];more.textContent=target[1]+' →'}
-  $('#browseClear').hidden=!find.value;
-  letters.innerHTML='';
-  if(start){
-   const recent=recentPages().filter(p=>p!==page).slice(0,3),fresh=[...library.filter(p=>p.kind==='lesson'&&p.created)].sort((a,b)=>b.created.localeCompare(a.created)).slice(0,4);
-   results.innerHTML=block('Continue reading',recent.map(p=>titleRow({p})),'pair')+
-    '<section class="finderGroup"><h5>Ways in</h5><ul class="finderPlaces">'+places.map(q=>'<li><a href="'+q.url+'">'+icon(q.icon)+'<b>'+q.name+'</b><small>'+q.text+'</small></a></li>').join('')+'</ul></section>'+
-    block('New lessons',fresh.map(p=>titleRow({p})),'pair')
-  }else if(!hits.length&&!found.places.length){
-   results.innerHTML='<div class="finderNone"><p>Nothing fits. Try fewer letters'+(all.length?', or look in every subject and format':', or a word such as “CPU”, “beam” or “tuning”')+'.</p><p>'+(all.length?'<button type="button" class="primary" id="browseWiden">Show all '+all.length+' results</button>':'')+'<button type="button" class="secondary" id="resetBrowse">Start again</button></p></div>';
-   if(all.length)$('#browseWiden').onclick=()=>{topic=kind='all';redraw();find.focus()};
-   $('#resetBrowse').onclick=()=>{topic='start';kind='all';find.value='';redraw();find.focus()}
-  }else if(words.length){
-   // Everything shows the first sections only, so that they do not bury the titles.
-   const few=kind==='all'?8:limit,shown=own.slice(0,limit),parts=deep.slice(0,few);
-   results.innerHTML=(kind==='all'&&place==='all'?block('Go to',found.places.map(q=>row(q.name,q.text,q.url,q.icon)),'pair'):'')+
-    block('Titles',shown.map(titleRow))+(own.length>limit?'<button type="button" class="secondary" id="browseNext">Show more titles</button>':'')+
-    block('Inside pages',parts.map(sectionRow))+(deep.length>few?'<button type="button" class="secondary" id="browseDeep">'+(kind==='all'?'Show all '+deep.length.toLocaleString('en-US')+' places inside pages':'Show more')+'</button>':'');
-   if(own.length>limit)$('#browseNext').onclick=()=>grow();
-   if(deep.length>few)$('#browseDeep').onclick=()=>{if(kind==='all'){kind='section';redraw();$('#browseResults a')?.focus()}else grow()}
-  }else{
-   const groups=new Map();
-   for(const t of own){const key=/^[a-z]/.test(t.file)?t.file[0].toUpperCase():'0–9';groups.set(key,[...(groups.get(key)||[]),t])}
-   results.innerHTML=[...groups].map(([key,rows])=>block(key,rows.map(titleRow),'letter pair')).join('');
-   if(hits.length>40){
-    letters.innerHTML=[...groups.keys()].map(key=>'<button type="button">'+key+'</button>').join('');
-    const blocks=$$('#browseResults .finderGroup');
-    $$('#browseLetters button').forEach((b,i)=>b.onclick=()=>{blocks[i].scrollIntoView({block:'start'});blocks[i].querySelector('a').focus({preventScroll:true})})
-   }
-  }
-  letters.hidden=!letters.innerHTML
- };
- // Added rows keep the reader's place, and the keyboard moves on to the first of them.
- const grow=()=>{const seen=$$('#browseResults a').length;limit+=60;draw();$$('#browseResults a')[seen]?.focus()};
- const redraw=()=>{limit=60;draw();list.scrollTop=0;results.scrollTop=0};
- $$('#modal [data-shelf]').forEach(b=>b.onclick=()=>{topic=b.dataset.shelf;if(topic==='start'){kind='all';find.value=''}redraw()});
- $$('#modal [data-kind]').forEach(b=>b.onclick=()=>{kind=b.dataset.kind;redraw()});
- find.oninput=()=>{if(kind==='section'&&!searchWords(find.value).length)kind='all';if(find.value)loadText(()=>{if($('#browseFind')===find)draw()});redraw()};
- $('#browseClear').onclick=()=>{find.value='';find.oninput();find.focus()};
- // Down goes from the field into the results, and Enter opens the first one.
- find.onkeydown=e=>{
-  const first=$('#browseResults a');
-  if(!first||!(e.key==='ArrowDown'||e.key==='Enter'&&find.value.trim()))return
-  e.preventDefault();if(e.key==='Enter')first.click();else first.focus()
- };
- results.onkeydown=e=>{
-  // A letter typed on a result goes back to the field.
-  if(e.key.length===1&&e.key!==' '&&!e.ctrlKey&&!e.metaKey&&!e.altKey){find.focus();return}
-  if(!['ArrowDown','ArrowUp'].includes(e.key)||!e.target.matches('a'))return
-  const links=$$('#browseResults a'),i=links.indexOf(e.target)+(e.key==='ArrowDown'?1:-1);
-  e.preventDefault();(i<0?find:links[Math.min(i,links.length-1)]).focus()
- };
- if(query||typing)loadText(()=>{if($('#browseFind')===find&&find.value)draw()});
- draw();
- $('#modal [data-shelf][aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'center'});
- // Browse leaves the field alone on a touch screen, where focus would open the keyboard over the list.
- if(typing||media('(hover:hover) and (pointer:fine)').matches)find.focus()
-}
 const actions={
  search,
  contents:()=>{if(!page){actions.browse();return}body.classList.toggle(innerWidth>960?'contract':'opened');current=null;sync()},
- theme:()=>{pref('theme',body.classList.contains('dark')?'light':'dark');stylePage()},
+ theme:toggleTheme,
+ top:()=>{scrollTo({top:0,behavior:reduceMotion()?'auto':'smooth'});$('.brand').focus({preventScroll:true})},
  save:()=>toggleSave(page),
  saved:()=>{if(location.portable)window.location.hash='lessons.html/saved';else location.assign('lessons.html#saved')},
  browse:()=>openBrowse(body.dataset.page==='lessons'&&Object.hasOwn(subjects,location.hash.slice(1))?location.hash.slice(1):undefined),
@@ -403,7 +296,11 @@ const actions={
  expand:()=>{let b=$('#visual').classList.toggle('big'),e=$('.expand');e.innerHTML=icon(b?'close':'expand');e.title=b?'Close expanded view':'Expand diagram';e.setAttribute('aria-label',e.title);$('article').inert=$('header').inert=$('aside').inert=$('.meta').inert=b}
 };
 document.addEventListener('click',e=>{
- let a=e.target.closest('[data-action]');if(a)actions[a.dataset.action]();
+ let a=e.target.closest('[data-action]');
+ // A button inside the panel of Browse and Search may open another dialog.
+ if(a&&a.dataset.action==='settings'&&modal.open)modal.close();
+ if(a)actions[a.dataset.action]();
+ if(a&&a.dataset.action==='random'&&modal.open)modal.close();
  const keep=e.target.closest('[data-keep]');if(keep)toggleSave(library.find(p=>p.id===keep.dataset.keep));
  if(e.target.closest('a')||e.target.closest('.mobileExtras'))body.classList.remove('opened')
 });
@@ -413,42 +310,14 @@ document.addEventListener('keydown',e=>{
  if((e.key==='/'||((e.ctrlKey||e.metaKey)&&e.key==='k'))&&!$('.hero.big')&&!e.target.matches('input,textarea')){e.preventDefault();search()}
 });
 addEventListener('load',sync);
-const subjects=__SUBJECTS__,movedSubjects=__MOVED__;
-// Laboratory, project and assessment destinations share the directory index.
-const extras=__DIRECTORY__;
-// The parts of the site, with the words that find them.
-const places=[
- {name:'Lessons',text:'Learn why something works',url:'lessons.html',icon:'book',find:'lessons library'},
- {name:'Lesson Paths',text:'Choose what comes next',url:'paths.html',icon:'branch',find:'lesson paths series maps branches route planner focused broad'},
- {name:'Projects',text:'Independent briefs and comparative case studies',url:'projects.html',icon:'tools',find:'projects apply independent challenges'},
- {name:'Comparative case studies',text:'Compare evidence across cases',url:'projects.html#compare',icon:'case',find:'comparisons paired cases'},
- {name:'Laboratory',text:'Explore '+extras.filter(p=>p.kind==='sim').length+' simulations',url:'topics.html',icon:'play',find:'laboratory topics simulations games play experiments'},
- {name:'Tutorials',text:'Make something, step by step',url:'lessons.html#tutorials',icon:'tools',find:'tutorials how to step by step instructions guide'},
- {name:'Case Studies',text:'Follow a real event',url:'lessons.html#cases',icon:'case',find:'case studies study real event history'},
- {name:'Tests',text:'Find out what stayed',url:'tests.html',icon:'quiz',find:'tests quiz comprehension'},
- {name:'Glossary',text:'Look up a term',url:'lessons.html#glossary',icon:'term',find:'glossary terms definitions'},
- {name:'Releases',text:'Learn about new content',url:'releases.html',icon:'news',find:'releases announcements news versions updates changelog release notes'},
- {name:'Saved',text:'Return to something',url:'lessons.html#saved',icon:'bookmark',find:'saved bookmarks'}
-]
-const categoriesMarkup='<div class="subjectMenu">'+Object.entries(subjects).map(([key,name])=>'<a href="lessons.html#'+key+'">'+name+'</a>').join('')+'</div>';
-const normalized=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9α-ω]+/g,' ').trim();
-// Keep one search vocabulary and one title order on every surface.
-const browseIndex=[...library,...extras].map(p=>({
- p,file:fileName(p),name:normalized(p.name),was:(p.was||[]).map(normalized),
- all:normalized([p.name,p.topic,p.aliases,p.path,kindNames[p.kind],p.kind==='sim'?p.length:'',...p.cats.map(k=>subjects[k])].join(' '))
-})).sort((a,b)=>a.file.localeCompare(b.file,'en',{numeric:true}))
-function titleMatches(rows,words){
- const key=words.join(' ')
- const rank=t=>t.name===key?0:t.was.includes(key)?1:t.name.startsWith(key)?2:words.every(w=>t.name.includes(w))?3:4
- return words.length?rows.filter(t=>words.every(w=>t.all.includes(w))).sort((a,b)=>rank(a)-rank(b)):rows
-}
+// Pointing at the search control is a good sign that the text will be needed.
+$('.finderBar .search')?.addEventListener?.('pointerenter',()=>loadText(),{once:true});
 // The directory remains intact so clearing a query restores open subjects.
 if(body.dataset.page==='index'&&$('#frontQuery')){
  const field=$('#frontQuery'),list=$('#frontResults'),clear=$('#frontClear')
- const entries=browseIndex.filter(t=>t.p.kind!=='page')
  const refresh=()=>{
-  const terms=normalized(field.value).split(' ').filter(Boolean)
-  const hits=terms.length?titleMatches(entries,terms):[]
+  const terms=searchWords(field.value||'')
+  const hits=terms.length?titleMatches(field.value):[]
   $('#frontShelves').hidden=terms.length>0
   list.hidden=!hits.length
   clear.hidden=!field.value
@@ -462,39 +331,6 @@ if(body.dataset.page==='index'&&$('#frontQuery')){
  $('#frontSearch').hidden=false
  refresh()
 }
-const searchWords=text=>normalized(text).split(' ').filter(Boolean);
-// Marks the words of a search in a title.
-const markWords=(name,words)=>words.length?name.split(/([\p{L}\p{N}]+)/u).map((part,i)=>i%2&&words.some(w=>normalized(part).includes(w))?'<mark>'+esc(part)+'</mark>':esc(part)).join(''):esc(name);
-let sectionIndex;
-// The focused paths answer to their names and to the words that describe them.
-const pathPlaces=__TRAILS__.map(([id,name,find])=>({name,text:'Focused lesson path',url:'paths.html#path/'+id,icon:'branch',plain:normalized(name),find:normalized(name+' '+find)}));
-// One search for the whole site. It returns parts of the site and subjects, then titles, then sections, each with the best match first.
-function siteSearch(term){
- const words=searchWords(term),key=words.join(' '),fits=text=>words.every(w=>text.includes(w));
- if(!key)return {places:[],titles:[],sections:[]};
- const about=library.filter(p=>p.kind==='page').map(p=>({name:p.name,text:p.id==='releases'?'Research papers and site updates':'What this site is and how it is made',url:p.url,icon:p.id==='releases'?'news':'info',find:normalized(p.name+' '+p.aliases)}));
- const shelves=Object.entries(subjects).map(([slug,name])=>({name,text:'Browse this subject',url:'lessons.html#'+slug,icon:'book',find:normalized(name)}));
- sectionIndex??=library.flatMap(p=>p.parts.map(([id,name])=>({p,id,name,plain:normalized(name)})));
- const rank=t=>t.plain===key?0:!fits(t.plain)?4:t.plain.includes(key)?1:2;
- const routes=pathPlaces.filter(q=>fits(q.find)).sort((a,b)=>Number(fits(b.plain))-Number(fits(a.plain))).slice(0,4);
- return {
-  places:[...[...places,...shelves,...about].filter(q=>fits(q.find)),...routes],
-  titles:titleMatches(browseIndex.filter(t=>t.p.kind!=='page'),words),
-  sections:sectionIndex.map(t=>({...t,score:fits(t.plain+' '+(window.searchTerms?.[t.p.id]?.[t.id]||''))?rank(t):9})).filter(t=>t.score<9).sort((a,b)=>a.score-b.score)
- }
-}
-// The text of the pages is a large file, so it loads with the first search. Only the panel that is open now hears that it is ready.
-let textState='',textReady;
-function loadText(ready){
- textReady=ready
- if(window.searchTerms||textState==='loading')return
- const loader=document.createElement('script')
- textState='loading';loader.src='assets/search.js'
- loader.onload=()=>{textState='';textReady()}
- loader.onerror=()=>{textState='failed';loader.remove();textReady();toast('Full text unavailable. Searching titles and headings.')}
- document.head.appendChild(loader)
-}
-function search(){openBrowse('start','all','',true)}
 let drawCategory,redrawSaved;
 if(body.dataset.page==='lessons'){
  const readLimit=$('#maxRead'),order=$('#wordOrder'),shelf=$('.shelf'),cards=$$('.entry').filter(el=>el.dataset.order!==undefined)
@@ -575,7 +411,7 @@ if(body.dataset.page==='lessons'){
  const guides=active==='all'?[]:library.filter(p=>p.kind==='tutorial'&&p.cats.includes(active))
  const cross=$('#subjectFormats')
  if(cross){
-  const matching=titleMatches(browseIndex,wanted)
+  const matching=titleMatches(findLesson.value||'')
   cross.innerHTML=Object.entries(kindNames).filter(([kind])=>kind!=='lesson').map(([kind,label])=>{
    const n=matching.filter(({p})=>p.kind===kind&&(active==='all'||p.cats.includes(active))).length
    return n?'<button type="button" data-format="'+kind+'">'+label+' <span>'+n+'</span></button>':''
@@ -716,9 +552,9 @@ if(page&&page.kind==='tutorial'){
   const link=$('#stepNext')
   link.hidden=!next
   if(next){link.href='#step-'+next.dataset.step;link.textContent=done.length?'Continue at step '+(shown.indexOf(next)+1):'Go to step 1'}
-  sections.forEach((el,i)=>{
+  sections.forEach(el=>{
    const own=shown.filter(b=>el.contains(b))
-   $$('#toc a')[i]?.classList.toggle('allDone',own.length>0&&own.every(b=>b.checked))
+   $('#toc a[href="#'+el.id+'"]')?.classList.toggle('allDone',own.length>0&&own.every(b=>b.checked))
   })
  }
  $('#stepClear').onclick=()=>{boxes.forEach(b=>b.checked=false);pref(slot,'[]');syncSteps()}

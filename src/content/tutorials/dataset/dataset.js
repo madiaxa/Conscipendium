@@ -132,5 +132,8 @@ $('#dsFile').onchange=async e=>{
  find()
 }
 $('#dsFind').onclick=find
+// The choice shows the commands of one system and hides the other.
+const systems=['unix','windows']
+bank('#dsSystem',['macOS or Linux','Windows'],i=>when('os',systems[i]),/Windows/.test(globalThis.navigator?.userAgent||'')?1:0)
 ink();summary()
 })();

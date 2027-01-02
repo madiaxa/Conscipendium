@@ -3,6 +3,7 @@ import Std
 /-!
 Conscipendium, The Riemann Zeta Function, "From coefficients to every Gaussian prime".
 Run with Lean 4: lean GaussianRecovery.lean
+That one command checks the proofs and runs the demonstration at the end.
 
 The formal input is the Euler expansion, coefficient by coefficient. It is NOT a
 table of outputs passed to the algorithm. Functions are immutable: removing a
@@ -91,7 +92,7 @@ theorem recover_spec {mult a : Row} {n k : Nat} (hn : 2 ≤ n)
     by_cases eq : j = n
     · subst j
       simpa [recover] using head
-    · simpa only [recover, if_neg eq, head, peel] using
+    · simpa only [recover, ite_eq_right eq, head, peel] using
         tail j (by omega) (by omega)
 
 /-- The upper tail and every coefficient outside the supplied prefix are irrelevant. -/
@@ -217,4 +218,53 @@ example : erase 5 2 (fun j => if j = 25 then 3 else if j = 5 then 2 else 1) 25 =
 example : norm (2, -1) = 5 := by decide
 example : recover 2 4 (fun j => if j = 5 then 2 else if j = 3 then 0 else 1) 5 = 2 := by decide
 #print axioms gaussian_recovery
+
+/-! ## Demonstration: run the program
+
+Everything below is a computation up to the norm 200. It is a test of the
+program on real counts and not part of the proof above. -/
+namespace Demo
+
+def limit : Nat := 200
+
+/-- Enough coordinates, since 15² > 200. One point stands for its four rotations. -/
+def quadrant : List (Nat × Nat) :=
+  (List.range 15).flatMap fun a => (List.range 15).filterMap fun b =>
+    if 0 < a then some (a, b) else none
+
+def ofNorm (n : Nat) : List (Nat × Nat) :=
+  quadrant.filter fun p => p.1 * p.1 + p.2 * p.2 == n
+
+/-- The input row: lattice counts only, with no primality test. -/
+def counts : Array Nat := Array.ofFn (n := limit + 1) fun i => (ofNorm i.val).length
+def row : Row := fun j => counts.getD j 0
+
+def found (n : Nat) : Nat := recover 2 (limit - 1) row n
+
+/-- An independent answer by trial division in the Gaussian integers. -/
+def divides (d z : Nat × Nat) : Bool :=
+  let m : Int := d.1 * d.1 + d.2 * d.2
+  let re : Int := z.1 * d.1 + z.2 * d.2
+  let im : Int := (z.2 : Int) * d.1 - (z.1 : Int) * d.2
+  re % m == 0 && im % m == 0
+
+def isPrimePoint (z : Nat × Nat) : Bool :=
+  let n := z.1 * z.1 + z.2 * z.2
+  decide (2 ≤ n) && !(quadrant.any fun d =>
+    let m := d.1 * d.1 + d.2 * d.2
+    decide (2 ≤ m) && decide (m < n) && divides d z)
+
+def byDivision (n : Nat) : Nat := ((ofNorm n).filter isPrimePoint).length
+
+def norms : List Nat := (List.range (limit - 1)).map (· + 2)
+
+/-- Norms with at least one prime, and how many classes each has. -/
+def recovered : List (Nat × Nat) :=
+  (norms.map fun n => (n, found n)).filter fun p => p.2 != 0
+
+#eval recovered
+#eval (recovered.length, 4 * (recovered.map (·.2)).sum)
+#guard norms.all fun n => found n == byDivision n
+
+end Demo
 end GaussianRecovery

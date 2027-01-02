@@ -1,4 +1,6 @@
 ;(() => {
+ // Only the sets lesson has this experiment. Algebraic Structures loads this file for the ones below.
+ if(!$('#stPick'))return
  const sheets=['a','b','c','d'], messages=['M','N','P'], carried=[0,0,1,2]
  const members=mask=>sheets.filter((_,i)=>mask & (1<<i))
  const label=items=>items.length?'{'+items.join(', ')+'}':'∅'

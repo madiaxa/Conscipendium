@@ -2141,20 +2141,34 @@ try {
  for(let i=0;i<destinations.length;i++){Math.random=()=>(i+.5)/destinations.length;actions.random()}
 }finally{Math.random=oldRand}
 assert.deepEqual(seen,new Set(destinations.map(p=>p.url)))
-actions.settings();assert(modal.innerHTML.includes('opt-width'))
-for(const [key,v] of [['theme','dark'],['font','Verdana'],['palette','sea'],['zoom','135'],['width','Narrow']]){
- const el=$('#opt-'+key);el.value=v;el.oninput();assert.equal(pref(key),v)
+actions.settings()
+// Every choice has a control, and a control shows what is saved.
+for(const [key,[,values]] of Object.entries(settingChoices)){
+ assert(Object.hasOwn(values,appearance[key]),key)
+ for(const value of Object.keys(values))assert(modal.innerHTML.includes('name="opt-'+key+'" value="'+value+'"'),key+' '+value)
 }
+for(const key of Object.keys(settingSwitches))assert(modal.innerHTML.includes('id="opt-'+key+'"'),key)
+for(const [key,value] of [['theme','dark'],['font','Verdana'],['palette','sea'],['width','Narrow']]){
+ setSetting(key,value);assert.equal(pref(key),value);assert.equal(settingValue(key),value)
+}
+$('#opt-zoom').value='135';$('#opt-zoom').oninput()
 assert.equal(body.dataset.palette,'sea');assert.equal(zoomLevel(),135)
-$('#opt-theme').value='midnight';$('#opt-theme').oninput()
-$('#opt-contrast').checked=true;$('#opt-contrast').oninput()
+$('#zoomMore').onclick();assert.equal(zoomLevel(),140);$('#zoomLess').onclick();assert.equal(zoomLevel(),135)
+pref('font','Papyrus');assert.equal(settingValue('font'),'Original')
+// The button in the header returns to Midnight for a reader who chose it.
+setSetting('theme','midnight');body.classList.contains=()=>true;toggleTheme();assert.equal(pref('theme'),'light')
+body.classList.contains=()=>false;toggleTheme();assert.equal(pref('theme'),'midnight')
+$('#opt-contrast').checked=true;$('#opt-contrast').onchange()
 assert.equal(body.dataset.theme,'midnight');assert.equal(body.dataset.palette,'sea');assert(!$('#contrastNote').hidden)
-$('#opt-motion').checked=true;$('#opt-motion').oninput();assert(reduceMotion())
+$('#opt-motion').checked=true;$('#opt-motion').onchange();assert(reduceMotion())
 // The device setting holds until the reader asks for motion here, and Restore defaults brings it back.
-$('#opt-motion').checked=false;$('#opt-motion').oninput();assert(!reduceMotion())
+$('#opt-motion').checked=false;$('#opt-motion').onchange();assert(!reduceMotion())
 stillOS.matches=true;assert(reduceMotion());allowMotion(true);assert(!reduceMotion());assert.equal(pref('reduce-motion'),'full');allowMotion(false);assert(reduceMotion())
 $('#resetAppearance').onclick();assert(reduceMotion());stillOS.matches=false
-$('#resetAppearance').onclick();assert.equal(body.dataset.palette,'classic');assert.equal(zoomLevel(),100);assert(!reduceMotion())
+assert.equal(body.dataset.palette,'classic');assert.equal(zoomLevel(),100);assert(!reduceMotion())
+// A second press brings the reader's own settings back, and a third restores the defaults again.
+$('#resetAppearance').onclick();assert.equal(body.dataset.palette,'sea');assert.equal(zoomLevel(),135)
+$('#resetAppearance').onclick();assert.equal(body.dataset.palette,'classic')
 `)
 
 // Releases. The filter counts what it shows, and every standing in the text has a button.
@@ -2216,15 +2230,40 @@ run('index',`
 const book=library.find(p=>p.kind==='lesson');assert(!isSaved(book));toggleSave(book);assert(isSaved(book));assert.equal($('#savedCount').textContent,1)
 $('#toastAct').onclick;toggleSave(book);assert(!isSaved(book));$('#toastAct').onclick();assert(isSaved(book));toggleSave(book)
 openBrowse('all');const everything=$('#browseResults').innerHTML
-assert.deepEqual(new Set(browseIndex.map(t=>t.p.kind).filter(k=>k!=='page')),new Set(['lesson','tutorial','case','term','sim','test','project','release']))
+assert.deepEqual(new Set(directory().map(t=>t.p.kind).filter(k=>k!=='page')),new Set(['lesson','tutorial','case','term','sim','test','project','release']))
 for(const p of [...destinations,...extras])assert(everything.includes('href="'+esc(p.url)+'"'),p.name)
 // The panel opens with ways in. Words turn it into results, and an empty field brings the start back.
 openBrowse();const opening=$('#browseResults').innerHTML
 for(const q of places)assert(opening.includes('href="'+q.url+'"'),q.name)
 $('#browseFind').value='flute';$('#browseFind').oninput();assert($('#browseResults').innerHTML.includes('play-the-flute'))
-$('#browseFind').value='zzzz';$('#browseFind').oninput();assert($('#browseResults').innerHTML.includes('Nothing fits'))
+$('#browseFind').value='qzxqzx';$('#browseFind').oninput();assert($('#browseResults').innerHTML.includes('Nothing fits'))
 $('#resetBrowse').onclick();assert.equal($('#browseResults').innerHTML,opening)
 search();$('#browseFind').value='wedge product';$('#browseFind').oninput();assert($('#browseResults').innerHTML.includes('#wedge'))
+// The questions on the first view each lead to a page that is about them.
+for(const [question,id] of [['Why does a wing lift?','flight'],['How does an engine work?','engine'],['What is entropy?','shannon'],['Build a neural network','neural'],['Why do continents move?','plates']]){
+ assert(sampleQuestions.includes(question))
+ assert(siteSearch(question).titles.slice(0,3).some(t=>t.p.id===id),question)
+}
+assert.equal(sampleQuestions.length,5)
+// Small words, endings and slips of the keyboard do not hide a page.
+assert.deepEqual(searchWords('How does an engine work?'),['engine']);assert.deepEqual(searchWords('to be'),['to','be'])
+assert.equal(stem('theories'),stem('theory'));assert.equal(stem('training'),stem('trained'))
+assert.equal(typingDistance('antena','antenna',1),1);assert.equal(typingDistance('teh','the',1),1);assert.equal(typingDistance('cat','horse',2),Infinity)
+for(const [typed,url] of [['antena','build-a-radio-antenna.html'],['quantm mechanics','quantum-mechanics'],['derivatives','derivative'],['neural netwroks','neural-networks.html']])
+ assert(siteSearch(typed).titles.slice(0,4).some(t=>t.p.url.includes(url)),typed)
+assert.deepEqual(siteSearch('antena').fixed,[['antena','antenna']]);assert.equal(siteSearch('antenna').fixed.length,0)
+// A title comes first when its whole name is typed.
+for(const p of library.filter(p=>p.kind==='lesson'))assert(siteSearch(p.name).titles.slice(0,3).some(t=>t.p===p),p.name)
+// A search can lead to a setting, and words no page shares say so.
+assert.equal(siteSearch('dark mode').deeds[0].action,'theme');assert.equal(siteSearch('text size').deeds[0].action,'settings')
+assert(siteSearch('cooking pasta').partial);assert.equal(siteSearch('').titles.length,0)
+// The footer and the panel list the same parts under the same names.
+const foot=fs.readFileSync('dist/index.html','utf8').split('<nav class="siteLinks"')[1].split('</nav>')[0]
+for(const title of ['Learn','Practice','Look up']){
+ const column=foot.split('<h2>'+title+'</h2>')[1].split('</ul>')[0]
+ const listed=Array.from(column.matchAll(/href="([^"]+)"[^>]*>([^<]+)</g),m=>[m[2],m[1]])
+ assert.deepEqual(listed,places.filter(q=>q.part===title).map(q=>[q.name,q.url]),title)
+}
 // A title holds its mark without breaking the characters around it, and a subject finds itself.
 assert.equal(markWords('Heat & Entropy',['entropy']),'Heat &amp; <mark>Entropy</mark>')
 for(const [slug,name] of Object.entries(subjects))assert(siteSearch(name).places.some(q=>q.url==='lessons.html#'+slug),name)

@@ -1,0 +1,15 @@
+subject: Defsemization is a proposed way to state a design problem and all its possible builds in a formal system, so that the best build can be found and certified by sound elimination, search and proof.
+kind: lesson
+words: 10000
+foundations: background, definition, vocabulary, targets
+mechanism: stages, soundness, compose, error, adaptive, easier
+worked: lamp, mug, game, beam, synthesis
+limits: impossible, iteration, remainder
+evidence: exploration-rules, necessity, exploration-changes
+applications: ai, gate
+mistakes: mistakes, wrong
+advanced: extensions, compose, exploration-lean
+transfer: none because the owner asked for the closing problem to be removed. Transfer questions stand on the Tests page.
+compared: Ibaraki, The Power of Dominance Relations in Branch-and-Bound Algorithms, 1977, for sound elimination; Moore, Kearfott and Cloud, Introduction to Interval Analysis, 2009, for bounds on cells; NASA Systems Engineering Handbook, section 5.4, for verification against validation; Bogaerts, Gocht, McCreesh and Nordström, Certified Dominance and Symmetry Breaking for Combinatorial Optimisation, 2023, for rules that can be checked together
+left out: Duality, gradient methods, probabilistic search theory and the inner workings of SAT solvers, because each has its own literature and the framework needs only their guarantees.
+primary: turing, cook, land, hart, cousot, rice, dominance

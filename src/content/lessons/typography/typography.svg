@@ -1,0 +1,8 @@
+<g fill="none" stroke="var(--muted)" stroke-dasharray="5 5">
+  <path d="M28 34H372M28 80H372M28 150H372M28 182H372"/>
+</g>
+<path fill="var(--ink)" fill-rule="evenodd" d="M54 150V145H66L116 32H125L175 145H188V150H126V145H146L132 111H91L77 145H96V150ZM94 103H129L112 61Z"/>
+<path fill="var(--red)" fill-rule="evenodd" d="M199 182V177H211V86H199V81H230V91Q242 76 259 79C300 82 298 151 254 152Q240 152 230 140V177H246V182ZM230 115C230 157 267 157 267 115S230 72 230 115Z"/>
+<g stroke="var(--ink)" fill="none" stroke-width="3">
+  <path d="M325 80V150M317 88L325 80L333 88M317 142L325 150L333 142"/>
+</g>

@@ -1,0 +1,22 @@
+subject: You can specify, test and defend the lettering of a public notice and its expressive companion.
+kind: lesson
+words: 3000
+foundations: cast, press, bones
+mechanism: space, file, pixels
+worked: space, figures
+limits: rights, walls
+evidence: press, reading, street
+applications: page, voice, street, circulation
+mistakes: figures, reading, specimen
+advanced: file, pixels, motion
+transfer: transfer
+compared: FreeType Glyph Conventions distinguishes origins from ink bounds but leaves page composition open; CSS Fonts 4 adds selection, variants and axes without predicting reader performance; Lee, Forlizzi and Hudson treat timing as expressive structure in contrast to the static models; City as Canvas supplies evidence for names and circulation outside print
+primary: gsub, gpos, engine, avant, pause
+left out: Full catalogs of typefaces, crew lists, filmographies, software-specific production instructions and jurisdiction-specific enforcement advice would not help test a notice.
+# Typography -> cast, press, page, reading, voice. Compare notice and invitation. Test composition and reading.
+# Typeface and Typeface anatomy -> bones, families, space, figures. Check counter loss, widths and timetable alignment in the anatomy and metrics questions.
+# Computer font -> file, pixels, rights. Trace substitution, bitmap budget and fallback in production questions.
+# Graffiti -> street, circulation, walls. Distinguish a surviving photo from permission in public lettering questions.
+# Kinetic typography -> motion. Scrub two layouts and recover the static message in public lettering questions.
+# Final check -> transfer. A moving name must not replace the last departure. Recover time with animation stopped and fallback active.
+# Historical illustrations added 2027-01-02: reused previously imported local assets rather than adding duplicates. The initial download dates were not recorded here; the original source addresses, authority, rights, dimensions and known modifications are listed at folioimage, rosettaimage and judgeimage. Compare the source scans and local files; validate reflow in both editions before release.

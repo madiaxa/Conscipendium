@@ -1,0 +1,6 @@
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M63 42Q128 22 189 43V172Q127 150 63 171ZM189 43Q253 22 321 42V171Q250 150 189 172" fill="var(--soft)" stroke="var(--ink)" stroke-width="4"/>
+  <path d="M90 74L99 55M107 72L116 53M124 71L133 52M141 71L150 52M87 63L153 57M89 125L112 93L135 125ZM112 112V138M147 106H168M147 122H168" stroke="var(--red)" stroke-width="5"/>
+  <path d="M213 64Q251 53 295 61M213 88Q251 77 295 85M213 112Q251 101 295 109M213 136L257 130" stroke="var(--ink)" stroke-width="5"/>
+  <path d="M260 143L281 117L348 44L361 56L288 132Z" stroke="var(--red)" fill="var(--paper)" stroke-width="4"/>
+</g>

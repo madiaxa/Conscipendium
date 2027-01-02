@@ -38,7 +38,7 @@ Version 0.1.0, 31 December 2026:
 
 The lessons span 16 subjects, from mathematics, physics and computer science to art, law and linguistics. **Lesson Paths** show what to read next. There are also independent projects, and research papers of our own that are marked as not peer reviewed.
 
-Search (press `/` on any page) covers page titles and text, and each paper and version on the Releases page.
+Search (press `/` on any page) understands questions, forgives small slips and covers page titles and text, and each paper and version on the Releases page.
 
 No account, no ads. Your progress stays in your browser.
 
@@ -82,7 +82,10 @@ Then open `dist/index.html` in a browser. The site is offline only for now.
 | --- | --- |
 | A lesson | `src/content/lessons/<id>/` |
 | A page's title, description or place on a map | `src/meta/catalog.json` |
-| Search and the shared behavior of pages | `src/content/pages/shared.js` |
+| Search and the menu | `src/content/pages/finder.js` |
+| Settings | `src/content/pages/settings.js` |
+| Footer | `src/content/pages/footer.py` |
+| The shared behavior of pages | `src/content/pages/shared.js` |
 | The Releases page | `src/content/pages/releases.txt` |
 | Colors and layout | `src/content/pages/style.css` |
 

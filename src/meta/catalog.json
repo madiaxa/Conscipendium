@@ -141,7 +141,8 @@
         "rust",
         "compiler",
         "cpu",
-        "os"
+        "os",
+        "rattle"
       ],
       "created": "2026-12-24",
       "updated": "2026-12-31T20:52:52Z",
@@ -417,7 +418,7 @@
         "mathematics"
       ],
       "created": "2026-12-23",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:54:29Z",
       "description": "Read the mirror diagrams of uniform tilings, slice a stack of cubes and prove how solids fill space. Explore tilings on curved surfaces and in higher dimensions.",
       "aliases": "tessellation tiling tile tilings mosaic Euclidean plane regular semiregular Archimedean uniform Penrose quasicrystal aperiodic monotile hat spectre einstein Wang tiles domino problem Truchet Voronoi Delaunay Escher Alhambra girih zellige wallpaper group crystallographic orbifold honeycomb polyhedron space-filling hyperbolic spherical elliptic Schwarz triangle Heesch rep-tile polyomino pentagon Thurston Nil Sol Wythoff Coxeter uniform tiling tetrahedral octahedral cubic honeycombs three-dimensional space filling volume slice polygrams star polygons F⁴ finite contacts rational mirrors marked tiles compact cross sections projective spaces cylinder aperiodic stacks",
       "related": [
@@ -485,7 +486,8 @@
         "graphs",
         "coloring",
         "graphproblems",
-        "coloringalg"
+        "coloringalg",
+        "defsemization"
       ]
     },
     {
@@ -637,7 +639,8 @@
         "bevy",
         "rustnet",
         "rustc",
-        "iced"
+        "iced",
+        "rattle"
       ],
       "created": "2026-12-23",
       "updated": "2026-12-31T20:52:52Z"
@@ -760,7 +763,8 @@
         "advrust",
         "rustnet",
         "rustc",
-        "iced"
+        "iced",
+        "rattle"
       ],
       "previousUpdated": "2026-12-23T01:53Z",
       "routeVia": [],
@@ -1085,7 +1089,8 @@
         "rust",
         "advrust",
         "pnp",
-        "rustc"
+        "rustc",
+        "rattle"
       ],
       "description": "See how a kernel shares and protects a computer, follow it from the power button to your programs, and build a small one that runs.",
       "created": "2026-12-22",
@@ -1741,7 +1746,8 @@
         "database",
         "rust",
         "advrust",
-        "rustc"
+        "rustc",
+        "rattle"
       ],
       "created": "2026-12-17",
       "updated": "2026-12-31T20:52:52Z",
@@ -1780,7 +1786,8 @@
         "speaker",
         "dynamo",
         "paperstack",
-        "factory"
+        "factory",
+        "defsemization"
       ],
       "created": "2026-12-17",
       "updated": "2026-12-31T20:52:52Z",
@@ -2143,7 +2150,7 @@
         "mathematics"
       ],
       "created": "2026-12-24",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:45:10Z",
       "aliases": "Riemann hypothesis proof Alpöge Claude Lean Euler product analytic continuation functional equation critical line strip nontrivial zeros prime number theorem Chebyshev L-function GRH generalized extended theta lift Stepanov Landau lemniscate Basel problem Gaussian zeta function Dedekind zeta Chowla–Selberg seesaw Siegel–Weil Bargmann–Fock Hadamard Gram determinant theta lift Poincaré series Pólya–Vinogradov zero density Rubinstein Gaussian prime extraction square lattice theta integral meromorphic continuation Euler factors Lean Gaussian recovery",
       "related": [
         "numtheory",
@@ -2514,7 +2521,9 @@
         "pnp",
         "tiling",
         "argument",
-        "sets"
+        "sets",
+        "rattle",
+        "defsemization"
       ],
       "created": "2026-12-13",
       "updated": "2026-12-31T20:52:52Z",
@@ -2916,7 +2925,8 @@
         "pnp",
         "classify",
         "gametheory",
-        "investing"
+        "investing",
+        "defsemization"
       ],
       "description": "Compare everyday choices, set a fair scale and find the exact point where a ranking flips.",
       "created": "2026-12-13",
@@ -2950,7 +2960,9 @@
         "sets",
         "topology",
         "realanalysis",
-        "discrete"
+        "discrete",
+        "rattle",
+        "defsemization"
       ],
       "description": "Audit a warehouse promise from the first premise to the Lean proof. Design an invariant, prove termination and check whether the theorem protects the shipment.",
       "created": "2026-12-13",
@@ -3078,7 +3090,7 @@
         "bevy"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:08:16Z",
       "previousUpdated": "2026-12-23T06:35Z"
     },
     {
@@ -3485,7 +3497,8 @@
         "rustnet",
         "classify",
         "optnet",
-        "ruststream"
+        "ruststream",
+        "defsemization"
       ],
       "created": "2026-12-13",
       "updated": "2026-12-31T20:52:52Z",
@@ -3846,7 +3859,8 @@
         "inference",
         "gpt1",
         "ruststream",
-        "numerical"
+        "numerical",
+        "defsemization"
       ],
       "cats": [
         "computer-science",
@@ -3928,10 +3942,11 @@
         "realanalysis",
         "discrete",
         "topspaces",
-        "discretemath"
+        "discretemath",
+        "defsemization"
       ],
       "created": "2026-12-25",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:43:49Z",
       "firstStamp": "2026-12-25T22:11:54Z",
       "requires": [
         "algebra",
@@ -5021,7 +5036,8 @@
         "cpu",
         "lagrangian",
         "renormalization",
-        "approximation"
+        "approximation",
+        "defsemization"
       ],
       "created": "2026-12-25",
       "updated": "2026-12-31T20:52:52Z",
@@ -6350,7 +6366,7 @@
           "A very general tuple must work simultaneously for all degrees and multiplicity lists. A countable union accounts for all the exceptional sets."
         ]
       ],
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:54:29Z",
       "firstStamp": "2026-12-29T07:33:49Z"
     },
     {
@@ -7101,7 +7117,8 @@
         "computability",
         "pnp",
         "discrete",
-        "algorithmicgames"
+        "algorithmicgames",
+        "defsemization"
       ],
       "requires": [],
       "review": [
@@ -7131,7 +7148,8 @@
         "language",
         "computability",
         "cellular",
-        "discrete"
+        "discrete",
+        "defsemization"
       ],
       "requires": [
         "machines"
@@ -7162,7 +7180,9 @@
         "machines",
         "logic",
         "pnp",
-        "cellular"
+        "cellular",
+        "rattle",
+        "defsemization"
       ],
       "requires": [
         "automata"
@@ -7362,10 +7382,11 @@
         "rings",
         "fieldalgebras",
         "liegroups",
-        "categories"
+        "categories",
+        "defsemization"
       ],
       "created": "2026-12-30",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:54:29Z",
       "firstStamp": "2026-12-30T08:13:49Z",
       "labScripts": [
         "sets",
@@ -7445,6 +7466,284 @@
         "economy",
         "market"
       ]
+    },
+    {
+      "id": "rattle",
+      "reviewStatus": "preprint",
+      "key": "rattle",
+      "url": "rattle.html",
+      "name": "Introduction to Rattle and AnTT",
+      "topic": "Programs that carry their own proofs",
+      "description": "Write contracts that a wrong program cannot meet, prove them in AnTT, and follow a function through a compiler whose output is proved down to the bytes.",
+      "cats": [
+        "computer-science",
+        "engineering"
+      ],
+      "aliases": "Rattle programming language AnTT proof assistant verified Rust contracts requires ensures dependent types cubical type theory separation logic linear types loop invariant formal verification MIR verified compiler bootstrapping omega grind x86 model threat model",
+      "related": [
+        "advrust",
+        "rust",
+        "rustc",
+        "compiler",
+        "proofs",
+        "logic",
+        "computability",
+        "os",
+        "defsemization"
+      ],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:39:11Z",
+      "chapters": [
+        [
+          "begin",
+          "What Rattle is for",
+          "Say what a verified build claims and what it leaves open.",
+          "A verified program never ends. Has it broken its contract?",
+          "Not if the contract is partial, since that speaks only about runs that return."
+        ],
+        [
+          "dialect",
+          "Programs without proofs",
+          "Write a first crate and predict where it differs from Rust.",
+          "What happens to a linear value that nobody uses?",
+          "The program is refused, because a linear value must be used exactly once."
+        ],
+        [
+          "obligations",
+          "Contracts",
+          "State what a function needs and gives, and find the gaps in a contract.",
+          "Which lazy function meets “the result is sorted”?",
+          "One that always returns the empty list."
+        ],
+        [
+          "terms",
+          "AnTT from nothing",
+          "Define data and functions, and prove facts about them.",
+          "What is a proof of “A implies B”?",
+          "A function that turns each proof of A into a proof of B."
+        ],
+        [
+          "goals",
+          "Proving Rattle programs",
+          "Give loops invariants and answer the goals that the compiler asks.",
+          "What three things must an invariant do?",
+          "Hold at the start, survive each turn and suffice at the end."
+        ],
+        [
+          "separation",
+          "Unsafe code, threads and the world",
+          "Read a separation logic proof and give locks an order.",
+          "What does the separating conjunction add to “and”?",
+          "The two statements hold for parts of memory that do not overlap."
+        ],
+        [
+          "pipeline",
+          "Inside the compiler",
+          "Follow a function from text to bytes and say who checks each stage.",
+          "Why may the borrow checker contain bugs?",
+          "Its answer is turned into a proof, and the proof is checked."
+        ],
+        [
+          "processor",
+          "Judging the whole",
+          "Name what remains to be trusted, and decide when a proof is worth its price.",
+          "What can no proof about a program show?",
+          "That its specification is what people wanted, and that the real machine matches the model."
+        ]
+      ],
+      "firstStamp": "2027-01-02T08:14:42Z"
+    },
+    {
+      "id": "defsemization",
+      "reviewStatus": "preprint",
+      "key": "defsemization",
+      "url": "defsemization.html",
+      "name": "Defsemization",
+      "topic": "Design by definition, search and proof",
+      "description": "State a design problem so exactly that arguments can remove whole families of builds, and learn what you may then claim about the optimal one.",
+      "cats": [
+        "computer-science",
+        "mathematics",
+        "engineering"
+      ],
+      "aliases": "defsemization formal design constraint specification build span obviation tessellation optimal build choosing the optimal build pruning sound elimination branch and bound dominance symmetry shared ranking relaxation interval arithmetic Lipschitz global optimization certificate lower bound error budget changed specification beam search program synthesis model checking Pareto Lean proposed framework",
+      "related": [
+        "iterate",
+        "logic",
+        "proofs",
+        "machines",
+        "automata",
+        "computability",
+        "pnp",
+        "structures",
+        "sets",
+        "neural",
+        "optnet",
+        "rattle",
+        "decisions",
+        "numerical"
+      ],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T09:22:24Z",
+      "chapters": [
+        [
+          "premise",
+          "A problem written down",
+          "State a problem with seven parts and a specification that lazy answers cannot meet."
+        ],
+        [
+          "stages",
+          "The process",
+          "Follow twelve stages and see which of them can change places."
+        ],
+        [
+          "lamp",
+          "Obviation",
+          "Remove whole families of builds and prove that nothing was lost."
+        ],
+        [
+          "grid",
+          "Tessellation",
+          "Cut a continuous span into cells and bound the error."
+        ],
+        [
+          "crowns",
+          "Choosing the optimal build",
+          "Find the shortest way through a small game, and take a bound from an easier one."
+        ],
+        [
+          "ai",
+          "Artificial intelligence",
+          "Let a model propose, and let a small checker decide."
+        ],
+        [
+          "fields",
+          "Place and limits",
+          "Compare the proposal with older fields and learn which limits are theorems."
+        ]
+      ],
+      "firstStamp": "2027-01-02T08:37:14Z"
+    },
+    {
+      "id": "typography",
+      "reviewStatus": "preprint",
+      "key": "typography",
+      "url": "typography.html",
+      "name": "Typography & Typeface Anatomy",
+      "topic": "Type and lettering",
+      "description": "Set a ferry timetable and animate its invitation. Test letter shapes, spacing and contrast from metal type to graffiti and digital fonts.",
+      "cats": [
+        "art"
+      ],
+      "aliases": "typography typeface anatomy strokes x-height serif italic kerning leading tracking ligature font bitmap OpenType variable glyph graffiti kinetic lettering legibility printing history",
+      "related": [
+        "writing",
+        "color",
+        "animation",
+        "logo"
+      ],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T09:41:55Z",
+      "requires": [],
+      "chapters": [
+        [
+          "cast",
+          "Marks and type",
+          "Distinguish a stored letter from a printed shape.",
+          "Can three letters print as a single shape?",
+          "Yes. An ffi ligature can leave all three characters searchable."
+        ],
+        [
+          "bones",
+          "Structure and spacing",
+          "Locate a feature that changes recognition.",
+          "Which space disappears when an e fills in?",
+          "The eye is its enclosed space. Check the aperture too."
+        ],
+        [
+          "space",
+          "A working timetable",
+          "Predict where digits land on a line.",
+          "Do equally tall digits always align?",
+          "No. Check their advances and align the separators."
+        ],
+        [
+          "file",
+          "Digital production",
+          "Trace a word from text to pixels.",
+          "What can go wrong after removing unused glyphs?",
+          "A substitution may require a shape that never appeared in the original character list."
+        ],
+        [
+          "voice",
+          "Public lettering",
+          "Choose where movement belongs.",
+          "Which part of a looping notice must stay available?",
+          "Keep the actionable information visible, including the final departure and gate."
+        ]
+      ],
+      "firstStamp": "2027-01-02T09:08:16Z"
+    },
+    {
+      "id": "writing",
+      "reviewStatus": "preprint",
+      "key": "writing",
+      "url": "writing.html",
+      "name": "Writing Languages",
+      "topic": "Scripts and orthographies",
+      "description": "Read a tally, test a missing vowel and compare manuscript hands. Decide how to preserve a name when two scripts compete.",
+      "cats": [
+        "linguistics"
+      ],
+      "aliases": "writing languages writing systems orthography grapheme abjad abugida proto-writing pictogram ideogram logogram digraphia penmanship palaeography paleography calligraphy cuneiform scripts alphabet syllabary Unicode",
+      "related": [
+        "typography",
+        "language",
+        "etymology",
+        "rosetta",
+        "akkadian"
+      ],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T09:08:16Z",
+      "requires": [],
+      "chapters": [
+        [
+          "record",
+          "What a mark records",
+          "Distinguish a quantity from a sentence.",
+          "Does a known tally identify the language?",
+          "No. Two communities can share the counting rule."
+        ],
+        [
+          "marks",
+          "Evidence of origins",
+          "Test a claim about early writing.",
+          "Can a similar outline prove descent?",
+          "Look for dated intermediate forms and related uses. A simple shape can arise twice."
+        ],
+        [
+          "units",
+          "Units and omissions",
+          "Predict how many signs a code requires.",
+          "Why might four consonants and five vowels require twenty signs?",
+          "A syllabary can assign a sign to each of the twenty possible pairs."
+        ],
+        [
+          "scripts",
+          "Changing standards",
+          "Distinguish coexistence from succession.",
+          "Can both occur in one community?",
+          "Two scripts may coexist during a transition. Compare school and family writing."
+        ],
+        [
+          "pen",
+          "Manuscripts and archives",
+          "Preserve more than one reading of a name.",
+          "Why keep the photograph after indexing?",
+          "The index may combine distinct spellings or hide uncertain strokes."
+        ]
+      ],
+      "firstStamp": "2027-01-02T09:08:16Z"
     }
   ],
   "tutorials": [
@@ -7643,7 +7942,7 @@
         "computer-science"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-31T20:52:52Z",
+      "updated": "2027-01-02T09:45:10Z",
       "description": "Collect drawings, find the faults, split them fairly and train a network that is tested on people it has never met.",
       "aliases": "training data labeled labeling annotation machine learning PyTorch train validation test split leakage overfitting augmentation data cleaning audit datasheet how to train a model",
       "related": [
@@ -9916,6 +10215,50 @@
           "Separate inherited forms from borrowed vocabulary."
         ]
       ]
+    },
+    {
+      "id": "ratnes",
+      "reviewStatus": "preprint",
+      "key": "ratnes",
+      "name": "Ratnes and the Fastest Mario",
+      "url": "ratnes.html",
+      "topic": "Proofs about old games",
+      "cats": [
+        "computer-science",
+        "games"
+      ],
+      "description": "Prove a bound with ranges, follow two weeks of proofs about a game console and keep a best known run apart from a fastest one.",
+      "aliases": "ratnes nes nintendo entertainment system emulator super mario bros speedrun tool-assisted tas lower bound optimality certificate liftcheck rattle mikola lysenko punch-out zelda battletoads contra castlevania karnov frames abstract interpretation",
+      "related": [
+        "defsemization",
+        "rattle",
+        "machines",
+        "cpu"
+      ],
+      "question": "How can you prove that nobody will ever finish a game faster?",
+      "when": "19 December 2026 to 2 January 2027",
+      "where": "A public code repository",
+      "ideas": [
+        [
+          "defsemization#easier",
+          "Why a simpler machine gives a bound for a real one"
+        ],
+        [
+          "defsemization#crowns",
+          "Which evidence a claim of “best” needs"
+        ],
+        [
+          "rattle#claims",
+          "What a build with a checked proof claims"
+        ],
+        [
+          "pnp#growth",
+          "Why trying everything fails after a few steps"
+        ]
+      ],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T09:26:04Z",
+      "firstStamp": "2027-01-02T09:20:42Z"
     }
   ],
   "pages": [
@@ -9929,7 +10272,7 @@
         "project"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-31T19:20:14Z",
+      "updated": "2027-01-02T09:40:46Z",
       "aliases": "info information who made built with ai models astra opus privacy data reading time offline timeline milestones history updates",
       "related": [
         "optics",
@@ -9952,7 +10295,7 @@
         "project"
       ],
       "created": "2026-12-29",
-      "updated": "2026-12-31T19:20:14Z",
+      "updated": "2027-01-02T09:42:48Z",
       "aliases": "news announcements research papers discoveries findings version changelog what is new updates additions release notes",
       "related": [
         "optnet",
@@ -10392,6 +10735,23 @@
       "created": "2026-12-22",
       "updated": "2026-12-26T03:17:51Z",
       "wiki": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    {
+      "id": "term-branch-and-bound",
+      "key": "term-branch-and-bound",
+      "url": "glossary-branch-and-bound.html",
+      "name": "Branch and bound",
+      "aliases": "branch-and-bound",
+      "topic": "Glossary",
+      "description": "Branch and bound finds a best solution by splitting a problem into parts and dropping each part whose bound cannot beat the best solution known.",
+      "cats": [
+        "mathematics",
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:37:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Branch_and_bound"
     },
     {
       "id": "term-branch-prediction",
@@ -11201,6 +11561,23 @@
       "wiki": "https://en.wikipedia.org/wiki/Crosstalk"
     },
     {
+      "id": "term-curse-of-dimensionality",
+      "key": "term-curse-of-dimensionality",
+      "url": "glossary-curse-of-dimensionality.html",
+      "name": "Curse of dimensionality",
+      "aliases": "",
+      "topic": "Glossary",
+      "description": "The curse of dimensionality is the rapid growth of space, and of the work to cover it, as the number of independent quantities increases.",
+      "cats": [
+        "mathematics",
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:37:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Curse_of_dimensionality"
+    },
+    {
       "id": "term-curse-of-knowledge",
       "key": "term-curse-of-knowledge",
       "url": "glossary-curse-of-knowledge.html",
@@ -11482,6 +11859,23 @@
       "created": "2026-12-22",
       "updated": "2026-12-26T03:17:51Z",
       "wiki": "https://en.wikipedia.org/wiki/Delta_timing"
+    },
+    {
+      "id": "term-dependent-type",
+      "key": "term-dependent-type",
+      "url": "glossary-dependent-type.html",
+      "name": "Dependent type",
+      "aliases": "dependent types",
+      "topic": "Glossary",
+      "description": "A dependent type is a type that mentions a value, such as the type of lists with exactly five items.",
+      "cats": [
+        "computer-science",
+        "mathematics"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:16:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Dependent_type"
     },
     {
       "id": "term-derivative",
@@ -11969,6 +12363,22 @@
       "created": "2026-12-22",
       "updated": "2026-12-26T03:17:51Z",
       "wiki": "https://en.wikipedia.org/wiki/Foreign_key"
+    },
+    {
+      "id": "term-formal-verification",
+      "key": "term-formal-verification",
+      "url": "glossary-formal-verification.html",
+      "name": "Formal verification",
+      "aliases": "formally verified",
+      "topic": "Glossary",
+      "description": "Formal verification is a mathematical proof that a program or a machine design meets a precise written specification, with every step checked.",
+      "cats": [
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:16:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Formal_verification"
     },
     {
       "id": "term-fundamental-domain",
@@ -12537,6 +12947,23 @@
       ]
     },
     {
+      "id": "term-interval-arithmetic",
+      "key": "term-interval-arithmetic",
+      "url": "glossary-interval-arithmetic.html",
+      "name": "Interval arithmetic",
+      "aliases": "interval analysis",
+      "topic": "Glossary",
+      "description": "Interval arithmetic computes with ranges instead of single numbers, so that the result is sure to contain the true value.",
+      "cats": [
+        "mathematics",
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:37:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Interval_arithmetic"
+    },
+    {
       "id": "term-isostasy",
       "key": "term-isostasy",
       "url": "glossary-isostasy.html",
@@ -12923,6 +13350,23 @@
       "wiki": "https://en.wikipedia.org/wiki/Limited_liability"
     },
     {
+      "id": "term-lipschitz-continuity",
+      "key": "term-lipschitz-continuity",
+      "url": "glossary-lipschitz-continuity.html",
+      "name": "Lipschitz continuity",
+      "aliases": "Lipschitz Lipschitz constant",
+      "topic": "Glossary",
+      "description": "A function is Lipschitz continuous if its value never changes by more than a fixed multiple of the distance moved.",
+      "cats": [
+        "mathematics",
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:37:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Lipschitz_continuity"
+    },
+    {
       "id": "term-liquefaction",
       "key": "term-liquefaction",
       "url": "glossary-liquefaction.html",
@@ -13243,6 +13687,23 @@
       "created": "2026-12-22",
       "updated": "2026-12-26T03:17:51Z",
       "wiki": "https://en.wikipedia.org/wiki/Metamerism_(color)"
+    },
+    {
+      "id": "term-model-checking",
+      "key": "term-model-checking",
+      "url": "glossary-model-checking.html",
+      "name": "Model checking",
+      "aliases": "model checker",
+      "topic": "Glossary",
+      "description": "Model checking tests by exhaustive, automatic search whether every possible run of a system meets a stated property.",
+      "cats": [
+        "mathematics",
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:37:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Model_checking"
     },
     {
       "id": "term-modular",
@@ -14015,6 +14476,23 @@
       "wiki": "https://en.wikipedia.org/wiki/Prompt_injection"
     },
     {
+      "id": "term-proof-assistant",
+      "key": "term-proof-assistant",
+      "url": "glossary-proof-assistant.html",
+      "name": "Proof assistant",
+      "aliases": "proof assistants",
+      "topic": "Glossary",
+      "description": "A proof assistant is a program in which people write mathematical proofs so precisely that a computer can check every step.",
+      "cats": [
+        "computer-science",
+        "mathematics"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:16:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Proof_assistant"
+    },
+    {
       "id": "term-prototile",
       "key": "term-prototile",
       "url": "glossary-prototile.html",
@@ -14411,6 +14889,22 @@
       "created": "2026-12-22",
       "updated": "2026-12-26T03:17:51Z",
       "wiki": "https://en.wikipedia.org/wiki/Semitone"
+    },
+    {
+      "id": "term-separation-logic",
+      "key": "term-separation-logic",
+      "url": "glossary-separation-logic.html",
+      "name": "Separation logic",
+      "aliases": "",
+      "topic": "Glossary",
+      "description": "Separation logic is a way of reasoning about programs in which a statement describes only the part of memory that it owns.",
+      "cats": [
+        "computer-science"
+      ],
+      "related": [],
+      "created": "2027-01-02",
+      "updated": "2027-01-02T08:16:13Z",
+      "wiki": "https://en.wikipedia.org/wiki/Separation_logic"
     },
     {
       "id": "term-serialization",
@@ -15840,6 +16334,7 @@
       "name": "Linguistics",
       "parts": [
         "language",
+        "writing",
         "semantics",
         "inference",
         "etymology",
@@ -15870,7 +16365,9 @@
         "sets",
         "discrete",
         "discretemath",
-        "latex"
+        "latex",
+        "defsemization",
+        "ratnes"
       ]
     },
     {
@@ -16148,13 +16645,15 @@
       "parts": [
         "rust",
         "advrust",
-        "rustc"
+        "rustc",
+        "rattle"
       ]
     },
     {
-      "name": "Color Theory",
+      "name": "Color and typography",
       "parts": [
-        "color"
+        "color",
+        "typography"
       ]
     },
     {
@@ -17207,6 +17706,7 @@
           "why": "Begin here to see sounds, words and sentences as systems with rules.",
           "pages": [
             "language",
+            "writing",
             "semantics",
             "inference"
           ],
@@ -17586,7 +18086,8 @@
           "name": "Improving a design",
           "why": "Begin here with paper, scissors and an idea that does not work yet.",
           "pages": [
-            "iterate"
+            "iterate",
+            "defsemization"
           ],
           "leads": [
             "designdoc",
@@ -17711,6 +18212,7 @@
             "compiler",
             "rust",
             "advrust",
+            "rattle",
             "rustc"
           ],
           "leads": [
@@ -18198,6 +18700,7 @@
           "why": "Begin here to see why one gray looks like two, then design a flag.",
           "pages": [
             "color",
+            "typography",
             "flags"
           ],
           "leads": [

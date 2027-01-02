@@ -1,0 +1,21 @@
+subject: You can infer what a record preserves and design a spelling and transcription policy that exposes uncertainty.
+kind: lesson
+words: 3000
+foundations: record, sign
+mechanism: sound, units, layout, borrowing
+worked: depth, hands, transfer
+limits: marks, hands
+evidence: origins, routes
+applications: policy, pen, copy
+mistakes: sign, depth
+advanced: scripts, storage, routes
+transfer: transfer
+compared: Schmandt-Besserat reconstructs a specific path from accounting to language; the Metropolitan Museum Uruk essay foregrounds uncertainties of dating and interpretation; Unicode chapter 6 classifies representational units independently of invention; HMML uses ductus and neighboring letters to test readings
+primary: reform, norm, bidi, jiahu
+left out: Exhaustive regional hand and copybook inventories, decipherment of disputed signs and professional manuscript authentication go beyond the worked readings.
+# Writing system and Ideogram -> record, sign, sound, units, layout, borrowing, depth, storage. Test picture versus sound with bee and alternative encodings.
+# Proto-writing -> marks, origins. Test a tally against a personal name and distinguish a parallel from descent in origin questions.
+# Digraphia -> scripts, policy. Test concurrent use versus replacement with Serbian and Turkish and preserve the original spelling.
+# Penmanship -> pen, routes. Vary stroke and tool while keeping the intended spelling fixed in hand questions.
+# Palaeography -> routes, hands. Compare regional evidence, resolve minim clusters and test the limits of dating in hand questions.
+# Transfer -> archive with two scripts, uncertain strokes and merged search results. Preserve the witness, mark doubts and index both readings.

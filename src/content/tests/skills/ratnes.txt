@@ -1,0 +1,23 @@
+# claim|What a run or a proof shows|start|Write down what a replay can show|Rewrite a headline about a record so that it is true > ratnes#records
+A recorded run finishes a game in|1|explain|1=An example is taken for a limit.
+A record stands at 3,389 frames, and|1|calculate|The gap is taken for a possible improvement that somebody has shown.
+A best run of 926 frames is|2|judge|3=An unbeaten record is taken for an optimal one.
+A formula predicts that a game needs|2|judge|2=Passed tests are believed to support a limit almost completely.
+A team withdraws a bound because its|3|judge|A claim is judged by its truth alone and not by its evidence.
+# model|A machine and its model|console|List what can differ between two consoles|Name the premises that a claim about a real device needs > ratnes#winning
+A model of a console has one|1|explain|3=Equal behavior is believed to need equal machines.
+A run works in only 1 of|2|interpret|3=A condition that can be set in a model is believed to be free in reality.
+A new emulator agrees with an older|2|judge|1=The number of tests is believed to matter more than their independence.
+A theorem says: no input reaches the|2|apply|1=A case outside the premises is taken for a counterexample.
+A proof shows that no input completes|3|design|A theorem about a simulator is taken for a theorem about the device.
+# bound|Bounds and certificates|lower|Move the slider through all widths again|Build a certificate for a small machine of your own > ratnes#climb
+A runner starts on field 0, moves|1|calculate|The quotient is rounded down.
+Each description of states carries a number|2|apply|A certificate is believed to be as doubtful as its author.
+A large, untested program produces a certificate|2|explain|1=The fault of a producer is believed to pass through a proved check.
+Every run passes through three segments one|1|calculate|The largest segment is taken instead of the sum.
+# search|Searches and progress|searches|Work out the growth for ten more frames|Say what a failed search of your own has shown > ratnes#withdrawn
+The number of states grows by a|2|calculate|2=The depth is believed to grow in proportion to the speed.
+A search keeps the million best states|2|judge|1=A failed search is taken for a proof that nothing exists.
+The gap between the best run and|2|interpret|1=Only proofs are believed to change the gap.
+Put these kinds of evidence for a|2|judge|Agreement between programs is believed to be as good as a test on hardware.
+An AI system wrote a proof, and|1|interpret|1=The form of a proof is believed to matter more than its statement.

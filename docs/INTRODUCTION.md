@@ -213,6 +213,8 @@ The Sun is a disk and not a point, so the end of a shadow is blurred. The lesson
 # sources|Sources and further reading|Sources
 ```
 
+Give the name *Conscipendium’s Exploration* to the first section only. In the contents list, all sections of the Exploration then stand together in one colored box, with the title of each paper below them. This example has no paper. If yours has one, [add a group for your lesson to the Releases page](DESIGN.md#list-its-papers), because the titles come from there.
+
 Look at what the example does.
 
 - **The warning comes first.** It says who did the work, when, what was checked and what was not. Do not move it into small print. Another contributor or an AI agent who reads your work is worth naming, but that is not peer review.
@@ -233,6 +235,7 @@ A short finding needs no paper. Write one when the method, the proof or the tabl
 | The program, settings and seeds that produce its numbers | Beside the paper |
 | The text you can edit | `src/papers/` |
 | What it is, who wrote it, what was checked and how to run it | A new row in `src/papers/README.md` |
+| Its title, its status and one or two sentences about the result | An entry in `src/content/pages/releases.txt`, which also puts the title into the lesson’s contents list |
 
 Follow [Formalize the claim](DESIGN.md#formalize-the-claim) and run `python3 -B src/build/paper_proofs.py --lean`. State exactly which claims passed.
 

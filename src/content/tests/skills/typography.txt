@@ -1,0 +1,30 @@
+# anatomy|Letters and their construction|bones|Trace the enclosed spaces and their entrances|Diagnose a collapsed counter on a small screen > typography#pixels
+A renderer combines three of the|2|interpret|A glyph is mistaken for a stored letter.
+A repeated stamp appears in a|2|explain|Repeating a complete block is taken as evidence of movable type.
+Match each part of a lowercase|1|recall|The white space and the enclosing stroke are confused.
+An isolated small e has a|2|apply|Tight tracking is blamed for every loss of detail.
+Two unrelated faces are both marked|2|judge|Nominal weights are assumed to match across families.
+A slanted face changes a two-storey|2|interpret|Slant is assumed to be the only feature of italic type.
+# metrics|Spacing and numeric alignment|space|Follow the three successive letter origins|Test a timetable under changing digit widths > typography#figures
+Two glyphs advance 500 units each|2|calculate|Design units are treated as pixels.
+A word has six letters and|2|calculate|Every letter is assigned a final tracking gap.
+A constantly changing timer must keep|2|apply|Lining is taken to mean equal advance.
+Nine lines are set on 14-point|2|calculate|The number of lines is confused with the number of baseline intervals.
+Using 72 points and 96 CSS|2|calculate|A point is mistaken for a CSS pixel.
+Ordinary web text has relative luminance|3|judge|A rounded contrast display is trusted at the cutoff.
+# rendering|Font data and display|file|Follow a mark from character to glyph position|Test the same word without its preferred face > typography#rights
+A family offers three weights|2|calculate|The counts of independent choices are added instead of multiplied.
+Match each font operation to the|2|apply|Substitution and positioning are treated as interchangeable.
+A monochrome strike has 128 glyphs|2|calculate|One bit is confused with one byte.
+Explain how two stems of equal|2|explain|Antialiasing and hinting are treated as the same process.
+A font subset contains every typed|3|design|A character inventory is assumed to cover shaped text.
+A publicly viewable font specimen suits|2|judge|Visibility of a specimen is mistaken for distribution permission.
+Why can a successful English pangram|2|explain|A pangram is taken as a complete repertoire test.
+# display|Public lettering and movement|street|Compare what survives in a sketch and in a photograph|Plan the complete display and its static fallback > typography#transfer
+A cropped photograph makes a tag|3|design|Printed image size is confused with the dimensions of the original work.
+Match the conventional graffiti terms to|2|interpret|Visual complexity alone is mistaken for artistic value.
+An authenticated dated photograph shows a|3|judge|A photograph is assumed to prove authorship or permission.
+Two words begin 90 pixels apart|2|calculate|A common displacement is mistaken for increasing separation.
+A title moves 200 pixels with|2|calculate|Elapsed time fraction is confused with distance fraction in eased motion.
+Identify the changing property of each|2|interpret|Every change over time is assumed to be scrolling.
+Design a looping welcome sign that|3|design|Stopping the animation is assumed to preserve all information automatically.

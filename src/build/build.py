@@ -20,12 +20,14 @@ from zeta import table
 
 import assess
 import edition
+import footer as site_footer
 import front
 import learning
 import paper_proofs
 import paths
 import projects
 import releases
+import search_index
 import topics
 
 
@@ -116,7 +118,7 @@ def locate(name):
         path = page_content / name
     elif name in ("cover-fractal.svg", "cover-moon.svg", "cover-neural.svg", "cover-optics.svg", "cover-plates.svg", "cover-water.svg", "flight-cover.svg", "mark.svg"):
         path = page_content / "assets" / name
-    elif name in ("style.css", "learning.css", "fieldwork.css", "directory.css", "deep.css", "paths.css", "poster.css", "topics.css", "shared.js", "journey.js", "paths.js", "projects.js", "topics.js", "offline.js", "front.js", "zoom.js", "fluid-page.js", "fluid.js", "figures.js", "orbit.js", "releases.js"):
+    elif name in ("style.css", "menus.css", "learning.css", "fieldwork.css", "directory.css", "deep.css", "paths.css", "poster.css", "topics.css", "shared.js", "finder.js", "settings.js", "look.js", "theme.js", "journey.js", "paths.js", "projects.js", "topics.js", "offline.js", "front.js", "zoom.js", "fluid-page.js", "fluid.js", "figures.js", "orbit.js", "releases.js"):
         path = page_content / name
     elif name in ("tests.css", "tests.js", "questions.txt", "exercises.txt"):
         path = tests / name
@@ -335,11 +337,14 @@ template = template.replace(
     'class="brand" href="#overview"', 'class="brand" href="index.html"'
 )
 template = template.replace(
-    '<footer class="row"><a href="#overview">',
-    '<footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">',
+    '<footer class="row"><a href="#overview">Back to top</a>',
+    '<footer class="row"><a href="lessons.html">All lessons</a>',
 )
 prefix = template[: template.index("<h1>")]
 suffix = template[template.index("</article>") :]
+
+
+own_papers = releases.explorations(read("releases.txt"))
 
 
 def render_lesson(p):
@@ -409,6 +414,14 @@ def render_lesson(p):
         if text.startswith("# "):
             key, title, *group = text[2:].split("|")
             tag = ' data-group="' + group[0] + '"' if group else ""
+            if key.startswith("exploration-"):
+                assert not group, (p["id"], key, "The label of the Exploration covers all its sections. Give it once.")
+            if key == "exploration":
+                papers = own_papers.get(p["url"], [])
+                assert papers or "assets/papers/" not in source.split("\n# exploration|")[-1], (
+                    p["id"], "List its papers on Releases, in a group that links to #exploration."
+                )
+                tag += ' data-papers="' + html.escape(json.dumps(papers, ensure_ascii=False)) + '"'
             s += (
                 "</section>\n"
                 + ("" if article else "<article>\n")
@@ -1044,14 +1057,19 @@ connections = learning.connect(
     catalog, places, by_id, skillbank, simulations, question_parts
 )
 for k, row in connections.items():
-    for a, name, outcome, _, _ in row.get("chapters", []):
+    for a, name, outcome, *_ in row.get("chapters", []):
         search[k][a] += " " + normalize(name + " " + outcome)
     for slug, name, a in row["skills"]:
         search[k][a] += " " + normalize(name)
-emit(assets / "search.js", "window.searchTerms=" + encode(search) + ";\n")
+# The sections stand in the order of catalog.js, which is how finder.js finds them again.
+section_texts = [search[p["id"]][k] for p in library for k, title, t in p["parts"]]
+emit(
+    assets / "search.js",
+    "window.searchIndex=" + encode(search_index.build(section_texts)) + ";\n",
+)
 emit(
     assets / "style.css",
-    "\n".join(read(name) for name in ("style.css", "learning.css", "fieldwork.css")),
+    "\n".join(read(name) for name in ("style.css", "menus.css", "learning.css", "fieldwork.css")),
 )
 emit(
     assets / "questions.js",
@@ -1082,7 +1100,11 @@ emit(
     """'use strict';
 const page=library.find(entry=>entry.id===document.body.dataset.page),isTest=document.body.dataset.page==='tests';
 """
-    + (read("shared.js") + "\n" + read("journey.js"))
+    + "\n".join(
+        read(name)
+        for name in ("finder.js", "look.js", "settings.js", "shared.js", "journey.js")
+    )
+    .replace("__STOP_WORDS__", encode(search_index.STOP_WORDS))
     .replace("__SUBJECTS__", encode(categories))
     .replace("__DIRECTORY__", encode(
         topics.index(simulations, catalog, by_id, amount)
@@ -1100,6 +1122,9 @@ const page=library.find(entry=>entry.id===document.body.dataset.page),isTest=doc
     .replace("__MOVED__", encode(catalog["movedCategories"]))
     .replace("__TOTALS__", encode({k: len(catalog[k]) for k in ("paths", "tests")})),
 )
+
+
+emit(assets / "theme.js", "'use strict';\n" + read("look.js") + read("theme.js"))
 
 
 def fluid_part(name):
@@ -1295,7 +1320,10 @@ def write_page(url, s, slug):
     else:
         s = re.sub(r"(<main[^>]*>)", lambda m: m[1] + bar, s, count=1)
     s = (
-        s.replace("<body>", f'<body data-page="{slug}">')
+        s.replace(
+            "<body>",
+            f'<body data-page="{slug}">\n<script src="assets/theme.js"></script>',
+        )
         .replace('"mark.svg"', '"assets/mark.svg"')
         .replace('"style.css"', '"assets/style.css"')
     )
@@ -1303,12 +1331,16 @@ def write_page(url, s, slug):
         '<script defer src="app.js"></script>',
         "".join('<script defer src="assets/' + k + '.js"></script>' for k in scripts),
     )
+    assert s.count('<dialog id="modal">') == 1, slug
     s = s.replace(
-        "</main>",
-        edition.site_links.replace("VERSION", catalog["version"]).replace(
-            "vANCHOR", catalog["versionAnchor"]
+        '<dialog id="modal">',
+        site_footer.render(
+            url,
+            catalog["version"],
+            catalog["versionAnchor"],
+            edition.when(catalog["versionDay"]),
         )
-        + "</main>",
+        + '\n<dialog id="modal">',
     )
     if slug in ("about", "releases", "index", "paths", "topics", "projects"):
         s = s.replace(
@@ -1426,7 +1458,7 @@ testpage += (
     + str(len(catalog["tests"]))
     + ' tests</span></div><noscript><p>Enable JavaScript to take a test.</p></noscript><p id="noTests" hidden>No test fits. Try another word or another subject.</p><div class="shelf">'
     + "".join(test_card(i, g) for i, g in order)
-    + '</div></div></div><div id="exam" hidden></div><footer class="row"><a href="lessons.html">All lessons</a><a href="#overview">Back to top</a></footer></main>'
+    + '</div></div></div><div id="exam" hidden></div></main>'
     + template[template.index("<dialog") :]
 )
 write_page("tests.html", testpage, "tests")

@@ -34,8 +34,8 @@ def connect(catalog, places, pages, banks, simulations, question_parts):
    parent,a=ref.split('#')
    link(parent,a,pages[k]['url'],'Apply · '+pages[k]['name'])
   for part in pages[k].get('chapters',[]):
-   a,title,outcome,check,answer=part
-   assert a in titles[k] and title and outcome and check and answer,(k,a)
+   # The check question and its worked answer are optional, but they come together.
+   assert len(part) in (3,5) and part[0] in titles[k] and all(part),(k,part[0])
    index[k].setdefault('chapters',[]).append(part)
  for case in catalog['cases']:
   for ref,why in case['ideas']:
@@ -62,8 +62,10 @@ def insert(s,k,data,p):
   starts=[keys.index(row[0]) for row in rows]
   assert starts==sorted(set(starts)),k
   outline='<nav class="chapterGuide" aria-label="Choose a chapter"><strong>Choose a chapter</strong><ol>'
-  for i,(a,name,goal,check,answer) in enumerate(rows):
+  for i,(a,name,goal,*review) in enumerate(rows):
    outline+=f'<li><a href="#{a}">{escape(name)}</a><span>{escape(goal)}</span></li>'
+   if not review:continue
+   check,answer=review
    end=starts[i+1] if i+1<len(rows) else next((j for j,x in enumerate(keys) if j>starts[i] and x in ("sources","papers","transfer-review")) ,len(keys))
    target=keys[end-1]
    marker='<section id="'+target+'"'

@@ -1,0 +1,106 @@
+{
+  "note": "Artificial problems with fixed seeds. Nobody has reviewed this program or its results.",
+  "joint_removal": [
+    {
+      "different_values": 2,
+      "rules": 2,
+      "runs": 20000,
+      "lost_without_ranking": 454,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 2,
+      "rules": 4,
+      "runs": 20000,
+      "lost_without_ranking": 4736,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 2,
+      "rules": 8,
+      "runs": 20000,
+      "lost_without_ranking": 15467,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 4,
+      "rules": 2,
+      "runs": 20000,
+      "lost_without_ranking": 1372,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 4,
+      "rules": 4,
+      "runs": 20000,
+      "lost_without_ranking": 6748,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 4,
+      "rules": 8,
+      "runs": 20000,
+      "lost_without_ranking": 14358,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 12,
+      "rules": 2,
+      "runs": 20000,
+      "lost_without_ranking": 941,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 12,
+      "rules": 4,
+      "runs": 20000,
+      "lost_without_ranking": 3500,
+      "lost_with_ranking": 0
+    },
+    {
+      "different_values": 12,
+      "rules": 8,
+      "runs": 20000,
+      "lost_without_ranking": 6727,
+      "lost_with_ranking": 0
+    }
+  ],
+  "changed_maps": [
+    {
+      "change": "floor becomes wall",
+      "maps": 1000,
+      "old_route_still_wins": 794,
+      "old_bound_still_true": 1000,
+      "old_certificate_still_passes": 1000,
+      "share_of_checks_failed": 0.0,
+      "share_of_exact_numbers_changed": 0.0923
+    },
+    {
+      "change": "floor becomes spike",
+      "maps": 1000,
+      "old_route_still_wins": 923,
+      "old_bound_still_true": 1000,
+      "old_certificate_still_passes": 1000,
+      "share_of_checks_failed": 0.0,
+      "share_of_exact_numbers_changed": 0.0428
+    },
+    {
+      "change": "spike becomes floor",
+      "maps": 1000,
+      "old_route_still_wins": 1000,
+      "old_bound_still_true": 950,
+      "old_certificate_still_passes": 430,
+      "share_of_checks_failed": 0.0023,
+      "share_of_exact_numbers_changed": 0.0376
+    },
+    {
+      "change": "wall becomes floor",
+      "maps": 1000,
+      "old_route_still_wins": 998,
+      "old_bound_still_true": 937,
+      "old_certificate_still_passes": 30,
+      "share_of_checks_failed": 0.0178,
+      "share_of_exact_numbers_changed": 0.0576
+    }
+  ]
+}

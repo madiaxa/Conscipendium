@@ -38,7 +38,7 @@
                 pref(key, mask);
                 notice = ' · This visit only';
                 try {
-                    if (localStorage.getItem('cp-' + key) === mask) notice = ' · Saved in this browser';
+                    if (localStorage.getItem('cscp-' + key) === mask) notice = ' · Saved in this browser';
                 } catch {
                     // Storage can be disabled even when the review is usable.
                 }
